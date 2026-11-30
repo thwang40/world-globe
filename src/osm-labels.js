@@ -226,12 +226,16 @@ function parseElements(elements, center) {
   const kept = [];
   for (const feature of parsed) {
     const sameWiki = feature.wikidata && kept.some((item) => item.wikidata === feature.wikidata);
-    const sameName = kept.some((item) => normalize(item.name) === normalize(feature.name) && haversine(item.lat, item.lon, feature.lat, feature.lon) < 0.12);
+    const sameName = kept.some((item) => normalize(displayKey(item)) === normalize(displayKey(feature)) && haversine(item.lat, item.lon, feature.lat, feature.lon) < 0.28);
     const sameRoad = feature.kind === "road" && kept.some((item) => item.kind === "road" && normalize(item.name) === normalize(feature.name));
     if (sameWiki || sameName || sameRoad) continue;
     kept.push(feature);
   }
   return kept.slice(0, 80);
+}
+
+function displayKey(feature) {
+  return feature.nameEn || feature.name;
 }
 
 function normalize(value) {
