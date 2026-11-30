@@ -16,18 +16,61 @@ let lastSig = "";
 let pending = null;
 let failTimer = 0;
 let resizeObserver = null;
+let cameraListener = null;
+let cameraTimer = 0;
+let suppressCamera = 0;
 
 export function destroyCountryMap() {
   ready = false;
   countryId = null;
   lastSig = "";
   clearTimeout(failTimer);
+  clearTimeout(cameraTimer);
   resizeObserver?.disconnect();
   resizeObserver = null;
   if (map) {
     map.remove();
     map = null;
   }
+}
+
+export function readMapCamera() {
+  if (!map) return null;
+  const center = map.getCenter();
+  return {
+    lng: center.lng,
+    lat: center.lat,
+    zoom: map.getZoom(),
+    bearing: map.getBearing(),
+    width: map.getContainer().clientWidth,
+  };
+}
+
+export function watchMapCamera(listener) {
+  cameraListener = listener;
+}
+
+export function easeMapCamera(camera, { animate = true } = {}) {
+  if (!map || camera?.lat == null || camera?.lng == null) return;
+  clearTimeout(cameraTimer);
+  const token = ++suppressCamera;
+  const finish = () => {
+    if (suppressCamera !== token) return;
+    window.setTimeout(() => {
+      if (suppressCamera === token) suppressCamera = 0;
+    }, 0);
+  };
+  map.stop();
+  map.easeTo({
+    center: [camera.lng, camera.lat],
+    zoom: camera.zoom,
+    bearing: camera.bearing || 0,
+    pitch: 0,
+    duration: animate && !prefersReducedMotion() ? 450 : 0,
+    essential: true,
+  });
+  if (map.isMoving()) map.once("moveend", finish);
+  else finish();
 }
 
 export function resizeCountryMap() {
@@ -61,6 +104,9 @@ function createMap(view) {
   });
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showCompass: true }), "top-right");
   map.addControl(new maplibregl.ScaleControl({ unit: "metric", maxWidth: 120 }), "bottom-left");
+  map.setMaxPitch(0);
+  map.on("move", () => publishCamera(false));
+  map.on("moveend", () => publishCamera(true));
   map.on("click", (event) => {
     const target = event.originalEvent?.target;
     if (target instanceof Element && target.closest(".pin")) return;
@@ -78,6 +124,17 @@ function createMap(view) {
   }, 12000);
   resizeObserver = new ResizeObserver(() => map?.resize());
   resizeObserver.observe(container);
+}
+
+function publishCamera(immediate) {
+  if (suppressCamera || !cameraListener || !map) return;
+  clearTimeout(cameraTimer);
+  const emit = () => {
+    if (suppressCamera || !cameraListener || !map) return;
+    cameraListener(readMapCamera());
+  };
+  if (immediate) emit();
+  else cameraTimer = window.setTimeout(emit, 220);
 }
 
 function addOutline(feature) {

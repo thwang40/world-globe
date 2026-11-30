@@ -2,7 +2,7 @@
 
 A static atlas for learning about the world's countries and cities. Spin a Cesium globe, open a country, and switch between a flat map, street-level photos, and Google’s photorealistic 3D tiles.
 
-The interface is English by default. Traditional Chinese (`zh-TW`) is included and can be extended from `src/i18n.js`. The site is static files. The only key is a public Map Tiles browser key, restricted to `https://thwang40.github.io/*`, and it is used only after you open 3D mode.
+The interface is English by default. Traditional Chinese (`zh-TW`) is included and can be extended from `src/i18n.js`. The site is static files. The only key is a public Map Tiles browser key, restricted to `https://thwang40.github.io/*`, and it is used only after you open 3D or Split.
 
 ## Run locally
 
@@ -31,7 +31,7 @@ npm run preview
 | Globe engine | [CesiumJS](https://cesium.com/platform/cesiumjs/) | No Cesium ion token. |
 | Globe imagery | Natural Earth II via [OpenFreeMap](https://openfreemap.org/) | Keyless shaded relief, zoom 0–6. Does not call Google. |
 | Flat map | [OpenFreeMap](https://openfreemap.org/) Liberty | OpenStreetMap data, no key. |
-| 3D mode | [Google Photorealistic 3D Tiles](https://developers.google.com/maps/documentation/tile/3d-tiles) | Loaded only after you choose 3D. One root request per page visit. |
+| 3D mode | [Google Photorealistic 3D Tiles](https://developers.google.com/maps/documentation/tile/3d-tiles) | Loaded only after you choose 3D or Split. One root request per page visit. |
 | Street photos | [Panoramax](https://panoramax.fr/) | Public street-level photos when any exist within about 20 km. |
 | Street View | Google Maps URLs | Opens in a new tab. No key. |
 | Flags | [flagcdn](https://flagcdn.com/) | |
@@ -52,6 +52,8 @@ The free cap is **1,000 root requests per calendar month** for the Enterprise SK
 
 The counter stores `{ month, count }` in `localStorage` under `wge-google-3d-quota`. It is this browser only. A warning appears at 800 loads, 80% of the free cap. A root request that fails is not counted. The counter and the warning both link to the Map Tiles usage and quota pages for GCP project `bjcadweb` (BJCadWeb).
 
+Split puts the flat map on the left and the 3D tiles on the right (stacked on a narrow phone). Panning, zooming, or rotating the flat map moves the 3D camera to the same center: zoom sets the camera distance, bearing sets the heading, and the pitch stays oblique. Dragging in 3D moves the flat map as well. Split reuses the 3D tileset, so it does not send another root request.
+
 3D place names come from OpenStreetMap through public Overpass servers. They are not part of the Google tiles. The Labels control hides them. Names use `name:en` or `name:zh-Hant` when those tags exist, and the query is cached while you pan.
 
 The browser key in `src/config.js` is restricted to `https://thwang40.github.io/*`. 3D tiles will not load from localhost; the 3D view explains that.
@@ -66,4 +68,4 @@ https://thwang40.github.io/world-globe/
 
 ## Layout
 
-Phones, foldables, tablets, and laptops share one layout. Below 980px the country notes sit in a bottom sheet with a control to show the map. Search, the language switch, and the map modes stay in the top bar.
+Phones, foldables, tablets, and laptops share one layout. Below 980px the country notes sit in a bottom sheet with a control to show the map. Search, the language switch, and the map modes stay in the top bar. Below 700px, Split stacks the flat map above the 3D view.

@@ -137,6 +137,7 @@ button { cursor: pointer; }
   border-radius: 999px;
   min-height: 40px;
   padding: 8px 10px;
+  white-space: nowrap;
 }
 .modes button[aria-checked="true"] { background: var(--gold); color: #1c1406; }
 .lang {
@@ -188,6 +189,29 @@ button { cursor: pointer; }
 .map-stage { position: relative; min-width: 0; min-height: 0; background: #d7e0e4; }
 #map, #street, #photoreal { position: absolute; inset: 0; }
 #photoreal { z-index: 2; background: #102028; }
+.map-stage.is-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  height: 100%;
+  gap: 3px;
+  background: #07141c;
+}
+.map-stage.is-split #map,
+.map-stage.is-split #photoreal {
+  position: relative;
+  inset: auto;
+  width: auto;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.map-stage.is-split #photoreal { z-index: 1; }
+.map-stage.is-split .label-toggle { left: calc(50% + 8px); }
+.map-stage.is-split .quota-warn { left: calc(50% + 8px); right: 8px; }
+.map-stage.is-split .quota-note { left: calc(50% + 8px); right: 8px; }
+.map-stage.is-split .tiles-overlay { left: 50%; }
 #street { background: #102028; z-index: 4; overflow: hidden; }
 #globe .cesium-viewer,
 #photoreal .cesium-viewer,
@@ -499,6 +523,20 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
     padding: 10px;
   }
   .facts { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 700px) {
+  .country-layout:has(.map-stage.is-split) {
+    grid-template-rows: minmax(320px, 1.35fr) min(32dvh, 260px);
+  }
+  .map-stage.is-split {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .map-stage.is-split .label-toggle { top: calc(50% + 8px); left: 8px; }
+  .map-stage.is-split .quota-warn { top: calc(50% + 52px); left: 8px; right: 8px; }
+  .map-stage.is-split .quota-note { left: 8px; right: 8px; }
+  .map-stage.is-split .tiles-overlay { top: 50%; left: 0; }
 }
 
 @media (max-width: 420px) {

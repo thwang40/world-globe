@@ -1,4 +1,4 @@
-const MODES = new Set(["2d", "street", "3d"]);
+const MODES = new Set(["2d", "street", "3d", "split"]);
 
 export function parseHash(hash = window.location.hash) {
   const path = hash.replace(/^#/, "") || "/";

@@ -118,7 +118,7 @@ function countryHtml(model) {
       <nav class="chips" aria-label="${escapeHtml(t("facts"))}">
         ${chip("overview")}${chip("geography")}${chip("history")}${chip("cities")}
       </nav>
-      ${model.mode === "3d" ? `<p class="callout">${escapeHtml(t("zoom3d"))}</p>` : ""}
+      ${model.mode === "3d" || model.mode === "split" ? `<p class="callout">${escapeHtml(t("zoom3d"))}</p>` : ""}
       <section id="sec-overview">
         <h2>${escapeHtml(t("overview"))}</h2>
         <div class="facts">
@@ -319,7 +319,7 @@ export function renderAbout(dialog) {
         <li><a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> and <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> — flat map</li>
         <li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> via OpenFreeMap — globe imagery</li>
         <li><a href="https://cesium.com/platform/cesiumjs/" target="_blank" rel="noopener noreferrer">CesiumJS</a> — globe and 3D view</li>
-        <li><a href="https://developers.google.com/maps/documentation/tile/3d-tiles" target="_blank" rel="noopener noreferrer">Google Photorealistic 3D Tiles</a> — 3D mode only</li>
+        <li><a href="https://developers.google.com/maps/documentation/tile/3d-tiles" target="_blank" rel="noopener noreferrer">Google Photorealistic 3D Tiles</a> — 3D and Split</li>
         <li><a href="https://panoramax.fr/" target="_blank" rel="noopener noreferrer">Panoramax</a> — street-level photos</li>
         <li><a href="https://photon.komoot.io/" target="_blank" rel="noopener noreferrer">Photon</a> — addresses</li>
         <li><a href="https://flagcdn.com" target="_blank" rel="noopener noreferrer">flagcdn</a> — flags</li>
