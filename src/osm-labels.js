@@ -226,7 +226,11 @@ function parseElements(elements, center) {
   const kept = [];
   for (const feature of parsed) {
     const sameWiki = feature.wikidata && kept.some((item) => item.wikidata === feature.wikidata);
-    const sameName = kept.some((item) => normalize(displayKey(item)) === normalize(displayKey(feature)) && haversine(item.lat, item.lon, feature.lat, feature.lon) < 0.28);
+    const sameName = kept.some((item) => {
+      if (normalize(displayKey(item)) !== normalize(displayKey(feature))) return false;
+      const radius = Math.max(NAME_RADIUS[item.kind] || 0.25, NAME_RADIUS[feature.kind] || 0.25);
+      return haversine(item.lat, item.lon, feature.lat, feature.lon) < radius;
+    });
     const sameRoad = feature.kind === "road" && kept.some((item) => item.kind === "road" && normalize(item.name) === normalize(feature.name));
     if (sameWiki || sameName || sameRoad) continue;
     kept.push(feature);
@@ -234,8 +238,13 @@ function parseElements(elements, center) {
   return kept.slice(0, 80);
 }
 
+const NAME_RADIUS = { landmark: 0.9, district: 1.2, station: 0.4, building: 0.22, road: 0.25 };
+
 function displayKey(feature) {
-  return feature.nameEn || feature.name;
+  return String(feature.nameEn || feature.name)
+    .replace(/^(the|national)\s+/i, "")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 function normalize(value) {
@@ -313,6 +322,15 @@ async function liftLabels() {
   viewer.scene.requestRender();
 }
 
+function labelBox(feature) {
+  const text = displayName(feature);
+  const cjk = /[\u3400-\u9fff]/.test(text);
+  return {
+    width: Math.min(300, text.length * (cjk ? 18 : 9.4) + 22),
+    height: 30,
+  };
+}
+
 function declutter(list) {
   const Cesium = window.Cesium;
   const canvas = viewer.scene.canvas;
@@ -320,14 +338,20 @@ function declutter(list) {
   const ranked = [...list].sort((a, b) => b.priority - a.priority || haversine(center.lat, center.lng, a.lat, a.lon) - haversine(center.lat, center.lng, b.lat, b.lon));
   const kept = [];
   const placed = [];
-  const gap = window.innerWidth < 800 ? 78 : 62;
+  const pad = window.innerWidth < 800 ? 10 : 8;
   for (const feature of ranked) {
     const position = Cesium.Cartesian3.fromDegrees(feature.lon, feature.lat, 40);
     const screen = Cesium.SceneTransforms.worldToWindowCoordinates(viewer.scene, position);
     if (!screen) continue;
     if (screen.x < -30 || screen.y < -30 || screen.x > canvas.clientWidth + 30 || screen.y > canvas.clientHeight + 30) continue;
-    if (placed.some((point) => Math.hypot(point.x - screen.x, point.y - screen.y) < gap)) continue;
-    placed.push(screen);
+    const box = labelBox(feature);
+    const overlaps = placed.some((point) => {
+      const dx = Math.abs(point.x - screen.x);
+      const dy = Math.abs(point.y - screen.y);
+      return dx < (point.width + box.width) / 2 + pad && dy < (point.height + box.height) / 2 + pad;
+    });
+    if (overlaps) continue;
+    placed.push({ x: screen.x, y: screen.y, ...box });
     kept.push(feature);
   }
   if (!kept.length) return ranked.slice(0, window.innerWidth < 800 ? 14 : 26);
