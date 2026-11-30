@@ -30,7 +30,8 @@ npm run preview
 | Addresses | [Photon](https://photon.komoot.io/) | Reverse geocoding when you pick a city or click the map. |
 | Globe engine | [CesiumJS](https://cesium.com/platform/cesiumjs/) | No Cesium ion token. |
 | Globe imagery | Natural Earth II via [OpenFreeMap](https://openfreemap.org/) | Keyless shaded relief, zoom 0–6. Does not call Google. |
-| Flat map | [OpenFreeMap](https://openfreemap.org/) Liberty | OpenStreetMap data, no key. |
+| Flat map | [OpenFreeMap](https://openfreemap.org/) Liberty | OpenStreetMap data, no key. This is the default basemap. |
+| Flat map, Google | [Map Tiles API 2D tiles](https://developers.google.com/maps/documentation/tile/2d-tiles-overview) | Optional OSM / Google / Satellite switch. One session is reused for about two weeks. Each tile image counts toward the 2D quota. |
 | 3D view | [Google Photorealistic 3D Tiles](https://developers.google.com/maps/documentation/tile/3d-tiles) | Loaded only after the split or 3D view is zoomed to country or city level. One root request per page visit. |
 | Street photos | [Panoramax](https://panoramax.fr/) | Public street-level photos when any exist within about 20 km. |
 | Street View | Google Maps URLs | Opens in a new tab. No key. |
@@ -50,7 +51,9 @@ The free cap is **1,000 root requests per calendar month** for the Enterprise SK
 - [Pricing categories](https://developers.google.com/maps/billing-and-pricing/pricing-categories) (Enterprise SKUs include 1,000 free monthly events)
 - [Map Tiles API usage and billing](https://developers.google.com/maps/documentation/tile/usage-and-billing)
 
-The counter stores `{ month, count }` in `localStorage` under `wge-google-3d-quota`. It is this browser only. A warning appears at 800 loads, 80% of the free cap. A root request that fails is not counted. The counter and the warning both link to the Map Tiles usage and quota pages for GCP project `bjcadweb` (BJCadWeb).
+The 3D counter stores `{ month, count }` in `localStorage` under `wge-google-3d-quota`. It is this browser only. A warning appears at 800 loads, 80% of the free cap. A root request that fails is not counted. The counter and the warning both link to the Map Tiles usage and quota pages for GCP project `bjcadweb` (BJCadWeb).
+
+The optional Google 2D basemap uses a different SKU, **Map Tiles API: 2D Map Tiles** (`0164-F76D-680A`, Essentials). The free cap is **100,000 tile requests per month**. Above that, the list price starts at USD 0.60 per 1,000. Creating a session and asking for the viewport copyright are not tile requests. This browser counts successful tile images under `wge-google-2d-quota` and warns at 80,000. The choice of OSM, Google, or Satellite is stored under `wge-basemap`. OSM stays the default. Sources are the same pricing pages, checked 2026-11-30. A project can also hit Google's default daily cap of 15,000 2D tile queries.
 
 The homepage is that split view. The flat map is on the left and the globe or 3D tiles are on the right (stacked on a narrow phone). Panning, zooming, or rotating the flat map moves the 3D camera to the same center. Dragging in 3D moves the flat map as well. Zooming out returns to the free globe without another root request.
 

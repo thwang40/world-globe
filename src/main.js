@@ -2,12 +2,13 @@ import "./styles.css";
 import { loadArticle, nearestPhotos, reverseGeocode } from "./api.js";
 import { countryAtPoint, loadData, searchPlaces, store } from "./data.js";
 import { getLocale, initLocale, onLocale, setLocale, t } from "./i18n.js";
-import { easeMapCamera, readMapCamera, resizeCountryMap, updateCountryMap, watchMapCamera } from "./mapview.js";
+import { get2dQuota, on2dQuota } from "./google-2d.js";
+import { easeMapCamera, getBasemap, onBasemap, onGoogleCopyright, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, updateCountryMap, watchMapCamera } from "./mapview.js";
 import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
 import { CITY_TILE_ZOOM, aimPhotoreal, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
 import { getQuotaUsage } from "./quota.js";
 import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel.js";
-import { haversine, prefersReducedMotion, primaryName } from "./format.js";
+import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
 import { buildHash, parseHash } from "./router.js";
 
 const state = {
@@ -70,6 +71,16 @@ function shell() {
         <div id="country-layout" class="country-layout">
           <div class="map-stage is-split">
             <div id="map"></div>
+            <div id="basemap-switch" class="basemap-switch" role="radiogroup">
+              <button type="button" data-basemap="osm" data-i18n="basemapOsm"></button>
+              <button type="button" data-basemap="roadmap" data-i18n="basemapGoogle"></button>
+              <button type="button" data-basemap="hybrid" data-i18n="basemapSatellite"></button>
+            </div>
+            <p id="basemap-error" class="basemap-error" hidden></p>
+            <div id="google-attrib" class="google-attrib" hidden>
+              <img id="google-logo" alt="Google Maps" width="86" height="18" />
+              <span id="google-copy"></span>
+            </div>
             <div id="photoreal" hidden></div>
             <div id="tiles-overlay" class="tiles-overlay" hidden>
               <p id="tiles-message"></p>
@@ -78,6 +89,7 @@ function shell() {
             <button id="label-toggle" class="label-toggle" type="button" hidden data-i18n="labelsToggle" aria-pressed="true"></button>
             <p id="quota-warn" class="quota-warn" hidden>
               <span id="quota-warn-text"></span>
+              <span id="quota-2d-warn-text"></span>
               <span class="quota-links">
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
@@ -85,6 +97,7 @@ function shell() {
             </p>
             <p id="quota-note" class="quota-note" hidden>
               <span id="quota-note-text"></span>
+              <span id="quota-2d-text"></span>
               <span class="quota-links">
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
@@ -120,6 +133,31 @@ function shell() {
     modes.append(button);
   }
   modes.setAttribute("aria-label", t("modeGroup"));
+  const basemaps = document.querySelector("#basemap-switch");
+  basemaps.setAttribute("aria-label", t("basemapGroup"));
+  basemaps.querySelectorAll("button").forEach((button) => {
+    button.addEventListener("click", () => {
+      const kind = button.dataset.basemap;
+      void setBasemap(kind).catch(() => {
+        const note = document.querySelector("#basemap-error");
+        if (!note) return;
+        note.hidden = false;
+        note.textContent = t("basemapFail");
+      });
+    });
+  });
+  document.querySelector("#google-logo").src = asset("brand/google-maps-logo.svg");
+  onBasemap(() => {
+    const note = document.querySelector("#basemap-error");
+    if (note && getBasemap() !== "osm") note.hidden = true;
+    paintBasemap();
+    paintQuota();
+  });
+  onGoogleCopyright((text) => {
+    const node = document.querySelector("#google-copy");
+    if (node) node.textContent = text || "";
+  });
+  on2dQuota(() => paintQuota());
 
   const lang = document.querySelector("#lang");
   for (const [code, label, key] of [
@@ -515,6 +553,7 @@ function paintChrome() {
   });
   document.querySelector("#country-view").hidden = false;
   document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
+  paintBasemap();
   const boot = document.querySelector("#boot");
   boot.hidden = !state.booting && !state.bootError;
   boot.textContent = state.bootError ? t("bootFail") : t("boot");
@@ -596,20 +635,49 @@ async function syncEarth() {
   });
 }
 
+function paintBasemap() {
+  const kind = getBasemap();
+  const google = kind !== "osm";
+  const mapVisible = state.route.mode !== "3d" && state.route.mode !== "street";
+  document.querySelector(".map-stage")?.classList.toggle("google-on", google && mapVisible);
+  const attrib = document.querySelector("#google-attrib");
+  if (attrib) attrib.hidden = !google || !mapVisible;
+  const switcher = document.querySelector("#basemap-switch");
+  if (switcher) {
+    switcher.hidden = !mapVisible;
+    switcher.setAttribute("aria-label", t("basemapGroup"));
+    switcher.querySelectorAll("button").forEach((button) => {
+      button.setAttribute("aria-checked", button.dataset.basemap === kind ? "true" : "false");
+    });
+  }
+}
+
 function paintQuota() {
   const usage = getQuotaUsage();
+  const twoD = get2dQuota();
   const tile = getTileState();
   const active = earthVisible();
+  const show2d = getBasemap() !== "osm" || twoD.count > 0;
   const note = document.querySelector("#quota-note");
   const warn = document.querySelector("#quota-warn");
   const overlay = document.querySelector("#tiles-overlay");
   const message = document.querySelector("#tiles-message");
   const retry = document.querySelector("#tiles-retry");
   if (!note || !warn || !overlay) return;
-  note.hidden = !active;
-  document.querySelector("#quota-note-text").textContent = `${t("quotaCount", { n: usage.count })} ${t("quotaDevice")}`;
-  warn.hidden = !(active && usage.warning);
-  document.querySelector("#quota-warn-text").textContent = t("quotaWarn", { n: usage.count, cap: usage.cap });
+  const note3d = document.querySelector("#quota-note-text");
+  const note2d = document.querySelector("#quota-2d-text");
+  note3d.hidden = !active;
+  note3d.textContent = `${t("quotaCount", { n: usage.count })} ${t("quotaDevice")}`;
+  note2d.hidden = !show2d;
+  note2d.textContent = `${t("quota2d", { n: twoD.count })}${active ? "" : ` ${t("quotaDevice")}`}`;
+  note.hidden = note3d.hidden && note2d.hidden;
+  const warn3d = document.querySelector("#quota-warn-text");
+  const warn2d = document.querySelector("#quota-2d-warn-text");
+  warn3d.hidden = !(active && usage.warning);
+  warn3d.textContent = t("quotaWarn", { n: usage.count, cap: usage.cap });
+  warn2d.hidden = !(show2d && twoD.warning);
+  warn2d.textContent = t("quota2dWarn", { n: twoD.count, cap: twoD.cap });
+  warn.hidden = warn3d.hidden && warn2d.hidden;
   const showOverlay = active && (tile.phase === "loading" || tile.phase === "error");
   overlay.hidden = !showOverlay;
   if (tile.phase === "loading") message.textContent = t("tilesLoading");
@@ -798,6 +866,7 @@ async function boot() {
     const dialog = document.querySelector("#about");
     if (dialog.open) renderAbout(dialog);
     refreshOsmLabelLanguage();
+    void refreshBasemapLanguage();
     render();
     resizeCountryMap();
     resizePhotoreal();

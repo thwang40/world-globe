@@ -4,10 +4,15 @@ import "maplibre-gl/dist/maplibre-gl.css";
 
 // Vite's dependency prebundle breaks MapLibre's default worker URL.
 maplibregl.setWorkerUrl(maplibreWorkerUrl);
+import { GOOGLE_MAPS_API_KEY } from "./config.js";
+import { ensureGoogleSession, fetchGoogleCopyright, record2dTile } from "./google-2d.js";
 import { prefersReducedMotion, primaryName } from "./format.js";
 import { getLocale } from "./i18n.js";
 
 const STYLE = "https://tiles.openfreemap.org/styles/liberty";
+const BASEMAP_KEY = "wge-basemap";
+const GOOGLE_LAYER = "google-2d";
+const countedTiles = new WeakSet();
 
 let map = null;
 let ready = false;
@@ -19,13 +24,22 @@ let resizeObserver = null;
 let cameraListener = null;
 let cameraTimer = 0;
 let suppressCamera = 0;
+let basemap = loadBasemap();
+let basemapListeners = new Set();
+let hiddenBase = new Map();
+let copyrightTimer = 0;
+let copyrightListener = null;
+let activeSession = "";
 
 export function destroyCountryMap() {
   ready = false;
   countryId = null;
   lastSig = "";
+  hiddenBase.clear();
+  activeSession = "";
   clearTimeout(failTimer);
   clearTimeout(cameraTimer);
+  clearTimeout(copyrightTimer);
   resizeObserver?.disconnect();
   resizeObserver = null;
   if (map) {
@@ -77,6 +91,77 @@ export function resizeCountryMap() {
   map?.resize();
 }
 
+function loadBasemap() {
+  try {
+    const stored = localStorage.getItem(BASEMAP_KEY);
+    if (stored === "roadmap" || stored === "hybrid" || stored === "osm") return stored;
+  } catch {
+    /* ignore */
+  }
+  return "osm";
+}
+
+function saveBasemap(kind) {
+  try {
+    localStorage.setItem(BASEMAP_KEY, kind);
+  } catch {
+    /* ignore */
+  }
+}
+
+export function getBasemap() {
+  return basemap;
+}
+
+export function onBasemap(listener) {
+  basemapListeners.add(listener);
+  return () => basemapListeners.delete(listener);
+}
+
+function notifyBasemap() {
+  basemapListeners.forEach((listener) => listener(basemap));
+}
+
+export function onGoogleCopyright(listener) {
+  copyrightListener = listener;
+}
+
+export async function setBasemap(next) {
+  const kind = next === "roadmap" || next === "hybrid" ? next : "osm";
+  const previous = basemap;
+  if (kind === "osm") {
+    basemap = "osm";
+    saveBasemap("osm");
+    showOsmBase();
+    notifyBasemap();
+    return;
+  }
+  let session = "";
+  try {
+    session = await ensureGoogleSession(kind, getLocale());
+  } catch (error) {
+    basemap = previous === "roadmap" || previous === "hybrid" ? "osm" : previous;
+    showOsmBase();
+    notifyBasemap();
+    throw error;
+  }
+  if (kind === basemap && session === activeSession && map?.getLayer?.(GOOGLE_LAYER)) {
+    notifyBasemap();
+    return;
+  }
+  basemap = kind;
+  saveBasemap(kind);
+  activeSession = session;
+  showGoogleBase(session);
+  notifyBasemap();
+  scheduleCopyright();
+}
+
+export async function refreshBasemapLanguage() {
+  if (basemap === "osm") return;
+  await setBasemap(basemap);
+}
+
 export function updateCountryMap(view) {
   pending = view;
   const nextId = view.country?.id || "";
@@ -110,7 +195,10 @@ function createMap(view) {
   map.addControl(new maplibregl.ScaleControl({ unit: "metric", maxWidth: 120 }), "bottom-left");
   map.setMaxPitch(0);
   map.on("move", () => publishCamera(false));
-  map.on("moveend", () => publishCamera(true));
+  map.on("moveend", () => {
+    publishCamera(true);
+    scheduleCopyright();
+  });
   map.on("click", (event) => {
     const target = event.originalEvent?.target;
     if (target instanceof Element && target.closest(".pin")) return;
@@ -121,6 +209,11 @@ function createMap(view) {
     clearTimeout(failTimer);
     map.resize();
     if (pending) apply(pending);
+    if (basemap !== "osm") {
+      void setBasemap(basemap).catch(() => notifyBasemap());
+    } else {
+      notifyBasemap();
+    }
   });
   failTimer = setTimeout(() => {
     if (!ready) pending?.onProblem?.();
@@ -138,6 +231,61 @@ function publishCamera(immediate) {
   };
   if (immediate) emit();
   else cameraTimer = window.setTimeout(emit, 220);
+}
+
+function showOsmBase() {
+  if (!map?.isStyleLoaded?.()) return;
+  if (map.getLayer(GOOGLE_LAYER)) map.setLayoutProperty(GOOGLE_LAYER, "visibility", "none");
+  for (const [id, visibility] of hiddenBase) {
+    if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", visibility);
+  }
+  hiddenBase.clear();
+  activeSession = "";
+  copyrightListener?.("");
+}
+
+function googleTileUrl(session) {
+  return `https://tile.googleapis.com/v1/2dtiles/{z}/{x}/{y}?session=${encodeURIComponent(session)}&key=${encodeURIComponent(GOOGLE_MAPS_API_KEY)}`;
+}
+
+function watchGoogleTiles() {
+  if (!map || map._wgeGoogleCount) return;
+  map._wgeGoogleCount = true;
+  map.on("data", (event) => {
+    if (event.sourceId !== GOOGLE_LAYER || !event.tile || event.tile.state !== "loaded") return;
+    if (countedTiles.has(event.tile)) return;
+    countedTiles.add(event.tile);
+    record2dTile();
+  });
+}
+
+function showGoogleBase(session) {
+  if (!map?.isStyleLoaded?.()) return;
+  watchGoogleTiles();
+  const tiles = [googleTileUrl(session)];
+  if (map.getSource(GOOGLE_LAYER)) {
+    map.getSource(GOOGLE_LAYER).setTiles(tiles);
+  } else {
+    map.addSource(GOOGLE_LAYER, { type: "raster", tiles, tileSize: 256, maxzoom: 22 });
+    const first = map.getStyle().layers.find((layer) => layer.id !== "wge-country-line")?.id;
+    map.addLayer({ id: GOOGLE_LAYER, type: "raster", source: GOOGLE_LAYER }, first);
+  }
+  for (const layer of map.getStyle().layers) {
+    if (layer.id === GOOGLE_LAYER || layer.id === "wge-country-line") continue;
+    if (!hiddenBase.has(layer.id)) hiddenBase.set(layer.id, map.getLayoutProperty(layer.id, "visibility") || "visible");
+    map.setLayoutProperty(layer.id, "visibility", "none");
+  }
+  map.setLayoutProperty(GOOGLE_LAYER, "visibility", "visible");
+}
+
+function scheduleCopyright() {
+  if (basemap === "osm" || !activeSession || !map) return;
+  clearTimeout(copyrightTimer);
+  copyrightTimer = window.setTimeout(() => {
+    const bounds = map?.getBounds?.();
+    if (!bounds) return;
+    void fetchGoogleCopyright(activeSession, bounds, map.getZoom()).then((text) => copyrightListener?.(text));
+  }, 450);
 }
 
 function syncOutline(feature) {
