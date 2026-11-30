@@ -60,7 +60,7 @@ export function focusPlace(lng, lat, label) {
   if (!map || lat == null || lng == null) return;
   map.easeTo({
     center: [lng, lat],
-    zoom: Math.max(map.getZoom(), 16),
+    zoom: Math.min(15.3, Math.max(map.getZoom(), 15)),
     duration: prefersReducedMotion() ? 0 : 900,
     essential: true,
   });
