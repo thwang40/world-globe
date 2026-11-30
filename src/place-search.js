@@ -234,7 +234,7 @@ function renderCard(card, place) {
   place.photos.forEach((photo) => {
     const image = document.createElement("img");
     image.alt = place.name;
-    image.referrerPolicy = "no-referrer";
+    image.referrerPolicy = "strict-origin-when-cross-origin";
     image.addEventListener("load", () => recordPlacePhoto(), { once: true });
     image.src = placePhotoUrl(photo.name);
     photos.append(image);
