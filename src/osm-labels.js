@@ -13,6 +13,7 @@ const cache = new Map();
 let viewer = null;
 let enabled = true;
 let timer = 0;
+let queuedAt = 0;
 let flight = null;
 let wantedKey = "";
 let features = [];
@@ -64,11 +65,16 @@ export function bindOsmLabels(cesiumViewer) {
 }
 
 function scheduleRefresh(delay) {
-  clearTimeout(timer);
   if (!enabled) return;
+  const now = Date.now();
+  if (!queuedAt) queuedAt = now;
+  clearTimeout(timer);
+  const wait = now - queuedAt > 1600 ? 0 : delay;
   timer = window.setTimeout(() => {
+    queuedAt = 0;
+    timer = 0;
     void refresh();
-  }, delay);
+  }, wait);
 }
 
 function clearLabels() {
