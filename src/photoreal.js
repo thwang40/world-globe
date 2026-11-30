@@ -82,13 +82,10 @@ function fly(Cesium, target) {
     return;
   }
   lastFly = key;
-  viewer.camera.flyTo({
-    destination: Cesium.Cartesian3.fromDegrees(target.lng, target.lat, target.close ? 1400 : 32000),
-    orientation: {
-      heading: Cesium.Math.toRadians(18),
-      pitch: Cesium.Math.toRadians(target.close ? -42 : -32),
-      roll: 0,
-    },
+  const range = target.close ? 1700 : 9000;
+  const pitch = target.close ? -38 : -48;
+  viewer.camera.flyToBoundingSphere(new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(target.lng, target.lat, 0), 120), {
+    offset: new Cesium.HeadingPitchRange(Cesium.Math.toRadians(28), Cesium.Math.toRadians(pitch), range),
     duration: prefersReducedMotion() ? 0 : 1.5,
   });
 }
