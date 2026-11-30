@@ -3,6 +3,8 @@ import { loadArticle, nearestPhotos, reverseGeocode } from "./api.js";
 import { countryAtPoint, loadData, searchPlaces, store } from "./data.js";
 import { getLocale, initLocale, onLocale, setLocale, t } from "./i18n.js";
 import { get2dQuota, on2dQuota } from "./google-2d.js";
+import { bindPlaceSearch } from "./place-search.js";
+import { getPlacesQuota, onPlacesQuota } from "./places.js";
 import { easeMapCamera, getBasemap, onBasemap, onGoogleCopyright, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, updateCountryMap, watchMapCamera } from "./mapview.js";
 import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
 import { CITY_TILE_ZOOM, aimPhotoreal, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
@@ -71,6 +73,12 @@ function shell() {
         <div id="country-layout" class="country-layout">
           <div class="map-stage is-split">
             <div id="map"></div>
+            <form id="place-form" class="place-search" role="search">
+              <label class="sr-only" for="place-input" data-i18n="placeLabel"></label>
+              <input id="place-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="place-suggest" />
+              <ul id="place-suggest" role="listbox" hidden></ul>
+            </form>
+            <article id="place-card" class="place-card" hidden></article>
             <div id="basemap-switch" class="basemap-switch" role="radiogroup">
               <button type="button" data-basemap="osm" data-i18n="basemapOsm"></button>
               <button type="button" data-basemap="roadmap" data-i18n="basemapGoogle"></button>
@@ -90,6 +98,7 @@ function shell() {
             <p id="quota-warn" class="quota-warn" hidden>
               <span id="quota-warn-text"></span>
               <span id="quota-2d-warn-text"></span>
+              <span id="quota-places-warn-text"></span>
               <span class="quota-links">
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
@@ -98,6 +107,7 @@ function shell() {
             <p id="quota-note" class="quota-note" hidden>
               <span id="quota-note-text"></span>
               <span id="quota-2d-text"></span>
+              <span id="quota-places-text"></span>
               <span class="quota-links">
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
@@ -158,6 +168,8 @@ function shell() {
     if (node) node.textContent = text || "";
   });
   on2dQuota(() => paintQuota());
+  onPlacesQuota(() => paintQuota());
+  bindPlaceSearch(document.querySelector("#country-view"));
 
   const lang = document.querySelector("#lang");
   for (const [code, label, key] of [
@@ -533,6 +545,8 @@ function paintChrome() {
   });
   const search = document.querySelector("#search");
   search.placeholder = t("searchPlaceholder");
+  const placeInput = document.querySelector("#place-input");
+  if (placeInput) placeInput.placeholder = t("placePlaceholder");
   search.setAttribute("aria-label", t("searchLabel"));
   if (search.value !== state.query) search.value = state.query;
   document.querySelector("#modes").hidden = false;
@@ -642,6 +656,8 @@ function paintBasemap() {
   document.querySelector(".map-stage")?.classList.toggle("google-on", google && mapVisible);
   const attrib = document.querySelector("#google-attrib");
   if (attrib) attrib.hidden = !google || !mapVisible;
+  const placeSearch = document.querySelector("#place-form");
+  if (placeSearch) placeSearch.hidden = !mapVisible;
   const switcher = document.querySelector("#basemap-switch");
   if (switcher) {
     switcher.hidden = !mapVisible;
@@ -650,6 +666,10 @@ function paintBasemap() {
       button.setAttribute("aria-checked", button.dataset.basemap === kind ? "true" : "false");
     });
   }
+}
+
+function mapVisiblePlaces() {
+  return state.route.mode === "2d" || state.route.mode === "split";
 }
 
 function paintQuota() {
@@ -670,14 +690,30 @@ function paintQuota() {
   note3d.textContent = `${t("quotaCount", { n: usage.count })} ${t("quotaDevice")}`;
   note2d.hidden = !show2d;
   note2d.textContent = `${t("quota2d", { n: twoD.count })}${active ? "" : ` ${t("quotaDevice")}`}`;
-  note.hidden = note3d.hidden && note2d.hidden;
+  const places = getPlacesQuota();
+  const showPlaces = mapVisiblePlaces() || places.sessions + places.details + places.photos + places.autocomplete > 0;
+  const notePlaces = document.querySelector("#quota-places-text");
+  notePlaces.hidden = !showPlaces;
+  notePlaces.textContent = t("quotaPlaces", {
+    sessions: places.sessions,
+    details: places.details,
+    photos: places.photos,
+  });
+  note.hidden = note3d.hidden && note2d.hidden && notePlaces.hidden;
   const warn3d = document.querySelector("#quota-warn-text");
   const warn2d = document.querySelector("#quota-2d-warn-text");
   warn3d.hidden = !(active && usage.warning);
   warn3d.textContent = t("quotaWarn", { n: usage.count, cap: usage.cap });
   warn2d.hidden = !(show2d && twoD.warning);
   warn2d.textContent = t("quota2dWarn", { n: twoD.count, cap: twoD.cap });
-  warn.hidden = warn3d.hidden && warn2d.hidden;
+  const warnPlaces = document.querySelector("#quota-places-warn-text");
+  const placeWarnings = [];
+  if (places.autocompleteWarn) placeWarnings.push(t("quotaPlacesAuto", { n: places.autocomplete, cap: places.autocompleteCap }));
+  if (places.detailsWarn) placeWarnings.push(t("quotaPlacesDetails", { n: places.details, cap: places.detailsCap }));
+  if (places.photosWarn) placeWarnings.push(t("quotaPlacesPhotos", { n: places.photos, cap: places.photosCap }));
+  warnPlaces.hidden = placeWarnings.length === 0;
+  warnPlaces.textContent = placeWarnings.join(" ");
+  warn.hidden = warn3d.hidden && warn2d.hidden && warnPlaces.hidden;
   const showOverlay = active && (tile.phase === "loading" || tile.phase === "error");
   overlay.hidden = !showOverlay;
   if (tile.phase === "loading") message.textContent = t("tilesLoading");

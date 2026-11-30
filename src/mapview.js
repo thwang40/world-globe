@@ -48,6 +48,36 @@ export function destroyCountryMap() {
   }
 }
 
+let placeMarker = null;
+
+export function readMapBounds() {
+  if (!map) return null;
+  const bounds = map.getBounds();
+  return { south: bounds.getSouth(), west: bounds.getWest(), north: bounds.getNorth(), east: bounds.getEast() };
+}
+
+export function focusPlace(lng, lat, label) {
+  if (!map || lat == null || lng == null) return;
+  map.easeTo({
+    center: [lng, lat],
+    zoom: Math.max(map.getZoom(), 16),
+    duration: prefersReducedMotion() ? 0 : 900,
+    essential: true,
+  });
+  placeMarker?.remove();
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "pin pin-place is-active";
+  button.setAttribute("aria-label", label || "Place");
+  button.innerHTML = "<span></span>";
+  placeMarker = new maplibregl.Marker({ element: button, anchor: "center" }).setLngLat([lng, lat]).addTo(map);
+}
+
+export function clearPlaceMarker() {
+  placeMarker?.remove();
+  placeMarker = null;
+}
+
 export function readMapCamera() {
   if (!map) return null;
   const center = map.getCenter();
