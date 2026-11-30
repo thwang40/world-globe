@@ -50,7 +50,7 @@ The free cap is **1,000 root requests per calendar month** for the Enterprise SK
 - [Pricing categories](https://developers.google.com/maps/billing-and-pricing/pricing-categories) (Enterprise SKUs include 1,000 free monthly events)
 - [Map Tiles API usage and billing](https://developers.google.com/maps/documentation/tile/usage-and-billing)
 
-The counter stores `{ month, count }` in `localStorage` under `wge-google-3d-quota`. It is this browser only. A warning appears at 800 loads, 80% of the free cap. A root request that fails is not counted.
+The counter stores `{ month, count }` in `localStorage` under `wge-google-3d-quota`. It is this browser only. A warning appears at 800 loads, 80% of the free cap. A root request that fails is not counted. The counter and the warning both link to the Map Tiles usage and quota pages for GCP project `bjcadweb` (BJCadWeb).
 
 The browser key in `src/config.js` is restricted to `https://thwang40.github.io/*`. 3D tiles will not load from localhost; the 3D view explains that.
 

@@ -80,8 +80,20 @@ function shell() {
               <p id="tiles-message"></p>
               <button id="tiles-retry" class="btn primary" type="button" data-i18n="retry"></button>
             </div>
-            <p id="quota-warn" class="quota-warn" hidden></p>
-            <p id="quota-note" class="quota-note" hidden></p>
+            <p id="quota-warn" class="quota-warn" hidden>
+              <span id="quota-warn-text"></span>
+              <span class="quota-links">
+                <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
+                <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
+              </span>
+            </p>
+            <p id="quota-note" class="quota-note" hidden>
+              <span id="quota-note-text"></span>
+              <span class="quota-links">
+                <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
+                <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
+              </span>
+            </p>
             <div id="street" hidden></div>
             <p id="map-problem" class="map-problem" hidden></p>
           </div>
@@ -526,9 +538,9 @@ function paintQuota() {
   const retry = document.querySelector("#tiles-retry");
   if (!note || !warn || !overlay) return;
   note.hidden = !active;
-  note.textContent = `${t("quotaCount", { n: usage.count })} ${t("quotaDevice")}`;
+  document.querySelector("#quota-note-text").textContent = `${t("quotaCount", { n: usage.count })} ${t("quotaDevice")}`;
   warn.hidden = !(active && usage.warning);
-  warn.textContent = t("quotaWarn", { n: usage.count, cap: usage.cap });
+  document.querySelector("#quota-warn-text").textContent = t("quotaWarn", { n: usage.count, cap: usage.cap });
   const showOverlay = active && (tile.phase === "loading" || tile.phase === "error");
   overlay.hidden = !showOverlay;
   if (tile.phase === "loading") message.textContent = t("tilesLoading");
