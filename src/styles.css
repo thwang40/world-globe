@@ -249,10 +249,24 @@ button { cursor: pointer; }
   font-size: 13px;
 }
 .quota-note a { color: #f3d7a1; }
+.label-toggle {
+  position: absolute;
+  z-index: 6;
+  top: 8px;
+  left: 8px;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 248, 235, 0.45);
+  background: rgba(7, 20, 28, 0.9);
+  color: #f6f1e7;
+  font-weight: 600;
+}
+.label-toggle[aria-pressed="false"] { opacity: 0.55; }
 .quota-warn {
   left: 8px;
   right: 8px;
-  top: 8px;
+  top: 56px;
   padding: 10px 12px;
   border-radius: 12px;
   background: #f3d7a1;

@@ -4,6 +4,7 @@ import { loadData, searchPlaces, store } from "./data.js";
 import { altitudeFor, focusGlobe, mountGlobe, refreshGlobeLabels, resizeGlobe, setGlobeActive, setSelectedCountry } from "./globe.js";
 import { getLocale, initLocale, onLocale, setLocale, t } from "./i18n.js";
 import { destroyCountryMap, resizeCountryMap, updateCountryMap } from "./mapview.js";
+import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelsEnabled } from "./osm-labels.js";
 import { getTileState, pausePhotoreal, resizePhotoreal, retryPhotoreal, showPhotoreal } from "./photoreal.js";
 import { getQuotaUsage } from "./quota.js";
 import { renderAbout, renderDossier, renderStreet } from "./panel.js";
@@ -80,6 +81,7 @@ function shell() {
               <p id="tiles-message"></p>
               <button id="tiles-retry" class="btn primary" type="button" data-i18n="retry"></button>
             </div>
+            <button id="label-toggle" class="label-toggle" type="button" hidden data-i18n="labelsToggle" aria-pressed="true"></button>
             <p id="quota-warn" class="quota-warn" hidden>
               <span id="quota-warn-text"></span>
               <span class="quota-links">
@@ -206,6 +208,10 @@ function shell() {
     if (state.route.view === "country") commit({ view: "globe" });
   });
   window.addEventListener("hashchange", applyRoute);
+  document.querySelector("#label-toggle").addEventListener("click", () => {
+    setOsmLabelsEnabled(!osmLabelsEnabled());
+    paintChrome();
+  });
   document.querySelector("#tiles-retry").addEventListener("click", () => {
     const target = photorealTarget();
     if (!target) return;
@@ -478,6 +484,10 @@ function paintChrome() {
     button.setAttribute("aria-checked", on ? "true" : "false");
   });
   document.querySelector("#back").hidden = state.route.view !== "country";
+  const labelToggle = document.querySelector("#label-toggle");
+  const showLabels = state.route.view === "country" && state.route.mode === "3d";
+  labelToggle.hidden = !showLabels;
+  labelToggle.setAttribute("aria-pressed", osmLabelsEnabled() ? "true" : "false");
   document.querySelectorAll("#lang button").forEach((button) => {
     const on = button.dataset.lang === getLocale();
     button.setAttribute("aria-pressed", on ? "true" : "false");
@@ -716,6 +726,7 @@ async function boot() {
     }
     const dialog = document.querySelector("#about");
     if (dialog.open) renderAbout(dialog);
+    refreshOsmLabelLanguage();
     render();
     resizeGlobe(globeNode);
   });

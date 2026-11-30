@@ -52,6 +52,8 @@ The free cap is **1,000 root requests per calendar month** for the Enterprise SK
 
 The counter stores `{ month, count }` in `localStorage` under `wge-google-3d-quota`. It is this browser only. A warning appears at 800 loads, 80% of the free cap. A root request that fails is not counted. The counter and the warning both link to the Map Tiles usage and quota pages for GCP project `bjcadweb` (BJCadWeb).
 
+3D place names come from OpenStreetMap through public Overpass servers. They are not part of the Google tiles. The Labels control hides them. Names use `name:en` or `name:zh-Hant` when those tags exist, and the query is cached while you pan.
+
 The browser key in `src/config.js` is restricted to `https://thwang40.github.io/*`. 3D tiles will not load from localhost; the 3D view explains that.
 
 Regenerate `public/data/` with `python3 scripts/build-data.py` after refreshing the Natural Earth, CLDR, and World Bank downloads described at the top of that script.
