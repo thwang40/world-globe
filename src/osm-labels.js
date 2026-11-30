@@ -2,9 +2,9 @@ import { getLocale } from "./i18n.js";
 import { haversine } from "./format.js";
 
 const ENDPOINTS = [
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
   "https://overpass-api.de/api/interpreter",
   "https://overpass.kumi.systems/api/interpreter",
-  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
 ];
 
 const CACHE_LIMIT = 24;
@@ -40,6 +40,10 @@ export function setOsmLabelsEnabled(next) {
     return;
   }
   scheduleRefresh(0);
+}
+
+export function refreshOsmLabels() {
+  scheduleRefresh(200);
 }
 
 export function refreshOsmLabelLanguage() {
@@ -131,7 +135,7 @@ function queryFor(band, box) {
 async function fetchOverpass(query) {
   for (const endpoint of ENDPOINTS) {
     const controller = new AbortController();
-    const timerId = setTimeout(() => controller.abort(), 18000);
+    const timerId = setTimeout(() => controller.abort(), 8000);
     try {
       const response = await fetch(endpoint, {
         method: "POST",
@@ -233,28 +237,54 @@ function draw(list) {
   }
   const ranked = declutter(list);
   const limit = window.innerWidth < 800 ? 14 : 26;
-  for (const feature of ranked.slice(0, limit)) {
+  const shown = ranked.slice(0, limit);
+  const button = document.querySelector("#label-toggle");
+  if (button) button.dataset.count = `${list.length}:${shown.length}`;
+  for (const feature of shown) {
     const text = displayName(feature);
     if (!text) continue;
     viewer.entities.add({
-      position: Cesium.Cartesian3.fromDegrees(feature.lon, feature.lat, 18),
+      position: Cesium.Cartesian3.fromDegrees(feature.lon, feature.lat, 90),
       label: {
         text,
-        font: '600 16px Outfit, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif',
+        font: '700 18px Outfit, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif',
         fillColor: Cesium.Color.fromCssColorString(COLORS[feature.kind] || "#ffffff"),
         outlineColor: Cesium.Color.fromCssColorString("#102028"),
         outlineWidth: 3,
         style: Cesium.LabelStyle.FILL_AND_OUTLINE,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
-        pixelOffset: new Cesium.Cartesian2(0, -6),
-        heightReference: Cesium.HeightReference.RELATIVE_TO_3D_TILE,
-        scaleByDistance: new Cesium.NearFarScalar(280, 1.08, 7000, 0.48),
-        translucencyByDistance: new Cesium.NearFarScalar(400, 1, RANGES[feature.kind], 0.2),
+        pixelOffset: new Cesium.Cartesian2(0, -8),
+        heightReference: Cesium.HeightReference.NONE,
+        scaleByDistance: new Cesium.NearFarScalar(280, 1.08, 7000, 0.55),
+        translucencyByDistance: new Cesium.NearFarScalar(500, 1, RANGES[feature.kind], 0.35),
         distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, RANGES[feature.kind]),
-        disableDepthTestDistance: 800,
+        disableDepthTestDistance: Number.POSITIVE_INFINITY,
       },
     });
   }
+  viewer.scene.requestRender();
+  void liftLabels();
+}
+
+async function liftLabels() {
+  const Cesium = window.Cesium;
+  if (!viewer || viewer.isDestroyed?.()) return;
+  const entities = viewer.entities.values.slice();
+  if (!entities.length) return;
+  const now = Cesium.JulianDate.now();
+  const positions = entities.map((entity) => entity.position.getValue(now));
+  let clamped = [];
+  try {
+    clamped = await viewer.scene.clampToHeightMostDetailed(positions);
+  } catch {
+    return;
+  }
+  clamped.forEach((position, index) => {
+    if (!position || !entities[index]) return;
+    const carto = Cesium.Cartographic.fromCartesian(position);
+    carto.height += 14;
+    entities[index].position = Cesium.Cartesian3.fromRadians(carto.longitude, carto.latitude, carto.height);
+  });
   viewer.scene.requestRender();
 }
 
@@ -275,6 +305,7 @@ function declutter(list) {
     placed.push(screen);
     kept.push(feature);
   }
+  if (!kept.length) return ranked.slice(0, window.innerWidth < 800 ? 14 : 26);
   return kept;
 }
 

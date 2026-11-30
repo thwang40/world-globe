@@ -2,7 +2,7 @@ import { GOOGLE_MAPS_API_KEY } from "./config.js";
 import { prefersReducedMotion } from "./format.js";
 import { recordRootLoad } from "./quota.js";
 import { loadCesium, plainViewerOptions } from "./cesium-runtime.js";
-import { bindOsmLabels } from "./osm-labels.js";
+import { bindOsmLabels, refreshOsmLabels } from "./osm-labels.js";
 
 let viewer = null;
 let tileset = null;
@@ -58,6 +58,7 @@ export async function showPhotoreal(container, target) {
           }
         });
         failedKind = "";
+        tileset.initialTilesLoaded.addEventListener(() => refreshOsmLabels());
         viewer.scene.requestRender();
       })
       .catch((error) => {
