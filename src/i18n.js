@@ -1,0 +1,287 @@
+const en = {
+  appName: "World Globe Explorer",
+  tagline: "An atlas for learning the world",
+  searchPlaceholder: "Countries or cities",
+  searchLabel: "Search countries or cities",
+  noResults: "No matches",
+  hint: "Drag to rotate. Pinch or scroll to zoom. Click a country.",
+  microHint: "Small countries are the gold dots.",
+  about: "Sources",
+  close: "Close",
+  back: "All countries",
+  backCountry: "Country profile",
+  mode2d: "Map",
+  modeStreet: "Street",
+  mode3d: "3D",
+  modeGroup: "Map mode",
+  overview: "Overview",
+  geography: "Geography",
+  history: "History",
+  cities: "Cities",
+  capital: "Capital",
+  population: "Population",
+  area: "Area",
+  region: "Region",
+  subregion: "Subregion",
+  borders: "Borders",
+  languages: "Languages",
+  currency: "Currency",
+  coordinates: "Coordinates",
+  address: "Nearest address",
+  climate: "Climate and terrain",
+  noBorders: "No land borders",
+  bordersUnknown: "Border list unavailable",
+  loading: "Loading…",
+  wikiFail: "The Wikipedia summary could not be loaded. The facts above are from the bundled dataset.",
+  wikiCredit: "Text from Wikipedia, CC BY-SA.",
+  readMore: "Read on Wikipedia",
+  openStreet: "Open Google Street View",
+  openPhoto: "Open photo",
+  openMapillary: "Mapillary",
+  streetNote:
+    "Photos on this page come from Panoramax, a public street-level catalog. Coverage is uneven. Google Street View opens in a new tab: it needs no API key, and Google no longer offers a keyless embed.",
+  streetEmpty: "No Panoramax photo within about 20 km of this point.",
+  streetLoading: "Looking for a street-level photo…",
+  photoCredit: "{author} · {license}",
+  photoUnknown: "Panoramax contributor",
+  panoramaNote: "This is a 360° photo, shown flat.",
+  clickHint: "Click the map to inspect any place.",
+  majorCities: "Major cities",
+  filterCities: "Filter cities",
+  approxCity: "This pin uses the country centroid, so it is only approximate.",
+  popNote: "{source}, {year}",
+  sourceWorldBank: "World Bank",
+  sourceNaturalEarth: "Natural Earth estimate",
+  sheetExpand: "Show details",
+  sheetCollapse: "Show map",
+  facts: "Country facts",
+  official: "Official name",
+  loadingMap: "Loading map…",
+  mapFail: "The map tiles could not be loaded. Check your connection and try again.",
+  webgl: "This browser could not start the 3D globe.",
+  boot: "Loading the atlas…",
+  bootFail: "The atlas data could not be loaded.",
+  dataNote:
+    "Country facts are the open REST Countries dataset, bundled with this site. The old public API was shut down and the new one requires a key, so population is filled from the World Bank when a figure exists.",
+  aboutTitle: "About this atlas",
+  aboutLead:
+    "World Globe Explorer is a static atlas. It runs entirely in your browser. There is no account and no API key.",
+  aboutUse:
+    "Spin the globe or search. A country opens onto a map you can switch between a flat map, street-level photos, and a 3D view with terrain and buildings. Choose a city, or click the map, for coordinates, a nearby address, and a short history.",
+  sourcesTitle: "Data sources",
+  madeFor: "Interface languages: English and Traditional Chinese. Country articles follow the language you pick.",
+  prevPhoto: "Previous photo",
+  nextPhoto: "Next photo",
+  photoCount: "{n} of {total}",
+  unnamed: "Selected place",
+  addressFail: "No nearby address was found.",
+  cityHistory: "About this place",
+  capitalBadge: "Capital",
+  historyMissing: "This article has no separate history section. The overview is the encyclopedia introduction.",
+  geographyMissing: "This article has no separate geography section. The overview is the encyclopedia introduction.",
+  resultsCountry: "Country",
+  resultsCity: "City",
+  nearPlace: "{km} km from {name}",
+  openCity: "Open {name}",
+  emptyCities: "No major cities are in the bundled list.",
+  zoom3d: "Terrain is on. Zoom in to street level to see buildings.",
+  language: "Language",
+  langEn: "English",
+  langZh: "Traditional Chinese",
+  retry: "Try again",
+  km2: "km²",
+  facing: "Camera facing {deg}°",
+  taken: "Taken {date}",
+  wikiSearching: "Looking up the article…",
+  placeFacts: "This place",
+  clearSearch: "Clear search",
+};
+
+const zhTW = {
+  appName: "世界地球儀",
+  tagline: "用來認識世界的地圖集",
+  searchPlaceholder: "搜尋國家或城市",
+  searchLabel: "搜尋國家或城市",
+  noResults: "沒有符合的結果",
+  hint: "拖曳可旋轉，捲動或雙指可縮放，點一下國家即可進入。",
+  microHint: "較小的國家以金色圓點表示。",
+  about: "資料來源",
+  close: "關閉",
+  back: "所有國家",
+  backCountry: "返回國家",
+  mode2d: "地圖",
+  modeStreet: "街景",
+  mode3d: "立體",
+  modeGroup: "地圖模式",
+  overview: "概覽",
+  geography: "地理",
+  history: "歷史",
+  cities: "城市",
+  capital: "首都",
+  population: "人口",
+  area: "面積",
+  region: "區域",
+  subregion: "次區域",
+  borders: "鄰國",
+  languages: "語言",
+  currency: "貨幣",
+  coordinates: "座標",
+  address: "最近地址",
+  climate: "氣候與地形",
+  noBorders: "無陸界鄰國",
+  bordersUnknown: "沒有鄰國清單",
+  loading: "載入中…",
+  wikiFail: "無法載入維基百科摘要。上方的基本資料來自內建資料集。",
+  wikiCredit: "文字來自維基百科，採 CC BY-SA 授權。",
+  readMore: "在維基百科閱讀",
+  openStreet: "開啟 Google 街景",
+  openPhoto: "開啟照片",
+  openMapillary: "Mapillary",
+  streetNote:
+    "頁面上的照片來自公開街景目錄 Panoramax，涵蓋範圍並不平均。Google 街景會在新分頁開啟：不需要 API 金鑰，Google 也不再提供免金鑰的嵌入畫面。",
+  streetEmpty: "這個地點大約 20 公里內沒有 Panoramax 照片。",
+  streetLoading: "正在尋找街景照片…",
+  photoCredit: "{author} · {license}",
+  photoUnknown: "Panoramax 貢獻者",
+  panoramaNote: "這是一張 360° 照片，此處以平面方式顯示。",
+  clickHint: "點選地圖上的任何位置即可查看。",
+  majorCities: "主要城市",
+  filterCities: "篩選城市",
+  approxCity: "這個標點用的是國家中心點，只是大約位置。",
+  popNote: "{source}，{year}",
+  sourceWorldBank: "世界銀行",
+  sourceNaturalEarth: "Natural Earth 估計",
+  sheetExpand: "顯示資料",
+  sheetCollapse: "顯示地圖",
+  facts: "國家資料",
+  official: "正式名稱",
+  loadingMap: "正在載入地圖…",
+  mapFail: "地圖圖磚無法載入。請檢查連線後再試一次。",
+  webgl: "這個瀏覽器無法啟動 3D 地球。",
+  boot: "正在載入地圖集…",
+  bootFail: "地圖集資料無法載入。",
+  dataNote:
+    "國家基本資料使用 REST Countries 的開放資料集，並內建在這個網站裡。舊的公開 API 已關閉，新版需要金鑰，因此人口優先採用世界銀行的數字。",
+  aboutTitle: "關於這個地圖集",
+  aboutLead: "世界地球儀是一個靜態地圖集，全部在你的瀏覽器裡執行。沒有帳號，也不需要 API 金鑰。",
+  aboutUse:
+    "轉動地球或直接搜尋。進入國家後，可以在平面地圖、街景照片與包含地形和建物的立體地圖之間切換。選一個城市，或點地圖上的位置，即可看到座標、附近地址和簡短歷史。",
+  sourcesTitle: "資料來源",
+  madeFor: "介面語言有英文和繁體中文。國家文章會跟著你選的語言。",
+  prevPhoto: "上一張",
+  nextPhoto: "下一張",
+  photoCount: "第 {n} 張，共 {total} 張",
+  unnamed: "選取的地點",
+  addressFail: "找不到附近的地址。",
+  cityHistory: "關於這個地方",
+  capitalBadge: "首都",
+  historyMissing: "這個條目沒有獨立的歷史章節。概覽是百科全書的前言。",
+  geographyMissing: "這個條目沒有獨立的地理章節。概覽是百科全書的前言。",
+  resultsCountry: "國家",
+  resultsCity: "城市",
+  nearPlace: "距離{name} {km} 公里",
+  openCity: "開啟{name}",
+  emptyCities: "內建清單沒有這個國家的主要城市。",
+  zoom3d: "地形已開啟。放大到街道尺度可以看到建物。",
+  language: "語言",
+  langEn: "英文",
+  langZh: "繁體中文",
+  retry: "再試一次",
+  km2: "平方公里",
+  facing: "鏡頭朝向 {deg}°",
+  taken: "拍攝於 {date}",
+  wikiSearching: "正在查詢條目…",
+  placeFacts: "這個地點",
+  clearSearch: "清除搜尋",
+};
+
+const dictionaries = { en, "zh-TW": zhTW };
+
+const regions = {
+  Africa: "非洲",
+  Americas: "美洲",
+  Asia: "亞洲",
+  Europe: "歐洲",
+  Oceania: "大洋洲",
+  Antarctic: "南極洲",
+  Antarctica: "南極洲",
+};
+
+const subregions = {
+  "Northern Africa": "北非",
+  "Eastern Africa": "東非",
+  "Middle Africa": "中非",
+  "Southern Africa": "南部非洲",
+  "Western Africa": "西非",
+  Caribbean: "加勒比",
+  "Central America": "中美洲",
+  "South America": "南美洲",
+  "North America": "北美洲",
+  "Central Asia": "中亞",
+  "Eastern Asia": "東亞",
+  "South-Eastern Asia": "東南亞",
+  "Southeast Asia": "東南亞",
+  "Southern Asia": "南亞",
+  "Western Asia": "西亞",
+  "Eastern Europe": "東歐",
+  "Northern Europe": "北歐",
+  "Southern Europe": "南歐",
+  "Western Europe": "西歐",
+  "Southeast Europe": "東南歐",
+  "Central Europe": "中歐",
+  "Australia and New Zealand": "澳洲與紐西蘭",
+  Melanesia: "美拉尼西亞",
+  Micronesia: "密克羅尼西亞",
+  Polynesia: "玻里尼西亞",
+};
+
+let locale = "en";
+const listeners = new Set();
+
+export function getLocale() {
+  return locale;
+}
+
+export function setLocale(next) {
+  locale = dictionaries[next] ? next : "en";
+  try {
+    localStorage.setItem("wge-locale", locale);
+  } catch {
+    /* private mode */
+  }
+  document.documentElement.lang = locale === "zh-TW" ? "zh-Hant" : "en";
+  listeners.forEach((fn) => fn(locale));
+}
+
+export function initLocale() {
+  let saved = "en";
+  try {
+    saved = localStorage.getItem("wge-locale") || "en";
+  } catch {
+    saved = "en";
+  }
+  setLocale(saved);
+}
+
+export function onLocale(fn) {
+  listeners.add(fn);
+  return () => listeners.delete(fn);
+}
+
+export function t(key, vars) {
+  const template = dictionaries[locale][key] ?? dictionaries.en[key] ?? key;
+  if (!vars) return template;
+  return template.replace(/\{(\w+)\}/g, (_, name) => (vars[name] == null ? "" : String(vars[name])));
+}
+
+export function regionLabel(value) {
+  if (!value) return "—";
+  if (locale === "zh-TW" && regions[value]) return regions[value];
+  return value;
+}
+
+export function subregionLabel(value) {
+  if (!value) return "—";
+  if (locale === "zh-TW" && subregions[value]) return subregions[value];
+  return value;
+}
