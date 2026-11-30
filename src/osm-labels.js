@@ -136,7 +136,7 @@ function queryFor(band, box) {
 async function fetchOverpass(query) {
   for (const endpoint of ENDPOINTS) {
     const controller = new AbortController();
-    const timerId = setTimeout(() => controller.abort(), 8000);
+    const timerId = setTimeout(() => controller.abort(), 20000);
     try {
       const response = await fetch(endpoint, {
         method: "POST",
