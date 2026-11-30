@@ -1,8 +1,8 @@
 # World Globe Explorer
 
-A static atlas for learning about the world's countries and cities. Spin a 3D globe, open a country, and switch between a flat map, street-level photos, and a 3D view with terrain and buildings.
+A static atlas for learning about the world's countries and cities. Spin a Cesium globe, open a country, and switch between a flat map, street-level photos, and Google’s photorealistic 3D tiles.
 
-The interface is English by default. Traditional Chinese (`zh-TW`) is included and can be extended from `src/i18n.js`. The site is only static files: no server and no API keys.
+The interface is English by default. Traditional Chinese (`zh-TW`) is included and can be extended from `src/i18n.js`. The site is static files. The only key is a public Map Tiles browser key, restricted to `https://thwang40.github.io/*`, and it is used only after you open 3D mode.
 
 ## Run locally
 
@@ -28,8 +28,10 @@ npm run preview
 | Cities | Natural Earth 10m populated places | Capitals plus major cities, up to 12 per country. |
 | Articles | Wikipedia action API | Lead, history, and geography. Cached in the browser. |
 | Addresses | [Photon](https://photon.komoot.io/) | Reverse geocoding when you pick a city or click the map. |
+| Globe engine | [CesiumJS](https://cesium.com/platform/cesiumjs/) | No Cesium ion token. |
+| Globe imagery | Natural Earth II via [OpenFreeMap](https://openfreemap.org/) | Keyless shaded relief, zoom 0–6. Does not call Google. |
 | Flat map | [OpenFreeMap](https://openfreemap.org/) Liberty | OpenStreetMap data, no key. |
-| 3D terrain | [Mapterhorn](https://mapterhorn.com/) | Terrarium elevation. Buildings come from the OpenFreeMap style at street zoom. |
+| 3D mode | [Google Photorealistic 3D Tiles](https://developers.google.com/maps/documentation/tile/3d-tiles) | Loaded only after you choose 3D. One root request per page visit. |
 | Street photos | [Panoramax](https://panoramax.fr/) | Public street-level photos when any exist within about 20 km. |
 | Street View | Google Maps URLs | Opens in a new tab. No key. |
 | Flags | [flagcdn](https://flagcdn.com/) | |
@@ -38,15 +40,27 @@ The old REST Countries API (`/v3.1`) now returns a deprecation error, and versio
 
 Google's old keyless Street View embed (`output=svembed`) currently returns 404, and the maps site sends `X-Frame-Options: SAMEORIGIN`, so a panorama cannot be embedded without a key. Street mode shows a Panoramax photo when one exists and always offers **Open Google Street View**.
 
+## Google 3D quota
+
+3D mode requests `https://tile.googleapis.com/v1/3dtiles/root.json`. That root request is the billable event. It starts a session of at least three hours of tile streaming, and the tiles inside the session are not billed again. This app requests the root once per page, the first time you open 3D mode, then reuses that tileset when you move between cities.
+
+The free cap is **1,000 root requests per calendar month** for the Enterprise SKU **Map Tiles API: Photorealistic 3D Tiles** (`C6E1-98B2-DBD0`). Above that, the list price is USD 6.00 per 1,000. Sources, checked 2026-11-30:
+
+- [Google Maps Platform pricing list](https://developers.google.com/maps/billing-and-pricing/pricing) (Maps — 3D Tiles)
+- [Pricing categories](https://developers.google.com/maps/billing-and-pricing/pricing-categories) (Enterprise SKUs include 1,000 free monthly events)
+- [Map Tiles API usage and billing](https://developers.google.com/maps/documentation/tile/usage-and-billing)
+
+The counter stores `{ month, count }` in `localStorage` under `wge-google-3d-quota`. It is this browser only. A warning appears at 800 loads, 80% of the free cap. A root request that fails is not counted.
+
+The browser key in `src/config.js` is restricted to `https://thwang40.github.io/*`. 3D tiles will not load from localhost; the 3D view explains that.
+
 Regenerate `public/data/` with `python3 scripts/build-data.py` after refreshing the Natural Earth, CLDR, and World Bank downloads described at the top of that script.
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` builds with base path `/world-globe/` and deploys the `dist/` folder. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The live site is then:
+The workflow in `.github/workflows/pages.yml` builds with base path `/world-globe/` and deploys the `dist/` folder from `main`. Pages is set to **GitHub Actions**. The live site is:
 
 https://thwang40.github.io/world-globe/
-
-This environment cannot turn that setting on through the GitHub API. Until it is set, pushing to `main` will not publish the site.
 
 ## Layout
 

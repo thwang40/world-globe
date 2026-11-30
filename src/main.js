@@ -4,6 +4,8 @@ import { loadData, searchPlaces, store } from "./data.js";
 import { altitudeFor, focusGlobe, mountGlobe, refreshGlobeLabels, resizeGlobe, setGlobeActive, setSelectedCountry } from "./globe.js";
 import { getLocale, initLocale, onLocale, setLocale, t } from "./i18n.js";
 import { destroyCountryMap, resizeCountryMap, updateCountryMap } from "./mapview.js";
+import { getTileState, pausePhotoreal, resizePhotoreal, retryPhotoreal, showPhotoreal } from "./photoreal.js";
+import { getQuotaUsage } from "./quota.js";
 import { renderAbout, renderDossier, renderStreet } from "./panel.js";
 import { haversine, prefersReducedMotion, primaryName } from "./format.js";
 import { buildHash, parseHash } from "./router.js";
@@ -73,6 +75,13 @@ function shell() {
         <div id="country-layout" class="country-layout">
           <div class="map-stage">
             <div id="map"></div>
+            <div id="photoreal" hidden></div>
+            <div id="tiles-overlay" class="tiles-overlay" hidden>
+              <p id="tiles-message"></p>
+              <button id="tiles-retry" class="btn primary" type="button" data-i18n="retry"></button>
+            </div>
+            <p id="quota-warn" class="quota-warn" hidden></p>
+            <p id="quota-note" class="quota-note" hidden></p>
             <div id="street" hidden></div>
             <p id="map-problem" class="map-problem" hidden></p>
           </div>
@@ -185,9 +194,15 @@ function shell() {
     if (state.route.view === "country") commit({ view: "globe" });
   });
   window.addEventListener("hashchange", applyRoute);
+  document.querySelector("#tiles-retry").addEventListener("click", () => {
+    const target = photorealTarget();
+    if (!target) return;
+    void retryPhotoreal(document.querySelector("#photoreal"), target).finally(paintQuota);
+  });
   window.addEventListener("resize", () => {
     resizeGlobe(globeNode);
     resizeCountryMap();
+    resizePhotoreal();
   });
 }
 
@@ -321,8 +336,11 @@ function applyRoute() {
     }
   }
   render();
+  requestAnimationFrame(() => {
+    if (next.view === "country") updateCountryMap(mapViewModel());
+    void syncPhotoreal();
+  });
   if (next.view === "country") {
-    requestAnimationFrame(() => updateCountryMap(mapViewModel()));
     if (countryChanged) loadCountry();
     if (countryChanged || placeChanged) loadPlace();
     if (next.mode === "street" && (countryChanged || placeChanged || modeChanged)) loadPhotos();
@@ -462,6 +480,62 @@ function paintChrome() {
   boot.hidden = !state.booting && !state.bootError;
   boot.textContent = state.bootError ? t("bootFail") : t("boot");
   paintMapProblem();
+  paintQuota();
+}
+
+function photorealTarget() {
+  const country = store.byId.get(state.route.countryId);
+  if (!country) return null;
+  const city = selectedCity();
+  if (city) return { lat: city.lat, lng: city.lng, close: true };
+  if (state.route.pin) return { lat: state.route.pin.lat, lng: state.route.pin.lng, close: true };
+  return {
+    lat: country.capitalLat ?? country.lat,
+    lng: country.capitalLng ?? country.lng,
+    close: false,
+  };
+}
+
+async function syncPhotoreal() {
+  const active = state.route.view === "country" && state.route.mode === "3d";
+  const node = document.querySelector("#photoreal");
+  if (!node) return;
+  node.hidden = !active;
+  document.querySelector("#map").hidden = active;
+  if (!active) {
+    pausePhotoreal();
+    paintQuota();
+    if (state.route.view === "country") resizeCountryMap();
+    return;
+  }
+  const target = photorealTarget();
+  paintQuota();
+  if (!target) return;
+  await showPhotoreal(node, target);
+  paintQuota();
+}
+
+function paintQuota() {
+  const usage = getQuotaUsage();
+  const tile = getTileState();
+  const active = state.route.view === "country" && state.route.mode === "3d";
+  const note = document.querySelector("#quota-note");
+  const warn = document.querySelector("#quota-warn");
+  const overlay = document.querySelector("#tiles-overlay");
+  const message = document.querySelector("#tiles-message");
+  const retry = document.querySelector("#tiles-retry");
+  if (!note || !warn || !overlay) return;
+  note.hidden = !active;
+  note.textContent = `${t("quotaCount", { n: usage.count })} ${t("quotaDevice")}`;
+  warn.hidden = !(active && usage.warning);
+  warn.textContent = t("quotaWarn", { n: usage.count, cap: usage.cap });
+  const showOverlay = active && (tile.phase === "loading" || tile.phase === "error");
+  overlay.hidden = !showOverlay;
+  if (tile.phase === "loading") message.textContent = t("tilesLoading");
+  if (tile.phase === "error") {
+    message.textContent = tile.errorKind === "restricted" ? t("tilesFail") : t("tilesFailGeneric");
+  }
+  if (retry) retry.hidden = tile.phase !== "error";
 }
 
 function paintMapProblem() {
@@ -536,7 +610,10 @@ function render({ panel = true, street = panel } = {}) {
         document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
         const button = document.querySelector(".sheet-toggle");
         if (button) button.textContent = state.sheetCollapsed ? t("sheetExpand") : t("sheetCollapse");
-        requestAnimationFrame(resizeCountryMap);
+        requestAnimationFrame(() => {
+          resizeCountryMap();
+          resizePhotoreal();
+        });
       },
       onClearPlace: clearPlace,
       onSelectCity: (cityId) => {
@@ -603,7 +680,7 @@ async function boot() {
     .filter((country) => !country.hasShape && country.lat != null)
     .map((country) => ({ id: country.id, name: country.name, nameZh: country.nameZh, lat: country.lat, lng: country.lng }));
   try {
-    mountGlobe(globeNode, {
+    await mountGlobe(globeNode, {
       features,
       points,
       onSelect: (id) => openCountry(id, {}, { fly: true }),

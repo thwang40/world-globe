@@ -59,7 +59,7 @@ function createMap(view) {
     localIdeographFontFamily: '"PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif',
     fadeDuration: prefersReducedMotion() ? 0 : 180,
   });
-  map.addControl(new maplibregl.NavigationControl({ visualizePitch: true, showCompass: true }), "top-right");
+  map.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showCompass: true }), "top-right");
   map.addControl(new maplibregl.ScaleControl({ unit: "metric", maxWidth: 120 }), "bottom-left");
   map.on("click", (event) => {
     const target = event.originalEvent?.target;
@@ -69,7 +69,6 @@ function createMap(view) {
   map.on("load", () => {
     ready = true;
     clearTimeout(failTimer);
-    addTerrain();
     addOutline(view.feature);
     map.resize();
     if (pending) apply(pending);
@@ -79,18 +78,6 @@ function createMap(view) {
   }, 12000);
   resizeObserver = new ResizeObserver(() => map?.resize());
   resizeObserver.observe(container);
-}
-
-function addTerrain() {
-  if (map.getSource("wge-terrain")) return;
-  map.addSource("wge-terrain", {
-    type: "raster-dem",
-    tiles: ["https://tiles.mapterhorn.com/{z}/{x}/{y}.webp"],
-    tileSize: 512,
-    encoding: "terrarium",
-    maxzoom: 12,
-    attribution: '<a href="https://mapterhorn.com/attribution">© Mapterhorn</a>',
-  });
 }
 
 function addOutline(feature) {
@@ -116,35 +103,14 @@ function apply(view) {
   lastSig = sig;
   syncMarkers(view);
   const duration = prefersReducedMotion() ? 0 : 850;
-  const mode = view.mode === "3d" ? "3d" : "2d";
-  if (mode === "3d") {
-    map.setMaxPitch(78);
-    try {
-      map.setTerrain({ source: "wge-terrain", exaggeration: 1.35 });
-    } catch {
-      /* terrain source can still be loading */
-    }
-    try {
-      map.setSky({ "atmosphere-blend": 0.7 });
-    } catch {
-      /* sky is optional */
-    }
-  } else {
-    try {
-      map.setTerrain(null);
-    } catch {
-      /* ignore */
-    }
-    map.setMaxPitch(0);
-  }
-
+  map.setMaxPitch(0);
   const target = view.focus;
   if (target) {
     map.easeTo({
       center: [target.lng, target.lat],
-      zoom: mode === "3d" ? 15.05 : 12.1,
-      pitch: mode === "3d" ? 68 : 0,
-      bearing: mode === "3d" ? -22 : 0,
+      zoom: 12.1,
+      pitch: 0,
+      bearing: 0,
       duration,
       essential: true,
     });
@@ -163,9 +129,9 @@ function apply(view) {
       {
         padding: 36,
         duration,
-        pitch: mode === "3d" ? 52 : 0,
-        bearing: mode === "3d" ? -16 : 0,
-        maxZoom: mode === "3d" ? 8.5 : 7.5,
+        pitch: 0,
+        bearing: 0,
+        maxZoom: 7.5,
       },
     );
     return;
@@ -173,16 +139,15 @@ function apply(view) {
   map.easeTo({
     center: [country.lng || 0, country.lat || 20],
     zoom: zoomFor(country),
-    pitch: mode === "3d" ? 48 : 0,
-    bearing: mode === "3d" ? -16 : 0,
+    pitch: 0,
+    bearing: 0,
     duration,
   });
 }
 
 function signature(view) {
   const focus = view.focus ? `${view.focus.lat.toFixed(4)},${view.focus.lng.toFixed(4)}` : "";
-  const camera = view.mode === "3d" ? "3d" : "flat";
-  return `${view.country.id}|${focus}|${camera}|${view.fitRequest}|${view.locale}`;
+  return `${view.country.id}|${focus}|${view.fitRequest}|${view.locale}`;
 }
 
 function zoomFor(country) {

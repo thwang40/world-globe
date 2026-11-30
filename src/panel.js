@@ -308,6 +308,7 @@ export function renderAbout(dialog) {
       </header>
       <p>${escapeHtml(t("aboutLead"))}</p>
       <p>${escapeHtml(t("aboutUse"))}</p>
+      <p>${escapeHtml(t("aboutQuota"))}</p>
       <p>${escapeHtml(t("madeFor"))}</p>
       <h3>${escapeHtml(t("sourcesTitle"))}</h3>
       <ul>
@@ -315,8 +316,10 @@ export function renderAbout(dialog) {
         <li><a href="https://github.com/mledoze/countries" target="_blank" rel="noopener noreferrer">mledoze/countries</a> — REST Countries open dataset (ODbL)</li>
         <li><a href="https://data.worldbank.org/indicator/SP.POP.TOTL" target="_blank" rel="noopener noreferrer">World Bank</a> — population</li>
         <li><a href="https://www.wikipedia.org/" target="_blank" rel="noopener noreferrer">Wikipedia</a> — summaries (CC BY-SA)</li>
-        <li><a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> and <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></li>
-        <li><a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener noreferrer">Mapterhorn</a> — 3D terrain</li>
+        <li><a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> and <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> — flat map</li>
+        <li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> via OpenFreeMap — globe imagery</li>
+        <li><a href="https://cesium.com/platform/cesiumjs/" target="_blank" rel="noopener noreferrer">CesiumJS</a> — globe and 3D view</li>
+        <li><a href="https://developers.google.com/maps/documentation/tile/3d-tiles" target="_blank" rel="noopener noreferrer">Google Photorealistic 3D Tiles</a> — 3D mode only</li>
         <li><a href="https://panoramax.fr/" target="_blank" rel="noopener noreferrer">Panoramax</a> — street-level photos</li>
         <li><a href="https://photon.komoot.io/" target="_blank" rel="noopener noreferrer">Photon</a> — addresses</li>
         <li><a href="https://flagcdn.com" target="_blank" rel="noopener noreferrer">flagcdn</a> — flags</li>

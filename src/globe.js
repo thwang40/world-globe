@@ -1,129 +1,192 @@
-import Globe from "globe.gl";
-import { asset, escapeHtml, prefersReducedMotion, primaryName, secondaryName } from "./format.js";
+import { asset, prefersReducedMotion, primaryName, secondaryName } from "./format.js";
 import { getLocale } from "./i18n.js";
+import { loadCesium, plainViewerOptions } from "./cesium-runtime.js";
 
-let globe = null;
+let viewer = null;
+let countrySource = null;
 let hoveredId = null;
 let selectedId = null;
+let spinning = false;
+let userMoved = false;
 let reduced = false;
+let tip = null;
+let onSelect = () => {};
 
-const FILL = "rgba(79, 168, 154, 0.42)";
-const HOVER = "rgba(226, 165, 58, 0.62)";
-const SELECTED = "rgba(226, 165, 58, 0.78)";
-const STROKE = "rgba(255, 248, 235, 0.9)";
+const FILL = [79 / 255, 168 / 255, 154 / 255, 0.45];
+const HOVER = [226 / 255, 165 / 255, 58 / 255, 0.72];
+const SELECTED = [226 / 255, 165 / 255, 58 / 255, 0.88];
 
-function featureId(feature) {
-  return feature?.properties?.id || null;
+function entityId(entity) {
+  const bag = entity?.properties;
+  if (!bag || !window.Cesium) return null;
+  const property = bag.id;
+  if (!property) return null;
+  const value = typeof property.getValue === "function" ? property.getValue(window.Cesium.JulianDate.now()) : property;
+  return value || null;
 }
 
-function paint() {
-  if (!globe) return;
-  globe
-    .polygonAltitude((feature) => {
-      const id = featureId(feature);
-      if (id === hoveredId) return 0.02;
-      if (id === selectedId) return 0.012;
-      return 0.006;
-    })
-    .polygonCapColor((feature) => {
-      const id = featureId(feature);
-      if (id === hoveredId || id === selectedId) return id === hoveredId ? HOVER : SELECTED;
-      return FILL;
-    });
+function paintEntity(entity, state) {
+  if (!entity?.polygon) return;
+  const color = state === "hover" ? HOVER : state === "selected" ? SELECTED : FILL;
+  entity.polygon.material = new window.Cesium.ColorMaterialProperty(new window.Cesium.Color(...color));
+  entity.polygon.outline = true;
+  entity.polygon.outlineColor = window.Cesium.Color.fromCssColorString("#fff8eb");
 }
 
-export function mountGlobe(container, { features, points, onSelect }) {
-  reduced = prefersReducedMotion();
-  globe = new Globe(container, {
-    rendererConfig: { antialias: true, alpha: false, powerPreference: "high-performance" },
-  });
-  globe
-    .backgroundColor("#07141c")
-    .backgroundImageUrl(asset("textures/night-sky.png"))
-    .globeImageUrl(asset("textures/earth-day.jpg"))
-    .bumpImageUrl(asset("textures/earth-topology.png"))
-    .showAtmosphere(true)
-    .atmosphereColor("#8fb4c9")
-    .atmosphereAltitude(0.18)
-    .polygonsData(features)
-    .polygonStrokeColor(() => STROKE)
-    .polygonSideColor(() => "rgba(18, 58, 62, 0.55)")
-    .polygonsTransitionDuration(reduced ? 0 : 180)
-    .polygonLabel((feature) => labelHtml(feature.properties))
-    .onPolygonHover((feature) => {
-      hoveredId = featureId(feature);
-      paint();
-    })
-    .onPolygonClick((feature) => {
-      if (feature?.properties?.id) onSelect(feature.properties.id);
-    })
-    .pointsData(points)
-    .pointLat("lat")
-    .pointLng("lng")
-    .pointColor(() => "#e2a53a")
-    .pointAltitude(0.012)
-    .pointRadius(0.42)
-    .pointsTransitionDuration(0)
-    .pointLabel((point) => labelHtml(point))
-    .onPointClick((point) => {
-      if (point?.id) onSelect(point.id);
-    })
-    .pointOfView({ lat: 16, lng: 18, altitude: 2.45 });
-
-  const ratio = Math.min(window.devicePixelRatio || 1, window.innerWidth < 800 ? 1.5 : 2);
-  globe.renderer().setPixelRatio(ratio);
-  const controls = globe.controls();
-  controls.autoRotate = !reduced;
-  controls.autoRotateSpeed = 0.28;
-  controls.enablePan = false;
-  container.addEventListener("pointerdown", () => {
-    controls.autoRotate = false;
-  }, { once: true });
-
-  paint();
-  resizeGlobe(container);
-  return globe;
+function paintAll() {
+  if (!countrySource) return;
+  for (const entity of countrySource.entities.values) {
+    const id = entityId(entity);
+    paintEntity(entity, id === hoveredId ? "hover" : id === selectedId ? "selected" : "idle");
+  }
+  viewer?.scene.requestRender();
 }
 
-function labelHtml(entity) {
+function showTip(entity, position) {
+  if (!tip) return;
+  if (!entity) {
+    tip.hidden = true;
+    return;
+  }
   const locale = getLocale();
-  const primary = escapeHtml(primaryName(entity, locale));
-  const secondary = escapeHtml(secondaryName(entity, locale));
-  return `<div class="globe-tip"><strong>${primary}</strong>${secondary ? `<span>${secondary}</span>` : ""}</div>`;
+  const props = {
+    name: readProp(entity, "name"),
+    nameZh: readProp(entity, "nameZh"),
+  };
+  const primary = primaryName(props, locale);
+  const secondary = secondaryName(props, locale);
+  tip.innerHTML = `<strong></strong>${secondary ? "<span></span>" : ""}`;
+  tip.querySelector("strong").textContent = primary;
+  if (secondary) tip.querySelector("span").textContent = secondary;
+  tip.hidden = false;
+  tip.style.left = `${position.x + 14}px`;
+  tip.style.top = `${position.y + 14}px`;
 }
 
-export function resizeGlobe(container) {
-  if (!globe || !container) return;
-  const { width, height } = container.getBoundingClientRect();
-  if (width < 2 || height < 2) return;
-  globe.width(width);
-  globe.height(height);
+function readProp(entity, key) {
+  const property = entity.properties?.[key];
+  if (!property) return "";
+  return typeof property.getValue === "function" ? property.getValue() || "" : property || "";
+}
+
+export async function mountGlobe(container, options) {
+  onSelect = options.onSelect;
+  reduced = prefersReducedMotion();
+  const Cesium = await loadCesium();
+  const imagery = await Cesium.SingleTileImageryProvider.fromUrl(asset("textures/earth-day.jpg"), {
+    credit: "NASA Visible Earth",
+  });
+  viewer = new Cesium.Viewer(container, plainViewerOptions(Cesium, new Cesium.ImageryLayer(imagery)));
+  viewer.resolutionScale = window.innerWidth < 800 ? 0.75 : 1;
+  viewer.scene.globe.enableLighting = false;
+  viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#07141c");
+  viewer.camera.setView({
+    destination: Cesium.Cartesian3.fromDegrees(18, 12, 2.45 * 6_371_000),
+  });
+
+  const collection = { type: "FeatureCollection", features: options.features };
+  countrySource = await Cesium.GeoJsonDataSource.load(collection, {
+    stroke: Cesium.Color.fromCssColorString("#fff8eb"),
+    fill: new Cesium.Color(...FILL),
+    strokeWidth: 1.4,
+    clampToGround: false,
+  });
+  await viewer.dataSources.add(countrySource);
+  for (const entity of countrySource.entities.values) {
+    if (!entity.polygon) continue;
+    entity.polygon.height = 0;
+    entity.polygon.extrudedHeight = 25000;
+  }
+
+  for (const point of options.points) {
+    viewer.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(point.lng, point.lat),
+      point: {
+        pixelSize: 9,
+        color: Cesium.Color.fromCssColorString("#e2a53a"),
+        outlineColor: Cesium.Color.WHITE,
+        outlineWidth: 2,
+        disableDepthTestDistance: Number.POSITIVE_INFINITY,
+      },
+      properties: { id: point.id, name: point.name, nameZh: point.nameZh },
+    });
+  }
+
+  tip = document.createElement("div");
+  tip.className = "globe-tip";
+  tip.hidden = true;
+  container.append(tip);
+
+  const handler = new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas);
+  handler.setInputAction((movement) => {
+    const picked = viewer.scene.pick(movement.endPosition);
+    const entity = picked?.id;
+    const id = entityId(entity);
+    if (id !== hoveredId) {
+      hoveredId = id;
+      paintAll();
+    }
+    showTip(id ? entity : null, movement.endPosition);
+  }, Cesium.ScreenSpaceEventType.MOUSE_MOVE);
+  handler.setInputAction((movement) => {
+    const picked = viewer.scene.pick(movement.position);
+    const id = entityId(picked?.id);
+    if (id) onSelect(id);
+  }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
+
+  viewer.scene.canvas.addEventListener("pointerdown", () => {
+    userMoved = true;
+    spinning = false;
+  });
+  spinning = !reduced;
+  viewer.clock.onTick.addEventListener(() => {
+    if (!spinning || !viewer.useDefaultRenderLoop) return;
+    viewer.scene.camera.rotate(Cesium.Cartesian3.UNIT_Z, Cesium.Math.toRadians(0.06));
+    viewer.scene.requestRender();
+  });
+  paintAll();
+  return viewer;
+}
+
+export function resizeGlobe() {
+  viewer?.resize();
+  viewer?.scene.requestRender();
 }
 
 export function setGlobeActive(active) {
-  if (!globe) return;
-  if (active) globe.resumeAnimation();
-  else globe.pauseAnimation();
+  if (!viewer) return;
+  viewer.useDefaultRenderLoop = active;
+  spinning = active && !userMoved && !reduced;
+  if (active) {
+    viewer.resize();
+    viewer.scene.requestRender();
+  } else if (tip) {
+    tip.hidden = true;
+  }
 }
 
 export function focusGlobe(lat, lng, altitude = 1.1) {
-  if (!globe || lat == null || lng == null) return;
-  globe.pointOfView({ lat, lng, altitude }, reduced || prefersReducedMotion() ? 0 : 900);
+  if (!viewer || lat == null || lng == null) return;
+  spinning = false;
+  userMoved = true;
+  viewer.camera.flyTo({
+    destination: window.Cesium.Cartesian3.fromDegrees(lng, lat, altitude * 6_371_000),
+    duration: reduced || prefersReducedMotion() ? 0 : 0.9,
+  });
 }
 
 export function setSelectedCountry(id) {
   selectedId = id;
-  paint();
+  paintAll();
 }
 
 export function refreshGlobeLabels() {
-  if (!globe) return;
-  globe.polygonLabel((feature) => labelHtml(feature.properties)).pointLabel((point) => labelHtml(point));
+  if (tip) tip.hidden = true;
 }
 
 export function altitudeFor(area) {
-  if (!area || area < 8000) return 0.52;
-  if (area < 120000) return 0.78;
-  if (area < 900000) return 1.12;
-  return 1.45;
+  if (!area || area < 8000) return 0.42;
+  if (area < 120000) return 0.75;
+  if (area < 900000) return 1.15;
+  return 1.55;
 }

@@ -186,8 +186,66 @@ button { cursor: pointer; }
   grid-template-columns: minmax(0, 1fr) minmax(300px, 400px);
 }
 .map-stage { position: relative; min-width: 0; min-height: 0; background: #d7e0e4; }
-#map, #street { position: absolute; inset: 0; }
-#street { background: #102028; z-index: 2; overflow: hidden; }
+#map, #street, #photoreal { position: absolute; inset: 0; }
+#photoreal { z-index: 2; background: #102028; }
+#street { background: #102028; z-index: 4; overflow: hidden; }
+#globe .cesium-viewer,
+#photoreal .cesium-viewer,
+#globe .cesium-viewer-cesiumWidgetContainer,
+#photoreal .cesium-viewer-cesiumWidgetContainer,
+#globe .cesium-widget,
+#photoreal .cesium-widget { width: 100%; height: 100%; }
+.cesium-viewer-toolbar,
+.cesium-viewer-animationContainer,
+.cesium-viewer-timelineContainer,
+.cesium-viewer-fullscreenContainer { display: none !important; }
+.cesium-widget-credits { font-size: 11px; max-width: min(70%, 420px); }
+.cesium-credit-logoContainer { display: none !important; }
+.globe-tip {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 12px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+}
+.globe-tip span { color: var(--muted); }
+.tiles-overlay, .quota-warn, .quota-note { position: absolute; z-index: 3; }
+.tiles-overlay {
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  padding: 20px;
+  text-align: center;
+  background: rgba(7, 20, 28, 0.72);
+  color: #f6f1e7;
+}
+.tiles-overlay p { margin: 0; max-width: 36rem; font-size: 1.05rem; }
+.quota-note {
+  right: 10px;
+  bottom: 8px;
+  margin: 0;
+  max-width: min(420px, calc(100% - 20px));
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(7, 20, 28, 0.78);
+  color: #f6f1e7;
+  font-size: 12px;
+}
+.quota-warn {
+  left: 10px;
+  right: 10px;
+  top: 10px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f3d7a1;
+  color: #1c1406;
+}
 .map-problem {
   position: absolute;
   inset: 16px 16px auto;
