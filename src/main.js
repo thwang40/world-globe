@@ -2,9 +2,12 @@ import "./styles.css";
 import { loadArticle, nearestPhotos, reverseGeocode } from "./api.js";
 import { countryAtPoint, loadData, searchPlaces, store } from "./data.js";
 import { getLocale, initLocale, onLocale, setLocale, t } from "./i18n.js";
+import { bindLayout, layoutPanelHidden } from "./layout.js";
 import { get2dQuota, on2dQuota } from "./google-2d.js";
 import { bindPlaceSearch } from "./place-search.js";
 import { getPlacesQuota, onPlacesQuota } from "./places.js";
+import { bindRoutePanel, openRoutePanel } from "./route-panel.js";
+import { getRoutesQuota, onRoutesQuota } from "./routes.js";
 import { easeMapCamera, getBasemap, onBasemap, onGoogleCopyright, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, updateCountryMap, watchMapCamera } from "./mapview.js";
 import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
 import { CITY_TILE_ZOOM, aimPhotoreal, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
@@ -73,12 +76,43 @@ function shell() {
         <div id="country-layout" class="country-layout">
           <div class="map-stage is-split">
             <div id="map"></div>
+            <div id="split-handle" class="pane-handle" role="separator" aria-orientation="vertical" tabindex="0"></div>
             <form id="place-form" class="place-search" role="search">
               <label class="sr-only" for="place-input" data-i18n="placeLabel"></label>
               <input id="place-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="place-suggest" />
               <ul id="place-suggest" role="listbox" hidden></ul>
             </form>
             <article id="place-card" class="place-card" hidden></article>
+            <section id="route-panel" class="route-panel" hidden>
+              <form id="route-form">
+                <header>
+                  <strong data-i18n="routeTitle"></strong>
+                  <button type="button" data-route-close aria-label="Close">×</button>
+                </header>
+                <button type="button" data-route-locate data-i18n="routeYourLocation"></button>
+                <input id="route-origin" type="search" autocomplete="off" />
+                <ul id="route-origin-list" hidden></ul>
+                <button type="button" data-route-swap data-i18n="routeSwap"></button>
+                <input id="route-destination" type="text" readonly />
+                <div class="route-modes" role="group">
+                  <button type="button" data-route-mode="drive" data-i18n="routeDrive"></button>
+                  <button type="button" data-route-mode="transit" data-i18n="routeTransit"></button>
+                  <button type="button" data-route-mode="walk" data-i18n="routeWalk"></button>
+                  <button type="button" data-route-mode="bicycle" data-i18n="routeBike"></button>
+                  <button type="button" data-route-mode="two" data-i18n="routeTwo"></button>
+                </div>
+                <p id="route-status"></p>
+                <div id="route-list"></div>
+                <div class="route-fly">
+                  <button type="button" data-route-fly data-i18n="routeFly"></button>
+                  <select id="route-speed" aria-label="Speed">
+                    <option value="1">1×</option>
+                    <option value="4">4×</option>
+                    <option value="16">16×</option>
+                  </select>
+                </div>
+              </form>
+            </section>
             <div id="basemap-switch" class="basemap-switch" role="radiogroup">
               <button type="button" data-basemap="osm" data-i18n="basemapOsm"></button>
               <button type="button" data-basemap="roadmap" data-i18n="basemapGoogle"></button>
@@ -99,6 +133,7 @@ function shell() {
               <span id="quota-warn-text"></span>
               <span id="quota-2d-warn-text"></span>
               <span id="quota-places-warn-text"></span>
+              <span id="quota-routes-warn-text"></span>
               <span class="quota-links">
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
@@ -108,6 +143,7 @@ function shell() {
               <span id="quota-note-text"></span>
               <span id="quota-2d-text"></span>
               <span id="quota-places-text"></span>
+              <span id="quota-routes-text"></span>
               <span class="quota-links">
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
@@ -116,7 +152,9 @@ function shell() {
             <div id="street" hidden></div>
             <p id="map-problem" class="map-problem" hidden></p>
           </div>
+          <div id="panel-handle" class="pane-handle panel-handle" role="separator" aria-orientation="vertical" tabindex="0"></div>
           <aside id="dossier" class="dossier"></aside>
+          <button id="panel-toggle" class="panel-toggle" type="button"></button>
         </div>
       </section>
       <p id="boot" class="boot"></p>
@@ -169,7 +207,9 @@ function shell() {
   });
   on2dQuota(() => paintQuota());
   onPlacesQuota(() => paintQuota());
-  bindPlaceSearch(document.querySelector("#country-view"));
+  onRoutesQuota(() => paintQuota());
+  bindPlaceSearch(document.querySelector("#country-view"), { onDirections: openRoutePanel });
+  bindRoutePanel(document.querySelector("#country-view"));
 
   const lang = document.querySelector("#lang");
   for (const [code, label, key] of [
@@ -568,6 +608,8 @@ function paintChrome() {
   document.querySelector("#country-view").hidden = false;
   document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
   paintBasemap();
+  const panelToggle = document.querySelector("#panel-toggle");
+  if (panelToggle) panelToggle.textContent = layoutPanelHidden() ? t("panelShow") : t("panelHide");
   const boot = document.querySelector("#boot");
   boot.hidden = !state.booting && !state.bootError;
   boot.textContent = state.bootError ? t("bootFail") : t("boot");
@@ -699,7 +741,12 @@ function paintQuota() {
     details: places.details,
     photos: places.photos,
   });
-  note.hidden = note3d.hidden && note2d.hidden && notePlaces.hidden;
+  const routesQuota = getRoutesQuota();
+  const showRoutes = routesQuota.essentials + routesQuota.enterprise > 0 || mapVisiblePlaces();
+  const noteRoutes = document.querySelector("#quota-routes-text");
+  noteRoutes.hidden = !showRoutes;
+  noteRoutes.textContent = t("quotaRoutes", { n: routesQuota.essentials, two: routesQuota.enterprise });
+  note.hidden = note3d.hidden && note2d.hidden && notePlaces.hidden && noteRoutes.hidden;
   const warn3d = document.querySelector("#quota-warn-text");
   const warn2d = document.querySelector("#quota-2d-warn-text");
   warn3d.hidden = !(active && usage.warning);
@@ -713,7 +760,13 @@ function paintQuota() {
   if (places.photosWarn) placeWarnings.push(t("quotaPlacesPhotos", { n: places.photos, cap: places.photosCap }));
   warnPlaces.hidden = placeWarnings.length === 0;
   warnPlaces.textContent = placeWarnings.join(" ");
-  warn.hidden = warn3d.hidden && warn2d.hidden && warnPlaces.hidden;
+  const warnRoutes = document.querySelector("#quota-routes-warn-text");
+  const routeWarnings = [];
+  if (routesQuota.essentialsWarn) routeWarnings.push(t("quotaRoutesWarn", { n: routesQuota.essentials, cap: routesQuota.essentialsCap }));
+  if (routesQuota.enterpriseWarn) routeWarnings.push(t("quotaRoutesTwoWarn", { n: routesQuota.enterprise, cap: routesQuota.enterpriseCap }));
+  warnRoutes.hidden = routeWarnings.length === 0;
+  warnRoutes.textContent = routeWarnings.join(" ");
+  warn.hidden = warn3d.hidden && warn2d.hidden && warnPlaces.hidden && warnRoutes.hidden;
   const showOverlay = active && (tile.phase === "loading" || tile.phase === "error");
   overlay.hidden = !showOverlay;
   if (tile.phase === "loading") message.textContent = t("tilesLoading");
@@ -907,6 +960,7 @@ async function boot() {
     resizeCountryMap();
     resizePhotoreal();
   });
+  bindLayout();
   applyRoute();
 }
 

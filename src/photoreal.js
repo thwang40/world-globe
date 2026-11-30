@@ -231,6 +231,95 @@ function bearingGap(a, b) {
   return raw > 180 ? 360 - raw : raw;
 }
 
+let routeEntities = [];
+let flyTimer = 0;
+let flyToken = 0;
+
+export function showRoute3d(path) {
+  const Cesium = window.Cesium;
+  if (!viewer || viewer.isDestroyed?.() || !Cesium || path.length < 2) return;
+  clearRoute3d();
+  const positions = Cesium.Cartesian3.fromDegreesArray(path.flat());
+  routeEntities.push(viewer.entities.add({
+    polyline: {
+      positions,
+      clampToGround: true,
+      classificationType: Cesium.ClassificationType.BOTH,
+      width: 8,
+      material: Cesium.Color.fromCssColorString("#1a73e8"),
+    },
+  }));
+  const start = path[0];
+  const end = path[path.length - 1];
+  for (const [lng, lat, color] of [[start[0], start[1], "#188038"], [end[0], end[1], "#d93025"]]) {
+    routeEntities.push(viewer.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(lng, lat),
+      point: {
+        pixelSize: 14,
+        color: Cesium.Color.fromCssColorString(color),
+        outlineColor: Cesium.Color.WHITE,
+        outlineWidth: 2,
+        disableDepthTestDistance: Number.POSITIVE_INFINITY,
+      },
+    }));
+  }
+  viewer.scene.requestRender();
+}
+
+export function frameRoute3d(path) {
+  const Cesium = window.Cesium;
+  if (!viewer || viewer.isDestroyed?.() || !Cesium || path.length < 2) return;
+  stopFlyAlong();
+  const sphere = Cesium.BoundingSphere.fromPoints(Cesium.Cartesian3.fromDegreesArray(path.flat()));
+  viewer.camera.flyToBoundingSphere(sphere, {
+    offset: new Cesium.HeadingPitchRange(viewer.camera.heading, Cesium.Math.toRadians(-48), Math.max(sphere.radius * 2.6, 800)),
+    duration: prefersReducedMotion() ? 0 : 1.1,
+  });
+}
+
+export function flyAlongRoute(path, speed = 1) {
+  const Cesium = window.Cesium;
+  if (!viewer || viewer.isDestroyed?.() || !Cesium || path.length < 2) return;
+  stopFlyAlong();
+  const token = ++flyToken;
+  const step = Math.max(1, Math.round(path.length / (240 / speed)));
+  let index = 0;
+  const tick = () => {
+    if (token !== flyToken || !viewer || viewer.isDestroyed?.()) return;
+    const here = path[index];
+    const ahead = path[Math.min(path.length - 1, index + step)];
+    const heading = Math.atan2(
+      Math.sin(((ahead[0] - here[0]) * Math.PI) / 180) * Math.cos((ahead[1] * Math.PI) / 180),
+      Math.cos((here[1] * Math.PI) / 180) * Math.sin((ahead[1] * Math.PI) / 180) -
+        Math.sin((here[1] * Math.PI) / 180) * Math.cos((ahead[1] * Math.PI) / 180) * Math.cos(((ahead[0] - here[0]) * Math.PI) / 180),
+    );
+    viewer.camera.setView({
+      destination: Cesium.Cartesian3.fromDegrees(here[0], here[1], 520),
+      orientation: { heading, pitch: Cesium.Math.toRadians(-38), roll: 0 },
+    });
+    viewer.scene.requestRender();
+    index += step;
+    if (index < path.length) flyTimer = window.setTimeout(tick, 70);
+  };
+  tick();
+}
+
+export function stopFlyAlong() {
+  flyToken += 1;
+  clearTimeout(flyTimer);
+}
+
+export function clearRoute3d() {
+  stopFlyAlong();
+  if (!viewer || viewer.isDestroyed?.()) {
+    routeEntities = [];
+    return;
+  }
+  routeEntities.forEach((entity) => viewer.entities.remove(entity));
+  routeEntities = [];
+  viewer.scene.requestRender();
+}
+
 export function pausePhotoreal() {
   if (viewer && !viewer.isDestroyed?.()) viewer.useDefaultRenderLoop = false;
 }

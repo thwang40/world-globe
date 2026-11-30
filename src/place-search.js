@@ -30,7 +30,11 @@ function abandon() {
   settled = true;
 }
 
-export function bindPlaceSearch(root) {
+let currentPlace = null;
+let directionsHandler = null;
+
+export function bindPlaceSearch(root, { onDirections } = {}) {
+  directionsHandler = onDirections;
   const input = root.querySelector("#place-input");
   const list = root.querySelector("#place-suggest");
   const card = root.querySelector("#place-card");
@@ -165,7 +169,9 @@ export function bindPlaceSearch(root) {
       card.innerHTML = "";
       clearPlaceMarker();
       input.value = "";
+      currentPlace = null;
     }
+    if (event.target.closest("[data-place-directions]") && currentPlace) directionsHandler?.(currentPlace);
   });
 
   function paintCursor() {
@@ -177,6 +183,7 @@ export function bindPlaceSearch(root) {
 }
 
 function renderCard(card, place) {
+  currentPlace = place;
   const rating = Number.isFinite(place.rating) ? place.rating.toFixed(1) : "";
   const reviews = Number.isFinite(place.reviews) ? place.reviews.toLocaleString() : "";
   const open = place.openNow == null ? "" : place.openNow ? t("placeOpen") : t("placeClosed");
@@ -192,7 +199,8 @@ function renderCard(card, place) {
     <p class="place-hours"></p>
     <p class="place-contact"></p>
     <div class="place-actions">
-      <a class="btn primary" target="_blank" rel="noopener noreferrer" href="${escapeHtml(directions)}">${escapeHtml(t("placeDirections"))}</a>
+      <button class="btn primary" type="button" data-place-directions>${escapeHtml(t("placeDirections"))}</button>
+      <a class="btn" target="_blank" rel="noopener noreferrer" href="${escapeHtml(directions)}">${escapeHtml(t("routeNav"))}</a>
       ${place.maps ? `<a class="btn" target="_blank" rel="noopener noreferrer" href="${escapeHtml(place.maps)}">${escapeHtml(t("placeOpenMaps"))}</a>` : ""}
     </div>
     <footer class="place-credit">

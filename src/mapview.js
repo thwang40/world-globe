@@ -78,6 +78,78 @@ export function clearPlaceMarker() {
   placeMarker = null;
 }
 
+let routeClick = null;
+let routeFrame = null;
+
+export function drawRoutes(routes, selected, onSelect) {
+  if (!map?.isStyleLoaded?.()) return;
+  routeClick = onSelect;
+  const data = {
+    type: "FeatureCollection",
+    features: routes.map((route, index) => ({
+      type: "Feature",
+      properties: { index, selected: index === selected },
+      geometry: { type: "LineString", coordinates: route.path },
+    })),
+  };
+  if (map.getSource("wge-routes")) map.getSource("wge-routes").setData(data);
+  else {
+    map.addSource("wge-routes", { type: "geojson", data });
+    map.addLayer({
+      id: "wge-routes-alt",
+      type: "line",
+      source: "wge-routes",
+      filter: ["!=", ["get", "selected"], true],
+      paint: { "line-color": "#7ba7d1", "line-width": 5, "line-opacity": 0.85 },
+    });
+    map.addLayer({
+      id: "wge-routes-selected",
+      type: "line",
+      source: "wge-routes",
+      filter: ["==", ["get", "selected"], true],
+      paint: { "line-color": "#1a73e8", "line-width": 7 },
+    });
+    for (const id of ["wge-routes-alt", "wge-routes-selected"]) {
+      map.on("click", id, (event) => {
+        const index = event.features?.[0]?.properties?.index;
+        if (index != null) routeClick?.(Number(index));
+      });
+      map.on("mouseenter", id, () => {
+        map.getCanvas().style.cursor = "pointer";
+      });
+      map.on("mouseleave", id, () => {
+        map.getCanvas().style.cursor = "";
+      });
+    }
+  }
+}
+
+export function clearRoutes() {
+  if (!map) return;
+  for (const id of ["wge-routes-selected", "wge-routes-alt"]) {
+    if (map.getLayer(id)) map.removeLayer(id);
+  }
+  if (map.getSource("wge-routes")) map.removeSource("wge-routes");
+}
+
+export function fitRoute(path, onFramed) {
+  if (!map || path.length < 2) return;
+  const bounds = path.reduce((box, [lng, lat]) => box.extend([lng, lat]), new maplibregl.LngLatBounds(path[0], path[0]));
+  const token = ++suppressCamera;
+  routeFrame = onFramed;
+  map.fitBounds(bounds, { padding: 48, duration: prefersReducedMotion() ? 0 : 700, maxZoom: 15 });
+  map.once("moveend", () => {
+    if (suppressCamera === token) {
+      window.setTimeout(() => {
+        if (suppressCamera === token) suppressCamera = 0;
+      }, 0);
+    }
+    const framed = routeFrame;
+    routeFrame = null;
+    framed?.();
+  });
+}
+
 export function readMapCamera() {
   if (!map) return null;
   const center = map.getCenter();
@@ -232,6 +304,8 @@ function createMap(view) {
   map.on("click", (event) => {
     const target = event.originalEvent?.target;
     if (target instanceof Element && target.closest(".pin")) return;
+    const onRoute = map.queryRenderedFeatures(event.point, { layers: ["wge-routes-alt", "wge-routes-selected"].filter((id) => map.getLayer(id)) });
+    if (onRoute.length) return;
     pending?.onPick?.(event.lngLat.lat, event.lngLat.lng);
   });
   map.on("load", () => {
@@ -301,7 +375,7 @@ function showGoogleBase(session) {
     map.addLayer({ id: GOOGLE_LAYER, type: "raster", source: GOOGLE_LAYER }, first);
   }
   for (const layer of map.getStyle().layers) {
-    if (layer.id === GOOGLE_LAYER || layer.id === "wge-country-line") continue;
+    if (layer.id === GOOGLE_LAYER || layer.id === "wge-country-line" || layer.id.startsWith("wge-routes")) continue;
     if (!hiddenBase.has(layer.id)) hiddenBase.set(layer.id, map.getLayoutProperty(layer.id, "visibility") || "visible");
     map.setLayoutProperty(layer.id, "visibility", "none");
   }
