@@ -11,6 +11,7 @@ const CACHE_LIMIT = 24;
 const cache = new Map();
 
 let viewer = null;
+let pinned = null;
 let enabled = true;
 let timer = 0;
 let queuedAt = 0;
@@ -42,6 +43,12 @@ export function setOsmLabelsEnabled(next) {
     return;
   }
   scheduleRefresh(0);
+}
+
+export function focusOsmLabels(lat, lng) {
+  if (lat == null || lng == null) return;
+  pinned = { lat, lng };
+  scheduleRefresh(1700);
 }
 
 export function refreshOsmLabels() {
@@ -85,13 +92,18 @@ function clearLabels() {
 
 function viewCenter() {
   const Cesium = window.Cesium;
+  const height = viewer.camera.positionCartographic.height;
   const canvas = viewer.scene.canvas;
   const hit = viewer.camera.pickEllipsoid(new Cesium.Cartesian2(canvas.clientWidth / 2, canvas.clientHeight / 2), Cesium.Ellipsoid.WGS84);
-  const carto = hit ? Cesium.Cartographic.fromCartesian(hit) : viewer.camera.positionCartographic;
+  const carto = hit ? Cesium.Cartographic.fromCartesian(hit) : null;
+  const lat = carto ? Cesium.Math.toDegrees(carto.latitude) : null;
+  const lng = carto ? Cesium.Math.toDegrees(carto.longitude) : null;
+  const pickedIsNear = pinned && lat != null && haversine(pinned.lat, pinned.lng, lat, lng) < 1.5;
+  if (pinned && !pickedIsNear) return { lat: pinned.lat, lng: pinned.lng, height: Math.min(height, 1800) };
   return {
-    lat: Cesium.Math.toDegrees(carto.latitude),
-    lng: Cesium.Math.toDegrees(carto.longitude),
-    height: viewer.camera.positionCartographic.height,
+    lat: lat ?? pinned?.lat ?? Cesium.Math.toDegrees(viewer.camera.positionCartographic.latitude),
+    lng: lng ?? pinned?.lng ?? Cesium.Math.toDegrees(viewer.camera.positionCartographic.longitude),
+    height,
   };
 }
 
@@ -255,10 +267,12 @@ function draw(list) {
       label: {
         text,
         font: '700 18px Outfit, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif',
-        fillColor: Cesium.Color.fromCssColorString(COLORS[feature.kind] || "#ffffff"),
-        outlineColor: Cesium.Color.fromCssColorString("#102028"),
-        outlineWidth: 3,
-        style: Cesium.LabelStyle.FILL_AND_OUTLINE,
+        fillColor: Cesium.Color.WHITE,
+        outlineWidth: 0,
+        style: Cesium.LabelStyle.FILL,
+        showBackground: true,
+        backgroundColor: Cesium.Color.fromCssColorString(feature.kind === "station" ? "rgba(14, 74, 110, 0.88)" : "rgba(16, 32, 40, 0.86)"),
+        backgroundPadding: new Cesium.Cartesian2(8, 5),
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
         pixelOffset: new Cesium.Cartesian2(0, -8),
         heightReference: Cesium.HeightReference.NONE,
