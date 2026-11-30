@@ -1,4 +1,4 @@
-import { asset, normalize } from "./format.js";
+import { asset, haversine, normalize } from "./format.js";
 
 export const store = {
   countries: [],
@@ -58,6 +58,59 @@ function scoreCity(city, query) {
   const cjk = /[\u3400-\u9fff]/.test(query);
   if ((query.length >= 3 || cjk) && (name.includes(query) || zh.includes(query))) return 68;
   return 0;
+}
+
+export function countryAtPoint(lat, lng) {
+  for (const country of store.countries) {
+    if (!country.hasShape || !bboxContains(country.bbox, lat, lng)) continue;
+    const feature = store.featuresById.get(country.id);
+    if (feature && geometryContains(feature.geometry, lng, lat)) return country;
+  }
+  let best = null;
+  let bestKm = 280;
+  for (const country of store.countries) {
+    if (country.hasShape || country.lat == null) continue;
+    const km = haversine(lat, lng, country.lat, country.lng);
+    if (km < bestKm) {
+      best = country;
+      bestKm = km;
+    }
+  }
+  return best;
+}
+
+function bboxContains(bbox, lat, lng) {
+  if (!bbox) return true;
+  const [west, south, east, north] = bbox;
+  if (lat < south || lat > north) return false;
+  if (west <= east) return lng >= west && lng <= east;
+  return lng >= west || lng <= east;
+}
+
+function geometryContains(geometry, lng, lat) {
+  if (!geometry) return false;
+  if (geometry.type === "Polygon") return polygonContains(geometry.coordinates, lng, lat);
+  if (geometry.type === "MultiPolygon") return geometry.coordinates.some((polygon) => polygonContains(polygon, lng, lat));
+  return false;
+}
+
+function polygonContains(polygon, lng, lat) {
+  if (!polygon.length || !ringContains(polygon[0], lng, lat)) return false;
+  for (let hole = 1; hole < polygon.length; hole += 1) {
+    if (ringContains(polygon[hole], lng, lat)) return false;
+  }
+  return true;
+}
+
+function ringContains(ring, lng, lat) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i, i += 1) {
+    const [xi, yi] = ring[i];
+    const [xj, yj] = ring[j];
+    const crosses = yi > lat !== yj > lat;
+    if (crosses && lng < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
 }
 
 export function searchPlaces(raw) {

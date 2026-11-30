@@ -13,6 +13,7 @@ const cache = new Map();
 let viewer = null;
 let pinned = null;
 let enabled = true;
+let held = false;
 let timer = 0;
 let queuedAt = 0;
 let flight = null;
@@ -28,6 +29,14 @@ try {
 
 export function osmLabelsEnabled() {
   return enabled;
+}
+
+export function setOsmLabelHold(next) {
+  const value = Boolean(next);
+  if (value === held) return;
+  held = value;
+  if (held) clearLabels();
+  else scheduleRefresh(120);
 }
 
 export function setOsmLabelsEnabled(next) {
@@ -72,7 +81,7 @@ export function bindOsmLabels(cesiumViewer) {
 }
 
 function scheduleRefresh(delay) {
-  if (!enabled) return;
+  if (!enabled || held) return;
   const now = Date.now();
   if (!queuedAt) queuedAt = now;
   clearTimeout(timer);
@@ -359,7 +368,7 @@ function declutter(list) {
 }
 
 async function refresh() {
-  if (!viewer || viewer.isDestroyed?.() || !enabled) return;
+  if (!viewer || viewer.isDestroyed?.() || !enabled || held) return;
   const center = viewCenter();
   const band = bandFor(center.height);
   const box = bboxAround(center.lat, center.lng, center.height);

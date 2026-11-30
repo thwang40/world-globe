@@ -1,17 +1,18 @@
 import { GOOGLE_MAPS_API_KEY } from "./config.js";
-import { haversine, prefersReducedMotion } from "./format.js";
+import { asset, haversine, prefersReducedMotion } from "./format.js";
 import { recordRootLoad } from "./quota.js";
 import { loadCesium, plainViewerOptions } from "./cesium-runtime.js";
 import { bindOsmLabels, focusOsmLabels, refreshOsmLabels } from "./osm-labels.js";
 
-const OBLIQUE_PITCH = -42;
+export const CITY_TILE_ZOOM = 5.5;
+
 const MERCATOR_MPP = 156543.03392;
 const HALF_FOV = Math.PI / 6;
 
 let viewer = null;
 let tileset = null;
 let loading = null;
-let lastFly = "";
+let tilesWanted = false;
 let failedKind = "";
 let flightToken = 0;
 let ignoreMoveEnd = false;
@@ -19,10 +20,15 @@ let onUserCamera = null;
 let resizeObserver = null;
 
 export function getTileState() {
+  if (!tilesWanted) return { phase: "idle", errorKind: "" };
   if (tileset) return { phase: "ready", errorKind: "" };
   if (loading) return { phase: "loading", errorKind: "" };
   if (failedKind) return { phase: "error", errorKind: failedKind };
   return { phase: "idle", errorKind: "" };
+}
+
+export function cityTilesWanted() {
+  return tilesWanted;
 }
 
 function errorKind(error) {
@@ -32,15 +38,20 @@ function errorKind(error) {
   return "generic";
 }
 
-export async function showPhotoreal(container, target, { skipFly = false } = {}) {
+export async function showEarth(container) {
   container.hidden = false;
   const Cesium = await loadCesium();
   if (!viewer || viewer.isDestroyed?.()) {
-    viewer = new Cesium.Viewer(container, plainViewerOptions(Cesium, false));
+    const imagery = await Cesium.SingleTileImageryProvider.fromUrl(asset("textures/earth-day.jpg"), {
+      credit: "NASA Visible Earth",
+    });
+    viewer = new Cesium.Viewer(container, plainViewerOptions(Cesium, new Cesium.ImageryLayer(imagery)));
     viewer.resolutionScale = window.innerWidth < 800 ? 0.7 : 0.9;
-    viewer.scene.globe.show = false;
-    viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#102028");
+    viewer.scene.globe.enableLighting = false;
+    viewer.scene.globe.show = true;
+    viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#07141c");
     viewer.scene.skyAtmosphere.show = true;
+    viewer.camera.setView({ destination: Cesium.Cartesian3.fromDegrees(12, 18, 18_000_000) });
     bindOsmLabels(viewer);
     viewer.camera.moveEnd.addEventListener(onCameraIdle);
     resizeObserver?.disconnect();
@@ -49,68 +60,90 @@ export async function showPhotoreal(container, target, { skipFly = false } = {})
   }
   viewer.useDefaultRenderLoop = true;
   viewer.resize();
-  if (!tileset && !loading) {
-    loading = Cesium.createGooglePhotorealistic3DTileset(
-      { key: GOOGLE_MAPS_API_KEY },
-      {
-        showCreditsOnScreen: true,
-        cacheBytes: window.innerWidth < 800 ? 96 * 1024 * 1024 : 256 * 1024 * 1024,
-        maximumCacheOverflowBytes: window.innerWidth < 800 ? 48 * 1024 * 1024 : 128 * 1024 * 1024,
-      },
-    )
-      .then((created) => {
-        tileset = created;
-        viewer.scene.primitives.add(tileset);
-        recordRootLoad();
-        tileset.tileFailed.addEventListener((event) => {
-          const kind = errorKind(event?.error || event);
-          if (kind === "restricted") {
-            failedKind = kind;
-            tileset.show = false;
-          }
-        });
-        failedKind = "";
-        tileset.initialTilesLoaded.addEventListener(() => refreshOsmLabels());
-        viewer.scene.requestRender();
-      })
-      .catch((error) => {
-        failedKind = errorKind(error);
-        loading = null;
-        throw error;
-      });
-  }
-  if (!skipFly) fly(Cesium, target);
-  else if (target) focusOsmLabels(target.lat, target.lng);
-  try {
-    await loading;
-  } catch {
-    /* status is read from getTileState */
-  }
-  viewer.resize();
   viewer.scene.requestRender();
+  markTiles();
 }
 
-function fly(Cesium, target) {
-  if (!viewer || target?.lat == null) return;
-  const key = `${target.lat.toFixed(4)},${target.lng.toFixed(4)},${target.close ? 1 : 0}`;
-  if (key === lastFly) {
+function markTiles() {
+  const node = document.querySelector("#photoreal");
+  if (!node) return;
+  node.dataset.tiles = tileset?.show ? "google" : tilesWanted ? (failedKind ? "error" : "loading") : "globe";
+}
+
+export function setCityTiles(enabled) {
+  tilesWanted = Boolean(enabled);
+  if (viewer && !viewer.isDestroyed?.()) {
+    if (!tilesWanted) {
+      if (tileset) tileset.show = false;
+      viewer.scene.globe.show = true;
+    } else {
+      ensureTiles();
+      if (tileset) {
+        tileset.show = failedKind !== "restricted";
+        viewer.scene.globe.show = failedKind === "restricted";
+      } else {
+        viewer.scene.globe.show = true;
+      }
+    }
     viewer.scene.requestRender();
-    return;
   }
-  lastFly = key;
-  const range = target.close ? 1700 : 9000;
-  const pitch = target.close ? -38 : -48;
-  viewer.camera.flyToBoundingSphere(new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(target.lng, target.lat, 0), 120), {
-    offset: new Cesium.HeadingPitchRange(Cesium.Math.toRadians(28), Cesium.Math.toRadians(pitch), range),
-    duration: prefersReducedMotion() ? 0 : 1.5,
-  });
+  markTiles();
+}
+
+function ensureTiles() {
+  const Cesium = window.Cesium;
+  if (!Cesium || !viewer || tileset || loading || failedKind) return;
+  loading = Cesium.createGooglePhotorealistic3DTileset(
+    { key: GOOGLE_MAPS_API_KEY },
+    {
+      showCreditsOnScreen: true,
+      cacheBytes: window.innerWidth < 800 ? 96 * 1024 * 1024 : 256 * 1024 * 1024,
+      maximumCacheOverflowBytes: window.innerWidth < 800 ? 48 * 1024 * 1024 : 128 * 1024 * 1024,
+    },
+  )
+    .then((created) => {
+      tileset = created;
+      viewer.scene.primitives.add(tileset);
+      recordRootLoad();
+      tileset.show = tilesWanted && failedKind !== "restricted";
+      viewer.scene.globe.show = !tileset.show;
+      markTiles();
+      tileset.tileFailed.addEventListener((event) => {
+        const kind = errorKind(event?.error || event);
+        if (kind === "restricted") {
+          failedKind = kind;
+          tileset.show = false;
+          viewer.scene.globe.show = true;
+        }
+      });
+      failedKind = "";
+      tileset.initialTilesLoaded.addEventListener(() => {
+        if (tilesWanted) refreshOsmLabels();
+      });
+      viewer.scene.requestRender();
+    })
+    .catch((error) => {
+      failedKind = errorKind(error);
+      loading = null;
+      if (viewer && !viewer.isDestroyed?.()) {
+        viewer.scene.globe.show = true;
+        viewer.scene.requestRender();
+      }
+      markTiles();
+    });
 }
 
 export function rangeForZoom(zoom, lat, width) {
   const metersPerPixel = (MERCATOR_MPP * Math.cos((lat * Math.PI) / 180)) / 2 ** zoom;
   const ground = Math.max(240, width || 640) * metersPerPixel;
   const range = ground / 2 / Math.tan(HALF_FOV);
-  return Math.min(2_400_000, Math.max(260, range));
+  return Math.min(42_000_000, Math.max(260, range));
+}
+
+function pitchForZoom(zoom) {
+  if (zoom >= 6) return -42;
+  if (zoom <= 2.2) return -70;
+  return -70 + ((zoom - 2.2) / (6 - 2.2)) * 28;
 }
 
 export function zoomForRange(range, lat, width) {
@@ -147,9 +180,9 @@ export function aimPhotoreal(camera, { animate = true } = {}) {
   const token = ++flightToken;
   const node = document.querySelector("#photoreal");
   if (node) node.dataset.aim = `${camera.lat.toFixed(4)},${camera.lng.toFixed(4)},${(camera.zoom || 0).toFixed(2)},${Math.round(camera.bearing || 0)}`;
-  focusOsmLabels(camera.lat, camera.lng);
+  if (tilesWanted) focusOsmLabels(camera.lat, camera.lng);
   viewer.camera.flyToBoundingSphere(new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(camera.lng, camera.lat, 0), 30), {
-    offset: new Cesium.HeadingPitchRange(Cesium.Math.toRadians(camera.bearing || 0), Cesium.Math.toRadians(OBLIQUE_PITCH), range),
+    offset: new Cesium.HeadingPitchRange(Cesium.Math.toRadians(camera.bearing || 0), Cesium.Math.toRadians(pitchForZoom(camera.zoom || 2)), range),
     duration: animate && !prefersReducedMotion() ? 0.6 : 0,
     complete: () => {
       if (token !== flightToken) return;
@@ -187,7 +220,10 @@ function lookAtScreenCenter() {
 }
 
 function nearlySame(a, b) {
-  return haversine(a.lat, a.lng, b.lat, b.lng) < 0.02 && Math.abs(a.zoom - b.zoom) < 0.06 && bearingGap(a.bearing, b.bearing) < 3;
+  const zoom = Math.min(a.zoom || 2, b.zoom || 2);
+  const km = zoom >= 10 ? 0.03 : zoom >= 6 ? 0.4 : 40;
+  const zoomGap = zoom >= 8 ? 0.08 : 0.2;
+  return haversine(a.lat, a.lng, b.lat, b.lng) < km && Math.abs(a.zoom - b.zoom) < zoomGap && bearingGap(a.bearing, b.bearing) < 4;
 }
 
 function bearingGap(a, b) {
@@ -205,13 +241,13 @@ export function resizePhotoreal() {
   viewer.scene.requestRender();
 }
 
-export async function retryPhotoreal(container, target, options) {
+export async function retryPhotoreal(container) {
   failedKind = "";
   loading = null;
   if (tileset && viewer) {
     viewer.scene.primitives.remove(tileset);
     tileset = null;
   }
-  lastFly = "";
-  await showPhotoreal(container, target, options);
+  await showEarth(container);
+  if (tilesWanted) ensureTiles();
 }

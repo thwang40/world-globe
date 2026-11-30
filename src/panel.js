@@ -56,6 +56,19 @@ function credit() {
   return `<p class="credit">${escapeHtml(t("wikiCredit"))}</p>`;
 }
 
+export function renderWelcome(root, model) {
+  root.classList.remove("is-place");
+  root.innerHTML = `
+    <button class="sheet-toggle" type="button" data-action="sheet">${escapeHtml(model.sheetCollapsed ? t("sheetExpand") : t("sheetCollapse"))}</button>
+    <div class="dossier-scroll">
+      <p class="kicker">${escapeHtml(t("homeKicker"))}</p>
+      <h1>${escapeHtml(t("homeTitle"))}</h1>
+      <p>${escapeHtml(t("homeLead"))}</p>
+      <p class="callout">${escapeHtml(t("homeClick"))}</p>
+    </div>`;
+  root.querySelector("[data-action='sheet']")?.addEventListener("click", model.onToggleSheet);
+}
+
 export function renderDossier(root, model) {
   const focusId = document.activeElement?.id;
   const cursor = focusId === "city-filter" ? document.activeElement.selectionStart : null;

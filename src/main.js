@@ -1,13 +1,12 @@
 import "./styles.css";
 import { loadArticle, nearestPhotos, reverseGeocode } from "./api.js";
-import { loadData, searchPlaces, store } from "./data.js";
-import { altitudeFor, focusGlobe, mountGlobe, refreshGlobeLabels, resizeGlobe, setGlobeActive, setSelectedCountry } from "./globe.js";
+import { countryAtPoint, loadData, searchPlaces, store } from "./data.js";
 import { getLocale, initLocale, onLocale, setLocale, t } from "./i18n.js";
-import { destroyCountryMap, easeMapCamera, readMapCamera, resizeCountryMap, updateCountryMap, watchMapCamera } from "./mapview.js";
-import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelsEnabled } from "./osm-labels.js";
-import { aimPhotoreal, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, showPhotoreal, watchPhotorealCamera } from "./photoreal.js";
+import { easeMapCamera, readMapCamera, resizeCountryMap, updateCountryMap, watchMapCamera } from "./mapview.js";
+import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
+import { CITY_TILE_ZOOM, aimPhotoreal, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
 import { getQuotaUsage } from "./quota.js";
-import { renderAbout, renderDossier, renderStreet } from "./panel.js";
+import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel.js";
 import { haversine, prefersReducedMotion, primaryName } from "./format.js";
 import { buildHash, parseHash } from "./router.js";
 
@@ -33,12 +32,12 @@ const state = {
   bootError: false,
 };
 
-let flightTimer = 0;
 let routed = false;
 let countryToken = 0;
 let placeToken = 0;
 let photoToken = 0;
-let globeNode = null;
+let preserveOnce = false;
+let tilesLatched = false;
 
 const app = document.querySelector("#app");
 
@@ -67,14 +66,9 @@ function shell() {
       <button id="about-btn" class="text-btn" type="button" data-i18n="about"></button>
     </header>
     <div id="stage">
-      <section id="globe-view">
-        <div id="globe"></div>
-        <p id="hint" class="hint"></p>
-        <p id="boot" class="boot"></p>
-      </section>
-      <section id="country-view" hidden>
+      <section id="country-view">
         <div id="country-layout" class="country-layout">
-          <div class="map-stage">
+          <div class="map-stage is-split">
             <div id="map"></div>
             <div id="photoreal" hidden></div>
             <div id="tiles-overlay" class="tiles-overlay" hidden>
@@ -102,6 +96,7 @@ function shell() {
           <aside id="dossier" class="dossier"></aside>
         </div>
       </section>
+      <p id="boot" class="boot"></p>
     </div>
     <dialog id="about"></dialog>
     <p id="live" class="sr-only" aria-live="polite"></p>
@@ -120,7 +115,6 @@ function shell() {
     button.dataset.mode = mode;
     button.dataset.i18n = key;
     button.addEventListener("click", () => {
-      if (state.route.view !== "country") return;
       commit({ ...state.route, mode });
     });
     modes.append(button);
@@ -142,7 +136,7 @@ function shell() {
   }
 
   document.querySelector("#back").addEventListener("click", () => {
-    commit({ view: "globe" });
+    showWorld();
   });
   document.querySelector("#about-btn").addEventListener("click", () => {
     const dialog = document.querySelector("#about");
@@ -206,7 +200,7 @@ function shell() {
       clearPlace();
       return;
     }
-    if (state.route.view === "country") commit({ view: "globe" });
+    if (state.route.view === "country") showWorld();
   });
   window.addEventListener("hashchange", applyRoute);
   document.querySelector("#label-toggle").addEventListener("click", () => {
@@ -214,29 +208,29 @@ function shell() {
     paintChrome();
   });
   document.querySelector("#tiles-retry").addEventListener("click", () => {
-    const target = photorealTarget();
-    if (!target) return;
-    void retryPhotoreal(document.querySelector("#photoreal"), target, { skipFly: state.route.mode === "split" }).finally(() => {
+    void retryPhotoreal(document.querySelector("#photoreal")).finally(() => {
+      syncSplitFromMap();
       paintQuota();
-      if (state.route.mode === "split") syncSplitFromMap();
     });
   });
   watchMapCamera((camera) => {
-    if (!splitActive() || !camera) return;
-    const current = readPhotorealCamera(camera.width);
-    if (current && nearlySameCamera(camera, current)) return;
-    aimPhotoreal(camera, { animate: !prefersReducedMotion() });
+    if (!camera) return;
+    if (earthVisible()) {
+      const current = readPhotorealCamera(camera.width);
+      if (!current || !nearlySameCamera(camera, current)) aimPhotoreal(camera, { animate: !prefersReducedMotion() });
+    }
+    updateCityTiles(camera.zoom);
   });
   watchPhotorealCamera(() => {
-    if (!splitActive()) return;
-    const width = document.querySelector("#map")?.clientWidth || 640;
+    if (!earthVisible()) return;
+    const width = document.querySelector("#map")?.clientWidth || document.querySelector("#photoreal")?.clientWidth || 640;
     const camera = readPhotorealCamera(width);
+    if (!camera) return;
     const mapCamera = readMapCamera();
-    if (!camera || (mapCamera && nearlySameCamera(camera, mapCamera))) return;
-    easeMapCamera(camera, { animate: !prefersReducedMotion() });
+    if (!mapCamera || !nearlySameCamera(camera, mapCamera)) easeMapCamera(camera, { animate: !prefersReducedMotion() });
+    updateCityTiles(camera.zoom);
   });
   window.addEventListener("resize", () => {
-    resizeGlobe(globeNode);
     resizeCountryMap();
     resizePhotoreal();
   });
@@ -265,15 +259,19 @@ function selectedCity() {
 
 function focusPoint() {
   const country = store.byId.get(state.route.countryId);
-  if (!country) return null;
   const city = selectedCity();
   if (city) return { lat: city.lat, lng: city.lng, label: primaryName(city, getLocale()) };
   if (state.route.pin) return { lat: state.route.pin.lat, lng: state.route.pin.lng, label: state.address?.title || t("unnamed") };
-  return {
-    lat: country.capitalLat ?? country.lat,
-    lng: country.capitalLng ?? country.lng,
-    label: (country.capital || [])[0] || primaryName(country, getLocale()),
-  };
+  if (country) {
+    return {
+      lat: country.capitalLat ?? country.lat,
+      lng: country.capitalLng ?? country.lng,
+      label: (country.capital || [])[0] || primaryName(country, getLocale()),
+    };
+  }
+  const camera = readMapCamera();
+  if (camera) return { lat: camera.lat, lng: camera.lng, label: t("unnamed") };
+  return null;
 }
 
 function placeModel() {
@@ -298,30 +296,28 @@ function nearestForPin() {
   return best ? { city: best, km: distance } : null;
 }
 
-function openCountry(countryId, extra = {}, { fly = false } = {}) {
+function openCountry(countryId, extra = {}, { preserveView = false } = {}) {
   const country = store.byId.get(countryId);
   if (!country) return;
-  setSelectedCountry(countryId);
-  const city = extra.cityId ? (store.citiesByCountry.get(countryId) || []).find((item) => item.id === extra.cityId) : null;
-  if (city) focusGlobe(city.lat, city.lng, 0.62);
-  else if (country.lat != null) focusGlobe(country.lat, country.lng, altitudeFor(country.area));
-  const go = () => {
-    state.fitRequest += 1;
-    state.cityFilter = "";
-    state.sheetCollapsed = false;
-    state.query = "";
-    state.resultsOpen = false;
-    commit({
-      view: "country",
-      countryId,
-      cityId: extra.cityId || null,
-      pin: null,
-      mode: "2d",
-    });
-  };
-  clearTimeout(flightTimer);
-  if (fly && state.route.view === "globe" && !prefersReducedMotion()) flightTimer = window.setTimeout(go, 700);
-  else go();
+  preserveOnce = preserveView;
+  if (!preserveView) state.fitRequest += 1;
+  state.cityFilter = "";
+  state.sheetCollapsed = false;
+  state.query = "";
+  state.resultsOpen = false;
+  commit({
+    view: "country",
+    countryId,
+    cityId: extra.cityId || null,
+    pin: null,
+    mode: state.route.mode || "split",
+  });
+}
+
+function showWorld() {
+  state.fitRequest += 1;
+  state.sheetCollapsed = false;
+  commit({ view: "globe", mode: state.route.mode || "split" });
 }
 
 function clearPlace() {
@@ -346,41 +342,37 @@ function applyRoute() {
   if (next.view === "globe") {
     state.story = null;
     state.cityStory = null;
-    setGlobeActive(true);
-    setSelectedCountry(null);
-    destroyCountryMap();
-  } else {
-    setGlobeActive(false);
-    setSelectedCountry(next.countryId);
-    if (countryChanged) {
-      state.story = null;
-      state.cityStory = null;
-      state.address = null;
-      state.photos = null;
-      state.photoIndex = 0;
-      state.photoKey = "";
-      state.cityFilter = "";
-      state.mapProblem = false;
-      state.fitRequest += 1;
-    } else if (placeChanged) {
-      state.cityStory = null;
-      state.address = null;
-      state.photos = null;
-      state.photoIndex = 0;
-      state.photoKey = "";
-      state.sheetCollapsed = false;
-    }
+    state.address = null;
+    state.photos = null;
+    state.photoIndex = 0;
+    state.photoKey = "";
+  } else if (countryChanged) {
+    state.story = null;
+    state.cityStory = null;
+    state.address = null;
+    state.photos = null;
+    state.photoIndex = 0;
+    state.photoKey = "";
+    state.cityFilter = "";
+    state.mapProblem = false;
+  } else if (placeChanged) {
+    state.cityStory = null;
+    state.address = null;
+    state.photos = null;
+    state.photoIndex = 0;
+    state.photoKey = "";
+    state.sheetCollapsed = false;
   }
   render();
   requestAnimationFrame(() => {
-    if (next.view === "country") updateCountryMap(mapViewModel());
-    void syncPhotoreal();
+    updateCountryMap(mapViewModel());
+    void syncEarth();
   });
   if (next.view === "country") {
     if (countryChanged) loadCountry();
     if (countryChanged || placeChanged) loadPlace();
-    if (next.mode === "street" && (countryChanged || placeChanged || modeChanged)) loadPhotos();
   }
+  if (next.mode === "street" && (countryChanged || placeChanged || modeChanged)) loadPhotos();
   const country = store.byId.get(next.countryId);
   const label = country ? primaryName(country, getLocale()) : t("appName");
   document.title = next.view === "country" ? `${label} · ${t("appName")}` : t("appName");
@@ -388,25 +380,35 @@ function applyRoute() {
 }
 
 function mapViewModel() {
-  const country = store.byId.get(state.route.countryId);
+  const country = store.byId.get(state.route.countryId) || null;
   const city = selectedCity();
   const focus = city ? { lat: city.lat, lng: city.lng } : state.route.pin;
+  const preserveView = preserveOnce;
+  preserveOnce = false;
   return {
     container: document.querySelector("#map"),
     country,
-    feature: store.featuresById.get(country.id) || null,
-    cities: store.citiesByCountry.get(country.id) || [],
+    feature: country ? store.featuresById.get(country.id) || null : null,
+    cities: country ? store.citiesByCountry.get(country.id) || [] : [],
     focus: focus || null,
     pin: city ? null : state.route.pin,
     activeCityId: city?.id || "",
     mode: state.route.mode,
     fitRequest: state.fitRequest,
+    preserveView,
     locale: getLocale(),
     onCity: (cityId) => {
       state.sheetCollapsed = false;
       commit({ ...state.route, cityId, pin: null });
     },
     onPick: (lat, lng) => {
+      if (!state.route.countryId) {
+        const found = countryAtPoint(lat, lng);
+        if (!found) return;
+        const zoom = readMapCamera()?.zoom || 0;
+        openCountry(found.id, {}, { preserveView: zoom >= CITY_TILE_ZOOM });
+        return;
+      }
       state.sheetCollapsed = false;
       commit({ ...state.route, cityId: null, pin: { lat, lng } });
     },
@@ -495,28 +497,24 @@ function paintChrome() {
   search.placeholder = t("searchPlaceholder");
   search.setAttribute("aria-label", t("searchLabel"));
   if (search.value !== state.query) search.value = state.query;
-  document.querySelector("#modes").hidden = state.route.view !== "country";
+  document.querySelector("#modes").hidden = false;
   document.querySelector("#modes").setAttribute("aria-label", t("modeGroup"));
   document.querySelectorAll("#modes button").forEach((button) => {
-    const on = state.route.view === "country" && button.dataset.mode === state.route.mode;
+    const on = button.dataset.mode === state.route.mode;
     button.setAttribute("aria-checked", on ? "true" : "false");
     if (button.dataset.mode === "split") button.setAttribute("aria-label", t("modeSplitHint"));
   });
   document.querySelector("#back").hidden = state.route.view !== "country";
   const labelToggle = document.querySelector("#label-toggle");
-  const showLabels = tilesActive();
-  labelToggle.hidden = !showLabels;
+  labelToggle.hidden = !cityTilesWanted();
   labelToggle.setAttribute("aria-pressed", osmLabelsEnabled() ? "true" : "false");
   document.querySelectorAll("#lang button").forEach((button) => {
     const on = button.dataset.lang === getLocale();
     button.setAttribute("aria-pressed", on ? "true" : "false");
     button.setAttribute("aria-label", t(button.dataset.labelKey));
   });
-  document.querySelector("#globe-view").hidden = state.route.view !== "globe";
-  document.querySelector("#country-view").hidden = state.route.view !== "country";
+  document.querySelector("#country-view").hidden = false;
   document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
-  const hint = document.querySelector("#hint");
-  hint.textContent = `${t("hint")} ${t("microHint")}`;
   const boot = document.querySelector("#boot");
   boot.hidden = !state.booting && !state.bootError;
   boot.textContent = state.bootError ? t("bootFail") : t("boot");
@@ -524,78 +522,84 @@ function paintChrome() {
   paintQuota();
 }
 
-function tilesActive() {
-  return state.route.view === "country" && (state.route.mode === "3d" || state.route.mode === "split");
-}
-
-function splitActive() {
-  return state.route.view === "country" && state.route.mode === "split";
+function earthVisible() {
+  return state.route.mode === "split" || state.route.mode === "3d";
 }
 
 function nearlySameCamera(a, b) {
   const raw = Math.abs((a.bearing || 0) - (b.bearing || 0)) % 360;
   const turn = raw > 180 ? 360 - raw : raw;
-  return haversine(a.lat, a.lng, b.lat, b.lng) < 0.02 && Math.abs((a.zoom || 0) - (b.zoom || 0)) < 0.06 && turn < 3;
+  const zoom = Math.min(a.zoom || 2, b.zoom || 2);
+  const km = zoom >= 10 ? 0.03 : zoom >= 6 ? 0.4 : 40;
+  const zoomGap = zoom >= 8 ? 0.08 : 0.2;
+  return haversine(a.lat, a.lng, b.lat, b.lng) < km && Math.abs((a.zoom || 0) - (b.zoom || 0)) < zoomGap && turn < 4;
+}
+
+function updateCityTiles(zoom) {
+  if (!earthVisible() || zoom == null) {
+    tilesLatched = false;
+    setCityTiles(false);
+    setOsmLabelHold(true);
+  } else {
+    if (zoom >= CITY_TILE_ZOOM) tilesLatched = true;
+    else if (zoom <= CITY_TILE_ZOOM - 0.8) tilesLatched = false;
+    setCityTiles(tilesLatched);
+    setOsmLabelHold(!tilesLatched);
+  }
+  const labelToggle = document.querySelector("#label-toggle");
+  if (labelToggle) labelToggle.hidden = !cityTilesWanted();
+  paintQuota();
 }
 
 function syncSplitFromMap(attempt = 0) {
+  if (!earthVisible()) return;
   const camera = readMapCamera();
-  if (!splitActive()) return;
   if (!camera || camera.width < 40) {
     if (attempt < 5) requestAnimationFrame(() => syncSplitFromMap(attempt + 1));
     return;
   }
   aimPhotoreal(camera, { animate: !prefersReducedMotion() });
+  updateCityTiles(camera.zoom);
 }
 
-function photorealTarget() {
-  const country = store.byId.get(state.route.countryId);
-  if (!country) return null;
-  const city = selectedCity();
-  if (city) return { lat: city.lat, lng: city.lng, close: true };
-  if (state.route.pin) return { lat: state.route.pin.lat, lng: state.route.pin.lng, close: true };
-  return {
-    lat: country.capitalLat ?? country.lat,
-    lng: country.capitalLng ?? country.lng,
-    close: false,
-  };
-}
-
-async function syncPhotoreal() {
-  const active = tilesActive();
-  const split = splitActive();
+async function syncEarth() {
+  const split = state.route.mode === "split";
   const node = document.querySelector("#photoreal");
   const stage = document.querySelector(".map-stage");
   if (!node || !stage) return;
   stage.classList.toggle("is-split", split);
-  node.hidden = !active;
+  node.hidden = !earthVisible();
   document.querySelector("#map").hidden = state.route.mode === "3d";
-  if (!active) {
+  if (!earthVisible()) {
     pausePhotoreal();
-    paintQuota();
-    if (state.route.view === "country") resizeCountryMap();
+    updateCityTiles(null);
+    resizeCountryMap();
     return;
   }
-  const target = photorealTarget();
-  paintQuota();
-  if (!target) return;
-  await showPhotoreal(node, target, { skipFly: split });
+  try {
+    await showEarth(node);
+  } catch (error) {
+    console.error(error);
+    const boot = document.querySelector("#boot");
+    if (boot) {
+      boot.hidden = false;
+      boot.textContent = t("webgl");
+    }
+    return;
+  }
   resizeCountryMap();
   resizePhotoreal();
-  if (split) {
-    requestAnimationFrame(() => {
-      resizeCountryMap();
-      resizePhotoreal();
-      syncSplitFromMap();
-    });
-  }
-  paintQuota();
+  requestAnimationFrame(() => {
+    resizeCountryMap();
+    resizePhotoreal();
+    syncSplitFromMap();
+  });
 }
 
 function paintQuota() {
   const usage = getQuotaUsage();
   const tile = getTileState();
-  const active = tilesActive();
+  const active = earthVisible();
   const note = document.querySelector("#quota-note");
   const warn = document.querySelector("#quota-warn");
   const overlay = document.querySelector("#tiles-overlay");
@@ -664,9 +668,39 @@ function escape(value) {
 function render({ panel = true, street = panel } = {}) {
   paintChrome();
   paintResults();
-  if (state.route.view !== "country") return;
   const country = store.byId.get(state.route.countryId);
-  if (!country) return;
+  if (!country) {
+    if (panel) {
+      renderWelcome(document.querySelector("#dossier"), {
+        sheetCollapsed: state.sheetCollapsed,
+        onToggleSheet: () => {
+          state.sheetCollapsed = !state.sheetCollapsed;
+          document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
+          const button = document.querySelector(".sheet-toggle");
+          if (button) button.textContent = state.sheetCollapsed ? t("sheetExpand") : t("sheetCollapse");
+          requestAnimationFrame(() => {
+            resizeCountryMap();
+            resizePhotoreal();
+          });
+        },
+      });
+    }
+    if (street) {
+      const point = focusPoint();
+      renderStreet(document.querySelector("#street"), {
+        mode: state.route.mode,
+        loading: state.loadingPhotos,
+        photos: state.photos,
+        index: state.photoIndex,
+        lat: point?.lat ?? 0,
+        lng: point?.lng ?? 0,
+        onPrev: () => stepPhoto(-1),
+        onNext: () => stepPhoto(1),
+        onPhotoError: dropPhoto,
+      });
+    }
+    return;
+  }
   if (panel) {
     const place = placeModel();
     renderDossier(document.querySelector("#dossier"), {
@@ -716,26 +750,25 @@ function render({ panel = true, street = panel } = {}) {
       index: state.photoIndex,
       lat: point?.lat ?? country.lat,
       lng: point?.lng ?? country.lng,
-      onPrev: () => {
-        const total = state.photos?.length || 0;
-        if (!total) return;
-        state.photoIndex = (state.photoIndex - 1 + total) % total;
-        render({ panel: false, street: true });
-      },
-      onNext: () => {
-        const total = state.photos?.length || 0;
-        if (!total) return;
-        state.photoIndex = (state.photoIndex + 1) % total;
-        render({ panel: false, street: true });
-      },
-      onPhotoError: () => {
-        if (!state.photos?.length) return;
-        state.photos.splice(state.photoIndex, 1);
-        state.photoIndex = Math.min(state.photoIndex, Math.max(0, state.photos.length - 1));
-        render({ panel: false, street: true });
-      },
+      onPrev: () => stepPhoto(-1),
+      onNext: () => stepPhoto(1),
+      onPhotoError: dropPhoto,
     });
   }
+}
+
+function stepPhoto(direction) {
+  const total = state.photos?.length || 0;
+  if (!total) return;
+  state.photoIndex = (state.photoIndex + direction + total) % total;
+  render({ panel: false, street: true });
+}
+
+function dropPhoto() {
+  if (!state.photos?.length) return;
+  state.photos.splice(state.photoIndex, 1);
+  state.photoIndex = Math.min(state.photoIndex, Math.max(0, state.photos.length - 1));
+  render({ panel: false, street: true });
 }
 
 async function boot() {
@@ -751,25 +784,8 @@ async function boot() {
     paintChrome();
     return;
   }
-  globeNode = document.querySelector("#globe");
-  const features = [...store.featuresById.values()];
-  const points = store.countries
-    .filter((country) => !country.hasShape && country.lat != null)
-    .map((country) => ({ id: country.id, name: country.name, nameZh: country.nameZh, lat: country.lat, lng: country.lng }));
-  try {
-    await mountGlobe(globeNode, {
-      features,
-      points,
-      onSelect: (id) => openCountry(id, {}, { fly: true }),
-    });
-  } catch (error) {
-    console.error(error);
-    document.querySelector("#boot").hidden = false;
-    document.querySelector("#boot").textContent = t("webgl");
-  }
   state.booting = false;
   onLocale(() => {
-    refreshGlobeLabels();
     state.story = null;
     state.cityStory = null;
     state.photos = null;
@@ -777,16 +793,16 @@ async function boot() {
     if (state.route.view === "country") {
       loadCountry();
       loadPlace();
-      if (state.route.mode === "street") loadPhotos();
     }
+    if (state.route.mode === "street") loadPhotos();
     const dialog = document.querySelector("#about");
     if (dialog.open) renderAbout(dialog);
     refreshOsmLabelLanguage();
     render();
-    resizeGlobe(globeNode);
+    resizeCountryMap();
+    resizePhotoreal();
   });
   applyRoute();
-  requestAnimationFrame(() => resizeGlobe(globeNode));
 }
 
 boot();

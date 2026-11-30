@@ -79,22 +79,26 @@ export function resizeCountryMap() {
 
 export function updateCountryMap(view) {
   pending = view;
-  if (!map || countryId !== view.country.id) {
+  const nextId = view.country?.id || "";
+  if (!map) {
     createMap(view);
     return;
   }
+  countryId = nextId;
   if (ready) apply(view);
 }
 
 function createMap(view) {
   destroyCountryMap();
-  countryId = view.country.id;
+  countryId = view.country?.id || "";
   const container = view.container;
+  const center = view.country ? [view.country.lng || 0, view.country.lat || 0] : [12, 18];
   map = new maplibregl.Map({
     container,
     style: STYLE,
-    center: [view.country.lng || 0, view.country.lat || 0],
-    zoom: 3,
+    center,
+    zoom: view.country ? 3 : 2,
+    minZoom: 1,
     attributionControl: true,
     hash: false,
     maxPitch: 78,
@@ -115,7 +119,6 @@ function createMap(view) {
   map.on("load", () => {
     ready = true;
     clearTimeout(failTimer);
-    addOutline(view.feature);
     map.resize();
     if (pending) apply(pending);
   });
@@ -137,8 +140,18 @@ function publishCamera(immediate) {
   else cameraTimer = window.setTimeout(emit, 220);
 }
 
-function addOutline(feature) {
-  if (!feature || map.getSource("wge-country")) return;
+function syncOutline(feature) {
+  if (!map?.isStyleLoaded?.()) return;
+  const existing = map.getSource("wge-country");
+  if (!feature) {
+    if (map.getLayer("wge-country-line")) map.removeLayer("wge-country-line");
+    if (existing) map.removeSource("wge-country");
+    return;
+  }
+  if (existing) {
+    existing.setData(feature);
+    return;
+  }
   map.addSource("wge-country", { type: "geojson", data: feature });
   const before = map.getStyle().layers.find((layer) => layer.type === "symbol")?.id;
   const layer = {
@@ -159,8 +172,21 @@ function apply(view) {
   if (sig === lastSig) return;
   lastSig = sig;
   syncMarkers(view);
+  syncOutline(view.feature);
+  if (view.preserveView) return;
   const duration = prefersReducedMotion() ? 0 : 850;
   map.setMaxPitch(0);
+  if (!view.country) {
+    map.easeTo({
+      center: [12, 18],
+      zoom: 2,
+      pitch: 0,
+      bearing: 0,
+      duration,
+      essential: true,
+    });
+    return;
+  }
   const target = view.focus;
   if (target) {
     map.easeTo({
@@ -204,7 +230,7 @@ function apply(view) {
 
 function signature(view) {
   const focus = view.focus ? `${view.focus.lat.toFixed(4)},${view.focus.lng.toFixed(4)}` : "";
-  return `${view.country.id}|${focus}|${view.fitRequest}|${view.locale}`;
+  return `${view.country?.id || "world"}|${focus}|${view.fitRequest}|${view.locale}`;
 }
 
 function zoomFor(country) {
@@ -221,7 +247,7 @@ function syncMarkers(view) {
   markers.forEach((marker) => marker.remove());
   const next = [];
   const locale = getLocale();
-  for (const city of view.cities) {
+  for (const city of view.cities || []) {
     const active = view.activeCityId === city.id;
     const button = document.createElement("button");
     button.type = "button";

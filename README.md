@@ -1,8 +1,8 @@
 # World Globe Explorer
 
-A static atlas for learning about the world's countries and cities. Spin a Cesium globe, open a country, and switch between a flat map, street-level photos, and Google’s photorealistic 3D tiles.
+A static atlas for learning about the world's countries and cities. It opens on a split view: a flat map beside a free Cesium globe. Zoom to a country or city and the globe switches to Google’s photorealistic 3D tiles. You can also switch to a single map, a single 3D view, or street photos.
 
-The interface is English by default. Traditional Chinese (`zh-TW`) is included and can be extended from `src/i18n.js`. The site is static files. The only key is a public Map Tiles browser key, restricted to `https://thwang40.github.io/*`, and it is used only after you open 3D or Split.
+The interface is English by default. Traditional Chinese (`zh-TW`) is included and can be extended from `src/i18n.js`. The site is static files. The only key is a public Map Tiles browser key, restricted to `https://thwang40.github.io/*`. It is used only after the 3D view is zoomed to country or city level.
 
 ## Run locally
 
@@ -31,7 +31,7 @@ npm run preview
 | Globe engine | [CesiumJS](https://cesium.com/platform/cesiumjs/) | No Cesium ion token. |
 | Globe imagery | Natural Earth II via [OpenFreeMap](https://openfreemap.org/) | Keyless shaded relief, zoom 0–6. Does not call Google. |
 | Flat map | [OpenFreeMap](https://openfreemap.org/) Liberty | OpenStreetMap data, no key. |
-| 3D mode | [Google Photorealistic 3D Tiles](https://developers.google.com/maps/documentation/tile/3d-tiles) | Loaded only after you choose 3D or Split. One root request per page visit. |
+| 3D view | [Google Photorealistic 3D Tiles](https://developers.google.com/maps/documentation/tile/3d-tiles) | Loaded only after the split or 3D view is zoomed to country or city level. One root request per page visit. |
 | Street photos | [Panoramax](https://panoramax.fr/) | Public street-level photos when any exist within about 20 km. |
 | Street View | Google Maps URLs | Opens in a new tab. No key. |
 | Flags | [flagcdn](https://flagcdn.com/) | |
@@ -42,7 +42,7 @@ Google's old keyless Street View embed (`output=svembed`) currently returns 404,
 
 ## Google 3D quota
 
-3D mode requests `https://tile.googleapis.com/v1/3dtiles/root.json`. That root request is the billable event. It starts a session of at least three hours of tile streaming, and the tiles inside the session are not billed again. This app requests the root once per page, the first time you open 3D mode, then reuses that tileset when you move between cities.
+The 3D pane requests `https://tile.googleapis.com/v1/3dtiles/root.json` only after you zoom to a country or city (map zoom about 5.5 or closer). At world scale the pane is a free globe image and does not call Google. That root request is the billable event. It starts a session of at least three hours of tile streaming, and the tiles inside the session are not billed again. This app requests the root once per page, the first time the view gets that close, then reuses that tileset if you zoom back out and in again.
 
 The free cap is **1,000 root requests per calendar month** for the Enterprise SKU **Map Tiles API: Photorealistic 3D Tiles** (`C6E1-98B2-DBD0`). Above that, the list price is USD 6.00 per 1,000. Sources, checked 2026-11-30:
 
@@ -52,7 +52,7 @@ The free cap is **1,000 root requests per calendar month** for the Enterprise SK
 
 The counter stores `{ month, count }` in `localStorage` under `wge-google-3d-quota`. It is this browser only. A warning appears at 800 loads, 80% of the free cap. A root request that fails is not counted. The counter and the warning both link to the Map Tiles usage and quota pages for GCP project `bjcadweb` (BJCadWeb).
 
-Split puts the flat map on the left and the 3D tiles on the right (stacked on a narrow phone). Panning, zooming, or rotating the flat map moves the 3D camera to the same center: zoom sets the camera distance, bearing sets the heading, and the pitch stays oblique. Dragging in 3D moves the flat map as well. Split reuses the 3D tileset, so it does not send another root request.
+The homepage is that split view. The flat map is on the left and the globe or 3D tiles are on the right (stacked on a narrow phone). Panning, zooming, or rotating the flat map moves the 3D camera to the same center. Dragging in 3D moves the flat map as well. Zooming out returns to the free globe without another root request.
 
 3D place names come from OpenStreetMap through public Overpass servers. They are not part of the Google tiles. The Labels control hides them. Names use `name:en` or `name:zh-Hant` when those tags exist, and the query is cached while you pan.
 
