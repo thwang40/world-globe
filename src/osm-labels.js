@@ -13,7 +13,8 @@ const cache = new Map();
 let viewer = null;
 let enabled = true;
 let timer = 0;
-let requestToken = 0;
+let flight = null;
+let wantedKey = "";
 let features = [];
 let creditAdded = false;
 
@@ -315,17 +316,35 @@ async function refresh() {
   const band = bandFor(center.height);
   const box = bboxAround(center.lat, center.lng, center.height);
   const key = `${band}|${box.south.toFixed(2)}|${box.west.toFixed(2)}|${box.north.toFixed(2)}|${box.east.toFixed(2)}`;
-  const token = ++requestToken;
-  let next = cache.get(key);
-  if (!next) {
-    const elements = await fetchOverpass(queryFor(band, box));
-    if (token !== requestToken || !enabled) return;
-    if (!elements) return;
-    next = parseElements(elements, center);
-    cache.set(key, next);
-    if (cache.size > CACHE_LIMIT) cache.delete(cache.keys().next().value);
+  wantedKey = key;
+  if (cache.has(key)) {
+    features = cache.get(key);
+    draw(features);
+    noteCount(box, center, "cache", features.length);
+    return;
   }
-  if (token !== requestToken || !enabled) return;
+  if (flight) return;
+  const query = queryFor(band, box);
+  flight = fetchOverpass(query).finally(() => {
+    flight = null;
+  });
+  const elements = await flight;
+  if (!enabled) return;
+  if (!elements) {
+    if (wantedKey !== key) void refresh();
+    return;
+  }
+  const next = parseElements(elements, center);
+  cache.set(key, next);
+  if (cache.size > CACHE_LIMIT) cache.delete(cache.keys().next().value);
   features = next;
   draw(features);
+  noteCount(box, center, elements.length, next.length);
+  if (wantedKey !== key) void refresh();
+}
+
+function noteCount(box, center, raw, kept) {
+  const button = document.querySelector("#label-toggle");
+  if (!button) return;
+  button.dataset.count = `${box.south.toFixed(3)},${box.west.toFixed(3)} h=${Math.round(center.height)} raw=${raw} kept=${kept} shown=${viewer?.entities?.values?.length ?? 0}`;
 }
