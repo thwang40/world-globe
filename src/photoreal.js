@@ -348,11 +348,11 @@ export function aimStreetLevel(lat, lng, headingDeg, { animate = false } = {}) {
   const Cesium = window.Cesium;
   if (!viewer || viewer.isDestroyed?.() || !Cesium || lat == null) return;
   const heading = wrapDegrees(headingDeg);
-  const back = offsetMeters(lat, lng, heading + 180, 42);
-  const destination = Cesium.Cartesian3.fromDegrees(back.lng, back.lat, 24);
+  const back = offsetMeters(lat, lng, heading + 180, 18);
+  const destination = Cesium.Cartesian3.fromDegrees(back.lng, back.lat, 70);
   const orientation = {
     heading: Cesium.Math.toRadians(heading),
-    pitch: Cesium.Math.toRadians(-20),
+    pitch: Cesium.Math.toRadians(-32),
     roll: 0,
   };
   const node = document.querySelector("#photoreal");
