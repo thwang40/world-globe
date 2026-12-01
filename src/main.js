@@ -426,7 +426,7 @@ function shell() {
     }
   });
   watchPhotorealCamera((info) => {
-    if (!earthVisible() || (streetFollows() && coneHeading != null)) return;
+    if (!earthVisible()) return;
     const width = document.querySelector("#map")?.clientWidth || document.querySelector("#photoreal")?.clientWidth || 640;
     const camera = readPhotorealCamera(width);
     if (!camera) return;
