@@ -23,6 +23,7 @@ let resizeObserver = null;
 let suppressUserSync = 0;
 let liveSyncTimer = 0;
 let endKick = 0;
+let framedOnce = false;
 
 export function getTileState() {
   if (!tilesWanted) return { phase: "idle", errorKind: "" };
@@ -85,13 +86,13 @@ function frameGlobe() {
   const height = canvas.clientHeight;
   if (width < 2 || height < 2) return;
   viewer.resize();
-  const hit = viewer.camera.pickEllipsoid(new Cesium.Cartesian2(width / 2, height / 2), Cesium.Ellipsoid.WGS84);
-  const altitude = viewer.camera.positionCartographic?.height ?? 0;
-  const closeToGround = tilesWanted && altitude < 2_000_000;
-  const recentlyAimed = Date.now() - aimedAt < 1200;
-  if (!hit && !closeToGround && !recentlyAimed) {
-    viewer.camera.cancelFlight?.();
-    viewer.camera.setView({ destination: Cesium.Cartesian3.fromDegrees(12, 18, 18_000_000) });
+  if (!framedOnce) {
+    const hit = viewer.camera.pickEllipsoid(new Cesium.Cartesian2(width / 2, height / 2), Cesium.Ellipsoid.WGS84);
+    const recentlyAimed = Date.now() - aimedAt < 1200;
+    if (!hit && !recentlyAimed) {
+      viewer.camera.setView({ destination: Cesium.Cartesian3.fromDegrees(12, 18, 18_000_000) });
+    }
+    framedOnce = true;
   }
   if (!tilesWanted || !tileset?.show || !tilesPainted) viewer.scene.globe.show = true;
   viewer.scene.requestRender();
