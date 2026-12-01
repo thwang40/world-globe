@@ -43,8 +43,20 @@ export function bindPlaceSearch(root, { onDirections } = {}) {
   const input = root.querySelector("#place-input");
   const list = root.querySelector("#place-suggest");
   const card = root.querySelector("#place-card");
+  document.body.append(list);
   let items = [];
   let cursor = -1;
+
+  const anchorList = () => {
+    const box = input.closest(".gsearch")?.getBoundingClientRect();
+    if (!box || list.hidden) return;
+    const width = Math.max(160, Math.min(box.width, window.innerWidth - 16));
+    const left = Math.max(8, Math.min(box.left, window.innerWidth - width - 8));
+    list.style.left = `${left}px`;
+    list.style.top = `${Math.round(box.bottom + 6)}px`;
+    list.style.width = `${width}px`;
+    list.style.maxHeight = `${Math.max(140, Math.min(320, window.innerHeight - box.bottom - 12))}px`;
+  };
 
   const closeList = () => {
     list.hidden = true;
@@ -63,6 +75,7 @@ export function bindPlaceSearch(root, { onDirections } = {}) {
     }
     list.hidden = false;
     input.setAttribute("aria-expanded", "true");
+    anchorList();
     if (message) {
       list.innerHTML = `<li class="place-message">${escapeHtml(message)}</li>`;
       return;
@@ -167,6 +180,11 @@ export function bindPlaceSearch(root, { onDirections } = {}) {
       if (!list.contains(document.activeElement)) closeList();
     }, 150);
   });
+  list.addEventListener("mousedown", (event) => event.preventDefault());
+  window.addEventListener("resize", anchorList);
+  root.addEventListener("scroll", anchorList, true);
+  const searchBox = input.closest(".gsearch");
+  if (searchBox) new ResizeObserver(anchorList).observe(searchBox);
   root.querySelector("#place-form").addEventListener("submit", (event) => event.preventDefault());
   root.querySelector("#place-clear")?.addEventListener("click", () => clearSearch());
   root.querySelector("#gpanel-tab")?.addEventListener("click", () => {
