@@ -1169,8 +1169,8 @@ function paintResults() {
   const results = state.resultsOpen ? currentResults() : [];
   search.setAttribute("aria-expanded", results.length ? "true" : "false");
   const query = state.query.trim();
-  list.hidden = !query;
-  if (!query) {
+  list.hidden = !query || !state.resultsOpen;
+  if (!query || !state.resultsOpen) {
     list.innerHTML = "";
     return;
   }
