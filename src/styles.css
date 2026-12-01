@@ -797,7 +797,16 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
   }
   .map-stage.is-split {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: minmax(120px, var(--split-top, 1fr)) 10px minmax(120px, var(--split-bottom, 1fr));
+    grid-template-rows: minmax(0, var(--split-top, 1fr)) 10px minmax(0, var(--split-bottom, 1fr));
+  }
+  .map-stage.is-split #split-handle { z-index: 12; }
+  .map-stage.is-split #split-handle::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -14px;
+    bottom: -14px;
   }
   .map-stage.is-split #split-handle { cursor: row-resize; }
   .map-stage.is-split .place-search,
