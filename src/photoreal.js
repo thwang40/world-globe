@@ -13,8 +13,10 @@ let viewer = null;
 let tileset = null;
 let loading = null;
 let tilesWanted = false;
+let tilesPainted = false;
 let failedKind = "";
 let flightToken = 0;
+let aimedAt = 0;
 let ignoreMoveEnd = false;
 let onUserCamera = null;
 let resizeObserver = null;
@@ -49,19 +51,44 @@ export async function showEarth(container) {
     viewer.resolutionScale = window.innerWidth < 800 ? 0.7 : 0.9;
     viewer.scene.globe.enableLighting = false;
     viewer.scene.globe.show = true;
+    viewer.scene.globe.baseColor = Cesium.Color.fromCssColorString("#1a4c7c");
     viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#07141c");
     viewer.scene.skyAtmosphere.show = true;
     viewer.camera.setView({ destination: Cesium.Cartesian3.fromDegrees(12, 18, 18_000_000) });
+    viewer.scene.globe.tileLoadProgressEvent.addEventListener(() => viewer.scene.requestRender());
     bindOsmLabels(viewer);
     viewer.camera.moveEnd.addEventListener(onCameraIdle);
     resizeObserver?.disconnect();
     resizeObserver = new ResizeObserver(() => resizePhotoreal());
     resizeObserver.observe(container);
   }
+  if (!tilesWanted || !tileset?.show) viewer.scene.globe.show = true;
   viewer.useDefaultRenderLoop = true;
   viewer.resize();
-  viewer.scene.requestRender();
+  frameGlobe();
+  window.setTimeout(frameGlobe, 120);
+  window.setTimeout(frameGlobe, 500);
   markTiles();
+}
+
+function frameGlobe() {
+  const Cesium = window.Cesium;
+  if (!viewer || viewer.isDestroyed?.() || !Cesium) return;
+  const canvas = viewer.scene.canvas;
+  const width = canvas.clientWidth;
+  const height = canvas.clientHeight;
+  if (width < 2 || height < 2) return;
+  viewer.resize();
+  const hit = viewer.camera.pickEllipsoid(new Cesium.Cartesian2(width / 2, height / 2), Cesium.Ellipsoid.WGS84);
+  const altitude = viewer.camera.positionCartographic?.height ?? 0;
+  const closeToGround = tilesWanted && altitude < 2_000_000;
+  const recentlyAimed = Date.now() - aimedAt < 1200;
+  if (!hit && !closeToGround && !recentlyAimed) {
+    viewer.camera.cancelFlight?.();
+    viewer.camera.setView({ destination: Cesium.Cartesian3.fromDegrees(12, 18, 18_000_000) });
+  }
+  if (!tilesWanted || !tileset?.show || !tilesPainted) viewer.scene.globe.show = true;
+  viewer.scene.requestRender();
 }
 
 function markTiles() {
@@ -80,7 +107,7 @@ export function setCityTiles(enabled) {
       ensureTiles();
       if (tileset) {
         tileset.show = failedKind !== "restricted";
-        viewer.scene.globe.show = failedKind === "restricted";
+        viewer.scene.globe.show = !(tileset.show && tilesPainted);
       } else {
         viewer.scene.globe.show = true;
       }
@@ -103,22 +130,28 @@ function ensureTiles() {
   )
     .then((created) => {
       tileset = created;
+      tilesPainted = false;
       viewer.scene.primitives.add(tileset);
       recordRootLoad();
       tileset.show = tilesWanted && failedKind !== "restricted";
-      viewer.scene.globe.show = !tileset.show;
+      viewer.scene.globe.show = true;
       markTiles();
       tileset.tileFailed.addEventListener((event) => {
         const kind = errorKind(event?.error || event);
         if (kind === "restricted") {
           failedKind = kind;
+          tilesPainted = false;
           tileset.show = false;
           viewer.scene.globe.show = true;
+          viewer.scene.requestRender();
         }
       });
       failedKind = "";
       tileset.initialTilesLoaded.addEventListener(() => {
+        tilesPainted = true;
+        if (tilesWanted && tileset?.show) viewer.scene.globe.show = false;
         if (tilesWanted) refreshOsmLabels();
+        viewer.scene.requestRender();
       });
       viewer.scene.requestRender();
     })
@@ -173,7 +206,12 @@ export function watchPhotorealCamera(listener) {
 export function aimPhotoreal(camera, { animate = true } = {}) {
   const Cesium = window.Cesium;
   if (!viewer || viewer.isDestroyed?.() || !Cesium || camera?.lat == null) return;
+  aimedAt = Date.now();
   const width = camera.width || viewer.scene.canvas.clientWidth;
+  if (width < 2 || viewer.scene.canvas.clientHeight < 2) {
+    window.setTimeout(() => aimPhotoreal(camera, { animate: false }), 80);
+    return;
+  }
   const current = readPhotorealCamera(width);
   if (current && nearlySame(camera, current)) return;
   const range = rangeForZoom(camera.zoom, camera.lat, width);
@@ -340,13 +378,13 @@ export function resizePhotoreal() {
   }
   resizeTries = 0;
   if (!viewer.useDefaultRenderLoop) viewer.useDefaultRenderLoop = true;
-  viewer.resize();
-  viewer.scene.requestRender();
+  frameGlobe();
 }
 
 export function aimStreetLevel(lat, lng, headingDeg, { animate = false } = {}) {
   const Cesium = window.Cesium;
   if (!viewer || viewer.isDestroyed?.() || !Cesium || lat == null) return;
+  aimedAt = Date.now();
   const heading = wrapDegrees(headingDeg);
   const back = offsetMeters(lat, lng, heading + 180, 18);
   const destination = Cesium.Cartesian3.fromDegrees(back.lng, back.lat, 70);
@@ -402,6 +440,7 @@ function offsetMeters(lat, lng, bearingDeg, meters) {
 
 export async function retryPhotoreal(container) {
   failedKind = "";
+  tilesPainted = false;
   loading = null;
   if (tileset && viewer) {
     viewer.scene.primitives.remove(tileset);

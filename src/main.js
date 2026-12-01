@@ -322,7 +322,9 @@ function shell() {
   });
   document.querySelector("#search-form").addEventListener("submit", (event) => {
     event.preventDefault();
-    chooseResult(state.activeResult >= 0 ? state.activeResult : 0);
+    const results = currentResults();
+    if (results.length) chooseResult(state.activeResult >= 0 ? state.activeResult : 0);
+    else if (state.query.trim()) searchOnMap(state.query.trim());
   });
   const search = document.querySelector("#search");
   search.addEventListener("input", () => {
@@ -1148,13 +1150,27 @@ function paintMapProblem() {
   node.textContent = t("mapFail");
 }
 
+function searchOnMap(query) {
+  state.resultsOpen = false;
+  paintResults();
+  const panel = document.querySelector("#gpanel");
+  panel?.classList.remove("is-collapsed");
+  document.querySelector(".map-stage")?.classList.remove("is-gpanel-collapsed");
+  const input = document.querySelector("#place-input");
+  if (!input) return;
+  input.value = query;
+  input.dispatchEvent(new Event("input", { bubbles: true }));
+  input.focus();
+}
+
 function paintResults() {
   const list = document.querySelector("#results");
   const search = document.querySelector("#search");
   const results = state.resultsOpen ? currentResults() : [];
   search.setAttribute("aria-expanded", results.length ? "true" : "false");
-  list.hidden = results.length === 0;
-  if (!results.length) {
+  const query = state.query.trim();
+  list.hidden = !query;
+  if (!query) {
     list.innerHTML = "";
     return;
   }
@@ -1176,9 +1192,22 @@ function paintResults() {
       </li>`;
     })
     .join("");
+  if (!results.length) {
+    const empty = document.createElement("li");
+    empty.className = "place-message";
+    empty.textContent = t("noResults");
+    list.append(empty);
+  }
+  const place = document.createElement("li");
+  const placeButton = document.createElement("button");
+  placeButton.type = "button";
+  placeButton.textContent = t("searchOnMap", { query });
+  placeButton.addEventListener("click", () => searchOnMap(query));
+  place.append(placeButton);
+  list.append(place);
   if (state.activeResult >= 0) search.setAttribute("aria-activedescendant", `opt-${state.activeResult}`);
   else search.removeAttribute("aria-activedescendant");
-  list.querySelectorAll("button").forEach((button) => {
+  list.querySelectorAll("button[data-index]").forEach((button) => {
     button.addEventListener("click", () => chooseResult(Number(button.dataset.index)));
   });
 }

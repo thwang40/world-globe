@@ -47,6 +47,7 @@ function scoreCountry(country, query, tokens) {
   const cjk = /[\u3400-\u9fff]/.test(query);
   if ((query.length >= 2 || cjk) && (name.includes(query) || zh.includes(query) || country.search.includes(query))) return 74;
   if (tokens.length > 1 && tokens.every((token) => country.search.includes(token))) return 64;
+  if (tokens.some((token) => token.length >= 4 && (name.includes(token) || zh.includes(token) || country.search.includes(token)))) return 60;
   return 0;
 }
 
@@ -57,6 +58,8 @@ function scoreCity(city, query) {
   if (name.startsWith(query) || zh.startsWith(query)) return 82;
   const cjk = /[\u3400-\u9fff]/.test(query);
   if ((query.length >= 3 || cjk) && (name.includes(query) || zh.includes(query))) return 68;
+  const tokens = query.split(" ").filter((token) => token.length >= 3 || /[\u3400-\u9fff]/.test(token));
+  if (tokens.some((token) => name.startsWith(token) || zh.startsWith(token) || name.includes(token) || zh.includes(token))) return 62;
   return 0;
 }
 
