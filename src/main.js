@@ -389,19 +389,19 @@ function shell() {
   });
   watchMapCamera((camera) => {
     if (!camera) return;
-    if (streetLocks3d() && coneHeading != null) {
+    if (streetFollows() && coneHeading != null) {
       showViewCone(camera.lat, camera.lng, coneHeading);
       aimStreetLevel(camera.lat, camera.lng, coneHeading, { animate: false });
     } else if (earthVisible()) {
       const current = readPhotorealCamera(camera.width);
       if (!current || !nearlySameCamera(camera, current)) aimPhotoreal(camera, { animate: !prefersReducedMotion() });
-      if (!streetLocks3d()) hideViewCone();
+      if (!streetFollows()) hideViewCone();
     }
     updateCityTiles(camera.zoom);
     if (state.route.mode === "triple" || streetSplitOpen) scheduleStreetSync();
   });
   watchStreetPose((pose, reason) => {
-    if (!streetLocks3d() || !pose) return;
+    if (!streetFollows() || !pose) return;
     coneHeading = pose.yaw;
     showViewCone(pose.lat, pose.lng, pose.yaw);
     aimStreetLevel(pose.lat, pose.lng, pose.yaw, { animate: reason === "move" && !prefersReducedMotion() });
@@ -420,7 +420,7 @@ function shell() {
     }
   });
   watchPhotorealCamera(() => {
-    if (!earthVisible() || streetLocks3d()) return;
+    if (!earthVisible() || (streetFollows() && coneHeading != null)) return;
     const width = document.querySelector("#map")?.clientWidth || document.querySelector("#photoreal")?.clientWidth || 640;
     const camera = readPhotorealCamera(width);
     if (!camera) return;
@@ -815,10 +815,10 @@ let suppressStreet = 0;
 let coneHeading = null;
 let streetSplitOpen = false;
 
-function streetLocks3d() {
+function streetFollows() {
   const active = state.route.mode === "triple" || state.route.mode === "street" || streetSplitOpen;
   const zoom = readMapCamera()?.zoom ?? 0;
-  return active && coneHeading != null && zoom >= STREET_ZOOM - 0.5;
+  return active && zoom >= STREET_ZOOM - 0.5;
 }
 
 function streetClickMoves() {
