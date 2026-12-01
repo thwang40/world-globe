@@ -1,18 +1,19 @@
 import "./styles.css";
 import { loadArticle, nearestPhotos, reverseGeocode } from "./api.js";
 import { googleReverse, getGeoQuota, onGeoQuota } from "./geocode.js";
-import { closeStreetView, openStreetView } from "./street-view.js";
+import { closeStreetView, openStreetView, streetCovers, watchStreetPose } from "./street-view.js";
 import { getStreetQuota, onStreetQuota } from "./streetview.js";
 import { bindClocks, getTzQuota, onTzQuota } from "./timezone.js";
 import { countryAtPoint, loadData, searchPlaces, store } from "./data.js";
 import { getLocale, initLocale, onLocale, setLocale, t } from "./i18n.js";
 import { bindLayout, layoutPanelHidden } from "./layout.js";
+import { applyTripleLayout, bindTripleLayout } from "./triple-layout.js";
 import { get2dQuota, on2dQuota } from "./google-2d.js";
 import { bindPlaceSearch } from "./place-search.js";
 import { getPlacesQuota, onPlacesQuota } from "./places.js";
 import { bindRoutePanel, openRoutePanel } from "./route-panel.js";
 import { getRoutesQuota, onRoutesQuota } from "./routes.js";
-import { easeMapCamera, getBasemap, onBasemap, onGoogleCopyright, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, showAddressPopup, updateCountryMap, watchMapCamera } from "./mapview.js";
+import { easeMapCamera, getBasemap, hideViewCone, onBasemap, onGoogleCopyright, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, showAddressPopup, showViewCone, updateCountryMap, watchMapCamera } from "./mapview.js";
 import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
 import { CITY_TILE_ZOOM, aimPhotoreal, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
 import { getQuotaUsage } from "./quota.js";
@@ -82,9 +83,14 @@ function shell() {
     <div id="stage">
       <section id="country-view">
         <div id="country-layout" class="country-layout">
-          <div class="map-stage is-split">
+          <div class="map-stage is-split" data-mode="split">
+            <section class="view-pane" data-pane="map">
+              <header class="pane-bar">
+                <button type="button" class="pane-drag" data-pane-drag="map"><span class="material-symbols-outlined">drag_indicator</span><span data-i18n="paneMap"></span></button>
+                <button type="button" class="pane-shift" data-pane-shift="map" data-i18n="paneMove"></button>
+              </header>
+              <div class="pane-body">
             <div id="map"></div>
-            <div id="split-handle" class="pane-handle" role="separator" aria-orientation="vertical" tabindex="0"></div>
             <div id="gpanel" class="gpanel">
               <form id="place-form" class="gsearch" role="search">
                 <span class="material-symbols-outlined" aria-hidden="true">search</span>
@@ -167,12 +173,36 @@ function shell() {
               <img id="google-logo" alt="Google Maps" width="86" height="18" />
               <span id="google-copy"></span>
             </div>
+            <p id="map-problem" class="map-problem" hidden></p>
+              </div>
+            </section>
+            <div id="split-handle" class="pane-handle" role="separator" aria-orientation="vertical" tabindex="0"></div>
+            <section class="view-pane" data-pane="street">
+              <header class="pane-bar">
+                <button type="button" class="pane-drag" data-pane-drag="street"><span class="material-symbols-outlined">drag_indicator</span><span data-i18n="paneStreet"></span></button>
+                <button type="button" class="pane-shift" data-pane-shift="street" data-i18n="paneMove"></button>
+              </header>
+              <div class="pane-body">
+                <div id="street" hidden></div>
+                <p id="sv-hint" class="sv-hint" hidden></p>
+              </div>
+            </section>
+            <div class="triple-handle" data-split="0" role="separator" aria-orientation="vertical" tabindex="0"></div>
+            <section class="view-pane" data-pane="photo">
+              <header class="pane-bar">
+                <button type="button" class="pane-drag" data-pane-drag="photo"><span class="material-symbols-outlined">drag_indicator</span><span data-i18n="pane3d"></span></button>
+                <button type="button" class="pane-shift" data-pane-shift="photo" data-i18n="paneMove"></button>
+              </header>
+              <div class="pane-body">
             <div id="photoreal" hidden></div>
             <div id="tiles-overlay" class="tiles-overlay" hidden>
               <p id="tiles-message"></p>
               <button id="tiles-retry" class="btn primary" type="button" data-i18n="retry"></button>
             </div>
             <button id="label-toggle" class="label-toggle" type="button" hidden data-i18n="labelsToggle" aria-pressed="true"></button>
+              </div>
+            </section>
+            <div class="triple-handle" data-split="1" role="separator" aria-orientation="vertical" tabindex="0"></div>
             <p id="quota-warn" class="quota-warn" hidden>
               <span id="quota-warn-text"></span>
               <span id="quota-2d-warn-text"></span>
@@ -199,8 +229,6 @@ function shell() {
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
               </span>
             </p>
-            <div id="street" hidden></div>
-            <p id="map-problem" class="map-problem" hidden></p>
           </div>
           <div id="panel-handle" class="pane-handle panel-handle" role="separator" aria-orientation="vertical" tabindex="0"></div>
           <aside id="dossier" class="dossier"></aside>
@@ -219,6 +247,7 @@ function shell() {
     ["street", "modeStreet"],
     ["3d", "mode3d"],
     ["split", "modeSplit"],
+    ["triple", "modeTriple"],
   ]) {
     const button = document.createElement("button");
     button.type = "button";
@@ -363,6 +392,25 @@ function shell() {
       if (!current || !nearlySameCamera(camera, current)) aimPhotoreal(camera, { animate: !prefersReducedMotion() });
     }
     updateCityTiles(camera.zoom);
+    if (state.route.mode === "triple") {
+      showViewCone(camera.lat, camera.lng, coneHeading ?? camera.bearing);
+      scheduleStreetSync();
+    } else hideViewCone();
+  });
+  watchStreetPose((pose, reason) => {
+    if (state.route.mode !== "triple" || !pose) return;
+    coneHeading = pose.yaw;
+    showViewCone(pose.lat, pose.lng, pose.yaw);
+    const camera = readMapCamera();
+    const zoom = Math.max(camera?.zoom || 16, 16);
+    aimPhotoreal({ lat: pose.lat, lng: pose.lng, zoom, bearing: pose.yaw, width: camera?.width }, { animate: reason === "move" && !prefersReducedMotion() });
+    if (reason === "move") {
+      suppressStreet += 1;
+      easeMapCamera({ lat: pose.lat, lng: pose.lng, zoom, bearing: camera?.bearing || 0 }, { animate: !prefersReducedMotion() });
+      window.setTimeout(() => {
+        suppressStreet = Math.max(0, suppressStreet - 1);
+      }, 900);
+    }
   });
   watchPhotorealCamera(() => {
     if (!earthVisible()) return;
@@ -525,6 +573,7 @@ function applyRoute() {
     if (countryChanged || placeChanged) loadPlace();
   }
   if (next.mode === "street" && (countryChanged || placeChanged || modeChanged)) loadPhotos();
+  if (next.mode === "triple") scheduleStreetSync();
   const country = store.byId.get(next.countryId);
   const label = country ? primaryName(country, getLocale()) : t("appName");
   document.title = next.view === "country" ? `${label} · ${t("appName")}` : t("appName");
@@ -717,6 +766,7 @@ function paintChrome() {
     const on = button.dataset.mode === state.route.mode;
     button.setAttribute("aria-checked", on ? "true" : "false");
     if (button.dataset.mode === "split") button.setAttribute("aria-label", t("modeSplitHint"));
+    if (button.dataset.mode === "triple") button.setAttribute("aria-label", t("modeTripleHint"));
   });
   document.querySelector("#back").hidden = state.route.view !== "country";
   const labelToggle = document.querySelector("#label-toggle");
@@ -740,7 +790,57 @@ function paintChrome() {
 }
 
 function earthVisible() {
-  return state.route.mode === "split" || state.route.mode === "3d";
+  return state.route.mode === "split" || state.route.mode === "3d" || state.route.mode === "triple";
+}
+
+const STREET_ZOOM = 15;
+let streetTimer = 0;
+let suppressStreet = 0;
+let coneHeading = null;
+
+function scheduleStreetSync() {
+  if (state.route.mode !== "triple") return;
+  clearTimeout(streetTimer);
+  streetTimer = window.setTimeout(() => {
+    void syncStreetFromMap();
+  }, 450);
+}
+
+async function syncStreetFromMap() {
+  if (state.route.mode !== "triple" || suppressStreet) return;
+  const camera = readMapCamera();
+  const hint = document.querySelector("#sv-hint");
+  const street = document.querySelector("#street");
+  if (!street) return;
+  if (!camera) {
+    streetTimer = window.setTimeout(() => {
+      void syncStreetFromMap();
+    }, 300);
+    return;
+  }
+  if (camera.zoom < STREET_ZOOM) {
+    if (hint) {
+      hint.hidden = false;
+      hint.textContent = t("svZoomHint");
+    }
+    return;
+  }
+  if (hint) hint.hidden = true;
+  if (streetCovers(camera.lat, camera.lng)) return;
+  street.hidden = false;
+  try {
+    const opened = await openStreetView(street, {
+      lat: camera.lat,
+      lng: camera.lng,
+      key: `${camera.lat.toFixed(4)},${camera.lng.toFixed(4)}`,
+    }, getLocale());
+    if (!opened && state.route.mode === "triple") {
+      street.innerHTML = `<p class="street-empty">${t("streetGoogleNone")}</p>`;
+    }
+  } catch (error) {
+    if (state.route.mode !== "triple") return;
+    street.innerHTML = `<p class="street-empty">${streetMessage(error)}</p>`;
+  }
 }
 
 function nearlySameCamera(a, b) {
@@ -780,13 +880,20 @@ function syncSplitFromMap(attempt = 0) {
 }
 
 async function syncEarth() {
-  const split = state.route.mode === "split";
+  const mode = state.route.mode;
+  const split = mode === "split";
+  const triple = mode === "triple";
   const node = document.querySelector("#photoreal");
   const stage = document.querySelector(".map-stage");
   if (!node || !stage) return;
+  stage.dataset.mode = mode || "split";
   stage.classList.toggle("is-split", split);
+  stage.classList.toggle("is-triple", triple);
   node.hidden = !earthVisible();
-  document.querySelector("#map").hidden = state.route.mode === "3d";
+  document.querySelector("#map").hidden = mode === "3d" || mode === "street";
+  const street = document.querySelector("#street");
+  if (street && mode !== "street" && mode !== "triple") street.hidden = true;
+  applyTripleLayout();
   if (!earthVisible()) {
     pausePhotoreal();
     updateCityTiles(null);
@@ -810,6 +917,7 @@ async function syncEarth() {
     resizeCountryMap();
     resizePhotoreal();
     syncSplitFromMap();
+    if (triple) scheduleStreetSync();
   });
 }
 
@@ -834,7 +942,7 @@ function paintBasemap() {
 }
 
 function mapVisiblePlaces() {
-  return state.route.mode === "2d" || state.route.mode === "split";
+  return state.route.mode === "2d" || state.route.mode === "split" || state.route.mode === "triple";
 }
 
 function paintQuota() {
@@ -1107,6 +1215,7 @@ async function boot() {
     resizePhotoreal();
   });
   bindLayout();
+  bindTripleLayout();
   applyRoute();
 }
 

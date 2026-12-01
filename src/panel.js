@@ -132,7 +132,7 @@ function countryHtml(model) {
       <nav class="chips" aria-label="${escapeHtml(t("facts"))}">
         ${chip("overview")}${chip("geography")}${chip("history")}${chip("cities")}
       </nav>
-      ${model.mode === "3d" || model.mode === "split" ? `<p class="callout">${escapeHtml(t("zoom3d"))}</p>` : ""}
+      ${model.mode === "3d" || model.mode === "split" || model.mode === "triple" ? `<p class="callout">${escapeHtml(t("zoom3d"))}</p>` : ""}
       <section id="sec-overview">
         <h2>${escapeHtml(t("overview"))}</h2>
         <div class="facts">
@@ -272,6 +272,10 @@ function cityRow(city, locale, activeId) {
 }
 
 export function renderStreet(root, model) {
+  if (model.mode === "triple") {
+    root.hidden = false;
+    return;
+  }
   root.hidden = model.mode !== "street";
   if (model.mode !== "street") return;
   if ((model.viewer === "google" || model.viewer === "loading") && model.key) {

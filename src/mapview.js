@@ -258,6 +258,26 @@ export function resizeCountryMap() {
   map?.resize();
 }
 
+let coneMarker = null;
+
+export function showViewCone(lat, lng, heading) {
+  if (!map || !Number.isFinite(lat) || !Number.isFinite(lng)) return;
+  if (!coneMarker) {
+    const element = document.createElement("div");
+    element.className = "view-cone";
+    coneMarker = new maplibregl.Marker({ element, rotationAlignment: "map", pitchAlignment: "map", anchor: "center" })
+      .setLngLat([lng, lat])
+      .addTo(map);
+  }
+  coneMarker.setLngLat([lng, lat]);
+  coneMarker.setRotation(Number.isFinite(heading) ? heading : 0);
+  coneMarker.getElement().hidden = false;
+}
+
+export function hideViewCone() {
+  coneMarker?.getElement() && (coneMarker.getElement().hidden = true);
+}
+
 let addressPopup = null;
 
 export function showAddressPopup(lat, lng, text) {

@@ -81,6 +81,8 @@ https://thwang40.github.io/world-globe/
 
 ## Layout
 
+Triple, in the header next to Split, shows the flat map, Google Street View, and the 3D view together. Street View loads only after you stop moving and only at street zoom (about 15 or closer). Drag a pane header to reorder it, drag a divider to resize, and double-click a divider to reset. The order and widths are stored under `wge-triple`. Split stays the default.
+
 Phones, foldables, tablets, and laptops share one layout. Below 980px the country notes sit in a bottom sheet with a control to show the map. Search, the language switch, and the map modes stay in the top bar. Below 700px, Split stacks the flat map above the 3D view, and the divider between them can be dragged up or down.
 
 Hide details collapses the profile so the map panes use the full width. Drag the divider between the flat map and the 3D view, or between the 3D view and the profile, to resize them. Double-click a divider to reset it. Widths and the hidden state are stored under `wge-layout`.

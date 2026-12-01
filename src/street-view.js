@@ -1,7 +1,11 @@
+import { haversine } from "./format.js";
 import { t } from "./i18n.js";
 import { chooseStreetZoom, ensureStreetSession, findStreetPano, panoramaGrid, recordStreetTile, streetMetadata, streetTileUrl } from "./streetview.js";
 
 let generation = 0;
+let activeMeta = null;
+let poseListener = null;
+let poseFrame = 0;
 
 export function closeStreetView(container) {
   generation += 1;
@@ -10,6 +14,20 @@ export function closeStreetView(container) {
     delete container.dataset.sv;
     delete container.dataset.viewer;
   }
+}
+
+export function watchStreetPose(listener) {
+  poseListener = listener;
+}
+
+export function streetCovers(lat, lng) {
+  if (!activeMeta || lat == null) return false;
+  return haversine(lat, lng, activeMeta.lat, activeMeta.lng) < 0.03;
+}
+
+function emitPose(pose, reason) {
+  cancelAnimationFrame(poseFrame);
+  poseFrame = requestAnimationFrame(() => poseListener?.(pose, reason));
 }
 
 export async function openStreetView(container, point, locale) {
@@ -44,7 +62,9 @@ async function mount(container, session, meta, gen) {
   if (gen !== generation) return;
   container.replaceChildren(stage);
   container.dataset.viewer = "google";
+  activeMeta = meta;
   const view = { yaw: Number(meta.heading) || 0, pitch: 0, fov: 80, meta, stitched };
+  const pose = () => ({ lat: view.meta.lat, lng: view.meta.lng, yaw: wrap(view.yaw) });
   const draw = () => paint(canvas, view, links, gen);
   const resize = () => {
     const rect = stage.getBoundingClientRect();
@@ -67,10 +87,13 @@ async function mount(container, session, meta, gen) {
     view.yaw = drag.yaw - (event.clientX - drag.x) * 0.18;
     view.pitch = clamp(drag.pitch + (event.clientY - drag.y) * 0.12, -55, 55);
     draw();
+    emitPose(pose(), "heading");
   });
   const endDrag = () => {
+    if (!drag) return;
     drag = null;
     stage.classList.remove("is-dragging");
+    emitPose(pose(), "heading");
   };
   stage.addEventListener("pointerup", endDrag);
   stage.addEventListener("pointercancel", endDrag);
@@ -87,6 +110,7 @@ async function mount(container, session, meta, gen) {
     else return;
     event.preventDefault();
     draw();
+    emitPose(pose(), "heading");
   });
   links.addEventListener("click", (event) => {
     const button = event.target.closest("[data-pano]");
@@ -105,9 +129,11 @@ async function walk(container, session, panoId, gen, view, draw, bar) {
   if (gen !== generation) return;
   view.meta = next;
   view.stitched = stitched;
+  activeMeta = next;
   view.yaw = Number(next.heading) || view.yaw;
   paintBar(bar, next);
   draw();
+  emitPose({ lat: next.lat, lng: next.lng, yaw: wrap(view.yaw) }, "move");
 }
 
 function paintBar(bar, meta) {
