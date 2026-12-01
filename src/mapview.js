@@ -215,6 +215,13 @@ export function fitRoute(path, onFramed) {
   });
 }
 
+export function mapPointAt(x, y) {
+  if (!map) return null;
+  const rect = map.getCanvas().getBoundingClientRect();
+  const point = map.unproject([x - rect.left, y - rect.top]);
+  return { lat: point.lat, lng: point.lng };
+}
+
 export function readMapCamera() {
   if (!map) return null;
   const center = map.getCenter();
@@ -260,18 +267,67 @@ export function resizeCountryMap() {
 
 let coneMarker = null;
 
+let coneDrop = null;
+let coverageToken = 0;
+
+export function onViewConeDrop(listener) {
+  coneDrop = listener;
+}
+
 export function showViewCone(lat, lng, heading) {
   if (!map || !Number.isFinite(lat) || !Number.isFinite(lng)) return;
   if (!coneMarker) {
     const element = document.createElement("div");
-    element.className = "view-cone";
-    coneMarker = new maplibregl.Marker({ element, rotationAlignment: "map", pitchAlignment: "map", anchor: "center" })
+    element.className = "pegman-marker";
+    element.innerHTML = `<span class="view-cone"></span>${pegmanSvg()}`;
+    element.dataset.heading = "0";
+    element.addEventListener("click", (event) => event.stopPropagation());
+    element.addEventListener("pointerdown", (event) => event.stopPropagation());
+    coneMarker = new maplibregl.Marker({ element, rotationAlignment: "map", pitchAlignment: "map", anchor: "center", draggable: true })
       .setLngLat([lng, lat])
       .addTo(map);
+    coneMarker.on("dragstart", () => {
+      void showStreetCoverage();
+    });
+    coneMarker.on("dragend", () => {
+      hideStreetCoverage();
+      const point = coneMarker.getLngLat();
+      coneDrop?.(point.lat, point.lng);
+    });
   }
+  const rotation = Number.isFinite(heading) ? ((heading % 360) + 360) % 360 : 0;
   coneMarker.setLngLat([lng, lat]);
-  coneMarker.setRotation(Number.isFinite(heading) ? heading : 0);
+  coneMarker.setRotation(rotation);
   coneMarker.getElement().hidden = false;
+  coneMarker.getElement().dataset.heading = String(Math.round(rotation));
+}
+
+export async function showStreetCoverage() {
+  if (!map) return;
+  const token = ++coverageToken;
+  try {
+    const session = await ensureGoogleSession("coverage", getLocale());
+    if (token !== coverageToken || !map.isStyleLoaded()) return;
+    watchGoogleTiles();
+    const tiles = [googleTileUrl(session)];
+    if (map.getSource("google-sv-coverage")) map.getSource("google-sv-coverage").setTiles(tiles);
+    else map.addSource("google-sv-coverage", { type: "raster", tiles, tileSize: 256, maxzoom: 22 });
+    if (!map.getLayer("google-sv-coverage")) {
+      map.addLayer({ id: "google-sv-coverage", type: "raster", source: "google-sv-coverage", paint: { "raster-opacity": 0.72 } });
+    }
+    map.setLayoutProperty("google-sv-coverage", "visibility", "visible");
+  } catch {
+    /* Coverage tiles are optional. A failed session just skips the blue highlight. */
+  }
+}
+
+export function hideStreetCoverage() {
+  coverageToken += 1;
+  if (map?.getLayer("google-sv-coverage")) map.setLayoutProperty("google-sv-coverage", "visibility", "none");
+}
+
+function pegmanSvg() {
+  return `<svg class="pegman-fig" viewBox="0 0 32 48" aria-hidden="true"><circle cx="16" cy="9" r="6.5" fill="#fbbc04" stroke="#202124" stroke-width="1.6"/><path d="M9 20h14l-1.6 16h-3.2l-2.2-9-2.2 9H10.6z" fill="#fbbc04" stroke="#202124" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
 }
 
 export function hideViewCone() {
@@ -455,7 +511,7 @@ function watchGoogleTiles() {
   if (!map || map._wgeGoogleCount) return;
   map._wgeGoogleCount = true;
   map.on("data", (event) => {
-    if (event.sourceId !== GOOGLE_LAYER || !event.tile || event.tile.state !== "loaded") return;
+    if ((event.sourceId !== GOOGLE_LAYER && event.sourceId !== "google-sv-coverage") || !event.tile || event.tile.state !== "loaded") return;
     if (countedTiles.has(event.tile)) return;
     countedTiles.add(event.tile);
     record2dTile();
@@ -474,7 +530,7 @@ function showGoogleBase(session) {
     map.addLayer({ id: GOOGLE_LAYER, type: "raster", source: GOOGLE_LAYER }, first);
   }
   for (const layer of map.getStyle().layers) {
-    if (layer.id === GOOGLE_LAYER || layer.id === "wge-country-line" || layer.id.startsWith("wge-routes")) continue;
+    if (layer.id === GOOGLE_LAYER || layer.id === "google-sv-coverage" || layer.id === "wge-country-line" || layer.id.startsWith("wge-routes")) continue;
     if (!hiddenBase.has(layer.id)) hiddenBase.set(layer.id, map.getLayoutProperty(layer.id, "visibility") || "visible");
     map.setLayoutProperty(layer.id, "visibility", "none");
   }

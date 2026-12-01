@@ -324,10 +324,80 @@ export function pausePhotoreal() {
   if (viewer && !viewer.isDestroyed?.()) viewer.useDefaultRenderLoop = false;
 }
 
+let resizeTries = 0;
+
 export function resizePhotoreal() {
   if (!viewer || viewer.isDestroyed?.()) return;
+  const container = viewer.container;
+  const width = container?.clientWidth || 0;
+  const height = container?.clientHeight || 0;
+  if (width < 2 || height < 2) {
+    if (resizeTries < 12) {
+      resizeTries += 1;
+      window.setTimeout(() => resizePhotoreal(), 60);
+    }
+    return;
+  }
+  resizeTries = 0;
+  if (!viewer.useDefaultRenderLoop) viewer.useDefaultRenderLoop = true;
   viewer.resize();
   viewer.scene.requestRender();
+}
+
+export function aimStreetLevel(lat, lng, headingDeg, { animate = false } = {}) {
+  const Cesium = window.Cesium;
+  if (!viewer || viewer.isDestroyed?.() || !Cesium || lat == null) return;
+  const heading = wrapDegrees(headingDeg);
+  const back = offsetMeters(lat, lng, heading + 180, 42);
+  const destination = Cesium.Cartesian3.fromDegrees(back.lng, back.lat, 24);
+  const orientation = {
+    heading: Cesium.Math.toRadians(heading),
+    pitch: Cesium.Math.toRadians(-20),
+    roll: 0,
+  };
+  const node = document.querySelector("#photoreal");
+  if (node) node.dataset.aim = `${lat.toFixed(4)},${lng.toFixed(4)},16.00,${Math.round(heading)}`;
+  ignoreMoveEnd = true;
+  viewer.camera.cancelFlight?.();
+  const apply = () => {
+    if (!viewer || viewer.isDestroyed?.()) return;
+    viewer.camera.setView({ destination, orientation });
+    viewer.scene.requestRender();
+    window.setTimeout(() => {
+      ignoreMoveEnd = false;
+    }, 400);
+  };
+  if (!animate || prefersReducedMotion()) {
+    apply();
+    return;
+  }
+  const token = ++flightToken;
+  viewer.camera.flyTo({
+    destination,
+    orientation,
+    duration: 0.55,
+    complete: () => {
+      if (token === flightToken) apply();
+    },
+  });
+}
+
+function wrapDegrees(value) {
+  return ((Number(value) || 0) % 360 + 360) % 360;
+}
+
+function offsetMeters(lat, lng, bearingDeg, meters) {
+  const radius = 6378137;
+  const distance = meters / radius;
+  const bearing = (bearingDeg * Math.PI) / 180;
+  const lat1 = (lat * Math.PI) / 180;
+  const lng1 = (lng * Math.PI) / 180;
+  const lat2 = Math.asin(Math.sin(lat1) * Math.cos(distance) + Math.cos(lat1) * Math.sin(distance) * Math.cos(bearing));
+  const lng2 = lng1 + Math.atan2(
+    Math.sin(bearing) * Math.sin(distance) * Math.cos(lat1),
+    Math.cos(distance) - Math.sin(lat1) * Math.sin(lat2),
+  );
+  return { lat: (lat2 * 180) / Math.PI, lng: (lng2 * 180) / Math.PI };
 }
 
 export async function retryPhotoreal(container) {

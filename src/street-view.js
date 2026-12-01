@@ -119,6 +119,7 @@ async function mount(container, session, meta, gen) {
   });
   paintBar(bar, view.meta);
   resize();
+  emitPose(pose(), "move");
   stage.focus({ preventScroll: true });
 }
 
@@ -199,7 +200,11 @@ function paint(canvas, view, links, gen) {
   const srcW = (view.fov / 360) * width;
   const srcH = Math.min(height, (vFov / 180) * height);
   const horizon = height * (1 - (Number(view.meta.tilt) || 90) / 180);
-  let sx = wrap(view.yaw) / 360 * width - srcW / 2;
+  // The panorama image is centered on metadata.heading (clockwise degrees from true north).
+  // view.yaw is the compass direction at the middle of the screen, not a raw image coordinate.
+  let sx = compassToImageX(view.yaw, view.meta.heading, width) - srcW / 2;
+  const street = document.querySelector("#street");
+  if (street) street.dataset.yaw = String(Math.round(wrap(view.yaw)));
   let sy = horizon - (view.pitch / 180) * height - srcH / 2;
   sy = clamp(sy, 0, Math.max(0, height - srcH));
   const source = view.stitched.canvas;
@@ -229,6 +234,13 @@ function paintLinks(links, view, gen) {
     button.style.left = `${50 + (delta / (view.fov / 2)) * 42}%`;
     links.append(button);
   });
+}
+
+function compassToImageX(yaw, panoHeading, width) {
+  let delta = wrap(yaw) - wrap(Number(panoHeading) || 0);
+  if (delta > 180) delta -= 360;
+  if (delta < -180) delta += 360;
+  return (0.5 + delta / 360) * width;
 }
 
 function shortest(heading, yaw) {

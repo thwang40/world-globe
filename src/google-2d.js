@@ -122,7 +122,8 @@ export async function ensureGoogleSession(kind, locale = getLocale()) {
   }
   const { language, region } = googleLocale(locale);
   const body = { mapType, language, region };
-  if (kind === "hybrid") body.layerTypes = ["layerRoadmap"];
+  if (kind === "coverage") body.layerTypes = ["layerStreetview"];
+  else if (kind === "hybrid") body.layerTypes = ["layerRoadmap"];
   const response = await fetch(`https://tile.googleapis.com/v1/createSession?key=${encodeURIComponent(GOOGLE_MAPS_API_KEY)}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },

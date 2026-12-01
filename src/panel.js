@@ -272,7 +272,7 @@ function cityRow(city, locale, activeId) {
 }
 
 export function renderStreet(root, model) {
-  if (model.mode === "triple") {
+  if (model.mode === "triple" || document.querySelector(".map-stage")?.classList.contains("is-street-open")) {
     root.hidden = false;
     return;
   }

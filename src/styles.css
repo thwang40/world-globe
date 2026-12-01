@@ -250,7 +250,45 @@ button { cursor: pointer; }
 .pane-body { position: relative; flex: 1 1 auto; min-width: 0; min-height: 0; }
 .pane-bar { display: none; }
 .map-stage.is-split .view-pane[data-pane="map"],
-.map-stage.is-split .view-pane[data-pane="photo"] { display: flex; flex-direction: column; }
+.map-stage.is-split .view-pane[data-pane="photo"] {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+.map-stage.is-split.is-street-open .view-pane[data-pane="photo"] { display: none; }
+.map-stage.is-split.is-street-open .view-pane[data-pane="street"] {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+.map-stage.is-split.is-street-open .view-pane[data-pane="street"] .pane-bar { display: flex; }
+.pane-body { height: 100%; }
+.pegman-control, .pegman-control.is-dragging {
+  width: 44px;
+  height: 56px;
+  padding: 4px;
+  border: 0;
+  border-radius: 8px 8px 12px 12px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  cursor: grab;
+  touch-action: none;
+}
+.pegman-control { position: absolute; z-index: 12; right: 8px; bottom: 88px; }
+.pegman-control svg, .pegman-fig { width: 28px; height: 40px; display: block; margin: 0 auto; }
+.pegman-control.is-dragging {
+  position: fixed;
+  z-index: 40;
+  transform: translate(-50%, -90%);
+  pointer-events: none;
+}
+.pegman-marker { width: 36px; height: 54px; display: grid; justify-items: center; }
+.pegman-marker .view-cone { position: absolute; top: 0; }
+.pegman-marker .pegman-fig { position: relative; z-index: 1; width: 22px; height: 32px; margin-top: 16px; }
 .map-stage[data-mode="2d"],
 .map-stage[data-mode="street"],
 .map-stage[data-mode="3d"] { display: flex; }
@@ -277,6 +315,7 @@ button { cursor: pointer; }
 .pane-drag, .pane-shift { border: 0; background: transparent; color: inherit; display: inline-flex; align-items: center; gap: 4px; min-height: 32px; font-weight: 600; }
 .pane-drag { cursor: grab; touch-action: none; }
 .pane-shift { font-size: 12px; color: #f3d7a1; }
+.triple-handle { display: none; }
 .map-stage.is-triple .triple-handle {
   display: block;
   flex: 0 0 10px;

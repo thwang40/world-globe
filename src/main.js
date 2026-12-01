@@ -13,9 +13,9 @@ import { bindPlaceSearch } from "./place-search.js";
 import { getPlacesQuota, onPlacesQuota } from "./places.js";
 import { bindRoutePanel, openRoutePanel } from "./route-panel.js";
 import { getRoutesQuota, onRoutesQuota } from "./routes.js";
-import { easeMapCamera, getBasemap, hideViewCone, onBasemap, onGoogleCopyright, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, showAddressPopup, showViewCone, updateCountryMap, watchMapCamera } from "./mapview.js";
+import { easeMapCamera, getBasemap, hideStreetCoverage, hideViewCone, mapPointAt, onBasemap, onGoogleCopyright, onViewConeDrop, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, showAddressPopup, showStreetCoverage, showViewCone, updateCountryMap, watchMapCamera } from "./mapview.js";
 import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
-import { CITY_TILE_ZOOM, aimPhotoreal, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
+import { CITY_TILE_ZOOM, aimPhotoreal, aimStreetLevel, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
 import { getQuotaUsage } from "./quota.js";
 import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel.js";
 import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
@@ -91,6 +91,7 @@ function shell() {
               </header>
               <div class="pane-body">
             <div id="map"></div>
+            <button type="button" id="pegman-control" class="pegman-control" draggable="false"></button>
             <div id="gpanel" class="gpanel">
               <form id="place-form" class="gsearch" role="search">
                 <span class="material-symbols-outlined" aria-hidden="true">search</span>
@@ -181,6 +182,7 @@ function shell() {
               <header class="pane-bar">
                 <button type="button" class="pane-drag" data-pane-drag="street"><span class="material-symbols-outlined">drag_indicator</span><span data-i18n="paneStreet"></span></button>
                 <button type="button" class="pane-shift" data-pane-shift="street" data-i18n="paneMove"></button>
+                <button type="button" id="street-close" class="pane-shift" hidden data-i18n="streetClose"></button>
               </header>
               <div class="pane-body">
                 <div id="street" hidden></div>
@@ -387,33 +389,38 @@ function shell() {
   });
   watchMapCamera((camera) => {
     if (!camera) return;
-    if (earthVisible()) {
+    if (streetLocks3d() && coneHeading != null) {
+      showViewCone(camera.lat, camera.lng, coneHeading);
+      aimStreetLevel(camera.lat, camera.lng, coneHeading, { animate: false });
+    } else if (earthVisible()) {
       const current = readPhotorealCamera(camera.width);
       if (!current || !nearlySameCamera(camera, current)) aimPhotoreal(camera, { animate: !prefersReducedMotion() });
+      if (!streetLocks3d()) hideViewCone();
     }
     updateCityTiles(camera.zoom);
-    if (state.route.mode === "triple") {
-      showViewCone(camera.lat, camera.lng, coneHeading ?? camera.bearing);
-      scheduleStreetSync();
-    } else hideViewCone();
+    if (state.route.mode === "triple" || streetSplitOpen) scheduleStreetSync();
   });
   watchStreetPose((pose, reason) => {
-    if (state.route.mode !== "triple" || !pose) return;
+    if (!streetLocks3d() || !pose) return;
     coneHeading = pose.yaw;
     showViewCone(pose.lat, pose.lng, pose.yaw);
-    const camera = readMapCamera();
-    const zoom = Math.max(camera?.zoom || 16, 16);
-    aimPhotoreal({ lat: pose.lat, lng: pose.lng, zoom, bearing: pose.yaw, width: camera?.width }, { animate: reason === "move" && !prefersReducedMotion() });
+    aimStreetLevel(pose.lat, pose.lng, pose.yaw, { animate: reason === "move" && !prefersReducedMotion() });
     if (reason === "move") {
+      const camera = readMapCamera();
       suppressStreet += 1;
-      easeMapCamera({ lat: pose.lat, lng: pose.lng, zoom, bearing: camera?.bearing || 0 }, { animate: !prefersReducedMotion() });
+      easeMapCamera({
+        lat: pose.lat,
+        lng: pose.lng,
+        zoom: Math.max(camera?.zoom || 16, 16),
+        bearing: camera?.bearing || 0,
+      }, { animate: !prefersReducedMotion() });
       window.setTimeout(() => {
         suppressStreet = Math.max(0, suppressStreet - 1);
       }, 900);
     }
   });
   watchPhotorealCamera(() => {
-    if (!earthVisible()) return;
+    if (!earthVisible() || streetLocks3d()) return;
     const width = document.querySelector("#map")?.clientWidth || document.querySelector("#photoreal")?.clientWidth || 640;
     const camera = readPhotorealCamera(width);
     if (!camera) return;
@@ -421,6 +428,9 @@ function shell() {
     if (!mapCamera || !nearlySameCamera(camera, mapCamera)) easeMapCamera(camera, { animate: !prefersReducedMotion() });
     updateCityTiles(camera.zoom);
   });
+  onViewConeDrop((lat, lng) => placeStreet(lat, lng));
+  bindPegmanControl();
+  document.querySelector("#street-close")?.addEventListener("click", () => closeSplitStreet());
   window.addEventListener("resize", () => {
     resizeCountryMap();
     resizePhotoreal();
@@ -603,6 +613,10 @@ function mapViewModel() {
       commit({ ...state.route, cityId, pin: null });
     },
     onPick: (lat, lng) => {
+      if (streetClickMoves()) {
+        placeStreet(lat, lng);
+        return;
+      }
       void showClickAddress(lat, lng);
       if (!state.route.countryId) {
         const found = countryAtPoint(lat, lng);
@@ -780,6 +794,8 @@ function paintChrome() {
   document.querySelector("#country-view").hidden = false;
   document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
   paintBasemap();
+  const pegman = document.querySelector("#pegman-control");
+  if (pegman) pegman.title = t("pegmanDrag");
   const panelToggle = document.querySelector("#panel-toggle");
   if (panelToggle) panelToggle.textContent = layoutPanelHidden() ? t("panelShow") : t("panelHide");
   const boot = document.querySelector("#boot");
@@ -797,6 +813,96 @@ const STREET_ZOOM = 15;
 let streetTimer = 0;
 let suppressStreet = 0;
 let coneHeading = null;
+let streetSplitOpen = false;
+
+function streetLocks3d() {
+  const active = state.route.mode === "triple" || state.route.mode === "street" || streetSplitOpen;
+  const zoom = readMapCamera()?.zoom ?? 0;
+  return active && coneHeading != null && zoom >= STREET_ZOOM - 0.5;
+}
+
+function streetClickMoves() {
+  return state.route.mode === "triple" || state.route.mode === "street" || streetSplitOpen;
+}
+
+function openSplitStreet() {
+  streetSplitOpen = true;
+  document.querySelector(".map-stage")?.classList.add("is-street-open");
+  const street = document.querySelector("#street");
+  if (street) street.hidden = false;
+  const close = document.querySelector("#street-close");
+  if (close) close.hidden = false;
+  window.setTimeout(() => resizePhotoreal(), 80);
+}
+
+function closeSplitStreet() {
+  streetSplitOpen = false;
+  coneHeading = null;
+  document.querySelector(".map-stage")?.classList.remove("is-street-open");
+  const street = document.querySelector("#street");
+  if (street && state.route.mode !== "street" && state.route.mode !== "triple") street.hidden = true;
+  const close = document.querySelector("#street-close");
+  if (close) close.hidden = true;
+  hideViewCone();
+  const camera = readMapCamera();
+  if (camera) aimPhotoreal(camera, { animate: !prefersReducedMotion() });
+  window.setTimeout(() => resizePhotoreal(), 80);
+}
+
+function placeStreet(lat, lng) {
+  if (state.route.mode === "2d" || state.route.mode === "street") commit({ ...state.route, mode: "split" });
+  if (state.route.mode === "split") openSplitStreet();
+  const camera = readMapCamera();
+  const zoom = Math.max(camera?.zoom || 0, 16);
+  suppressStreet += 1;
+  easeMapCamera({ lat, lng, zoom, bearing: camera?.bearing || 0 }, { animate: !prefersReducedMotion() });
+  const street = document.querySelector("#street");
+  const hint = document.querySelector("#sv-hint");
+  if (hint) hint.hidden = true;
+  if (street) street.hidden = false;
+  void openStreetView(street, { lat, lng, key: `${lat.toFixed(4)},${lng.toFixed(4)}` }, getLocale()).catch((error) => {
+    if (street) street.innerHTML = `<p class="street-empty">${streetMessage(error)}</p>`;
+  });
+  window.setTimeout(() => {
+    suppressStreet = Math.max(0, suppressStreet - 1);
+  }, 1200);
+}
+
+function bindPegmanControl() {
+  const button = document.querySelector("#pegman-control");
+  if (!button) return;
+  button.innerHTML = `<svg viewBox="0 0 32 48" aria-hidden="true"><circle cx="16" cy="9" r="6.5" fill="#fbbc04" stroke="#202124" stroke-width="1.6"/><path d="M9 20h14l-1.6 16h-3.2l-2.2-9-2.2 9H10.6z" fill="#fbbc04" stroke="#202124" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+  button.addEventListener("pointerdown", (event) => {
+    if (state.route.mode === "3d") return;
+    event.preventDefault();
+    if (state.route.mode === "street") commit({ ...state.route, mode: "triple" });
+    button.setPointerCapture?.(event.pointerId);
+    const ghost = button.cloneNode(true);
+    ghost.classList.add("is-dragging");
+    document.body.append(ghost);
+    const moveGhost = (pointer) => {
+      ghost.style.left = `${pointer.clientX}px`;
+      ghost.style.top = `${pointer.clientY}px`;
+    };
+    moveGhost(event);
+    void showStreetCoverage();
+    const move = (pointer) => moveGhost(pointer);
+    const up = (pointer) => {
+      button.removeEventListener("pointermove", move);
+      button.removeEventListener("pointerup", up);
+      ghost.remove();
+      hideStreetCoverage();
+      const map = document.querySelector("#map");
+      const rect = map?.getBoundingClientRect();
+      if (!rect || pointer.clientX < rect.left || pointer.clientX > rect.right || pointer.clientY < rect.top || pointer.clientY > rect.bottom) return;
+      const point = mapPointAt(pointer.clientX, pointer.clientY);
+      if (point) placeStreet(point.lat, point.lng);
+    };
+    button.addEventListener("pointermove", move);
+    button.addEventListener("pointerup", up);
+  });
+}
+
 
 function scheduleStreetSync() {
   if (state.route.mode !== "triple") return;
@@ -891,9 +997,16 @@ async function syncEarth() {
   stage.classList.toggle("is-triple", triple);
   node.hidden = !earthVisible();
   document.querySelector("#map").hidden = mode === "3d" || mode === "street";
+  if (mode !== "split") {
+    streetSplitOpen = false;
+    stage.classList.remove("is-street-open");
+  }
   const street = document.querySelector("#street");
-  if (street && mode !== "street" && mode !== "triple") street.hidden = true;
+  if (street && mode !== "street" && mode !== "triple" && !streetSplitOpen) street.hidden = true;
+  const closeStreet = document.querySelector("#street-close");
+  if (closeStreet) closeStreet.hidden = !streetSplitOpen;
   applyTripleLayout();
+  window.setTimeout(() => resizePhotoreal(), 120);
   if (!earthVisible()) {
     pausePhotoreal();
     updateCityTiles(null);
