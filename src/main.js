@@ -85,42 +85,78 @@ function shell() {
           <div class="map-stage is-split">
             <div id="map"></div>
             <div id="split-handle" class="pane-handle" role="separator" aria-orientation="vertical" tabindex="0"></div>
-            <form id="place-form" class="place-search" role="search">
-              <label class="sr-only" for="place-input" data-i18n="placeLabel"></label>
-              <input id="place-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="place-suggest" />
-              <ul id="place-suggest" role="listbox" hidden></ul>
-            </form>
-            <article id="place-card" class="place-card" hidden></article>
-            <section id="route-panel" class="route-panel" hidden>
-              <form id="route-form">
-                <header>
-                  <strong data-i18n="routeTitle"></strong>
-                  <button type="button" data-route-close aria-label="Close">×</button>
-                </header>
-                <button type="button" data-route-locate data-i18n="routeYourLocation"></button>
-                <input id="route-origin" type="search" autocomplete="off" />
-                <ul id="route-origin-list" hidden></ul>
-                <button type="button" data-route-swap data-i18n="routeSwap"></button>
-                <input id="route-destination" type="text" readonly />
-                <div class="route-modes" role="group">
-                  <button type="button" data-route-mode="drive" data-i18n="routeDrive"></button>
-                  <button type="button" data-route-mode="transit" data-i18n="routeTransit"></button>
-                  <button type="button" data-route-mode="walk" data-i18n="routeWalk"></button>
-                  <button type="button" data-route-mode="bicycle" data-i18n="routeBike"></button>
-                  <button type="button" data-route-mode="two" data-i18n="routeTwo"></button>
-                </div>
-                <p id="route-status"></p>
-                <div id="route-list"></div>
-                <div class="route-fly">
-                  <button type="button" data-route-fly data-i18n="routeFly"></button>
-                  <select id="route-speed" aria-label="Speed">
-                    <option value="1">1×</option>
-                    <option value="4">4×</option>
-                    <option value="16">16×</option>
-                  </select>
-                </div>
+            <div id="gpanel" class="gpanel">
+              <form id="place-form" class="gsearch" role="search">
+                <span class="material-symbols-outlined" aria-hidden="true">search</span>
+                <label class="sr-only" for="place-input" data-i18n="placeLabel"></label>
+                <input id="place-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="place-suggest" />
+                <button id="place-clear" class="gsearch-clear" type="button" hidden><span class="material-symbols-outlined">close</span></button>
               </form>
-            </section>
+              <ul id="place-suggest" role="listbox" hidden></ul>
+              <article id="place-card" class="place-card" hidden></article>
+              <section id="route-panel" class="route-panel" hidden>
+                <form id="route-form">
+                  <div class="route-modes" role="tablist">
+                    <button type="button" data-route-mode="best" aria-pressed="false"><span class="material-symbols-outlined">star</span><span data-mode-time="best"></span><small data-mode-label="routeBest"></small></button>
+                    <button type="button" data-route-mode="drive" aria-pressed="true"><span class="material-symbols-outlined">directions_car</span><span data-mode-time="drive"></span><small data-mode-label="routeDrive"></small></button>
+                    <button type="button" data-route-mode="two"><span class="material-symbols-outlined">two_wheeler</span><span data-mode-time="two"></span><small data-mode-label="routeTwo"></small></button>
+                    <button type="button" data-route-mode="transit"><span class="material-symbols-outlined">directions_transit</span><span data-mode-time="transit"></span><small data-mode-label="routeTransit"></small></button>
+                    <button type="button" data-route-mode="walk"><span class="material-symbols-outlined">directions_walk</span><span data-mode-time="walk"></span><small data-mode-label="routeWalk"></small></button>
+                    <button type="button" data-route-mode="bicycle"><span class="material-symbols-outlined">directions_bike</span><span data-mode-time="bicycle"></span><small data-mode-label="routeBike"></small></button>
+                    <button type="button" class="route-close" data-route-close aria-label="Close"><span class="material-symbols-outlined">close</span></button>
+                  </div>
+                  <div class="route-ends">
+                    <div class="route-fields">
+                      <div class="route-end">
+                        <span class="route-mark is-origin"></span>
+                        <div>
+                          <input id="route-origin" type="search" autocomplete="off" />
+                          <button type="button" class="route-locate" data-route-locate><span class="material-symbols-outlined">my_location</span></button>
+                          <ul id="route-origin-list" hidden></ul>
+                        </div>
+                      </div>
+                      <div class="route-end" id="route-stop-row" hidden>
+                        <span class="route-mark is-stop"></span>
+                        <div>
+                          <input id="route-stop" type="search" autocomplete="off" />
+                          <button type="button" class="route-locate" data-route-stop-clear><span class="material-symbols-outlined">close</span></button>
+                          <ul id="route-stop-list" hidden></ul>
+                        </div>
+                      </div>
+                      <div class="route-end">
+                        <span class="route-mark is-dest"><span class="material-symbols-outlined">location_on</span></span>
+                        <div>
+                          <input id="route-destination" type="search" autocomplete="off" />
+                          <ul id="route-destination-list" hidden></ul>
+                        </div>
+                      </div>
+                    </div>
+                    <button type="button" class="route-swap" data-route-swap><span class="material-symbols-outlined">swap_vert</span></button>
+                  </div>
+                  <button type="button" class="route-add" data-route-add><span class="material-symbols-outlined">add</span><span data-i18n="routeAddStop"></span></button>
+                  <div class="route-when">
+                    <button type="button" data-route-when><span class="material-symbols-outlined">schedule</span><span data-i18n="routeLeaveNow"></span><span class="material-symbols-outlined">expand_more</span></button>
+                    <div id="route-when-menu" hidden>
+                      <button type="button" data-when="now" data-i18n="routeLeaveNow"></button>
+                      <button type="button" data-when="depart" data-i18n="routeDepartAt"></button>
+                      <button type="button" data-when="arrive" data-i18n="routeArriveBy"></button>
+                      <input id="route-when-time" type="datetime-local" hidden />
+                    </div>
+                  </div>
+                  <p id="route-status"></p>
+                  <div id="route-list"></div>
+                  <div class="route-fly">
+                    <button type="button" data-route-fly><span class="material-symbols-outlined">flight</span><span data-i18n="routeFly"></span></button>
+                    <select id="route-speed" aria-label="Speed">
+                      <option value="1">1×</option>
+                      <option value="4">4×</option>
+                      <option value="16">16×</option>
+                    </select>
+                  </div>
+                </form>
+              </section>
+              <button id="gpanel-tab" class="gpanel-tab" type="button" aria-expanded="true"><span class="material-symbols-outlined">chevron_left</span></button>
+            </div>
             <div id="basemap-switch" class="basemap-switch" role="radiogroup">
               <button type="button" data-basemap="osm" data-i18n="basemapOsm"></button>
               <button type="button" data-basemap="roadmap" data-i18n="basemapGoogle"></button>
@@ -784,8 +820,9 @@ function paintBasemap() {
   document.querySelector(".map-stage")?.classList.toggle("google-on", google && mapVisible);
   const attrib = document.querySelector("#google-attrib");
   if (attrib) attrib.hidden = !google || !mapVisible;
-  const placeSearch = document.querySelector("#place-form");
-  if (placeSearch) placeSearch.hidden = !mapVisible;
+  const gpanel = document.querySelector("#gpanel");
+  if (gpanel) gpanel.hidden = !mapVisible;
+  document.querySelector(".map-stage")?.classList.toggle("has-gpanel", mapVisible);
   const switcher = document.querySelector("#basemap-switch");
   if (switcher) {
     switcher.hidden = !mapVisible;

@@ -19,10 +19,14 @@ const FIELD_MASK = [
   "routes.duration",
   "routes.distanceMeters",
   "routes.description",
+  "routes.routeLabels",
   "routes.polyline.encodedPolyline",
   "routes.localizedValues.duration.text",
   "routes.localizedValues.distance.text",
   "routes.legs.steps.travelMode",
+  "routes.legs.steps.navigationInstruction.instructions",
+  "routes.legs.steps.localizedValues.distance.text",
+  "routes.legs.steps.localizedValues.staticDuration.text",
   "routes.legs.steps.transitDetails.transitLine.nameShort",
   "routes.legs.steps.transitDetails.transitLine.vehicle.type",
   "routes.legs.steps.transitDetails.stopDetails.arrivalStop.name",
@@ -111,8 +115,22 @@ function endpoint(point) {
   return { location: { latLng: { latitude: point.lat, longitude: point.lng } } };
 }
 
-export async function computeRoutes(origin, destination, mode, language) {
+export async function computeRoutes(origin, destination, mode, language, { intermediates = [], schedule = null } = {}) {
   const travelMode = mode === "two" ? "TWO_WHEELER" : mode.toUpperCase();
+  const body = {
+    origin: endpoint(origin),
+    destination: endpoint(destination),
+    travelMode,
+    computeAlternativeRoutes: true,
+    languageCode: language === "zh-TW" ? "zh-TW" : "en",
+    units: "METRIC",
+  };
+  const stops = intermediates.filter((stop) => stop?.lat != null);
+  if (stops.length) body.intermediates = stops.map(endpoint);
+  // departureTime on DRIVE requires traffic-aware routing, which is a Pro SKU.
+  // Transit can take a time and stay on Essentials.
+  if (travelMode === "TRANSIT" && schedule?.time && schedule.kind === "depart") body.departureTime = schedule.time;
+  if (travelMode === "TRANSIT" && schedule?.time && schedule.kind === "arrive") body.arrivalTime = schedule.time;
   const response = await fetch("https://routes.googleapis.com/directions/v2:computeRoutes", {
     method: "POST",
     headers: {
@@ -120,30 +138,51 @@ export async function computeRoutes(origin, destination, mode, language) {
       "X-Goog-Api-Key": GOOGLE_MAPS_API_KEY,
       "X-Goog-FieldMask": FIELD_MASK,
     },
-    body: JSON.stringify({
-      origin: endpoint(origin),
-      destination: endpoint(destination),
-      travelMode,
-      computeAlternativeRoutes: true,
-      languageCode: language === "zh-TW" ? "zh-TW" : "en",
-      units: "METRIC",
-    }),
+    body: JSON.stringify(body),
   });
   if (!response.ok) {
     const kind = await routeError(response);
     throw new Error(kind);
   }
   const data = await response.json();
-  const routes = (data.routes || []).slice(0, 3).map((route) => ({
+  const routes = (data.routes || []).slice(0, 3).map((route, index) => ({
     duration: route.localizedValues?.duration?.text || formatDuration(route.duration),
+    durationSeconds: seconds(route.duration),
     distance: route.localizedValues?.distance?.text || formatDistance(route.distanceMeters),
     description: route.description || "",
+    labels: route.routeLabels || [],
+    fastest: index === 0 || (route.routeLabels || []).includes("FASTEST") || (route.routeLabels || []).includes("DEFAULT_ROUTE"),
     path: decodePolyline(route.polyline?.encodedPolyline || ""),
     transit: transitSummary(route),
+    steps: stepsOf(route),
   })).filter((route) => route.path.length > 1);
   if (!routes.length) throw new Error("none");
   bump(travelMode === "TWO_WHEELER" ? "enterprise" : "essentials");
   return routes;
+}
+
+function seconds(value) {
+  const parsed = Number(String(value || "").replace(/s$/, ""));
+  return Number.isFinite(parsed) ? parsed : Number.POSITIVE_INFINITY;
+}
+
+function stepsOf(route) {
+  const steps = [];
+  for (const leg of route.legs || []) {
+    for (const step of leg.steps || []) {
+      const line = step.transitDetails?.transitLine;
+      const text = step.navigationInstruction?.instructions
+        || [line?.nameShort, step.transitDetails?.stopDetails?.arrivalStop?.name].filter(Boolean).join(" · ")
+        || "";
+      if (!text) continue;
+      steps.push({
+        text,
+        distance: step.localizedValues?.distance?.text || "",
+        duration: step.localizedValues?.staticDuration?.text || "",
+      });
+    }
+  }
+  return steps;
 }
 
 function transitSummary(route) {

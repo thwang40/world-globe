@@ -36,6 +36,7 @@ const DETAILS_MASK = [
   "currentOpeningHours",
   "regularOpeningHours",
   "photos",
+  "plusCode",
 ].join(",");
 
 function monthId(date = new Date()) {
@@ -105,6 +106,10 @@ export function recordPlacePhoto() {
   return bump({ photos: 1 });
 }
 
+export function recordPlaceDetails() {
+  return bump({ details: 1 });
+}
+
 async function readError(response) {
   try {
     const data = await response.json();
@@ -170,13 +175,8 @@ export async function fetchPlaceDetails(placeId, sessionToken, language) {
   });
   if (!response.ok) throw new Error(await readError(response));
   const place = await response.json();
-  const photos = (place.photos || []).slice(0, 3).map((photo) => ({
-    name: photo.name,
-    authors: (photo.authorAttributions || []).map((author) => ({
-      name: author.displayName || "",
-      uri: author.uri || "",
-    })),
-  }));
+  const hours = place.regularOpeningHours || place.currentOpeningHours;
+  const photos = (place.photos || []).slice(0, 6).map(shapePhoto);
   return {
     id: place.id || placeId,
     name: place.displayName?.text || "",
@@ -189,16 +189,66 @@ export async function fetchPlaceDetails(placeId, sessionToken, language) {
     phone: place.nationalPhoneNumber || place.internationalPhoneNumber || "",
     website: place.websiteUri || "",
     maps: place.googleMapsUri || "",
-    openNow: place.currentOpeningHours?.openNow,
-    hours: todayHours(place.currentOpeningHours || place.regularOpeningHours),
+    openNow: place.currentOpeningHours?.openNow ?? hours?.openNow,
+    hours: todayHours(hours),
+    weekday: hours?.weekdayDescriptions || [],
+    plusCode: place.plusCode?.compoundCode || place.plusCode?.globalCode || "",
     photos,
   };
 }
 
-export function placePhotoUrl(name) {
+const EXTRA_MASK = {
+  reviews: "reviews",
+  about: "editorialSummary,outdoorSeating,goodForChildren,allowsDogs,restroom",
+};
+
+export async function fetchPlaceExtra(placeId, kind, language) {
   const params = new URLSearchParams({
-    maxHeightPx: "480",
-    maxWidthPx: "800",
+    languageCode: language === "zh-TW" ? "zh-TW" : "en",
+  });
+  const response = await fetch(`https://places.googleapis.com/v1/places/${encodeURIComponent(placeId)}?${params}`, {
+    headers: {
+      "X-Goog-Api-Key": GOOGLE_MAPS_API_KEY,
+      "X-Goog-FieldMask": EXTRA_MASK[kind] || EXTRA_MASK.about,
+    },
+  });
+  if (!response.ok) throw new Error(await readError(response));
+  recordPlaceDetails();
+  const place = await response.json();
+  if (kind === "reviews") {
+    return (place.reviews || []).map((review) => ({
+      author: review.authorAttribution?.displayName || "",
+      authorUri: review.authorAttribution?.uri || "",
+      rating: review.rating,
+      when: review.relativePublishTimeDescription || "",
+      text: review.text?.text || "",
+    }));
+  }
+  return {
+    summary: place.editorialSummary?.text || "",
+    attributes: [
+      ["attrOutdoor", place.outdoorSeating],
+      ["attrKids", place.goodForChildren],
+      ["attrDogs", place.allowsDogs],
+      ["attrRestroom", place.restroom],
+    ].filter(([, value]) => value === true).map(([key]) => key),
+  };
+}
+
+function shapePhoto(photo) {
+  return {
+    name: photo.name,
+    authors: (photo.authorAttributions || []).map((author) => ({
+      name: author.displayName || "",
+      uri: author.uri || "",
+    })),
+  };
+}
+
+export function placePhotoUrl(name, { height = 480, width = 800 } = {}) {
+  const params = new URLSearchParams({
+    maxHeightPx: String(height),
+    maxWidthPx: String(width),
     key: GOOGLE_MAPS_API_KEY,
   });
   return `https://places.googleapis.com/v1/${name}/media?${params}`;
