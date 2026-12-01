@@ -392,8 +392,9 @@ function shell() {
       paintQuota();
     });
   });
+  let drivenBy3d = 0;
   watchMapCamera((camera) => {
-    if (!camera) return;
+    if (!camera || Date.now() - drivenBy3d < 160) return;
     if (streetFollows() && coneHeading != null) {
       showViewCone(camera.lat, camera.lng, coneHeading);
       aimStreetLevel(camera.lat, camera.lng, coneHeading, { animate: false });
@@ -424,14 +425,18 @@ function shell() {
       }, 900);
     }
   });
-  watchPhotorealCamera(() => {
+  watchPhotorealCamera((info) => {
     if (!earthVisible() || (streetFollows() && coneHeading != null)) return;
     const width = document.querySelector("#map")?.clientWidth || document.querySelector("#photoreal")?.clientWidth || 640;
     const camera = readPhotorealCamera(width);
     if (!camera) return;
+    drivenBy3d = Date.now();
     const mapCamera = readMapCamera();
-    if (!mapCamera || !nearlySameCamera(camera, mapCamera)) easeMapCamera(camera, { animate: !prefersReducedMotion() });
-    updateCityTiles(camera.zoom);
+    if (!mapCamera || !nearlySameCamera(camera, mapCamera)) easeMapCamera(camera, { animate: false });
+    if (info?.settled) {
+      updateCityTiles(camera.zoom);
+      if (state.route.mode === "triple" || streetSplitOpen) scheduleStreetSync();
+    }
   });
   onViewConeDrop((lat, lng) => placeStreet(lat, lng));
   bindPegmanControl();

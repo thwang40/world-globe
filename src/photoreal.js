@@ -20,6 +20,9 @@ let aimedAt = 0;
 let ignoreMoveEnd = false;
 let onUserCamera = null;
 let resizeObserver = null;
+let suppressUserSync = 0;
+let liveSyncTimer = 0;
+let endKick = 0;
 
 export function getTileState() {
   if (!tilesWanted) return { phase: "idle", errorKind: "" };
@@ -54,10 +57,13 @@ export async function showEarth(container) {
     viewer.scene.globe.baseColor = Cesium.Color.fromCssColorString("#1a4c7c");
     viewer.scene.backgroundColor = Cesium.Color.fromCssColorString("#07141c");
     viewer.scene.skyAtmosphere.show = true;
+    viewer.camera.percentageChanged = 0.01;
     viewer.camera.setView({ destination: Cesium.Cartesian3.fromDegrees(12, 18, 18_000_000) });
     viewer.scene.globe.tileLoadProgressEvent.addEventListener(() => viewer.scene.requestRender());
     bindOsmLabels(viewer);
     viewer.camera.moveEnd.addEventListener(onCameraIdle);
+    viewer.camera.changed.addEventListener(onCameraChanged);
+    bindCameraGestures(viewer.scene.canvas);
     resizeObserver?.disconnect();
     resizeObserver = new ResizeObserver(() => resizePhotoreal());
     resizeObserver.observe(container);
@@ -219,34 +225,108 @@ export function aimPhotoreal(camera, { animate = true } = {}) {
   const node = document.querySelector("#photoreal");
   if (node) node.dataset.aim = `${camera.lat.toFixed(4)},${camera.lng.toFixed(4)},${(camera.zoom || 0).toFixed(2)},${Math.round(camera.bearing || 0)}`;
   if (tilesWanted) focusOsmLabels(camera.lat, camera.lng);
+  const release = holdProgrammatic(animate && !prefersReducedMotion() ? 1000 : 220);
   viewer.camera.flyToBoundingSphere(new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(camera.lng, camera.lat, 0), 30), {
     offset: new Cesium.HeadingPitchRange(Cesium.Math.toRadians(camera.bearing || 0), Cesium.Math.toRadians(pitchForZoom(camera.zoom || 2)), range),
     duration: animate && !prefersReducedMotion() ? 0.6 : 0,
     complete: () => {
-      if (token !== flightToken) return;
+      if (token !== flightToken) {
+        release();
+        return;
+      }
       ignoreMoveEnd = true;
       window.setTimeout(() => {
         if (ignoreMoveEnd && token === flightToken) ignoreMoveEnd = false;
-      }, 800);
+        release();
+      }, 120);
+    },
+    cancel: () => {
+      ignoreMoveEnd = false;
+      release();
     },
   });
 }
 
+function onCameraChanged() {
+  if (suppressUserSync > 0 || ignoreMoveEnd) return;
+  armMoveEnd();
+  scheduleLiveSync();
+}
+
 function onCameraIdle() {
-  if (ignoreMoveEnd) {
+  if (ignoreMoveEnd || suppressUserSync > 0) {
     ignoreMoveEnd = false;
     return;
   }
   const look = lookAtScreenCenter();
   if (look) focusOsmLabels(look.lat, look.lng);
-  onUserCamera?.();
+  onUserCamera?.({ settled: true });
+}
+
+function scheduleLiveSync() {
+  if (liveSyncTimer || suppressUserSync > 0) return;
+  liveSyncTimer = window.setTimeout(() => {
+    liveSyncTimer = 0;
+    if (suppressUserSync > 0 || ignoreMoveEnd) return;
+    onUserCamera?.({ settled: false });
+  }, 90);
+}
+
+function armMoveEnd() {
+  if (!viewer || viewer.isDestroyed?.()) return;
+  window.clearTimeout(endKick);
+  const wait = (viewer.scene.cameraEventWaitTime || 500) + 40;
+  endKick = window.setTimeout(() => {
+    if (!viewer || viewer.isDestroyed?.()) return;
+    viewer.scene.requestRender();
+  }, wait);
+}
+
+function bindCameraGestures(canvas) {
+  const poke = () => {
+    if (suppressUserSync > 0) return;
+    viewer?.scene.requestRender();
+    armMoveEnd();
+    scheduleLiveSync();
+  };
+  canvas.addEventListener("wheel", poke, { passive: true });
+  canvas.addEventListener("pointerdown", poke);
+  canvas.addEventListener("pointermove", (event) => {
+    if (event.buttons) poke();
+  });
+}
+
+function holdProgrammatic(ms) {
+  suppressUserSync += 1;
+  let released = false;
+  const release = () => {
+    if (released) return;
+    released = true;
+    suppressUserSync = Math.max(0, suppressUserSync - 1);
+  };
+  const timer = window.setTimeout(release, ms);
+  return () => {
+    window.clearTimeout(timer);
+    release();
+  };
 }
 
 function lookAtScreenCenter() {
   const Cesium = window.Cesium;
   if (!viewer || viewer.isDestroyed?.() || !Cesium) return null;
   const canvas = viewer.scene.canvas;
-  const hit = viewer.camera.pickEllipsoid(new Cesium.Cartesian2(canvas.clientWidth / 2, canvas.clientHeight / 2), Cesium.Ellipsoid.WGS84);
+  const center = new Cesium.Cartesian2(canvas.clientWidth / 2, canvas.clientHeight / 2);
+  let hit = viewer.camera.pickEllipsoid(center, Cesium.Ellipsoid.WGS84);
+  if (!hit && viewer.scene.globe?.pick) {
+    const ray = viewer.camera.getPickRay(center);
+    if (ray) {
+      try {
+        hit = viewer.scene.globe.pick(ray, viewer.scene);
+      } catch {
+        hit = null;
+      }
+    }
+  }
   if (!hit) return null;
   const carto = Cesium.Cartographic.fromCartesian(hit);
   return {
@@ -395,14 +475,19 @@ export function aimStreetLevel(lat, lng, headingDeg, { animate = false } = {}) {
   };
   const node = document.querySelector("#photoreal");
   if (node) node.dataset.aim = `${lat.toFixed(4)},${lng.toFixed(4)},16.00,${Math.round(heading)}`;
+  const release = holdProgrammatic(1200);
   ignoreMoveEnd = true;
   viewer.camera.cancelFlight?.();
   const apply = () => {
-    if (!viewer || viewer.isDestroyed?.()) return;
+    if (!viewer || viewer.isDestroyed?.()) {
+      release();
+      return;
+    }
     viewer.camera.setView({ destination, orientation });
     viewer.scene.requestRender();
     window.setTimeout(() => {
       ignoreMoveEnd = false;
+      release();
     }, 400);
   };
   if (!animate || prefersReducedMotion()) {
@@ -416,6 +501,11 @@ export function aimStreetLevel(lat, lng, headingDeg, { animate = false } = {}) {
     duration: 0.55,
     complete: () => {
       if (token === flightToken) apply();
+      else release();
+    },
+    cancel: () => {
+      ignoreMoveEnd = false;
+      release();
     },
   });
 }
