@@ -11,7 +11,8 @@ function load() {
     const parsed = JSON.parse(localStorage.getItem(KEY) || "null");
     if (parsed && typeof parsed === "object") {
       return {
-        panelHidden: Boolean(parsed.panelHidden),
+        panelHidden: parsed.panelSet ? Boolean(parsed.panelHidden) : true,
+        panelSet: Boolean(parsed.panelSet),
         split: clamp(Number(parsed.split) || 0.5, 0.22, 0.78),
         panel: clamp(Number(parsed.panel) || 360, 260, 560),
       };
@@ -19,7 +20,7 @@ function load() {
   } catch {
     /* ignore */
   }
-  return { panelHidden: false, split: 0.5, panel: 360 };
+  return { panelHidden: true, panelSet: false, split: 0.5, panel: 360 };
 }
 
 function save() {
@@ -53,6 +54,7 @@ export function bindLayout() {
   panel?.addEventListener("dblclick", () => reset("panel"));
   toggle?.addEventListener("click", () => {
     state.panelHidden = !state.panelHidden;
+    state.panelSet = true;
     save();
     apply();
     scheduleResize();

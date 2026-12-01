@@ -30,7 +30,7 @@ const en = {
   homeKicker: "World",
   homeTitle: "Look at the world, then zoom in",
   homeLead:
-    "The flat map drives the view on the right. From this far away that view is a free globe. Zoom to a country or a city, or search for one, and it switches to Google’s photorealistic 3D tiles. Only that switch counts as a Google load.",
+    "The page opens as map, Street View, and a free globe. From this far away Street View waits and the globe stays free. Zoom to a street, or search for a place, and Street View opens while the globe switches to Google’s photorealistic 3D tiles. Only that switch counts as a Google load.",
   homeClick: "Click a country on the map, or search above.",
   basemapGroup: "Basemap",
   basemapOsm: "OSM",
@@ -190,7 +190,7 @@ const en = {
   aboutLead:
     "World Globe Explorer is a static atlas. It runs entirely in your browser. There is no account and no API key.",
   aboutUse:
-    "The site opens on a split view: a flat map beside a free globe. Zoom to a country or city and the globe switches to Google’s photorealistic 3D tiles. You can also use a single map, a single 3D view, or street photos. Choose a city, or click the map, for coordinates, a nearby address, and a short history.",
+    "The site opens with a map, Street View, and a free globe. Zoom to a street and Street View opens; zoom to a city and the globe switches to Google’s photorealistic 3D tiles. You can also use a split view, a single map, a single 3D view, or street photos. Choose a city, or click the map, for coordinates, a nearby address, and a short history.",
   sourcesTitle: "Data sources",
   madeFor: "Interface languages: English and Traditional Chinese. Country articles follow the language you pick.",
   prevPhoto: "Previous photo",
@@ -263,7 +263,7 @@ const zhTW = {
   homeKicker: "世界",
   homeTitle: "先看全世界，再拉近",
   homeLead:
-    "左邊的平面地圖帶動右邊的畫面。在這個距離，右邊是免費的地球儀。放大到國家或城市，或用搜尋找一個地方，就會換成 Google 的擬真立體圖磚。只有這一次切換會計入 Google 載入。",
+    "打開就是地圖、街景和免費的地球儀。在這個距離街景先等著，地球儀也維持免費。放大到街道，或用搜尋找一個地方，街景會開啟，地球儀則換成 Google 的擬真立體圖磚。只有這一次切換會計入 Google 載入。",
   homeClick: "點地圖上的國家，或用上方的搜尋。",
   basemapGroup: "底圖",
   basemapOsm: "OSM",
@@ -422,7 +422,7 @@ const zhTW = {
   aboutTitle: "關於這個地圖集",
   aboutLead: "世界地球儀是一個靜態地圖集，全部在你的瀏覽器裡執行。沒有帳號，也不需要 API 金鑰。",
   aboutUse:
-    "網站一打開就是分割畫面：平面地圖旁邊是免費的地球儀。放大到國家或城市時，地球儀會換成 Google 的擬真立體圖磚。也可以改成只有地圖、只有立體，或街景照片。選一個城市，或點地圖上的位置，即可看到座標、附近地址和簡短歷史。",
+    "網站一打開就是地圖、街景和免費的地球儀。放大到街道會開啟街景，放大到城市時地球儀會換成 Google 的擬真立體圖磚。也可以改成分割畫面、只有地圖、只有立體，或街景照片。選一個城市，或點地圖上的位置，即可看到座標、附近地址和簡短歷史。",
   sourcesTitle: "資料來源",
   madeFor: "介面語言有英文和繁體中文。國家文章會跟著你選的語言。",
   prevPhoto: "上一張",

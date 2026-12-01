@@ -19,7 +19,7 @@ import { CITY_TILE_ZOOM, aimPhotoreal, aimStreetLevel, cityTilesWanted, getTileS
 import { getQuotaUsage } from "./quota.js";
 import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel.js";
 import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
-import { buildHash, parseHash } from "./router.js";
+import { buildHash, parseHash, rememberMode } from "./router.js";
 
 const state = {
   route: parseHash(),
@@ -57,6 +57,8 @@ let tilesLatched = false;
 const app = document.querySelector("#app");
 
 function shell() {
+  const opening = parseHash().mode || "triple";
+  const stageClass = opening === "split" ? "is-split" : opening === "triple" ? "is-triple" : "";
   app.innerHTML = `
     <header class="topbar">
       <a class="brand" href="#/">
@@ -82,8 +84,8 @@ function shell() {
     </header>
     <div id="stage">
       <section id="country-view">
-        <div id="country-layout" class="country-layout">
-          <div class="map-stage is-split" data-mode="split">
+        <div id="country-layout" class="country-layout is-panel-hidden">
+          <div class="map-stage ${stageClass}" data-mode="${opening}">
             <section class="view-pane" data-pane="map">
               <header class="pane-bar">
                 <button type="button" class="pane-drag" data-pane-drag="map"><span class="material-symbols-outlined">drag_indicator</span><span data-i18n="paneMap"></span></button>
@@ -257,6 +259,7 @@ function shell() {
     button.dataset.mode = mode;
     button.dataset.i18n = key;
     button.addEventListener("click", () => {
+      rememberMode(mode);
       commit({ ...state.route, mode });
     });
     modes.append(button);
@@ -513,14 +516,14 @@ function openCountry(countryId, extra = {}, { preserveView = false } = {}) {
     countryId,
     cityId: extra.cityId || null,
     pin: null,
-    mode: state.route.mode || "split",
+    mode: state.route.mode || "triple",
   });
 }
 
 function showWorld() {
   state.fitRequest += 1;
   state.sheetCollapsed = false;
-  commit({ view: "globe", mode: state.route.mode || "split" });
+  commit({ view: "globe", mode: state.route.mode || "triple" });
 }
 
 function clearPlace() {
@@ -994,7 +997,7 @@ async function syncEarth() {
   const node = document.querySelector("#photoreal");
   const stage = document.querySelector(".map-stage");
   if (!node || !stage) return;
-  stage.dataset.mode = mode || "split";
+  stage.dataset.mode = mode || "triple";
   stage.classList.toggle("is-split", split);
   stage.classList.toggle("is-triple", triple);
   node.hidden = !earthVisible();

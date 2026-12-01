@@ -6,13 +6,17 @@ let generation = 0;
 let activeMeta = null;
 let poseListener = null;
 let poseFrame = 0;
+let detachKeys = null;
 
 export function closeStreetView(container) {
   generation += 1;
+  detachKeys?.();
+  detachKeys = null;
   if (container) {
     container.replaceChildren();
     delete container.dataset.sv;
     delete container.dataset.viewer;
+    delete container.dataset.pano;
   }
 }
 
@@ -62,10 +66,27 @@ async function mount(container, session, meta, gen) {
   if (gen !== generation) return;
   container.replaceChildren(stage);
   container.dataset.viewer = "google";
+  container.dataset.pano = meta.panoId;
   activeMeta = meta;
   const view = { yaw: Number(meta.heading) || 0, pitch: 0, fov: 80, meta, stitched };
   const pose = () => ({ lat: view.meta.lat, lng: view.meta.lng, yaw: wrap(view.yaw) });
   const draw = () => paint(canvas, view, links, gen);
+  const cursor = document.createElement("div");
+  cursor.className = "sv-go";
+  cursor.hidden = true;
+  stage.append(cursor);
+  let walking = false;
+  const go = (heading) => {
+    if (walking || gen !== generation || !Number.isFinite(heading)) return;
+    walking = true;
+    const link = nearestLink(view.meta, heading, 62);
+    const job = link
+      ? walk(container, session, link.panoId, gen, view, draw, bar, link.heading)
+      : probeAhead(container, session, heading, gen, view, draw, bar);
+    void job.catch(() => false).finally(() => {
+      walking = false;
+    });
+  };
   const resize = () => {
     const rect = stage.getBoundingClientRect();
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -75,66 +96,138 @@ async function mount(container, session, meta, gen) {
   };
   const observer = new ResizeObserver(resize);
   observer.observe(stage);
-  let drag = null;
+  let gesture = null;
+  const placeCursor = (event) => {
+    const hit = groundPoint(stage, view, event.clientX, event.clientY);
+    if (!hit || !(event.target instanceof Element) || event.target.closest("button, a, .sv-bar")) {
+      cursor.hidden = true;
+      stage.classList.remove("is-ground");
+      return null;
+    }
+    cursor.hidden = false;
+    stage.classList.add("is-ground");
+    cursor.style.left = `${hit.x}px`;
+    cursor.style.top = `${hit.y}px`;
+    cursor.style.width = `${hit.width}px`;
+    cursor.style.height = `${hit.height}px`;
+    return hit;
+  };
   stage.addEventListener("pointerdown", (event) => {
-    if (event.target.closest("button, a")) return;
-    drag = { x: event.clientX, y: event.clientY, yaw: view.yaw, pitch: view.pitch };
-    stage.setPointerCapture?.(event.pointerId);
-    stage.classList.add("is-dragging");
+    if (event.button != null && event.button !== 0) return;
+    if (event.target.closest("button, a, .sv-bar")) return;
+    gesture = { id: event.pointerId, x: event.clientX, y: event.clientY, yaw: view.yaw, pitch: view.pitch, moved: false };
+    stage.focus({ preventScroll: true });
   });
   stage.addEventListener("pointermove", (event) => {
-    if (!drag) return;
-    view.yaw = drag.yaw - (event.clientX - drag.x) * 0.18;
-    view.pitch = clamp(drag.pitch + (event.clientY - drag.y) * 0.12, -55, 55);
+    if (!gesture || event.pointerId !== gesture.id) {
+      if (!gesture) placeCursor(event);
+      return;
+    }
+    const dx = event.clientX - gesture.x;
+    const dy = event.clientY - gesture.y;
+    if (!gesture.moved && dx * dx + dy * dy < 64) return;
+    if (!gesture.moved) stage.setPointerCapture?.(event.pointerId);
+    gesture.moved = true;
+    cursor.hidden = true;
+    stage.classList.remove("is-ground");
+    stage.classList.add("is-dragging");
+    view.yaw = gesture.yaw - dx * 0.18;
+    view.pitch = clamp(gesture.pitch + dy * 0.12, -55, 55);
     draw();
     emitPose(pose(), "heading");
   });
-  const endDrag = () => {
-    if (!drag) return;
-    drag = null;
+  const endDrag = (event) => {
+    if (!gesture || (event && event.pointerId !== gesture.id)) return;
+    const moved = gesture.moved;
+    const x = event?.clientX ?? gesture.x;
+    const y = event?.clientY ?? gesture.y;
+    gesture = null;
     stage.classList.remove("is-dragging");
-    emitPose(pose(), "heading");
+    if (moved) {
+      emitPose(pose(), "heading");
+      return;
+    }
+    const hit = groundPoint(stage, view, x, y);
+    if (hit && !event?.target?.closest?.("button, a, .sv-bar")) go(hit.yaw);
+    else placeCursor(event);
   };
   stage.addEventListener("pointerup", endDrag);
-  stage.addEventListener("pointercancel", endDrag);
+  stage.addEventListener("pointercancel", () => {
+    gesture = null;
+    stage.classList.remove("is-dragging");
+  });
+  stage.addEventListener("pointerleave", () => {
+    if (gesture) return;
+    cursor.hidden = true;
+    stage.classList.remove("is-ground");
+  });
   stage.addEventListener("wheel", (event) => {
     event.preventDefault();
     view.fov = clamp(view.fov + Math.sign(event.deltaY) * 4, 40, 110);
     draw();
   }, { passive: false });
-  stage.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") view.yaw -= 12;
-    else if (event.key === "ArrowRight") view.yaw += 12;
-    else if (event.key === "ArrowUp") view.pitch = clamp(view.pitch + 6, -55, 55);
-    else if (event.key === "ArrowDown") view.pitch = clamp(view.pitch - 6, -55, 55);
-    else return;
+  detachKeys?.();
+  const onKey = (event) => {
+    if (gen !== generation || event.metaKey || event.ctrlKey || event.altKey || event.isComposing) return;
+    if (event.target?.closest?.("input, textarea, select, [contenteditable='true']")) return;
+    if (!stage.isConnected || container.hidden) return;
+    if (event.key === "ArrowLeft" || event.key === "a" || event.key === "A") view.yaw -= 12;
+    else if (event.key === "ArrowRight" || event.key === "d" || event.key === "D") view.yaw += 12;
+    else if (event.key === "ArrowUp" || event.key === "w" || event.key === "W") {
+      event.preventDefault();
+      go(view.yaw);
+      return;
+    } else if (event.key === "ArrowDown" || event.key === "s" || event.key === "S") {
+      event.preventDefault();
+      go(view.yaw + 180);
+      return;
+    } else return;
     event.preventDefault();
     draw();
     emitPose(pose(), "heading");
-  });
+  };
+  document.addEventListener("keydown", onKey);
+  detachKeys = () => document.removeEventListener("keydown", onKey);
   links.addEventListener("click", (event) => {
     const button = event.target.closest("[data-pano]");
-    if (!button || gen !== generation) return;
-    void walk(container, session, button.dataset.pano, gen, view, draw, bar);
+    if (!button || gen !== generation || walking) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const face = Number(button.dataset.heading);
+    walking = true;
+    void walk(container, session, button.dataset.pano, gen, view, draw, bar, Number.isFinite(face) ? face : view.yaw).catch(() => false).finally(() => {
+      walking = false;
+    });
   });
   paintBar(bar, view.meta);
   resize();
   emitPose(pose(), "move");
-  stage.focus({ preventScroll: true });
 }
 
-async function walk(container, session, panoId, gen, view, draw, bar) {
+async function walk(container, session, panoId, gen, view, draw, bar, face) {
   const next = await streetMetadata(session, { panoId }).catch(() => null);
-  if (!next || gen !== generation) return;
+  if (!next || gen !== generation) return false;
   const stitched = await stitch(session, next);
-  if (gen !== generation) return;
+  if (gen !== generation) return false;
   view.meta = next;
   view.stitched = stitched;
   activeMeta = next;
-  view.yaw = Number(next.heading) || view.yaw;
+  container.dataset.pano = next.panoId;
+  view.yaw = Number.isFinite(face) ? face : (Number(next.heading) || view.yaw);
   paintBar(bar, next);
   draw();
   emitPose({ lat: next.lat, lng: next.lng, yaw: wrap(view.yaw) }, "move");
+  return true;
+}
+
+async function probeAhead(container, session, heading, gen, view, draw, bar) {
+  for (const meters of [16, 32]) {
+    const step = offsetMeters(view.meta.lat, view.meta.lng, heading, meters);
+    const next = await streetMetadata(session, { lat: step.lat, lng: step.lng, radius: 40 }).catch(() => null);
+    if (gen !== generation) return false;
+    if (next?.panoId && next.panoId !== view.meta.panoId) return walk(container, session, next.panoId, gen, view, draw, bar, heading);
+  }
+  return false;
 }
 
 function paintBar(bar, meta) {
@@ -222,18 +315,94 @@ function paint(canvas, view, links, gen) {
 
 function paintLinks(links, view, gen) {
   links.replaceChildren();
-  const items = view.meta.links || [];
-  items.forEach((link) => {
-    if (!link.panoId || gen !== generation) return;
+  const stage = links.parentElement;
+  const rect = stage?.getBoundingClientRect();
+  const horizon = rect && rect.width > 2 ? horizonFraction(view, rect.height / rect.width) : 0.58;
+  for (const link of linkList(view.meta)) {
+    if (gen !== generation) return;
     const delta = shortest(link.heading, view.yaw);
-    if (Math.abs(delta) > view.fov / 2 + 18) return;
+    if (Math.abs(delta) > view.fov / 2 + 16) continue;
     const button = document.createElement("button");
     button.type = "button";
     button.dataset.pano = link.panoId;
-    button.textContent = link.text || t("streetMove");
-    button.style.left = `${50 + (delta / (view.fov / 2)) * 42}%`;
+    button.dataset.heading = String(link.heading);
+    button.setAttribute("aria-label", link.text || t("streetMove"));
+    button.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15.5 12 7l7 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    const x = 50 + (delta / (view.fov / 2)) * 40;
+    const y = Math.min(78, Math.max(22, horizon * 100 + 18));
+    button.style.left = `${x}%`;
+    button.style.top = `${y}%`;
+    button.style.transform = `translate(-50%, -50%) rotate(${Math.atan2(delta, 52) * (180 / Math.PI)}deg)`;
     links.append(button);
-  });
+  }
+}
+
+function linkList(meta) {
+  const raw = meta?.links || [];
+  return raw
+    .map((link) => ({
+      panoId: link?.panoId || link?.pano || "",
+      heading: Number(link?.heading),
+      text: link?.text || "",
+    }))
+    .filter((link) => link.panoId && Number.isFinite(link.heading));
+}
+
+function nearestLink(meta, heading, limit) {
+  let best = null;
+  let bestGap = limit;
+  for (const link of linkList(meta)) {
+    const gap = Math.abs(shortest(link.heading, heading));
+    if (gap < bestGap) {
+      best = link;
+      bestGap = gap;
+    }
+  }
+  return best;
+}
+
+function groundPoint(stage, view, clientX, clientY) {
+  const rect = stage.getBoundingClientRect();
+  if (rect.width < 2 || rect.height < 2) return null;
+  const x = clientX - rect.left;
+  const y = clientY - rect.top;
+  if (x < 0 || y < 0 || x > rect.width || y > rect.height) return null;
+  const fy = y / rect.height;
+  const horizon = horizonFraction(view, rect.height / rect.width);
+  if (fy < horizon + 0.04 || fy > 0.9) return null;
+  const depth = clamp((fy - horizon) / Math.max(0.18, 1 - horizon), 0, 1);
+  return {
+    x,
+    y,
+    yaw: view.yaw + (x / rect.width - 0.5) * view.fov,
+    width: 26 + depth * 42,
+    height: 12 + depth * 16,
+  };
+}
+
+function horizonFraction(view, aspect) {
+  const height = view.stitched?.height || 1;
+  const vFov = view.fov * aspect;
+  const srcH = Math.min(height, (vFov / 180) * height);
+  const horizon = height * (1 - (Number(view.meta?.tilt) || 90) / 180);
+  let sy = horizon - (view.pitch / 180) * height - srcH / 2;
+  sy = clamp(sy, 0, Math.max(0, height - srcH));
+  if (srcH <= 0) return 0.55;
+  return (horizon - sy) / srcH;
+}
+
+function offsetMeters(lat, lng, bearingDeg, meters) {
+  const radius = 6378137;
+  const distance = meters / radius;
+  const bearing = (bearingDeg * Math.PI) / 180;
+  const lat1 = (lat * Math.PI) / 180;
+  const lng1 = (lng * Math.PI) / 180;
+  const lat2 = Math.asin(Math.sin(lat1) * Math.cos(distance) + Math.cos(lat1) * Math.sin(distance) * Math.cos(bearing));
+  const lng2 = lng1 + Math.atan2(
+    Math.sin(bearing) * Math.sin(distance) * Math.cos(lat1),
+    Math.cos(distance) - Math.sin(lat1) * Math.sin(lat2),
+  );
+  return { lat: (lat2 * 180) / Math.PI, lng: (lng2 * 180) / Math.PI };
 }
 
 function compassToImageX(yaw, panoHeading, width) {
