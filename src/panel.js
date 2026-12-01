@@ -125,6 +125,7 @@ function countryHtml(model) {
           <p class="kicker">${escapeHtml(regionLabel(country.region))}${country.subregion ? ` · ${escapeHtml(subregionLabel(country.subregion))}` : ""}</p>
           <h1>${escapeHtml(name)}</h1>
           ${secondary ? `<p class="alias">${escapeHtml(secondary)}</p>` : ""}
+          <p class="local-clock" data-clock data-lat="${country.capitalLat ?? country.lat}" data-lng="${country.capitalLng ?? country.lng}">${escapeHtml(t("clockLoading"))}</p>
           ${official && official !== name ? `<p class="official"><span>${escapeHtml(t("official"))}</span> ${escapeHtml(official)}</p>` : ""}
         </div>
       </header>
@@ -189,11 +190,13 @@ function placeHtml(model) {
     : model.loadingPlace
       ? `<p class="muted">${escapeHtml(t("wikiSearching"))}</p>`
       : `<p class="muted">${escapeHtml(t("wikiFail"))}</p>`;
-  const address = model.address
-    ? `<p>${escapeHtml([model.address.street, model.address.locality].filter(Boolean).join(" · "))}</p>`
+  const addressText = model.address?.formatted
+    || [model.address?.street, model.address?.locality].filter(Boolean).join(" · ");
+  const address = addressText
+    ? `<p>${escapeHtml(addressText)}</p>${model.address?.note ? `<p class="muted">${escapeHtml(model.address.note)}</p>` : ""}`
     : model.loadingPlace
       ? `<p class="muted">${escapeHtml(t("loading"))}</p>`
-      : `<p class="muted">${escapeHtml(t("addressFail"))}</p>`;
+      : `<p class="muted">${escapeHtml(model.address?.note || t("addressFail"))}</p>`;
   const nearest = model.nearest
     ? `<button class="text-link" type="button" data-city="${escapeHtml(model.nearest.city.id)}">${escapeHtml(
         t("nearPlace", {
@@ -212,6 +215,7 @@ function placeHtml(model) {
           <p class="kicker">${escapeHtml(primaryName(model.country, locale))}${city?.capital ? ` · ${escapeHtml(t("capitalBadge"))}` : ""}</p>
           <h1>${escapeHtml(name)}</h1>
           ${secondary ? `<p class="alias">${escapeHtml(secondary)}</p>` : ""}
+          <p class="local-clock" data-clock data-lat="${place.lat}" data-lng="${place.lng}">${escapeHtml(t("clockLoading"))}</p>
         </div>
       </header>
       <section>
@@ -270,6 +274,15 @@ function cityRow(city, locale, activeId) {
 export function renderStreet(root, model) {
   root.hidden = model.mode !== "street";
   if (model.mode !== "street") return;
+  if ((model.viewer === "google" || model.viewer === "loading") && model.key) {
+    if (root.dataset.sv === model.key) return;
+    root.dataset.sv = model.key;
+    root.dataset.viewer = model.viewer;
+    root.innerHTML = `<p class="street-empty">${escapeHtml(t("streetGoogleLoading"))}</p>`;
+    return;
+  }
+  delete root.dataset.sv;
+  delete root.dataset.viewer;
   const photo = model.photos?.[model.index];
   const count = model.photos?.length || 0;
   const google = streetViewUrl(model.lat, model.lng);
@@ -280,12 +293,13 @@ export function renderStreet(root, model) {
       ${photo ? `<a class="btn" href="${escapeHtml(safeHttps(photo.picture))}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("openPhoto"))}</a>` : ""}
       <a class="btn" href="${escapeHtml(mapillary)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("openMapillary"))}</a>
     </div>`;
+  const notice = model.streetMessage ? `<p class="street-note">${escapeHtml(model.streetMessage)}</p>` : "";
   const note = `<p class="street-note">${escapeHtml(t("streetNote"))}</p>`;
   let visual = "";
   if (model.loading) {
     visual = `<p class="street-empty">${escapeHtml(t("streetLoading"))}</p><div class="street-card">${links}${note}</div>`;
   } else if (!photo) {
-    visual = `<p class="street-empty">${escapeHtml(t("streetEmpty"))}</p><div class="street-card">${links}${note}</div>`;
+    visual = `<p class="street-empty">${escapeHtml(t("streetEmpty"))}</p><div class="street-card">${notice}${links}${note}</div>`;
   } else {
     const bits = [
       photo.author
@@ -300,6 +314,7 @@ export function renderStreet(root, model) {
       <div class="street-card">
         ${count > 1 ? `<div class="photo-nav"><button type="button" data-photo="prev">${escapeHtml(t("prevPhoto"))}</button><span>${escapeHtml(t("photoCount", { n: model.index + 1, total: count }))}</span><button type="button" data-photo="next">${escapeHtml(t("nextPhoto"))}</button></div>` : ""}
         <p>${escapeHtml(bits.join(" · "))}</p>
+        ${notice}
         ${links}
         ${note}
       </div>`;

@@ -1,3 +1,4 @@
+import { t } from "./i18n.js";
 import { resizeCountryMap } from "./mapview.js";
 import { resizePhotoreal } from "./photoreal.js";
 
@@ -79,6 +80,7 @@ function apply() {
   if (toggle) {
     toggle.dataset.hidden = state.panelHidden ? "true" : "false";
     toggle.setAttribute("aria-expanded", state.panelHidden ? "false" : "true");
+    toggle.textContent = state.panelHidden ? t("panelShow") : t("panelHide");
   }
   const splitHandle = document.querySelector("#split-handle");
   if (splitHandle) splitHandle.setAttribute("aria-orientation", narrow() ? "horizontal" : "vertical");

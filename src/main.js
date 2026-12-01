@@ -1,5 +1,9 @@
 import "./styles.css";
 import { loadArticle, nearestPhotos, reverseGeocode } from "./api.js";
+import { googleReverse, getGeoQuota, onGeoQuota } from "./geocode.js";
+import { closeStreetView, openStreetView } from "./street-view.js";
+import { getStreetQuota, onStreetQuota } from "./streetview.js";
+import { bindClocks, getTzQuota, onTzQuota } from "./timezone.js";
 import { countryAtPoint, loadData, searchPlaces, store } from "./data.js";
 import { getLocale, initLocale, onLocale, setLocale, t } from "./i18n.js";
 import { bindLayout, layoutPanelHidden } from "./layout.js";
@@ -8,7 +12,7 @@ import { bindPlaceSearch } from "./place-search.js";
 import { getPlacesQuota, onPlacesQuota } from "./places.js";
 import { bindRoutePanel, openRoutePanel } from "./route-panel.js";
 import { getRoutesQuota, onRoutesQuota } from "./routes.js";
-import { easeMapCamera, getBasemap, onBasemap, onGoogleCopyright, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, updateCountryMap, watchMapCamera } from "./mapview.js";
+import { easeMapCamera, getBasemap, onBasemap, onGoogleCopyright, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, showAddressPopup, updateCountryMap, watchMapCamera } from "./mapview.js";
 import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
 import { CITY_TILE_ZOOM, aimPhotoreal, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
 import { getQuotaUsage } from "./quota.js";
@@ -30,6 +34,9 @@ const state = {
   photos: null,
   photoIndex: 0,
   photoKey: "",
+  streetViewer: "",
+  streetKey: "",
+  streetMessage: "",
   loadingStory: false,
   loadingPlace: false,
   loadingPhotos: false,
@@ -42,6 +49,7 @@ let routed = false;
 let countryToken = 0;
 let placeToken = 0;
 let photoToken = 0;
+let clickToken = 0;
 let preserveOnce = false;
 let tilesLatched = false;
 
@@ -134,6 +142,9 @@ function shell() {
               <span id="quota-2d-warn-text"></span>
               <span id="quota-places-warn-text"></span>
               <span id="quota-routes-warn-text"></span>
+              <span id="quota-sv-warn-text"></span>
+              <span id="quota-tz-warn-text"></span>
+              <span id="quota-geo-warn-text"></span>
               <span class="quota-links">
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
@@ -144,6 +155,9 @@ function shell() {
               <span id="quota-2d-text"></span>
               <span id="quota-places-text"></span>
               <span id="quota-routes-text"></span>
+              <span id="quota-sv-text"></span>
+              <span id="quota-tz-text"></span>
+              <span id="quota-geo-text"></span>
               <span class="quota-links">
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/metrics?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaUsageLink"></a>
                 <a href="https://console.cloud.google.com/apis/api/tile.googleapis.com/quotas?project=bjcadweb" target="_blank" rel="noopener noreferrer" data-i18n="quotaLimitLink"></a>
@@ -208,6 +222,9 @@ function shell() {
   on2dQuota(() => paintQuota());
   onPlacesQuota(() => paintQuota());
   onRoutesQuota(() => paintQuota());
+  onStreetQuota(() => paintQuota());
+  onTzQuota(() => paintQuota());
+  onGeoQuota(() => paintQuota());
   bindPlaceSearch(document.querySelector("#country-view"), { onDirections: openRoutePanel });
   bindRoutePanel(document.querySelector("#country-view"));
 
@@ -436,6 +453,9 @@ function applyRoute() {
     state.photos = null;
     state.photoIndex = 0;
     state.photoKey = "";
+    state.streetViewer = "";
+    state.streetKey = "";
+    state.streetMessage = "";
   } else if (countryChanged) {
     state.story = null;
     state.cityStory = null;
@@ -443,6 +463,9 @@ function applyRoute() {
     state.photos = null;
     state.photoIndex = 0;
     state.photoKey = "";
+    state.streetViewer = "";
+    state.streetKey = "";
+    state.streetMessage = "";
     state.cityFilter = "";
     state.mapProblem = false;
   } else if (placeChanged) {
@@ -451,6 +474,9 @@ function applyRoute() {
     state.photos = null;
     state.photoIndex = 0;
     state.photoKey = "";
+    state.streetViewer = "";
+    state.streetKey = "";
+    state.streetMessage = "";
     state.sheetCollapsed = false;
   }
   render();
@@ -492,6 +518,7 @@ function mapViewModel() {
       commit({ ...state.route, cityId, pin: null });
     },
     onPick: (lat, lng) => {
+      void showClickAddress(lat, lng);
       if (!state.route.countryId) {
         const found = countryAtPoint(lat, lng);
         if (!found) return;
@@ -533,9 +560,8 @@ async function loadPlace() {
   if (!place || !country) return;
   state.loadingPlace = true;
   render();
-  const address = await reverseGeocode(place.lat, place.lng, getLocale()).catch(() => null);
+  state.address = await lookupAddress(place.lat, place.lng);
   if (token !== placeToken) return;
-  state.address = address;
   const title = place.city
     ? getLocale() === "zh-TW" && place.city.nameZh
       ? place.city.nameZh
@@ -555,21 +581,79 @@ async function loadPhotos() {
   const point = focusPoint();
   if (!point) return;
   const key = `${point.lat.toFixed(3)},${point.lng.toFixed(3)}`;
-  if (state.photoKey === key && state.photos) {
+  if (state.streetViewer === "google" && state.streetKey === key) {
     render({ panel: false, street: true });
     return;
   }
   const token = ++photoToken;
+  const street = document.querySelector("#street");
+  state.streetViewer = "loading";
+  state.streetKey = key;
+  state.streetMessage = "";
   state.loadingPhotos = true;
   state.photos = null;
   state.photoIndex = 0;
   state.photoKey = key;
   render({ panel: false, street: true });
+  try {
+    const opened = await openStreetView(street, { ...point, key }, getLocale());
+    if (token !== photoToken) return;
+    if (opened) {
+      state.streetViewer = "google";
+      state.loadingPhotos = false;
+      street.dataset.viewer = "google";
+      paintQuota();
+      return;
+    }
+    state.streetMessage = t("streetGoogleNone");
+  } catch (error) {
+    if (token !== photoToken) return;
+    state.streetMessage = streetMessage(error);
+    closeStreetView(street);
+  }
+  state.streetViewer = "panoramax";
   const photos = await nearestPhotos(point.lat, point.lng).catch(() => []);
   if (token !== photoToken) return;
   state.photos = photos;
   state.loadingPhotos = false;
   render({ panel: false, street: true });
+}
+
+async function lookupAddress(lat, lng) {
+  try {
+    const found = await googleReverse(lat, lng, getLocale());
+    if (found) return found;
+    const photon = await reverseGeocode(lat, lng, getLocale()).catch(() => null);
+    return photon || { note: t("geoNone") };
+  } catch (error) {
+    const photon = await reverseGeocode(lat, lng, getLocale()).catch(() => null);
+    const note = geoMessage(error);
+    return photon ? { ...photon, note } : { note };
+  }
+}
+
+async function showClickAddress(lat, lng) {
+  const token = ++clickToken;
+  showAddressPopup(lat, lng, t("geoLooking"));
+  const found = await lookupAddress(lat, lng);
+  if (token !== clickToken) return;
+  const line = found?.formatted || [found?.street, found?.locality].filter(Boolean).join(", ");
+  const text = [line, found?.note].filter(Boolean).join("\n");
+  showAddressPopup(lat, lng, text || t("geoFail"));
+}
+
+function streetMessage(error) {
+  const kind = String(error?.message || error || "");
+  if (kind === "disabled") return t("streetGoogleDisabled");
+  if (kind === "referrer") return t("streetGoogleReferrer");
+  return t("streetGoogleFail");
+}
+
+function geoMessage(error) {
+  const kind = String(error?.message || error || "");
+  if (kind === "disabled") return t("geoDisabled");
+  if (kind === "referrer") return t("geoReferrer");
+  return t("geoFail");
 }
 
 function chooseResult(index) {
@@ -746,7 +830,19 @@ function paintQuota() {
   const noteRoutes = document.querySelector("#quota-routes-text");
   noteRoutes.hidden = !showRoutes;
   noteRoutes.textContent = t("quotaRoutes", { n: routesQuota.essentials, two: routesQuota.enterprise });
-  note.hidden = note3d.hidden && note2d.hidden && notePlaces.hidden && noteRoutes.hidden;
+  const streetQuota = getStreetQuota();
+  const tzQuota = getTzQuota();
+  const geoQuota = getGeoQuota();
+  const noteStreet = document.querySelector("#quota-sv-text");
+  const noteTz = document.querySelector("#quota-tz-text");
+  const noteGeo = document.querySelector("#quota-geo-text");
+  noteStreet.hidden = streetQuota.count <= 0 && state.route.mode !== "street";
+  noteStreet.textContent = t("quotaStreet", { n: streetQuota.count });
+  noteTz.hidden = tzQuota.count <= 0;
+  noteTz.textContent = t("quotaTz", { n: tzQuota.count });
+  noteGeo.hidden = geoQuota.count <= 0;
+  noteGeo.textContent = t("quotaGeo", { n: geoQuota.count });
+  note.hidden = note3d.hidden && note2d.hidden && notePlaces.hidden && noteRoutes.hidden && noteStreet.hidden && noteTz.hidden && noteGeo.hidden;
   const warn3d = document.querySelector("#quota-warn-text");
   const warn2d = document.querySelector("#quota-2d-warn-text");
   warn3d.hidden = !(active && usage.warning);
@@ -766,7 +862,16 @@ function paintQuota() {
   if (routesQuota.enterpriseWarn) routeWarnings.push(t("quotaRoutesTwoWarn", { n: routesQuota.enterprise, cap: routesQuota.enterpriseCap }));
   warnRoutes.hidden = routeWarnings.length === 0;
   warnRoutes.textContent = routeWarnings.join(" ");
-  warn.hidden = warn3d.hidden && warn2d.hidden && warnPlaces.hidden && warnRoutes.hidden;
+  const warnStreet = document.querySelector("#quota-sv-warn-text");
+  const warnTz = document.querySelector("#quota-tz-warn-text");
+  const warnGeo = document.querySelector("#quota-geo-warn-text");
+  warnStreet.hidden = !streetQuota.warning;
+  warnStreet.textContent = t("quotaStreetWarn", { n: streetQuota.count, cap: streetQuota.cap });
+  warnTz.hidden = !tzQuota.warning;
+  warnTz.textContent = t("quotaTzWarn", { n: tzQuota.count, cap: tzQuota.cap });
+  warnGeo.hidden = !geoQuota.warning;
+  warnGeo.textContent = t("quotaGeoWarn", { n: geoQuota.count, cap: geoQuota.cap });
+  warn.hidden = warn3d.hidden && warn2d.hidden && warnPlaces.hidden && warnRoutes.hidden && warnStreet.hidden && warnTz.hidden && warnGeo.hidden;
   const showOverlay = active && (tile.phase === "loading" || tile.phase === "error");
   overlay.hidden = !showOverlay;
   if (tile.phase === "loading") message.textContent = t("tilesLoading");
@@ -844,18 +949,9 @@ function render({ panel = true, street = panel } = {}) {
     }
     if (street) {
       const point = focusPoint();
-      renderStreet(document.querySelector("#street"), {
-        mode: state.route.mode,
-        loading: state.loadingPhotos,
-        photos: state.photos,
-        index: state.photoIndex,
-        lat: point?.lat ?? 0,
-        lng: point?.lng ?? 0,
-        onPrev: () => stepPhoto(-1),
-        onNext: () => stepPhoto(1),
-        onPhotoError: dropPhoto,
-      });
+      renderStreet(document.querySelector("#street"), streetModel(point, null));
     }
+    bindClocks(document.querySelector("#dossier"));
     return;
   }
   if (panel) {
@@ -900,18 +996,26 @@ function render({ panel = true, street = panel } = {}) {
   }
   if (street) {
     const point = focusPoint();
-    renderStreet(document.querySelector("#street"), {
-      mode: state.route.mode,
-      loading: state.loadingPhotos,
-      photos: state.photos,
-      index: state.photoIndex,
-      lat: point?.lat ?? country.lat,
-      lng: point?.lng ?? country.lng,
-      onPrev: () => stepPhoto(-1),
-      onNext: () => stepPhoto(1),
-      onPhotoError: dropPhoto,
-    });
+    renderStreet(document.querySelector("#street"), streetModel(point, country));
   }
+  bindClocks(document.querySelector("#dossier"));
+}
+
+function streetModel(point, country) {
+  return {
+    mode: state.route.mode,
+    loading: state.loadingPhotos,
+    photos: state.photos,
+    index: state.photoIndex,
+    lat: point?.lat ?? country?.lat ?? 0,
+    lng: point?.lng ?? country?.lng ?? 0,
+    viewer: state.streetViewer,
+    key: state.streetKey,
+    streetMessage: state.streetMessage,
+    onPrev: () => stepPhoto(-1),
+    onNext: () => stepPhoto(1),
+    onPhotoError: dropPhoto,
+  };
 }
 
 function stepPhoto(direction) {
@@ -947,6 +1051,9 @@ async function boot() {
     state.cityStory = null;
     state.photos = null;
     state.photoKey = "";
+    state.streetViewer = "";
+    state.streetKey = "";
+    closeStreetView(document.querySelector("#street"));
     if (state.route.view === "country") {
       loadCountry();
       loadPlace();

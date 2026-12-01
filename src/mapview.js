@@ -42,6 +42,8 @@ export function destroyCountryMap() {
   clearTimeout(copyrightTimer);
   resizeObserver?.disconnect();
   resizeObserver = null;
+  addressPopup?.remove();
+  addressPopup = null;
   if (map) {
     map.remove();
     map = null;
@@ -191,6 +193,20 @@ export function easeMapCamera(camera, { animate = true } = {}) {
 
 export function resizeCountryMap() {
   map?.resize();
+}
+
+let addressPopup = null;
+
+export function showAddressPopup(lat, lng, text) {
+  if (!map || !Number.isFinite(lat) || !Number.isFinite(lng)) return;
+  addressPopup?.remove();
+  const body = document.createElement("div");
+  body.className = "addr-popup-body";
+  body.textContent = text;
+  addressPopup = new maplibregl.Popup({ closeButton: true, maxWidth: "300px", className: "addr-popup", offset: 12 })
+    .setLngLat([lng, lat])
+    .setDOMContent(body)
+    .addTo(map);
 }
 
 function loadBasemap() {

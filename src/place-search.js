@@ -1,4 +1,5 @@
 import { getLocale, t } from "./i18n.js";
+import { bindClocks } from "./timezone.js";
 import { clearPlaceMarker, focusPlace, readMapBounds } from "./mapview.js";
 import {
   autocompletePlaces,
@@ -196,6 +197,7 @@ function renderCard(card, place) {
     <p class="place-rating"></p>
     <p class="place-type"></p>
     <p class="place-address"></p>
+    <p class="place-clock" data-clock data-lat="${place.lat ?? ""}" data-lng="${place.lng ?? ""}" hidden></p>
     <p class="place-hours"></p>
     <p class="place-contact"></p>
     <div class="place-actions">
@@ -215,6 +217,13 @@ function renderCard(card, place) {
   typeNode.textContent = place.type;
   typeNode.hidden = !place.type;
   card.querySelector(".place-address").textContent = place.address;
+  const clock = card.querySelector(".place-clock");
+  if (clock && Number.isFinite(place.lat) && Number.isFinite(place.lng)) {
+    clock.hidden = false;
+    clock.dataset.lat = String(place.lat);
+    clock.dataset.lng = String(place.lng);
+    bindClocks(card);
+  }
   const hours = card.querySelector(".place-hours");
   hours.textContent = [open, place.hours].filter(Boolean).join(" · ");
   hours.classList.toggle("is-open", place.openNow === true);

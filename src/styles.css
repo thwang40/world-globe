@@ -299,6 +299,7 @@ button { cursor: pointer; }
   border-radius: 16px;
   background: #fff;
   color: #14202b;
+  color-scheme: light;
   box-shadow: 0 16px 40px rgba(7, 20, 28, 0.28);
 }
 .map-stage.is-split .place-card,
@@ -341,10 +342,11 @@ button { cursor: pointer; }
   border-radius: 16px;
   background: #fff;
   color: #14202b;
+  color-scheme: light;
   box-shadow: 0 16px 40px rgba(7, 20, 28, 0.28);
 }
-.map-stage.is-split .route-panel { width: min(360px, calc(50% - 20px)); }
 .route-panel header { display: flex; justify-content: space-between; align-items: center; }
+.route-panel button, .route-panel input, .route-panel select { color: #14202b; }
 .route-panel input, #route-origin-list { width: 100%; }
 .route-panel input {
   min-height: 40px;
@@ -354,20 +356,22 @@ button { cursor: pointer; }
   padding: 8px 10px;
 }
 #route-origin-list { list-style: none; margin: 0 0 6px; padding: 0; }
-#route-origin-list button { width: 100%; text-align: left; border: 0; background: #f1f3f4; border-radius: 8px; padding: 8px; margin-bottom: 4px; }
+#route-origin-list button { width: 100%; text-align: left; border: 0; background: #f1f3f4; color: #14202b; border-radius: 8px; padding: 8px; margin-bottom: 4px; }
 .route-modes, .route-fly { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
 .route-modes button, .route-fly button, .route-fly select {
   min-height: 36px;
   border-radius: 999px;
   border: 1px solid #dadce0;
   background: #fff;
+  color: #14202b;
   padding: 6px 10px;
 }
 .route-modes button[aria-pressed="true"] { background: #1a73e8; color: #fff; border-color: transparent; }
 #route-list { display: flex; flex-direction: column; gap: 6px; }
-#route-list button { text-align: left; border: 1px solid #dadce0; border-radius: 12px; background: #fff; padding: 8px 10px; }
+#route-list button { text-align: left; border: 1px solid #dadce0; border-radius: 12px; background: #fff; color: #14202b; padding: 8px 10px; }
 #route-list button.is-selected { border-color: #1a73e8; background: #e8f0fe; }
-#route-list strong { display: block; }
+#route-list strong, #route-list span { display: block; }
+#route-list small { color: #5f6368; }
 #route-status { margin: 6px 0; color: #5f6368; }
 .basemap-switch {
   position: absolute;
@@ -520,6 +524,52 @@ button { cursor: pointer; }
   border-radius: 12px;
   padding: 10px 12px;
 }
+.local-clock { margin: 2px 0 8px; color: var(--teal); font-weight: 600; }
+.place-clock { margin: 0 0 6px; color: #137333; font-weight: 600; }
+.addr-popup .maplibregl-popup-content {
+  color: #14202b;
+  color-scheme: light;
+  border-radius: 12px;
+  padding: 10px 28px 10px 12px;
+  font-size: 14px;
+  line-height: 1.35;
+  white-space: pre-line;
+}
+.sv-stage { position: absolute; inset: 0; background: #102028; outline: none; touch-action: none; cursor: grab; }
+.sv-stage.is-dragging { cursor: grabbing; }
+.sv-stage canvas { width: 100%; height: 100%; display: block; }
+.sv-links { position: absolute; left: 0; right: 0; bottom: 84px; height: 44px; pointer-events: none; }
+.sv-links button {
+  position: absolute;
+  bottom: 0;
+  transform: translateX(-50%);
+  pointer-events: auto;
+  min-height: 36px;
+  max-width: 42vw;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #14202b;
+  color-scheme: light;
+  font-weight: 600;
+}
+.sv-bar {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(7, 20, 28, 0.82);
+  color: #f6f1e7;
+  font-size: 12px;
+}
+.sv-bar a { color: #f3d7a1; }
 .street-photo { width: 100%; height: 100%; object-fit: cover; background: #102028; }
 .street-empty {
   margin: 16% 20px 0;

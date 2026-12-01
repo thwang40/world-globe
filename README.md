@@ -57,6 +57,12 @@ The optional Google 2D basemap uses a different SKU, **Map Tiles API: 2D Map Til
 
 Directions on a place card stay in the site. Drive, transit, walk, and bicycle use Compute Routes Essentials (`9EFF-679A-9B16`, 10,000 free a month). Scooter routes use Compute Routes Enterprise (`6EBD-08E5-319A`, 1,000 free). Traffic-aware routing is not requested. This browser stores the counts under `wge-google-routes-quota` and warns at 80%. A link still opens turn-by-turn navigation in Google Maps.
 
+Street mode uses Map Tiles API Street View tiles (`2A39-565F-B3B0`, Essentials, 100,000 free a month, then USD 2.00 per 1,000). Drag to look around, and step to a linked panorama. The panorama id is not stored. Tile images are counted under `wge-google-sv-quota` and the page warns at 80,000. Metadata and the Street View session are not counted. If Google has no coverage nearby, the page falls back to Panoramax.
+
+Country, city, and place cards show a live local clock from the Time Zone API (`91DF-9B59-4BBD`, Essentials, 10,000 free a month). The result is cached by location under `wge-tz-cache`, and the count is `wge-google-tz-quota`. The clock also says how far that zone is from Taiwan (UTC+8).
+
+Clicking the flat map asks the Geocoding API (`BAC8-4E68-E261`, Essentials, 10,000 free a month) for a formatted address and shows it in a popup. The same lookup fills Nearest address, with Photon as a fallback when Google has no result or the API is not enabled. Successful lookups are cached under `wge-geo-cache`. The count is `wge-google-geo-quota`. Both clocks and addresses warn at 8,000.
+
 The place box on the map uses Places API (New). Typing and then opening a place share one session token. Because the place panel asks for rating, hours, phone, and website, Google bills that finishing Place Details call as **Place Details Enterprise + Atmosphere** (1,000 free per month). Abandoned searches, where nobody picks a suggestion, are billed per **Autocomplete Request** (10,000 free). Each photo is a **Place Details Photos** request (1,000 free). This browser stores `{ month, sessions, details, photos, autocomplete }` under `wge-google-places-quota` and warns at 80% of each of those caps. Sources, checked 2026-11-30: [session pricing](https://developers.google.com/maps/documentation/places/web-service/session-pricing), [place data fields](https://developers.google.com/maps/documentation/places/web-service/data-fields), and the [pricing list](https://developers.google.com/maps/billing-and-pricing/pricing).
 
 The homepage is that split view. The flat map is on the left and the globe or 3D tiles are on the right (stacked on a narrow phone). Panning, zooming, or rotating the flat map moves the 3D camera to the same center. Dragging in 3D moves the flat map as well. Zooming out returns to the free globe without another root request.
@@ -75,4 +81,6 @@ https://thwang40.github.io/world-globe/
 
 ## Layout
 
-Phones, foldables, tablets, and laptops share one layout. Below 980px the country notes sit in a bottom sheet with a control to show the map. Search, the language switch, and the map modes stay in the top bar. Below 700px, Split stacks the flat map above the 3D view.
+Phones, foldables, tablets, and laptops share one layout. Below 980px the country notes sit in a bottom sheet with a control to show the map. Search, the language switch, and the map modes stay in the top bar. Below 700px, Split stacks the flat map above the 3D view, and the divider between them can be dragged up or down.
+
+Hide details collapses the profile so the map panes use the full width. Drag the divider between the flat map and the 3D view, or between the 3D view and the profile, to resize them. Double-click a divider to reset it. Widths and the hidden state are stored under `wge-layout`.
