@@ -11,7 +11,8 @@
   },
   "dependencies": {
     "cesium": "^1.147.0",
-    "maplibre-gl": "^6.20.0"
+    "maplibre-gl": "^6.20.0",
+    "tz-lookup": "^6.1.25"
   },
   "devDependencies": {
     "serve-static": "^2.2.1",

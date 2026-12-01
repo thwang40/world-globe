@@ -81,6 +81,7 @@ function cacheKey(lat, lng, locale) {
 
 function classify(data, statusCode) {
   const blob = `${data?.status || ""} ${data?.error_message || ""} ${data?.error?.message || ""} ${data?.error?.status || ""}`;
+  if (/cannot be used with this API|referer restrictions/i.test(blob)) return "webrestriction";
   if (/referer|referrer|API_KEY_HTTP_REFERRER/i.test(blob)) return "referrer";
   if (/has not been used|is disabled|REQUEST_DENIED|SERVICE_DISABLED|API_KEY_SERVICE_BLOCKED|ACCESS_DENIED|Permission denied/i.test(blob)) return "disabled";
   if (statusCode === 403) return "disabled";
@@ -99,22 +100,21 @@ export async function googleReverse(lat, lng, locale = "en") {
 
 async function request(lat, lng, locale, key) {
   const language = locale === "zh-TW" ? "zh-TW" : "en";
-  const params = new URLSearchParams({
-    latlng: `${lat},${lng}`,
-    language,
-    key: GOOGLE_MAPS_API_KEY,
+  const response = await fetch(`https://geocode.googleapis.com/v4/geocode/location/${lat},${lng}?languageCode=${encodeURIComponent(language)}`, {
+    headers: { "X-Goog-Api-Key": GOOGLE_MAPS_API_KEY },
   });
-  const response = await fetch(`https://maps.googleapis.com/maps/api/geocode/json?${params}`);
   const data = await response.json().catch(() => ({}));
-  if (data.status === "OK" && data.results?.[0]?.formatted_address) {
+  const results = data.results || [];
+  const best = results.find((item) => item.addressComponents?.some((part) => part.types?.includes("route"))) || results[0];
+  if (response.ok && best?.formattedAddress) {
     bump();
-    const result = shape(data.results[0]);
+    const result = shape(best);
     const cache = readCache();
     cache[key] = { t: Date.now(), value: result, formatted: result.formatted };
     writeCache(cache);
     return result;
   }
-  if (data.status === "ZERO_RESULTS") {
+  if (response.ok && !results.length) {
     bump();
     return null;
   }
@@ -122,11 +122,11 @@ async function request(lat, lng, locale, key) {
 }
 
 function shape(result) {
-  const components = result.address_components || [];
-  const pick = (...types) => components.find((item) => types.some((type) => item.types?.includes(type)))?.long_name || "";
+  const components = result.addressComponents || [];
+  const pick = (...types) => components.find((item) => types.some((type) => item.types?.includes(type)))?.longText || "";
   const locality = pick("locality", "postal_town", "administrative_area_level_2", "administrative_area_level_1");
   return {
-    formatted: result.formatted_address,
+    formatted: result.formattedAddress,
     title: pick("point_of_interest", "premise", "route") || locality,
     street: [pick("street_number"), pick("route")].filter(Boolean).join(" "),
     locality,

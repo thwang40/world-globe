@@ -562,6 +562,7 @@ async function loadPlace() {
   render();
   state.address = await lookupAddress(place.lat, place.lng);
   if (token !== placeToken) return;
+  const address = state.address;
   const title = place.city
     ? getLocale() === "zh-TW" && place.city.nameZh
       ? place.city.nameZh
@@ -652,6 +653,7 @@ function streetMessage(error) {
 function geoMessage(error) {
   const kind = String(error?.message || error || "");
   if (kind === "disabled") return t("geoDisabled");
+  if (kind === "webrestriction") return t("geoWebKey");
   if (kind === "referrer") return t("geoReferrer");
   return t("geoFail");
 }

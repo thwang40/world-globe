@@ -1,3 +1,4 @@
+import tzLookup from "tz-lookup";
 import { GOOGLE_MAPS_API_KEY } from "./config.js";
 import { getLocale, t } from "./i18n.js";
 
@@ -15,6 +16,7 @@ const QUOTA_KEY = "wge-google-tz-quota";
 const CACHE_KEY = "wge-tz-cache";
 const listeners = new Set();
 const inflight = new Map();
+const localZones = new Map();
 let timer = 0;
 
 function monthId(date = new Date()) {
@@ -71,6 +73,7 @@ function pointKey(lat, lng) {
 
 function classify(data, statusCode) {
   const blob = `${data?.status || ""} ${data?.errorMessage || ""} ${data?.error_message || ""}`;
+  if (/cannot be used with this API|referer restrictions/i.test(blob)) return "webrestriction";
   if (/referer|referrer/i.test(blob)) return "referrer";
   if (/REQUEST_DENIED|has not been used|is disabled|SERVICE_DISABLED|API_KEY_SERVICE_BLOCKED|ACCESS_DENIED|Permission denied/i.test(blob)) return "disabled";
   if (statusCode === 403) return "disabled";
@@ -81,10 +84,24 @@ export async function lookupTimeZone(lat, lng) {
   const key = pointKey(lat, lng);
   const cached = readCache()[key];
   if (cached?.timeZoneId && Date.now() - cached.t < 30 * 24 * 60 * 60 * 1000) return cached.timeZoneId;
+  if (localZones.has(key)) return localZones.get(key);
   if (inflight.has(key)) return inflight.get(key);
-  const job = request(lat, lng, key).finally(() => inflight.delete(key));
+  const job = request(lat, lng, key).catch((error) => {
+    if (String(error?.message) !== "webrestriction") throw error;
+    const zone = localZone(lat, lng);
+    localZones.set(key, zone);
+    return zone;
+  }).finally(() => inflight.delete(key));
   inflight.set(key, job);
   return job;
+}
+
+function localZone(lat, lng) {
+  try {
+    return tzLookup(lat, lng) || "";
+  } catch {
+    return "";
+  }
 }
 
 async function request(lat, lng, key) {
