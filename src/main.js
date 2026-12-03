@@ -394,7 +394,8 @@ function shell() {
   });
   let drivenBy3d = 0;
   watchMapCamera((camera) => {
-    if (!camera || Date.now() - drivenBy3d < 160) return;
+    if (!camera || programmaticEcho(camera)) return;
+    if (Date.now() - drivenBy3d < 400) return;
     if (streetFollows() && coneHeading != null) {
       showViewCone(camera.lat, camera.lng, coneHeading);
       aimStreetLevel(camera.lat, camera.lng, coneHeading, { animate: false });
@@ -410,30 +411,33 @@ function shell() {
     if (!streetFollows() || !pose) return;
     coneHeading = pose.yaw;
     showViewCone(pose.lat, pose.lng, pose.yaw);
-    aimStreetLevel(pose.lat, pose.lng, pose.yaw, { animate: reason === "move" && !prefersReducedMotion() });
-    if (reason === "move") {
+    if (reason !== "heading") {
       const camera = readMapCamera();
-      suppressStreet += 1;
-      easeMapCamera({
+      const next = {
         lat: pose.lat,
         lng: pose.lng,
         zoom: Math.max(camera?.zoom || 16, 16),
         bearing: camera?.bearing || 0,
-      }, { animate: !prefersReducedMotion() });
+      };
+      markProgrammatic(next);
+      suppressStreet += 1;
+      easeMapCamera(next, { animate: reason === "move" && !prefersReducedMotion() });
       window.setTimeout(() => {
         suppressStreet = Math.max(0, suppressStreet - 1);
-      }, 900);
+      }, 1200);
     }
+    aimStreetLevel(pose.lat, pose.lng, pose.yaw, { animate: reason === "move" && !prefersReducedMotion() });
   });
   watchPhotorealCamera((info) => {
     if (!earthVisible()) return;
     const width = document.querySelector("#map")?.clientWidth || document.querySelector("#photoreal")?.clientWidth || 640;
     const camera = readPhotorealCamera(width);
-    if (!camera) return;
+    if (!camera || programmaticEcho(camera)) return;
     drivenBy3d = Date.now();
+    markProgrammatic(camera);
     const mapCamera = readMapCamera();
     if (!mapCamera || !nearlySameCamera(camera, mapCamera)) easeMapCamera(camera, { animate: false });
-    if (info?.settled) {
+    if (info?.settled && allowSyncCycle()) {
       updateCityTiles(camera.zoom);
       if (state.route.mode === "triple" || streetSplitOpen) scheduleStreetSync();
     }
@@ -824,6 +828,54 @@ let streetTimer = 0;
 let suppressStreet = 0;
 let coneHeading = null;
 let streetSplitOpen = false;
+let programmaticCamera = null;
+let programmaticUntil = 0;
+let syncCycleTimes = [];
+let streetLookupTimes = [];
+let streetFrozenUntil = 0;
+
+function markProgrammatic(camera) {
+  programmaticCamera = {
+    lat: camera.lat,
+    lng: camera.lng,
+    zoom: camera.zoom,
+    bearing: camera.bearing || 0,
+  };
+  programmaticUntil = Date.now() + 1400;
+}
+
+function programmaticEcho(camera) {
+  if (!camera || !programmaticCamera || Date.now() > programmaticUntil) return false;
+  const meters = haversine(camera.lat, camera.lng, programmaticCamera.lat, programmaticCamera.lng) * 1000;
+  const zoomGap = Math.abs((camera.zoom || 0) - (programmaticCamera.zoom || 0));
+  const turn = bearingGap(camera.bearing, programmaticCamera.bearing);
+  return meters < 2 && zoomGap < 0.2 && turn < 1;
+}
+
+function bearingGap(a, b) {
+  const raw = Math.abs((a || 0) - (b || 0)) % 360;
+  return raw > 180 ? 360 - raw : raw;
+}
+
+function allowSyncCycle() {
+  const now = Date.now();
+  syncCycleTimes = syncCycleTimes.filter((time) => now - time < 1000);
+  if (syncCycleTimes.length >= 4) return false;
+  syncCycleTimes.push(now);
+  return true;
+}
+
+function allowStreetLookup() {
+  const now = Date.now();
+  if (now < streetFrozenUntil) return false;
+  streetLookupTimes = streetLookupTimes.filter((time) => now - time < 8000);
+  if (streetLookupTimes.length >= 3) {
+    streetFrozenUntil = now + 20000;
+    return false;
+  }
+  streetLookupTimes.push(now);
+  return true;
+}
 
 function streetFollows() {
   const active = state.route.mode === "triple" || state.route.mode === "street" || streetSplitOpen;
@@ -915,7 +967,7 @@ function bindPegmanControl() {
 
 
 function scheduleStreetSync() {
-  if (state.route.mode !== "triple") return;
+  if (state.route.mode !== "triple" && !streetSplitOpen) return;
   clearTimeout(streetTimer);
   streetTimer = window.setTimeout(() => {
     void syncStreetFromMap();
@@ -923,7 +975,7 @@ function scheduleStreetSync() {
 }
 
 async function syncStreetFromMap() {
-  if (state.route.mode !== "triple" || suppressStreet) return;
+  if ((state.route.mode !== "triple" && !streetSplitOpen) || suppressStreet) return;
   const camera = readMapCamera();
   const hint = document.querySelector("#sv-hint");
   const street = document.querySelector("#street");
@@ -943,6 +995,8 @@ async function syncStreetFromMap() {
   }
   if (hint) hint.hidden = true;
   if (streetCovers(camera.lat, camera.lng)) return;
+  if (programmaticEcho(camera)) return;
+  if (!allowStreetLookup()) return;
   street.hidden = false;
   try {
     const opened = await openStreetView(street, {
@@ -960,8 +1014,7 @@ async function syncStreetFromMap() {
 }
 
 function nearlySameCamera(a, b) {
-  const raw = Math.abs((a.bearing || 0) - (b.bearing || 0)) % 360;
-  const turn = raw > 180 ? 360 - raw : raw;
+  const turn = bearingGap(a.bearing, b.bearing);
   const zoom = Math.min(a.zoom || 2, b.zoom || 2);
   const km = zoom >= 10 ? 0.03 : zoom >= 6 ? 0.4 : 40;
   const zoomGap = zoom >= 8 ? 0.08 : 0.2;

@@ -249,13 +249,13 @@ export function aimPhotoreal(camera, { animate = true } = {}) {
 }
 
 function onCameraChanged() {
-  if (suppressUserSync > 0 || ignoreMoveEnd) return;
+  if (suppressUserSync > 0 || ignoreMoveEnd || !userDriving()) return;
   armMoveEnd();
   scheduleLiveSync();
 }
 
 function onCameraIdle() {
-  if (ignoreMoveEnd || suppressUserSync > 0) {
+  if (ignoreMoveEnd || suppressUserSync > 0 || !userDriving()) {
     ignoreMoveEnd = false;
     return;
   }
@@ -265,10 +265,10 @@ function onCameraIdle() {
 }
 
 function scheduleLiveSync() {
-  if (liveSyncTimer || suppressUserSync > 0) return;
+  if (liveSyncTimer || suppressUserSync > 0 || !userDriving()) return;
   liveSyncTimer = window.setTimeout(() => {
     liveSyncTimer = 0;
-    if (suppressUserSync > 0 || ignoreMoveEnd) return;
+    if (suppressUserSync > 0 || ignoreMoveEnd || !userDriving()) return;
     onUserCamera?.({ settled: false });
   }, 90);
 }
@@ -283,9 +283,16 @@ function armMoveEnd() {
   }, wait);
 }
 
+let lastGesture = 0;
+
+function userDriving() {
+  return Date.now() - lastGesture < 1400;
+}
+
 function bindCameraGestures(canvas) {
   const poke = () => {
     if (suppressUserSync > 0) return;
+    lastGesture = Date.now();
     viewer?.scene.requestRender();
     armMoveEnd();
     scheduleLiveSync();
