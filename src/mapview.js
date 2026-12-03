@@ -231,6 +231,7 @@ export function readMapCamera() {
     zoom: map.getZoom(),
     bearing: map.getBearing(),
     width: map.getContainer().clientWidth,
+    height: map.getContainer().clientHeight,
   };
 }
 

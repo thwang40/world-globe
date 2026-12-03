@@ -180,6 +180,128 @@ export function rangeForZoom(zoom, lat, width) {
   return Math.min(42_000_000, Math.max(260, range));
 }
 
+const EARTH_RADIUS = 6_378_137;
+
+function add3(a, b) {
+  return [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+}
+
+function sub3(a, b) {
+  return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+}
+
+function scale3(a, s) {
+  return [a[0] * s, a[1] * s, a[2] * s];
+}
+
+function dot3(a, b) {
+  return a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+}
+
+function norm3(a) {
+  const length = Math.hypot(a[0], a[1], a[2]) || 1;
+  return scale3(a, 1 / length);
+}
+
+function surfacePoint(lat, lng) {
+  const phi = (lat * Math.PI) / 180;
+  const lambda = (lng * Math.PI) / 180;
+  return [
+    EARTH_RADIUS * Math.cos(phi) * Math.cos(lambda),
+    EARTH_RADIUS * Math.cos(phi) * Math.sin(lambda),
+    EARTH_RADIUS * Math.sin(phi),
+  ];
+}
+
+function localUp(lat, lng) {
+  return norm3(surfacePoint(lat, lng));
+}
+
+function localNorth(lat, lng) {
+  const phi = (lat * Math.PI) / 180;
+  const lambda = (lng * Math.PI) / 180;
+  return norm3([
+    -Math.sin(phi) * Math.cos(lambda),
+    -Math.sin(phi) * Math.sin(lambda),
+    Math.cos(phi),
+  ]);
+}
+
+function sphereHit(origin, direction) {
+  const toward = norm3(direction);
+  const projection = dot3(origin, toward);
+  const offset = dot3(origin, origin) - EARTH_RADIUS * EARTH_RADIUS;
+  const disc = projection * projection - offset;
+  if (disc < 0) return null;
+  const root = Math.sqrt(disc);
+  const near = -projection - root;
+  const far = -projection + root;
+  const distance = near > 1 ? near : far > 1 ? far : null;
+  if (distance == null) return null;
+  return add3(origin, scale3(toward, distance));
+}
+
+function arcMeters(a, b) {
+  const cosine = Math.min(1, Math.max(-1, dot3(norm3(a), norm3(b))));
+  return Math.acos(cosine) * EARTH_RADIUS;
+}
+
+export function spanAtRange(range, lat, lng, pitchDeg, fovyRad) {
+  const depression = (-pitchDeg * Math.PI) / 180;
+  const half = fovyRad / 2;
+  const up = localUp(lat, lng);
+  const north = localNorth(lat, lng);
+  const target = surfacePoint(lat, lng);
+  const camera = add3(target, scale3(sub3(scale3(up, Math.sin(depression)), scale3(north, Math.cos(depression))), range));
+  const view = norm3(sub3(target, camera));
+  const screenUp = norm3(sub3(up, scale3(view, dot3(up, view))));
+  const ray = (sign) => norm3(add3(scale3(view, Math.cos(half)), scale3(screenUp, sign * Math.sin(half))));
+  const top = sphereHit(camera, ray(1));
+  const bottom = sphereHit(camera, ray(-1));
+  if (!top || !bottom) return null;
+  return arcMeters(top, bottom);
+}
+
+function flatRange(span, pitchDeg, fovyRad) {
+  const depression = (-pitchDeg * Math.PI) / 180;
+  const half = fovyRad / 2;
+  if (depression <= half + 0.04) return span / (2 * Math.tan(half));
+  const cot = (angle) => 1 / Math.tan(angle);
+  const height = span / Math.abs(cot(depression - half) - cot(depression + half));
+  return height / Math.sin(depression);
+}
+
+export function rangeForSpan(span, lat, lng, pitchDeg, fovyRad) {
+  const guess = flatRange(span, pitchDeg, fovyRad);
+  let low = Math.max(260, guess * 0.15);
+  let high = Math.min(42_000_000, Math.max(guess * 4, low * 2));
+  let best = Math.min(42_000_000, Math.max(260, guess));
+  for (let step = 0; step < 24; step += 1) {
+    const mid = (low + high) / 2;
+    const seen = spanAtRange(mid, lat, lng, pitchDeg, fovyRad);
+    if (seen == null) {
+      high = mid;
+      continue;
+    }
+    best = mid;
+    if (seen < span) low = mid;
+    else high = mid;
+  }
+  return Math.min(42_000_000, Math.max(260, best));
+}
+
+function groundSpan(zoom, lat, pixels) {
+  const metersPerPixel = (MERCATOR_MPP * Math.cos((lat * Math.PI) / 180)) / 2 ** zoom;
+  return Math.max(40, metersPerPixel * Math.max(32, pixels || 640));
+}
+
+function zoomForSpan(span, lat, pixels) {
+  const metersPerPixel = span / Math.max(32, pixels || 640);
+  const cos = Math.max(0.2, Math.cos((lat * Math.PI) / 180));
+  const zoom = Math.log2((MERCATOR_MPP * cos) / metersPerPixel);
+  return Math.min(20, Math.max(1, zoom));
+}
+
 function pitchForZoom(zoom) {
   if (zoom >= 6) return -42;
   if (zoom <= 2.2) return -70;
@@ -194,15 +316,20 @@ export function zoomForRange(range, lat, width) {
   return Math.min(18, Math.max(2, zoom));
 }
 
-export function readPhotorealCamera(width) {
+export function readPhotorealCamera(width, height) {
   const look = lookAtScreenCenter();
   if (!look) return null;
+  const map = document.querySelector("#map");
+  const pixels = height || map?.clientHeight || 640;
+  const span = verticalGroundSpan();
+  const zoom = span ? zoomForSpan(span, look.lat, pixels) : zoomForRange(look.range, look.lat, width || pixels);
   return {
     lng: look.lng,
     lat: look.lat,
-    zoom: zoomForRange(look.range, look.lat, width),
+    zoom,
     bearing: look.bearing,
-    width,
+    width: width || map?.clientWidth || pixels,
+    height: pixels,
   };
 }
 
@@ -219,16 +346,19 @@ export function aimPhotoreal(camera, { animate = true } = {}) {
     window.setTimeout(() => aimPhotoreal(camera, { animate: false }), 80);
     return;
   }
-  const current = readPhotorealCamera(width);
+  const current = readPhotorealCamera(width, camera.height);
   if (current && nearlySame(camera, current)) return;
-  const range = rangeForZoom(camera.zoom, camera.lat, width);
+  const pitch = pitchForZoom(camera.zoom || 2);
+  const fovy = viewer.camera.frustum?.fovy || Math.PI / 3;
+  const span = groundSpan(camera.zoom, camera.lat, camera.height || viewer.scene.canvas.clientHeight);
+  const range = rangeForSpan(span, camera.lat, camera.lng, pitch, fovy);
   const token = ++flightToken;
   const node = document.querySelector("#photoreal");
   if (node) node.dataset.aim = `${camera.lat.toFixed(4)},${camera.lng.toFixed(4)},${(camera.zoom || 0).toFixed(2)},${Math.round(camera.bearing || 0)}`;
   if (tilesWanted) focusOsmLabels(camera.lat, camera.lng);
   const release = holdProgrammatic(animate && !prefersReducedMotion() ? 1000 : 220);
   viewer.camera.flyToBoundingSphere(new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(camera.lng, camera.lat, 0), 30), {
-    offset: new Cesium.HeadingPitchRange(Cesium.Math.toRadians(camera.bearing || 0), Cesium.Math.toRadians(pitchForZoom(camera.zoom || 2)), range),
+    offset: new Cesium.HeadingPitchRange(Cesium.Math.toRadians(camera.bearing || 0), Cesium.Math.toRadians(pitch), range),
     duration: animate && !prefersReducedMotion() ? 0.6 : 0,
     complete: () => {
       if (token !== flightToken) {
@@ -283,7 +413,18 @@ function armMoveEnd() {
   }, wait);
 }
 
-let lastGesture = 0;
+let extentSync = null;
+let extentTimer = 0;
+
+export function bindExtentSync(listener) {
+  extentSync = listener;
+}
+
+function queueExtentSync() {
+  if (userDriving()) return;
+  window.clearTimeout(extentTimer);
+  extentTimer = window.setTimeout(() => extentSync?.(), 80);
+}
 
 function userDriving() {
   return Date.now() - lastGesture < 1400;
@@ -323,10 +464,43 @@ function lookAtScreenCenter() {
   const Cesium = window.Cesium;
   if (!viewer || viewer.isDestroyed?.() || !Cesium) return null;
   const canvas = viewer.scene.canvas;
+  const ground = pickGround(canvas.clientWidth / 2, canvas.clientHeight / 2);
+  if (!ground) return null;
   const center = new Cesium.Cartesian2(canvas.clientWidth / 2, canvas.clientHeight / 2);
-  let hit = viewer.camera.pickEllipsoid(center, Cesium.Ellipsoid.WGS84);
+  const hit = viewer.camera.pickEllipsoid(center, Cesium.Ellipsoid.WGS84);
+  const range = hit ? Cesium.Cartesian3.distance(viewer.camera.positionWC, hit) : viewer.camera.positionCartographic?.height || 0;
+  return {
+    lat: ground.lat,
+    lng: ground.lng,
+    range,
+    bearing: Cesium.Math.toDegrees(viewer.camera.heading),
+  };
+}
+
+function verticalGroundSpan() {
+  const Cesium = window.Cesium;
+  if (!viewer || !Cesium) return null;
+  const canvas = viewer.scene.canvas;
+  const width = canvas.clientWidth;
+  const height = canvas.clientHeight;
+  if (width < 2 || height < 2) return null;
+  for (const fraction of [0.46, 0.32, 0.18]) {
+    const above = pickGround(width / 2, height / 2 - fraction * height);
+    const below = pickGround(width / 2, height / 2 + fraction * height);
+    if (!above || !below) continue;
+    const distance = haversine(above.lat, above.lng, below.lat, below.lng) * 1000;
+    if (distance > 5) return distance / (2 * fraction);
+  }
+  return null;
+}
+
+function pickGround(x, y) {
+  const Cesium = window.Cesium;
+  if (!viewer || !Cesium) return null;
+  const point = new Cesium.Cartesian2(x, y);
+  let hit = viewer.camera.pickEllipsoid(point, Cesium.Ellipsoid.WGS84);
   if (!hit && viewer.scene.globe?.pick) {
-    const ray = viewer.camera.getPickRay(center);
+    const ray = viewer.camera.getPickRay(point);
     if (ray) {
       try {
         hit = viewer.scene.globe.pick(ray, viewer.scene);
@@ -340,8 +514,6 @@ function lookAtScreenCenter() {
   return {
     lat: Cesium.Math.toDegrees(carto.latitude),
     lng: Cesium.Math.toDegrees(carto.longitude),
-    range: Cesium.Cartesian3.distance(viewer.camera.positionWC, hit),
-    bearing: Cesium.Math.toDegrees(viewer.camera.heading),
   };
 }
 
@@ -467,6 +639,7 @@ export function resizePhotoreal() {
   resizeTries = 0;
   if (!viewer.useDefaultRenderLoop) viewer.useDefaultRenderLoop = true;
   frameGlobe();
+  queueExtentSync();
 }
 
 export function aimStreetLevel(lat, lng, headingDeg, { animate = false } = {}) {

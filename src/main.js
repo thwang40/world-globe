@@ -15,7 +15,7 @@ import { bindRoutePanel, openRoutePanel } from "./route-panel.js";
 import { getRoutesQuota, onRoutesQuota } from "./routes.js";
 import { easeMapCamera, getBasemap, hideStreetCoverage, hideViewCone, mapPointAt, onBasemap, onGoogleCopyright, onViewConeDrop, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, showAddressPopup, showStreetCoverage, showViewCone, updateCountryMap, watchMapCamera } from "./mapview.js";
 import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
-import { CITY_TILE_ZOOM, aimPhotoreal, aimStreetLevel, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
+import { CITY_TILE_ZOOM, aimPhotoreal, aimStreetLevel, bindExtentSync, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
 import { getQuotaUsage } from "./quota.js";
 import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel.js";
 import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
@@ -448,6 +448,12 @@ function shell() {
   window.addEventListener("resize", () => {
     resizeCountryMap();
     resizePhotoreal();
+  });
+  bindExtentSync(() => {
+    if (!earthVisible() || streetFollows()) return;
+    const camera = readMapCamera();
+    if (!camera || camera.width < 40 || camera.height < 40) return;
+    aimPhotoreal(camera, { animate: false });
   });
 }
 
