@@ -415,6 +415,7 @@ function armMoveEnd() {
 
 let extentSync = null;
 let extentTimer = 0;
+let lastGesture = 0;
 
 export function bindExtentSync(listener) {
   extentSync = listener;
