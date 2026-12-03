@@ -456,9 +456,20 @@ function createMap(view) {
     publishCamera(true);
     scheduleCopyright();
   });
+  let press = null;
+  map.getCanvas().addEventListener("pointerdown", (event) => {
+    const rect = map.getCanvas().getBoundingClientRect();
+    press = { x: event.clientX - rect.left, y: event.clientY - rect.top };
+  });
   map.on("click", (event) => {
+    if (press) {
+      const dx = event.point.x - press.x;
+      const dy = event.point.y - press.y;
+      press = null;
+      if (dx * dx + dy * dy > 16) return;
+    }
     const target = event.originalEvent?.target;
-    if (target instanceof Element && target.closest(".pin")) return;
+    if (target instanceof Element && target.closest(".pin, .pegman-marker")) return;
     const onRoute = map.queryRenderedFeatures(event.point, { layers: ["wge-routes-alt", "wge-routes-selected", "wge-routes-casing", "wge-routes-alt-casing"].filter((id) => map.getLayer(id)) });
     if (onRoute.length) return;
     pending?.onPick?.(event.lngLat.lat, event.lngLat.lng);

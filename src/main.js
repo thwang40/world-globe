@@ -627,8 +627,8 @@ function mapViewModel() {
       commit({ ...state.route, cityId, pin: null });
     },
     onPick: (lat, lng) => {
-      if (streetClickMoves()) {
-        placeStreet(lat, lng);
+      if (streetFollows() || streetSplitOpen) {
+        void showClickAddress(lat, lng);
         return;
       }
       void showClickAddress(lat, lng);
@@ -881,10 +881,6 @@ function streetFollows() {
   const active = state.route.mode === "triple" || state.route.mode === "street" || streetSplitOpen;
   const zoom = readMapCamera()?.zoom ?? 0;
   return active && zoom >= STREET_ZOOM - 0.5;
-}
-
-function streetClickMoves() {
-  return state.route.mode === "triple" || state.route.mode === "street" || streetSplitOpen;
 }
 
 function openSplitStreet() {
