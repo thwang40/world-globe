@@ -6,6 +6,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 maplibregl.setWorkerUrl(maplibreWorkerUrl);
 import { GOOGLE_MAPS_API_KEY } from "./config.js";
 import { ensureGoogleSession, fetchGoogleCopyright, record2dTile } from "./google-2d.js";
+import { showPlaceMarker, hidePlaceMarker } from "./photoreal.js";
 import { prefersReducedMotion, primaryName } from "./format.js";
 import { getLocale } from "./i18n.js";
 
@@ -73,11 +74,13 @@ export function focusPlace(lng, lat, label) {
   button.setAttribute("aria-label", label || "Place");
   button.innerHTML = "<span></span>";
   placeMarker = new maplibregl.Marker({ element: button, anchor: "center" }).setLngLat([lng, lat]).addTo(map);
+  showPlaceMarker(lat, lng);
 }
 
 export function clearPlaceMarker() {
   placeMarker?.remove();
   placeMarker = null;
+  hidePlaceMarker();
 }
 
 let routeClick = null;

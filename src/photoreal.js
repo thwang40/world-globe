@@ -76,6 +76,7 @@ export async function showEarth(container) {
   window.setTimeout(frameGlobe, 120);
   window.setTimeout(frameGlobe, 500);
   markTiles();
+  rememberMarkers();
 }
 
 function frameGlobe() {
@@ -158,6 +159,7 @@ function ensureTiles() {
         tilesPainted = true;
         if (tilesWanted && tileset?.show) viewer.scene.globe.show = false;
         if (tilesWanted) refreshOsmLabels();
+        rememberMarkers();
         viewer.scene.requestRender();
       });
       viewer.scene.requestRender();
@@ -621,6 +623,131 @@ export function clearRoute3d() {
 
 export function pausePhotoreal() {
   if (viewer && !viewer.isDestroyed?.()) viewer.useDefaultRenderLoop = false;
+}
+
+let streetDot = null;
+let streetHeading = null;
+let placeDot = null;
+let pendingStreet = null;
+let pendingPlace = null;
+const markerTokens = { street: 0, place: 0 };
+
+function markerEntities() {
+  const Cesium = window.Cesium;
+  if (!viewer || viewer.isDestroyed?.() || !Cesium) return false;
+  if (!streetDot) {
+    streetDot = viewer.entities.add({
+      show: false,
+      point: {
+        pixelSize: 14,
+        color: Cesium.Color.fromCssColorString("#1f8a78"),
+        outlineColor: Cesium.Color.WHITE,
+        outlineWidth: 3,
+        disableDepthTestDistance: Number.POSITIVE_INFINITY,
+      },
+    });
+    streetHeading = viewer.entities.add({
+      show: false,
+      polyline: {
+        positions: [],
+        width: 5,
+        material: Cesium.Color.fromCssColorString("#1a73e8"),
+        depthFailMaterial: new Cesium.ColorMaterialProperty(Cesium.Color.fromCssColorString("#1a73e8").withAlpha(0.9)),
+      },
+    });
+  }
+  if (!placeDot) {
+    placeDot = viewer.entities.add({
+      show: false,
+      point: {
+        pixelSize: 16,
+        color: Cesium.Color.fromCssColorString("#1a73e8"),
+        outlineColor: Cesium.Color.WHITE,
+        outlineWidth: 3,
+        disableDepthTestDistance: Number.POSITIVE_INFINITY,
+      },
+    });
+  }
+  return true;
+}
+
+function rememberMarkers() {
+  if (pendingStreet) showStreetMarker(pendingStreet.lat, pendingStreet.lng, pendingStreet.heading);
+  if (pendingPlace) showPlaceMarker(pendingPlace.lat, pendingPlace.lng);
+}
+
+async function seatOnGround(kind, entity, lat, lng, onHeight) {
+  const Cesium = window.Cesium;
+  const token = ++markerTokens[kind];
+  let height = 0;
+  let clamped = true;
+  if (tileset?.show && viewer?.scene?.sampleHeightMostDetailed) {
+    try {
+      const sample = Cesium.Cartographic.fromDegrees(lng, lat);
+      const [sampled] = await viewer.scene.sampleHeightMostDetailed([sample]);
+      if (token !== markerTokens[kind] || !viewer || viewer.isDestroyed?.()) return;
+      if (sampled && Number.isFinite(sampled.height)) {
+        height = sampled.height + 1.5;
+        clamped = false;
+      }
+    } catch {
+      /* The globe ellipsoid is enough until the tiles are drawn. */
+    }
+  }
+  if (!viewer || viewer.isDestroyed?.() || token !== markerTokens[kind]) return;
+  entity.position = Cesium.Cartesian3.fromDegrees(lng, lat, height);
+  entity.point.heightReference = clamped ? Cesium.HeightReference.CLAMP_TO_GROUND : Cesium.HeightReference.NONE;
+  onHeight?.(height);
+  viewer.scene.requestRender();
+}
+
+export function showStreetMarker(lat, lng, heading) {
+  if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+  pendingStreet = { lat, lng, heading };
+  if (!markerEntities()) return;
+  streetDot.show = true;
+  streetDot.position = window.Cesium.Cartesian3.fromDegrees(lng, lat, 0);
+  streetDot.point.heightReference = window.Cesium.HeightReference.CLAMP_TO_GROUND;
+  viewer.scene.requestRender();
+  const aim = Number.isFinite(heading) ? ((heading % 360) + 360) % 360 : null;
+  streetHeading.show = false;
+  void seatOnGround("street", streetDot, lat, lng, (height) => {
+    if (aim == null || !streetHeading) return;
+    const Cesium = window.Cesium;
+    const tip = offsetMeters(lat, lng, aim, 28);
+    streetHeading.polyline.positions = [
+      Cesium.Cartesian3.fromDegrees(lng, lat, height),
+      Cesium.Cartesian3.fromDegrees(tip.lng, tip.lat, height),
+    ];
+    streetHeading.show = true;
+    viewer.scene.requestRender();
+  });
+}
+
+export function hideStreetMarker() {
+  pendingStreet = null;
+  markerTokens.street += 1;
+  if (streetDot) streetDot.show = false;
+  if (streetHeading) streetHeading.show = false;
+  viewer?.scene.requestRender();
+}
+
+export function showPlaceMarker(lat, lng) {
+  if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+  pendingPlace = { lat, lng };
+  if (!markerEntities()) return;
+  placeDot.show = true;
+  placeDot.position = window.Cesium.Cartesian3.fromDegrees(lng, lat, 0);
+  placeDot.point.heightReference = window.Cesium.HeightReference.CLAMP_TO_GROUND;
+  viewer.scene.requestRender();
+  void seatOnGround("place", placeDot, lat, lng);
+}
+
+export function hidePlaceMarker() {
+  pendingPlace = null;
+  markerTokens.place += 1;
+  if (placeDot) placeDot.show = false;
+  viewer?.scene.requestRender();
 }
 
 let resizeTries = 0;

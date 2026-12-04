@@ -15,7 +15,7 @@ import { bindRoutePanel, openRoutePanel } from "./route-panel.js";
 import { getRoutesQuota, onRoutesQuota } from "./routes.js";
 import { easeMapCamera, getBasemap, hideStreetCoverage, hideViewCone, mapPointAt, onBasemap, onGoogleCopyright, onViewConeDrop, readMapCamera, refreshBasemapLanguage, resizeCountryMap, setBasemap, showAddressPopup, showStreetCoverage, showViewCone, updateCountryMap, watchMapCamera } from "./mapview.js";
 import { osmLabelsEnabled, refreshOsmLabelLanguage, setOsmLabelHold, setOsmLabelsEnabled } from "./osm-labels.js";
-import { CITY_TILE_ZOOM, aimPhotoreal, aimStreetLevel, bindExtentSync, cityTilesWanted, getTileState, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, watchPhotorealCamera } from "./photoreal.js";
+import { CITY_TILE_ZOOM, aimPhotoreal, aimStreetLevel, bindExtentSync, cityTilesWanted, getTileState, hideStreetMarker, pausePhotoreal, readPhotorealCamera, resizePhotoreal, retryPhotoreal, setCityTiles, showEarth, showStreetMarker, watchPhotorealCamera } from "./photoreal.js";
 import { getQuotaUsage } from "./quota.js";
 import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel.js";
 import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
@@ -398,11 +398,15 @@ function shell() {
     if (Date.now() - drivenBy3d < 400) return;
     if (streetFollows() && coneHeading != null) {
       showViewCone(camera.lat, camera.lng, coneHeading);
+      showStreetMarker(camera.lat, camera.lng, coneHeading);
       aimStreetLevel(camera.lat, camera.lng, coneHeading, { animate: false });
     } else if (earthVisible()) {
       const current = readPhotorealCamera(camera.width);
       if (!current || !nearlySameCamera(camera, current)) aimPhotoreal(camera, { animate: !prefersReducedMotion() });
-      if (!streetFollows()) hideViewCone();
+      if (!streetFollows()) {
+        hideViewCone();
+        hideStreetMarker();
+      }
     }
     updateCityTiles(camera.zoom);
     if (state.route.mode === "triple" || streetSplitOpen) scheduleStreetSync();
@@ -411,6 +415,7 @@ function shell() {
     if (!streetFollows() || !pose) return;
     coneHeading = pose.yaw;
     showViewCone(pose.lat, pose.lng, pose.yaw);
+    showStreetMarker(pose.lat, pose.lng, pose.yaw);
     if (reason !== "heading") {
       const camera = readMapCamera();
       const next = {
@@ -908,6 +913,7 @@ function closeSplitStreet() {
   const close = document.querySelector("#street-close");
   if (close) close.hidden = true;
   hideViewCone();
+  hideStreetMarker();
   const camera = readMapCamera();
   if (camera) aimPhotoreal(camera, { animate: !prefersReducedMotion() });
   window.setTimeout(() => resizePhotoreal(), 80);
