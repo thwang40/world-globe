@@ -660,8 +660,8 @@ function markerEntities() {
     placeDot = viewer.entities.add({
       show: false,
       point: {
-        pixelSize: 16,
-        color: Cesium.Color.fromCssColorString("#1a73e8"),
+        pixelSize: 18,
+        color: Cesium.Color.fromCssColorString("#1f8a78"),
         outlineColor: Cesium.Color.WHITE,
         outlineWidth: 3,
         disableDepthTestDistance: Number.POSITIVE_INFINITY,
