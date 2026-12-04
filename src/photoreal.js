@@ -703,24 +703,15 @@ async function seatOnGround(kind, entity, lat, lng, onHeight) {
 
 export function showStreetMarker(lat, lng, heading) {
   if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
-  pendingStreet = { lat, lng, heading };
+  pendingStreet = { lat, lng, heading, height: 0 };
+  ensureDots();
   if (!markerEntities()) return;
-  streetDot.show = true;
-  streetDot.position = window.Cesium.Cartesian3.fromDegrees(lng, lat, 0);
-  streetDot.point.heightReference = window.Cesium.HeightReference.CLAMP_TO_GROUND;
-  viewer.scene.requestRender();
+  streetDot.show = false;
   const aim = Number.isFinite(heading) ? ((heading % 360) + 360) % 360 : null;
   streetHeading.show = false;
   void seatOnGround("street", streetDot, lat, lng, (height) => {
     if (aim == null || !streetHeading) return;
-    const Cesium = window.Cesium;
-    const tip = offsetMeters(lat, lng, aim, 28);
-    streetHeading.polyline.positions = [
-      Cesium.Cartesian3.fromDegrees(lng, lat, height),
-      Cesium.Cartesian3.fromDegrees(tip.lng, tip.lat, height),
-    ];
-    streetHeading.show = true;
-    viewer.scene.requestRender();
+    pendingStreet.height = height;
   });
 }
 
@@ -734,13 +725,13 @@ export function hideStreetMarker() {
 
 export function showPlaceMarker(lat, lng) {
   if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
-  pendingPlace = { lat, lng };
+  pendingPlace = { lat, lng, height: 0 };
+  ensureDots();
   if (!markerEntities()) return;
-  placeDot.show = true;
-  placeDot.position = window.Cesium.Cartesian3.fromDegrees(lng, lat, 0);
-  placeDot.point.heightReference = window.Cesium.HeightReference.CLAMP_TO_GROUND;
-  viewer.scene.requestRender();
-  void seatOnGround("place", placeDot, lat, lng);
+  placeDot.show = false;
+  void seatOnGround("place", placeDot, lat, lng, (height) => {
+    if (pendingPlace) pendingPlace.height = height;
+  });
 }
 
 export function hidePlaceMarker() {
@@ -748,6 +739,56 @@ export function hidePlaceMarker() {
   markerTokens.place += 1;
   if (placeDot) placeDot.show = false;
   viewer?.scene.requestRender();
+}
+
+let dotsHooked = false;
+
+function ensureDots() {
+  if (!viewer || viewer.isDestroyed?.() || dotsHooked) {
+    viewer?.scene.requestRender();
+    return;
+  }
+  dotsHooked = true;
+  const layer = document.createElement("div");
+  layer.className = "wge-dots";
+  viewer.container.appendChild(layer);
+  viewer.scene.postRender.addEventListener(() => paintDots(layer));
+  viewer.scene.requestRender();
+}
+
+function paintDots(layer) {
+  const Cesium = window.Cesium;
+  if (!viewer || viewer.isDestroyed?.() || !Cesium) return;
+  layer.replaceChildren();
+  const spots = [];
+  if (pendingPlace) spots.push({ ...pendingPlace, kind: "place" });
+  if (pendingStreet) spots.push({ ...pendingStreet, kind: "street" });
+  for (const spot of spots) {
+    const here = Cesium.Cartesian3.fromDegrees(spot.lng, spot.lat, spot.height || 0);
+    const pos = Cesium.SceneTransforms.worldToWindowCoordinates(viewer.scene, here);
+    if (!pos || pos.x < 0 || pos.y < 0) continue;
+    const dot = document.createElement("div");
+    dot.className = `wge-dot is-${spot.kind}`;
+    dot.style.left = `${pos.x}px`;
+    dot.style.top = `${pos.y}px`;
+    layer.appendChild(dot);
+    if (spot.kind !== "street" || !Number.isFinite(spot.heading)) continue;
+    const tip = offsetMeters(spot.lat, spot.lng, spot.heading, 36);
+    const tipPos = Cesium.SceneTransforms.worldToWindowCoordinates(
+      viewer.scene,
+      Cesium.Cartesian3.fromDegrees(tip.lng, tip.lat, spot.height || 0),
+    );
+    if (!tipPos) continue;
+    const line = document.createElement("div");
+    line.className = "wge-aim";
+    const dx = tipPos.x - pos.x;
+    const dy = tipPos.y - pos.y;
+    line.style.left = `${pos.x}px`;
+    line.style.top = `${pos.y}px`;
+    line.style.width = `${Math.hypot(dx, dy)}px`;
+    line.style.transform = `rotate(${Math.atan2(dy, dx)}rad)`;
+    layer.appendChild(line);
+  }
 }
 
 let resizeTries = 0;
