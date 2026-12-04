@@ -287,7 +287,7 @@ button { cursor: pointer; }
   transform: translate(-50%, -90%);
   pointer-events: none;
 }
-.wge-dots { position: absolute; inset: 0; z-index: 6; overflow: hidden; pointer-events: none; }
+.wge-dots { position: absolute; z-index: 5; overflow: hidden; pointer-events: none; }
 .wge-dot {
   position: absolute;
   width: 16px;
@@ -301,11 +301,13 @@ button { cursor: pointer; }
 .wge-dot.is-street { background: #1f8a78; }
 .wge-aim {
   position: absolute;
-  height: 4px;
-  margin-top: -2px;
-  background: #1a73e8;
-  transform-origin: 0 50%;
-  border-radius: 2px;
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-bottom: 26px solid rgba(26, 115, 232, 0.92);
+  transform-origin: 7px 0;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.45));
 }
 .pegman-marker .view-cone { position: absolute; top: 0; }
 .pegman-marker .pegman-fig { position: relative; z-index: 1; width: 22px; height: 32px; margin-top: 16px; }
