@@ -1,0 +1,4808 @@
+{
+  "AF": {
+    "name": "Kabul",
+    "pop": 4600000,
+    "setting": "A high valley in the Hindu Kush, about 1,800 m above sea level",
+    "settingZh": "興都庫什山中的高原谷地，海拔約 1,800 公尺",
+    "intro": "Kabul has been a Silk Road crossroads for centuries, squeezed between mountains and fed by the Kabul River. It is the political center of Afghanistan, with bazaars, gardens, and neighborhoods that climb the hillsides.",
+    "introZh": "喀布爾位在群山之間，喀布爾河流過城中，幾個世紀以來都是絲路要道。它是阿富汗的政治中心，市集、庭園與住宅沿著山坡層層展開。",
+    "places": [
+      [
+        "Babur Gardens",
+        "巴布爾花園"
+      ],
+      [
+        "Shah-Do Shamshira Mosque",
+        "雙劍王清真寺"
+      ],
+      [
+        "Chicken Street",
+        "雞街市集"
+      ]
+    ],
+    "lat": 34.5553,
+    "lng": 69.2075
+  },
+  "AL": {
+    "name": "Tirana",
+    "pop": 900000,
+    "setting": "An inland plain beneath Mount Dajt",
+    "settingZh": "達伊特山腳下的內陸平原",
+    "intro": "Tirana became Albania’s capital in 1920 and has grown from a small Ottoman town into a lively Balkan city. Colorful apartment blocks, cafes, and Skanderbeg Square give the center its current look.",
+    "introZh": "地拉那在 1920 年成為阿爾巴尼亞首都，從鄂圖曼小鎮發展成熱鬧的巴爾幹城市。彩色公寓、咖啡館與斯坎德培廣場，構成市中心現在的樣子。",
+    "places": [
+      [
+        "Skanderbeg Square",
+        "斯坎德培廣場"
+      ],
+      [
+        "Et'hem Bey Mosque",
+        "艾特姆貝伊清真寺"
+      ],
+      [
+        "Mount Dajt",
+        "達伊特山"
+      ]
+    ],
+    "lat": 41.3275,
+    "lng": 19.8187
+  },
+  "DZ": {
+    "name": "Algiers",
+    "pop": 3900000,
+    "setting": "A Mediterranean hillside city on the Bay of Algiers",
+    "settingZh": "阿爾及爾灣畔的地中海山城",
+    "intro": "Algiers rises in white terraces from the harbor, which is why it is nicknamed Algiers the White. The Casbah, the old citadel quarter, is a UNESCO site of steep lanes above the modern boulevards.",
+    "introZh": "阿爾及爾從港口層層升起白色房舍，因此有「白色阿爾及爾」之稱。舊城卡斯巴是世界遺產，陡峭巷弄就在現代大道上方。",
+    "places": [
+      [
+        "Casbah of Algiers",
+        "阿爾及爾卡斯巴"
+      ],
+      [
+        "Martyrs' Memorial",
+        "烈士紀念碑"
+      ],
+      [
+        "Notre-Dame d'Afrique",
+        "非洲聖母院"
+      ]
+    ],
+    "lat": 36.7538,
+    "lng": 3.0588
+  },
+  "AD": {
+    "name": "Andorra la Vella",
+    "pop": 23000,
+    "setting": "A Pyrenean valley floor, the highest capital in Europe",
+    "settingZh": "庇里牛斯山谷底，歐洲海拔最高的首都",
+    "intro": "Andorra la Vella is a compact capital of stone streets, shops, and mountain views. It serves a country built on tourism and cross-border trade between France and Spain.",
+    "introZh": "安道爾城是一座緊湊的首都，有石板街、商店與山景。全國以觀光和法國、西班牙之間的跨境貿易為主，首都就是服務中心。",
+    "places": [
+      [
+        "Casa de la Vall",
+        "山谷之家"
+      ],
+      [
+        "Sant Esteve Church",
+        "聖埃斯特韋教堂"
+      ],
+      [
+        "Caldea spa",
+        "卡爾迪亞溫泉"
+      ]
+    ],
+    "lat": 42.5063,
+    "lng": 1.5218
+  },
+  "AO": {
+    "name": "Luanda",
+    "pop": 9000000,
+    "setting": "An Atlantic port city and bay",
+    "settingZh": "大西洋港灣城市",
+    "intro": "Luanda is Angola’s political and economic capital, grown rich and crowded on oil. The Marginal waterfront, Portuguese fort, and hillside musseques show a city of sharp contrasts.",
+    "introZh": "羅安達是安哥拉的政治與經濟首都，因石油而繁榮，也十分擁擠。濱海大道、葡萄牙要塞與山坡貧民區，呈現強烈對比。",
+    "places": [
+      [
+        "Fortaleza de São Miguel",
+        "聖米格爾要塞"
+      ],
+      [
+        "Marginal waterfront",
+        "濱海大道"
+      ],
+      [
+        "National Assembly",
+        "國民議會"
+      ]
+    ],
+    "lat": -8.8147,
+    "lng": 13.2302
+  },
+  "AG": {
+    "name": "Saint John's",
+    "pop": 22000,
+    "setting": "A sheltered Caribbean harbor on Antigua",
+    "settingZh": "安地卡島上的加勒比避風港",
+    "intro": "Saint John’s is a small cruise and market capital, with pastel buildings around the harbor. It is the commercial heart of Antigua and Barbuda.",
+    "introZh": "聖約翰是小型的郵輪與市集首都，港口周圍是粉彩色建築。它是安地卡及巴布達的商業中心。",
+    "places": [
+      [
+        "St. John's Cathedral",
+        "聖約翰大教堂"
+      ],
+      [
+        "Public Market",
+        "公共市場"
+      ],
+      [
+        "Redcliffe Quay",
+        "雷德克利夫碼頭"
+      ]
+    ],
+    "lat": 17.1274,
+    "lng": -61.8468
+  },
+  "AR": {
+    "name": "Buenos Aires",
+    "pop": 15000000,
+    "setting": "A vast Río de la Plata estuary city",
+    "settingZh": "拉普拉塔河口的大城",
+    "intro": "Buenos Aires is Argentina’s capital and cultural engine, known for tango, bookshops, and wide avenues. The Casa Rosada faces Plaza de Mayo, the stage for much of the country’s political life.",
+    "introZh": "布宜諾斯艾利斯是阿根廷首都與文化引擎，以探戈、書店與寬闊大道聞名。玫瑰宮面向五月廣場，國家許多政治時刻都在這裡發生。",
+    "places": [
+      [
+        "Plaza de Mayo",
+        "五月廣場"
+      ],
+      [
+        "Teatro Colón",
+        "哥倫布劇院"
+      ],
+      [
+        "La Boca",
+        "博卡區"
+      ]
+    ],
+    "lat": -34.6037,
+    "lng": -58.3816
+  },
+  "AM": {
+    "name": "Yerevan",
+    "pop": 1100000,
+    "setting": "A highland city on the Hrazdan River, with Mount Ararat on the horizon",
+    "settingZh": "赫拉茲丹河畔的高原城市，遠方可望亞拉拉特山",
+    "intro": "Yerevan is one of the world’s oldest continuously inhabited capitals, founded as Erebuni in 782 BCE. Pink tuff stone, Republic Square, and the Cascade stairway define the center.",
+    "introZh": "葉里溫是世上持續有人居住最久的首都之一，源於西元前 782 年的埃雷布尼。粉紅凝灰岩、共和國廣場與階梯藝術館，定義了市中心。",
+    "places": [
+      [
+        "Republic Square",
+        "共和國廣場"
+      ],
+      [
+        "Cascade Complex",
+        "階梯藝術館"
+      ],
+      [
+        "Erebuni Fortress",
+        "埃雷布尼要塞"
+      ]
+    ],
+    "lat": 40.1776,
+    "lng": 44.5126
+  },
+  "AU": {
+    "name": "Canberra",
+    "pop": 470000,
+    "setting": "An inland planned city between Sydney and Melbourne",
+    "settingZh": "雪梨與墨爾本之間的內陸計畫城市",
+    "intro": "Canberra was purpose-built as a compromise capital so neither Sydney nor Melbourne would dominate. Lake Burley Griffin, Parliament House, and wide ceremonial avenues give it a spacious, planned character.",
+    "introZh": "坎培拉是為了避免雪梨或墨爾本獨大而興建的妥協首都。伯利格里芬湖、國會大廈與寬闊的儀式大道，讓城市顯得開闊而有規劃。",
+    "places": [
+      [
+        "Parliament House",
+        "國會大廈"
+      ],
+      [
+        "Lake Burley Griffin",
+        "伯利格里芬湖"
+      ],
+      [
+        "Australian War Memorial",
+        "澳洲戰爭紀念館"
+      ]
+    ],
+    "lat": -35.2809,
+    "lng": 149.13
+  },
+  "AT": {
+    "name": "Vienna",
+    "pop": 2000000,
+    "setting": "A Danube city on the edge of the Vienna Woods",
+    "settingZh": "多瑙河畔、維也納森林邊緣的城市",
+    "intro": "Vienna was the seat of the Habsburg Empire and remains a capital of music, coffeehouses, and imperial architecture. The Ringstrasse loops past palaces, museums, and the opera.",
+    "introZh": "維也納曾是哈布斯堡帝國的都城，至今仍是音樂、咖啡館與帝國建築之都。環城大道串起宮殿、博物館與歌劇院。",
+    "places": [
+      [
+        "Schönbrunn Palace",
+        "美泉宮"
+      ],
+      [
+        "St. Stephen's Cathedral",
+        "聖史蒂芬大教堂"
+      ],
+      [
+        "Vienna State Opera",
+        "維也納國家歌劇院"
+      ]
+    ],
+    "lat": 48.2082,
+    "lng": 16.3738
+  },
+  "AZ": {
+    "name": "Baku",
+    "pop": 2300000,
+    "setting": "A Caspian Sea port on the Absheron Peninsula",
+    "settingZh": "裏海阿普歇倫半島上的港口",
+    "intro": "Baku mixes a walled Old City with oil wealth and a modern waterfront. The Flame Towers and the medieval Maiden Tower stand for the city’s two eras.",
+    "introZh": "巴庫把有城牆的舊城、石油財富與現代濱海區放在一起。火焰塔與中世紀少女塔，代表這座城市的兩個時代。",
+    "places": [
+      [
+        "Maiden Tower",
+        "少女塔"
+      ],
+      [
+        "Flame Towers",
+        "火焰塔"
+      ],
+      [
+        "Baku Boulevard",
+        "巴庫海濱大道"
+      ]
+    ],
+    "lat": 40.4093,
+    "lng": 49.8671
+  },
+  "BS": {
+    "name": "Nassau",
+    "pop": 280000,
+    "setting": "A harbor city on New Providence island",
+    "settingZh": "新普羅維登斯島上的港都",
+    "intro": "Nassau is the Bahamian capital and cruise hub, with pastel colonial streets above a busy harbor. Straw markets, forts, and Junkanoo costumes are part of its public life.",
+    "introZh": "拿騷是巴哈馬首都與郵輪樞紐，繁忙港口上方是粉彩殖民街道。草編市場、要塞與戎卡努服裝，都是公共生活的一部分。",
+    "places": [
+      [
+        "Parliament Square",
+        "國會廣場"
+      ],
+      [
+        "Fort Charlotte",
+        "夏洛特堡"
+      ],
+      [
+        "Straw Market",
+        "草編市場"
+      ]
+    ],
+    "lat": 25.0443,
+    "lng": -77.3504
+  },
+  "BH": {
+    "name": "Manama",
+    "pop": 700000,
+    "setting": "A Gulf island capital linked by causeway to Muharraq",
+    "settingZh": "波斯灣島嶼首都，堤道連接穆哈拉格",
+    "intro": "Manama grew from a pearling port into a compact financial capital. Souqs sit beside glass towers, and the Bahrain Fort recalls the older Dilmun trading world.",
+    "introZh": "麥納瑪從採珠港發展成緊湊的金融首都。市集旁就是玻璃高樓，巴林堡則讓人想起更早的迪爾蒙貿易世界。",
+    "places": [
+      [
+        "Bab Al Bahrain",
+        "巴林門"
+      ],
+      [
+        "Bahrain Fort",
+        "巴林堡"
+      ],
+      [
+        "Al Fateh Mosque",
+        "法塔赫清真寺"
+      ]
+    ],
+    "lat": 26.2285,
+    "lng": 50.586
+  },
+  "BD": {
+    "name": "Dhaka",
+    "pop": 23000000,
+    "setting": "A dense river-delta megacity on the Buriganga",
+    "settingZh": "布里甘加河畔、三角洲上的高密度大城",
+    "intro": "Dhaka is one of the world’s most crowded capitals and the center of Bangladesh’s garment economy. Old Dhaka’s lanes, rickshaws, and Mughal sites sit beside a fast-growing modern city.",
+    "introZh": "達卡是世上最擁擠的首都之一，也是孟加拉成衣經濟的中心。舊達卡的巷弄、人力車與蒙兀兒遺址，緊鄰快速成長的現代城區。",
+    "places": [
+      [
+        "Lalbagh Fort",
+        "拉爾巴格堡"
+      ],
+      [
+        "Ahsan Manzil",
+        "阿赫桑宮"
+      ],
+      [
+        "Sadarghat river port",
+        "薩達爾加特河港"
+      ]
+    ],
+    "lat": 23.8103,
+    "lng": 90.4125
+  },
+  "BB": {
+    "name": "Bridgetown",
+    "pop": 110000,
+    "setting": "A Caribbean harbor on Barbados’s southwest coast",
+    "settingZh": "巴貝多西南岸的加勒比港都",
+    "intro": "Bridgetown’s historic center is a UNESCO site of British colonial streets and a working port. Parliament, the Careenage, and nearby beaches make it both capital and visitor gateway.",
+    "introZh": "橋鎮歷史中心是世界遺產，有英式殖民街道與仍在運作的港口。國會、舊船塢水道與附近海灘，讓它同時是首都與旅遊門戶。",
+    "places": [
+      [
+        "Parliament Buildings",
+        "國會大廈"
+      ],
+      [
+        "The Careenage",
+        "舊船塢水道"
+      ],
+      [
+        "National Heroes Square",
+        "民族英雄廣場"
+      ]
+    ],
+    "lat": 13.0975,
+    "lng": -59.6167
+  },
+  "BY": {
+    "name": "Minsk",
+    "pop": 2000000,
+    "setting": "An inland city on the Svislach River",
+    "settingZh": "斯維斯拉奇河畔的內陸城市",
+    "intro": "Minsk was heavily rebuilt after World War II, so broad Stalin-era avenues dominate the center. It is Belarus’s political, industrial, and cultural capital.",
+    "introZh": "明斯克在第二次世界大戰後大規模重建，市中心以史達林時期的寬闊大道為主。它是白俄羅斯的政治、工業與文化首都。",
+    "places": [
+      [
+        "Independence Square",
+        "獨立廣場"
+      ],
+      [
+        "Trinity Suburb",
+        "三一舊城"
+      ],
+      [
+        "National Library",
+        "國家圖書館"
+      ]
+    ],
+    "lat": 53.9006,
+    "lng": 27.559
+  },
+  "BE": {
+    "name": "Brussels",
+    "pop": 2100000,
+    "setting": "An inland capital on the Senne, in the center of Belgium",
+    "settingZh": "比利時中央、塞納河畔的內陸首都",
+    "intro": "Brussels is Belgium’s capital and the main seat of the European Union and NATO. The Grand Place, comic-strip murals, and EU quarter show its local and international roles.",
+    "introZh": "布魯塞爾是比利時首都，也是歐盟與北約的主要所在地。大廣場、漫畫壁畫與歐盟區，呈現它的地方與國際雙重角色。",
+    "places": [
+      [
+        "Grand Place",
+        "大廣場"
+      ],
+      [
+        "Atomium",
+        "原子塔"
+      ],
+      [
+        "Manneken Pis",
+        "尿尿小童"
+      ]
+    ],
+    "lat": 50.8467,
+    "lng": 4.3525
+  },
+  "BZ": {
+    "name": "Belmopan",
+    "pop": 20000,
+    "setting": "An inland planned capital in the Belize River valley",
+    "settingZh": "貝里斯河谷中的內陸計畫首都",
+    "intro": "Belmopan was built inland after Hurricane Hattie damaged coastal Belize City in 1961. It is a small administrative capital, quieter than the old port city.",
+    "introZh": "1961 年颶風重創沿海的貝里斯市後，貝里斯把首都遷到內陸興建貝爾墨邦。它是安靜的小型行政首都，不如舊港都熱鬧。",
+    "places": [
+      [
+        "National Assembly",
+        "國民議會"
+      ],
+      [
+        "Belmopan Market",
+        "貝爾墨邦市場"
+      ],
+      [
+        "Guanacaste Park",
+        "瓜納卡斯特公園"
+      ]
+    ],
+    "lat": 17.251,
+    "lng": -88.759
+  },
+  "BJ": {
+    "name": "Porto-Novo",
+    "pop": 270000,
+    "setting": "A lagoon city near the Nigerian border",
+    "settingZh": "鄰近奈及利亞邊界的潟湖城市",
+    "intro": "Porto-Novo is Benin’s official capital and a former royal city of the Ouémé region. Cotonou, to the west, remains the larger commercial center.",
+    "introZh": "波多諾伏是貝南官方首都，也是韋梅地區昔日的王城。西側的科托努仍是更大的商業中心。",
+    "places": [
+      [
+        "Royal Palaces of Porto-Novo",
+        "波多諾伏王宮"
+      ],
+      [
+        "Grande Mosquée",
+        "大清真寺"
+      ],
+      [
+        "Ethnographic Museum",
+        "民族誌博物館"
+      ]
+    ],
+    "lat": 6.4969,
+    "lng": 2.6289
+  },
+  "BT": {
+    "name": "Thimphu",
+    "pop": 115000,
+    "setting": "A Himalayan valley capital on the Wang Chu",
+    "settingZh": "旺曲河畔的喜馬拉雅谷地首都",
+    "intro": "Thimphu is one of the few capitals without traffic lights, set among monasteries and forested ridges. Tashichho Dzong houses the throne room and government offices.",
+    "introZh": "辛布是少數沒有紅綠燈的首都，四周是寺院與森林山脊。扎西卻宗同時是王座廳與政府機關所在。",
+    "places": [
+      [
+        "Tashichho Dzong",
+        "扎西卻宗"
+      ],
+      [
+        "Buddha Dordenma",
+        "佛頂大佛"
+      ],
+      [
+        "Memorial Chorten",
+        "紀念佛塔"
+      ]
+    ],
+    "lat": 27.4728,
+    "lng": 89.639
+  },
+  "BO": {
+    "name": "Sucre",
+    "pop": 300000,
+    "setting": "A highland valley city in the Bolivian Andes",
+    "settingZh": "玻利維亞安地斯山中的高原谷地城市",
+    "intro": "Sucre is Bolivia’s constitutional capital and a white colonial city, which is why it is called the White City. La Paz, higher and larger, is the seat of government.",
+    "introZh": "蘇克雷是玻利維亞的憲法首都，白色殖民建築讓它有「白色之城」之稱。海拔更高、規模更大的拉巴斯，才是政府所在地。",
+    "places": [
+      [
+        "Plaza 25 de Mayo",
+        "五月二十五日廣場"
+      ],
+      [
+        "Casa de la Libertad",
+        "自由之家"
+      ],
+      [
+        "La Recoleta",
+        "雷科萊塔瞭望台"
+      ]
+    ],
+    "lat": -19.0333,
+    "lng": -65.2627,
+    "also": [
+      {
+        "name": "La Paz",
+        "nameZh": "拉巴斯",
+        "role": "Seat of government",
+        "roleZh": "政府所在地"
+      }
+    ]
+  },
+  "BA": {
+    "name": "Sarajevo",
+    "pop": 420000,
+    "setting": "A narrow valley city on the Miljacka River",
+    "settingZh": "米利亞茨卡河畔的狹長谷地城市",
+    "intro": "Sarajevo’s old bazaar, Ottoman mosques, and Austro-Hungarian streets sit in one compact center. The city hosted the 1984 Winter Olympics and later endured a long siege.",
+    "introZh": "塞拉耶佛的舊市集、鄂圖曼清真寺與奧匈街道，擠在同一個緊湊市中心。這座城市辦過 1984 年冬季奧運，後來又經歷長期圍城。",
+    "places": [
+      [
+        "Baščaršija",
+        "巴什察爾希亞市集"
+      ],
+      [
+        "Latin Bridge",
+        "拉丁橋"
+      ],
+      [
+        "Gazi Husrev-beg Mosque",
+        "加齊胡色雷貝格清真寺"
+      ]
+    ],
+    "lat": 43.8563,
+    "lng": 18.4131
+  },
+  "BW": {
+    "name": "Gaborone",
+    "pop": 280000,
+    "setting": "An inland savanna capital near the Notwane River",
+    "settingZh": "諾特瓦內河附近的內陸莽原首都",
+    "intro": "Gaborone was planned as a new capital at independence and has grown into Botswana’s government and business center. It is a practical city rather than a historic one, close to the South African border.",
+    "introZh": "嘉柏隆里是獨立時規劃的新首都，後來成為波札那的政府與商業中心。它比較像實用城市，而不是古城，位置靠近南非邊界。",
+    "places": [
+      [
+        "National Assembly",
+        "國民議會"
+      ],
+      [
+        "Three Dikgosi Monument",
+        "三酋長紀念碑"
+      ],
+      [
+        "Kgale Hill",
+        "卡萊山"
+      ]
+    ],
+    "lat": -24.6282,
+    "lng": 25.9231
+  },
+  "BR": {
+    "name": "Brasília",
+    "pop": 4800000,
+    "setting": "A planned capital on the Central Plateau",
+    "settingZh": "中央高原上的計畫首都",
+    "intro": "Brasília was inaugurated in 1960 to pull Brazil’s government inland from Rio de Janeiro. Oscar Niemeyer’s white modernist buildings and Lúcio Costa’s airplane-shaped plan make it unlike any older capital.",
+    "introZh": "巴西利亞在 1960 年啟用，目的是把巴西政府從里約熱內盧遷往內陸。尼邁耶的白色現代建築，加上科斯塔的飛機形都市計畫，讓它和其他古老首都很不一樣。",
+    "places": [
+      [
+        "National Congress",
+        "國會大廈"
+      ],
+      [
+        "Cathedral of Brasília",
+        "巴西利亞主教座堂"
+      ],
+      [
+        "Planalto Palace",
+        "高原宮"
+      ]
+    ],
+    "lat": -15.7998,
+    "lng": -47.8645
+  },
+  "BN": {
+    "name": "Bandar Seri Begawan",
+    "pop": 100000,
+    "setting": "A river capital on the Brunei River, near the South China Sea",
+    "settingZh": "汶萊河畔、靠近南海的河都",
+    "intro": "Bandar Seri Begawan is a low, green capital of mosques, royal buildings, and a historic water village. Oil wealth keeps the city orderly and relatively quiet.",
+    "introZh": "斯里巴卡旺是一座低矮翠綠的首都，有清真寺、王室建築與歷史水村。石油財富讓城市顯得整齊而相對安靜。",
+    "places": [
+      [
+        "Omar Ali Saifuddien Mosque",
+        "奧瑪阿里賽義夫丁清真寺"
+      ],
+      [
+        "Kampong Ayer",
+        "水村甘榜亞逸"
+      ],
+      [
+        "Istana Nurul Iman",
+        "努洛伊曼皇宮"
+      ]
+    ],
+    "lat": 4.9031,
+    "lng": 114.9398
+  },
+  "BG": {
+    "name": "Sofia",
+    "pop": 1300000,
+    "setting": "An inland basin city beneath Vitosha mountain",
+    "settingZh": "維托沙山腳下的內陸盆地城市",
+    "intro": "Sofia has Roman ruins, Orthodox churches, and socialist boulevards within walking distance of one another. It is Bulgaria’s political and economic center.",
+    "introZh": "索菲亞的羅馬遺跡、東正教堂與社會主義大道，彼此步行可達。它是保加利亞的政治與經濟中心。",
+    "places": [
+      [
+        "Alexander Nevsky Cathedral",
+        "亞歷山大涅夫斯基主教座堂"
+      ],
+      [
+        "Serdica ruins",
+        "塞爾迪卡遺址"
+      ],
+      [
+        "Vitosha Boulevard",
+        "維托沙大道"
+      ]
+    ],
+    "lat": 42.6977,
+    "lng": 23.3219
+  },
+  "BF": {
+    "name": "Ouagadougou",
+    "pop": 2800000,
+    "setting": "An inland Sahel-savanna capital",
+    "settingZh": "內陸薩赫勒莽原上的首都",
+    "intro": "Ouagadougou, often shortened to Ouaga, is Burkina Faso’s political and cultural capital. It hosts FESPACO, one of Africa’s major film festivals, and a large central market.",
+    "introZh": "瓦加杜古常被簡稱為瓦加，是布吉納法索的政治與文化首都。非洲重要影展 FESPACO 在此舉行，市中心也有大型市場。",
+    "places": [
+      [
+        "Grand Marché",
+        "大市場"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Place des Cinéastes",
+        "電影人廣場"
+      ]
+    ],
+    "lat": 12.3714,
+    "lng": -1.5197
+  },
+  "BI": {
+    "name": "Gitega",
+    "pop": 140000,
+    "setting": "A highland town in central Burundi",
+    "settingZh": "蒲隆地中部的高原城鎮",
+    "intro": "Gitega became Burundi’s political capital in 2019, replacing Bujumbura on Lake Tanganyika. It is known for the national museum and royal drum sanctuary nearby.",
+    "introZh": "基特加在 2019 年取代坦干伊喀湖畔的布松布拉，成為蒲隆地政治首都。國家博物館與附近的王室鼓樂聖地是這裡的特色。",
+    "places": [
+      [
+        "Gitega National Museum",
+        "基特加國家博物館"
+      ],
+      [
+        "Gishora Drum Sanctuary",
+        "吉紹拉鼓樂聖地"
+      ],
+      [
+        "Gitega Cathedral",
+        "基特加大教堂"
+      ]
+    ],
+    "lat": -3.4264,
+    "lng": 29.9306
+  },
+  "KH": {
+    "name": "Phnom Penh",
+    "pop": 2300000,
+    "setting": "A Mekong and Tonlé Sap confluence city",
+    "settingZh": "湄公河與洞里薩河交會處的城市",
+    "intro": "Phnom Penh is Cambodia’s capital, set where three rivers meet. The Royal Palace, riverside, and markets sit beside a city still marked by the Khmer Rouge years.",
+    "introZh": "金邊是柬埔寨首都，位在三河交會處。王宮、河岸與市場之外，城市仍留有赤柬時期的痕跡。",
+    "places": [
+      [
+        "Royal Palace",
+        "王宮"
+      ],
+      [
+        "Silver Pagoda",
+        "銀塔寺"
+      ],
+      [
+        "Riverside",
+        "河岸步道"
+      ]
+    ],
+    "lat": 11.5564,
+    "lng": 104.9282
+  },
+  "CM": {
+    "name": "Yaoundé",
+    "pop": 4100000,
+    "setting": "A hilly inland capital in the Centre region",
+    "settingZh": "中部地區的丘陵內陸首都",
+    "intro": "Yaoundé is called the city of seven hills and is Cameroon’s political capital. Douala, on the coast, is the larger port and business city.",
+    "introZh": "雅溫德被稱為七丘之城，是喀麥隆的政治首都。沿海的杜阿拉則是更大的港口與商業城市。",
+    "places": [
+      [
+        "Reunification Monument",
+        "統一紀念碑"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Mont Fébé",
+        "費貝山"
+      ]
+    ],
+    "lat": 3.848,
+    "lng": 11.5021
+  },
+  "CA": {
+    "name": "Ottawa",
+    "pop": 1500000,
+    "setting": "A river capital where the Ottawa River meets the Rideau",
+    "settingZh": "渥太華河與里多河交會處的河都",
+    "intro": "Ottawa was chosen as a compromise capital between English- and French-speaking Canada. Parliament Hill, the Rideau Canal, and bilingual street life define the city.",
+    "introZh": "渥太華是英語加拿大與法語加拿大之間的妥協首都。國會山莊、里多運河與雙語街頭生活，定義了這座城市。",
+    "places": [
+      [
+        "Parliament Hill",
+        "國會山莊"
+      ],
+      [
+        "Rideau Canal",
+        "里多運河"
+      ],
+      [
+        "ByWard Market",
+        "拜沃德市場"
+      ]
+    ],
+    "lat": 45.4215,
+    "lng": -75.6972
+  },
+  "CV": {
+    "name": "Praia",
+    "pop": 160000,
+    "setting": "A dry Atlantic harbor on Santiago island",
+    "settingZh": "聖地牙哥島上乾燥的大西洋港都",
+    "intro": "Praia is Cape Verde’s capital and largest city, built on a plateau above the harbor. Government offices, markets, and music clubs share a compact center.",
+    "introZh": "培亞是維德角首都與最大城市，建在港口上方的台地上。政府機關、市場與音樂俱樂部共用一個緊湊市中心。",
+    "places": [
+      [
+        "Plateau historic center",
+        "普拉托舊城"
+      ],
+      [
+        "Sucupira Market",
+        "蘇庫皮拉市場"
+      ],
+      [
+        "Praia waterfront",
+        "培亞海濱"
+      ]
+    ],
+    "lat": 14.933,
+    "lng": -23.5133
+  },
+  "CF": {
+    "name": "Bangui",
+    "pop": 900000,
+    "setting": "A river capital on the Ubangi, facing DR Congo",
+    "settingZh": "烏班基河畔、與剛果民主共和國隔河相望的河都",
+    "intro": "Bangui is the Central African Republic’s capital and main river port. Much of national administration and trade passes through this city on the forest’s northern edge.",
+    "introZh": "班基是中非共和國首都與主要河港。全國行政與貿易大多經過這座位於森林北緣的城市。",
+    "places": [
+      [
+        "Boganda National Museum",
+        "博岡達國家博物館"
+      ],
+      [
+        "Ubangi riverfront",
+        "烏班基河岸"
+      ],
+      [
+        "Bangui Cathedral",
+        "班基主教座堂"
+      ]
+    ],
+    "lat": 4.3947,
+    "lng": 18.5582
+  },
+  "TD": {
+    "name": "N'Djamena",
+    "pop": 1400000,
+    "setting": "A Sahel river capital at the Chari and Logone confluence",
+    "settingZh": "沙里河與洛貢河交會處的薩赫勒河都",
+    "intro": "N'Djamena sits across the Chari River from Cameroon and is Chad’s political and commercial capital. Markets, mosques, and government compounds spread across a hot, dusty plain.",
+    "introZh": "恩賈梅納隔著沙里河與喀麥隆相望，是查德的政治與商業首都。市場、清真寺與政府大院散布在炎熱多塵的平原上。",
+    "places": [
+      [
+        "Grand Marché",
+        "大市場"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Place de la Nation",
+        "國家廣場"
+      ]
+    ],
+    "lat": 12.1348,
+    "lng": 15.0557
+  },
+  "CL": {
+    "name": "Santiago",
+    "pop": 7000000,
+    "setting": "A valley capital between the Andes and the coastal range",
+    "settingZh": "安地斯山與海岸山脈之間的谷地首都",
+    "intro": "Santiago holds most of Chile’s government, finance, and population in a long central valley. Cerro San Cristóbal and the Mapocho River frame a city often backed by snow peaks.",
+    "introZh": "聖地牙哥把智利大部分的政府、金融與人口集中在狹長的中央谷地。聖克里斯托瓦爾山與馬波喬河，框住這座背後常有雪峰的城市。",
+    "places": [
+      [
+        "Plaza de Armas",
+        "武器廣場"
+      ],
+      [
+        "Cerro San Cristóbal",
+        "聖克里斯托瓦爾山"
+      ],
+      [
+        "La Moneda Palace",
+        "拉莫內達宮"
+      ]
+    ],
+    "lat": -33.4489,
+    "lng": -70.6693
+  },
+  "CN": {
+    "name": "Beijing",
+    "pop": 22000000,
+    "setting": "An inland plain capital on the northern edge of the North China Plain",
+    "settingZh": "華北平原北緣的內陸首都",
+    "intro": "Beijing has been China’s capital for most of the last eight centuries and remains the political and cultural center. The Forbidden City, hutongs, and modern ring roads sit in one vast municipality.",
+    "introZh": "北京在過去八百年裡多半是中國首都，至今仍是政治與文化中心。紫禁城、胡同與現代環線，同在一個巨大的直轄市裡。",
+    "places": [
+      [
+        "Forbidden City",
+        "紫禁城"
+      ],
+      [
+        "Temple of Heaven",
+        "天壇"
+      ],
+      [
+        "Tiananmen Square",
+        "天安門廣場"
+      ]
+    ],
+    "lat": 39.9163,
+    "lng": 116.3972
+  },
+  "CO": {
+    "name": "Bogotá",
+    "pop": 11000000,
+    "setting": "A high Andean plateau capital, about 2,640 m above sea level",
+    "settingZh": "安地斯高原上的首都，海拔約 2,640 公尺",
+    "intro": "Bogotá is Colombia’s political and economic capital, spread across a cool highland savanna. La Candelaria’s colonial streets and Monserrate’s hilltop church overlook a sprawling modern city.",
+    "introZh": "波哥大是哥倫比亞的政治與經濟首都，鋪展在涼爽的高原莽原上。拉坎德拉里亞的殖民街道與蒙塞拉特山丘教堂，俯瞰不斷擴張的現代城市。",
+    "places": [
+      [
+        "Plaza de Bolívar",
+        "玻利瓦廣場"
+      ],
+      [
+        "Monserrate",
+        "蒙塞拉特山"
+      ],
+      [
+        "Gold Museum",
+        "黃金博物館"
+      ]
+    ],
+    "lat": 4.711,
+    "lng": -74.0721
+  },
+  "KM": {
+    "name": "Moroni",
+    "pop": 60000,
+    "setting": "A volcanic coast capital on Grande Comore",
+    "settingZh": "大葛摩島火山海岸上的首都",
+    "intro": "Moroni is a small Indian Ocean capital beneath Mount Karthala. The old medina, Friday Mosque, and harbor sit close together on the lava coast.",
+    "introZh": "莫洛尼是卡爾塔拉火山下的小型印度洋首都。舊城、週五清真寺與港口，緊挨在熔岩海岸上。",
+    "places": [
+      [
+        "Ancienne Mosquée du Vendredi",
+        "舊週五清真寺"
+      ],
+      [
+        "Moroni medina",
+        "莫洛尼舊城"
+      ],
+      [
+        "Mount Karthala",
+        "卡爾塔拉火山"
+      ]
+    ],
+    "lat": -11.7172,
+    "lng": 43.2473
+  },
+  "CG": {
+    "name": "Brazzaville",
+    "pop": 2400000,
+    "setting": "A Congo River capital facing Kinshasa",
+    "settingZh": "剛果河畔、與金夏沙隔河相望的首都",
+    "intro": "Brazzaville is the Republic of the Congo’s capital and river port. Its corniche looks across one of the world’s widest river stretches toward Kinshasa.",
+    "introZh": "布拉薩是剛果共和國首都與河港。濱河大道望向世上最寬的河段之一，對岸就是金夏沙。",
+    "places": [
+      [
+        "Basilique Sainte-Anne",
+        "聖安娜聖殿"
+      ],
+      [
+        "Poto-Poto",
+        "波托波托區"
+      ],
+      [
+        "Congo River corniche",
+        "剛果河濱大道"
+      ]
+    ],
+    "lat": -4.2634,
+    "lng": 15.2429
+  },
+  "CR": {
+    "name": "San José",
+    "pop": 1400000,
+    "setting": "A highland valley capital in Costa Rica’s Central Valley",
+    "settingZh": "哥斯大黎加中央谷地的高原首都",
+    "intro": "San José is Costa Rica’s capital and transport hub, cooler than the coasts because of its elevation. Theaters, markets, and government buildings fill a compact downtown.",
+    "introZh": "聖荷西是哥斯大黎加首都與交通樞紐，因為海拔較高，比海岸涼爽。劇院、市場與政府建築擠在緊湊的市中心。",
+    "places": [
+      [
+        "National Theatre",
+        "國家劇院"
+      ],
+      [
+        "Central Market",
+        "中央市場"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ]
+    ],
+    "lat": 9.9281,
+    "lng": -84.0907
+  },
+  "HR": {
+    "name": "Zagreb",
+    "pop": 800000,
+    "setting": "An inland capital between the Sava River and Medvednica mountain",
+    "settingZh": "薩瓦河與梅德韋德尼察山之間的內陸首都",
+    "intro": "Zagreb’s Upper Town keeps medieval and Austro-Hungarian streets, while the Lower Town holds the main squares and museums. It is Croatia’s political and cultural capital, inland from the Adriatic coast.",
+    "introZh": "札格雷布上城保留中世紀與奧匈街道，下城則是主要廣場與博物館。它是克羅埃西亞的政治與文化首都，位置在亞得里亞海岸的內陸。",
+    "places": [
+      [
+        "Ban Jelačić Square",
+        "耶拉契奇廣場"
+      ],
+      [
+        "St. Mark's Church",
+        "聖馬可教堂"
+      ],
+      [
+        "Dolac Market",
+        "多拉克市場"
+      ]
+    ],
+    "lat": 45.815,
+    "lng": 15.9819
+  },
+  "CU": {
+    "name": "Havana",
+    "pop": 2100000,
+    "setting": "A Caribbean harbor capital on Cuba’s northwest coast",
+    "settingZh": "古巴西北岸的加勒比港都",
+    "intro": "Havana’s old town is a UNESCO site of plazas, forts, and pastel colonial buildings. The Malecón seawall and classic cars make the waterfront instantly recognizable.",
+    "introZh": "哈瓦那舊城是世界遺產，有廣場、要塞與粉彩殖民建築。馬雷孔海堤與老爺車，讓濱海區一眼就能認出來。",
+    "places": [
+      [
+        "Old Havana",
+        "哈瓦那舊城"
+      ],
+      [
+        "Malecón",
+        "馬雷孔海堤"
+      ],
+      [
+        "El Capitolio",
+        "國會大廈"
+      ]
+    ],
+    "lat": 23.1136,
+    "lng": -82.3666
+  },
+  "CY": {
+    "name": "Nicosia",
+    "pop": 350000,
+    "setting": "An inland plain capital in the center of Cyprus",
+    "settingZh": "賽普勒斯島中央的內陸平原首都",
+    "intro": "Nicosia is the last divided capital in the world, split by a UN buffer zone. The Venetian walls still circle the old city on the southern side.",
+    "introZh": "尼古西亞是世上最後一座分裂的首都，中間隔著聯合國緩衝區。威尼斯城牆仍環繞南側舊城。",
+    "places": [
+      [
+        "Venetian walls",
+        "威尼斯城牆"
+      ],
+      [
+        "Ledra Street",
+        "萊德拉街"
+      ],
+      [
+        "Cyprus Museum",
+        "賽普勒斯博物館"
+      ]
+    ],
+    "lat": 35.1856,
+    "lng": 33.3823
+  },
+  "CZ": {
+    "name": "Prague",
+    "pop": 1300000,
+    "setting": "A Vltava River capital in the Bohemian basin",
+    "settingZh": "波希米亞盆地、伏爾塔瓦河畔的首都",
+    "intro": "Prague’s castle, Charles Bridge, and Old Town Square survived the twentieth century largely intact. It is Czechia’s political capital and one of Europe’s most visited cities.",
+    "introZh": "布拉格城堡、查理大橋與舊城廣場，大致完整走過二十世紀。它是捷克政治首都，也是歐洲最熱門的旅遊城市之一。",
+    "places": [
+      [
+        "Charles Bridge",
+        "查理大橋"
+      ],
+      [
+        "Prague Castle",
+        "布拉格城堡"
+      ],
+      [
+        "Old Town Square",
+        "舊城廣場"
+      ]
+    ],
+    "lat": 50.0755,
+    "lng": 14.4378
+  },
+  "CD": {
+    "name": "Kinshasa",
+    "pop": 17000000,
+    "setting": "A Congo River megacity facing Brazzaville",
+    "settingZh": "剛果河畔、與布拉薩隔河相望的大城",
+    "intro": "Kinshasa is one of Africa’s largest cities and DR Congo’s political and musical capital. The riverfront, markets, and rumba clubs define a fast-growing urban region.",
+    "introZh": "金夏沙是非洲最大的城市之一，也是剛果民主共和國的政治與音樂首都。河岸、市場與倫巴俱樂部，定義了這個快速成長的都會區。",
+    "places": [
+      [
+        "Palais du Peuple",
+        "人民宮"
+      ],
+      [
+        "Lola ya Bonobo",
+        "波諾波猿庇護所"
+      ],
+      [
+        "Congo River waterfront",
+        "剛果河岸"
+      ]
+    ],
+    "lat": -4.4419,
+    "lng": 15.2663
+  },
+  "DK": {
+    "name": "Copenhagen",
+    "pop": 1400000,
+    "setting": "A Baltic and Øresund harbor capital on Zealand",
+    "settingZh": "西蘭島上、厄勒海峽畔的港都",
+    "intro": "Copenhagen is Denmark’s capital, known for cycling, harbor baths, and a compact royal center. Nyhavn’s colored houses and Christiansborg Palace are the classic views.",
+    "introZh": "哥本哈根是丹麥首都，以單車、港灣泳區與緊湊的王室市中心聞名。新港的彩色房屋與克里斯蒂安堡宮，是最經典的畫面。",
+    "places": [
+      [
+        "Nyhavn",
+        "新港"
+      ],
+      [
+        "Christiansborg Palace",
+        "克里斯蒂安堡宮"
+      ],
+      [
+        "Tivoli Gardens",
+        "蒂沃利花園"
+      ]
+    ],
+    "lat": 55.6761,
+    "lng": 12.5683
+  },
+  "DJ": {
+    "name": "Djibouti City",
+    "pop": 600000,
+    "setting": "A Red Sea and Gulf of Aden port capital",
+    "settingZh": "紅海與亞丁灣交會處的港都",
+    "intro": "Djibouti City holds most of the country’s people and its strategic port. The capital mixes Somali, Afar, French, and Arab influences beside a busy shipping lane.",
+    "introZh": "吉布地市集中了全國大部分人口與戰略港口。這座首都緊鄰繁忙航道，混合索馬利、阿法爾、法國與阿拉伯的影響。",
+    "places": [
+      [
+        "Place Menelik",
+        "孟尼利克廣場"
+      ],
+      [
+        "Hamoudi Mosque",
+        "哈穆迪清真寺"
+      ],
+      [
+        "Djibouti port",
+        "吉布地港"
+      ]
+    ],
+    "lat": 11.5721,
+    "lng": 43.1456
+  },
+  "DM": {
+    "name": "Roseau",
+    "pop": 15000,
+    "setting": "A Caribbean harbor on Dominica’s southwest coast",
+    "settingZh": "多米尼克西南岸的加勒比港都",
+    "intro": "Roseau is a small capital of wooden houses, a market, and steep green hills behind the waterfront. It is the administrative center of the Nature Island.",
+    "introZh": "羅索是小型首都，有木造房屋、市場，海濱後方是陡峭綠丘。它是「自然之島」的行政中心。",
+    "places": [
+      [
+        "Roseau Market",
+        "羅索市場"
+      ],
+      [
+        "Old Market Plaza",
+        "舊市場廣場"
+      ],
+      [
+        "Dominica Museum",
+        "多米尼克博物館"
+      ]
+    ],
+    "lat": 15.3092,
+    "lng": -61.3794
+  },
+  "DO": {
+    "name": "Santo Domingo",
+    "pop": 3300000,
+    "setting": "A Caribbean capital on the Ozama River",
+    "settingZh": "奧薩馬河畔的加勒比首都",
+    "intro": "Santo Domingo’s Zona Colonial is the oldest continuously occupied European settlement in the Americas. The capital is also the Dominican Republic’s largest city and commercial center.",
+    "introZh": "聖多明哥殖民區是美洲持續有人居住最久的歐洲聚落。這座首都也是多明尼加共和國最大的城市與商業中心。",
+    "places": [
+      [
+        "Zona Colonial",
+        "殖民區"
+      ],
+      [
+        "Alcázar de Colón",
+        "哥倫布宮"
+      ],
+      [
+        "Malecón",
+        "濱海大道"
+      ]
+    ],
+    "lat": 18.4861,
+    "lng": -69.9312
+  },
+  "EC": {
+    "name": "Quito",
+    "pop": 2800000,
+    "setting": "A high Andean valley capital, about 2,850 m above sea level",
+    "settingZh": "安地斯山谷中的首都，海拔約 2,850 公尺",
+    "intro": "Quito’s old town is one of the best-preserved colonial centers in the Americas and a UNESCO site. The city stretches along a narrow valley beneath volcanoes, just south of the equator.",
+    "introZh": "基多舊城是美洲保存最完整的殖民市中心之一，也是世界遺產。城市沿著狹長山谷延伸，背後是火山，位置就在赤道南方不遠。",
+    "places": [
+      [
+        "Quito Old Town",
+        "基多舊城"
+      ],
+      [
+        "Mitad del Mundo",
+        "赤道紀念碑"
+      ],
+      [
+        "Basílica del Voto Nacional",
+        "國家誓願大教堂"
+      ]
+    ],
+    "lat": -0.1807,
+    "lng": -78.4678
+  },
+  "EG": {
+    "name": "Cairo",
+    "pop": 22000000,
+    "setting": "A Nile valley megacity just south of the delta",
+    "settingZh": "尼羅河谷、三角洲南方不遠的大城",
+    "intro": "Cairo is the Arab world’s largest city and Egypt’s political and cultural capital. Medieval Islamic Cairo, the Nile corniche, and the nearby Giza pyramids make it a city of many eras.",
+    "introZh": "開羅是阿拉伯世界最大的城市，也是埃及的政治與文化首都。中世紀伊斯蘭開羅、尼羅河濱大道與附近的吉薩金字塔，讓這座城市同時屬於許多時代。",
+    "places": [
+      [
+        "Egyptian Museum",
+        "埃及博物館"
+      ],
+      [
+        "Khan el-Khalili",
+        "哈利利市集"
+      ],
+      [
+        "Citadel of Saladin",
+        "薩拉丁城堡"
+      ]
+    ],
+    "lat": 30.0444,
+    "lng": 31.2357
+  },
+  "SV": {
+    "name": "San Salvador",
+    "pop": 1100000,
+    "setting": "A valley capital beneath the San Salvador volcano",
+    "settingZh": "聖薩爾瓦多火山腳下的谷地首都",
+    "intro": "San Salvador is El Salvador’s capital and largest city, rebuilt several times after earthquakes. Government, commerce, and the national cathedral center on the historic core.",
+    "introZh": "聖薩爾瓦多是薩爾瓦多首都與最大城市，多次在地震後重建。政府、商業與國家主教座堂都集中在歷史核心。",
+    "places": [
+      [
+        "Metropolitan Cathedral",
+        "主教座堂"
+      ],
+      [
+        "National Palace",
+        "國家宮"
+      ],
+      [
+        "El Boquerón volcano",
+        "博克龍火山口"
+      ]
+    ],
+    "lat": 13.6929,
+    "lng": -89.2182
+  },
+  "GQ": {
+    "name": "Malabo",
+    "pop": 300000,
+    "setting": "A volcanic island capital on Bioko, in the Gulf of Guinea",
+    "settingZh": "幾內亞灣比奧科島上的火山島首都",
+    "intro": "Malabo sits on Bioko island, separate from the mainland enclave of Río Muni. Spanish colonial buildings and a busy harbor mark this oil-era capital. A new capital, Ciudad de la Paz, is under construction on the mainland.",
+    "introZh": "馬拉博位於比奧科島，和大陸的木尼河區分開。西班牙殖民建築與繁忙港口，標記這座石油時代的首都。大陸上正在興建新首都和平之城。",
+    "places": [
+      [
+        "Malabo Cathedral",
+        "馬拉博主教座堂"
+      ],
+      [
+        "Paseo de Mar",
+        "海濱大道"
+      ],
+      [
+        "Malabo port",
+        "馬拉博港"
+      ]
+    ],
+    "lat": 3.7504,
+    "lng": 8.7371
+  },
+  "ER": {
+    "name": "Asmara",
+    "pop": 900000,
+    "setting": "A highland capital on the Eritrean plateau, about 2,300 m up",
+    "settingZh": "厄利垂亞高原上的首都，海拔約 2,300 公尺",
+    "intro": "Asmara is a UNESCO city for its Italian modernist buildings, cinemas, and cafes. The cool highland climate and planned streets set it apart from the hot Red Sea coast below.",
+    "introZh": "阿斯馬拉因義大利現代主義建築、電影院與咖啡館被列為世界遺產。涼爽的高原氣候與規劃整齊的街道，和山下炎熱的紅海岸很不一樣。",
+    "places": [
+      [
+        "Fiat Tagliero Building",
+        "飛雅特塔列羅大樓"
+      ],
+      [
+        "Cinema Impero",
+        "帝國電影院"
+      ],
+      [
+        "St. Joseph's Cathedral",
+        "聖若瑟主教座堂"
+      ]
+    ],
+    "lat": 15.3229,
+    "lng": 38.9251
+  },
+  "EE": {
+    "name": "Tallinn",
+    "pop": 450000,
+    "setting": "A Baltic Sea capital on the Gulf of Finland",
+    "settingZh": "芬蘭灣畔的波羅的海首都",
+    "intro": "Tallinn’s medieval old town is a UNESCO site of walls, towers, and merchant houses. The capital is also Estonia’s digital and ferry gateway to Helsinki.",
+    "introZh": "塔林的中世紀舊城是世界遺產，有城牆、塔樓與商人宅邸。這座首都也是愛沙尼亞的數位中心，以及通往赫爾辛基的渡輪門戶。",
+    "places": [
+      [
+        "Tallinn Old Town",
+        "塔林舊城"
+      ],
+      [
+        "Toompea Castle",
+        "圖姆佩阿城堡"
+      ],
+      [
+        "Town Hall Square",
+        "市政廳廣場"
+      ]
+    ],
+    "lat": 59.437,
+    "lng": 24.7536
+  },
+  "SZ": {
+    "name": "Mbabane",
+    "pop": 95000,
+    "setting": "A highland capital in Eswatini’s Highveld",
+    "settingZh": "史瓦帝尼高草原上的高原首都",
+    "intro": "Mbabane is Eswatini’s administrative capital, set among hills. Lobamba, nearby, is the royal and legislative capital, so the kingdom effectively uses two capitals.",
+    "introZh": "墨巴本是史瓦帝尼的行政首都，坐落在丘陵之間。附近的洛班巴是王室與立法首都，所以這個王國實際上有兩個首都。",
+    "places": [
+      [
+        "Mbabane market",
+        "墨巴本市場"
+      ],
+      [
+        "Mdzimba Mountains",
+        "姆津巴山"
+      ],
+      [
+        "Sibebe Rock",
+        "西貝貝巨岩"
+      ]
+    ],
+    "lat": -26.3054,
+    "lng": 31.1367,
+    "also": [
+      {
+        "name": "Lobamba",
+        "nameZh": "洛班巴",
+        "role": "Royal and legislative capital",
+        "roleZh": "王室與立法首都"
+      }
+    ]
+  },
+  "ET": {
+    "name": "Addis Ababa",
+    "pop": 5500000,
+    "setting": "A highland capital on the Entoto foothills, about 2,350 m up",
+    "settingZh": "恩托托山麓的高原首都，海拔約 2,350 公尺",
+    "intro": "Addis Ababa means “new flower” and has been Ethiopia’s capital since the 1880s. It hosts the African Union and is the country’s political, diplomatic, and transport hub.",
+    "introZh": "阿迪斯阿貝巴意為「新花」，自 1880 年代起就是衣索比亞首都。非洲聯盟總部設在這裡，它也是全國的政治、外交與交通樞紐。",
+    "places": [
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Holy Trinity Cathedral",
+        "聖三一大教堂"
+      ],
+      [
+        "Merkato",
+        "梅爾卡托市場"
+      ]
+    ],
+    "lat": 9.032,
+    "lng": 38.7469
+  },
+  "FJ": {
+    "name": "Suva",
+    "pop": 180000,
+    "setting": "A rainy harbor capital on Viti Levu",
+    "settingZh": "維提島上多雨的港都",
+    "intro": "Suva is Fiji’s capital and the main city of the South Pacific islands’ regional institutions. Colonial buildings, a municipal market, and a busy port sit on a wet, green coast.",
+    "introZh": "蘇瓦是斐濟首都，也是南太平洋島國區域機構的主要城市。殖民建築、市立市場與繁忙港口，位在潮濕翠綠的海岸上。",
+    "places": [
+      [
+        "Suva Municipal Market",
+        "蘇瓦市立市場"
+      ],
+      [
+        "Fiji Museum",
+        "斐濟博物館"
+      ],
+      [
+        "Suva waterfront",
+        "蘇瓦海濱"
+      ]
+    ],
+    "lat": -18.1416,
+    "lng": 178.4419
+  },
+  "FI": {
+    "name": "Helsinki",
+    "pop": 1300000,
+    "setting": "A Baltic capital on a peninsula and islands",
+    "settingZh": "半島與島嶼組成的波羅的海首都",
+    "intro": "Helsinki is Finland’s capital, known for design, saunas, and a white neoclassical center. The harbor, Senate Square, and Suomenlinna sea fortress are the classic sights.",
+    "introZh": "赫爾辛基是芬蘭首都，以設計、三溫暖與白色新古典市中心聞名。港口、參議院廣場與芬蘭堡，是最經典的景點。",
+    "places": [
+      [
+        "Senate Square",
+        "參議院廣場"
+      ],
+      [
+        "Suomenlinna",
+        "芬蘭堡"
+      ],
+      [
+        "Helsinki Cathedral",
+        "赫爾辛基大教堂"
+      ]
+    ],
+    "lat": 60.1699,
+    "lng": 24.9384
+  },
+  "FR": {
+    "name": "Paris",
+    "pop": 11000000,
+    "setting": "An inland river capital on the Seine",
+    "settingZh": "塞納河畔的內陸首都",
+    "intro": "Paris has been France’s political and cultural capital for centuries, built around the Seine and its islands. Boulevards, museums, and cafe life make it one of the world’s most visited cities.",
+    "introZh": "巴黎數百年來都是法國的政治與文化首都，城市圍繞塞納河與河中島嶼展開。大道、博物館與咖啡館生活，讓它成為世上最多人造訪的城市之一。",
+    "places": [
+      [
+        "Eiffel Tower",
+        "艾菲爾鐵塔"
+      ],
+      [
+        "Louvre",
+        "羅浮宮"
+      ],
+      [
+        "Seine",
+        "塞納河"
+      ]
+    ],
+    "lat": 48.8584,
+    "lng": 2.2945
+  },
+  "GA": {
+    "name": "Libreville",
+    "pop": 850000,
+    "setting": "An Atlantic estuary capital on the Gabon Estuary",
+    "settingZh": "加彭河口灣畔的大西洋首都",
+    "intro": "Libreville means “free town” and began as a settlement for freed slaves. It is Gabon’s political and port capital, facing a wide equatorial estuary.",
+    "introZh": "自由市意為「自由之城」，最初是為獲釋奴隸建立的聚落。它是加彭的政治與港口首都，面向寬闊的赤道河口灣。",
+    "places": [
+      [
+        "Libreville waterfront",
+        "自由市海濱"
+      ],
+      [
+        "St. Michael's Church",
+        "聖米歇爾教堂"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ]
+    ],
+    "lat": 0.4162,
+    "lng": 9.4673
+  },
+  "GM": {
+    "name": "Banjul",
+    "pop": 400000,
+    "setting": "An island capital at the mouth of the Gambia River",
+    "settingZh": "甘比亞河口的島嶼首都",
+    "intro": "Banjul is a small capital on St. Mary’s Island, linked to the mainland by bridges. The nearby Serekunda area holds much of the urban population.",
+    "introZh": "班竹是聖瑪麗島上的小型首都，以橋梁連接本土。附近的塞雷昆達一帶住著大部分都會人口。",
+    "places": [
+      [
+        "Arch 22",
+        "二十二號拱門"
+      ],
+      [
+        "Albert Market",
+        "阿爾伯特市場"
+      ],
+      [
+        "Banjul port",
+        "班竹港"
+      ]
+    ],
+    "lat": 13.4549,
+    "lng": -16.579
+  },
+  "GE": {
+    "name": "Tbilisi",
+    "pop": 1200000,
+    "setting": "A Caucasus valley capital on the Kura River",
+    "settingZh": "庫拉河畔的高加索谷地首都",
+    "intro": "Tbilisi’s old town has sulfur baths, carved balconies, and a hilltop fortress. The capital has been Georgia’s political and cultural center for about fifteen centuries.",
+    "introZh": "提比里斯舊城有硫磺浴場、雕花陽台與山丘要塞。這座首都作為喬治亞政治與文化中心，已有約十五個世紀。",
+    "places": [
+      [
+        "Narikala Fortress",
+        "納里卡拉要塞"
+      ],
+      [
+        "Abanotubani sulfur baths",
+        "硫磺浴場區"
+      ],
+      [
+        "Rustaveli Avenue",
+        "魯斯塔維利大道"
+      ]
+    ],
+    "lat": 41.7151,
+    "lng": 44.8271
+  },
+  "DE": {
+    "name": "Berlin",
+    "pop": 4500000,
+    "setting": "An inland plain capital on the Spree and Havel rivers",
+    "settingZh": "施普雷河與哈弗爾河畔的內陸平原首都",
+    "intro": "Berlin returned as Germany’s capital after reunification in 1990. The Brandenburg Gate, Museum Island, and remnants of the Wall make the city’s history visible in the streets.",
+    "introZh": "柏林在 1990 年統一後重新成為德國首都。布蘭登堡門、博物館島與圍牆遺跡，讓城市歷史直接出現在街道上。",
+    "places": [
+      [
+        "Brandenburg Gate",
+        "布蘭登堡門"
+      ],
+      [
+        "Museum Island",
+        "博物館島"
+      ],
+      [
+        "Reichstag",
+        "國會大廈"
+      ]
+    ],
+    "lat": 52.52,
+    "lng": 13.405
+  },
+  "GH": {
+    "name": "Accra",
+    "pop": 5500000,
+    "setting": "A Gulf of Guinea coastal capital",
+    "settingZh": "幾內亞灣沿岸首都",
+    "intro": "Accra is Ghana’s capital and commercial hub, stretched along the Atlantic coast. Independence Square, markets, and beach neighborhoods show a city that grew quickly after 1957.",
+    "introZh": "阿克拉是迦納首都與商業樞紐，沿著大西洋岸延伸。獨立廣場、市場與海灘社區，呈現 1957 年後快速成長的城市。",
+    "places": [
+      [
+        "Independence Square",
+        "獨立廣場"
+      ],
+      [
+        "Makola Market",
+        "馬可拉市場"
+      ],
+      [
+        "Kwame Nkrumah Memorial Park",
+        "恩克魯瑪紀念公園"
+      ]
+    ],
+    "lat": 5.6037,
+    "lng": -0.187
+  },
+  "GR": {
+    "name": "Athens",
+    "pop": 3800000,
+    "setting": "A Mediterranean basin capital ringed by mountains",
+    "settingZh": "群山環繞的地中海盆地首都",
+    "intro": "Athens is one of Europe’s oldest capitals, with the Acropolis still above the modern city. Ancient ruins, museums, and dense neighborhoods fill a basin open to the Saronic Gulf.",
+    "introZh": "雅典是歐洲最古老的首都之一，衛城至今仍俯瞰現代城市。古代遺跡、博物館與密集社區，填滿面向薩羅尼科斯灣的盆地。",
+    "places": [
+      [
+        "Acropolis",
+        "雅典衛城"
+      ],
+      [
+        "Plaka",
+        "普拉卡舊城"
+      ],
+      [
+        "Syntagma Square",
+        "憲法廣場"
+      ]
+    ],
+    "lat": 37.9838,
+    "lng": 23.7275
+  },
+  "GD": {
+    "name": "Saint George's",
+    "pop": 35000,
+    "setting": "A horseshoe harbor on Grenada’s southwest coast",
+    "settingZh": "格瑞那達西南岸的馬蹄形港灣",
+    "intro": "Saint George’s is often called one of the Caribbean’s prettiest capitals, with red roofs around a sheltered harbor. Forts on the hills look down on the Carenage.",
+    "introZh": "聖喬治常被稱為加勒比海最美的首都之一，避風港周圍是紅屋頂。山丘上的要塞俯瞰舊港灣。",
+    "places": [
+      [
+        "The Carenage",
+        "舊港灣"
+      ],
+      [
+        "Fort George",
+        "喬治堡"
+      ],
+      [
+        "Market Square",
+        "市集廣場"
+      ]
+    ],
+    "lat": 12.0561,
+    "lng": -61.7488
+  },
+  "GT": {
+    "name": "Guatemala City",
+    "pop": 3000000,
+    "setting": "A highland valley capital in the southern mountains",
+    "settingZh": "南部山地中的高原谷地首都",
+    "intro": "Guatemala City is Central America’s largest capital, rebuilt after earlier capitals were destroyed by earthquakes. It is the country’s political and economic center, with Maya heritage nearby in the highlands.",
+    "introZh": "瓜地馬拉市是中美洲最大的首都，先前的首都毀於地震後在此重建。它是全國政治與經濟中心，高原上不遠處仍有馬雅遺產。",
+    "places": [
+      [
+        "Plaza de la Constitución",
+        "憲法廣場"
+      ],
+      [
+        "National Palace",
+        "國家宮"
+      ],
+      [
+        "Relief Map",
+        "浮雕地圖"
+      ]
+    ],
+    "lat": 14.6349,
+    "lng": -90.5069
+  },
+  "GN": {
+    "name": "Conakry",
+    "pop": 2000000,
+    "setting": "A peninsula and island capital on the Atlantic",
+    "settingZh": "大西洋半島與島嶼組成的首都",
+    "intro": "Conakry stretches along the Kaloum peninsula and nearby islands. It is Guinea’s political and port capital, crowded between the ocean and the mainland.",
+    "introZh": "柯那克里沿著卡盧姆半島與附近島嶼延伸。它是幾內亞的政治與港口首都，擠在海洋與本土之間。",
+    "places": [
+      [
+        "Grand Mosque",
+        "大清真寺"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Conakry port",
+        "柯那克里港"
+      ]
+    ],
+    "lat": 9.6412,
+    "lng": -13.5784
+  },
+  "GW": {
+    "name": "Bissau",
+    "pop": 600000,
+    "setting": "An Atlantic estuary capital on the Geba River",
+    "settingZh": "熱巴河口的大西洋首都",
+    "intro": "Bissau is Guinea-Bissau’s capital and main port, with a compact colonial center. Markets and government offices sit close to the muddy estuary.",
+    "introZh": "比索是幾內亞比索首都與主要港口，有緊湊的殖民市中心。市場與政府機關緊鄰泥濘的河口。",
+    "places": [
+      [
+        "Fortaleza de São José",
+        "聖若澤要塞"
+      ],
+      [
+        "Bissau port",
+        "比索港"
+      ],
+      [
+        "Pidjiguiti memorial",
+        "皮吉吉蒂紀念地"
+      ]
+    ],
+    "lat": 11.8636,
+    "lng": -15.5977
+  },
+  "GY": {
+    "name": "Georgetown",
+    "pop": 120000,
+    "setting": "A low Atlantic coastal capital on the Demerara River",
+    "settingZh": "德梅拉拉河畔、低平的大西洋岸首都",
+    "intro": "Georgetown is known for wooden colonial buildings and a seawall, because much of the coast lies below high tide. It is Guyana’s political and commercial capital.",
+    "introZh": "喬治敦以木造殖民建築與海堤聞名，因為許多海岸低於漲潮線。它是蓋亞那的政治與商業首都。",
+    "places": [
+      [
+        "St. George's Cathedral",
+        "聖喬治主教座堂"
+      ],
+      [
+        "Stabroek Market",
+        "斯塔布魯克市場"
+      ],
+      [
+        "Seawall",
+        "海堤"
+      ]
+    ],
+    "lat": 6.8013,
+    "lng": -58.1551
+  },
+  "HT": {
+    "name": "Port-au-Prince",
+    "pop": 2800000,
+    "setting": "A gulf capital on Haiti’s west coast",
+    "settingZh": "海地西岸海灣上的首都",
+    "intro": "Port-au-Prince is Haiti’s capital and largest city, built around a natural harbor. The 2010 earthquake heavily damaged the center, and rebuilding has been slow.",
+    "introZh": "太子港是海地首都與最大城市，圍繞天然港灣發展。2010 年地震重創市中心，重建一直很慢。",
+    "places": [
+      [
+        "Champ de Mars",
+        "戰神廣場"
+      ],
+      [
+        "Iron Market",
+        "鐵市場"
+      ],
+      [
+        "Musée du Panthéon National",
+        "國家先賢祠博物館"
+      ]
+    ],
+    "lat": 18.5944,
+    "lng": -72.3074
+  },
+  "HN": {
+    "name": "Tegucigalpa",
+    "pop": 1500000,
+    "setting": "A mountain valley capital in south-central Honduras",
+    "settingZh": "宏都拉斯中南部的山谷首都",
+    "intro": "Tegucigalpa means “silver mountain” and climbs steep hills around the Choluteca River. It is Honduras’s political capital, while San Pedro Sula is the main industrial city.",
+    "introZh": "德古斯加巴意為「銀山」，城市沿著喬盧特卡河爬上陡坡。它是宏都拉斯政治首都，主要工業城市則是聖佩德羅蘇拉。",
+    "places": [
+      [
+        "Central Park",
+        "中央公園"
+      ],
+      [
+        "National Cathedral",
+        "國家主教座堂"
+      ],
+      [
+        "Picacho hill",
+        "皮卡喬山"
+      ]
+    ],
+    "lat": 14.0723,
+    "lng": -87.1921
+  },
+  "HU": {
+    "name": "Budapest",
+    "pop": 3000000,
+    "setting": "A Danube capital joining hilly Buda and flat Pest",
+    "settingZh": "多瑙河畔、丘陵布達與平坦佩斯合成的首都",
+    "intro": "Budapest became one city in 1873 when Buda, Pest, and Óbuda united. Parliament, thermal baths, and bridges over the Danube define the capital.",
+    "introZh": "布達佩斯在 1873 年由布達、佩斯與舊布達合併而成。國會大廈、溫泉浴場與多瑙河上的橋梁，定義了這座首都。",
+    "places": [
+      [
+        "Hungarian Parliament",
+        "匈牙利國會大廈"
+      ],
+      [
+        "Buda Castle",
+        "布達城堡"
+      ],
+      [
+        "Széchenyi Baths",
+        "塞切尼溫泉"
+      ]
+    ],
+    "lat": 47.4979,
+    "lng": 19.0402
+  },
+  "IS": {
+    "name": "Reykjavík",
+    "pop": 240000,
+    "setting": "A North Atlantic coastal capital on Faxaflói bay",
+    "settingZh": "法赫薩灣畔的北大西洋岸首都",
+    "intro": "Reykjavík is the world’s northernmost capital of a sovereign state. Geothermal heat, colorful roofs, and Hallgrímskirkja’s tower mark a small city that holds most of Iceland’s people.",
+    "introZh": "雷克雅維克是世上最北的主權國家首都。地熱、彩色屋頂與哈爾格林姆教堂塔樓，標記這座住了冰島大部分人口的小城。",
+    "places": [
+      [
+        "Hallgrímskirkja",
+        "哈爾格林姆教堂"
+      ],
+      [
+        "Harpa",
+        "哈爾帕音樂廳"
+      ],
+      [
+        "Old Harbour",
+        "舊港"
+      ]
+    ],
+    "lat": 64.1466,
+    "lng": -21.9426
+  },
+  "IN": {
+    "name": "New Delhi",
+    "pop": 33000000,
+    "setting": "An inland plain capital on the Yamuna, within the Delhi megacity",
+    "settingZh": "亞穆納河畔、德里大城中的內陸平原首都",
+    "intro": "New Delhi was planned in the early twentieth century as the imperial capital and remains India’s seat of government. It sits inside the much larger Delhi urban area, beside older Shahjahanabad.",
+    "introZh": "新德里在二十世紀初被規劃為帝國首都，至今仍是印度政府所在地。它位於更大的德里都會區內，旁邊就是更古老的沙賈汗城。",
+    "places": [
+      [
+        "India Gate",
+        "印度門"
+      ],
+      [
+        "Rashtrapati Bhavan",
+        "總統府"
+      ],
+      [
+        "Humayun's Tomb",
+        "胡馬雍陵"
+      ]
+    ],
+    "lat": 28.6139,
+    "lng": 77.209
+  },
+  "ID": {
+    "name": "Jakarta",
+    "pop": 34000000,
+    "setting": "A low Java Sea coastal megacity that is slowly sinking",
+    "settingZh": "爪哇海沿岸、地層逐漸下沉的大城",
+    "intro": "Jakarta is Indonesia’s current capital and largest city, crowded on the northwest coast of Java. The government is moving some functions to the new capital Nusantara in Borneo, but Jakarta remains the country’s urban heart.",
+    "introZh": "雅加達是印尼目前的首都與最大城市，擠在爪哇島西北岸。政府正把部分機能遷往婆羅洲的新首都努山塔拉，但雅加達仍是國家的都市核心。",
+    "places": [
+      [
+        "National Monument",
+        "民族紀念碑"
+      ],
+      [
+        "Istiqlal Mosque",
+        "伊斯蒂克拉爾清真寺"
+      ],
+      [
+        "Kota Tua",
+        "舊城區"
+      ]
+    ],
+    "lat": -6.1754,
+    "lng": 106.8272
+  },
+  "IR": {
+    "name": "Tehran",
+    "pop": 15000000,
+    "setting": "A plateau capital on the southern slopes of the Alborz",
+    "settingZh": "厄爾布爾士山南麓的高原首都",
+    "intro": "Tehran became Persia’s capital in the late eighteenth century and is now Iran’s political and economic center. The Alborz mountains rise immediately north of a vast, traffic-heavy city.",
+    "introZh": "德黑蘭在十八世紀末成為波斯首都，如今是伊朗的政治與經濟中心。廣大而壅塞的城市北側，緊接著厄爾布爾士山。",
+    "places": [
+      [
+        "Golestan Palace",
+        "古列斯坦宮"
+      ],
+      [
+        "Azadi Tower",
+        "自由塔"
+      ],
+      [
+        "Grand Bazaar",
+        "大市集"
+      ]
+    ],
+    "lat": 35.6892,
+    "lng": 51.389
+  },
+  "IQ": {
+    "name": "Baghdad",
+    "pop": 8000000,
+    "setting": "A Tigris River capital on the Mesopotamian plain",
+    "settingZh": "美索不達米亞平原、底格里斯河畔的首都",
+    "intro": "Baghdad was founded in 762 as the Abbasid capital and became a leading city of the medieval Islamic world. The Tigris still divides a metropolis marked by later wars and reconstruction.",
+    "introZh": "巴格達建於 762 年，是阿拔斯王朝首都，也曾是中世紀伊斯蘭世界的重要城市。底格里斯河仍把這座歷經戰爭與重建的大城一分為二。",
+    "places": [
+      [
+        "Al-Mutanabbi Street",
+        "穆塔納比街"
+      ],
+      [
+        "Iraq Museum",
+        "伊拉克博物館"
+      ],
+      [
+        "Al-Shaheed Monument",
+        "烈士紀念碑"
+      ]
+    ],
+    "lat": 33.3152,
+    "lng": 44.3661
+  },
+  "IE": {
+    "name": "Dublin",
+    "pop": 1400000,
+    "setting": "An Irish Sea capital at the mouth of the River Liffey",
+    "settingZh": "利菲河口、愛爾蘭海畔的首都",
+    "intro": "Dublin is Ireland’s capital and the center of its technology and finance economy. Georgian squares, Trinity College, and the Liffey quays give the center its shape.",
+    "introZh": "都柏林是愛爾蘭首都，也是科技與金融經濟的中心。喬治王朝廣場、三一學院與利菲河岸，構成市中心的骨架。",
+    "places": [
+      [
+        "Trinity College",
+        "三一學院"
+      ],
+      [
+        "Dublin Castle",
+        "都柏林城堡"
+      ],
+      [
+        "Ha'penny Bridge",
+        "半便士橋"
+      ]
+    ],
+    "lat": 53.3498,
+    "lng": -6.2603
+  },
+  "IL": {
+    "name": "Jerusalem",
+    "pop": 1000000,
+    "setting": "A highland capital in the Judean hills",
+    "settingZh": "猶大丘陵上的高原首都",
+    "intro": "Jerusalem is Israel’s declared capital and a holy city for Judaism, Christianity, and Islam. The Old City’s walls enclose sites claimed and shared across those traditions. Its status is disputed, and many countries keep embassies in Tel Aviv.",
+    "introZh": "耶路撒冷是以色列宣布的首都，也是猶太教、基督宗教與伊斯蘭教的聖城。舊城城牆內的聖地，被這些傳統共同珍視，也彼此主張。它的地位仍有爭議，許多國家把大使館設在特拉維夫。",
+    "places": [
+      [
+        "Western Wall",
+        "西牆"
+      ],
+      [
+        "Church of the Holy Sepulchre",
+        "聖墓教堂"
+      ],
+      [
+        "Dome of the Rock",
+        "圓頂清真寺"
+      ]
+    ],
+    "lat": 31.778,
+    "lng": 35.2354
+  },
+  "IT": {
+    "name": "Rome",
+    "pop": 4300000,
+    "setting": "An inland capital on the Tiber, near the Tyrrhenian Sea",
+    "settingZh": "台伯河畔、靠近第勒尼安海的內陸首都",
+    "intro": "Rome was the capital of the Roman Empire and is Italy’s capital today. Ancient ruins, Vatican City, and Baroque squares sit inside a living modern city.",
+    "introZh": "羅馬曾是羅馬帝國首都，今天是義大利首都。古代遺跡、梵蒂岡與巴洛克廣場，都在一座仍在生活的現代城市裡。",
+    "places": [
+      [
+        "Colosseum",
+        "羅馬競技場"
+      ],
+      [
+        "Roman Forum",
+        "羅馬廣場"
+      ],
+      [
+        "Trevi Fountain",
+        "特雷維噴泉"
+      ]
+    ],
+    "lat": 41.8902,
+    "lng": 12.4922
+  },
+  "CI": {
+    "name": "Yamoussoukro",
+    "pop": 350000,
+    "setting": "An inland planned capital in central Ivory Coast",
+    "settingZh": "象牙海岸中部的內陸計畫首都",
+    "intro": "Yamoussoukro became the official capital in 1983, replacing Abidjan, which remains the economic capital. The Basilica of Our Lady of Peace dominates a spacious, lightly built city.",
+    "introZh": "雅穆索戈在 1983 年取代阿必尚成為官方首都，阿必尚仍是經濟首都。和平之后大殿主宰這座開闊、建築較疏的城市。",
+    "places": [
+      [
+        "Basilica of Our Lady of Peace",
+        "和平之后大殿"
+      ],
+      [
+        "Presidential Palace",
+        "總統府"
+      ],
+      [
+        "Sacred crocodiles lake",
+        "聖鱷湖"
+      ]
+    ],
+    "lat": 6.8276,
+    "lng": -5.2893,
+    "also": [
+      {
+        "name": "Abidjan",
+        "nameZh": "阿必尚",
+        "role": "Economic capital",
+        "roleZh": "經濟首都"
+      }
+    ]
+  },
+  "JM": {
+    "name": "Kingston",
+    "pop": 1200000,
+    "setting": "A Caribbean harbor capital beneath the Blue Mountains",
+    "settingZh": "藍山腳下的加勒比港都",
+    "intro": "Kingston is Jamaica’s capital and cultural engine, the home of reggae and a busy port. Downtown, New Kingston, and the mountain backdrop give the city a sharp contrast of harbor and hills.",
+    "introZh": "京斯敦是牙買加首都與文化引擎，也是雷鬼的故鄉與繁忙港口。舊城、新京斯敦與背後的山，讓城市同時有港口與丘陵兩種面貌。",
+    "places": [
+      [
+        "Bob Marley Museum",
+        "巴布馬利博物館"
+      ],
+      [
+        "Devon House",
+        "德文府"
+      ],
+      [
+        "Port Royal",
+        "皇家港"
+      ]
+    ],
+    "lat": 17.9712,
+    "lng": -76.7936
+  },
+  "JP": {
+    "name": "Tokyo",
+    "pop": 37000000,
+    "setting": "A Pacific coastal megacity on Tokyo Bay",
+    "settingZh": "東京灣畔的太平洋岸大城",
+    "intro": "Tokyo became Japan’s capital in 1868, when the imperial seat moved from Kyoto, and it is now one of the world’s largest urban areas. Old temples, neon districts, and dense rail networks sit side by side.",
+    "introZh": "東京在 1868 年皇居從京都遷來後成為日本首都，如今是世界最大的都會區之一。古老寺院、霓虹街區與密集鐵路網並存在同一座城市。",
+    "places": [
+      [
+        "Sensō-ji",
+        "淺草寺"
+      ],
+      [
+        "Shibuya Crossing",
+        "澀谷十字路口"
+      ],
+      [
+        "Tokyo Tower",
+        "東京鐵塔"
+      ]
+    ],
+    "lat": 35.6586,
+    "lng": 139.7454
+  },
+  "JO": {
+    "name": "Amman",
+    "pop": 4500000,
+    "setting": "A highland capital built across several hills",
+    "settingZh": "建在數座山丘上的高原首都",
+    "intro": "Amman is one of the oldest continuously inhabited cities, known in antiquity as Philadelphia. Roman ruins sit in the downtown valley, while newer districts climb the surrounding hills.",
+    "introZh": "安曼是持續有人居住最久的城市之一，古代稱為費拉德爾菲亞。羅馬遺跡留在市中心谷地，較新的社區則爬上周圍山丘。",
+    "places": [
+      [
+        "Amman Citadel",
+        "安曼城堡山"
+      ],
+      [
+        "Roman Theatre",
+        "羅馬劇場"
+      ],
+      [
+        "Rainbow Street",
+        "彩虹街"
+      ]
+    ],
+    "lat": 31.9539,
+    "lng": 35.9106
+  },
+  "KZ": {
+    "name": "Astana",
+    "pop": 1400000,
+    "setting": "A steppe capital on the Ishim River",
+    "settingZh": "伊希姆河畔的草原首都",
+    "intro": "Astana became Kazakhstan’s capital in 1997, replacing Almaty, and was planned as a showcase of new architecture. Extreme winters and futuristic towers define the city.",
+    "introZh": "阿斯塔納在 1997 年取代阿拉木圖成為哈薩克首都，並被規劃成新建築的展示場。極端寒冬與未來感高樓，定義了這座城市。",
+    "places": [
+      [
+        "Bayterek Tower",
+        "巴伊傑列克塔"
+      ],
+      [
+        "Khan Shatyr",
+        "可汗帳幕購物中心"
+      ],
+      [
+        "Hazrat Sultan Mosque",
+        "哈茲拉特蘇丹清真寺"
+      ]
+    ],
+    "lat": 51.1694,
+    "lng": 71.4491
+  },
+  "KE": {
+    "name": "Nairobi",
+    "pop": 5500000,
+    "setting": "A highland capital on the edge of the Athi plains",
+    "settingZh": "阿西平原邊緣的高原首都",
+    "intro": "Nairobi grew from a railway depot into East Africa’s main business and safari gateway. Nairobi National Park, unusually, sits just outside the downtown towers.",
+    "introZh": "奈洛比從鐵路補給站發展成東非主要的商業與野生動物旅遊門戶。少見的是，奈洛比國家公園就在市中心高樓外側。",
+    "places": [
+      [
+        "Nairobi National Park",
+        "奈洛比國家公園"
+      ],
+      [
+        "Kenya National Museum",
+        "肯亞國家博物館"
+      ],
+      [
+        "Karura Forest",
+        "卡魯拉森林"
+      ]
+    ],
+    "lat": -1.2921,
+    "lng": 36.8219
+  },
+  "KI": {
+    "name": "South Tarawa",
+    "pop": 65000,
+    "setting": "A thin coral atoll capital in the central Pacific",
+    "settingZh": "中太平洋狹長珊瑚環礁上的首都",
+    "intro": "South Tarawa is a chain of islets linked by causeways, only a few meters above the sea. It holds most of Kiribati’s people and government.",
+    "introZh": "南塔拉瓦是由堤道串起的一串小島，只比海平面高幾公尺。吉里巴斯大部分人口與政府都在這裡。",
+    "places": [
+      [
+        "Betio",
+        "貝蒂歐"
+      ],
+      [
+        "Bairiki",
+        "拜里基"
+      ],
+      [
+        "Tarawa lagoon",
+        "塔拉瓦潟湖"
+      ]
+    ],
+    "lat": 1.329,
+    "lng": 172.979
+  },
+  "KW": {
+    "name": "Kuwait City",
+    "pop": 3100000,
+    "setting": "A Persian Gulf coastal capital",
+    "settingZh": "波斯灣沿岸首都",
+    "intro": "Kuwait City is the political and commercial center of a small oil state. The Kuwait Towers, souq, and modern corniche line the waterfront.",
+    "introZh": "科威特市是這個小型石油國家的政治與商業中心。科威特塔、市集與現代濱海大道排列在水岸上。",
+    "places": [
+      [
+        "Kuwait Towers",
+        "科威特塔"
+      ],
+      [
+        "Grand Mosque",
+        "大清真寺"
+      ],
+      [
+        "Souq Al-Mubarakiya",
+        "穆巴拉克市場"
+      ]
+    ],
+    "lat": 29.3759,
+    "lng": 47.9774
+  },
+  "KG": {
+    "name": "Bishkek",
+    "pop": 1100000,
+    "setting": "A valley capital at the foot of the Tian Shan",
+    "settingZh": "天山腳下的谷地首都",
+    "intro": "Bishkek is a planned city of wide boulevards, parks, and Soviet-era squares. The Kyrgyz Ala-Too mountains rise just south of the capital.",
+    "introZh": "比斯凱克是規劃整齊的城市，有寬闊大道、公園與蘇聯時期廣場。吉爾吉斯阿拉套山就聳立在首都南方。",
+    "places": [
+      [
+        "Ala-Too Square",
+        "阿拉套廣場"
+      ],
+      [
+        "Osh Bazaar",
+        "奧什市集"
+      ],
+      [
+        "Oak Park",
+        "橡樹公園"
+      ]
+    ],
+    "lat": 42.8746,
+    "lng": 74.5698
+  },
+  "LA": {
+    "name": "Vientiane",
+    "pop": 950000,
+    "setting": "A Mekong river capital on the Thai border",
+    "settingZh": "湄公河畔、鄰接泰國的河都",
+    "intro": "Vientiane is a low, relaxed capital of temples, river sunsets, and French colonial streets. Pha That Luang, a gold stupa, is the national symbol.",
+    "introZh": "永珍是一座低矮悠閒的首都，有寺院、河上夕陽與法式殖民街道。金色佛塔塔鑾是國家象徵。",
+    "places": [
+      [
+        "Pha That Luang",
+        "塔鑾"
+      ],
+      [
+        "Patuxai",
+        "凱旋門"
+      ],
+      [
+        "Mekong riverside",
+        "湄公河岸"
+      ]
+    ],
+    "lat": 17.9757,
+    "lng": 102.6331
+  },
+  "LV": {
+    "name": "Riga",
+    "pop": 900000,
+    "setting": "A Baltic capital at the mouth of the Daugava",
+    "settingZh": "道加瓦河口的波羅的海首都",
+    "intro": "Riga’s old town and Art Nouveau district are both UNESCO-listed. It is Latvia’s capital and the largest city in the Baltic states.",
+    "introZh": "里加舊城與新藝術街區都是世界遺產。它是拉脫維亞首都，也是波羅的海三小國中最大的城市。",
+    "places": [
+      [
+        "Riga Old Town",
+        "里加舊城"
+      ],
+      [
+        "House of the Blackheads",
+        "黑頭宮"
+      ],
+      [
+        "Art Nouveau district",
+        "新藝術街區"
+      ]
+    ],
+    "lat": 56.9496,
+    "lng": 24.1052
+  },
+  "LB": {
+    "name": "Beirut",
+    "pop": 2400000,
+    "setting": "A Mediterranean coastal capital backed by Mount Lebanon",
+    "settingZh": "黎巴嫩山腳下的地中海沿岸首都",
+    "intro": "Beirut has been a port and cultural crossroads for thousands of years. Downtown reconstruction, the Corniche, and hillside neighborhoods show a city repeatedly rebuilt.",
+    "introZh": "貝魯特數千年來都是港口與文化交會點。重建後的市中心、濱海大道與山坡社區，呈現一座一再重建的城市。",
+    "places": [
+      [
+        "Raouché Rocks",
+        "拉烏舍岩"
+      ],
+      [
+        "Mohammad Al-Amin Mosque",
+        "穆罕默德阿明清真寺"
+      ],
+      [
+        "Corniche",
+        "濱海大道"
+      ]
+    ],
+    "lat": 33.8938,
+    "lng": 35.5018
+  },
+  "LS": {
+    "name": "Maseru",
+    "pop": 330000,
+    "setting": "A highland border capital on the Caledon River",
+    "settingZh": "卡利登河畔的高原邊境首都",
+    "intro": "Maseru sits on Lesotho’s western edge, just across from South Africa. It is a small capital of government offices, markets, and views toward the Maloti mountains.",
+    "introZh": "馬塞魯位在賴索托西側邊緣，對岸就是南非。這座小首都有政府機關、市場，並可望向馬洛蒂山。",
+    "places": [
+      [
+        "Maseru market",
+        "馬塞魯市場"
+      ],
+      [
+        "Royal Palace",
+        "王宮"
+      ],
+      [
+        "Pioneer Road",
+        "先鋒路"
+      ]
+    ],
+    "lat": -29.3151,
+    "lng": 27.4869
+  },
+  "LR": {
+    "name": "Monrovia",
+    "pop": 1600000,
+    "setting": "An Atlantic coastal capital at the Mesurado River",
+    "settingZh": "梅蘇拉多河畔的大西洋岸首都",
+    "intro": "Monrovia is named after US president James Monroe and is Liberia’s capital and main port. The city spreads along the coast and lagoons.",
+    "introZh": "蒙羅維亞以美國總統門羅命名，是賴比瑞亞首都與主要港口。城市沿著海岸與潟湖展開。",
+    "places": [
+      [
+        "Providence Island",
+        "普羅維登斯島"
+      ],
+      [
+        "Waterside Market",
+        "水邊市場"
+      ],
+      [
+        "Centennial Pavilion",
+        "百年紀念亭"
+      ]
+    ],
+    "lat": 6.3156,
+    "lng": -10.8074
+  },
+  "LY": {
+    "name": "Tripoli",
+    "pop": 1200000,
+    "setting": "A Mediterranean coastal capital in western Libya",
+    "settingZh": "利比亞西部的地中海沿岸首都",
+    "intro": "Tripoli is Libya’s capital and largest city, with a walled old town beside a modern waterfront. It has been a Phoenician, Roman, Arab, and Ottoman port.",
+    "introZh": "的黎波里是利比亞首都與最大城市，現代濱海區旁有城牆舊城。它曾是腓尼基、羅馬、阿拉伯與鄂圖曼的港口。",
+    "places": [
+      [
+        "Red Castle Museum",
+        "紅堡博物館"
+      ],
+      [
+        "Martyrs' Square",
+        "烈士廣場"
+      ],
+      [
+        "Tripoli old town",
+        "的黎波里舊城"
+      ]
+    ],
+    "lat": 32.8872,
+    "lng": 13.1913
+  },
+  "LI": {
+    "name": "Vaduz",
+    "pop": 6000,
+    "setting": "A Rhine valley capital beneath the Alps",
+    "settingZh": "阿爾卑斯山下、萊茵河谷中的首都",
+    "intro": "Vaduz is a tiny capital of government buildings, a main street, and a castle on the hill. The prince’s residence still overlooks the town.",
+    "introZh": "瓦都茲是很小的首都，有政府建築、一條大街與山丘上的城堡。親王府至今仍俯瞰小鎮。",
+    "places": [
+      [
+        "Vaduz Castle",
+        "瓦都茲城堡"
+      ],
+      [
+        "Kunstmuseum Liechtenstein",
+        "列支敦斯登美術館"
+      ],
+      [
+        "St. Florin Cathedral",
+        "聖佛羅林主教座堂"
+      ]
+    ],
+    "lat": 47.141,
+    "lng": 9.5209
+  },
+  "LT": {
+    "name": "Vilnius",
+    "pop": 600000,
+    "setting": "An inland capital at the Neris and Vilnia confluence",
+    "settingZh": "內里斯河與維爾尼亞河交會處的內陸首都",
+    "intro": "Vilnius has one of Europe’s largest surviving baroque old towns, a UNESCO site. The capital mixes church spires, a hilltop castle tower, and a modern business district.",
+    "introZh": "維爾紐斯擁有歐洲現存最大的巴洛克舊城之一，也是世界遺產。首都混合教堂尖塔、山丘城堡塔樓與現代商業區。",
+    "places": [
+      [
+        "Vilnius Old Town",
+        "維爾紐斯舊城"
+      ],
+      [
+        "Gediminas Tower",
+        "格迪米納斯塔"
+      ],
+      [
+        "Gates of Dawn",
+        "黎明門"
+      ]
+    ],
+    "lat": 54.6872,
+    "lng": 25.2797
+  },
+  "LU": {
+    "name": "Luxembourg City",
+    "pop": 130000,
+    "setting": "A capital on deep gorges of the Alzette and Pétrusse",
+    "settingZh": "阿爾澤特河與佩特魯斯河深谷上的首都",
+    "intro": "Luxembourg City is built on cliffs and old fortress walls, a UNESCO site. It is the national capital and one of the European Union’s institutional seats.",
+    "introZh": "盧森堡市建在峭壁與舊要塞城牆上，是世界遺產。它是國家首都，也是歐盟機構所在地之一。",
+    "places": [
+      [
+        "Bock Casemates",
+        "博克地下要塞"
+      ],
+      [
+        "Grand Ducal Palace",
+        "大公宮"
+      ],
+      [
+        "Adolphe Bridge",
+        "阿道夫橋"
+      ]
+    ],
+    "lat": 49.6116,
+    "lng": 6.1319
+  },
+  "MG": {
+    "name": "Antananarivo",
+    "pop": 3500000,
+    "setting": "A highland capital on twelve sacred hills",
+    "settingZh": "十二座聖山丘陵上的高原首都",
+    "intro": "Antananarivo, often called Tana, climbs steep hills around the Rova royal compound. It is Madagascar’s political and economic capital, cooler than the coasts.",
+    "introZh": "安塔那那利佛常被稱為塔那，城市沿著陡丘爬向魯瓦王宮。它是馬達加斯加的政治與經濟首都，比海岸涼爽。",
+    "places": [
+      [
+        "Rova of Antananarivo",
+        "魯瓦王宮"
+      ],
+      [
+        "Analakely market",
+        "阿納拉凱市場"
+      ],
+      [
+        "Lemurs' Park",
+        "狐猴公園"
+      ]
+    ],
+    "lat": -18.8792,
+    "lng": 47.5079
+  },
+  "MW": {
+    "name": "Lilongwe",
+    "pop": 1100000,
+    "setting": "An inland plateau capital on the Lilongwe River",
+    "settingZh": "里朗威河畔的內陸高原首都",
+    "intro": "Lilongwe became Malawi’s capital in 1975, replacing Zomba. It is a spread-out administrative city, while Blantyre remains a major commercial center.",
+    "introZh": "里朗威在 1975 年取代松巴成為馬拉威首都。它是分散的行政城市，布蘭太爾仍是重要商業中心。",
+    "places": [
+      [
+        "Lilongwe Wildlife Centre",
+        "里朗威野生動物中心"
+      ],
+      [
+        "Old Town market",
+        "舊城市場"
+      ],
+      [
+        "Capital Hill",
+        "國會山"
+      ]
+    ],
+    "lat": -13.9626,
+    "lng": 33.7741
+  },
+  "MY": {
+    "name": "Kuala Lumpur",
+    "pop": 8500000,
+    "setting": "An inland river capital in the Klang Valley",
+    "settingZh": "巴生谷中的內陸河都",
+    "intro": "Kuala Lumpur means “muddy confluence” and grew at the meeting of two rivers. The Petronas Towers, Batu Caves nearby, and street food make it Malaysia’s best-known city, while Putrajaya holds much of the federal administration.",
+    "introZh": "吉隆坡意為「泥濘的交會處」，在兩河交會處發展起來。雙峰塔、附近的黑風洞與街頭小吃，讓它成為馬來西亞最知名的城市；許多聯邦行政機關則在布城。",
+    "places": [
+      [
+        "Petronas Towers",
+        "雙峰塔"
+      ],
+      [
+        "Batu Caves",
+        "黑風洞"
+      ],
+      [
+        "Merdeka Square",
+        "獨立廣場"
+      ]
+    ],
+    "lat": 3.1579,
+    "lng": 101.7116,
+    "also": [
+      {
+        "name": "Putrajaya",
+        "nameZh": "布城",
+        "role": "Federal administrative capital",
+        "roleZh": "聯邦行政首都"
+      }
+    ]
+  },
+  "MV": {
+    "name": "Malé",
+    "pop": 250000,
+    "setting": "A tiny coral island capital in the Indian Ocean",
+    "settingZh": "印度洋上極小的珊瑚島首都",
+    "intro": "Malé is one of the world’s most densely populated capitals, packed onto an island of about 8 square kilometers. Government, markets, and the harbor fill almost every street.",
+    "introZh": "馬律是世上人口密度最高的首都之一，擠在面積約 8 平方公里的島上。政府、市場與港口幾乎填滿每一條街。",
+    "places": [
+      [
+        "Hukuru Miskiy",
+        "舊週五清真寺"
+      ],
+      [
+        "Malé fish market",
+        "馬律魚市場"
+      ],
+      [
+        "Sultan Park",
+        "蘇丹公園"
+      ]
+    ],
+    "lat": 4.1755,
+    "lng": 73.5093
+  },
+  "ML": {
+    "name": "Bamako",
+    "pop": 2800000,
+    "setting": "A Niger River capital in southwestern Mali",
+    "settingZh": "馬利西南部、尼日河畔的首都",
+    "intro": "Bamako spreads along both banks of the Niger and is Mali’s political and commercial capital. Markets, the river, and the National Museum anchor a fast-growing Sahel city.",
+    "introZh": "巴馬科沿尼日河兩岸展開，是馬利的政治與商業首都。市場、河流與國家博物館，支撐這座快速成長的薩赫勒城市。",
+    "places": [
+      [
+        "National Museum of Mali",
+        "馬利國家博物館"
+      ],
+      [
+        "Grand Marché",
+        "大市場"
+      ],
+      [
+        "Niger River bridges",
+        "尼日河橋"
+      ]
+    ],
+    "lat": 12.6392,
+    "lng": -8.0029
+  },
+  "MT": {
+    "name": "Valletta",
+    "pop": 6000,
+    "setting": "A fortified peninsula capital on Grand Harbour",
+    "settingZh": "大港灣畔的要塞半島首都",
+    "intro": "Valletta was built by the Knights of St John and is a UNESCO city of limestone bastions and Baroque churches. The wider urban area around it holds most of Malta’s people.",
+    "introZh": "瓦萊他由聖約翰騎士團興建，是石灰岩稜堡與巴洛克教堂組成的世界遺產城市。周圍更大的都會區住著馬爾他大部分人口。",
+    "places": [
+      [
+        "St. John's Co-Cathedral",
+        "聖約翰副主教座堂"
+      ],
+      [
+        "Upper Barrakka Gardens",
+        "上巴拉卡花園"
+      ],
+      [
+        "Grand Harbour",
+        "大港灣"
+      ]
+    ],
+    "lat": 35.8989,
+    "lng": 14.5146
+  },
+  "MH": {
+    "name": "Majuro",
+    "pop": 28000,
+    "setting": "A narrow coral atoll capital in the central Pacific",
+    "settingZh": "中太平洋狹長珊瑚環礁上的首都",
+    "intro": "Majuro stretches along a thin rim of coral around a large lagoon. Government offices, the port, and most of the Marshall Islands’ people are concentrated here.",
+    "introZh": "馬久羅沿著大潟湖周圍一圈薄薄的珊瑚礁延伸。政府機關、港口與馬紹爾群島大部分人口都集中在這裡。",
+    "places": [
+      [
+        "Majuro lagoon",
+        "馬久羅潟湖"
+      ],
+      [
+        "Alele Museum",
+        "阿萊勒博物館"
+      ],
+      [
+        "Laura beach",
+        "蘿拉海灘"
+      ]
+    ],
+    "lat": 7.1164,
+    "lng": 171.1858
+  },
+  "MR": {
+    "name": "Nouakchott",
+    "pop": 1400000,
+    "setting": "A Saharan coastal capital on the Atlantic",
+    "settingZh": "大西洋畔的撒哈拉海岸首都",
+    "intro": "Nouakchott was a small village when it became Mauritania’s capital in 1958 and has grown rapidly since. Sand, markets, and the fishing port shape daily life.",
+    "introZh": "諾克少在 1958 年成為茅利塔尼亞首都時還是小村，之後迅速成長。沙地、市場與漁港塑造日常生活。",
+    "places": [
+      [
+        "Port de Pêche",
+        "漁港"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Nouakchott beach",
+        "諾克少海灘"
+      ]
+    ],
+    "lat": 18.0735,
+    "lng": -15.9582
+  },
+  "MU": {
+    "name": "Port Louis",
+    "pop": 150000,
+    "setting": "A sheltered harbor capital on Mauritius’s northwest coast",
+    "settingZh": "模里西斯西北岸的避風港首都",
+    "intro": "Port Louis is Mauritius’s capital and main port, set between the harbor and the Moka range. The Caudan waterfront and central market are the busy core.",
+    "introZh": "路易港是模里西斯首都與主要港口，夾在港灣與莫卡山脈之間。科當海濱與中央市場是熱鬧核心。",
+    "places": [
+      [
+        "Caudan Waterfront",
+        "科當海濱"
+      ],
+      [
+        "Central Market",
+        "中央市場"
+      ],
+      [
+        "Aapravasi Ghat",
+        "印度移民登陸地"
+      ]
+    ],
+    "lat": -20.1609,
+    "lng": 57.5012
+  },
+  "MX": {
+    "name": "Mexico City",
+    "pop": 22000000,
+    "setting": "A high valley megacity, about 2,240 m above sea level",
+    "settingZh": "高原谷地大城，海拔約 2,240 公尺",
+    "intro": "Mexico City stands on the site of the Aztec capital Tenochtitlan, on a lakebed in the Valley of Mexico. The Zócalo, Templo Mayor, and vast neighborhoods make it one of the world’s largest urban areas.",
+    "introZh": "墨西哥城建在阿茲特克首都特諾奇提特蘭的舊址上，位於墨西哥谷地的湖床。憲法廣場、大神廟與廣大社區，讓它成為世界最大的都會區之一。",
+    "places": [
+      [
+        "Zócalo",
+        "憲法廣場"
+      ],
+      [
+        "Templo Mayor",
+        "大神廟"
+      ],
+      [
+        "Chapultepec Castle",
+        "查普爾特佩克城堡"
+      ]
+    ],
+    "lat": 19.4326,
+    "lng": -99.1332
+  },
+  "FM": {
+    "name": "Palikir",
+    "pop": 7000,
+    "setting": "An inland administrative capital on Pohnpei",
+    "settingZh": "波納佩島上的內陸行政首都",
+    "intro": "Palikir is a small planned capital, while Kolonia nearby is the larger town and port. Government buildings sit among rainforest hills.",
+    "introZh": "帕利基爾是小型計畫首都，附近的科洛尼亞才是較大的城鎮與港口。政府建築坐落在雨林丘陵之間。",
+    "places": [
+      [
+        "Palikir government complex",
+        "帕利基爾政府區"
+      ],
+      [
+        "Kolonia",
+        "科洛尼亞"
+      ],
+      [
+        "Sokehs Rock",
+        "索克斯岩"
+      ]
+    ],
+    "lat": 6.9248,
+    "lng": 158.161
+  },
+  "MD": {
+    "name": "Chișinău",
+    "pop": 700000,
+    "setting": "An inland capital on the Bîc River",
+    "settingZh": "貝克河畔的內陸首都",
+    "intro": "Chișinău is Moldova’s capital, known for parks, Soviet-era boulevards, and nearby wine cellars. It is the country’s political and cultural center.",
+    "introZh": "基希涅夫是摩爾多瓦首都，以公園、蘇聯時期大道與附近酒窖聞名。它是全國的政治與文化中心。",
+    "places": [
+      [
+        "Stephen the Great Monument",
+        "斯特凡大公紀念像"
+      ],
+      [
+        "Central Market",
+        "中央市場"
+      ],
+      [
+        "Nativity Cathedral",
+        "聖母誕生主教座堂"
+      ]
+    ],
+    "lat": 47.0105,
+    "lng": 28.8638
+  },
+  "MC": {
+    "name": "Monaco",
+    "pop": 38000,
+    "setting": "A steep Mediterranean coastal city-state",
+    "settingZh": "陡峭的地中海沿岸城市國家",
+    "intro": "Monaco is both the country and its capital, packed onto a rocky coast. The Prince’s Palace, Monte Carlo casino, and the harbor sit within a very small area.",
+    "introZh": "摩納哥既是國家也是首都，擠在岩石海岸上。親王宮、蒙地卡羅賭場與港口，都在很小的範圍裡。",
+    "places": [
+      [
+        "Prince's Palace",
+        "親王宮"
+      ],
+      [
+        "Monte Carlo Casino",
+        "蒙地卡羅賭場"
+      ],
+      [
+        "Port Hercules",
+        "埃居爾港"
+      ]
+    ],
+    "lat": 43.7384,
+    "lng": 7.4246
+  },
+  "MN": {
+    "name": "Ulaanbaatar",
+    "pop": 1600000,
+    "setting": "A high valley capital on the Tuul River, about 1,350 m up",
+    "settingZh": "圖拉河畔的高原谷地首都，海拔約 1,350 公尺",
+    "intro": "Ulaanbaatar is one of the world’s coldest capitals and home to nearly half of Mongolia’s people. Monasteries, Soviet-era squares, and ger districts surround the modern center.",
+    "introZh": "烏蘭巴托是世上最冷的首都之一，住了蒙古將近一半人口。寺院、蘇聯時期廣場與蒙古包社區環繞現代市中心。",
+    "places": [
+      [
+        "Sükhbaatar Square",
+        "蘇赫巴托廣場"
+      ],
+      [
+        "Gandantegchinlen Monastery",
+        "甘丹寺"
+      ],
+      [
+        "Zaisan Memorial",
+        "扎伊桑紀念碑"
+      ]
+    ],
+    "lat": 47.8864,
+    "lng": 106.9057
+  },
+  "ME": {
+    "name": "Podgorica",
+    "pop": 190000,
+    "setting": "An inland plain capital at the Morača and Ribnica confluence",
+    "settingZh": "摩拉查河與里布尼察河交會處的內陸平原首都",
+    "intro": "Podgorica was largely rebuilt after World War II and is Montenegro’s political and economic capital. The older Ottoman quarter and the newer center sit on opposite banks.",
+    "introZh": "波德里查在第二次世界大戰後大規模重建，是蒙特內哥羅的政治與經濟首都。較舊的鄂圖曼區與較新的市中心分居兩岸。",
+    "places": [
+      [
+        "Millennium Bridge",
+        "千禧橋"
+      ],
+      [
+        "Stara Varoš",
+        "舊城區"
+      ],
+      [
+        "Cathedral of the Resurrection",
+        "復活主教座堂"
+      ]
+    ],
+    "lat": 42.4304,
+    "lng": 19.2594
+  },
+  "MA": {
+    "name": "Rabat",
+    "pop": 1900000,
+    "setting": "An Atlantic coastal capital at the Bou Regreg mouth",
+    "settingZh": "布賴格賴格河口的大西洋岸首都",
+    "intro": "Rabat is Morocco’s political capital, facing Salé across the river. Casablanca is the larger business city, while Rabat keeps the royal palace, medina, and government.",
+    "introZh": "拉巴特是摩洛哥政治首都，隔河與薩累相望。卡薩布蘭卡是更大的商業城市，拉巴特則保留王宮、舊城與政府機關。",
+    "places": [
+      [
+        "Hassan Tower",
+        "哈桑塔"
+      ],
+      [
+        "Kasbah of the Udayas",
+        "烏達雅堡"
+      ],
+      [
+        "Royal Palace",
+        "王宮"
+      ]
+    ],
+    "lat": 34.0209,
+    "lng": -6.8416
+  },
+  "MZ": {
+    "name": "Maputo",
+    "pop": 1100000,
+    "setting": "An Indian Ocean bay capital in southern Mozambique",
+    "settingZh": "莫三比克南部的印度洋灣首都",
+    "intro": "Maputo is Mozambique’s capital and port, known for a long waterfront and Portuguese-era buildings. Markets, seafood, and the railway station mark the center.",
+    "introZh": "馬布多是莫三比克首都與港口，以漫長海濱與葡萄牙時期建築聞名。市場、海鮮與火車站標記市中心。",
+    "places": [
+      [
+        "Maputo Central Station",
+        "馬布多中央車站"
+      ],
+      [
+        "Municipal Market",
+        "市立市場"
+      ],
+      [
+        "Fortaleza de Maputo",
+        "馬布多要塞"
+      ]
+    ],
+    "lat": -25.9692,
+    "lng": 32.5732
+  },
+  "MM": {
+    "name": "Naypyidaw",
+    "pop": 900000,
+    "setting": "An inland planned capital in central Myanmar",
+    "settingZh": "緬甸中部的內陸計畫首都",
+    "intro": "Naypyidaw became Myanmar’s capital in 2005, replacing Yangon, and was built as a spacious administrative city. Yangon remains the commercial capital and largest city.",
+    "introZh": "奈比多在 2005 年取代仰光成為緬甸首都，被建成開闊的行政城市。仰光仍是商業首都與最大城市。",
+    "places": [
+      [
+        "Uppatasanti Pagoda",
+        "烏帕塔聖帝佛塔"
+      ],
+      [
+        "Parliament complex",
+        "國會區"
+      ],
+      [
+        "Naypyidaw Water Fountain Garden",
+        "奈比多噴泉花園"
+      ]
+    ],
+    "lat": 19.7633,
+    "lng": 96.0785,
+    "also": [
+      {
+        "name": "Yangon",
+        "nameZh": "仰光",
+        "role": "Commercial capital and largest city",
+        "roleZh": "商業首都與最大城市"
+      }
+    ]
+  },
+  "NA": {
+    "name": "Windhoek",
+    "pop": 450000,
+    "setting": "A highland capital on Namibia’s central plateau",
+    "settingZh": "納米比亞中央高原上的首都",
+    "intro": "Windhoek sits among dry hills and is Namibia’s political and economic center. German colonial buildings and a modern downtown share a compact valley.",
+    "introZh": "溫荷克坐落在乾燥丘陵之間，是納米比亞的政治與經濟中心。德國殖民建築與現代市中心共用一個緊湊谷地。",
+    "places": [
+      [
+        "Christuskirche",
+        "基督堂"
+      ],
+      [
+        "Independence Memorial Museum",
+        "獨立紀念館"
+      ],
+      [
+        "Daan Viljoen reserve",
+        "丹維爾胡恩保護區"
+      ]
+    ],
+    "lat": -22.5609,
+    "lng": 17.0658
+  },
+  "NR": {
+    "name": "Yaren",
+    "pop": 1100,
+    "setting": "A small district on a raised coral island, used as the capital",
+    "settingZh": "隆起珊瑚島上的小區，作為首都使用",
+    "intro": "Nauru has no official capital city; Yaren is the district where parliament meets. The whole island is only about 21 square kilometers.",
+    "introZh": "諾魯沒有正式的首都城市，議會所在的亞倫區被當作首都。整座島只有約 21 平方公里。",
+    "places": [
+      [
+        "Parliament House",
+        "國會"
+      ],
+      [
+        "Yaren beach",
+        "亞倫海灘"
+      ],
+      [
+        "Command Ridge",
+        "指揮嶺"
+      ]
+    ],
+    "lat": -0.5477,
+    "lng": 166.9209
+  },
+  "NP": {
+    "name": "Kathmandu",
+    "pop": 3000000,
+    "setting": "A Himalayan valley capital, about 1,400 m above sea level",
+    "settingZh": "喜馬拉雅谷地首都，海拔約 1,400 公尺",
+    "intro": "Kathmandu is Nepal’s capital and the historic heart of the Kathmandu Valley. Durbar squares, stupas, and crowded markets sit beneath the surrounding mountains.",
+    "introZh": "加德滿都是尼泊爾首都，也是加德滿都谷地的歷史核心。杜巴廣場、佛塔與擁擠市場，位在周圍群山之下。",
+    "places": [
+      [
+        "Kathmandu Durbar Square",
+        "加德滿都杜巴廣場"
+      ],
+      [
+        "Boudhanath",
+        "博達哈佛塔"
+      ],
+      [
+        "Swayambhunath",
+        "斯瓦揚布納特"
+      ]
+    ],
+    "lat": 27.7172,
+    "lng": 85.324
+  },
+  "NL": {
+    "name": "Amsterdam",
+    "pop": 2500000,
+    "setting": "A low canal capital on the IJ, partly below sea level",
+    "settingZh": "IJ 灣畔、部分低於海平面的運河首都",
+    "intro": "Amsterdam is the constitutional capital of the Netherlands, famous for canals, museums, and cycling. The government and parliament sit in The Hague, so the country uses two capitals in practice.",
+    "introZh": "阿姆斯特丹是荷蘭的憲法首都，以運河、博物館與單車聞名。政府與國會在海牙，所以荷蘭實際上有兩個首都。",
+    "places": [
+      [
+        "Canal Ring",
+        "運河帶"
+      ],
+      [
+        "Rijksmuseum",
+        "國家博物館"
+      ],
+      [
+        "Anne Frank House",
+        "安妮之家"
+      ]
+    ],
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "also": [
+      {
+        "name": "The Hague",
+        "nameZh": "海牙",
+        "role": "Seat of government and parliament",
+        "roleZh": "政府與國會所在地"
+      }
+    ]
+  },
+  "NZ": {
+    "name": "Wellington",
+    "pop": 420000,
+    "setting": "A windy harbor capital at the south end of the North Island",
+    "settingZh": "北島南端、多風的港都",
+    "intro": "Wellington became New Zealand’s capital in 1865 because of its central location between the two main islands. The harbor, hills, and cable car define a compact capital.",
+    "introZh": "威靈頓在 1865 年因位於兩座主島之間的中心位置，成為紐西蘭首都。港灣、山丘與纜車，定義了這座緊湊的首都。",
+    "places": [
+      [
+        "Te Papa",
+        "蒂帕帕博物館"
+      ],
+      [
+        "Wellington Cable Car",
+        "威靈頓纜車"
+      ],
+      [
+        "Parliament Buildings",
+        "國會建築群"
+      ]
+    ],
+    "lat": -41.2865,
+    "lng": 174.7762
+  },
+  "NI": {
+    "name": "Managua",
+    "pop": 1100000,
+    "setting": "A lakeside capital on Lake Managua",
+    "settingZh": "馬拿瓜湖畔的首都",
+    "intro": "Managua was rebuilt in a spread-out pattern after the 1972 earthquake. It is Nicaragua’s political and economic capital, on the shore of a large lake.",
+    "introZh": "馬拿瓜在 1972 年地震後以分散的方式重建。它是尼加拉瓜的政治與經濟首都，位在大湖岸邊。",
+    "places": [
+      [
+        "Old Cathedral ruins",
+        "舊主教座堂遺址"
+      ],
+      [
+        "Malecón",
+        "湖濱大道"
+      ],
+      [
+        "Loma de Tiscapa",
+        "蒂斯卡帕山丘"
+      ]
+    ],
+    "lat": 12.115,
+    "lng": -86.2362
+  },
+  "NE": {
+    "name": "Niamey",
+    "pop": 1400000,
+    "setting": "A Sahel river capital on the Niger",
+    "settingZh": "尼日河畔的薩赫勒首都",
+    "intro": "Niamey spreads along the Niger River and is Niger’s political and commercial capital. Markets, the river, and dusty boulevards shape the city.",
+    "introZh": "尼阿美沿尼日河展開，是尼日的政治與商業首都。市場、河流與多塵的大道塑造這座城市。",
+    "places": [
+      [
+        "Grand Mosque",
+        "大清真寺"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Niger River bridges",
+        "尼日河橋"
+      ]
+    ],
+    "lat": 13.5116,
+    "lng": 2.1254
+  },
+  "NG": {
+    "name": "Abuja",
+    "pop": 3800000,
+    "setting": "An inland planned capital in Nigeria’s middle belt",
+    "settingZh": "奈及利亞中部地帶的內陸計畫首都",
+    "intro": "Abuja became Nigeria’s capital in 1991, replacing Lagos, which remains the commercial megacity. Aso Rock and wide government districts define the planned center.",
+    "introZh": "阿布加在 1991 年取代拉哥斯成為奈及利亞首都，拉哥斯仍是商業大城。阿索岩與寬闊的政府區，定義了這座計畫城市的中心。",
+    "places": [
+      [
+        "Aso Rock",
+        "阿索岩"
+      ],
+      [
+        "National Mosque",
+        "國家清真寺"
+      ],
+      [
+        "Millennium Park",
+        "千禧公園"
+      ]
+    ],
+    "lat": 9.0765,
+    "lng": 7.3986,
+    "also": [
+      {
+        "name": "Lagos",
+        "nameZh": "拉哥斯",
+        "role": "Commercial capital and largest city",
+        "roleZh": "商業首都與最大城市"
+      }
+    ]
+  },
+  "KP": {
+    "name": "Pyongyang",
+    "pop": 3000000,
+    "setting": "An inland capital on the Taedong River",
+    "settingZh": "大同江畔的內陸首都",
+    "intro": "Pyongyang is North Korea’s political capital, laid out with monumental squares and boulevards after the Korean War. Access for outsiders is tightly controlled.",
+    "introZh": "平壤是北韓政治首都，韓戰後以紀念性廣場與大道重新規劃。外人進入受到嚴格管制。",
+    "places": [
+      [
+        "Kim Il Sung Square",
+        "金日成廣場"
+      ],
+      [
+        "Juche Tower",
+        "主體思想塔"
+      ],
+      [
+        "Arch of Triumph",
+        "凱旋門"
+      ]
+    ],
+    "lat": 39.0392,
+    "lng": 125.7625
+  },
+  "MK": {
+    "name": "Skopje",
+    "pop": 600000,
+    "setting": "A valley capital on the Vardar River",
+    "settingZh": "瓦爾達爾河畔的谷地首都",
+    "intro": "Skopje was rebuilt after a 1963 earthquake and later filled with statues and neoclassical facades. The old bazaar and Stone Bridge keep the older city visible.",
+    "introZh": "史高比耶在 1963 年地震後重建，後來又添了許多雕像與新古典立面。舊市集與石橋仍讓人看見更早的城市。",
+    "places": [
+      [
+        "Stone Bridge",
+        "石橋"
+      ],
+      [
+        "Old Bazaar",
+        "舊市集"
+      ],
+      [
+        "Kale Fortress",
+        "卡萊要塞"
+      ]
+    ],
+    "lat": 41.9981,
+    "lng": 21.4254
+  },
+  "NO": {
+    "name": "Oslo",
+    "pop": 1100000,
+    "setting": "A fjord capital at the head of the Oslofjord",
+    "settingZh": "奧斯陸峽灣頂端的首都",
+    "intro": "Oslo is Norway’s capital, set between forested hills and a working harbor. The Opera House, museums on Bygdøy, and the fjord shape the city’s waterfront.",
+    "introZh": "奧斯陸是挪威首都，夾在森林丘陵與仍在運作的港口之間。歌劇院、比格迪半島的博物館與峽灣，塑造城市的水岸。",
+    "places": [
+      [
+        "Oslo Opera House",
+        "奧斯陸歌劇院"
+      ],
+      [
+        "Viking Ship Museum",
+        "維京船博物館"
+      ],
+      [
+        "Akershus Fortress",
+        "阿克斯胡斯要塞"
+      ]
+    ],
+    "lat": 59.9139,
+    "lng": 10.7522
+  },
+  "OM": {
+    "name": "Muscat",
+    "pop": 1600000,
+    "setting": "A Gulf of Oman coastal capital hemmed in by mountains",
+    "settingZh": "群山環抱的阿曼灣沿岸首都",
+    "intro": "Muscat stretches along a rocky coast, with old ports at Muttrah and Muscat and newer districts inland. White buildings and forts reflect a long Indian Ocean trading history.",
+    "introZh": "馬斯開特沿著岩岸延伸，穆特拉與舊馬斯開特是舊港，較新的社區則往內陸發展。白色建築與要塞，反映漫長的印度洋貿易史。",
+    "places": [
+      [
+        "Sultan Qaboos Grand Mosque",
+        "蘇丹卡布斯大清真寺"
+      ],
+      [
+        "Muttrah Souq",
+        "穆特拉市集"
+      ],
+      [
+        "Al Jalali Fort",
+        "賈拉里堡"
+      ]
+    ],
+    "lat": 23.588,
+    "lng": 58.3829
+  },
+  "PK": {
+    "name": "Islamabad",
+    "pop": 1200000,
+    "setting": "A planned foothill capital beside the Margalla Hills",
+    "settingZh": "馬格拉山麓的計畫首都",
+    "intro": "Islamabad was built in the 1960s as a new capital, replacing Karachi. Wide sectors, the Faisal Mosque, and the neighboring older city of Rawalpindi form one urban area.",
+    "introZh": "伊斯蘭瑪巴德在 1960 年代建成，取代喀拉蚩成為新首都。整齊的分區、費瑟清真寺與鄰近的舊城拉瓦爾品第，合成同一個都會區。",
+    "places": [
+      [
+        "Faisal Mosque",
+        "費瑟清真寺"
+      ],
+      [
+        "Pakistan Monument",
+        "巴基斯坦紀念碑"
+      ],
+      [
+        "Daman-e-Koh",
+        "達曼科瞭望點"
+      ]
+    ],
+    "lat": 33.6844,
+    "lng": 73.0479
+  },
+  "PW": {
+    "name": "Ngerulmud",
+    "pop": 300,
+    "setting": "A small administrative capital on Babeldaob island",
+    "settingZh": "巴貝圖阿普島上的小型行政首都",
+    "intro": "Ngerulmud replaced Koror as Palau’s capital in 2006 and is one of the world’s least populated capitals. Koror remains the commercial center.",
+    "introZh": "梅萊凱奧克一帶的恩吉魯睦在 2006 年取代科羅爾，成為帛琉首都，是世上人口最少的首都之一。科羅爾仍是商業中心。",
+    "places": [
+      [
+        "Capitol building",
+        "國會大廈"
+      ],
+      [
+        "Koror",
+        "科羅爾"
+      ],
+      [
+        "Rock Islands nearby",
+        "附近的洛克群島"
+      ]
+    ],
+    "lat": 7.5006,
+    "lng": 134.6242
+  },
+  "PS": {
+    "name": "Ramallah",
+    "pop": 40000,
+    "setting": "A highland city in the central West Bank",
+    "settingZh": "約旦河西岸中部的高原城市",
+    "intro": "Ramallah serves as the administrative center of the Palestinian Authority. East Jerusalem is claimed as the capital, while Ramallah holds many government offices.",
+    "introZh": "拉姆安拉是巴勒斯坦自治政府的行政中心。東耶路撒冷被主張為首都，許多政府機關則設在拉姆安拉。",
+    "places": [
+      [
+        "Arafat Mausoleum",
+        "阿拉法特陵寢"
+      ],
+      [
+        "Al-Manara Square",
+        "燈塔廣場"
+      ],
+      [
+        "Ramallah old town",
+        "拉姆安拉舊城"
+      ]
+    ],
+    "lat": 31.9038,
+    "lng": 35.2034
+  },
+  "PA": {
+    "name": "Panama City",
+    "pop": 1900000,
+    "setting": "A Pacific coastal capital at the canal’s southern end",
+    "settingZh": "運河南端的太平洋岸首都",
+    "intro": "Panama City is the capital and the business hub beside the Panama Canal. The modern skyline and Casco Viejo, the restored old quarter, face the bay.",
+    "introZh": "巴拿馬城是首都，也是巴拿馬運河旁的商業樞紐。現代天際線與修復後的舊城卡斯克舊城，一起面向海灣。",
+    "places": [
+      [
+        "Panama Canal visitor center",
+        "巴拿馬運河遊客中心"
+      ],
+      [
+        "Casco Viejo",
+        "卡斯克舊城"
+      ],
+      [
+        "Biomuseo",
+        "生物博物館"
+      ]
+    ],
+    "lat": 8.9824,
+    "lng": -79.5199
+  },
+  "PG": {
+    "name": "Port Moresby",
+    "pop": 400000,
+    "setting": "A harbor capital on Papua New Guinea’s south coast",
+    "settingZh": "巴布亞紐幾內亞南岸的港都",
+    "intro": "Port Moresby is Papua New Guinea’s capital and main port, set on hills around a natural harbor. Government, embassies, and markets are spread across a dry coastal landscape.",
+    "introZh": "莫士比港是巴布亞紐幾內亞首都與主要港口，位在天然港灣周圍的丘陵上。政府、使館與市場散布在乾燥的海岸地景中。",
+    "places": [
+      [
+        "Port Moresby Nature Park",
+        "莫士比港自然公園"
+      ],
+      [
+        "National Parliament",
+        "國會大廈"
+      ],
+      [
+        "Ela Beach",
+        "埃拉海灘"
+      ]
+    ],
+    "lat": -9.4438,
+    "lng": 147.1803
+  },
+  "PY": {
+    "name": "Asunción",
+    "pop": 2400000,
+    "setting": "A river capital on the Paraguay River",
+    "settingZh": "巴拉圭河畔的河都",
+    "intro": "Asunción is one of South America’s oldest capitals, founded in 1537. The historic center faces the bay, while newer districts spread inland.",
+    "introZh": "亞松森是南美洲最古老的首都之一，建於 1537 年。歷史中心面向海灣，較新的社區則往內陸延伸。",
+    "places": [
+      [
+        "Palacio de los López",
+        "洛佩斯宮"
+      ],
+      [
+        "Panteón Nacional",
+        "國家先賢祠"
+      ],
+      [
+        "Costanera",
+        "河濱大道"
+      ]
+    ],
+    "lat": -25.2637,
+    "lng": -57.5759
+  },
+  "PE": {
+    "name": "Lima",
+    "pop": 11000000,
+    "setting": "A Pacific desert-coast capital on the Rímac River",
+    "settingZh": "里馬克河畔、太平洋沙漠海岸上的首都",
+    "intro": "Lima is Peru’s capital and home to about a third of the country’s people. The historic center, coastal cliffs, and a huge metropolitan area make it the national hub.",
+    "introZh": "利馬是秘魯首都，住了全國約三分之一人口。歷史中心、海岸峭壁與龐大都會區，讓它成為國家樞紐。",
+    "places": [
+      [
+        "Plaza Mayor",
+        "大廣場"
+      ],
+      [
+        "Larco Museum",
+        "拉爾科博物館"
+      ],
+      [
+        "Miraflores cliffs",
+        "米拉弗洛雷斯峭壁"
+      ]
+    ],
+    "lat": -12.0464,
+    "lng": -77.0428
+  },
+  "PH": {
+    "name": "Manila",
+    "pop": 25000000,
+    "setting": "A Pacific bay megacity on Luzon",
+    "settingZh": "呂宋島上的太平洋灣大城",
+    "intro": "Manila is the Philippine capital and the core of a huge metropolitan area. Intramuros, Manila Bay, and dense commercial districts show layers of Spanish, American, and modern history.",
+    "introZh": "馬尼拉是菲律賓首都，也是龐大都會區的核心。王城區、馬尼拉灣與密集商業區，疊著西班牙、美國與現代歷史。",
+    "places": [
+      [
+        "Intramuros",
+        "王城區"
+      ],
+      [
+        "Rizal Park",
+        "黎剎公園"
+      ],
+      [
+        "Manila Bay",
+        "馬尼拉灣"
+      ]
+    ],
+    "lat": 14.5995,
+    "lng": 120.9842
+  },
+  "PL": {
+    "name": "Warsaw",
+    "pop": 3100000,
+    "setting": "An inland plain capital on the Vistula River",
+    "settingZh": "維斯瓦河畔的內陸平原首都",
+    "intro": "Warsaw’s old town was rebuilt after near-total destruction in World War II and is now a UNESCO site. The capital is Poland’s political and business center.",
+    "introZh": "華沙舊城在第二次世界大戰幾乎全毀後重建，如今是世界遺產。這座首都是波蘭的政治與商業中心。",
+    "places": [
+      [
+        "Warsaw Old Town",
+        "華沙舊城"
+      ],
+      [
+        "Royal Castle",
+        "皇家城堡"
+      ],
+      [
+        "Łazienki Park",
+        "瓦津基公園"
+      ]
+    ],
+    "lat": 52.2297,
+    "lng": 21.0122
+  },
+  "PT": {
+    "name": "Lisbon",
+    "pop": 3000000,
+    "setting": "An Atlantic estuary capital on the Tagus",
+    "settingZh": "太加斯河口的大西洋首都",
+    "intro": "Lisbon is built on hills above a wide river mouth and was the launch point of Portugal’s ocean voyages. Trams, tiled facades, and viewpoints mark the capital.",
+    "introZh": "里斯本建在寬闊河口上方的山丘上，曾是葡萄牙遠洋航行的出發點。電車、瓷磚立面與瞭望台，標記這座首都。",
+    "places": [
+      [
+        "Belém Tower",
+        "貝倫塔"
+      ],
+      [
+        "Jerónimos Monastery",
+        "熱羅尼莫斯修道院"
+      ],
+      [
+        "Alfama",
+        "阿爾法瑪舊城"
+      ]
+    ],
+    "lat": 38.7223,
+    "lng": -9.1393
+  },
+  "QA": {
+    "name": "Doha",
+    "pop": 2400000,
+    "setting": "A Persian Gulf coastal capital",
+    "settingZh": "波斯灣沿岸首都",
+    "intro": "Doha grew from a pearling town into Qatar’s capital and a skyline of glass towers. The Corniche, Museum of Islamic Art, and Souq Waqif are the main public spaces.",
+    "introZh": "杜哈從採珠小鎮發展成卡達首都，天際線滿是玻璃高樓。濱海大道、伊斯蘭藝術博物館與瓦其夫市集，是主要的公共空間。",
+    "places": [
+      [
+        "Museum of Islamic Art",
+        "伊斯蘭藝術博物館"
+      ],
+      [
+        "Souq Waqif",
+        "瓦其夫市集"
+      ],
+      [
+        "Doha Corniche",
+        "杜哈濱海大道"
+      ]
+    ],
+    "lat": 25.2854,
+    "lng": 51.531
+  },
+  "RO": {
+    "name": "Bucharest",
+    "pop": 2300000,
+    "setting": "An inland plain capital on the Dâmbovița River",
+    "settingZh": "登博維察河畔的內陸平原首都",
+    "intro": "Bucharest is Romania’s capital, known for wide boulevards, the huge Palace of Parliament, and a lively old town. It is the country’s political and economic center.",
+    "introZh": "布加勒斯特是羅馬尼亞首都，以寬闊大道、巨大的議會宮與熱鬧舊城聞名。它是全國的政治與經濟中心。",
+    "places": [
+      [
+        "Palace of Parliament",
+        "議會宮"
+      ],
+      [
+        "Old Town",
+        "舊城"
+      ],
+      [
+        "Romanian Athenaeum",
+        "羅馬尼亞音樂廳"
+      ]
+    ],
+    "lat": 44.4268,
+    "lng": 26.1025
+  },
+  "RU": {
+    "name": "Moscow",
+    "pop": 21000000,
+    "setting": "An inland capital on the Moskva River",
+    "settingZh": "莫斯科河畔的內陸首都",
+    "intro": "Moscow is Russia’s capital and largest city, centered on the Kremlin and Red Square. Metro stations, Stalin-era towers, and a vast ring of neighborhoods surround the historic core.",
+    "introZh": "莫斯科是俄羅斯首都與最大城市，核心是克里姆林宮與紅場。地鐵站、史達林時期高樓與廣大的環狀社區，環繞歷史核心。",
+    "places": [
+      [
+        "Red Square",
+        "紅場"
+      ],
+      [
+        "Kremlin",
+        "克里姆林宮"
+      ],
+      [
+        "Saint Basil's Cathedral",
+        "聖瓦西里主教座堂"
+      ]
+    ],
+    "lat": 55.7558,
+    "lng": 37.6173
+  },
+  "RW": {
+    "name": "Kigali",
+    "pop": 1700000,
+    "setting": "A hilly capital in central Rwanda",
+    "settingZh": "盧安達中部的丘陵首都",
+    "intro": "Kigali spreads across ridges and valleys and is known for cleanliness and orderly streets. It is Rwanda’s political and economic capital.",
+    "introZh": "吉佳利分布在山脊與谷地之間，以整潔與秩序井然的街道聞名。它是盧安達的政治與經濟首都。",
+    "places": [
+      [
+        "Kigali Genocide Memorial",
+        "吉佳利種族滅絕紀念館"
+      ],
+      [
+        "Kimironko Market",
+        "基米隆科市場"
+      ],
+      [
+        "Mount Kigali",
+        "吉佳利山"
+      ]
+    ],
+    "lat": -1.9441,
+    "lng": 30.0619
+  },
+  "KN": {
+    "name": "Basseterre",
+    "pop": 14000,
+    "setting": "A Caribbean harbor on Saint Kitts",
+    "settingZh": "聖克里斯多福島上的加勒比港都",
+    "intro": "Basseterre is a small capital of Georgian-style squares and a cruise port. It is the administrative center of Saint Kitts and Nevis.",
+    "introZh": "巴士底是小型首都，有喬治王朝風格廣場與郵輪港。它是聖克里斯多福及尼維斯的行政中心。",
+    "places": [
+      [
+        "Independence Square",
+        "獨立廣場"
+      ],
+      [
+        "Basseterre port",
+        "巴士底港"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ]
+    ],
+    "lat": 17.3026,
+    "lng": -62.7177
+  },
+  "LC": {
+    "name": "Castries",
+    "pop": 70000,
+    "setting": "A sheltered Caribbean harbor on Saint Lucia",
+    "settingZh": "聖露西亞島上的加勒比避風港",
+    "intro": "Castries is Saint Lucia’s capital and cruise port, rebuilt after several fires. The market and harbor remain the busy center.",
+    "introZh": "卡斯翠是聖露西亞首都與郵輪港，多次火災後重建。市場與港口仍是熱鬧中心。",
+    "places": [
+      [
+        "Castries Market",
+        "卡斯翠市場"
+      ],
+      [
+        "Derek Walcott Square",
+        "德里克·沃爾科特廣場"
+      ],
+      [
+        "Castries harbor",
+        "卡斯翠港"
+      ]
+    ],
+    "lat": 14.0101,
+    "lng": -60.9875
+  },
+  "VC": {
+    "name": "Kingstown",
+    "pop": 25000,
+    "setting": "A Caribbean harbor on Saint Vincent",
+    "settingZh": "聖文森島上的加勒比港都",
+    "intro": "Kingstown is a compact capital of markets, a botanical garden, and a working harbor. It is the administrative center of Saint Vincent and the Grenadines.",
+    "introZh": "金石城是緊湊的首都，有市場、植物園與仍在運作的港口。它是聖文森及格瑞那丁的行政中心。",
+    "places": [
+      [
+        "Kingstown Market",
+        "金石城市場"
+      ],
+      [
+        "Botanical Gardens",
+        "植物園"
+      ],
+      [
+        "Fort Charlotte",
+        "夏洛特堡"
+      ]
+    ],
+    "lat": 13.16,
+    "lng": -61.2248
+  },
+  "WS": {
+    "name": "Apia",
+    "pop": 37000,
+    "setting": "A Pacific harbor capital on Upolu",
+    "settingZh": "烏波盧島上的太平洋港都",
+    "intro": "Apia is Samoa’s capital and main port, set on a wide bay. Markets, churches, and the waterfront are the center of national life.",
+    "introZh": "阿庇亞是薩摩亞首都與主要港口，位在寬闊海灣上。市場、教堂與海濱是國家生活的中心。",
+    "places": [
+      [
+        "Apia waterfront",
+        "阿庇亞海濱"
+      ],
+      [
+        "Maketi Fou market",
+        "富市場"
+      ],
+      [
+        "Robert Louis Stevenson Museum",
+        "史蒂文森博物館"
+      ]
+    ],
+    "lat": -13.8333,
+    "lng": -171.7667
+  },
+  "SM": {
+    "name": "San Marino",
+    "pop": 4000,
+    "setting": "A hilltop capital on Monte Titano",
+    "settingZh": "蒂塔諾山上的山頂首都",
+    "intro": "San Marino city crowns Monte Titano with towers and stone lanes. It is the capital of one of the world’s smallest republics, entirely surrounded by Italy.",
+    "introZh": "聖馬利諾城以塔樓與石巷盤踞蒂塔諾山頂。它是世上最小的共和國之一的首都，四周完全被義大利包圍。",
+    "places": [
+      [
+        "Guaita Tower",
+        "瓜伊塔塔"
+      ],
+      [
+        "Piazza della Libertà",
+        "自由廣場"
+      ],
+      [
+        "Basilica di San Marino",
+        "聖馬利諾聖殿"
+      ]
+    ],
+    "lat": 43.9424,
+    "lng": 12.4578
+  },
+  "SA": {
+    "name": "Riyadh",
+    "pop": 8000000,
+    "setting": "An inland desert capital on the Najd plateau",
+    "settingZh": "內志高原上的內陸沙漠首都",
+    "intro": "Riyadh is Saudi Arabia’s capital and largest city, grown from an oasis town into a modern metropolis. Government, finance, and new cultural districts are concentrated here.",
+    "introZh": "利雅德是沙烏地阿拉伯首都與最大城市，從綠洲城鎮發展成現代大都會。政府、金融與新的文化區都集中在這裡。",
+    "places": [
+      [
+        "Kingdom Centre",
+        "王國中心"
+      ],
+      [
+        "Masmak Fortress",
+        "馬斯馬克堡"
+      ],
+      [
+        "Diriyah",
+        "德拉伊耶"
+      ]
+    ],
+    "lat": 24.7136,
+    "lng": 46.6753
+  },
+  "SN": {
+    "name": "Dakar",
+    "pop": 4000000,
+    "setting": "A peninsula capital on the Atlantic, Africa’s westernmost city",
+    "settingZh": "大西洋半島上的首都，非洲最西的城市",
+    "intro": "Dakar is Senegal’s capital and a major West African port. The Plateau downtown, markets, and Gorée Island offshore define the city.",
+    "introZh": "達卡是塞內加爾首都與西非重要港口。普拉托市中心、市場與外海的戈雷島，定義了這座城市。",
+    "places": [
+      [
+        "Gorée Island",
+        "戈雷島"
+      ],
+      [
+        "African Renaissance Monument",
+        "非洲文藝復興紀念碑"
+      ],
+      [
+        "Sandaga Market",
+        "桑達加市場"
+      ]
+    ],
+    "lat": 14.7167,
+    "lng": -17.4677
+  },
+  "RS": {
+    "name": "Belgrade",
+    "pop": 1700000,
+    "setting": "A river capital where the Sava meets the Danube",
+    "settingZh": "薩瓦河與多瑙河交會處的首都",
+    "intro": "Belgrade has been a fortress city for centuries because of its river confluence. Kalemegdan, the old town, and a lively nightlife define the Serbian capital.",
+    "introZh": "貝爾格勒因為位在兩河交會處，數百年來都是要塞城市。卡萊梅格丹、舊城與熱鬧夜生活，定義了這座塞爾維亞首都。",
+    "places": [
+      [
+        "Kalemegdan Fortress",
+        "卡萊梅格丹要塞"
+      ],
+      [
+        "Republic Square",
+        "共和國廣場"
+      ],
+      [
+        "Skadarlija",
+        "斯卡達利亞"
+      ]
+    ],
+    "lat": 44.7866,
+    "lng": 20.4489
+  },
+  "SC": {
+    "name": "Victoria",
+    "pop": 28000,
+    "setting": "A harbor capital on Mahé island",
+    "settingZh": "馬埃島上的港都",
+    "intro": "Victoria is one of the world’s smallest capitals, set on Mahé’s northeast coast. A clock tower modeled on London’s, markets, and the harbor form the compact center.",
+    "introZh": "維多利亞是世上最小的首都之一，位在馬埃島東北岸。仿倫敦的鐘樓、市場與港口，構成緊湊的市中心。",
+    "places": [
+      [
+        "Victoria Clock Tower",
+        "維多利亞鐘樓"
+      ],
+      [
+        "Sir Selwyn Selwyn-Clarke Market",
+        "市場"
+      ],
+      [
+        "Victoria harbor",
+        "維多利亞港"
+      ]
+    ],
+    "lat": -4.6191,
+    "lng": 55.4513
+  },
+  "SL": {
+    "name": "Freetown",
+    "pop": 1300000,
+    "setting": "A peninsula harbor capital on the Atlantic",
+    "settingZh": "大西洋半島上的港都",
+    "intro": "Freetown was founded as a settlement for freed slaves and is Sierra Leone’s capital. The Cotton Tree, hills, and beaches sit close to the city center.",
+    "introZh": "自由城最初是為獲釋奴隸建立的聚落，如今是獅子山首都。棉花樹、山丘與海灘都離市中心不遠。",
+    "places": [
+      [
+        "Cotton Tree",
+        "棉花樹"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Lumley Beach",
+        "拉姆利海灘"
+      ]
+    ],
+    "lat": 8.4657,
+    "lng": -13.2317
+  },
+  "SG": {
+    "name": "Singapore",
+    "pop": 5900000,
+    "setting": "A tropical island city-state at the tip of the Malay Peninsula",
+    "settingZh": "馬來半島南端的熱帶島嶼城市國家",
+    "intro": "Singapore is both the country and its capital, a dense port city just north of the equator. Marina Bay, hawker centers, and planned housing define the city-state.",
+    "introZh": "新加坡既是國家也是首都，是赤道北方不遠的高密度港都。濱海灣、小販中心與規劃住宅，定義了這個城市國家。",
+    "places": [
+      [
+        "Marina Bay",
+        "濱海灣"
+      ],
+      [
+        "Gardens by the Bay",
+        "濱海灣花園"
+      ],
+      [
+        "Chinatown",
+        "牛車水"
+      ]
+    ],
+    "lat": 1.2834,
+    "lng": 103.8607
+  },
+  "SK": {
+    "name": "Bratislava",
+    "pop": 480000,
+    "setting": "A Danube capital on the Austrian and Hungarian borders",
+    "settingZh": "鄰接奧地利與匈牙利的多瑙河首都",
+    "intro": "Bratislava is Slovakia’s capital, with a castle above a compact old town. Its position near Vienna and Budapest has long made it a Danube crossroads.",
+    "introZh": "布拉提斯拉瓦是斯洛伐克首都，城堡俯瞰緊湊的舊城。它靠近維也納與布達佩斯，長期是多瑙河上的十字路口。",
+    "places": [
+      [
+        "Bratislava Castle",
+        "布拉提斯拉瓦城堡"
+      ],
+      [
+        "Old Town",
+        "舊城"
+      ],
+      [
+        "UFO Bridge",
+        "幽浮橋"
+      ]
+    ],
+    "lat": 48.1486,
+    "lng": 17.1077
+  },
+  "SI": {
+    "name": "Ljubljana",
+    "pop": 290000,
+    "setting": "An inland capital on the Ljubljanica River",
+    "settingZh": "盧比安尼察河畔的內陸首都",
+    "intro": "Ljubljana is a small, green capital with a castle above a riverside old town. Bridges, cafes, and nearby mountains keep the city compact.",
+    "introZh": "盧比安納是小而綠的首都，城堡俯瞰河岸舊城。橋梁、咖啡館與附近山地，讓城市保持緊湊。",
+    "places": [
+      [
+        "Ljubljana Castle",
+        "盧比安納城堡"
+      ],
+      [
+        "Triple Bridge",
+        "三橋"
+      ],
+      [
+        "Prešeren Square",
+        "普列舍仁廣場"
+      ]
+    ],
+    "lat": 46.0569,
+    "lng": 14.5058
+  },
+  "SB": {
+    "name": "Honiara",
+    "pop": 90000,
+    "setting": "A Pacific coastal capital on Guadalcanal",
+    "settingZh": "瓜達康納爾島上的太平洋岸首都",
+    "intro": "Honiara is the Solomon Islands’ capital, grown around a World War II base. The market, parliament, and waterfront are the center of national life.",
+    "introZh": "荷尼阿拉是索羅門群島首都，圍繞第二次世界大戰基地發展起來。市場、國會與海濱是國家生活的中心。",
+    "places": [
+      [
+        "Central Market",
+        "中央市場"
+      ],
+      [
+        "National Parliament",
+        "國會"
+      ],
+      [
+        "Point Cruz",
+        "克魯茲角"
+      ]
+    ],
+    "lat": -9.4456,
+    "lng": 159.9729
+  },
+  "SO": {
+    "name": "Mogadishu",
+    "pop": 2600000,
+    "setting": "An Indian Ocean coastal capital",
+    "settingZh": "印度洋沿岸首都",
+    "intro": "Mogadishu is Somalia’s capital and historic port, known for its old stone town and long beach. Years of conflict have damaged the city, and rebuilding continues.",
+    "introZh": "摩加迪休是索馬利亞首都與歷史港口，以舊石城與漫長海灘聞名。多年衝突損壞了城市，重建仍在繼續。",
+    "places": [
+      [
+        "Lido Beach",
+        "利多海灘"
+      ],
+      [
+        "Arba'a Rukun Mosque",
+        "阿爾巴魯昆清真寺"
+      ],
+      [
+        "Mogadishu port",
+        "摩加迪休港"
+      ]
+    ],
+    "lat": 2.0469,
+    "lng": 45.3182
+  },
+  "ZA": {
+    "name": "Pretoria",
+    "pop": 2900000,
+    "setting": "An inland plateau capital in Gauteng",
+    "settingZh": "豪登省內陸高原上的首都",
+    "intro": "South Africa has three capitals: Pretoria is the executive capital, Cape Town is the legislative capital, and Bloemfontein is the judicial capital. Pretoria is known for jacaranda trees and the Union Buildings.",
+    "introZh": "南非有三個首都：普利托利亞是行政首都，開普敦是立法首都，布隆泉是司法首都。普利托利亞以藍花楹與聯邦大廈聞名。",
+    "places": [
+      [
+        "Union Buildings",
+        "聯邦大廈"
+      ],
+      [
+        "Voortrekker Monument",
+        "先民紀念館"
+      ],
+      [
+        "Church Square",
+        "教堂廣場"
+      ]
+    ],
+    "lat": -25.7479,
+    "lng": 28.2293,
+    "also": [
+      {
+        "name": "Cape Town",
+        "nameZh": "開普敦",
+        "role": "Legislative capital",
+        "roleZh": "立法首都"
+      },
+      {
+        "name": "Bloemfontein",
+        "nameZh": "布隆泉",
+        "role": "Judicial capital",
+        "roleZh": "司法首都"
+      }
+    ]
+  },
+  "KR": {
+    "name": "Seoul",
+    "pop": 26000000,
+    "setting": "A basin capital on the Han River, ringed by mountains",
+    "settingZh": "漢江畔、群山環繞的盆地首都",
+    "intro": "Seoul has been Korea’s capital for more than six centuries and is now a megacity of palaces, markets, and glass towers. The Han River and surrounding peaks keep the old geography visible.",
+    "introZh": "首爾作為朝鮮半島的首都已超過六百年，如今是宮殿、市場與玻璃高樓組成的大城。漢江與周圍山峰，仍讓人看見原本的地理。",
+    "places": [
+      [
+        "Gyeongbokgung",
+        "景福宮"
+      ],
+      [
+        "Bukchon Hanok Village",
+        "北村韓屋村"
+      ],
+      [
+        "N Seoul Tower",
+        "南山首爾塔"
+      ]
+    ],
+    "lat": 37.5665,
+    "lng": 126.978
+  },
+  "SS": {
+    "name": "Juba",
+    "pop": 450000,
+    "setting": "A river capital on the White Nile",
+    "settingZh": "白尼羅河畔的河都",
+    "intro": "Juba became the capital of the world’s newest widely recognized country in 2011. It is a fast-growing river city of markets, government compounds, and Nile traffic.",
+    "introZh": "朱巴在 2011 年成為世上最新獲得普遍承認的國家的首都。這是快速成長的河都，有市場、政府大院與尼羅河交通。",
+    "places": [
+      [
+        "Juba Nile Bridge",
+        "朱巴尼羅河橋"
+      ],
+      [
+        "John Garang Mausoleum",
+        "約翰加朗陵寢"
+      ],
+      [
+        "Konyo Konyo Market",
+        "科尼奧科尼奧市場"
+      ]
+    ],
+    "lat": 4.8594,
+    "lng": 31.5713
+  },
+  "ES": {
+    "name": "Madrid",
+    "pop": 6700000,
+    "setting": "An inland plateau capital near the geographic center of Spain",
+    "settingZh": "西班牙地理中心附近的內陸高原首都",
+    "intro": "Madrid became Spain’s capital in the sixteenth century and sits high on the central plateau. The Prado, royal palace, and plaza life make it the political and cultural center.",
+    "introZh": "馬德里在十六世紀成為西班牙首都，位在中央高原上。普拉多美術館、王宮與廣場生活，讓它成為政治與文化中心。",
+    "places": [
+      [
+        "Prado Museum",
+        "普拉多美術館"
+      ],
+      [
+        "Royal Palace",
+        "王宮"
+      ],
+      [
+        "Puerta del Sol",
+        "太陽門"
+      ]
+    ],
+    "lat": 40.4168,
+    "lng": -3.7038
+  },
+  "LK": {
+    "name": "Colombo",
+    "pop": 750000,
+    "setting": "An Indian Ocean port capital on Sri Lanka’s west coast",
+    "settingZh": "斯里蘭卡西岸的印度洋港都",
+    "intro": "Colombo is Sri Lanka’s commercial capital and largest city. The official administrative capital is nearby Sri Jayawardenepura Kotte, where parliament sits.",
+    "introZh": "可倫坡是斯里蘭卡的商業首都與最大城市。正式行政首都是附近的斯里賈亞瓦德納普拉科特，國會設在那裡。",
+    "places": [
+      [
+        "Gangaramaya Temple",
+        "甘卡拉馬雅寺"
+      ],
+      [
+        "Galle Face Green",
+        "加勒菲斯綠地"
+      ],
+      [
+        "Independence Memorial Hall",
+        "獨立紀念堂"
+      ]
+    ],
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "also": [
+      {
+        "name": "Sri Jayawardenepura Kotte",
+        "nameZh": "斯里賈亞瓦德納普拉科特",
+        "role": "Administrative capital",
+        "roleZh": "行政首都"
+      }
+    ]
+  },
+  "SD": {
+    "name": "Khartoum",
+    "pop": 6000000,
+    "setting": "A desert-edge capital where the Blue and White Nile meet",
+    "settingZh": "青尼羅河與白尼羅河交會處、沙漠邊緣的首都",
+    "intro": "Khartoum stands at the confluence of the two Niles and is Sudan’s political capital. Omdurman, across the river, is part of the same urban area.",
+    "introZh": "喀土木位在兩條尼羅河交會處，是蘇丹政治首都。河對岸的恩圖曼屬於同一個都會區。",
+    "places": [
+      [
+        "Nile confluence",
+        "尼羅河交會處"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Omdurman souq",
+        "恩圖曼市集"
+      ]
+    ],
+    "lat": 15.5007,
+    "lng": 32.5599
+  },
+  "SR": {
+    "name": "Paramaribo",
+    "pop": 240000,
+    "setting": "A Suriname River capital near the Atlantic",
+    "settingZh": "蘇利南河畔、靠近大西洋的首都",
+    "intro": "Paramaribo’s wooden colonial center is a UNESCO site. It is Suriname’s capital and main port, with Dutch, Javanese, Indian, and Creole influences in the streets.",
+    "introZh": "巴拉馬利波的木造殖民市中心是世界遺產。它是蘇利南首都與主要港口，街道上同時有荷蘭、爪哇、印度與克里奧爾的影響。",
+    "places": [
+      [
+        "Fort Zeelandia",
+        "澤蘭迪亞堡"
+      ],
+      [
+        "Presidential Palace",
+        "總統府"
+      ],
+      [
+        "Central Market",
+        "中央市場"
+      ]
+    ],
+    "lat": 5.852,
+    "lng": -55.2038
+  },
+  "SE": {
+    "name": "Stockholm",
+    "pop": 2400000,
+    "setting": "A Baltic capital spread across islands where Lake Mälaren meets the sea",
+    "settingZh": "梅拉倫湖入海處、散布在島嶼上的波羅的海首都",
+    "intro": "Stockholm is built on fourteen islands and is Sweden’s political and economic capital. Gamla Stan, the old town, and the waterfront palaces are the historic core.",
+    "introZh": "斯德哥爾摩建在十四座島嶼上，是瑞典的政治與經濟首都。舊城區與水岸宮殿是歷史核心。",
+    "places": [
+      [
+        "Gamla Stan",
+        "舊城區"
+      ],
+      [
+        "Vasa Museum",
+        "瓦薩博物館"
+      ],
+      [
+        "City Hall",
+        "市政廳"
+      ]
+    ],
+    "lat": 59.3293,
+    "lng": 18.0686
+  },
+  "CH": {
+    "name": "Bern",
+    "pop": 430000,
+    "setting": "An inland capital in a loop of the Aare River",
+    "settingZh": "阿爾河河灣中的內陸首都",
+    "intro": "Bern’s old town is a UNESCO site of arcades, fountains, and a river bend. It is Switzerland’s federal city, while Zurich and Geneva are larger economic centers.",
+    "introZh": "伯恩舊城是世界遺產，有拱廊、噴泉與河灣。它是瑞士的聯邦城市，蘇黎世與日內瓦則是更大的經濟中心。",
+    "places": [
+      [
+        "Zytglogge",
+        "鐘樓"
+      ],
+      [
+        "Federal Palace",
+        "聯邦宮"
+      ],
+      [
+        "Bear Park",
+        "熊公園"
+      ]
+    ],
+    "lat": 46.948,
+    "lng": 7.4474
+  },
+  "SY": {
+    "name": "Damascus",
+    "pop": 2500000,
+    "setting": "An inland oasis capital beside Mount Qasioun",
+    "settingZh": "卡西安山旁的內陸綠洲首都",
+    "intro": "Damascus is one of the oldest continuously inhabited capitals, with an old city of souqs and courtyards. Years of war have damaged parts of the wider urban area.",
+    "introZh": "大馬士革是持續有人居住最久的首都之一，舊城有市集與庭院。多年戰爭損壞了更大範圍的都會區。",
+    "places": [
+      [
+        "Umayyad Mosque",
+        "伍麥亞清真寺"
+      ],
+      [
+        "Al-Hamidiyah Souq",
+        "哈米迪耶市集"
+      ],
+      [
+        "Mount Qasioun",
+        "卡西安山"
+      ]
+    ],
+    "lat": 33.5138,
+    "lng": 36.2765
+  },
+  "ST": {
+    "name": "São Tomé",
+    "pop": 80000,
+    "setting": "A volcanic island harbor capital on the equator",
+    "settingZh": "赤道上的火山島港都",
+    "intro": "São Tomé is the capital of a two-island country and its main port. Colonial buildings, markets, and a quiet waterfront form the center.",
+    "introZh": "聖多美是這個雙島國家的首都與主要港口。殖民建築、市場與安靜的海濱構成市中心。",
+    "places": [
+      [
+        "São Sebastião fort",
+        "聖塞巴斯蒂昂堡"
+      ],
+      [
+        "Municipal market",
+        "市立市場"
+      ],
+      [
+        "Independence Square",
+        "獨立廣場"
+      ]
+    ],
+    "lat": 0.3365,
+    "lng": 6.7273
+  },
+  "TW": {
+    "name": "Taipei",
+    "pop": 7000000,
+    "setting": "A basin capital on the Tamsui, Keelung, and Xindian rivers",
+    "settingZh": "淡水河、基隆河與新店溪交會的盆地首都",
+    "intro": "Taipei is Taiwan’s capital and largest urban area, ringed by mountains and opened to the northwest by the river basin. Night markets, temples, and MRT lines make the city easy to read on foot and by train.",
+    "introZh": "臺北是台灣首都與最大都會區，四周有山，西北側由河谷盆地向外打開。夜市、廟宇與捷運，讓人容易用步行與軌道認識這座城市。",
+    "places": [
+      [
+        "Taipei 101",
+        "臺北 101"
+      ],
+      [
+        "Longshan Temple",
+        "龍山寺"
+      ],
+      [
+        "Shilin Night Market",
+        "士林夜市"
+      ]
+    ],
+    "lat": 25.033,
+    "lng": 121.5654
+  },
+  "TJ": {
+    "name": "Dushanbe",
+    "pop": 1200000,
+    "setting": "A valley capital on the Varzob River, below the Pamirs",
+    "settingZh": "帕米爾山下、瓦爾佐布河畔的谷地首都",
+    "intro": "Dushanbe means “Monday,” from the day of its old market. It is Tajikistan’s capital, a green city of parks and wide avenues beneath high mountains.",
+    "introZh": "杜尚別意為「星期一」，來自昔日市集的日子。它是塔吉克首都，是高山下有公園與寬闊大道的綠色城市。",
+    "places": [
+      [
+        "Rudaki Park",
+        "魯達基公園"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ],
+      [
+        "Mehrgon Market",
+        "梅赫爾貢市場"
+      ]
+    ],
+    "lat": 38.5598,
+    "lng": 68.787
+  },
+  "TZ": {
+    "name": "Dodoma",
+    "pop": 800000,
+    "setting": "An inland plateau capital in central Tanzania",
+    "settingZh": "坦尚尼亞中部的內陸高原首都",
+    "intro": "Dodoma became Tanzania’s official capital in 1996, while Dar es Salaam remains the largest city and commercial capital. Government offices have gradually moved inland.",
+    "introZh": "杜篤瑪在 1996 年成為坦尚尼亞官方首都，三蘭港仍是最大城市與商業首都。政府機關已逐步遷往內陸。",
+    "places": [
+      [
+        "Parliament of Tanzania",
+        "坦尚尼亞國會"
+      ],
+      [
+        "Nyerere Square",
+        "尼雷爾廣場"
+      ],
+      [
+        "University of Dodoma",
+        "杜篤瑪大學"
+      ]
+    ],
+    "lat": -6.163,
+    "lng": 35.7516,
+    "also": [
+      {
+        "name": "Dar es Salaam",
+        "nameZh": "三蘭港",
+        "role": "Commercial capital and largest city",
+        "roleZh": "商業首都與最大城市"
+      }
+    ]
+  },
+  "TH": {
+    "name": "Bangkok",
+    "pop": 17000000,
+    "setting": "A Chao Phraya delta capital near the Gulf of Thailand",
+    "settingZh": "昭披耶河三角洲、靠近泰國灣的首都",
+    "intro": "Bangkok is Thailand’s capital, known for temples, canals, street food, and dense traffic. The Grand Palace and the river remain the historic core of a sprawling metropolis.",
+    "introZh": "曼谷是泰國首都，以寺廟、運河、街頭小吃與壅塞交通聞名。大皇宮與河流仍是這座擴張都會的歷史核心。",
+    "places": [
+      [
+        "Grand Palace",
+        "大皇宮"
+      ],
+      [
+        "Wat Arun",
+        "鄭王廟"
+      ],
+      [
+        "Chatuchak Market",
+        "恰圖恰市集"
+      ]
+    ],
+    "lat": 13.7563,
+    "lng": 100.5018
+  },
+  "TL": {
+    "name": "Dili",
+    "pop": 280000,
+    "setting": "A north-coast harbor capital on Timor",
+    "settingZh": "帝汶島北岸的港都",
+    "intro": "Dili is Timor-Leste’s capital, set between mountains and the Wetar Strait. The waterfront, Cristo Rei statue, and government buildings form a compact coastal city.",
+    "introZh": "帝力是東帝汶首都，夾在山地與韋塔海峽之間。海濱、基督君王像與政府建築，構成緊湊的海岸城市。",
+    "places": [
+      [
+        "Cristo Rei of Dili",
+        "帝力基督君王像"
+      ],
+      [
+        "Dili waterfront",
+        "帝力海濱"
+      ],
+      [
+        "Timorese Resistance Archive",
+        "東帝汶抵抗運動檔案館"
+      ]
+    ],
+    "lat": -8.5569,
+    "lng": 125.5603
+  },
+  "TG": {
+    "name": "Lomé",
+    "pop": 2000000,
+    "setting": "A Gulf of Guinea coastal capital on the Ghana border",
+    "settingZh": "幾內亞灣沿岸、鄰接迦納的首都",
+    "intro": "Lomé is Togo’s capital and main port, stretched along the coast. The Grand Marché and beach road are the busy center.",
+    "introZh": "洛美是多哥首都與主要港口，沿著海岸延伸。大市場與濱海道路是熱鬧中心。",
+    "places": [
+      [
+        "Grand Marché",
+        "大市場"
+      ],
+      [
+        "Lomé Cathedral",
+        "洛美主教座堂"
+      ],
+      [
+        "Independence Monument",
+        "獨立紀念碑"
+      ]
+    ],
+    "lat": 6.1725,
+    "lng": 1.2314
+  },
+  "TO": {
+    "name": "Nuku'alofa",
+    "pop": 25000,
+    "setting": "A Pacific harbor capital on Tongatapu",
+    "settingZh": "湯加塔布島上的太平洋港都",
+    "intro": "Nuku'alofa is Tonga’s capital and royal seat. The palace, waterfront, and market form a small, low-rise center.",
+    "introZh": "努瓜婁發是東加首都與王室所在。王宮、海濱與市場構成低矮的小型市中心。",
+    "places": [
+      [
+        "Royal Palace",
+        "王宮"
+      ],
+      [
+        "Nuku'alofa waterfront",
+        "努瓜婁發海濱"
+      ],
+      [
+        "Talamahu Market",
+        "塔拉馬胡市場"
+      ]
+    ],
+    "lat": -21.1394,
+    "lng": -175.2049
+  },
+  "TT": {
+    "name": "Port of Spain",
+    "pop": 550000,
+    "setting": "A Gulf of Paria harbor capital on Trinidad",
+    "settingZh": "千里達島上、帕里亞灣畔的港都",
+    "intro": "Port of Spain is Trinidad and Tobago’s capital, known for Carnival, steelpan, and a busy downtown. The Savannah and waterfront frame the city.",
+    "introZh": "西班牙港是千里達及托巴哥首都，以嘉年華、鋼鼓與熱鬧市中心聞名。草原公園與海濱框住這座城市。",
+    "places": [
+      [
+        "Queen's Park Savannah",
+        "女王公園草原"
+      ],
+      [
+        "Magnificent Seven",
+        "七座豪宅"
+      ],
+      [
+        "National Academy for the Performing Arts",
+        "國家表演藝術學院"
+      ]
+    ],
+    "lat": 10.6918,
+    "lng": -61.2225
+  },
+  "TN": {
+    "name": "Tunis",
+    "pop": 2700000,
+    "setting": "A Mediterranean capital on the Lake of Tunis",
+    "settingZh": "突尼斯湖畔的地中海首都",
+    "intro": "Tunis sits beside the ruins of Carthage and has a UNESCO-listed medina. It is Tunisia’s political and economic capital.",
+    "introZh": "突尼斯緊鄰迦太基遺址，舊城是世界遺產。它是突尼西亞的政治與經濟首都。",
+    "places": [
+      [
+        "Medina of Tunis",
+        "突尼斯舊城"
+      ],
+      [
+        "Bardo Museum",
+        "巴爾杜博物館"
+      ],
+      [
+        "Carthage ruins",
+        "迦太基遺址"
+      ]
+    ],
+    "lat": 36.8065,
+    "lng": 10.1815
+  },
+  "TM": {
+    "name": "Ashgabat",
+    "pop": 1000000,
+    "setting": "A desert-edge capital on the Karakum, north of the Kopet Dag",
+    "settingZh": "科佩特山以北、卡拉庫姆沙漠邊緣的首都",
+    "intro": "Ashgabat is known for white marble buildings and wide, lightly trafficked avenues. It is Turkmenistan’s political capital, close to the Iranian border.",
+    "introZh": "阿什哈巴特以白色大理石建築與寬闊、車流不多的大道聞名。它是土庫曼政治首都，靠近伊朗邊界。",
+    "places": [
+      [
+        "Neutrality Monument",
+        "中立紀念碑"
+      ],
+      [
+        "Ertuğrul Gazi Mosque",
+        "埃爾圖魯爾清真寺"
+      ],
+      [
+        "National Museum",
+        "國家博物館"
+      ]
+    ],
+    "lat": 37.9601,
+    "lng": 58.3261
+  },
+  "TV": {
+    "name": "Funafuti",
+    "pop": 6000,
+    "setting": "A narrow coral atoll capital in the Pacific",
+    "settingZh": "太平洋狹長珊瑚環礁上的首都",
+    "intro": "Funafuti is Tuvalu’s capital, a thin strip of land around a lagoon. Government, the airstrip, and most services share the main islet of Fongafale.",
+    "introZh": "富那富提是吐瓦魯首都，是潟湖周圍一條細長陸地。政府、跑道與大部分服務都集中在主島豐加法萊。",
+    "places": [
+      [
+        "Funafuti lagoon",
+        "富那富提潟湖"
+      ],
+      [
+        "Tuvalu government offices",
+        "吐瓦魯政府機關"
+      ],
+      [
+        "Fongafale islet",
+        "豐加法萊島"
+      ]
+    ],
+    "lat": -8.5243,
+    "lng": 179.1942
+  },
+  "TR": {
+    "name": "Ankara",
+    "pop": 5800000,
+    "setting": "An inland Anatolian plateau capital",
+    "settingZh": "安納托利亞高原上的內陸首都",
+    "intro": "Ankara became Türkiye’s capital in 1923, replacing Istanbul. It is a planned republican capital of government districts, while Istanbul remains the larger cultural and commercial city.",
+    "introZh": "安卡拉在 1923 年取代伊斯坦堡，成為土耳其首都。它是規劃出來的共和首都與政府區，伊斯坦堡仍是更大的文化與商業城市。",
+    "places": [
+      [
+        "Anıtkabir",
+        "國父紀念館"
+      ],
+      [
+        "Anatolian Civilizations Museum",
+        "安納托利亞文明博物館"
+      ],
+      [
+        "Ankara Castle",
+        "安卡拉城堡"
+      ]
+    ],
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "also": [
+      {
+        "name": "Istanbul",
+        "nameZh": "伊斯坦堡",
+        "role": "Largest city and historic imperial capital",
+        "roleZh": "最大城市與歷史帝國首都"
+      }
+    ]
+  },
+  "UG": {
+    "name": "Kampala",
+    "pop": 3500000,
+    "setting": "A lakeside capital on hills above Lake Victoria",
+    "settingZh": "維多利亞湖上方丘陵上的首都",
+    "intro": "Kampala spreads across several hills and is Uganda’s political and commercial capital. Markets, the kasubi tombs, and the nearby lake shore shape the city.",
+    "introZh": "坎帕拉分布在數座丘陵上，是烏干達的政治與商業首都。市場、卡蘇比王陵與附近湖岸，塑造這座城市。",
+    "places": [
+      [
+        "Kasubi Tombs",
+        "卡蘇比王陵"
+      ],
+      [
+        "Owino Market",
+        "奧維諾市場"
+      ],
+      [
+        "Uganda Museum",
+        "烏干達博物館"
+      ]
+    ],
+    "lat": 0.3476,
+    "lng": 32.5825
+  },
+  "UA": {
+    "name": "Kyiv",
+    "pop": 3000000,
+    "setting": "A Dnipro River capital on forested hills",
+    "settingZh": "第聶伯河畔、森林丘陵上的首都",
+    "intro": "Kyiv is one of Eastern Europe’s oldest capitals and the political center of Ukraine. Golden-domed churches, the river, and a deep metro define the city.",
+    "introZh": "基輔是東歐最古老的首都之一，也是烏克蘭的政治中心。金頂教堂、河流與深入地下的地鐵，定義了這座城市。",
+    "places": [
+      [
+        "Saint Sophia Cathedral",
+        "聖索菲亞主教座堂"
+      ],
+      [
+        "Kyiv Pechersk Lavra",
+        "基輔洞窟修道院"
+      ],
+      [
+        "Maidan Nezalezhnosti",
+        "獨立廣場"
+      ]
+    ],
+    "lat": 50.4501,
+    "lng": 30.5234
+  },
+  "AE": {
+    "name": "Abu Dhabi",
+    "pop": 1600000,
+    "setting": "A Persian Gulf island and coastal capital",
+    "settingZh": "波斯灣島嶼與海岸組成的首都",
+    "intro": "Abu Dhabi is the UAE’s capital and the seat of the federal government. Dubai is the larger commercial and tourism city, while Abu Dhabi holds the presidency, mosques, and cultural districts.",
+    "introZh": "阿布達比是阿拉伯聯合大公國首都與聯邦政府所在地。杜拜是更大的商業與觀光城市，阿布達比則有總統府、清真寺與文化區。",
+    "places": [
+      [
+        "Sheikh Zayed Grand Mosque",
+        "謝赫扎耶德大清真寺"
+      ],
+      [
+        "Louvre Abu Dhabi",
+        "阿布達比羅浮宮"
+      ],
+      [
+        "Corniche",
+        "濱海大道"
+      ]
+    ],
+    "lat": 24.4539,
+    "lng": 54.3773,
+    "also": [
+      {
+        "name": "Dubai",
+        "nameZh": "杜拜",
+        "role": "Largest city and commercial hub",
+        "roleZh": "最大城市與商業樞紐"
+      }
+    ]
+  },
+  "GB": {
+    "name": "London",
+    "pop": 14000000,
+    "setting": "A tidal Thames capital near the North Sea",
+    "settingZh": "泰晤士河畔、靠近北海的首都",
+    "intro": "London is the United Kingdom’s capital and one of the world’s leading financial cities. Parliament, the Thames, and a dense mix of historic and modern districts define the center.",
+    "introZh": "倫敦是英國首都，也是世界領先的金融城市之一。國會、泰晤士河，以及歷史街區與現代街區的密集混合，定義了市中心。",
+    "places": [
+      [
+        "Palace of Westminster",
+        "西敏宮"
+      ],
+      [
+        "Tower of London",
+        "倫敦塔"
+      ],
+      [
+        "British Museum",
+        "大英博物館"
+      ]
+    ],
+    "lat": 51.5074,
+    "lng": -0.1278
+  },
+  "US": {
+    "name": "Washington, D.C.",
+    "pop": 6300000,
+    "setting": "A Potomac River capital between Maryland and Virginia",
+    "settingZh": "馬里蘭與維吉尼亞之間、波多馬克河畔的首都",
+    "intro": "Washington was planned as a federal capital and is not part of any state. The National Mall, Capitol, and White House form the ceremonial core of the United States government.",
+    "introZh": "華盛頓是規劃出來的聯邦首都，不屬於任何一州。國家廣場、國會山莊與白宮，構成美國政府的儀式核心。",
+    "places": [
+      [
+        "United States Capitol",
+        "國會山莊"
+      ],
+      [
+        "National Mall",
+        "國家廣場"
+      ],
+      [
+        "White House",
+        "白宮"
+      ]
+    ],
+    "lat": 38.8895,
+    "lng": -77.0353
+  },
+  "UY": {
+    "name": "Montevideo",
+    "pop": 1700000,
+    "setting": "A Río de la Plata coastal capital",
+    "settingZh": "拉普拉塔河岸首都",
+    "intro": "Montevideo holds about half of Uruguay’s people and is the country’s political and port capital. The Ciudad Vieja and the long rambla waterfront define the city.",
+    "introZh": "蒙特維多住了烏拉圭約一半人口，是國家的政治與港口首都。舊城與漫長的濱河大道，定義了這座城市。",
+    "places": [
+      [
+        "Ciudad Vieja",
+        "舊城"
+      ],
+      [
+        "Rambla",
+        "濱河大道"
+      ],
+      [
+        "Palacio Legislativo",
+        "立法宮"
+      ]
+    ],
+    "lat": -34.9011,
+    "lng": -56.1645
+  },
+  "UZ": {
+    "name": "Tashkent",
+    "pop": 3000000,
+    "setting": "An inland oasis capital in the Chirchiq valley",
+    "settingZh": "奇爾奇克谷地綠洲上的內陸首都",
+    "intro": "Tashkent is Central Asia’s largest city and Uzbekistan’s capital. It was heavily rebuilt after a 1966 earthquake and mixes Soviet boulevards with older mahalla neighborhoods.",
+    "introZh": "塔什干是中亞最大的城市，也是烏茲別克首都。1966 年地震後大規模重建，蘇聯式大道與較舊的街區並存。",
+    "places": [
+      [
+        "Chorsu Bazaar",
+        "喬爾蘇市集"
+      ],
+      [
+        "Hazrati Imam complex",
+        "哈茲拉提伊瑪目建築群"
+      ],
+      [
+        "Amir Timur Square",
+        "帖木兒廣場"
+      ]
+    ],
+    "lat": 41.2995,
+    "lng": 69.2401
+  },
+  "VU": {
+    "name": "Port Vila",
+    "pop": 50000,
+    "setting": "A Pacific harbor capital on Efate",
+    "settingZh": "埃法特島上的太平洋港都",
+    "intro": "Port Vila is Vanuatu’s capital, set on a sheltered bay. Markets, the waterfront, and nearby reefs make it the country’s main town.",
+    "introZh": "維拉港是萬那杜首都，位在避風海灣上。市場、海濱與附近珊瑚礁，讓它成為全國主要城鎮。",
+    "places": [
+      [
+        "Port Vila Market",
+        "維拉港市場"
+      ],
+      [
+        "Port Vila waterfront",
+        "維拉港海濱"
+      ],
+      [
+        "Iririki island",
+        "伊里基島"
+      ]
+    ],
+    "lat": -17.7333,
+    "lng": 168.3273
+  },
+  "VA": {
+    "name": "Vatican City",
+    "pop": 800,
+    "setting": "A walled enclave on a hill inside Rome",
+    "settingZh": "羅馬城內山丘上的城牆飛地",
+    "intro": "Vatican City is the world’s smallest country and the seat of the Roman Catholic Church. St. Peter’s Basilica, the Vatican Museums, and the Sistine Chapel fill almost the entire state.",
+    "introZh": "梵蒂岡是世界最小的國家，也是羅馬天主教會的中心。聖伯多祿大殿、梵蒂岡博物館與西斯汀禮拜堂，幾乎占滿整個國家。",
+    "places": [
+      [
+        "St. Peter's Basilica",
+        "聖伯多祿大殿"
+      ],
+      [
+        "Sistine Chapel",
+        "西斯汀禮拜堂"
+      ],
+      [
+        "Vatican Museums",
+        "梵蒂岡博物館"
+      ]
+    ],
+    "lat": 41.9029,
+    "lng": 12.4534
+  },
+  "VE": {
+    "name": "Caracas",
+    "pop": 2900000,
+    "setting": "A mountain valley capital near the Caribbean coast",
+    "settingZh": "靠近加勒比海岸的山谷首都",
+    "intro": "Caracas sits in a valley behind the coastal mountains and is Venezuela’s political capital. Ávila mountain rises immediately north of a dense, sprawling city.",
+    "introZh": "卡拉卡斯位在海岸山脈後方的谷地，是委內瑞拉政治首都。阿維拉山緊貼在這座密集擴張的城市北側。",
+    "places": [
+      [
+        "Plaza Bolívar",
+        "玻利瓦廣場"
+      ],
+      [
+        "Avila mountain",
+        "阿維拉山"
+      ],
+      [
+        "National Pantheon",
+        "國家先賢祠"
+      ]
+    ],
+    "lat": 10.4806,
+    "lng": -66.9036
+  },
+  "VN": {
+    "name": "Hanoi",
+    "pop": 8500000,
+    "setting": "A Red River delta capital in northern Vietnam",
+    "settingZh": "越南北部紅河三角洲上的首都",
+    "intro": "Hanoi is Vietnam’s capital, with a thousand-year-old core of lakes, temples, and the Old Quarter. Ho Chi Minh City in the south is the larger commercial hub.",
+    "introZh": "河內是越南首都，核心有千年歷史的湖泊、寺廟與舊城區。南方的胡志明市則是更大的商業樞紐。",
+    "places": [
+      [
+        "Hoan Kiem Lake",
+        "還劍湖"
+      ],
+      [
+        "Old Quarter",
+        "舊城區"
+      ],
+      [
+        "Temple of Literature",
+        "文廟"
+      ]
+    ],
+    "lat": 21.0285,
+    "lng": 105.8542
+  },
+  "YE": {
+    "name": "Sanaa",
+    "pop": 3000000,
+    "setting": "A high plateau capital, about 2,250 m above sea level",
+    "settingZh": "高原首都，海拔約 2,250 公尺",
+    "intro": "Sanaa’s old city is a UNESCO site of tower houses and markets. It is Yemen’s capital, set in a highland basin.",
+    "introZh": "沙那舊城是世界遺產，有塔樓房屋與市場。它是葉門首都，位在高原盆地中。",
+    "places": [
+      [
+        "Old City of Sanaa",
+        "沙那舊城"
+      ],
+      [
+        "Great Mosque of Sanaa",
+        "沙那大清真寺"
+      ],
+      [
+        "Bab al-Yemen",
+        "葉門門"
+      ]
+    ],
+    "lat": 15.3694,
+    "lng": 44.191
+  },
+  "ZM": {
+    "name": "Lusaka",
+    "pop": 3000000,
+    "setting": "An inland plateau capital in south-central Zambia",
+    "settingZh": "尚比亞中南部的內陸高原首都",
+    "intro": "Lusaka is Zambia’s capital and commercial center, grown along the old railway. Markets, government districts, and sprawling neighborhoods make up the city.",
+    "introZh": "路色加是尚比亞首都與商業中心，沿著舊鐵路發展。市場、政府區與擴張的社區組成這座城市。",
+    "places": [
+      [
+        "Lusaka National Museum",
+        "路色加國家博物館"
+      ],
+      [
+        "Kabwata Cultural Village",
+        "卡布瓦塔文化村"
+      ],
+      [
+        "Freedom Statue",
+        "自由雕像"
+      ]
+    ],
+    "lat": -15.3875,
+    "lng": 28.3228
+  },
+  "ZW": {
+    "name": "Harare",
+    "pop": 1500000,
+    "setting": "An inland plateau capital in northeastern Zimbabwe",
+    "settingZh": "辛巴威東北部的內陸高原首都",
+    "intro": "Harare is Zimbabwe’s capital, a high, relatively cool city of jacaranda streets and government buildings. It is the political and commercial center of the country.",
+    "introZh": "哈拉雷是辛巴威首都，是地勢高、相對涼爽的城市，有藍花楹街道與政府建築。它是全國的政治與商業中心。",
+    "places": [
+      [
+        "National Gallery",
+        "國家美術館"
+      ],
+      [
+        "Harare Gardens",
+        "哈拉雷花園"
+      ],
+      [
+        "Mbare Musika",
+        "姆巴雷市場"
+      ]
+    ],
+    "lat": -17.8292,
+    "lng": 31.0522
+  }
+}
