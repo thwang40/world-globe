@@ -1432,13 +1432,15 @@ async function boot() {
     mountLearn({
       onExplore: (country) => {
         commit({ view: "country", countryId: country.id, cityId: null, pin: { lat: country.lat, lng: country.lng }, mode: "triple" });
+        const started = Date.now();
         const land = () => {
-          if (readMapCamera()?.width > 40) {
-            easeMapCamera({ lat: country.lat, lng: country.lng, zoom: 16, bearing: 0 }, { animate: !prefersReducedMotion() });
+          const camera = readMapCamera();
+          if (camera?.width > 40 && camera.zoom < 15.5) {
+            easeMapCamera({ lat: country.lat, lng: country.lng, zoom: 16, bearing: 0 }, { animate: false });
           }
+          if ((readMapCamera()?.zoom || 0) < 15.5 && Date.now() - started < 8000) window.setTimeout(land, 400);
         };
-        window.setTimeout(land, 1400);
-        window.setTimeout(land, 2800);
+        window.setTimeout(land, 600);
       },
     });
   } catch (error) {
