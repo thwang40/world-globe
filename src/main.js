@@ -1430,13 +1430,15 @@ async function boot() {
     await loadData();
     await loadLearnData();
     mountLearn({
-      onExplore: (country) => {
-        commit({ view: "country", countryId: country.id, cityId: null, pin: { lat: country.lat, lng: country.lng }, mode: "triple" });
+      onExplore: (country, coords) => {
+        const lat = Number.isFinite(coords?.lat) ? coords.lat : country.lat;
+        const lng = Number.isFinite(coords?.lng) ? coords.lng : country.lng;
+        commit({ view: "country", countryId: country.id, cityId: null, pin: { lat, lng }, mode: "triple" });
         const started = Date.now();
         const land = () => {
           const camera = readMapCamera();
           if (camera?.width > 40 && camera.zoom < 15.5) {
-            easeMapCamera({ lat: country.lat, lng: country.lng, zoom: 16, bearing: 0 }, { animate: false });
+            easeMapCamera({ lat, lng, zoom: 16, bearing: 0 }, { animate: false });
           }
           if (Date.now() - started < 6000) window.setTimeout(land, 350);
         };

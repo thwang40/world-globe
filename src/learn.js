@@ -47,6 +47,15 @@ const TEXT = {
     distance: "Distance from Taipei",
     timeDiff: "Time vs Taipei",
     highlights: "Key highlights",
+    capitalSpotlight: "Capital spotlight",
+    capitalPop: "City / metro population",
+    setting: "Setting",
+    landmarks: "Iconic places",
+    alsoCapitals: "Also capitals",
+    aboutPeople: "About {n}",
+    exploreCapital: "Explore Capital in 3D & Street View",
+    stepCountry: "Step 1 · Meet the country",
+    stepCapital: "Step 2 · Meet the capital",
     markLearned: "Mark as learned",
     marked: "Learned",
     compareOther: "Compare with another country",
@@ -137,6 +146,15 @@ const TEXT = {
     distance: "與臺北的直線距離",
     timeDiff: "與臺北的時差",
     highlights: "必知特色",
+    capitalSpotlight: "首都介紹",
+    capitalPop: "城市／都會人口",
+    setting: "地理位置",
+    landmarks: "代表景點",
+    alsoCapitals: "其他首都",
+    aboutPeople: "約 {n} 人",
+    exploreCapital: "飛去首都看 3D 與街景",
+    stepCountry: "第一步：認識國家",
+    stepCapital: "第二步：認識首都",
     markLearned: "標記為已認識",
     marked: "已認識",
     compareOther: "雙國對比",
@@ -268,6 +286,42 @@ function countryName(country) {
 
 function capitalName(country) {
   return zh() ? country.capitalZh || country.capital : country.capital;
+}
+
+function capitalPin(country) {
+  const info = country?.capitalInfo;
+  if (!info || !Number.isFinite(info.lat) || !Number.isFinite(info.lng)) return null;
+  return {
+    lat: info.lat,
+    lng: info.lng,
+    name: zh() ? info.nameZh || info.name : info.name,
+  };
+}
+
+function capitalHtml(country) {
+  const info = country?.capitalInfo;
+  if (!info) return "";
+  const name = zh() ? info.nameZh || info.name : info.name;
+  const otherName = zh() ? info.name : info.nameZh;
+  const also = Array.isArray(info.also) ? info.also : [];
+  const places = Array.isArray(info.places) ? info.places : [];
+  return `
+    <section class="learn-capital">
+      <p class="learn-kicker">${escapeHtml(tx("capitalSpotlight"))}</p>
+      <h3>${escapeHtml(name)}${otherName && otherName !== name ? ` <span>${escapeHtml(otherName)}</span>` : ""}</h3>
+      <dl class="learn-capital-meta">
+        <div><dt>${escapeHtml(tx("capitalPop"))}</dt><dd>${escapeHtml(tx("aboutPeople", { n: formatNumber(info.population, getLocale()) }))}</dd></div>
+        <div><dt>${escapeHtml(tx("setting"))}</dt><dd>${escapeHtml(zh() ? info.settingZh : info.setting)}</dd></div>
+      </dl>
+      ${also.length ? `<p class="learn-also-label">${escapeHtml(tx("alsoCapitals"))}</p><ul class="learn-capital-also">${also.map((item) => `<li><strong>${escapeHtml(zh() ? item.nameZh || item.name : item.name)}</strong><span>${escapeHtml(zh() ? item.roleZh || item.role : item.role)}</span></li>`).join("")}</ul>` : ""}
+      <p>${escapeHtml(zh() ? info.introZh : info.intro)}</p>
+      <h4>${escapeHtml(tx("landmarks"))}</h4>
+      <ul class="learn-places">
+        ${places.map((place) => `<li><strong>${escapeHtml(zh() ? place.nameZh || place.name : place.name)}</strong><span>${escapeHtml(zh() ? place.name : place.nameZh)}</span></li>`).join("")}
+      </ul>
+      <button type="button" class="learn-capital-go" data-learn-act="explore-capital">${escapeHtml(tx("exploreCapital"))}</button>
+    </section>
+  `;
 }
 
 function continentName(value) {
@@ -544,7 +598,7 @@ function paintMap() {
     }
   }
   paintLearnMap(colors);
-  selectLearnCountry(selectedId);
+  selectLearnCountry(selectedId, capitalPin(byId.get(selectedId)));
 }
 
 function ramp(part) {
@@ -588,7 +642,7 @@ function openCountry(id, fly = true) {
   selectedId = id;
   panel = "card";
   renderLearn();
-  if (fly) selectLearnCountry(id);
+  if (fly) selectLearnCountry(id, capitalPin(byId.get(id)));
   const hash = `#/learn/${id}`;
   if (window.location.hash !== hash) history.replaceState(null, "", hash);
 }
@@ -623,6 +677,7 @@ function cardHtml(country) {
         <h3>${escapeHtml(tx("highlights"))}</h3>
         <p>${escapeHtml(zh() ? country.highlightZh : country.highlight)}</p>
       </section>
+      ${capitalHtml(country)}
       <div class="learn-actions">
         <button type="button" data-learn-act="toggle">${escapeHtml(learnedOn ? tx("marked") : tx("markLearned"))}</button>
         <button type="button" data-learn-act="compare">${escapeHtml(tx("compareOther"))}</button>
@@ -789,15 +844,21 @@ function dailyHtml() {
     <article class="learn-card">
       <p class="learn-kicker">${escapeHtml(tx("dailyTour"))}</p>
       <h2>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</h2>
-      <p>${escapeHtml(zh() ? country.highlightZh : country.highlight)}</p>
-      ${country.id === "TW" ? "" : compareHtml(country, byId.get("TW"))}
+      <section class="learn-step">
+        <p class="learn-step-label">${escapeHtml(tx("stepCountry"))}</p>
+        <p>${escapeHtml(zh() ? country.highlightZh : country.highlight)}</p>
+        ${country.id === "TW" ? "" : compareHtml(country, byId.get("TW"))}
+      </section>
+      <section class="learn-step">
+        <p class="learn-step-label">${escapeHtml(tx("stepCapital"))}</p>
+        ${capitalHtml(country)}
+      </section>
       <section>
         <h3>${escapeHtml(tx("check"))}</h3>
         ${question ? quizQuestionHtml(question) : `<button type="button" data-learn-act="daily-quiz">${escapeHtml(tx("check"))}</button>`}
       </section>
       <div class="learn-actions">
         <button type="button" data-learn-act="toggle">${escapeHtml(learned.has(country.id) ? tx("marked") : tx("markLearned"))}</button>
-        <button type="button" data-learn-act="explore">${escapeHtml(tx("takeMe"))}</button>
       </div>
     </article>
   `;
@@ -928,6 +989,7 @@ function onAction(action) {
     renderLearn();
   }
   if (action === "explore" && country) onExplore?.(country);
+  if (action === "explore-capital" && country) onExplore?.(country, capitalPin(country));
   if (action === "daily-quiz") {
     quiz = { type: "fact", continent: "", pool: "all", daily: true };
     const answer = currentDaily();

@@ -10,14 +10,20 @@ let map = null;
 let ready = false;
 let hoverId = "";
 let selectedId = "";
+let capital = null;
+let capitalMarker = null;
 let onPick = null;
 let onHover = null;
 
 export function destroyLearnMap() {
+  capitalMarker?.remove();
+  capitalMarker = null;
   map?.remove();
   map = null;
   ready = false;
   hoverId = "";
+  selectedId = "";
+  capital = null;
 }
 
 export function resizeLearnMap() {
@@ -32,15 +38,30 @@ export function setLearnHover(handler) {
   onHover = handler;
 }
 
-export function selectLearnCountry(id) {
+export function selectLearnCountry(id, nextCapital = null) {
   selectedId = id || "";
+  capital = nextCapital && Number.isFinite(nextCapital.lat) && Number.isFinite(nextCapital.lng) ? nextCapital : null;
   if (!ready || !map?.getLayer("learn-selected")) return;
   map.setFilter("learn-selected", ["==", ["get", "id"], selectedId || "__none__"]);
+  paintCapitalPin();
   if (selectedId) {
     const feature = map.querySourceFeatures("learn-countries").find((item) => item.properties?.id === selectedId);
     const center = featureCenter(feature);
     if (center) map.easeTo({ center, duration: 500, essential: true });
   }
+}
+
+function paintCapitalPin() {
+  capitalMarker?.remove();
+  capitalMarker = null;
+  if (!map || !capital) return;
+  const pin = document.createElement("div");
+  pin.className = "learn-capital-pin";
+  pin.innerHTML = `<i></i><em></em>`;
+  pin.querySelector("em").textContent = capital.name || "";
+  capitalMarker = new maplibregl.Marker({ element: pin, anchor: "bottom" })
+    .setLngLat([capital.lng, capital.lat])
+    .addTo(map);
 }
 
 export function paintLearnMap(colors) {
@@ -115,6 +136,7 @@ export function createLearnMap(container, geojson) {
       if (id) onPick?.(id);
     });
     map.resize();
+    if (selectedId) selectLearnCountry(selectedId, capital);
   });
 }
 
