@@ -1,0 +1,1009 @@
+import tzlookup from "tz-lookup";
+import { asset, escapeHtml, formatNumber, haversine } from "./format.js";
+import { getLocale } from "./i18n.js";
+import { createLearnMap, destroyLearnMap, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnHover, setLearnPick } from "./learn-map.js";
+
+const PROGRESS_KEY = "wge-learn-progress";
+const QUIZ_KEY = "wge-learn-quiz";
+const TAIPEI = { lat: 25.033, lng: 121.5654, zone: "Asia/Taipei" };
+const CONTINENTS = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"];
+const THEMES = ["progress", "population", "area", "gdpCapita", "gdp", "continent", "language", "religion"];
+
+const TEXT = {
+  en: {
+    learn: "Learn",
+    explorer: "Explorer",
+    progress: "Learning progress",
+    learnedOf: "{n} / {total} countries",
+    daily: "Daily country",
+    random: "Another country",
+    search: "Find a country",
+    theme: "Map colors",
+    progressTheme: "Learning progress",
+    population: "Population",
+    area: "Area",
+    gdpCapita: "GDP per capita",
+    gdp: "Total GDP",
+    continentTheme: "Continent",
+    language: "Main language group",
+    religion: "Main religion",
+    card: "Country",
+    quiz: "Quiz",
+    rankings: "Rankings & compare",
+    list: "Checklist",
+    capital: "Capital",
+    localTime: "Local time",
+    populationLabel: "Population",
+    areaLabel: "Area",
+    gdpLabel: "GDP",
+    gdpCapitaLabel: "GDP per capita",
+    languages: "Languages",
+    religionLabel: "Main religion",
+    currency: "Currency",
+    compareTw: "Compare with Taiwan",
+    areaRatio: "Area vs Taiwan",
+    popRatio: "Population vs Taiwan",
+    incomeRatio: "GDP per capita vs Taiwan",
+    distance: "Distance from Taipei",
+    timeDiff: "Time vs Taipei",
+    highlights: "Key highlights",
+    markLearned: "Mark as learned",
+    marked: "Learned",
+    compareOther: "Compare with another country",
+    explore: "Explore in 3D & Street View",
+    exportProgress: "Export progress",
+    importProgress: "Import progress",
+    all: "All",
+    learned: "Learned",
+    unlearned: "Unlearned",
+    quizMap: "Find on map",
+    quizFlag: "Flag quiz",
+    quizCapital: "Capital quiz",
+    quizFact: "Highlights quiz",
+    poolAll: "All countries",
+    poolUnlearned: "Unlearned only",
+    poolMissed: "Review mistakes",
+    score: "Score",
+    streak: "Streak",
+    hint: "Hint",
+    next: "Next question",
+    markCorrect: "Mark correct answers as learned",
+    findPrompt: "Click {name} on the map",
+    flagPrompt: "Which country uses this flag?",
+    capitalPrompt: "What is the capital of {name}?",
+    factPrompt: "Which country does this describe?",
+    correct: "Correct",
+    wrong: "Not quite. The answer is {name}.",
+    dailyTour: "Today’s guided tour",
+    takeMe: "Take me to Street View & 3D",
+    check: "Quick check",
+    close: "Close",
+    sortPop: "Population",
+    sortArea: "Area",
+    sortGdp: "GDP",
+    sortCapita: "GDP per capita",
+    compare: "Compare",
+    left: "First country",
+    right: "Second country",
+    noGdp: "No recent figure",
+    sameTime: "Same time as Taipei",
+    ahead: "{h} h ahead of Taipei",
+    behind: "{h} h behind Taipei",
+    times: "{n}× Taiwan",
+    smaller: "{n}× smaller than Taiwan",
+    km: "{n} km",
+    continentHint: "It is in {name}.",
+    emptyPool: "No countries match this filter.",
+    imported: "Progress imported.",
+    importFail: "That file is not a progress backup.",
+    legendLearned: "Learned",
+    legendOpen: "Not yet learned",
+    pickCountry: "Click a country to open its card.",
+  },
+  "zh-TW": {
+    learn: "認識國家",
+    explorer: "地圖探索",
+    progress: "學習進度",
+    learnedOf: "{n} / {total} 國",
+    daily: "每日一國",
+    random: "換一國",
+    search: "搜尋國家",
+    theme: "地圖著色",
+    progressTheme: "學習進度",
+    population: "人口",
+    area: "面積",
+    gdpCapita: "人均 GDP",
+    gdp: "總 GDP",
+    continentTheme: "洲別",
+    language: "主要語言",
+    religion: "主要宗教",
+    card: "國家",
+    quiz: "小測驗",
+    rankings: "排行與對比",
+    list: "清單",
+    capital: "首都",
+    localTime: "當地時間",
+    populationLabel: "人口",
+    areaLabel: "面積",
+    gdpLabel: "國內生產毛額",
+    gdpCapitaLabel: "人均 GDP",
+    languages: "語言",
+    religionLabel: "主要宗教",
+    currency: "貨幣",
+    compareTw: "跟台灣比一比",
+    areaRatio: "面積相對台灣",
+    popRatio: "人口相對台灣",
+    incomeRatio: "人均 GDP 相對台灣",
+    distance: "與臺北的直線距離",
+    timeDiff: "與臺北的時差",
+    highlights: "必知特色",
+    markLearned: "標記為已認識",
+    marked: "已認識",
+    compareOther: "雙國對比",
+    explore: "飛去街景與 3D 看看",
+    exportProgress: "匯出進度",
+    importProgress: "匯入進度",
+    all: "全部",
+    learned: "已認識",
+    unlearned: "尚未認識",
+    quizMap: "找位置",
+    quizFlag: "猜國旗",
+    quizCapital: "猜首都",
+    quizFact: "特色配對",
+    poolAll: "全部國家",
+    poolUnlearned: "只出尚未認識",
+    poolMissed: "複習錯題",
+    score: "得分",
+    streak: "連續答對",
+    hint: "提示",
+    next: "下一題",
+    markCorrect: "把答對的國家標成已認識",
+    findPrompt: "請在地圖上點出「{name}」",
+    flagPrompt: "這是哪一國的國旗？",
+    capitalPrompt: "「{name}」的首都是哪裡？",
+    factPrompt: "這段描述說的是哪一國？",
+    correct: "答對了",
+    wrong: "還差一點，正確答案是「{name}」。",
+    dailyTour: "今日導覽",
+    takeMe: "帶我看精選街景與 3D",
+    check: "快速一題",
+    close: "關閉",
+    sortPop: "人口",
+    sortArea: "面積",
+    sortGdp: "GDP",
+    sortCapita: "人均 GDP",
+    compare: "對比",
+    left: "第一國",
+    right: "第二國",
+    noGdp: "沒有近年數字",
+    sameTime: "與臺北同時",
+    ahead: "比臺北快 {h} 小時",
+    behind: "比臺北慢 {h} 小時",
+    times: "約為台灣的 {n} 倍",
+    smaller: "約為台灣的 {n} 倍小",
+    km: "{n} 公里",
+    continentHint: "它位在{name}。",
+    emptyPool: "這個篩選沒有符合的國家。",
+    imported: "進度已匯入。",
+    importFail: "這個檔案不是進度備份。",
+    legendLearned: "已認識",
+    legendOpen: "尚未認識",
+    pickCountry: "點一個國家，就會打開精華卡片。",
+  },
+};
+
+const CONTINENT_ZH = {
+  Asia: "亞洲",
+  Europe: "歐洲",
+  Africa: "非洲",
+  "North America": "北美洲",
+  "South America": "南美洲",
+  Oceania: "大洋洲",
+};
+
+const GROUP_ZH = {
+  "Indo-European": "印歐語系",
+  "Sino-Tibetan": "漢藏語系",
+  "Afro-Asiatic": "亞非語系",
+  "Niger-Congo": "尼日－剛果語系",
+  Austronesian: "南島語系",
+  Japonic: "日本－琉球語系",
+  Koreanic: "朝鮮語系",
+  Turkic: "突厥語系",
+  Uralic: "烏拉爾語系",
+  Kartvelian: "卡特維爾語系",
+  Mongolic: "蒙古語系",
+  "Tai-Kadai": "侗台語系",
+  Austroasiatic: "南亞語系",
+  "Nilo-Saharan": "尼羅－撒哈拉語系",
+  Christianity: "基督宗教",
+  Islam: "伊斯蘭教",
+  Hinduism: "印度教",
+  Buddhism: "佛教",
+  Judaism: "猶太教",
+  Folk: "民間信仰",
+  Unaffiliated: "無特定宗教",
+};
+
+const CONTINENT_COLOR = {
+  Asia: "#d97757",
+  Europe: "#4f7cac",
+  Africa: "#d4a017",
+  "North America": "#5b8f71",
+  "South America": "#7a6bb5",
+  Oceania: "#3d9aad",
+};
+
+let countries = [];
+let byId = new Map();
+let geo = null;
+let learned = new Set();
+let quizState = { score: 0, streak: 0, best: 0, missed: [], correctIds: [] };
+let theme = "progress";
+let panel = "card";
+let selectedId = "";
+let continentFilter = "";
+let listFilter = "all";
+let quiz = null;
+let dailyId = "";
+let dailyOverride = "";
+let clockTimer = 0;
+let onExplore = null;
+let mounted = false;
+
+function tx(key, vars) {
+  const locale = getLocale() === "zh-TW" ? "zh-TW" : "en";
+  const template = TEXT[locale][key] ?? TEXT.en[key] ?? key;
+  if (!vars) return template;
+  return template.replace(/\{(\w+)\}/g, (_, name) => (vars[name] == null ? "" : String(vars[name])));
+}
+
+function zh() {
+  return getLocale() === "zh-TW";
+}
+
+function countryName(country) {
+  return zh() ? country.nameZh || country.name : country.name;
+}
+
+function capitalName(country) {
+  return zh() ? country.capitalZh || country.capital : country.capital;
+}
+
+function continentName(value) {
+  return zh() ? CONTINENT_ZH[value] || value : value;
+}
+
+function groupName(value) {
+  return zh() ? GROUP_ZH[value] || value : value;
+}
+
+function readProgress() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(PROGRESS_KEY) || "null");
+    learned = new Set(Array.isArray(raw?.learned) ? raw.learned : []);
+  } catch {
+    learned = new Set();
+  }
+}
+
+function writeProgress() {
+  try {
+    localStorage.setItem(PROGRESS_KEY, JSON.stringify({ learned: [...learned], updated: new Date().toISOString() }));
+  } catch {
+    /* private mode */
+  }
+}
+
+function readQuiz() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(QUIZ_KEY) || "null");
+    if (raw && typeof raw === "object") quizState = { score: 0, streak: 0, best: 0, missed: [], correctIds: [], ...raw };
+  } catch {
+    /* keep defaults */
+  }
+}
+
+function writeQuiz() {
+  try {
+    localStorage.setItem(QUIZ_KEY, JSON.stringify(quizState));
+  } catch {
+    /* private mode */
+  }
+}
+
+export async function loadLearnData() {
+  if (countries.length) return;
+  const [list, shapes] = await Promise.all([
+    fetch(asset("data/learn-countries.json")).then((response) => response.json()),
+    fetch(asset("data/learn-countries.geojson")).then((response) => response.json()),
+  ]);
+  countries = list;
+  byId = new Map(list.map((country) => [country.id, country]));
+  geo = shapes;
+  readProgress();
+  readQuiz();
+  dailyId = dailyCountryId();
+}
+
+export function mountLearn(options = {}) {
+  onExplore = options.onExplore || null;
+  const root = document.querySelector("#learn-view");
+  if (!root || mounted) return;
+  mounted = true;
+  root.innerHTML = `
+    <div class="learn-shell">
+      <aside class="learn-side">
+        <div class="learn-progress">
+          <div class="learn-progress-top"><strong data-learn="progress"></strong><span id="learn-count"></span></div>
+          <div class="learn-bar"><span id="learn-bar"></span></div>
+          <div id="learn-continents" class="learn-continents"></div>
+          <div class="learn-progress-actions">
+            <button type="button" id="learn-export"></button>
+            <button type="button" id="learn-import"></button>
+            <input id="learn-import-file" type="file" accept="application/json" hidden />
+          </div>
+        </div>
+        <div class="learn-daily">
+          <button type="button" id="learn-daily"></button>
+          <button type="button" id="learn-random"></button>
+        </div>
+        <label class="learn-search"><span class="sr-only" id="learn-search-label"></span><input id="learn-search" type="search" /></label>
+        <ul id="learn-suggest" hidden></ul>
+        <div class="learn-tabs" role="tablist">
+          <button type="button" data-panel="card"></button>
+          <button type="button" data-panel="quiz"></button>
+          <button type="button" data-panel="rankings"></button>
+          <button type="button" data-panel="list"></button>
+        </div>
+        <div id="learn-panel" class="learn-panel"></div>
+      </aside>
+      <div class="learn-map-wrap">
+        <div class="learn-theme">
+          <label><span id="learn-theme-label"></span>
+            <select id="learn-theme"></select>
+          </label>
+          <div id="learn-legend" class="learn-legend"></div>
+        </div>
+        <div id="learn-map"></div>
+        <div id="learn-tip" class="learn-tip" hidden></div>
+      </div>
+    </div>
+  `;
+  bindLearn(root);
+  createLearnMap(document.querySelector("#learn-map"), geo);
+  setLearnPick((id) => {
+    if (quiz?.type === "map" && !quiz.answered) answerQuiz(id);
+    else openCountry(id);
+  });
+  setLearnHover((id) => {
+    const tip = document.querySelector("#learn-tip");
+    if (!tip) return;
+    const country = byId.get(id);
+    tip.hidden = !country;
+    tip.textContent = country ? `${country.flag} ${countryName(country)}` : "";
+  });
+  paintLearnChrome();
+  renderLearn();
+  clockTimer = window.setInterval(() => {
+    const node = document.querySelector("#learn-clock");
+    const country = byId.get(selectedId);
+    if (node && country) node.textContent = localTime(country);
+  }, 30000);
+}
+
+export function showLearn(countryId) {
+  document.querySelector("#learn-view").hidden = false;
+  if (!mounted) mountLearn({ onExplore });
+  if (countryId && byId.has(countryId)) openCountry(countryId, false);
+  else renderLearn();
+  requestAnimationFrame(() => resizeLearnMap());
+}
+
+export function hideLearn() {
+  const view = document.querySelector("#learn-view");
+  if (view) view.hidden = true;
+}
+
+export function refreshLearn() {
+  if (!mounted) return;
+  paintLearnChrome();
+  renderLearn();
+  paintMap();
+}
+
+function bindLearn(root) {
+  root.querySelector("#learn-theme").addEventListener("change", (event) => {
+    theme = event.target.value;
+    paintMap();
+    paintLegend();
+  });
+  root.querySelectorAll("[data-panel]").forEach((button) => {
+    button.addEventListener("click", () => {
+      panel = button.dataset.panel;
+      if (panel === "quiz" && !quiz) startQuiz();
+      renderLearn();
+    });
+  });
+  root.querySelector("#learn-daily").addEventListener("click", () => {
+    dailyOverride = "";
+    openDaily();
+  });
+  root.querySelector("#learn-random").addEventListener("click", () => {
+    const pool = countries.filter((country) => country.id !== currentDaily().id);
+    dailyOverride = pool[Math.floor(Math.random() * pool.length)].id;
+    openDaily();
+  });
+  root.querySelector("#learn-export").addEventListener("click", exportProgress);
+  root.querySelector("#learn-import").addEventListener("click", () => root.querySelector("#learn-import-file").click());
+  root.querySelector("#learn-import-file").addEventListener("change", importProgress);
+  const search = root.querySelector("#learn-search");
+  search.addEventListener("input", () => paintSuggest(search.value));
+  root.querySelector("#learn-continents").addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-continent]");
+    if (!button) return;
+    continentFilter = continentFilter === button.dataset.continent ? "" : button.dataset.continent;
+    panel = "list";
+    renderLearn();
+  });
+}
+
+function paintLearnChrome() {
+  const root = document.querySelector("#learn-view");
+  if (!root) return;
+  root.querySelector("[data-learn=progress]").textContent = tx("progress");
+  root.querySelector("#learn-daily").textContent = tx("daily");
+  root.querySelector("#learn-random").textContent = tx("random");
+  root.querySelector("#learn-search").placeholder = tx("search");
+  root.querySelector("#learn-theme-label").textContent = tx("theme");
+  root.querySelector("#learn-export").textContent = tx("exportProgress");
+  root.querySelector("#learn-import").textContent = tx("importProgress");
+  const labels = { card: "card", quiz: "quiz", rankings: "rankings", list: "list" };
+  root.querySelectorAll("[data-panel]").forEach((button) => {
+    button.textContent = tx(labels[button.dataset.panel]);
+    button.setAttribute("aria-selected", button.dataset.panel === panel ? "true" : "false");
+  });
+  const select = root.querySelector("#learn-theme");
+  const themeKeys = {
+    progress: "progressTheme",
+    population: "population",
+    area: "area",
+    gdpCapita: "gdpCapita",
+    gdp: "gdp",
+    continent: "continentTheme",
+    language: "language",
+    religion: "religion",
+  };
+  select.innerHTML = THEMES.map((key) => `<option value="${key}">${escapeHtml(tx(themeKeys[key]))}</option>`).join("");
+  select.value = theme;
+  paintProgress();
+  paintLegend();
+}
+
+function paintProgress() {
+  const total = countries.length;
+  const count = countries.filter((country) => learned.has(country.id)).length;
+  const countNode = document.querySelector("#learn-count");
+  const bar = document.querySelector("#learn-bar");
+  if (countNode) countNode.textContent = tx("learnedOf", { n: count, total });
+  if (bar) bar.style.width = `${total ? (count / total) * 100 : 0}%`;
+  const box = document.querySelector("#learn-continents");
+  if (!box) return;
+  box.innerHTML = CONTINENTS.map((name) => {
+    const group = countries.filter((country) => country.continent === name);
+    const done = group.filter((country) => learned.has(country.id)).length;
+    const on = continentFilter === name ? " is-on" : "";
+    return `<button type="button" class="learn-continent${on}" data-continent="${name}"><span>${escapeHtml(continentName(name))}</span><strong>${done}/${group.length}</strong></button>`;
+  }).join("");
+}
+
+function paintLegend() {
+  const box = document.querySelector("#learn-legend");
+  if (!box) return;
+  if (theme === "progress") {
+    box.innerHTML = `<span><i style="background:#1f8a78"></i>${escapeHtml(tx("legendLearned"))}</span><span><i style="background:#d5ddd8"></i>${escapeHtml(tx("legendOpen"))}</span>`;
+    return;
+  }
+  if (theme === "continent") {
+    box.innerHTML = CONTINENTS.map((name) => `<span><i style="background:${CONTINENT_COLOR[name]}"></i>${escapeHtml(continentName(name))}</span>`).join("");
+    return;
+  }
+  if (theme === "language" || theme === "religion") {
+    const key = theme === "language" ? "langGroup" : "religionGroup";
+    const groups = [...new Set(countries.map((country) => country[key]))];
+    box.innerHTML = groups.map((name) => `<span><i style="background:${hashColor(name)}"></i>${escapeHtml(groupName(name))}</span>`).join("");
+    return;
+  }
+  const values = countries.map((country) => numeric(country)).filter((value) => value != null).sort((a, b) => a - b);
+  const marks = [0, 0.25, 0.5, 0.75, 1].map((part) => values[Math.min(values.length - 1, Math.floor(part * (values.length - 1)))] );
+  box.innerHTML = marks.map((value, index) => `<span><i style="background:${ramp(index / 4)}"></i>${escapeHtml(shortNumber(value))}</span>`).join("");
+}
+
+function numeric(country) {
+  if (theme === "population") return country.population;
+  if (theme === "area") return country.area;
+  if (theme === "gdp") return country.gdp;
+  if (theme === "gdpCapita") return country.gdpPerCapita;
+  return null;
+}
+
+function paintMap() {
+  const colors = {};
+  const values = countries.map((country) => numeric(country)).filter((value) => Number.isFinite(value));
+  const min = Math.min(...values);
+  const max = Math.max(...values);
+  for (const country of countries) {
+    if (theme === "progress") colors[country.id] = learned.has(country.id) ? "#1f8a78" : "#d5ddd8";
+    else if (theme === "continent") colors[country.id] = CONTINENT_COLOR[country.continent] || "#d5ddd8";
+    else if (theme === "language") colors[country.id] = hashColor(country.langGroup);
+    else if (theme === "religion") colors[country.id] = hashColor(country.religionGroup);
+    else {
+      const value = numeric(country);
+      if (!Number.isFinite(value) || max === min) colors[country.id] = "#d5ddd8";
+      else colors[country.id] = ramp((Math.log(value + 1) - Math.log(min + 1)) / (Math.log(max + 1) - Math.log(min + 1)));
+    }
+  }
+  paintLearnMap(colors);
+  selectLearnCountry(selectedId);
+}
+
+function ramp(part) {
+  const stops = [
+    [232, 240, 236],
+    [168, 206, 196],
+    [79, 154, 142],
+    [31, 110, 104],
+    [15, 70, 74],
+  ];
+  const scaled = Math.max(0, Math.min(1, part)) * (stops.length - 1);
+  const index = Math.min(stops.length - 2, Math.floor(scaled));
+  const mix = scaled - index;
+  const a = stops[index];
+  const b = stops[index + 1];
+  const rgb = a.map((channel, i) => Math.round(channel + (b[i] - channel) * mix));
+  return `rgb(${rgb.join(",")})`;
+}
+
+function hashColor(value) {
+  let hash = 0;
+  for (const char of String(value)) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  return `hsl(${hash % 360} 42% 62%)`;
+}
+
+function renderLearn() {
+  paintLearnChrome();
+  const host = document.querySelector("#learn-panel");
+  if (!host) return;
+  if (panel === "quiz") host.innerHTML = quizHtml();
+  else if (panel === "rankings") host.innerHTML = rankingsHtml();
+  else if (panel === "list") host.innerHTML = listHtml();
+  else if (panel === "daily") host.innerHTML = dailyHtml();
+  else host.innerHTML = selectedId ? cardHtml(byId.get(selectedId)) : `<p class="learn-empty">${escapeHtml(tx("pickCountry"))}</p>`;
+  bindPanel(host);
+  paintMap();
+}
+
+function openCountry(id, fly = true) {
+  if (!byId.has(id)) return;
+  selectedId = id;
+  panel = "card";
+  renderLearn();
+  if (fly) selectLearnCountry(id);
+  const hash = `#/learn/${id}`;
+  if (window.location.hash !== hash) history.replaceState(null, "", hash);
+}
+
+function cardHtml(country) {
+  if (!country) return "";
+  const taiwan = byId.get("TW");
+  const learnedOn = learned.has(country.id);
+  return `
+    <article class="learn-card">
+      <header>
+        <img src="https://flagcdn.com/w80/${country.iso2.toLowerCase()}.png" alt="" width="48" height="32" />
+        <div>
+          <h2>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</h2>
+          <p>${escapeHtml(zh() ? country.name : country.nameZh)} · ${escapeHtml(country.iso3)}</p>
+        </div>
+      </header>
+      <dl class="learn-stats">
+        <div><dt>${escapeHtml(tx("capital"))}</dt><dd>${escapeHtml(capitalName(country))}</dd></div>
+        <div><dt>${escapeHtml(tx("localTime"))}</dt><dd id="learn-clock">${escapeHtml(localTime(country))}</dd></div>
+        <div><dt>${escapeHtml(tx("continentTheme"))}</dt><dd>${escapeHtml(continentName(country.continent))} · ${escapeHtml(country.subregion)}</dd></div>
+        <div><dt>${escapeHtml(tx("populationLabel"))}</dt><dd>${escapeHtml(formatNumber(country.population, getLocale()))}</dd></div>
+        <div><dt>${escapeHtml(tx("areaLabel"))}</dt><dd>${escapeHtml(formatNumber(country.area, getLocale()))} km²</dd></div>
+        <div><dt>${escapeHtml(tx("gdpLabel"))}</dt><dd>${escapeHtml(money(country.gdp))}</dd></div>
+        <div><dt>${escapeHtml(tx("gdpCapitaLabel"))}</dt><dd>${escapeHtml(money(country.gdpPerCapita))}</dd></div>
+        <div><dt>${escapeHtml(tx("languages"))}</dt><dd>${escapeHtml((country.languages || []).join(zh() ? "、" : ", ") || "—")}</dd></div>
+        <div><dt>${escapeHtml(tx("religionLabel"))}</dt><dd>${escapeHtml(zh() ? country.religionZh : country.religion)}</dd></div>
+        <div><dt>${escapeHtml(tx("currency"))}</dt><dd>${escapeHtml(currencyText(country))}</dd></div>
+      </dl>
+      ${country.id === "TW" ? "" : compareHtml(country, taiwan)}
+      <section>
+        <h3>${escapeHtml(tx("highlights"))}</h3>
+        <p>${escapeHtml(zh() ? country.highlightZh : country.highlight)}</p>
+      </section>
+      <div class="learn-actions">
+        <button type="button" data-learn-act="toggle">${escapeHtml(learnedOn ? tx("marked") : tx("markLearned"))}</button>
+        <button type="button" data-learn-act="compare">${escapeHtml(tx("compareOther"))}</button>
+        <button type="button" data-learn-act="explore">${escapeHtml(tx("explore"))}</button>
+      </div>
+    </article>
+  `;
+}
+
+function compareHtml(country, taiwan) {
+  if (!taiwan) return "";
+  return `
+    <section class="learn-compare">
+      <h3>${escapeHtml(tx("compareTw"))}</h3>
+      <ul>
+        <li><span>${escapeHtml(tx("areaRatio"))}</span><strong>${escapeHtml(ratioText(country.area, taiwan.area))}</strong></li>
+        <li><span>${escapeHtml(tx("popRatio"))}</span><strong>${escapeHtml(ratioText(country.population, taiwan.population))}</strong></li>
+        <li><span>${escapeHtml(tx("incomeRatio"))}</span><strong>${escapeHtml(ratioText(country.gdpPerCapita, taiwan.gdpPerCapita))}</strong></li>
+        <li><span>${escapeHtml(tx("distance"))}</span><strong>${escapeHtml(tx("km", { n: formatNumber(Math.round(haversine(TAIPEI.lat, TAIPEI.lng, country.lat, country.lng)), getLocale()) }))}</strong></li>
+        <li><span>${escapeHtml(tx("timeDiff"))}</span><strong>${escapeHtml(timeDiffText(country))}</strong></li>
+      </ul>
+    </section>
+  `;
+}
+
+function ratioText(value, base) {
+  if (!Number.isFinite(value) || !Number.isFinite(base) || base === 0) return "—";
+  const ratio = value / base;
+  if (ratio >= 1) return tx("times", { n: ratio >= 10 ? Math.round(ratio) : ratio.toFixed(1) });
+  const inverse = base / value;
+  return tx("smaller", { n: inverse >= 10 ? Math.round(inverse) : inverse.toFixed(1) });
+}
+
+function money(value) {
+  if (!Number.isFinite(value)) return tx("noGdp");
+  return new Intl.NumberFormat(zh() ? "zh-Hant-TW" : "en", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(value);
+}
+
+function currencyText(country) {
+  const item = country.currencies?.[0];
+  if (!item) return "—";
+  return `${item.name} (${item.code})`;
+}
+
+function zoneOf(country) {
+  try {
+    return tzlookup(country.lat, country.lng);
+  } catch {
+    return "UTC";
+  }
+}
+
+function localTime(country) {
+  return new Intl.DateTimeFormat(zh() ? "zh-Hant-TW" : "en", {
+    timeZone: zoneOf(country),
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  }).format(new Date());
+}
+
+function offsetMinutes(zone) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: zone,
+    hour: "2-digit",
+    minute: "2-digit",
+    timeZoneName: "shortOffset",
+    hourCycle: "h23",
+  }).formatToParts(new Date());
+  const name = parts.find((part) => part.type === "timeZoneName")?.value || "GMT";
+  const match = name.match(/GMT([+-])(\d{1,2})(?::?(\d{2}))?/);
+  if (!match) return 0;
+  const sign = match[1] === "-" ? -1 : 1;
+  return sign * (Number(match[2]) * 60 + Number(match[3] || 0));
+}
+
+function timeDiffText(country) {
+  const diff = (offsetMinutes(zoneOf(country)) - offsetMinutes(TAIPEI.zone)) / 60;
+  if (Math.abs(diff) < 0.1) return tx("sameTime");
+  const hours = Math.abs(diff) % 1 === 0 ? String(Math.abs(diff)) : Math.abs(diff).toFixed(1);
+  return diff > 0 ? tx("ahead", { h: hours }) : tx("behind", { h: hours });
+}
+
+function shortNumber(value) {
+  if (!Number.isFinite(value)) return "—";
+  return new Intl.NumberFormat(zh() ? "zh-Hant-TW" : "en", { notation: "compact", maximumFractionDigits: 1 }).format(value);
+}
+
+function listHtml() {
+  const rows = countries.filter((country) => {
+    if (continentFilter && country.continent !== continentFilter) return false;
+    if (listFilter === "learned") return learned.has(country.id);
+    if (listFilter === "unlearned") return !learned.has(country.id);
+    return true;
+  });
+  return `
+    <div class="learn-filters">
+      ${["all", "learned", "unlearned"].map((key) => `<button type="button" data-list="${key}" class="${listFilter === key ? "is-on" : ""}">${escapeHtml(tx(key))}</button>`).join("")}
+    </div>
+    <ul class="learn-list">
+      ${rows.map((country) => `<li><button type="button" data-open="${country.id}"><span>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</span><em>${learned.has(country.id) ? "✓" : ""}</em></button></li>`).join("")}
+    </ul>
+  `;
+}
+
+function rankingsHtml() {
+  const sort = rankingsHtml.sort || "population";
+  const rows = [...countries].sort((a, b) => (b[sort] || 0) - (a[sort] || 0));
+  const left = byId.get(rankingsHtml.left || selectedId || "TW") || byId.get("TW");
+  const right = byId.get(rankingsHtml.right || "JP") || countries[0];
+  return `
+    <div class="learn-filters">
+      ${[["population", "sortPop"], ["area", "sortArea"], ["gdp", "sortGdp"], ["gdpPerCapita", "sortCapita"]].map(([key, label]) => `<button type="button" data-sort="${key}" class="${sort === key ? "is-on" : ""}">${escapeHtml(tx(label))}</button>`).join("")}
+    </div>
+    <div class="learn-compare-picks">
+      <label>${escapeHtml(tx("left"))}<select data-compare="left">${countryOptions(left.id)}</select></label>
+      <label>${escapeHtml(tx("right"))}<select data-compare="right">${countryOptions(right.id)}</select></label>
+    </div>
+    <table class="learn-table">
+      <thead><tr><th></th><th>${escapeHtml(countryName(left))}</th><th>${escapeHtml(countryName(right))}</th></tr></thead>
+      <tbody>
+        <tr><th>${escapeHtml(tx("populationLabel"))}</th><td>${escapeHtml(formatNumber(left.population, getLocale()))}</td><td>${escapeHtml(formatNumber(right.population, getLocale()))}</td></tr>
+        <tr><th>${escapeHtml(tx("areaLabel"))}</th><td>${escapeHtml(formatNumber(left.area, getLocale()))}</td><td>${escapeHtml(formatNumber(right.area, getLocale()))}</td></tr>
+        <tr><th>${escapeHtml(tx("gdpLabel"))}</th><td>${escapeHtml(money(left.gdp))}</td><td>${escapeHtml(money(right.gdp))}</td></tr>
+        <tr><th>${escapeHtml(tx("gdpCapitaLabel"))}</th><td>${escapeHtml(money(left.gdpPerCapita))}</td><td>${escapeHtml(money(right.gdpPerCapita))}</td></tr>
+      </tbody>
+    </table>
+    <ol class="learn-rank">
+      ${rows.slice(0, 40).map((country, index) => `<li><button type="button" data-open="${country.id}"><span>${index + 1}. ${escapeHtml(countryName(country))}</span><strong>${escapeHtml(sort === "gdp" || sort === "gdpPerCapita" ? money(country[sort]) : formatNumber(country[sort], getLocale()))}</strong></button></li>`).join("")}
+    </ol>
+  `;
+}
+
+function countryOptions(selected) {
+  return countries.map((country) => `<option value="${country.id}" ${country.id === selected ? "selected" : ""}>${escapeHtml(countryName(country))}</option>`).join("");
+}
+
+function dailyCountryId() {
+  const key = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  let hash = 2166136261;
+  for (const char of key) {
+    hash ^= char.charCodeAt(0);
+    hash = Math.imul(hash, 16777619);
+  }
+  const ordered = [...countries].sort((a, b) => a.id.localeCompare(b.id));
+  return ordered[(hash >>> 0) % ordered.length].id;
+}
+
+function currentDaily() {
+  return byId.get(dailyOverride || dailyId) || countries[0];
+}
+
+function openDaily() {
+  panel = "daily";
+  selectedId = currentDaily().id;
+  renderLearn();
+}
+
+function dailyHtml() {
+  const country = currentDaily();
+  const question = quiz?.daily ? quiz : null;
+  return `
+    <article class="learn-card">
+      <p class="learn-kicker">${escapeHtml(tx("dailyTour"))}</p>
+      <h2>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</h2>
+      <p>${escapeHtml(zh() ? country.highlightZh : country.highlight)}</p>
+      ${country.id === "TW" ? "" : compareHtml(country, byId.get("TW"))}
+      <section>
+        <h3>${escapeHtml(tx("check"))}</h3>
+        ${question ? quizQuestionHtml(question) : `<button type="button" data-learn-act="daily-quiz">${escapeHtml(tx("check"))}</button>`}
+      </section>
+      <div class="learn-actions">
+        <button type="button" data-learn-act="toggle">${escapeHtml(learned.has(country.id) ? tx("marked") : tx("markLearned"))}</button>
+        <button type="button" data-learn-act="explore">${escapeHtml(tx("takeMe"))}</button>
+      </div>
+    </article>
+  `;
+}
+
+function startQuiz() {
+  const type = quiz?.type || "flag";
+  const continent = quiz?.continent || "";
+  const poolName = quiz?.pool || "all";
+  let pool = countries.filter((country) => !continent || country.continent === continent);
+  if (poolName === "unlearned") pool = pool.filter((country) => !learned.has(country.id));
+  if (poolName === "missed") pool = pool.filter((country) => quizState.missed.includes(country.id));
+  if (!pool.length) {
+    quiz = { type, continent, pool: poolName, empty: true };
+    return;
+  }
+  const answer = pool[Math.floor(Math.random() * pool.length)];
+  const choices = shuffle([answer, ...shuffle(countries.filter((country) => country.id !== answer.id)).slice(0, 3)]);
+  quiz = { type, continent, pool: poolName, answerId: answer.id, choices: choices.map((country) => country.id), answered: false, picked: "", daily: quiz?.daily || false };
+}
+
+function quizHtml() {
+  if (!quiz) startQuiz();
+  return `
+    <div class="learn-filters">
+      ${[["map", "quizMap"], ["flag", "quizFlag"], ["capital", "quizCapital"], ["fact", "quizFact"]].map(([key, label]) => `<button type="button" data-quiz="${key}" class="${quiz.type === key ? "is-on" : ""}">${escapeHtml(tx(label))}</button>`).join("")}
+    </div>
+    <div class="learn-filters">
+      <select data-quiz-continent>
+        <option value="">${escapeHtml(tx("all"))}</option>
+        ${CONTINENTS.map((name) => `<option value="${name}" ${quiz.continent === name ? "selected" : ""}>${escapeHtml(continentName(name))}</option>`).join("")}
+      </select>
+      <select data-quiz-pool>
+        <option value="all" ${quiz.pool === "all" ? "selected" : ""}>${escapeHtml(tx("poolAll"))}</option>
+        <option value="unlearned" ${quiz.pool === "unlearned" ? "selected" : ""}>${escapeHtml(tx("poolUnlearned"))}</option>
+        <option value="missed" ${quiz.pool === "missed" ? "selected" : ""}>${escapeHtml(tx("poolMissed"))}</option>
+      </select>
+    </div>
+    <p class="learn-score">${escapeHtml(tx("score"))} ${quizState.score} · ${escapeHtml(tx("streak"))} ${quizState.streak}</p>
+    ${quiz.empty ? `<p>${escapeHtml(tx("emptyPool"))}</p>` : quizQuestionHtml(quiz)}
+    <button type="button" data-learn-act="mark-correct">${escapeHtml(tx("markCorrect"))}</button>
+  `;
+}
+
+function quizQuestionHtml(item) {
+  const answer = byId.get(item.answerId);
+  if (!answer) return "";
+  let prompt = "";
+  if (item.type === "map") prompt = tx("findPrompt", { name: countryName(answer) });
+  if (item.type === "flag") prompt = tx("flagPrompt");
+  if (item.type === "capital") prompt = tx("capitalPrompt", { name: countryName(answer) });
+  if (item.type === "fact") prompt = tx("factPrompt");
+  const choices = item.type === "map" ? "" : `<div class="learn-choices">${item.choices.map((id) => {
+    const country = byId.get(id);
+    const label = item.type === "capital" ? capitalName(country) : `${country.flag} ${countryName(country)}`;
+    return `<button type="button" data-answer="${id}">${escapeHtml(label)}</button>`;
+  }).join("")}</div>`;
+  const flag = item.type === "flag" ? `<img class="learn-flag-quiz" src="https://flagcdn.com/w160/${answer.iso2.toLowerCase()}.png" alt="" />` : "";
+  const fact = item.type === "fact" ? `<p>${escapeHtml(zh() ? answer.factZh : answer.fact)}</p>` : "";
+  const result = item.answered ? `<p class="learn-result">${escapeHtml(item.picked === item.answerId ? tx("correct") : tx("wrong", { name: countryName(answer) }))}</p><button type="button" data-learn-act="next">${escapeHtml(tx("next"))}</button>` : "";
+  const hint = item.type === "map" && item.hint ? `<p>${escapeHtml(tx("continentHint", { name: continentName(answer.continent) }))}</p>` : item.type === "map" ? `<button type="button" data-learn-act="hint">${escapeHtml(tx("hint"))}</button>` : "";
+  return `<div class="learn-question"><p>${escapeHtml(prompt)}</p>${flag}${fact}${hint}${choices}${result}</div>`;
+}
+
+function answerQuiz(id) {
+  if (!quiz || quiz.answered || quiz.empty) return;
+  quiz.answered = true;
+  quiz.picked = id;
+  if (id === quiz.answerId) {
+    quizState.score += 1;
+    quizState.streak += 1;
+    quizState.best = Math.max(quizState.best, quizState.streak);
+    if (!quizState.correctIds.includes(id)) quizState.correctIds.push(id);
+    quizState.missed = quizState.missed.filter((item) => item !== id);
+  } else {
+    quizState.streak = 0;
+    if (!quizState.missed.includes(quiz.answerId)) quizState.missed.push(quiz.answerId);
+  }
+  writeQuiz();
+  renderLearn();
+}
+
+function bindPanel(host) {
+  host.querySelectorAll("[data-open]").forEach((button) => button.addEventListener("click", () => openCountry(button.dataset.open)));
+  host.querySelectorAll("[data-list]").forEach((button) => button.addEventListener("click", () => {
+    listFilter = button.dataset.list;
+    renderLearn();
+  }));
+  host.querySelectorAll("[data-sort]").forEach((button) => button.addEventListener("click", () => {
+    rankingsHtml.sort = button.dataset.sort;
+    renderLearn();
+  }));
+  host.querySelectorAll("[data-compare]").forEach((select) => select.addEventListener("change", () => {
+    rankingsHtml[select.dataset.compare] = select.value;
+    renderLearn();
+  }));
+  host.querySelectorAll("[data-quiz]").forEach((button) => button.addEventListener("click", () => {
+    quiz = { ...(quiz || {}), type: button.dataset.quiz, daily: false };
+    startQuiz();
+    renderLearn();
+  }));
+  host.querySelector("[data-quiz-continent]")?.addEventListener("change", (event) => {
+    quiz.continent = event.target.value;
+    startQuiz();
+    renderLearn();
+  });
+  host.querySelector("[data-quiz-pool]")?.addEventListener("change", (event) => {
+    quiz.pool = event.target.value;
+    startQuiz();
+    renderLearn();
+  });
+  host.querySelectorAll("[data-answer]").forEach((button) => button.addEventListener("click", () => answerQuiz(button.dataset.answer)));
+  host.querySelectorAll("[data-learn-act]").forEach((button) => button.addEventListener("click", () => onAction(button.dataset.learnAct)));
+}
+
+function onAction(action) {
+  const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
+  if (action === "toggle" && country) {
+    if (learned.has(country.id)) learned.delete(country.id);
+    else learned.add(country.id);
+    writeProgress();
+    renderLearn();
+  }
+  if (action === "compare" && country) {
+    panel = "rankings";
+    rankingsHtml.left = "TW";
+    rankingsHtml.right = country.id;
+    renderLearn();
+  }
+  if (action === "explore" && country) onExplore?.(country);
+  if (action === "daily-quiz") {
+    quiz = { type: "fact", continent: "", pool: "all", daily: true };
+    const answer = currentDaily();
+    const choices = shuffle([answer, ...shuffle(countries.filter((item) => item.id !== answer.id)).slice(0, 3)]);
+    quiz = { ...quiz, answerId: answer.id, choices: choices.map((item) => item.id), answered: false, picked: "" };
+    renderLearn();
+  }
+  if (action === "hint" && quiz) {
+    quiz.hint = true;
+    renderLearn();
+  }
+  if (action === "next") {
+    const daily = quiz?.daily;
+    startQuiz();
+    if (quiz) quiz.daily = daily;
+    renderLearn();
+  }
+  if (action === "mark-correct") {
+    for (const id of quizState.correctIds) learned.add(id);
+    writeProgress();
+    renderLearn();
+  }
+}
+
+function paintSuggest(query) {
+  const list = document.querySelector("#learn-suggest");
+  const needle = query.trim().toLowerCase();
+  if (!needle) {
+    list.hidden = true;
+    return;
+  }
+  const hits = countries.filter((country) => `${country.name} ${country.nameZh} ${country.iso2} ${country.capital} ${country.capitalZh}`.toLowerCase().includes(needle)).slice(0, 8);
+  list.hidden = !hits.length;
+  list.innerHTML = hits.map((country) => `<li><button type="button" data-open="${country.id}">${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</button></li>`).join("");
+  list.querySelectorAll("[data-open]").forEach((button) => button.addEventListener("click", () => {
+    list.hidden = true;
+    openCountry(button.dataset.open);
+  }));
+}
+
+function exportProgress() {
+  const blob = new Blob([JSON.stringify({ learned: [...learned], quiz: quizState }, null, 2)], { type: "application/json" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = "world-globe-learn-progress.json";
+  link.click();
+  URL.revokeObjectURL(link.href);
+}
+
+async function importProgress(event) {
+  const file = event.target.files?.[0];
+  event.target.value = "";
+  if (!file) return;
+  try {
+    const raw = JSON.parse(await file.text());
+    if (!Array.isArray(raw.learned)) throw new Error("bad");
+    learned = new Set(raw.learned.filter((id) => byId.has(id)));
+    if (raw.quiz) quizState = { ...quizState, ...raw.quiz };
+    writeProgress();
+    writeQuiz();
+    renderLearn();
+  } catch {
+    window.alert(tx("importFail"));
+  }
+}
+
+function shuffle(list) {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+export function destroyLearn() {
+  window.clearInterval(clockTimer);
+  destroyLearnMap();
+  mounted = false;
+}

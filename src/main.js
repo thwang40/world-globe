@@ -19,7 +19,8 @@ import { CITY_TILE_ZOOM, aimPhotoreal, aimStreetLevel, bindExtentSync, cityTiles
 import { getQuotaUsage } from "./quota.js";
 import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel.js";
 import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
-import { buildHash, parseHash, rememberMode } from "./router.js";
+import { buildHash, parseHash, rememberMode, savedMode } from "./router.js";
+import { hideLearn, loadLearnData, mountLearn, refreshLearn, showLearn } from "./learn.js";
 
 const state = {
   route: parseHash(),
@@ -78,11 +79,16 @@ function shell() {
         <input id="search" type="search" role="combobox" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-autocomplete="list" aria-expanded="false" aria-controls="results" />
         <ul id="results" role="listbox" hidden></ul>
       </form>
+      <div id="views" class="views" role="tablist">
+        <button type="button" data-view="learn"></button>
+        <button type="button" data-view="explorer"></button>
+      </div>
       <div id="modes" class="modes" role="radiogroup"></div>
       <div class="lang" role="group" id="lang"></div>
       <button id="about-btn" class="text-btn" type="button" data-i18n="about"></button>
     </header>
     <div id="stage">
+      <section id="learn-view" hidden></section>
       <section id="country-view">
         <div id="country-layout" class="country-layout is-panel-hidden">
           <div class="map-stage ${stageClass}" data-mode="${opening}">
@@ -260,11 +266,18 @@ function shell() {
     button.dataset.i18n = key;
     button.addEventListener("click", () => {
       rememberMode(mode);
-      commit({ ...state.route, mode });
+      const view = state.route.view === "country" ? "country" : "globe";
+      commit({ ...state.route, view, mode });
     });
     modes.append(button);
   }
   modes.setAttribute("aria-label", t("modeGroup"));
+  document.querySelector("#views").addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-view]");
+    if (!button) return;
+    if (button.dataset.view === "learn") commit({ view: "learn", countryId: null, cityId: null, pin: null, mode: savedMode() });
+    else commit({ view: "globe", countryId: null, cityId: null, pin: null, mode: savedMode() });
+  });
   const basemaps = document.querySelector("#basemap-switch");
   basemaps.setAttribute("aria-label", t("basemapGroup"));
   basemaps.querySelectorAll("button").forEach((button) => {
@@ -565,6 +578,17 @@ function applyRoute() {
   }
   state.route = next;
   state.resultsOpen = false;
+  if (next.view === "learn") {
+    hideLearn();
+    document.querySelector("#country-view").hidden = true;
+    pausePhotoreal();
+    closeStreetView(document.querySelector("#street"));
+    render();
+    showLearn(next.countryId);
+    document.title = getLocale() === "zh-TW" ? "認識國家 · 世界地球儀" : "Learn · World Globe Explorer";
+    return;
+  }
+  hideLearn();
   if (next.view === "globe") {
     state.story = null;
     state.cityStory = null;
@@ -799,7 +823,14 @@ function paintChrome() {
   if (placeInput) placeInput.placeholder = t("placePlaceholder");
   search.setAttribute("aria-label", t("searchLabel"));
   if (search.value !== state.query) search.value = state.query;
-  document.querySelector("#modes").hidden = false;
+  const learning = state.route.view === "learn";
+  document.querySelector("#views")?.querySelectorAll("button").forEach((button) => {
+    const on = button.dataset.view === (learning ? "learn" : "explorer");
+    button.setAttribute("aria-selected", on ? "true" : "false");
+    button.textContent = button.dataset.view === "learn" ? (getLocale() === "zh-TW" ? "認識國家" : "Learn") : getLocale() === "zh-TW" ? "地圖探索" : "Explorer";
+  });
+  document.querySelector("#modes").hidden = learning;
+  document.querySelector("#search-form").hidden = learning;
   document.querySelector("#modes").setAttribute("aria-label", t("modeGroup"));
   document.querySelectorAll("#modes button").forEach((button) => {
     const on = button.dataset.mode === state.route.mode;
@@ -816,7 +847,8 @@ function paintChrome() {
     button.setAttribute("aria-pressed", on ? "true" : "false");
     button.setAttribute("aria-label", t(button.dataset.labelKey));
   });
-  document.querySelector("#country-view").hidden = false;
+  document.querySelector("#country-view").hidden = learning;
+  document.querySelector("#learn-view").hidden = !learning;
   document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
   paintBasemap();
   const pegman = document.querySelector("#pegman-control");
@@ -1396,6 +1428,15 @@ async function boot() {
   paintChrome();
   try {
     await loadData();
+    await loadLearnData();
+    mountLearn({
+      onExplore: (country) => {
+        commit({ view: "country", countryId: country.id, cityId: null, pin: { lat: country.lat, lng: country.lng }, mode: "triple" });
+        window.setTimeout(() => {
+          easeMapCamera({ lat: country.lat, lng: country.lng, zoom: 16, bearing: 0 }, { animate: !prefersReducedMotion() });
+        }, 1200);
+      },
+    });
   } catch (error) {
     console.error(error);
     state.bootError = true;
@@ -1422,6 +1463,7 @@ async function boot() {
     refreshOsmLabelLanguage();
     void refreshBasemapLanguage();
     render();
+    refreshLearn();
     resizeCountryMap();
     resizePhotoreal();
   });

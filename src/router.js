@@ -24,6 +24,17 @@ export function parseHash(hash = window.location.hash) {
   const path = hash.replace(/^#/, "") || "/";
   const parts = path.split("/").filter(Boolean).map((part) => decodeURIComponent(part));
   const route = { view: "globe", countryId: null, cityId: null, pin: null, mode: null };
+  if (!parts.length || parts[0] === "learn") {
+    route.view = "learn";
+    if (parts[1]) route.countryId = parts[1].toUpperCase();
+    route.mode = savedMode();
+    return route;
+  }
+  if (parts[0] === "explore") {
+    route.view = "globe";
+    route.mode = parts[1] === "mode" && MODES.has(parts[2]) ? parts[2] : savedMode();
+    return route;
+  }
   if (parts[0] === "mode" && MODES.has(parts[1])) route.mode = parts[1];
   else if (parts[0] === "country" && parts[1]) {
     route.view = "country";
@@ -45,8 +56,10 @@ export function parseHash(hash = window.location.hash) {
 }
 
 export function buildHash(route) {
+  if (route?.view === "learn") return route.countryId ? `#/learn/${encodeURIComponent(route.countryId)}` : "#/";
   if (!route || route.view !== "country" || !route.countryId) {
-    return route?.mode && route.mode !== "triple" ? `#/mode/${route.mode}` : "#/";
+    if (route?.mode && route.mode !== "triple") return `#/explore/mode/${route.mode}`;
+    return "#/explore";
   }
   let hash = `#/country/${encodeURIComponent(route.countryId)}`;
   if (route.pin) {
