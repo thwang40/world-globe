@@ -1438,7 +1438,7 @@ async function boot() {
           if (camera?.width > 40 && camera.zoom < 15.5) {
             easeMapCamera({ lat: country.lat, lng: country.lng, zoom: 16, bearing: 0 }, { animate: false });
           }
-          if ((readMapCamera()?.zoom || 0) < 15.5 && Date.now() - started < 8000) window.setTimeout(land, 400);
+          if (Date.now() - started < 6000) window.setTimeout(land, 350);
         };
         window.setTimeout(land, 600);
       },
