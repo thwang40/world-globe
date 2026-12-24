@@ -1432,9 +1432,13 @@ async function boot() {
     mountLearn({
       onExplore: (country) => {
         commit({ view: "country", countryId: country.id, cityId: null, pin: { lat: country.lat, lng: country.lng }, mode: "triple" });
-        window.setTimeout(() => {
-          easeMapCamera({ lat: country.lat, lng: country.lng, zoom: 16, bearing: 0 }, { animate: !prefersReducedMotion() });
-        }, 1200);
+        const land = () => {
+          if (readMapCamera()?.width > 40) {
+            easeMapCamera({ lat: country.lat, lng: country.lng, zoom: 16, bearing: 0 }, { animate: !prefersReducedMotion() });
+          }
+        };
+        window.setTimeout(land, 1400);
+        window.setTimeout(land, 2800);
       },
     });
   } catch (error) {

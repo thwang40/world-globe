@@ -731,8 +731,9 @@ function listHtml() {
 function rankingsHtml() {
   const sort = rankingsHtml.sort || "population";
   const rows = [...countries].sort((a, b) => (b[sort] || 0) - (a[sort] || 0));
-  const left = byId.get(rankingsHtml.left || selectedId || "TW") || byId.get("TW");
-  const right = byId.get(rankingsHtml.right || "JP") || countries[0];
+  const left = byId.get(rankingsHtml.left || "TW") || byId.get("TW");
+  const fallback = selectedId && selectedId !== "TW" ? selectedId : "JP";
+  const right = byId.get(rankingsHtml.right || fallback) || countries[0];
   return `
     <div class="learn-filters">
       ${[["population", "sortPop"], ["area", "sortArea"], ["gdp", "sortGdp"], ["gdpPerCapita", "sortCapita"]].map(([key, label]) => `<button type="button" data-sort="${key}" class="${sort === key ? "is-on" : ""}">${escapeHtml(tx(label))}</button>`).join("")}
