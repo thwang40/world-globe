@@ -1,8 +1,9 @@
 import tzlookup from "tz-lookup";
 import { asset, escapeHtml, formatCoord, formatNumber, haversine } from "./format.js";
 import { getLocale } from "./i18n.js";
-import { createLearnMap, destroyLearnMap, focusLearnPlace, highlightLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
+import { createLearnMap, destroyLearnMap, focusLearnPlace, highlightLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnAccent, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
 import { bindLearnSpeech, learnSpeechState, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
+import { applyCountryTheme, flavorOf, loadCountryPhoto, loadLearnFlavor, motifSvg, speakGreeting } from "./learn-flavor.js";
 import { enrichWikiPlace, loadWikiCity, searchWikiCities } from "./learn-wiki.js";
 
 const PROGRESS_KEY = "wge-learn-progress";
@@ -51,6 +52,13 @@ const TEXT = {
     distance: "Distance from Taipei",
     timeDiff: "Time vs Taipei",
     highlights: "Key highlights",
+    sayHello: "Say hello",
+    hearGreeting: "Hear the greeting",
+    foodDrink: "Signature food & drink",
+    cultureArts: "Culture, arts & festivals",
+    famousFor: "Famous for",
+    funFact: "Surprising fact",
+    flavorTitle: "Country flavor",
     capitalSpotlight: "Capital spotlight",
     capitalPop: "City / metro population",
     setting: "Setting",
@@ -189,6 +197,13 @@ const TEXT = {
     distance: "與臺北的直線距離",
     timeDiff: "與臺北的時差",
     highlights: "必知特色",
+    sayHello: "當地打招呼",
+    hearGreeting: "聽當地招呼",
+    foodDrink: "代表美食",
+    cultureArts: "文化與節慶",
+    famousFor: "招牌名產與強項",
+    funFact: "趣味冷知識",
+    flavorTitle: "國家特色",
     capitalSpotlight: "首都介紹",
     capitalPop: "城市／都會人口",
     setting: "地理位置",
@@ -414,7 +429,92 @@ function wikiPin() {
 
 function selectCountryOnMap(id) {
   const country = byId.get(id);
+  const flavor = flavorOf(country);
+  applyCountryTheme(country);
+  setLearnAccent(flavor?.accent);
   selectLearnCountry(id, capitalPin(country), cityPins(country), wikiPin());
+}
+
+function flavorText(flavor, key) {
+  if (!flavor) return "";
+  return zh() ? flavor[`${key}Zh`] || flavor[key] : flavor[key];
+}
+
+function flavorList(flavor, key) {
+  if (!flavor) return [];
+  return zh() ? flavor[`${key}Zh`] || flavor[key] || [] : flavor[key] || [];
+}
+
+function heroHtml(country) {
+  const flavor = flavorOf(country);
+  const hook = flavorText(flavor, "hook") || (zh() ? country.highlightZh : country.highlight);
+  return `
+    <div class="learn-hero" data-hero="${escapeHtml(country.id)}">
+      <div class="learn-hero-motif">${motifSvg(flavor?.motif)}</div>
+      <img class="learn-hero-photo" data-hero-photo alt="" hidden />
+      <div class="learn-hero-copy">
+        <p class="learn-hero-flag">${escapeHtml(country.flag)}</p>
+        <h2>${escapeHtml(countryName(country))}</h2>
+        <p class="learn-hero-hook">${sentenceHtml("country-hook", hook)}</p>
+      </div>
+    </div>
+  `;
+}
+
+function greetingHtml(country) {
+  const flavor = flavorOf(country);
+  const greeting = flavor?.greeting;
+  if (!greeting) return "";
+  const meaning = zh() ? greeting.meaningZh : greeting.meaning;
+  return `
+    <div class="learn-hello">
+      <div>
+        <p class="learn-kicker">${escapeHtml(tx("sayHello"))}</p>
+        <strong>${escapeHtml(greeting.native)}</strong>
+        <span>${escapeHtml(greeting.roman)} · ${escapeHtml(meaning)}</span>
+      </div>
+      <button type="button" class="learn-hello-speak" data-speak-hello aria-label="${escapeHtml(tx("hearGreeting"))}">🔊</button>
+    </div>
+  `;
+}
+
+function flavorCardsHtml(country) {
+  const flavor = flavorOf(country);
+  if (!flavor) {
+    return `<p>${sentenceHtml("country-hi", zh() ? country.highlightZh : country.highlight)}</p>`;
+  }
+  const foods = flavorList(flavor, "food");
+  return `
+    <div class="learn-flavor">
+      <article class="learn-flavor-card">
+        <h3>🍽️ ${escapeHtml(tx("foodDrink"))}</h3>
+        <ul>${foods.map((item, index) => `<li>${sentenceHtml(`country-food-${index}`, item)}</li>`).join("")}</ul>
+      </article>
+      <article class="learn-flavor-card">
+        <h3>🎭 ${escapeHtml(tx("cultureArts"))}</h3>
+        <p>${sentenceHtml("country-culture", flavorText(flavor, "culture"))}</p>
+      </article>
+      <article class="learn-flavor-card">
+        <h3>⭐ ${escapeHtml(tx("famousFor"))}</h3>
+        <p>${sentenceHtml("country-famous", flavorText(flavor, "famous"))}</p>
+      </article>
+      <article class="learn-flavor-card">
+        <h3>💡 ${escapeHtml(tx("funFact"))}</h3>
+        <p>${sentenceHtml("country-fun", flavorText(flavor, "fun"))}</p>
+      </article>
+    </div>
+  `;
+}
+
+async function paintCountryHero(country) {
+  if (!country) return;
+  const img = document.querySelector(`[data-hero="${country.id}"] [data-hero-photo]`);
+  if (!img) return;
+  const src = await loadCountryPhoto(country, zh() ? "zh-TW" : "en");
+  if (!src || !document.querySelector(`[data-hero="${country.id}"]`)) return;
+  img.src = src;
+  img.hidden = false;
+  img.closest(".learn-hero")?.classList.add("has-photo");
 }
 
 async function ensureCountryCities(country) {
@@ -634,8 +734,18 @@ function speechItems(country, section = "all") {
     return items;
   }
   if (section === "all" || section === "country") {
+    const flavor = flavorOf(country);
     items.push(...spokenSentences("country", "country-name", countryName(country)));
-    items.push(...spokenSentences("country", "country-hi", zh() ? country.highlightZh : country.highlight));
+    items.push(...spokenSentences("country", "country-hook", flavorText(flavor, "hook") || (zh() ? country.highlightZh : country.highlight)));
+    if (flavor?.greeting) {
+      items.push(...spokenSentences("country", "country-hello", `${flavor.greeting.native}. ${flavor.greeting.roman}. ${zh() ? flavor.greeting.meaningZh : flavor.greeting.meaning}`));
+    }
+    flavorList(flavor, "food").forEach((item, index) => {
+      items.push(...spokenSentences("country", `country-food-${index}`, item));
+    });
+    items.push(...spokenSentences("country", "country-culture", flavorText(flavor, "culture")));
+    items.push(...spokenSentences("country", "country-famous", flavorText(flavor, "famous")));
+    items.push(...spokenSentences("country", "country-fun", flavorText(flavor, "fun")));
     if (country.id !== "TW" && taiwan) {
       items.push(...spokenSentences("country", "country-cmp", tx("compareTw")));
       items.push(...spokenSentences("country", "country-area", `${tx("areaRatio")} ${ratioText(country.area, taiwan.area)}`));
@@ -751,6 +861,7 @@ export async function loadLearnData() {
   const [list, shapes] = await Promise.all([
     fetch(asset("data/learn-countries.json")).then((response) => response.json()),
     fetch(asset("data/learn-countries.geojson")).then((response) => response.json()),
+    loadLearnFlavor(),
   ]);
   countries = list;
   byId = new Map(list.map((country) => [country.id, country]));
@@ -1091,6 +1202,7 @@ function cardHtml(country) {
   return `
     <article class="learn-card">
       ${listenBarHtml()}
+      ${heroHtml(country)}
       <header>
         <img src="https://flagcdn.com/w80/${country.iso2.toLowerCase()}.png" alt="" width="48" height="32" />
         <div class="learn-card-title">
@@ -1099,6 +1211,7 @@ function cardHtml(country) {
         </div>
         ${country.id === "TW" ? "" : `<label class="learn-show-tw"><input type="checkbox" data-show-tw ${showTaiwan ? "checked" : ""} /><span>${escapeHtml(tx("showTaiwan"))}</span></label>`}
       </header>
+      ${greetingHtml(country)}
       <dl class="learn-stats">
         <div><dt>${escapeHtml(tx("capital"))}</dt><dd>${escapeHtml(capitalName(country))}</dd></div>
         <div><dt>${escapeHtml(tx("localTime"))}</dt><dd id="learn-clock">${escapeHtml(localTime(country))}</dd></div>
@@ -1114,10 +1227,11 @@ function cardHtml(country) {
       ${country.id === "TW" ? "" : compareHtml(country, taiwan)}
       <section data-listen-section="country">
         <div class="learn-section-head">
-          <h3>${escapeHtml(tx("highlights"))}</h3>
+          <h3>${escapeHtml(tx("flavorTitle"))}</h3>
           ${sectionListenBtn("country")}
         </div>
-        <p>${sentenceHtml("country-name", countryName(country))} ${sentenceHtml("country-hi", zh() ? country.highlightZh : country.highlight)}</p>
+        <p class="learn-country-name-speech">${sentenceHtml("country-name", countryName(country))}</p>
+        ${flavorCardsHtml(country)}
       </section>
       <div data-listen-section="capital">${capitalHtml(country)}</div>
       ${citiesHtml(country)}
@@ -1630,13 +1744,15 @@ function dailyHtml() {
     <article class="learn-card">
       ${listenBarHtml()}
       <p class="learn-kicker">${escapeHtml(tx("dailyTour"))}</p>
-      <h2>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</h2>
+      ${heroHtml(country)}
+      ${greetingHtml(country)}
       <section class="learn-step" data-listen-section="country">
         <div class="learn-section-head">
           <p class="learn-step-label">${escapeHtml(tx("stepCountry"))}</p>
           ${sectionListenBtn("country")}
         </div>
-        <p>${sentenceHtml("country-name", countryName(country))} ${sentenceHtml("country-hi", zh() ? country.highlightZh : country.highlight)}</p>
+        <p class="learn-country-name-speech">${sentenceHtml("country-name", countryName(country))}</p>
+        ${flavorCardsHtml(country)}
         ${country.id === "TW" ? "" : compareHtml(country, byId.get("TW"))}
       </section>
       <section class="learn-step" data-listen-section="capital">
@@ -1789,6 +1905,13 @@ function bindPanel(host) {
     openDetail(country, node.dataset.openDetail);
   }));
   bindWikiUi(host);
+  host.querySelector("[data-speak-hello]")?.addEventListener("click", () => {
+    const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
+    stopLearnSpeech();
+    speakGreeting(flavorOf(country));
+  });
+  const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
+  if (country) void paintCountryHero(country);
 }
 
 function onAction(action) {

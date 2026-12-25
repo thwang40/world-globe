@@ -19,6 +19,7 @@ let countryGeo = null;
 let onPick = null;
 let onHover = null;
 let onPin = null;
+let selectedAccent = "#e2a53a";
 
 export function destroyLearnMap() {
   map?.remove();
@@ -47,6 +48,13 @@ export function setLearnHover(handler) {
 
 export function setLearnPinPick(handler) {
   onPin = handler;
+}
+
+export function setLearnAccent(color) {
+  selectedAccent = color || "#e2a53a";
+  if (ready && map?.getLayer("learn-selected")) {
+    map.setPaintProperty("learn-selected", "line-color", selectedAccent);
+  }
 }
 
 export function selectLearnCountry(id, nextCapital = null, nextCities = [], nextWiki = null) {
@@ -266,7 +274,7 @@ export function createLearnMap(container, geojson) {
       id: "learn-selected",
       type: "line",
       source: "learn-countries",
-      paint: { "line-color": "#e2a53a", "line-width": 2.4 },
+      paint: { "line-color": selectedAccent, "line-width": 2.4 },
       filter: ["==", ["get", "id"], selectedId || "__none__"],
     });
     addPlaceLayers();
