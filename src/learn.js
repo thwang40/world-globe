@@ -5,6 +5,7 @@ import { createLearnMap, destroyLearnMap, paintLearnMap, resizeLearnMap, selectL
 
 const PROGRESS_KEY = "wge-learn-progress";
 const QUIZ_KEY = "wge-learn-quiz";
+const SHOW_TW_KEY = "wge-learn-show-taiwan";
 const TAIPEI = { lat: 25.033, lng: 121.5654, zone: "Asia/Taipei" };
 const CONTINENTS = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"];
 const THEMES = ["progress", "population", "area", "gdpCapita", "gdp", "continent", "language", "religion"];
@@ -40,6 +41,7 @@ const TEXT = {
     languages: "Languages",
     religionLabel: "Main religion",
     currency: "Currency",
+    showTaiwan: "Show Taiwan",
     compareTw: "Compare with Taiwan",
     areaRatio: "Area vs Taiwan",
     popRatio: "Population vs Taiwan",
@@ -139,6 +141,7 @@ const TEXT = {
     languages: "語言",
     religionLabel: "主要宗教",
     currency: "貨幣",
+    showTaiwan: "顯示台灣數據",
     compareTw: "跟台灣比一比",
     areaRatio: "面積相對台灣",
     popRatio: "人口相對台灣",
@@ -256,6 +259,7 @@ let countries = [];
 let byId = new Map();
 let geo = null;
 let learned = new Set();
+let showTaiwan = true;
 let quizState = { score: 0, streak: 0, best: 0, missed: [], correctIds: [] };
 let theme = "progress";
 let panel = "card";
@@ -349,6 +353,23 @@ function writeProgress() {
   }
 }
 
+function readShowTaiwan() {
+  try {
+    const raw = localStorage.getItem(SHOW_TW_KEY);
+    showTaiwan = raw == null ? true : raw !== "0";
+  } catch {
+    showTaiwan = true;
+  }
+}
+
+function writeShowTaiwan() {
+  try {
+    localStorage.setItem(SHOW_TW_KEY, showTaiwan ? "1" : "0");
+  } catch {
+    /* private mode */
+  }
+}
+
 function readQuiz() {
   try {
     const raw = JSON.parse(localStorage.getItem(QUIZ_KEY) || "null");
@@ -377,6 +398,7 @@ export async function loadLearnData() {
   geo = shapes;
   readProgress();
   readQuiz();
+  readShowTaiwan();
   dailyId = dailyCountryId();
 }
 
@@ -655,19 +677,20 @@ function cardHtml(country) {
     <article class="learn-card">
       <header>
         <img src="https://flagcdn.com/w80/${country.iso2.toLowerCase()}.png" alt="" width="48" height="32" />
-        <div>
+        <div class="learn-card-title">
           <h2>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</h2>
           <p>${escapeHtml(zh() ? country.name : country.nameZh)} · ${escapeHtml(country.iso3)}</p>
         </div>
+        ${country.id === "TW" ? "" : `<label class="learn-show-tw"><input type="checkbox" data-show-tw ${showTaiwan ? "checked" : ""} /><span>${escapeHtml(tx("showTaiwan"))}</span></label>`}
       </header>
       <dl class="learn-stats">
         <div><dt>${escapeHtml(tx("capital"))}</dt><dd>${escapeHtml(capitalName(country))}</dd></div>
         <div><dt>${escapeHtml(tx("localTime"))}</dt><dd id="learn-clock">${escapeHtml(localTime(country))}</dd></div>
         <div><dt>${escapeHtml(tx("continentTheme"))}</dt><dd>${escapeHtml(continentName(country.continent))} · ${escapeHtml(country.subregion)}</dd></div>
-        <div><dt>${escapeHtml(tx("populationLabel"))}</dt><dd>${escapeHtml(formatNumber(country.population, getLocale()))}</dd></div>
-        <div><dt>${escapeHtml(tx("areaLabel"))}</dt><dd>${escapeHtml(formatNumber(country.area, getLocale()))} km²</dd></div>
-        <div><dt>${escapeHtml(tx("gdpLabel"))}</dt><dd>${escapeHtml(money(country.gdp))}</dd></div>
-        <div><dt>${escapeHtml(tx("gdpCapitaLabel"))}</dt><dd>${escapeHtml(money(country.gdpPerCapita))}</dd></div>
+        <div><dt>${escapeHtml(tx("populationLabel"))}</dt><dd>${escapeHtml(formatNumber(country.population, getLocale()))}${taiwanStat(country, taiwan, "population")}</dd></div>
+        <div><dt>${escapeHtml(tx("areaLabel"))}</dt><dd>${escapeHtml(formatNumber(country.area, getLocale()))} km²${taiwanStat(country, taiwan, "area")}</dd></div>
+        <div><dt>${escapeHtml(tx("gdpLabel"))}</dt><dd>${escapeHtml(money(country.gdp))}${taiwanStat(country, taiwan, "gdp")}</dd></div>
+        <div><dt>${escapeHtml(tx("gdpCapitaLabel"))}</dt><dd>${escapeHtml(money(country.gdpPerCapita))}${taiwanStat(country, taiwan, "gdpCapita")}</dd></div>
         <div><dt>${escapeHtml(tx("languages"))}</dt><dd>${escapeHtml((country.languages || []).join(zh() ? "、" : ", ") || "—")}</dd></div>
         <div><dt>${escapeHtml(tx("religionLabel"))}</dt><dd>${escapeHtml(zh() ? country.religionZh : country.religion)}</dd></div>
         <div><dt>${escapeHtml(tx("currency"))}</dt><dd>${escapeHtml(currencyText(country))}</dd></div>
@@ -685,6 +708,17 @@ function cardHtml(country) {
       </div>
     </article>
   `;
+}
+
+function taiwanStat(country, taiwan, kind) {
+  if (!showTaiwan || !taiwan || country.id === "TW") return "";
+  const label = zh() ? "台灣" : "TW";
+  let value = "—";
+  if (kind === "population") value = formatNumber(taiwan.population, getLocale());
+  if (kind === "area") value = `${formatNumber(taiwan.area, getLocale())} km²`;
+  if (kind === "gdp") value = moneyCompact(taiwan.gdp);
+  if (kind === "gdpCapita") value = money(taiwan.gdpPerCapita);
+  return `<small class="learn-tw-stat">${escapeHtml(label)} ${escapeHtml(value)}</small>`;
 }
 
 function compareHtml(country, taiwan) {
@@ -714,6 +748,22 @@ function ratioText(value, base) {
 function money(value) {
   if (!Number.isFinite(value)) return tx("noGdp");
   return new Intl.NumberFormat(zh() ? "zh-Hant-TW" : "en", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(value);
+}
+
+function moneyCompact(value) {
+  if (!Number.isFinite(value)) return tx("noGdp");
+  if (zh()) {
+    const abs = Math.abs(value);
+    if (abs >= 1e12) return `US$${(value / 1e12).toFixed(1)} 兆`;
+    if (abs >= 1e8) return `US$${formatNumber(Math.round(value / 1e8), getLocale())} 億`;
+    return money(value);
+  }
+  return new Intl.NumberFormat("en", {
+    style: "currency",
+    currency: "USD",
+    notation: "compact",
+    maximumFractionDigits: 1,
+  }).format(value);
 }
 
 function currencyText(country) {
@@ -972,6 +1022,11 @@ function bindPanel(host) {
   });
   host.querySelectorAll("[data-answer]").forEach((button) => button.addEventListener("click", () => answerQuiz(button.dataset.answer)));
   host.querySelectorAll("[data-learn-act]").forEach((button) => button.addEventListener("click", () => onAction(button.dataset.learnAct)));
+  host.querySelector("[data-show-tw]")?.addEventListener("change", (event) => {
+    showTaiwan = event.target.checked;
+    writeShowTaiwan();
+    renderLearn();
+  });
 }
 
 function onAction(action) {
