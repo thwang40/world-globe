@@ -19,13 +19,13 @@ export function passportOf(country) {
 }
 
 function usableCover(src) {
-  return Boolean(src) && !/Flag_of|flag_of|Visa_requirements|Commons-logo|EPassport[_-]?logo|Us-passport|PassportMeme|\.oga|\.ogg|icon\.png|colonial passport|coat[_ ]of[_ ]arms|data-page|biographical|specimen|especimen/i.test(src);
+  return Boolean(src) && !/Flag_of|flag_of|Visa_requirements|Commons-logo|EPassport[_-]?logo|Us-passport|PassportMeme|\.oga|\.ogg|icon\.png|colonial passport|coat[_ ]of[_ ]arms|data-page|biographical|specimen|especimen|proposed|former[_ ]cover|passport[_ ]types|New_paraguayan_passport/i.test(src);
 }
 
 function scoreImage(title) {
   const name = String(title || "");
   if (!/passport|passaport|reisepass|pasaporte|護照/i.test(name)) return -1;
-  if (/flag|visa|logo|commons|symbol|map|stamp|interior|biopage|page \d|voting|refugee|certificate of identity|dominion|us-passport|meme|\.oga|\.ogg|icon|colonial|coat of arms|data-page|biographical|specimen|especimen/i.test(name)) return -1;
+  if (/flag|visa|logo|commons|symbol|map|stamp|interior|biopage|page \d|voting|refugee|certificate of identity|dominion|us-passport|meme|\.oga|\.ogg|icon|colonial|coat of arms|data-page|biographical|specimen|especimen|proposed|former cover|passport types|sample/i.test(name)) return -1;
   let score = 1;
   if (/cover|front|outside/i.test(name)) score += 3;
   if (/202[0-9]|201[5-9]|biometric|e-?passport/i.test(name)) score += 4;

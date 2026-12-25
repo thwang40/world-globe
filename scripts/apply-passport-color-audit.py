@@ -24,7 +24,7 @@ COLORS = {
 FIX = {
     "PH": ("maroon", "#750b0b"),
     "ID": ("teal", "#136c7a"),
-    "AM": ("burgundy", "#701d15"),
+    "AM": ("navy", "#1a2744"),
     "AZ": ("green", "#0d3b2e"),
     "BH": ("red", "#9e2a31"),
     "BO": ("burgundy", "#582028"),
@@ -104,6 +104,10 @@ COVER_FILE = {
     "GR": "File:Greek Passport (2006).svg",
     "UY": "File:Pasaporte de la República Oriental del Uruguay-2015.png",
     "ZA": "File:Passport of South Africa.jpg",
+    "AM": "File:Armenia Passport.svg",
+    "GT": "File:Guatemalan passport.jpg",
+    "MK": "File:Macedonain Passport.jpg",
+    "PY": "File:PARAGUAY PASSPORT PIC.webp",
 }
 
 SPECIAL_STORY = {
@@ -146,6 +150,10 @@ SPECIAL_STORY = {
     "ZA": (
         "South Africa’s ordinary passport uses a dark green cover, the colour behind the nickname Green Mamba.",
         "南非一般護照採用墨綠色封面，也就是俗稱 Green Mamba 的那本護照顏色。",
+    ),
+    "AM": (
+        "Armenia’s ordinary passport uses a navy blue cover. A burgundy redesign has been proposed, but the widely circulating booklet remains navy.",
+        "亞美尼亞一般護照採用深藍色封面。雖然曾公布酒紅色改版提案，目前廣泛流通的仍是深藍色護照。",
     ),
 }
 
