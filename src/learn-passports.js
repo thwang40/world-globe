@@ -19,13 +19,13 @@ export function passportOf(country) {
 }
 
 function usableCover(src) {
-  return Boolean(src) && !/Flag_of|flag_of|Visa_requirements|Commons-logo|EPassport/i.test(src);
+  return Boolean(src) && !/Flag_of|flag_of|Visa_requirements|Commons-logo|EPassport[_-]?logo|Us-passport|PassportMeme|\.oga|\.ogg|icon\.png|colonial passport|coat[_ ]of[_ ]arms|data-page|biographical|specimen|especimen/i.test(src);
 }
 
 function scoreImage(title) {
   const name = String(title || "");
   if (!/passport|passaport|reisepass|pasaporte|護照/i.test(name)) return -1;
-  if (/flag|visa|logo|commons|symbol|map|stamp|interior|biopage|page \d|voting|refugee|certificate of identity|dominion/i.test(name)) return -1;
+  if (/flag|visa|logo|commons|symbol|map|stamp|interior|biopage|page \d|voting|refugee|certificate of identity|dominion|us-passport|meme|\.oga|\.ogg|icon|colonial|coat of arms|data-page|biographical|specimen|especimen/i.test(name)) return -1;
   let score = 1;
   if (/cover|front|outside/i.test(name)) score += 3;
   if (/202[0-9]|201[5-9]|biometric|e-?passport/i.test(name)) score += 4;
@@ -60,17 +60,20 @@ async function thumbForFile(fileTitle) {
 
 export async function loadPassportCover(country) {
   const info = passportOf(country);
-  if (!info?.wikiTitle) return "";
+  if (!info?.wikiTitle && !info?.coverFile) return "";
   if (coverCache.has(country.id)) return coverCache.get(country.id);
   let src = "";
   try {
-    const data = await wikiQuery({
-      titles: info.wikiTitle,
-      prop: "pageimages",
-      pithumbsize: "400",
-    });
-    src = firstPage(data)?.thumbnail?.source || "";
-    if (!usableCover(src)) {
+    if (info.coverFile) src = await thumbForFile(info.coverFile);
+    if (!usableCover(src) && info.wikiTitle) {
+      const data = await wikiQuery({
+        titles: info.wikiTitle,
+        prop: "pageimages",
+        pithumbsize: "400",
+      });
+      src = firstPage(data)?.thumbnail?.source || "";
+    }
+    if (!usableCover(src) && info.wikiTitle) {
       const images = await wikiQuery({
         titles: info.wikiTitle,
         prop: "images",
