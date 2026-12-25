@@ -4,6 +4,7 @@ import { getLocale } from "./i18n.js";
 import { createLearnMap, destroyLearnMap, focusLearnPlace, highlightLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnAccent, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
 import { bindLearnSpeech, learnSpeechState, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
 import { applyCountryTheme, flavorOf, loadCountryPhoto, loadLearnFlavor, motifSvg, speakGreeting } from "./learn-flavor.js";
+import { loadLearnPassports, loadPassportCover, passportOf, passportWikiUrl } from "./learn-passports.js";
 import { enrichWikiPlace, loadWikiCity, searchWikiCities } from "./learn-wiki.js";
 
 const PROGRESS_KEY = "wge-learn-progress";
@@ -66,6 +67,11 @@ const TEXT = {
     flagOrigin: "Origin & adoption",
     flagSymbols: "Colors & symbols",
     resizePanel: "Drag to resize the panel. Double-click to reset.",
+    passportStory: "Passport cover & design story",
+    passportColor: "Color & regional group",
+    passportEmblem: "Emblem & cover design",
+    passportCredit: "Cover photo: Wikipedia / Wikimedia",
+    passportFallback: "Stylized cover in the national passport colour",
     capitalSpotlight: "Capital spotlight",
     capitalPop: "City / metro population",
     setting: "Setting",
@@ -215,6 +221,11 @@ const TEXT = {
     flagOrigin: "歷史由來",
     flagSymbols: "顏色與圖案象徵",
     resizePanel: "拖曳可調整面板寬度，雙擊恢復預設。",
+    passportStory: "護照封面與設計來由",
+    passportColor: "封面顏色由來",
+    passportEmblem: "國徽與封面設計特色",
+    passportCredit: "封面照片：維基百科／維基共享資源",
+    passportFallback: "以該國護照代表色繪製的封面",
     capitalSpotlight: "首都介紹",
     capitalPop: "城市／都會人口",
     setting: "地理位置",
@@ -387,6 +398,7 @@ let wikiToken = 0;
 let enrichToken = 0;
 let enrichPage = null;
 let flagStories = {};
+let passportStories = {};
 let sideWidth = SIDE_WIDTH_DEFAULT;
 
 const CONTINENT_FILE = {
@@ -497,6 +509,50 @@ function flagStoryHtml(country) {
   `;
 }
 
+function passportCoverFallback(country, info) {
+  const color = info?.coverColorHex || "#16294a";
+  return `
+    <div class="learn-passport-fallback" style="--passport-cover:${escapeHtml(color)}">
+      <span class="learn-passport-chip" aria-hidden="true"></span>
+      <img src="https://flagcdn.com/w80/${country.iso2.toLowerCase()}.png" alt="" width="36" height="24" />
+      <strong>${escapeHtml(countryName(country))}</strong>
+      <em>PASSPORT</em>
+    </div>
+  `;
+}
+
+function passportStoryHtml(country) {
+  const info = passportStories[country?.id] || passportOf(country);
+  if (!info) return "";
+  const colorName = zh() ? info.coverColorNameZh : info.coverColorName;
+  const colorStory = zh() ? info.colorStoryZh : info.colorStory;
+  const emblem = zh() ? info.emblemStoryZh : info.emblemStory;
+  const wiki = passportWikiUrl(country);
+  return `
+    <section class="learn-passport" data-listen-section="passport" data-passport="${escapeHtml(country.id)}">
+      <div class="learn-section-head">
+        <h3>${escapeHtml(tx("passportStory"))}</h3>
+        ${sectionListenBtn("passport")}
+      </div>
+      <div class="learn-passport-top">
+        <div class="learn-passport-cover" data-passport-cover="${escapeHtml(country.id)}">
+          ${passportCoverFallback(country, info)}
+          <img data-passport-photo alt="" hidden />
+        </div>
+        <div>
+          <p class="learn-passport-color"><i style="background:${escapeHtml(info.coverColorHex)}"></i>${escapeHtml(colorName)}</p>
+          <p class="learn-passport-note">${escapeHtml(tx("passportFallback"))}</p>
+          ${wiki ? `<a class="learn-passport-credit" data-passport-credit href="${escapeHtml(wiki)}" target="_blank" rel="noopener noreferrer" hidden>${escapeHtml(tx("passportCredit"))}</a>` : ""}
+        </div>
+      </div>
+      <h4>${escapeHtml(tx("passportColor"))}</h4>
+      <p>${sentenceHtml("passport-color", colorStory)}</p>
+      <h4>${escapeHtml(tx("passportEmblem"))}</h4>
+      <p>${sentenceHtml("passport-emblem", emblem)}</p>
+    </section>
+  `;
+}
+
 function greetingHtml(country) {
   const flavor = flavorOf(country);
   const greeting = flavor?.greeting;
@@ -551,6 +607,28 @@ async function paintCountryHero(country) {
   img.src = src;
   img.hidden = false;
   img.closest(".learn-hero")?.classList.add("has-photo");
+}
+
+async function paintPassportCover(country) {
+  if (!country) return;
+  const host = document.querySelector(`[data-passport-cover="${country.id}"]`);
+  const img = host?.querySelector("[data-passport-photo]");
+  if (!host || !img) return;
+  const src = await loadPassportCover(country);
+  if (!src || !document.querySelector(`[data-passport-cover="${country.id}"]`)) return;
+  img.onload = () => {
+    img.hidden = false;
+    host.classList.add("has-photo");
+    host.closest(".learn-passport")?.querySelector("[data-passport-credit]")?.removeAttribute("hidden");
+    const note = host.closest(".learn-passport")?.querySelector(".learn-passport-note");
+    if (note) note.hidden = true;
+  };
+  img.onerror = () => {
+    img.hidden = true;
+    img.removeAttribute("src");
+    host.classList.remove("has-photo");
+  };
+  img.src = src;
 }
 
 async function ensureCountryCities(country) {
@@ -777,6 +855,14 @@ function speechItems(country, section = "all") {
     }
     return items;
   }
+  if (section === "passport") {
+    const info = passportStories[country.id] || passportOf(country);
+    if (info) {
+      items.push(...spokenSentences("passport", "passport-color", zh() ? info.colorStoryZh : info.colorStory));
+      items.push(...spokenSentences("passport", "passport-emblem", zh() ? info.emblemStoryZh : info.emblemStory));
+    }
+    return items;
+  }
   if (section === "all" || section === "country") {
     const flavor = flavorOf(country);
     items.push(...spokenSentences("country", "country-name", countryName(country)));
@@ -789,6 +875,11 @@ function speechItems(country, section = "all") {
       if (flag) {
         items.push(...spokenSentences("flag", "flag-origin", zh() ? flag.originZh : flag.origin));
         items.push(...spokenSentences("flag", "flag-symbols", zh() ? flag.symbolsZh : flag.symbols));
+      }
+      const passport = passportStories[country.id] || passportOf(country);
+      if (passport) {
+        items.push(...spokenSentences("passport", "passport-color", zh() ? passport.colorStoryZh : passport.colorStory));
+        items.push(...spokenSentences("passport", "passport-emblem", zh() ? passport.emblemStoryZh : passport.emblemStory));
       }
     }
     flavorList(flavor, "food").forEach((item, index) => {
@@ -909,16 +1000,18 @@ function writeQuiz() {
 
 export async function loadLearnData() {
   if (countries.length) return;
-  const [list, shapes, , flags] = await Promise.all([
+  const [list, shapes, , flags, passports] = await Promise.all([
     fetch(asset("data/learn-countries.json")).then((response) => response.json()),
     fetch(asset("data/learn-countries.geojson")).then((response) => response.json()),
     loadLearnFlavor(),
     fetch(asset("data/learn-flags.json")).then((response) => response.json()).catch(() => ({})),
+    loadLearnPassports(),
   ]);
   countries = list;
   byId = new Map(list.map((country) => [country.id, country]));
   geo = shapes;
   flagStories = flags || {};
+  passportStories = passports || {};
   readProgress();
   readQuiz();
   readShowTaiwan();
@@ -1339,6 +1432,7 @@ function cardHtml(country) {
       </header>
       ${greetingHtml(country)}
       ${flagStoryHtml(country)}
+      ${passportStoryHtml(country)}
       <dl class="learn-stats">
         <div><dt>${escapeHtml(tx("capital"))}</dt><dd>${escapeHtml(capitalName(country))}</dd></div>
         <div><dt>${escapeHtml(tx("localTime"))}</dt><dd id="learn-clock">${escapeHtml(localTime(country))}</dd></div>
@@ -1874,6 +1968,7 @@ function dailyHtml() {
       ${heroHtml(country)}
       ${greetingHtml(country)}
       ${flagStoryHtml(country)}
+      ${passportStoryHtml(country)}
       <section class="learn-step" data-listen-section="country">
         <div class="learn-section-head">
           <p class="learn-step-label">${escapeHtml(tx("stepCountry"))}</p>
@@ -2039,7 +2134,10 @@ function bindPanel(host) {
     speakGreeting(flavorOf(country));
   });
   const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
-  if (country) void paintCountryHero(country);
+  if (country) {
+    void paintCountryHero(country);
+    void paintPassportCover(country);
+  }
 }
 
 function onAction(action) {
