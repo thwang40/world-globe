@@ -17,6 +17,7 @@ let capitalMarker = null;
 let cityMarkers = [];
 let onPick = null;
 let onHover = null;
+let onPin = null;
 
 export function destroyLearnMap() {
   clearMarkers();
@@ -40,6 +41,10 @@ export function setLearnPick(handler) {
 
 export function setLearnHover(handler) {
   onHover = handler;
+}
+
+export function setLearnPinPick(handler) {
+  onPin = handler;
 }
 
 export function selectLearnCountry(id, nextCapital = null, nextCities = []) {
@@ -91,16 +96,26 @@ function paintPins() {
   clearMarkers();
   if (!map) return;
   if (capital) {
-    capitalMarker = new maplibregl.Marker({ element: makePin("capital", capital.name), anchor: "bottom" })
+    const pin = makePin("capital", capital.name);
+    pin.addEventListener("click", (event) => {
+      event.stopPropagation();
+      onPin?.("capital", -1);
+    });
+    capitalMarker = new maplibregl.Marker({ element: pin, anchor: "bottom" })
       .setLngLat([capital.lng, capital.lat])
       .addTo(map);
   }
-  for (const city of cities) {
-    const marker = new maplibregl.Marker({ element: makePin("city", city.name), anchor: "bottom" })
+  cities.forEach((city, index) => {
+    const pin = makePin("city", city.name);
+    pin.addEventListener("click", (event) => {
+      event.stopPropagation();
+      onPin?.("city", index);
+    });
+    const marker = new maplibregl.Marker({ element: pin, anchor: "bottom" })
       .setLngLat([city.lng, city.lat])
       .addTo(map);
     cityMarkers.push(marker);
-  }
+  });
 }
 
 export function paintLearnMap(colors) {
