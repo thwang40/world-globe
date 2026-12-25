@@ -972,7 +972,7 @@ function paintLegend() {
   }
   const values = countries.map((country) => numeric(country)).filter((value) => value != null).sort((a, b) => a - b);
   const marks = [0, 0.25, 0.5, 0.75, 1].map((part) => values[Math.min(values.length - 1, Math.floor(part * (values.length - 1)))] );
-  box.innerHTML = marks.map((value, index) => `<span><i style="background:${ramp(index / 4)}"></i>${escapeHtml(shortNumber(value))}</span>`).join("");
+  box.innerHTML = marks.map((value, index) => `<span><i style="background:${ramp(index / 4)}"></i>${escapeHtml(legendValue(value))}</span>`).join("");
 }
 
 function numeric(country) {
@@ -1103,10 +1103,10 @@ function cardHtml(country) {
         <div><dt>${escapeHtml(tx("capital"))}</dt><dd>${escapeHtml(capitalName(country))}</dd></div>
         <div><dt>${escapeHtml(tx("localTime"))}</dt><dd id="learn-clock">${escapeHtml(localTime(country))}</dd></div>
         <div><dt>${escapeHtml(tx("continentTheme"))}</dt><dd>${escapeHtml(continentName(country.continent))} · ${escapeHtml(country.subregion)}</dd></div>
-        <div><dt>${escapeHtml(tx("populationLabel"))}</dt><dd>${escapeHtml(formatNumber(country.population, getLocale()))}${taiwanStat(country, taiwan, "population")}</dd></div>
-        <div><dt>${escapeHtml(tx("areaLabel"))}</dt><dd>${escapeHtml(formatNumber(country.area, getLocale()))} km²${taiwanStat(country, taiwan, "area")}</dd></div>
-        <div><dt>${escapeHtml(tx("gdpLabel"))}</dt><dd>${escapeHtml(money(country.gdp))}${taiwanStat(country, taiwan, "gdp")}</dd></div>
-        <div><dt>${escapeHtml(tx("gdpCapitaLabel"))}</dt><dd>${escapeHtml(money(country.gdpPerCapita))}${taiwanStat(country, taiwan, "gdpCapita")}</dd></div>
+        <div><dt>${escapeHtml(tx("populationLabel"))}</dt><dd>${escapeHtml(formatPopulation(country.population))}${taiwanStat(country, taiwan, "population")}</dd></div>
+        <div><dt>${escapeHtml(tx("areaLabel"))}</dt><dd>${escapeHtml(formatArea(country.area))}${taiwanStat(country, taiwan, "area")}</dd></div>
+        <div><dt>${escapeHtml(tx("gdpLabel"))}</dt><dd>${escapeHtml(formatGdp(country.gdp))}${taiwanStat(country, taiwan, "gdp")}</dd></div>
+        <div><dt>${escapeHtml(tx("gdpCapitaLabel"))}</dt><dd>${escapeHtml(formatGdpCapita(country.gdpPerCapita))}${taiwanStat(country, taiwan, "gdpCapita")}</dd></div>
         <div><dt>${escapeHtml(tx("languages"))}</dt><dd>${escapeHtml((country.languages || []).join(zh() ? "、" : ", ") || "—")}</dd></div>
         <div><dt>${escapeHtml(tx("religionLabel"))}</dt><dd>${escapeHtml(zh() ? country.religionZh : country.religion)}</dd></div>
         <div><dt>${escapeHtml(tx("currency"))}</dt><dd>${escapeHtml(currencyText(country))}</dd></div>
@@ -1134,10 +1134,10 @@ function taiwanStat(country, taiwan, kind) {
   if (!showTaiwan || !taiwan || country.id === "TW") return "";
   const label = zh() ? "台灣" : "TW";
   let value = "—";
-  if (kind === "population") value = formatNumber(taiwan.population, getLocale());
-  if (kind === "area") value = `${formatNumber(taiwan.area, getLocale())} km²`;
-  if (kind === "gdp") value = moneyCompact(taiwan.gdp);
-  if (kind === "gdpCapita") value = money(taiwan.gdpPerCapita);
+  if (kind === "population") value = formatPopulation(taiwan.population);
+  if (kind === "area") value = formatArea(taiwan.area);
+  if (kind === "gdp") value = formatGdp(taiwan.gdp);
+  if (kind === "gdpCapita") value = formatGdpCapita(taiwan.gdpPerCapita);
   return `<small class="learn-tw-stat">${escapeHtml(label)} ${escapeHtml(value)}</small>`;
 }
 
@@ -1165,25 +1165,42 @@ function ratioText(value, base) {
   return tx("smaller", { n: inverse >= 10 ? Math.round(inverse) : inverse.toFixed(1) });
 }
 
-function money(value) {
-  if (!Number.isFinite(value)) return tx("noGdp");
-  return new Intl.NumberFormat(zh() ? "zh-Hant-TW" : "en", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(value);
+function formatPopulation(value) {
+  return formatNumber(value, getLocale());
 }
 
-function moneyCompact(value) {
+function formatArea(value) {
+  if (!Number.isFinite(value)) return "—";
+  return `${formatNumber(value, getLocale())} km²`;
+}
+
+function trimUnit(value, digits) {
+  return value.toFixed(digits).replace(/\.0+$/, "").replace(/(\.\d*[1-9])0+$/, "$1");
+}
+
+function formatGdp(value) {
   if (!Number.isFinite(value)) return tx("noGdp");
+  const abs = Math.abs(value);
+  const sign = value < 0 ? "-" : "";
   if (zh()) {
-    const abs = Math.abs(value);
-    if (abs >= 1e12) return `US$${(value / 1e12).toFixed(1)} 兆`;
-    if (abs >= 1e8) return `US$${formatNumber(Math.round(value / 1e8), getLocale())} 億`;
-    return money(value);
+    if (abs >= 1e12) return `${sign}${trimUnit(abs / 1e12, 2)} 兆美元`;
+    if (abs >= 1e8) {
+      const yi = abs / 1e8;
+      const text = yi >= 100 ? formatNumber(Math.round(yi), getLocale()) : trimUnit(yi, 1);
+      return `${sign}${text} 億美元`;
+    }
+    if (abs >= 1e4) return `${sign}${formatNumber(Math.round(abs / 1e4), getLocale())} 萬美元`;
+    return `${sign}${formatNumber(Math.round(abs), getLocale())} 美元`;
   }
-  return new Intl.NumberFormat("en", {
-    style: "currency",
-    currency: "USD",
-    notation: "compact",
-    maximumFractionDigits: 1,
-  }).format(value);
+  if (abs >= 1e12) return `${sign}$${trimUnit(abs / 1e12, 2)} trillion`;
+  if (abs >= 1e9) return `${sign}$${trimUnit(abs / 1e9, 1)} billion`;
+  if (abs >= 1e6) return `${sign}$${trimUnit(abs / 1e6, 1)} million`;
+  return `${sign}$${formatNumber(Math.round(abs), "en")}`;
+}
+
+function formatGdpCapita(value) {
+  if (!Number.isFinite(value)) return tx("noGdp");
+  return new Intl.NumberFormat(zh() ? "zh-Hant-TW" : "en", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(value);
 }
 
 function currencyText(country) {
@@ -1508,9 +1525,12 @@ function timeDiffText(country) {
   return diff > 0 ? tx("ahead", { h: hours }) : tx("behind", { h: hours });
 }
 
-function shortNumber(value) {
-  if (!Number.isFinite(value)) return "—";
-  return new Intl.NumberFormat(zh() ? "zh-Hant-TW" : "en", { notation: "compact", maximumFractionDigits: 1 }).format(value);
+function legendValue(value) {
+  if (theme === "gdp") return formatGdp(value);
+  if (theme === "gdpCapita") return formatGdpCapita(value);
+  if (theme === "area") return formatArea(value);
+  if (theme === "population") return formatPopulation(value);
+  return formatNumber(value, getLocale());
 }
 
 function listHtml() {
@@ -1547,16 +1567,23 @@ function rankingsHtml() {
     <table class="learn-table">
       <thead><tr><th></th><th>${escapeHtml(countryName(left))}</th><th>${escapeHtml(countryName(right))}</th></tr></thead>
       <tbody>
-        <tr><th>${escapeHtml(tx("populationLabel"))}</th><td>${escapeHtml(formatNumber(left.population, getLocale()))}</td><td>${escapeHtml(formatNumber(right.population, getLocale()))}</td></tr>
-        <tr><th>${escapeHtml(tx("areaLabel"))}</th><td>${escapeHtml(formatNumber(left.area, getLocale()))}</td><td>${escapeHtml(formatNumber(right.area, getLocale()))}</td></tr>
-        <tr><th>${escapeHtml(tx("gdpLabel"))}</th><td>${escapeHtml(money(left.gdp))}</td><td>${escapeHtml(money(right.gdp))}</td></tr>
-        <tr><th>${escapeHtml(tx("gdpCapitaLabel"))}</th><td>${escapeHtml(money(left.gdpPerCapita))}</td><td>${escapeHtml(money(right.gdpPerCapita))}</td></tr>
+        <tr><th>${escapeHtml(tx("populationLabel"))}</th><td>${escapeHtml(formatPopulation(left.population))}</td><td>${escapeHtml(formatPopulation(right.population))}</td></tr>
+        <tr><th>${escapeHtml(tx("areaLabel"))}</th><td>${escapeHtml(formatArea(left.area))}</td><td>${escapeHtml(formatArea(right.area))}</td></tr>
+        <tr><th>${escapeHtml(tx("gdpLabel"))}</th><td>${escapeHtml(formatGdp(left.gdp))}</td><td>${escapeHtml(formatGdp(right.gdp))}</td></tr>
+        <tr><th>${escapeHtml(tx("gdpCapitaLabel"))}</th><td>${escapeHtml(formatGdpCapita(left.gdpPerCapita))}</td><td>${escapeHtml(formatGdpCapita(right.gdpPerCapita))}</td></tr>
       </tbody>
     </table>
     <ol class="learn-rank">
-      ${rows.slice(0, 40).map((country, index) => `<li><button type="button" data-open="${country.id}"><span>${index + 1}. ${escapeHtml(countryName(country))}</span><strong>${escapeHtml(sort === "gdp" || sort === "gdpPerCapita" ? money(country[sort]) : formatNumber(country[sort], getLocale()))}</strong></button></li>`).join("")}
+      ${rows.slice(0, 40).map((country, index) => `<li><button type="button" data-open="${country.id}"><span>${index + 1}. ${escapeHtml(countryName(country))}</span><strong>${escapeHtml(rankValue(country, sort))}</strong></button></li>`).join("")}
     </ol>
   `;
+}
+
+function rankValue(country, sort) {
+  if (sort === "gdp") return formatGdp(country.gdp);
+  if (sort === "gdpPerCapita") return formatGdpCapita(country.gdpPerCapita);
+  if (sort === "area") return formatArea(country.area);
+  return formatPopulation(country.population);
 }
 
 function countryOptions(selected) {
