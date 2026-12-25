@@ -1362,8 +1362,7 @@ async function ensurePassportStories() {
 
 async function applyTheme() {
   if (theme === "passportColor") await ensurePassportStories();
-  paintMap();
-  paintLegend();
+  renderLearn();
 }
 
 function paintLegend() {
