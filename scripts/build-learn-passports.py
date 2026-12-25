@@ -87,7 +87,7 @@ for cid in NAVY:
     COLOR_OF.setdefault(cid, "navy")
 
 SPECIAL_COLOR = {
-    "JP": "crimson", "TW": "green", "ID": "red", "NZ": "black", "CH": "red", "GB": "navy",
+    "JP": "crimson", "TW": "green", "ID": "teal", "NZ": "black", "CH": "red", "GB": "navy",
     "CN": "crimson", "SG": "red", "TH": "maroon", "VN": "green", "MY": "red", "NO": "red",
     "IS": "navy", "LI": "navy", "MC": "red", "SM": "burgundy", "VA": "red", "AD": "burgundy",
     "AL": "burgundy", "BA": "navy", "ME": "burgundy", "MK": "burgundy", "RS": "burgundy",
@@ -112,8 +112,8 @@ SPECIAL_COLOR = {
     "YE": "green", "JO": "green", "IQ": "green", "SY": "navy", "LB": "navy", "PS": "green",
     "IR": "green", "AF": "green", "PK": "green", "BD": "green", "MV": "green",
     "IN": "navy", "LK": "navy", "NP": "navy", "BT": "navy", "MM": "navy", "TH": "maroon",
-    "KH": "navy", "LA": "navy", "VN": "green", "MY": "red", "SG": "red", "BN": "green",
-    "PH": "navy", "TL": "navy", "ID": "red", "CN": "crimson", "KP": "navy", "KR": "navy",
+    "KH": "burgundy", "LA": "navy", "VN": "navy", "MY": "red", "SG": "red", "BN": "red",
+    "PH": "maroon", "TL": "burgundy", "ID": "teal", "CN": "crimson", "KP": "navy", "KR": "navy",
     "JP": "crimson", "TW": "green", "MN": "navy", "KZ": "navy", "UZ": "green", "TM": "green",
     "KG": "navy", "TJ": "green", "AZ": "navy", "AM": "navy", "GE": "navy",
     "IL": "navy", "CY": "burgundy", "MT": "burgundy", "TR": "burgundy",
@@ -161,6 +161,19 @@ GROUP_STORY = {
         "The blue cover is a classic diplomatic colour used to distinguish the national passport.",
         "藍色封面是經典的外交證件顏色，用來辨識國家護照。",
     ),
+}
+
+COVER_FILE = {
+    "GB": "File:British Passport 122025.svg",
+    "CA": "File:Canadian passport (official; 2023).svg",
+    "GQ": "File:Equatorial Guinean passport.jpg",
+    "GR": "File:Greek Passport (2006).svg",
+    "UY": "File:Pasaporte de la República Oriental del Uruguay-2015.png",
+    "ZA": "File:Passport of South Africa.jpg",
+    "AM": "File:Armenia Passport.svg",
+    "GT": "File:Guatemalan passport.jpg",
+    "MK": "File:Macedonain Passport.jpg",
+    "PY": "File:PARAGUAY PASSPORT PIC.webp",
 }
 
 OVERRIDES = {
@@ -360,6 +373,8 @@ def main():
             "emblemStory": emblem,
             "emblemStoryZh": emblem_zh,
         }
+        if cid in COVER_FILE:
+            out[cid]["coverFile"] = COVER_FILE[cid]
     dest = ROOT / "public/data/learn-passports.json"
     dest.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print(f"wrote {dest} count={len(out)} missing={missing}")

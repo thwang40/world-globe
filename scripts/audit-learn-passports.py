@@ -45,7 +45,7 @@ def wiki(params: dict) -> dict:
 
 def usable_cover(src: str) -> bool:
     return bool(src) and not re.search(
-        r"Flag_of|flag_of|Visa_requirements|Commons-logo|EPassport[_-]?logo|Us-passport|PassportMeme|\.oga|\.ogg|icon\.png|colonial passport",
+        r"Flag_of|flag_of|Visa_requirements|Commons-logo|EPassport[_-]?logo|Us-passport|PassportMeme|\.oga|\.ogg|icon\.png|colonial passport|coat[_ ]of[_ ]arms|data-page|biographical|specimen|especimen|proposed|former[_ ]cover|passport[_ ]types|New_paraguayan_passport",
         src,
         re.I,
     )
@@ -55,7 +55,7 @@ def score_image(title: str) -> int:
     name = str(title or "")
     if not re.search(r"passport|passaport|reisepass|pasaporte|護照", name, re.I):
         return -1
-    if re.search(r"flag|visa|logo|commons|symbol|map|stamp|interior|biopage|page \d|voting|refugee|certificate of identity|dominion|us-passport|meme|\.oga|\.ogg|icon|colonial", name, re.I):
+    if re.search(r"flag|visa|logo|commons|symbol|map|stamp|interior|biopage|page \d|voting|refugee|certificate of identity|dominion|us-passport|meme|\.oga|\.ogg|icon|colonial|coat of arms|data-page|biographical|specimen|especimen|proposed|former cover|passport types|sample", name, re.I):
         return -1
     score = 1
     if re.search(r"cover|front|outside", name, re.I):
