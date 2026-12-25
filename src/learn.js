@@ -1,7 +1,7 @@
 import tzlookup from "tz-lookup";
 import { asset, escapeHtml, formatNumber, haversine } from "./format.js";
 import { getLocale } from "./i18n.js";
-import { createLearnMap, destroyLearnMap, focusLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
+import { createLearnMap, destroyLearnMap, focusLearnPlace, highlightLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
 import { bindLearnSpeech, learnSpeechState, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
 
 const PROGRESS_KEY = "wge-learn-progress";
@@ -81,6 +81,9 @@ const TEXT = {
     nextCity: "Next",
     closeDetail: "Close",
     exploreHere: "Explore in 3D & Street View",
+    backToCountry: "← Back to {name}",
+    showMap: "Show map",
+    hideMap: "Show details",
     markLearned: "Mark as learned",
     marked: "Learned",
     compareOther: "Compare with another country",
@@ -203,6 +206,9 @@ const TEXT = {
     nextCity: "下一座",
     closeDetail: "關閉",
     exploreHere: "飛去這座城市看 3D 與街景",
+    backToCountry: "← 返回{name}",
+    showMap: "看地圖",
+    hideMap: "看介紹",
     markLearned: "標記為已認識",
     marked: "已認識",
     compareOther: "雙國對比",
@@ -456,7 +462,10 @@ function placeRecord(country, index) {
     };
   }
   const city = country.otherCities.cities[index];
-  return { kind: "city", index, ...city };
+  const geography = zh() ? city.detail?.geographyZh : city.detail?.geography;
+  const setting = city.setting || (geography ? String(geography).split(zh() ? "。" : ".")[0] : "");
+  const settingZh = city.settingZh || (city.detail?.geographyZh ? String(city.detail.geographyZh).split("。")[0] : "");
+  return { kind: "city", index, ...city, setting, settingZh };
 }
 
 function detailPlaces(country) {
@@ -845,6 +854,24 @@ function paintMap() {
   }
   paintLearnMap(colors);
   selectCountryOnMap(selectedId);
+  highlightOpenPlace();
+}
+
+function mapPad() {
+  if (window.innerWidth <= 860) {
+    const sheet = detailIndex != null && !document.querySelector("#learn-detail")?.classList.contains("is-collapsed");
+    return { top: 52, right: 20, bottom: sheet ? Math.round(window.innerHeight * 0.46) : 28, left: 20 };
+  }
+  const side = document.querySelector(".learn-side")?.getBoundingClientRect().width || 380;
+  const panel = document.querySelector("#learn-detail:not([hidden])")?.getBoundingClientRect().width || 0;
+  return { top: 64, right: 36, bottom: 36, left: Math.max(28, Math.round(panel - side + 20)) };
+}
+
+function highlightOpenPlace() {
+  if (detailIndex == null) return;
+  const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
+  const place = country ? placeRecord(country, detailIndex) : null;
+  if (place?.lat) highlightLearnPlace(place.lat, place.lng, mapPad());
 }
 
 function ramp(part) {
@@ -1042,9 +1069,8 @@ function placeTime(lat, lng) {
 function openDetail(country, key) {
   stopLearnSpeech();
   detailIndex = key === "capital" ? -1 : Number(key);
-  const place = placeRecord(country, detailIndex);
-  if (place?.lat) focusLearnPlace(place.lat, place.lng);
   renderDetail();
+  highlightOpenPlace();
 }
 
 function closeDetail() {
@@ -1061,6 +1087,7 @@ function renderDetail() {
   if (detailIndex == null || !country) {
     host.hidden = true;
     host.innerHTML = "";
+    host.classList.remove("is-collapsed");
     return;
   }
   const place = placeRecord(country, detailIndex);
@@ -1072,23 +1099,25 @@ function renderDetail() {
   const order = places.map((item) => item.key);
   const at = order.indexOf(currentKey);
   host.hidden = false;
+  const setting = zh() ? place.settingZh || place.setting : place.setting || place.settingZh;
   host.innerHTML = `
-    <div class="learn-detail-backdrop" data-close-detail></div>
-    <article class="learn-detail-panel" role="dialog" aria-modal="true">
+    <article class="learn-detail-panel" role="dialog" aria-modal="false">
       <header class="learn-detail-top">
-        <div>
-          <p class="learn-kicker">${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</p>
-          <h2>${escapeHtml(name)}${other && other !== name ? ` <span>${escapeHtml(other)}</span>` : ""}</h2>
-        </div>
+        <button type="button" class="learn-detail-back" data-close-detail>${escapeHtml(tx("backToCountry", { name: countryName(country) }))}</button>
+        <button type="button" class="learn-detail-map" data-detail-map>${escapeHtml(host.classList.contains("is-collapsed") ? tx("hideMap") : tx("showMap"))}</button>
         <button type="button" class="learn-detail-close" data-close-detail aria-label="${escapeHtml(tx("closeDetail"))}">✕</button>
       </header>
+      <div class="learn-detail-title">
+        <p class="learn-kicker">${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</p>
+        <h2>${escapeHtml(name)}${other && other !== name ? ` <span>${escapeHtml(other)}</span>` : ""}</h2>
+      </div>
       <div class="learn-detail-tabs">
         ${places.map((item) => `<button type="button" data-detail-tab="${item.key}" class="${item.key === currentKey ? "is-on" : ""}">${escapeHtml(item.label)}<small>${escapeHtml(item.badge)}</small></button>`).join("")}
       </div>
       <div class="learn-detail-meta">
         <span class="learn-role-tag">${escapeHtml(place.kind === "capital" ? tx("capitalBadge") : zh() ? place.roleZh : place.role)}</span>
         <span>${escapeHtml(tx("aboutPeople", { n: formatNumber(place.population, getLocale()) }))}</span>
-        <span>${escapeHtml(zh() ? place.settingZh || country.capitalInfo.settingZh : place.setting || country.capitalInfo.setting)}</span>
+        ${setting ? `<span>${escapeHtml(setting)}</span>` : ""}
         <span>${escapeHtml(tx("localTime"))} ${escapeHtml(placeTime(place.lat, place.lng))}</span>
       </div>
       ${listenBarHtml("modal")}
@@ -1114,6 +1143,12 @@ function renderDetail() {
     </article>
   `;
   host.querySelectorAll("[data-close-detail]").forEach((node) => node.addEventListener("click", closeDetail));
+  host.querySelector("[data-detail-map]")?.addEventListener("click", () => {
+    host.classList.toggle("is-collapsed");
+    renderDetail();
+    highlightOpenPlace();
+    resizeLearnMap();
+  });
   host.querySelectorAll("[data-detail-tab]").forEach((button) => button.addEventListener("click", () => openDetail(country, button.dataset.detailTab)));
   host.querySelector("[data-listen]")?.addEventListener("click", () => startLearnSpeech(speechItems(country, "modal")));
   host.querySelector("[data-detail-explore]")?.addEventListener("click", () => {
