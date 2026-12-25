@@ -9,6 +9,9 @@ import { enrichWikiPlace, loadWikiCity, searchWikiCities } from "./learn-wiki.js
 const PROGRESS_KEY = "wge-learn-progress";
 const QUIZ_KEY = "wge-learn-quiz";
 const SHOW_TW_KEY = "wge-learn-show-taiwan";
+const SIDE_WIDTH_KEY = "wge-learn-side-width";
+const SIDE_WIDTH_DEFAULT = 380;
+const SIDE_WIDTH_MIN = 300;
 const TAIPEI = { lat: 25.033, lng: 121.5654, zone: "Asia/Taipei" };
 const CONTINENTS = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"];
 const THEMES = ["progress", "population", "area", "gdpCapita", "gdp", "continent", "language", "religion"];
@@ -59,6 +62,10 @@ const TEXT = {
     famousFor: "Famous for",
     funFact: "Surprising fact",
     flavorTitle: "Country flavor",
+    flagStory: "Flag story",
+    flagOrigin: "Origin & adoption",
+    flagSymbols: "Colors & symbols",
+    resizePanel: "Drag to resize the panel. Double-click to reset.",
     capitalSpotlight: "Capital spotlight",
     capitalPop: "City / metro population",
     setting: "Setting",
@@ -204,6 +211,10 @@ const TEXT = {
     famousFor: "招牌名產與強項",
     funFact: "趣味冷知識",
     flavorTitle: "國家特色",
+    flagStory: "國旗由來",
+    flagOrigin: "歷史由來",
+    flagSymbols: "顏色與圖案象徵",
+    resizePanel: "拖曳可調整面板寬度，雙擊恢復預設。",
     capitalSpotlight: "首都介紹",
     capitalPop: "城市／都會人口",
     setting: "地理位置",
@@ -375,6 +386,8 @@ let wikiStatus = "";
 let wikiToken = 0;
 let enrichToken = 0;
 let enrichPage = null;
+let flagStories = {};
+let sideWidth = SIDE_WIDTH_DEFAULT;
 
 const CONTINENT_FILE = {
   Asia: "asia",
@@ -458,6 +471,29 @@ function heroHtml(country) {
         <p class="learn-hero-hook">${sentenceHtml("country-hook", hook)}</p>
       </div>
     </div>
+  `;
+}
+
+function flagStoryHtml(country) {
+  const flag = flagStories[country?.id];
+  if (!flag) return "";
+  const origin = zh() ? flag.originZh : flag.origin;
+  const symbols = zh() ? flag.symbolsZh : flag.symbols;
+  return `
+    <section class="learn-flag-story" data-listen-section="flag">
+      <div class="learn-section-head">
+        <h3>${escapeHtml(tx("flagStory"))}</h3>
+        ${sectionListenBtn("flag")}
+      </div>
+      <div class="learn-flag-story-top">
+        <img src="https://flagcdn.com/w160/${country.iso2.toLowerCase()}.png" alt="" width="92" height="62" />
+        <p>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</p>
+      </div>
+      <h4>${escapeHtml(tx("flagOrigin"))}</h4>
+      <p>${sentenceHtml("flag-origin", origin)}</p>
+      <h4>${escapeHtml(tx("flagSymbols"))}</h4>
+      <p>${sentenceHtml("flag-symbols", symbols)}</p>
+    </section>
   `;
 }
 
@@ -733,12 +769,27 @@ function speechItems(country, section = "all") {
     for (const [key, text] of blocks) items.push(...spokenSentences("modal", key, text || ""));
     return items;
   }
+  if (section === "flag") {
+    const flag = flagStories[country.id];
+    if (flag) {
+      items.push(...spokenSentences("flag", "flag-origin", zh() ? flag.originZh : flag.origin));
+      items.push(...spokenSentences("flag", "flag-symbols", zh() ? flag.symbolsZh : flag.symbols));
+    }
+    return items;
+  }
   if (section === "all" || section === "country") {
     const flavor = flavorOf(country);
     items.push(...spokenSentences("country", "country-name", countryName(country)));
     items.push(...spokenSentences("country", "country-hook", flavorText(flavor, "hook") || (zh() ? country.highlightZh : country.highlight)));
     if (flavor?.greeting) {
       items.push(...spokenSentences("country", "country-hello", `${flavor.greeting.native}. ${flavor.greeting.roman}. ${zh() ? flavor.greeting.meaningZh : flavor.greeting.meaning}`));
+    }
+    if (section === "all") {
+      const flag = flagStories[country.id];
+      if (flag) {
+        items.push(...spokenSentences("flag", "flag-origin", zh() ? flag.originZh : flag.origin));
+        items.push(...spokenSentences("flag", "flag-symbols", zh() ? flag.symbolsZh : flag.symbols));
+      }
     }
     flavorList(flavor, "food").forEach((item, index) => {
       items.push(...spokenSentences("country", `country-food-${index}`, item));
@@ -858,14 +909,16 @@ function writeQuiz() {
 
 export async function loadLearnData() {
   if (countries.length) return;
-  const [list, shapes] = await Promise.all([
+  const [list, shapes, , flags] = await Promise.all([
     fetch(asset("data/learn-countries.json")).then((response) => response.json()),
     fetch(asset("data/learn-countries.geojson")).then((response) => response.json()),
     loadLearnFlavor(),
+    fetch(asset("data/learn-flags.json")).then((response) => response.json()).catch(() => ({})),
   ]);
   countries = list;
   byId = new Map(list.map((country) => [country.id, country]));
   geo = shapes;
+  flagStories = flags || {};
   readProgress();
   readQuiz();
   readShowTaiwan();
@@ -905,6 +958,7 @@ export function mountLearn(options = {}) {
         <div id="learn-panel" class="learn-panel"></div>
       </aside>
       <div id="learn-detail" class="learn-detail" hidden></div>
+      <div id="learn-split" class="learn-split" role="separator" aria-orientation="vertical" tabindex="0"></div>
       <div class="learn-map-wrap">
         <div class="learn-theme">
           <label><span id="learn-theme-label"></span>
@@ -919,6 +973,7 @@ export function mountLearn(options = {}) {
   `;
   bindLearn(root);
   bindLearnSpeech(root);
+  bindLearnSplit(root);
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeDetail();
   });
@@ -979,6 +1034,72 @@ export function refreshLearn() {
   if (detailIndex != null && detailIndex !== "wiki" && country) void enrichOpenPlace(country);
 }
 
+function clampSideWidth(width) {
+  const max = Math.max(SIDE_WIDTH_MIN, Math.round(window.innerWidth * 0.65));
+  return Math.max(SIDE_WIDTH_MIN, Math.min(max, Math.round(width)));
+}
+
+function applySideWidth(width, persist = false) {
+  sideWidth = clampSideWidth(width);
+  document.querySelector("#learn-view")?.style.setProperty("--learn-side-width", `${sideWidth}px`);
+  if (persist) {
+    try {
+      localStorage.setItem(SIDE_WIDTH_KEY, String(sideWidth));
+    } catch {
+      /* private mode */
+    }
+  }
+  resizeLearnMap();
+  highlightOpenPlace();
+}
+
+function readSideWidth() {
+  try {
+    const raw = Number(localStorage.getItem(SIDE_WIDTH_KEY));
+    sideWidth = Number.isFinite(raw) && raw > 0 ? raw : SIDE_WIDTH_DEFAULT;
+  } catch {
+    sideWidth = SIDE_WIDTH_DEFAULT;
+  }
+  applySideWidth(sideWidth);
+}
+
+function bindLearnSplit(root) {
+  readSideWidth();
+  const split = root.querySelector("#learn-split");
+  const shell = root.querySelector(".learn-shell");
+  if (!split || !shell) return;
+  split.setAttribute("aria-label", tx("resizePanel"));
+  split.title = tx("resizePanel");
+  let dragging = false;
+  const onMove = (event) => {
+    if (!dragging) return;
+    applySideWidth(event.clientX - shell.getBoundingClientRect().left);
+  };
+  const onUp = () => {
+    if (!dragging) return;
+    dragging = false;
+    split.classList.remove("is-dragging");
+    shell.classList.remove("is-resizing");
+    applySideWidth(sideWidth, true);
+    window.removeEventListener("pointermove", onMove);
+    window.removeEventListener("pointerup", onUp);
+  };
+  split.addEventListener("pointerdown", (event) => {
+    if (window.innerWidth <= 860) return;
+    event.preventDefault();
+    dragging = true;
+    split.classList.add("is-dragging");
+    shell.classList.add("is-resizing");
+    split.setPointerCapture?.(event.pointerId);
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerup", onUp);
+  });
+  split.addEventListener("dblclick", () => applySideWidth(SIDE_WIDTH_DEFAULT, true));
+  window.addEventListener("resize", () => {
+    applySideWidth(sideWidth);
+  });
+}
+
 function bindLearn(root) {
   root.querySelector("#learn-theme").addEventListener("change", (event) => {
     theme = event.target.value;
@@ -1030,6 +1151,11 @@ function paintLearnChrome() {
     button.textContent = tx(labels[button.dataset.panel]);
     button.setAttribute("aria-selected", button.dataset.panel === panel ? "true" : "false");
   });
+  const split = root.querySelector("#learn-split");
+  if (split) {
+    split.setAttribute("aria-label", tx("resizePanel"));
+    split.title = tx("resizePanel");
+  }
   const select = root.querySelector("#learn-theme");
   const themeKeys = {
     progress: "progressTheme",
@@ -1212,6 +1338,7 @@ function cardHtml(country) {
         ${country.id === "TW" ? "" : `<label class="learn-show-tw"><input type="checkbox" data-show-tw ${showTaiwan ? "checked" : ""} /><span>${escapeHtml(tx("showTaiwan"))}</span></label>`}
       </header>
       ${greetingHtml(country)}
+      ${flagStoryHtml(country)}
       <dl class="learn-stats">
         <div><dt>${escapeHtml(tx("capital"))}</dt><dd>${escapeHtml(capitalName(country))}</dd></div>
         <div><dt>${escapeHtml(tx("localTime"))}</dt><dd id="learn-clock">${escapeHtml(localTime(country))}</dd></div>
@@ -1746,6 +1873,7 @@ function dailyHtml() {
       <p class="learn-kicker">${escapeHtml(tx("dailyTour"))}</p>
       ${heroHtml(country)}
       ${greetingHtml(country)}
+      ${flagStoryHtml(country)}
       <section class="learn-step" data-listen-section="country">
         <div class="learn-section-head">
           <p class="learn-step-label">${escapeHtml(tx("stepCountry"))}</p>
