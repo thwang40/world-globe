@@ -1,7 +1,8 @@
 import tzlookup from "tz-lookup";
 import { asset, escapeHtml, formatNumber, haversine } from "./format.js";
 import { getLocale } from "./i18n.js";
-import { createLearnMap, destroyLearnMap, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnHover, setLearnPick } from "./learn-map.js";
+import { createLearnMap, destroyLearnMap, focusLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnHover, setLearnPick } from "./learn-map.js";
+import { bindLearnSpeech, learnSpeechState, speechAvailable, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
 
 const PROGRESS_KEY = "wge-learn-progress";
 const QUIZ_KEY = "wge-learn-quiz";
@@ -58,6 +59,17 @@ const TEXT = {
     exploreCapital: "Explore Capital in 3D & Street View",
     stepCountry: "Step 1 · Meet the country",
     stepCapital: "Step 2 · Meet the capital",
+    stepCities: "Step 3 · Other major cities",
+    otherCities: "Other major cities",
+    cityStateNote: "This is a city-state, so these are notable districts or areas.",
+    listenAll: "Listen",
+    listenSection: "Listen",
+    pause: "Pause",
+    resume: "Resume",
+    stop: "Stop",
+    speed: "Speed",
+    speechUnavailable: "Voice reading is not available in this browser.",
+    exploreCity: "3D & Street View",
     markLearned: "Mark as learned",
     marked: "Learned",
     compareOther: "Compare with another country",
@@ -158,6 +170,17 @@ const TEXT = {
     exploreCapital: "飛去首都看 3D 與街景",
     stepCountry: "第一步：認識國家",
     stepCapital: "第二步：認識首都",
+    stepCities: "第三步：其他重要城市",
+    otherCities: "其他重要城市",
+    cityStateNote: "這裡是城邦或小島國家，以下介紹重要城區或地區。",
+    listenAll: "語音導覽",
+    listenSection: "朗讀",
+    pause: "暫停",
+    resume: "繼續",
+    stop: "停止",
+    speed: "速度",
+    speechUnavailable: "這個瀏覽器無法使用語音朗讀。",
+    exploreCity: "看 3D 與街景",
     markLearned: "標記為已認識",
     marked: "已認識",
     compareOther: "雙國對比",
@@ -302,6 +325,116 @@ function capitalPin(country) {
   };
 }
 
+function cityPins(country) {
+  return (country?.otherCities?.cities || []).map((city) => ({
+    lat: city.lat,
+    lng: city.lng,
+    name: zh() ? city.nameZh || city.name : city.name,
+  }));
+}
+
+function selectCountryOnMap(id) {
+  const country = byId.get(id);
+  selectLearnCountry(id, capitalPin(country), cityPins(country));
+}
+
+function listenBarHtml() {
+  const state = learnSpeechState();
+  if (!speechAvailable()) return `<p class="learn-speech-miss">${escapeHtml(tx("speechUnavailable"))}</p>`;
+  return `
+    <div class="learn-listen">
+      <button type="button" class="learn-listen-all" data-listen="all">🔊 ${escapeHtml(tx("listenAll"))}</button>
+      <div id="learn-listen-bar" class="learn-listen-bar" ${state.active ? "" : "hidden"}>
+        <button type="button" data-listen-pause data-pause-label="${escapeHtml(tx("pause"))}" data-resume-label="${escapeHtml(tx("resume"))}">${escapeHtml(state.paused ? tx("resume") : tx("pause"))}</button>
+        <button type="button" data-listen-stop>${escapeHtml(tx("stop"))}</button>
+        <label>${escapeHtml(tx("speed"))}
+          <select data-listen-speed>
+            ${[0.85, 1, 1.25].map((value) => `<option value="${value}" ${state.rate === value ? "selected" : ""}>${value}×</option>`).join("")}
+          </select>
+        </label>
+      </div>
+    </div>
+  `;
+}
+
+function sectionListenBtn(section) {
+  if (!speechAvailable()) return "";
+  return `<button type="button" class="learn-listen-mini" data-listen="${section}" aria-label="${escapeHtml(tx("listenSection"))}">🔊</button>`;
+}
+
+function citiesHtml(country) {
+  const block = country?.otherCities;
+  const cities = block?.cities || [];
+  if (!cities.length) return "";
+  const note = zh() ? block.noteZh || block.note : block.note;
+  return `
+    <section class="learn-cities" data-listen-section="cities">
+      <div class="learn-section-head">
+        <p class="learn-kicker">${escapeHtml(tx("otherCities"))}</p>
+        ${sectionListenBtn("cities")}
+      </div>
+      ${note ? `<p class="learn-city-note">${escapeHtml(note)}</p>` : ""}
+      <div class="learn-city-list">
+        ${cities.map((city, index) => {
+          const name = zh() ? city.nameZh || city.name : city.name;
+          const other = zh() ? city.name : city.nameZh;
+          return `
+            <article class="learn-city" data-city-focus="${index}">
+              <header>
+                <h4>${escapeHtml(name)}${other && other !== name ? ` <span>${escapeHtml(other)}</span>` : ""}</h4>
+                <em>${escapeHtml(zh() ? city.roleZh || city.role : city.role)}</em>
+              </header>
+              <p class="learn-city-pop">${escapeHtml(tx("aboutPeople", { n: formatNumber(city.population, getLocale()) }))}</p>
+              <p>${escapeHtml(zh() ? city.introZh : city.intro)}</p>
+              <button type="button" class="learn-city-go" data-explore-city="${index}">${escapeHtml(tx("exploreCity"))}</button>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    </section>
+  `;
+}
+
+function joinSpeech(bits) {
+  return bits
+    .filter(Boolean)
+    .map((bit) => String(bit).replace(/[。.]+$/g, ""))
+    .join(zh() ? "。" : ". ");
+}
+
+function speechItems(country, section = "all") {
+  const taiwan = byId.get("TW");
+  const items = [];
+  if (section === "all" || section === "country") {
+    const bits = [countryName(country), zh() ? country.highlightZh : country.highlight];
+    if (country.id !== "TW" && taiwan) {
+      bits.push(tx("compareTw"));
+      bits.push(`${tx("areaRatio")}，${ratioText(country.area, taiwan.area)}`);
+      bits.push(`${tx("popRatio")}，${ratioText(country.population, taiwan.population)}`);
+      bits.push(`${tx("incomeRatio")}，${ratioText(country.gdpPerCapita, taiwan.gdpPerCapita)}`);
+    }
+    items.push({ section: "country", text: joinSpeech(bits) });
+  }
+  if (section === "all" || section === "capital") {
+    const info = country.capitalInfo;
+    if (info) {
+      const places = (info.places || []).map((place) => (zh() ? place.nameZh : place.name)).join(zh() ? "、" : ", ");
+      items.push({
+        section: "capital",
+        text: joinSpeech([zh() ? info.nameZh : info.name, zh() ? info.settingZh : info.setting, zh() ? info.introZh : info.intro, places]),
+      });
+    }
+  }
+  if (section === "all" || section === "cities") {
+    const block = country.otherCities;
+    const cities = block?.cities || [];
+    const note = zh() ? block?.noteZh : block?.note;
+    const bits = [note, ...cities.map((city) => `${zh() ? city.nameZh : city.name}${zh() ? "，" : ", "}${zh() ? city.roleZh : city.role}. ${zh() ? city.introZh : city.intro}`)];
+    items.push({ section: "cities", text: joinSpeech(bits) });
+  }
+  return items;
+}
+
 function capitalHtml(country) {
   const info = country?.capitalInfo;
   if (!info) return "";
@@ -311,7 +444,10 @@ function capitalHtml(country) {
   const places = Array.isArray(info.places) ? info.places : [];
   return `
     <section class="learn-capital">
-      <p class="learn-kicker">${escapeHtml(tx("capitalSpotlight"))}</p>
+      <div class="learn-section-head">
+        <p class="learn-kicker">${escapeHtml(tx("capitalSpotlight"))}</p>
+        ${sectionListenBtn("capital")}
+      </div>
       <h3>${escapeHtml(name)}${otherName && otherName !== name ? ` <span>${escapeHtml(otherName)}</span>` : ""}</h3>
       <dl class="learn-capital-meta">
         <div><dt>${escapeHtml(tx("capitalPop"))}</dt><dd>${escapeHtml(tx("aboutPeople", { n: formatNumber(info.population, getLocale()) }))}</dd></div>
@@ -447,6 +583,7 @@ export function mountLearn(options = {}) {
     </div>
   `;
   bindLearn(root);
+  bindLearnSpeech(root);
   createLearnMap(document.querySelector("#learn-map"), geo);
   setLearnPick((id) => {
     if (quiz?.type === "map" && !quiz.answered) answerQuiz(id);
@@ -477,12 +614,14 @@ export function showLearn(countryId) {
 }
 
 export function hideLearn() {
+  stopLearnSpeech();
   const view = document.querySelector("#learn-view");
   if (view) view.hidden = true;
 }
 
 export function refreshLearn() {
   if (!mounted) return;
+  stopLearnSpeech();
   paintLearnChrome();
   renderLearn();
   paintMap();
@@ -620,7 +759,7 @@ function paintMap() {
     }
   }
   paintLearnMap(colors);
-  selectLearnCountry(selectedId, capitalPin(byId.get(selectedId)));
+  selectCountryOnMap(selectedId);
 }
 
 function ramp(part) {
@@ -661,10 +800,11 @@ function renderLearn() {
 
 function openCountry(id, fly = true) {
   if (!byId.has(id)) return;
+  if (selectedId !== id) stopLearnSpeech();
   selectedId = id;
   panel = "card";
   renderLearn();
-  if (fly) selectLearnCountry(id, capitalPin(byId.get(id)));
+  if (fly) selectCountryOnMap(id);
   const hash = `#/learn/${id}`;
   if (window.location.hash !== hash) history.replaceState(null, "", hash);
 }
@@ -675,6 +815,7 @@ function cardHtml(country) {
   const learnedOn = learned.has(country.id);
   return `
     <article class="learn-card">
+      ${listenBarHtml()}
       <header>
         <img src="https://flagcdn.com/w80/${country.iso2.toLowerCase()}.png" alt="" width="48" height="32" />
         <div class="learn-card-title">
@@ -696,11 +837,15 @@ function cardHtml(country) {
         <div><dt>${escapeHtml(tx("currency"))}</dt><dd>${escapeHtml(currencyText(country))}</dd></div>
       </dl>
       ${country.id === "TW" ? "" : compareHtml(country, taiwan)}
-      <section>
-        <h3>${escapeHtml(tx("highlights"))}</h3>
+      <section data-listen-section="country">
+        <div class="learn-section-head">
+          <h3>${escapeHtml(tx("highlights"))}</h3>
+          ${sectionListenBtn("country")}
+        </div>
         <p>${escapeHtml(zh() ? country.highlightZh : country.highlight)}</p>
       </section>
-      ${capitalHtml(country)}
+      <div data-listen-section="capital">${capitalHtml(country)}</div>
+      ${citiesHtml(country)}
       <div class="learn-actions">
         <button type="button" data-learn-act="toggle">${escapeHtml(learnedOn ? tx("marked") : tx("markLearned"))}</button>
         <button type="button" data-learn-act="compare">${escapeHtml(tx("compareOther"))}</button>
@@ -882,6 +1027,7 @@ function currentDaily() {
 }
 
 function openDaily() {
+  stopLearnSpeech();
   panel = "daily";
   selectedId = currentDaily().id;
   renderLearn();
@@ -892,16 +1038,30 @@ function dailyHtml() {
   const question = quiz?.daily ? quiz : null;
   return `
     <article class="learn-card">
+      ${listenBarHtml()}
       <p class="learn-kicker">${escapeHtml(tx("dailyTour"))}</p>
       <h2>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</h2>
-      <section class="learn-step">
-        <p class="learn-step-label">${escapeHtml(tx("stepCountry"))}</p>
+      <section class="learn-step" data-listen-section="country">
+        <div class="learn-section-head">
+          <p class="learn-step-label">${escapeHtml(tx("stepCountry"))}</p>
+          ${sectionListenBtn("country")}
+        </div>
         <p>${escapeHtml(zh() ? country.highlightZh : country.highlight)}</p>
         ${country.id === "TW" ? "" : compareHtml(country, byId.get("TW"))}
       </section>
-      <section class="learn-step">
-        <p class="learn-step-label">${escapeHtml(tx("stepCapital"))}</p>
+      <section class="learn-step" data-listen-section="capital">
+        <div class="learn-section-head">
+          <p class="learn-step-label">${escapeHtml(tx("stepCapital"))}</p>
+          ${sectionListenBtn("capital")}
+        </div>
         ${capitalHtml(country)}
+      </section>
+      <section class="learn-step" data-listen-section="cities">
+        <div class="learn-section-head">
+          <p class="learn-step-label">${escapeHtml(tx("stepCities"))}</p>
+          ${sectionListenBtn("cities")}
+        </div>
+        ${citiesHtml(country)}
       </section>
       <section>
         <h3>${escapeHtml(tx("check"))}</h3>
@@ -1027,6 +1187,22 @@ function bindPanel(host) {
     writeShowTaiwan();
     renderLearn();
   });
+  host.querySelectorAll("[data-listen]").forEach((button) => button.addEventListener("click", () => {
+    const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
+    if (!country) return;
+    startLearnSpeech(speechItems(country, button.dataset.listen));
+  }));
+  host.querySelectorAll("[data-city-focus]").forEach((card) => card.addEventListener("click", (event) => {
+    if (event.target.closest("button")) return;
+    const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
+    const city = country?.otherCities?.cities?.[Number(card.dataset.cityFocus)];
+    if (city) focusLearnPlace(city.lat, city.lng);
+  }));
+  host.querySelectorAll("[data-explore-city]").forEach((button) => button.addEventListener("click", () => {
+    const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
+    const city = country?.otherCities?.cities?.[Number(button.dataset.exploreCity)];
+    if (country && city) onExplore?.(country, { lat: city.lat, lng: city.lng });
+  }));
 }
 
 function onAction(action) {
@@ -1121,6 +1297,7 @@ function shuffle(list) {
 }
 
 export function destroyLearn() {
+  stopLearnSpeech();
   window.clearInterval(clockTimer);
   destroyLearnMap();
   mounted = false;

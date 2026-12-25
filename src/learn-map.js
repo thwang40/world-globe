@@ -11,19 +11,21 @@ let ready = false;
 let hoverId = "";
 let selectedId = "";
 let capital = null;
+let cities = [];
 let capitalMarker = null;
+let cityMarkers = [];
 let onPick = null;
 let onHover = null;
 
 export function destroyLearnMap() {
-  capitalMarker?.remove();
-  capitalMarker = null;
+  clearMarkers();
   map?.remove();
   map = null;
   ready = false;
   hoverId = "";
   selectedId = "";
   capital = null;
+  cities = [];
 }
 
 export function resizeLearnMap() {
@@ -38,30 +40,60 @@ export function setLearnHover(handler) {
   onHover = handler;
 }
 
-export function selectLearnCountry(id, nextCapital = null) {
+export function selectLearnCountry(id, nextCapital = null, nextCities = []) {
   selectedId = id || "";
   capital = nextCapital && Number.isFinite(nextCapital.lat) && Number.isFinite(nextCapital.lng) ? nextCapital : null;
+  cities = Array.isArray(nextCities) ? nextCities.filter((city) => Number.isFinite(city?.lat) && Number.isFinite(city?.lng)) : [];
   if (!ready || !map?.getLayer("learn-selected")) return;
   map.setFilter("learn-selected", ["==", ["get", "id"], selectedId || "__none__"]);
-  paintCapitalPin();
+  paintPins();
   if (selectedId) {
     const feature = map.querySourceFeatures("learn-countries").find((item) => item.properties?.id === selectedId);
-    const center = featureCenter(feature);
-    if (center) map.easeTo({ center, duration: 500, essential: true });
+    const bounds = featureBounds(feature);
+    if (bounds) map.fitBounds(bounds, { padding: 56, duration: 550, maxZoom: 5.6, essential: true });
   }
 }
 
-function paintCapitalPin() {
+export function focusLearnPlace(lat, lng) {
+  if (!ready || !map || !Number.isFinite(lat) || !Number.isFinite(lng)) return;
+  map.easeTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 5.4), duration: 650, essential: true });
+  cityMarkers.forEach((marker) => {
+    const point = marker.getLngLat();
+    const on = Math.abs(point.lat - lat) < 0.02 && Math.abs(point.lng - lng) < 0.02;
+    marker.getElement().classList.toggle("is-on", on);
+  });
+  capitalMarker?.getElement().classList.toggle("is-on", Boolean(capital && Math.abs(capital.lat - lat) < 0.02 && Math.abs(capital.lng - lng) < 0.02));
+}
+
+function clearMarkers() {
   capitalMarker?.remove();
   capitalMarker = null;
-  if (!map || !capital) return;
+  cityMarkers.forEach((marker) => marker.remove());
+  cityMarkers = [];
+}
+
+function makePin(kind, name) {
   const pin = document.createElement("div");
-  pin.className = "learn-capital-pin";
+  pin.className = kind === "capital" ? "learn-capital-pin" : "learn-city-pin";
   pin.innerHTML = `<i></i><em></em>`;
-  pin.querySelector("em").textContent = capital.name || "";
-  capitalMarker = new maplibregl.Marker({ element: pin, anchor: "bottom" })
-    .setLngLat([capital.lng, capital.lat])
-    .addTo(map);
+  pin.querySelector("em").textContent = name || "";
+  return pin;
+}
+
+function paintPins() {
+  clearMarkers();
+  if (!map) return;
+  if (capital) {
+    capitalMarker = new maplibregl.Marker({ element: makePin("capital", capital.name), anchor: "bottom" })
+      .setLngLat([capital.lng, capital.lat])
+      .addTo(map);
+  }
+  for (const city of cities) {
+    const marker = new maplibregl.Marker({ element: makePin("city", city.name), anchor: "bottom" })
+      .setLngLat([city.lng, city.lat])
+      .addTo(map);
+    cityMarkers.push(marker);
+  }
 }
 
 export function paintLearnMap(colors) {
@@ -83,7 +115,7 @@ export function createLearnMap(container, geojson) {
     center: [12, 18],
     zoom: 1.35,
     minZoom: 1,
-    maxZoom: 6,
+    maxZoom: 8,
     attributionControl: true,
     renderWorldCopies: false,
   });
@@ -136,7 +168,7 @@ export function createLearnMap(container, geojson) {
       if (id) onPick?.(id);
     });
     map.resize();
-    if (selectedId) selectLearnCountry(selectedId, capital);
+    if (selectedId) selectLearnCountry(selectedId, capital, cities);
   });
 }
 
@@ -152,4 +184,31 @@ function featureCenter(feature) {
     lat += point[1];
   }
   return [lng / ring.length, lat / ring.length];
+}
+
+function featureBounds(feature) {
+  const geometry = feature?.geometry;
+  if (!geometry) return null;
+  const points = [];
+  const walk = (node) => {
+    if (!Array.isArray(node) || !node.length) return;
+    if (typeof node[0] === "number") points.push(node);
+    else node.forEach(walk);
+  };
+  walk(geometry.coordinates);
+  if (!points.length) return null;
+  let minLng = points[0][0];
+  let maxLng = points[0][0];
+  let minLat = points[0][1];
+  let maxLat = points[0][1];
+  for (const [lng, lat] of points) {
+    minLng = Math.min(minLng, lng);
+    maxLng = Math.max(maxLng, lng);
+    minLat = Math.min(minLat, lat);
+    maxLat = Math.max(maxLat, lat);
+  }
+  return [
+    [minLng, minLat],
+    [maxLng, maxLat],
+  ];
 }
