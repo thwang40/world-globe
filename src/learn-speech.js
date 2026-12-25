@@ -8,6 +8,7 @@ let rate = 1;
 let active = false;
 let paused = false;
 let section = "";
+let activeId = "";
 let voicesReady = false;
 
 function synth() {
@@ -55,14 +56,42 @@ export function normalizeSpeech(text) {
     .trim();
 }
 
-function paintSpeechChrome() {
+export function splitSentences(text) {
+  const held = [];
+  let raw = String(text || "").replace(/\s+/g, " ").trim();
+  if (!raw) return [];
+  raw = raw.replace(/\d+\.\d+/g, (match) => {
+    held.push(match);
+    return `§${held.length - 1}§`;
+  });
+  raw = raw.replace(/\b(?:Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|etc|e\.g|i\.e)\./gi, (match) => {
+    held.push(match);
+    return `§${held.length - 1}§`;
+  });
+  const parts = raw.split(/(?<=[。！？；!?]|[.!?](?=\s|$))/);
+  return parts
+    .map((part) => part.replace(/§(\d+)§/g, (_, id) => held[Number(id)] || "").trim())
+    .filter(Boolean);
+}
+
+export function paintSpeechChrome() {
+  document.querySelectorAll(".learn-sentence.is-speaking").forEach((node) => node.classList.remove("is-speaking"));
   document.querySelectorAll("[data-listen-section]").forEach((node) => {
     node.classList.toggle("is-reading", active && node.dataset.listenSection === section);
   });
-  const bar = document.querySelector("#learn-listen-bar");
-  if (bar) bar.hidden = !active;
-  const pause = document.querySelector("[data-listen-pause]");
-  if (pause) pause.textContent = paused ? pause.dataset.resumeLabel : pause.dataset.pauseLabel;
+  if (active && activeId) {
+    const node = document.querySelector(`[data-sentence="${CSS.escape(activeId)}"]`);
+    if (node) {
+      node.classList.add("is-speaking");
+      node.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+  }
+  document.querySelectorAll("[data-listen-bar]").forEach((bar) => {
+    bar.hidden = !active;
+  });
+  document.querySelectorAll("[data-listen-pause]").forEach((pause) => {
+    pause.textContent = paused ? pause.dataset.resumeLabel : pause.dataset.pauseLabel;
+  });
 }
 
 function speakNext() {
@@ -72,7 +101,8 @@ function speakNext() {
     return;
   }
   const item = queue[index];
-  section = item.section;
+  section = item.section || "";
+  activeId = item.id || "";
   paintSpeechChrome();
   const utterance = new SpeechSynthesisUtterance(normalizeSpeech(item.text));
   utterance.lang = getLocale() === "zh-TW" ? "zh-TW" : "en-US";
@@ -92,12 +122,33 @@ function speakNext() {
   engine.speak(utterance);
 }
 
+function expandQueue(items) {
+  const sentences = [];
+  for (const item of items || []) {
+    if (item?.id && item?.text && !item.sentences) {
+      sentences.push({ id: item.id, section: item.section || "", text: item.text });
+      continue;
+    }
+    const parts = item?.sentences?.length ? item.sentences : splitSentences(item?.text);
+    parts.forEach((part, i) => {
+      const text = typeof part === "string" ? part : part.text;
+      if (!text) return;
+      sentences.push({
+        id: (typeof part === "object" && part.id) || item.ids?.[i] || `${item.section || "s"}-${sentences.length}`,
+        section: item.section || "",
+        text,
+      });
+    });
+  }
+  return sentences;
+}
+
 export function startLearnSpeech(items) {
   const engine = synth();
   if (!engine) return false;
   ensureVoices();
   stopLearnSpeech();
-  queue = (items || []).filter((item) => item?.text);
+  queue = expandQueue(items);
   if (!queue.length) return false;
   index = 0;
   active = true;
@@ -126,6 +177,7 @@ export function stopLearnSpeech() {
   queue = [];
   index = 0;
   section = "";
+  activeId = "";
   try {
     engine?.cancel();
   } catch {
@@ -144,7 +196,7 @@ export function setLearnSpeechRate(next) {
 }
 
 export function learnSpeechState() {
-  return { active, paused, rate, section, available: speechAvailable() };
+  return { active, paused, rate, section, activeId, available: speechAvailable() };
 }
 
 export function bindLearnSpeech(root) {
