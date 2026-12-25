@@ -67,12 +67,32 @@ function fitSelectedCountry() {
 }
 
 export function focusLearnPlace(lat, lng) {
+  highlightLearnPlace(lat, lng);
+}
+
+export function highlightLearnPlace(lat, lng, padding) {
   if (!ready || !map || !Number.isFinite(lat) || !Number.isFinite(lng)) return;
-  map.easeTo({ center: [lng, lat], zoom: Math.max(map.getZoom(), 5.4), duration: 650, essential: true });
+  markActivePin(lat, lng);
+  const feature =
+    countryGeo?.features?.find((item) => item.properties?.id === selectedId) ||
+    map.querySourceFeatures("learn-countries").find((item) => item.properties?.id === selectedId);
+  const bounds = featureBounds(feature);
+  if (bounds) {
+    map.fitBounds(bounds, {
+      padding: padding || { top: 56, right: 40, bottom: 40, left: 40 },
+      duration: 650,
+      maxZoom: 6.2,
+      essential: true,
+    });
+  } else {
+    map.easeTo({ center: [lng, lat], duration: 650, essential: true });
+  }
+}
+
+function markActivePin(lat, lng) {
   cityMarkers.forEach((marker) => {
     const point = marker.getLngLat();
-    const on = Math.abs(point.lat - lat) < 0.02 && Math.abs(point.lng - lng) < 0.02;
-    marker.getElement().classList.toggle("is-on", on);
+    marker.getElement().classList.toggle("is-on", Math.abs(point.lat - lat) < 0.02 && Math.abs(point.lng - lng) < 0.02);
   });
   capitalMarker?.getElement().classList.toggle("is-on", Boolean(capital && Math.abs(capital.lat - lat) < 0.02 && Math.abs(capital.lng - lng) < 0.02));
 }
