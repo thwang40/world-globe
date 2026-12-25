@@ -15,7 +15,15 @@ const SIDE_WIDTH_DEFAULT = 380;
 const SIDE_WIDTH_MIN = 300;
 const TAIPEI = { lat: 25.033, lng: 121.5654, zone: "Asia/Taipei" };
 const CONTINENTS = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"];
-const THEMES = ["progress", "population", "area", "gdpCapita", "gdp", "continent", "language", "religion"];
+const THEMES = ["progress", "population", "area", "gdpCapita", "gdp", "continent", "language", "religion", "passportColor"];
+const PASSPORT_FAMILIES = ["red", "blue", "green", "black"];
+const PASSPORT_FAMILY_COLOR = {
+  red: "#a62639",
+  blue: "#245394",
+  green: "#1e7a4c",
+  black: "#272b33",
+};
+const PASSPORT_FAMILY_MUTED = "#d5ddd8";
 
 const TEXT = {
   en: {
@@ -35,6 +43,11 @@ const TEXT = {
     continentTheme: "Continent",
     language: "Main language group",
     religion: "Main religion",
+    passportColorTheme: "Passport cover color",
+    passportRed: "Red",
+    passportBlue: "Blue",
+    passportGreen: "Green",
+    passportBlack: "Black",
     card: "Country",
     quiz: "Quiz",
     rankings: "Rankings & compare",
@@ -189,6 +202,11 @@ const TEXT = {
     continentTheme: "洲別",
     language: "主要語言",
     religion: "主要宗教",
+    passportColorTheme: "護照顏色",
+    passportRed: "紅色系",
+    passportBlue: "藍色系",
+    passportGreen: "綠色系",
+    passportBlack: "黑色系",
     card: "國家",
     quiz: "小測驗",
     rankings: "排行與對比",
@@ -377,6 +395,7 @@ let learned = new Set();
 let showTaiwan = true;
 let quizState = { score: 0, streak: 0, best: 0, missed: [], correctIds: [] };
 let theme = "progress";
+let passportFamilyFilter = "";
 let panel = "card";
 let selectedId = "";
 let continentFilter = "";
@@ -1086,7 +1105,7 @@ export function mountLearn(options = {}) {
     if (!tip) return;
     const country = byId.get(id);
     tip.hidden = !country;
-    tip.textContent = country ? `${country.flag} ${countryName(country)}` : "";
+    tip.textContent = country ? hoverTipText(country) : "";
   });
   paintLearnChrome();
   renderLearn();
@@ -1196,6 +1215,14 @@ function bindLearnSplit(root) {
 function bindLearn(root) {
   root.querySelector("#learn-theme").addEventListener("change", (event) => {
     theme = event.target.value;
+    if (theme !== "passportColor") passportFamilyFilter = "";
+    void applyTheme();
+  });
+  root.querySelector("#learn-legend").addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-passport-family]");
+    if (!button || theme !== "passportColor") return;
+    const family = button.dataset.passportFamily;
+    passportFamilyFilter = passportFamilyFilter === family ? "" : family;
     paintMap();
     paintLegend();
   });
@@ -1259,6 +1286,7 @@ function paintLearnChrome() {
     continent: "continentTheme",
     language: "language",
     religion: "religion",
+    passportColor: "passportColorTheme",
   };
   select.innerHTML = THEMES.map((key) => `<option value="${key}">${escapeHtml(tx(themeKeys[key]))}</option>`).join("");
   select.value = theme;
@@ -1283,6 +1311,61 @@ function paintProgress() {
   }).join("");
 }
 
+function passportInfo(countryId) {
+  return passportStories[countryId] || passportOf({ id: countryId });
+}
+
+function passportFamilyOf(countryId) {
+  const name = String(passportInfo(countryId)?.coverColorName || "").toLowerCase();
+  if (!name) return "";
+  if (name.includes("black") || name.includes("brown")) return "black";
+  if (name.includes("green") || name.includes("teal")) return "green";
+  if (name.includes("blue") || name.includes("navy")) return "blue";
+  if (name.includes("red") || name.includes("burgundy") || name.includes("maroon") || name.includes("crimson")) return "red";
+  return "";
+}
+
+function passportFamilyCounts() {
+  const counts = { red: 0, blue: 0, green: 0, black: 0 };
+  for (const country of countries) {
+    const family = passportFamilyOf(country.id);
+    if (family) counts[family] += 1;
+  }
+  return counts;
+}
+
+function passportColorLabel(countryId) {
+  const info = passportInfo(countryId);
+  if (!info) return "";
+  return zh() ? info.coverColorNameZh || info.coverColorName : info.coverColorName;
+}
+
+function hoverTipText(country) {
+  const base = `${country.flag} ${countryName(country)}`;
+  if (theme !== "passportColor") return base;
+  const color = passportColorLabel(country.id);
+  return color ? `${base} · ${color}` : base;
+}
+
+function passportThemeHint(country) {
+  if (theme !== "passportColor") return "";
+  const color = passportColorLabel(country.id);
+  if (!color) return "";
+  return `<p class="learn-passport-map-hint">${escapeHtml(tx("passportColorTheme"))}: ${escapeHtml(color)}</p>`;
+}
+
+async function ensurePassportStories() {
+  if (Object.keys(passportStories).length) return passportStories;
+  passportStories = (await loadLearnPassports()) || {};
+  return passportStories;
+}
+
+async function applyTheme() {
+  if (theme === "passportColor") await ensurePassportStories();
+  paintMap();
+  paintLegend();
+}
+
 function paintLegend() {
   const box = document.querySelector("#learn-legend");
   if (!box) return;
@@ -1298,6 +1381,15 @@ function paintLegend() {
     const key = theme === "language" ? "langGroup" : "religionGroup";
     const groups = [...new Set(countries.map((country) => country[key]))];
     box.innerHTML = groups.map((name) => `<span><i style="background:${hashColor(name)}"></i>${escapeHtml(groupName(name))}</span>`).join("");
+    return;
+  }
+  if (theme === "passportColor") {
+    const counts = passportFamilyCounts();
+    box.innerHTML = PASSPORT_FAMILIES.map((family) => {
+      const on = passportFamilyFilter === family ? " is-on" : "";
+      const pressed = passportFamilyFilter === family ? "true" : "false";
+      return `<button type="button" class="learn-legend-filter${on}" data-passport-family="${family}" aria-pressed="${pressed}"><i style="background:${PASSPORT_FAMILY_COLOR[family]}"></i>${escapeHtml(tx(`passport${family[0].toUpperCase()}${family.slice(1)}`))} (${counts[family]})</button>`;
+    }).join("");
     return;
   }
   const values = countries.map((country) => numeric(country)).filter((value) => value != null).sort((a, b) => a - b);
@@ -1323,6 +1415,12 @@ function paintMap() {
     else if (theme === "continent") colors[country.id] = CONTINENT_COLOR[country.continent] || "#d5ddd8";
     else if (theme === "language") colors[country.id] = hashColor(country.langGroup);
     else if (theme === "religion") colors[country.id] = hashColor(country.religionGroup);
+    else if (theme === "passportColor") {
+      const family = passportFamilyOf(country.id);
+      if (!family) colors[country.id] = PASSPORT_FAMILY_MUTED;
+      else if (passportFamilyFilter && passportFamilyFilter !== family) colors[country.id] = PASSPORT_FAMILY_MUTED;
+      else colors[country.id] = PASSPORT_FAMILY_COLOR[family];
+    }
     else {
       const value = numeric(country);
       if (!Number.isFinite(value) || max === min) colors[country.id] = "#d5ddd8";
@@ -1427,6 +1525,7 @@ function cardHtml(country) {
         <div class="learn-card-title">
           <h2>${escapeHtml(country.flag)} ${escapeHtml(countryName(country))}</h2>
           <p>${escapeHtml(zh() ? country.name : country.nameZh)} · ${escapeHtml(country.iso3)}</p>
+          ${passportThemeHint(country)}
         </div>
         ${country.id === "TW" ? "" : `<label class="learn-show-tw"><input type="checkbox" data-show-tw ${showTaiwan ? "checked" : ""} /><span>${escapeHtml(tx("showTaiwan"))}</span></label>`}
       </header>
@@ -1965,6 +2064,7 @@ function dailyHtml() {
     <article class="learn-card">
       ${listenBarHtml()}
       <p class="learn-kicker">${escapeHtml(tx("dailyTour"))}</p>
+      ${passportThemeHint(country)}
       ${heroHtml(country)}
       ${greetingHtml(country)}
       ${flagStoryHtml(country)}

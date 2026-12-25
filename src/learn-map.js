@@ -20,6 +20,7 @@ let onPick = null;
 let onHover = null;
 let onPin = null;
 let selectedAccent = "#e2a53a";
+let lastColors = null;
 
 export function destroyLearnMap() {
   map?.remove();
@@ -32,6 +33,7 @@ export function destroyLearnMap() {
   wikiPin = null;
   activePlace = null;
   countryGeo = null;
+  lastColors = null;
 }
 
 export function resizeLearnMap() {
@@ -224,9 +226,10 @@ function bindPlaceClicks() {
 }
 
 export function paintLearnMap(colors) {
-  if (!ready || !map?.getLayer("learn-fill")) return;
+  lastColors = colors || lastColors;
+  if (!ready || !map?.getLayer("learn-fill") || !lastColors) return;
   const expression = ["match", ["get", "id"]];
-  for (const [id, color] of Object.entries(colors)) expression.push(id, color);
+  for (const [id, color] of Object.entries(lastColors)) expression.push(id, color);
   expression.push("#d5ddd8");
   map.setPaintProperty("learn-fill", "fill-color", expression);
 }
@@ -279,6 +282,7 @@ export function createLearnMap(container, geojson) {
     });
     addPlaceLayers();
     bindPlaceClicks();
+    if (lastColors) paintLearnMap(lastColors);
     map.on("mousemove", "learn-fill", (event) => {
       const pins = map.queryRenderedFeatures(event.point, { layers: ["learn-place-dot", "learn-place-label", "learn-place-label-active"] });
       if (pins.length) {
