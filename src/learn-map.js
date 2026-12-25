@@ -12,6 +12,7 @@ let hoverId = "";
 let selectedId = "";
 let capital = null;
 let cities = [];
+let countryGeo = null;
 let capitalMarker = null;
 let cityMarkers = [];
 let onPick = null;
@@ -26,6 +27,7 @@ export function destroyLearnMap() {
   selectedId = "";
   capital = null;
   cities = [];
+  countryGeo = null;
 }
 
 export function resizeLearnMap() {
@@ -47,11 +49,16 @@ export function selectLearnCountry(id, nextCapital = null, nextCities = []) {
   if (!ready || !map?.getLayer("learn-selected")) return;
   map.setFilter("learn-selected", ["==", ["get", "id"], selectedId || "__none__"]);
   paintPins();
-  if (selectedId) {
-    const feature = map.querySourceFeatures("learn-countries").find((item) => item.properties?.id === selectedId);
-    const bounds = featureBounds(feature);
-    if (bounds) map.fitBounds(bounds, { padding: 56, duration: 550, maxZoom: 5.6, essential: true });
-  }
+  if (selectedId) fitSelectedCountry();
+}
+
+function fitSelectedCountry() {
+  if (!ready || !map || !selectedId) return;
+  const feature =
+    countryGeo?.features?.find((item) => item.properties?.id === selectedId) ||
+    map.querySourceFeatures("learn-countries").find((item) => item.properties?.id === selectedId);
+  const bounds = featureBounds(feature);
+  if (bounds) map.fitBounds(bounds, { padding: 56, duration: 550, maxZoom: 5.6, essential: true });
 }
 
 export function focusLearnPlace(lat, lng) {
@@ -105,6 +112,7 @@ export function paintLearnMap(colors) {
 }
 
 export function createLearnMap(container, geojson) {
+  countryGeo = geojson || countryGeo;
   if (map) {
     map.resize();
     return;
