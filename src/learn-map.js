@@ -5,6 +5,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 maplibregl.setWorkerUrl(maplibreWorkerUrl);
 
 const STYLE = "https://tiles.openfreemap.org/styles/positron";
+const EMPTY = { type: "FeatureCollection", features: [] };
 
 let map = null;
 let ready = false;
@@ -12,15 +13,14 @@ let hoverId = "";
 let selectedId = "";
 let capital = null;
 let cities = [];
+let wikiPin = null;
+let activePlace = null;
 let countryGeo = null;
-let capitalMarker = null;
-let cityMarkers = [];
 let onPick = null;
 let onHover = null;
 let onPin = null;
 
 export function destroyLearnMap() {
-  clearMarkers();
   map?.remove();
   map = null;
   ready = false;
@@ -28,6 +28,8 @@ export function destroyLearnMap() {
   selectedId = "";
   capital = null;
   cities = [];
+  wikiPin = null;
+  activePlace = null;
   countryGeo = null;
 }
 
@@ -47,10 +49,11 @@ export function setLearnPinPick(handler) {
   onPin = handler;
 }
 
-export function selectLearnCountry(id, nextCapital = null, nextCities = []) {
+export function selectLearnCountry(id, nextCapital = null, nextCities = [], nextWiki = null) {
   selectedId = id || "";
   capital = nextCapital && Number.isFinite(nextCapital.lat) && Number.isFinite(nextCapital.lng) ? nextCapital : null;
   cities = Array.isArray(nextCities) ? nextCities.filter((city) => Number.isFinite(city?.lat) && Number.isFinite(city?.lng)) : [];
+  wikiPin = nextWiki && Number.isFinite(nextWiki.lat) && Number.isFinite(nextWiki.lng) ? nextWiki : null;
   if (!ready || !map?.getLayer("learn-selected")) return;
   map.setFilter("learn-selected", ["==", ["get", "id"], selectedId || "__none__"]);
   paintPins();
@@ -72,7 +75,8 @@ export function focusLearnPlace(lat, lng) {
 
 export function highlightLearnPlace(lat, lng, padding) {
   if (!ready || !map || !Number.isFinite(lat) || !Number.isFinite(lng)) return;
-  markActivePin(lat, lng);
+  activePlace = { lat, lng };
+  paintPins();
   const feature =
     countryGeo?.features?.find((item) => item.properties?.id === selectedId) ||
     map.querySourceFeatures("learn-countries").find((item) => item.properties?.id === selectedId);
@@ -89,52 +93,125 @@ export function highlightLearnPlace(lat, lng, padding) {
   }
 }
 
-function markActivePin(lat, lng) {
-  cityMarkers.forEach((marker) => {
-    const point = marker.getLngLat();
-    marker.getElement().classList.toggle("is-on", Math.abs(point.lat - lat) < 0.02 && Math.abs(point.lng - lng) < 0.02);
+function isActive(lat, lng) {
+  return Boolean(activePlace && Math.abs(activePlace.lat - lat) < 0.02 && Math.abs(activePlace.lng - lng) < 0.02);
+}
+
+function placesGeojson() {
+  const features = [];
+  if (capital) {
+    features.push({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: [capital.lng, capital.lat] },
+      properties: { kind: "capital", index: -1, name: capital.name || "", active: isActive(capital.lat, capital.lng) ? 1 : 0 },
+    });
+  }
+  cities.forEach((city, index) => {
+    features.push({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: [city.lng, city.lat] },
+      properties: { kind: "city", index, name: city.name || "", active: isActive(city.lat, city.lng) ? 1 : 0 },
+    });
   });
-  capitalMarker?.getElement().classList.toggle("is-on", Boolean(capital && Math.abs(capital.lat - lat) < 0.02 && Math.abs(capital.lng - lng) < 0.02));
-}
-
-function clearMarkers() {
-  capitalMarker?.remove();
-  capitalMarker = null;
-  cityMarkers.forEach((marker) => marker.remove());
-  cityMarkers = [];
-}
-
-function makePin(kind, name) {
-  const pin = document.createElement("div");
-  pin.className = kind === "capital" ? "learn-capital-pin" : "learn-city-pin";
-  pin.innerHTML = `<i></i><em></em>`;
-  pin.querySelector("em").textContent = name || "";
-  return pin;
+  if (wikiPin) {
+    features.push({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: [wikiPin.lng, wikiPin.lat] },
+      properties: { kind: "wiki", index: -2, name: wikiPin.name || "", active: 1 },
+    });
+  }
+  return { type: "FeatureCollection", features };
 }
 
 function paintPins() {
-  clearMarkers();
-  if (!map) return;
-  if (capital) {
-    const pin = makePin("capital", capital.name);
-    pin.addEventListener("click", (event) => {
-      event.stopPropagation();
-      onPin?.("capital", -1);
-    });
-    capitalMarker = new maplibregl.Marker({ element: pin, anchor: "bottom" })
-      .setLngLat([capital.lng, capital.lat])
-      .addTo(map);
-  }
-  cities.forEach((city, index) => {
-    const pin = makePin("city", city.name);
-    pin.addEventListener("click", (event) => {
-      event.stopPropagation();
-      onPin?.("city", index);
-    });
-    const marker = new maplibregl.Marker({ element: pin, anchor: "bottom" })
-      .setLngLat([city.lng, city.lat])
-      .addTo(map);
-    cityMarkers.push(marker);
+  if (!map?.getSource("learn-places")) return;
+  map.getSource("learn-places").setData(placesGeojson());
+}
+
+function addPlaceLayers() {
+  if (!map || map.getSource("learn-places")) return;
+  map.addSource("learn-places", { type: "geojson", data: EMPTY });
+  map.addLayer({
+    id: "learn-place-dot",
+    type: "circle",
+    source: "learn-places",
+    paint: {
+      "circle-radius": ["case", ["==", ["get", "active"], 1], 8, ["==", ["get", "kind"], "capital"], 7, 5.5],
+      "circle-color": [
+        "case",
+        ["==", ["get", "active"], 1],
+        "#e2a53a",
+        ["==", ["get", "kind"], "wiki"],
+        "#0f5c62",
+        ["==", ["get", "kind"], "capital"],
+        "#c2410c",
+        "#1f6f8b",
+      ],
+      "circle-stroke-width": 2,
+      "circle-stroke-color": "#ffffff",
+    },
+  });
+  map.addLayer({
+    id: "learn-place-label",
+    type: "symbol",
+    source: "learn-places",
+    filter: ["!=", ["get", "active"], 1],
+    layout: {
+      "text-field": ["get", "name"],
+      "text-font": ["Noto Sans Regular"],
+      "text-size": 11,
+      "text-offset": [0, 1.05],
+      "text-anchor": "top",
+      "text-optional": true,
+      "text-allow-overlap": false,
+      "text-ignore-placement": false,
+      "symbol-sort-key": ["case", ["==", ["get", "kind"], "capital"], 0, 1],
+    },
+    paint: {
+      "text-color": "#14202b",
+      "text-halo-color": "#fffdf8",
+      "text-halo-width": 1.5,
+    },
+  });
+  map.addLayer({
+    id: "learn-place-label-active",
+    type: "symbol",
+    source: "learn-places",
+    filter: ["==", ["get", "active"], 1],
+    layout: {
+      "text-field": ["get", "name"],
+      "text-font": ["Noto Sans Bold"],
+      "text-size": 12,
+      "text-offset": [0, 1.15],
+      "text-anchor": "top",
+      "text-allow-overlap": true,
+      "text-ignore-placement": true,
+    },
+    paint: {
+      "text-color": "#ffffff",
+      "text-halo-color": "#14202b",
+      "text-halo-width": 1.8,
+    },
+  });
+}
+
+function bindPlaceClicks() {
+  const pickPin = (event) => {
+    const feature = event.features?.[0];
+    if (!feature) return;
+    event.preventDefault();
+    const kind = feature.properties?.kind;
+    const index = Number(feature.properties?.index);
+    onPin?.(kind, index);
+  };
+  map.on("click", "learn-place-dot", pickPin);
+  map.on("click", "learn-place-label", pickPin);
+  map.on("click", "learn-place-label-active", pickPin);
+  map.on("mouseenter", "learn-place-dot", () => {
+    map.getCanvas().style.cursor = "pointer";
+  });
+  map.on("mouseleave", "learn-place-dot", () => {
+    map.getCanvas().style.cursor = hoverId ? "pointer" : "";
   });
 }
 
@@ -192,7 +269,14 @@ export function createLearnMap(container, geojson) {
       paint: { "line-color": "#e2a53a", "line-width": 2.4 },
       filter: ["==", ["get", "id"], selectedId || "__none__"],
     });
+    addPlaceLayers();
+    bindPlaceClicks();
     map.on("mousemove", "learn-fill", (event) => {
+      const pins = map.queryRenderedFeatures(event.point, { layers: ["learn-place-dot", "learn-place-label", "learn-place-label-active"] });
+      if (pins.length) {
+        map.getCanvas().style.cursor = "pointer";
+        return;
+      }
       const id = event.features?.[0]?.properties?.id || "";
       map.getCanvas().style.cursor = id ? "pointer" : "";
       if (id === hoverId) return;
@@ -207,26 +291,14 @@ export function createLearnMap(container, geojson) {
       onHover?.("", null);
     });
     map.on("click", "learn-fill", (event) => {
+      const pins = map.queryRenderedFeatures(event.point, { layers: ["learn-place-dot", "learn-place-label", "learn-place-label-active"] });
+      if (pins.length) return;
       const id = event.features?.[0]?.properties?.id;
       if (id) onPick?.(id);
     });
     map.resize();
-    if (selectedId) selectLearnCountry(selectedId, capital, cities);
+    if (selectedId) selectLearnCountry(selectedId, capital, cities, wikiPin);
   });
-}
-
-function featureCenter(feature) {
-  const geometry = feature?.geometry;
-  if (!geometry) return null;
-  const ring = geometry.type === "Polygon" ? geometry.coordinates[0] : geometry.coordinates?.[0]?.[0];
-  if (!ring?.length) return null;
-  let lng = 0;
-  let lat = 0;
-  for (const point of ring) {
-    lng += point[0];
-    lat += point[1];
-  }
-  return [lng / ring.length, lat / ring.length];
 }
 
 function featureBounds(feature) {

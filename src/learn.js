@@ -1,8 +1,9 @@
 import tzlookup from "tz-lookup";
-import { asset, escapeHtml, formatNumber, haversine } from "./format.js";
+import { asset, escapeHtml, formatCoord, formatNumber, haversine } from "./format.js";
 import { getLocale } from "./i18n.js";
 import { createLearnMap, destroyLearnMap, focusLearnPlace, highlightLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
 import { bindLearnSpeech, learnSpeechState, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
+import { enrichWikiPlace, loadWikiCity, searchWikiCities } from "./learn-wiki.js";
 
 const PROGRESS_KEY = "wge-learn-progress";
 const QUIZ_KEY = "wge-learn-quiz";
@@ -61,7 +62,20 @@ const TEXT = {
     stepCapital: "Step 2 · Meet the capital",
     stepCities: "Step 3 · Other major cities",
     otherCities: "Other major cities",
+    cityCount: "{n} cities",
     cityStateNote: "This is a city-state, so these are notable districts or areas.",
+    loadingCities: "Loading cities…",
+    wikiSearch: "Search more cities (Wikipedia)",
+    wikiPlaceholder: "City name, e.g. Kagoshima",
+    wikiGo: "Search",
+    wikiSearching: "Searching Wikipedia…",
+    wikiNone: "No Wikipedia city matched that name.",
+    wikiFail: "Wikipedia search is unavailable right now.",
+    wikiBadge: "Wikipedia",
+    wikiMore: "More from Wikipedia",
+    wikiRead: "Read full article on Wikipedia",
+    wikiPhoto: "Wikipedia photo",
+    wikiNoCoord: "Wikipedia did not list coordinates for this place.",
     listenAll: "Listen",
     listenSection: "Listen",
     pause: "Pause",
@@ -186,7 +200,20 @@ const TEXT = {
     stepCapital: "第二步：認識首都",
     stepCities: "第三步：其他重要城市",
     otherCities: "其他重要城市",
+    cityCount: "{n} 座城市",
     cityStateNote: "這裡是城邦或小島國家，以下介紹重要城區或地區。",
+    loadingCities: "正在載入城市…",
+    wikiSearch: "查更多城市（維基百科）",
+    wikiPlaceholder: "輸入城市名，例如：鹿兒島",
+    wikiGo: "搜尋",
+    wikiSearching: "正在查維基百科…",
+    wikiNone: "維基百科沒有符合的城市。",
+    wikiFail: "目前無法查詢維基百科。",
+    wikiBadge: "維基百科",
+    wikiMore: "維基百科補充介紹",
+    wikiRead: "在維基百科閱讀完整條目",
+    wikiPhoto: "維基百科照片",
+    wikiNoCoord: "維基百科沒有提供這個地點的座標。",
     listenAll: "語音導覽",
     listenSection: "朗讀",
     pause: "暫停",
@@ -324,6 +351,24 @@ let clockTimer = 0;
 let onExplore = null;
 let mounted = false;
 let detailIndex = null;
+const continentLoads = new Map();
+let cityToken = 0;
+let wikiPlace = null;
+let wikiHits = [];
+let wikiQuery = "";
+let wikiStatus = "";
+let wikiToken = 0;
+let enrichToken = 0;
+let enrichPage = null;
+
+const CONTINENT_FILE = {
+  Asia: "asia",
+  Europe: "europe",
+  Africa: "africa",
+  "North America": "north-america",
+  "South America": "south-america",
+  Oceania: "oceania",
+};
 
 function tx(key, vars) {
   const locale = getLocale() === "zh-TW" ? "zh-TW" : "en";
@@ -362,9 +407,42 @@ function cityPins(country) {
   }));
 }
 
+function wikiPin() {
+  if (detailIndex !== "wiki" || !wikiPlace || !Number.isFinite(wikiPlace.lat) || !Number.isFinite(wikiPlace.lng)) return null;
+  return { lat: wikiPlace.lat, lng: wikiPlace.lng, name: wikiPlace.title };
+}
+
 function selectCountryOnMap(id) {
   const country = byId.get(id);
-  selectLearnCountry(id, capitalPin(country), cityPins(country));
+  selectLearnCountry(id, capitalPin(country), cityPins(country), wikiPin());
+}
+
+async function ensureCountryCities(country) {
+  if (!country) return country;
+  if (country.otherCities?.cities) return country;
+  const file = CONTINENT_FILE[country.continent];
+  if (!file) {
+    country.otherCities = { cities: [] };
+    return country;
+  }
+  if (!continentLoads.has(file)) {
+    continentLoads.set(
+      file,
+      fetch(asset(`data/cities/${file}.json`)).then((response) => {
+        if (!response.ok) throw new Error("cities");
+        return response.json();
+      }),
+    );
+  }
+  try {
+    const data = await continentLoads.get(file);
+    const block = data?.[country.id] || {};
+    country.otherCities = { cities: block.cities || [], note: block.note, noteZh: block.noteZh };
+  } catch {
+    continentLoads.delete(file);
+    country.otherCities = { cities: [] };
+  }
+  return country;
 }
 
 function listenBarHtml(scope = "all") {
@@ -401,15 +479,45 @@ function sectionListenBtn(section) {
   return `<button type="button" class="learn-listen-mini" data-listen="${section}" aria-label="${escapeHtml(tx("listenSection"))}">🔊</button>`;
 }
 
+function wikiSearchHtml() {
+  return `
+    <form class="learn-wiki-search" data-wiki-search>
+      <label>${escapeHtml(tx("wikiSearch"))}
+        <input type="search" name="wiki" value="${escapeHtml(wikiQuery)}" placeholder="${escapeHtml(tx("wikiPlaceholder"))}" autocomplete="off" />
+      </label>
+      <button type="submit">${escapeHtml(tx("wikiGo"))}</button>
+    </form>
+    ${wikiStatus ? `<p class="learn-wiki-status">${escapeHtml(wikiStatus)}</p>` : ""}
+    ${wikiHits.length ? `<ul class="learn-wiki-hits">${wikiHits.map((hit, index) => `
+      <li>
+        <button type="button" data-wiki-hit="${index}">
+          ${hit.thumbnail ? `<img src="${escapeHtml(hit.thumbnail)}" alt="" />` : `<span class="learn-wiki-thumb"></span>`}
+          <span>
+            <strong>${escapeHtml(hit.title)}</strong>
+            <em>${escapeHtml(hit.snippet || hit.description || "")}</em>
+          </span>
+        </button>
+      </li>`).join("")}</ul>` : ""}
+  `;
+}
+
 function citiesHtml(country) {
   const block = country?.otherCities;
-  const cities = block?.cities || [];
-  if (!cities.length) return "";
+  if (!block) {
+    return `
+      <section class="learn-cities">
+        <p class="learn-kicker">${escapeHtml(tx("otherCities"))}</p>
+        <p class="learn-city-note">${escapeHtml(tx("loadingCities"))}</p>
+        ${wikiSearchHtml()}
+      </section>
+    `;
+  }
+  const cities = block.cities || [];
   const note = zh() ? block.noteZh || block.note : block.note;
   return `
     <section class="learn-cities" data-listen-section="cities">
       <div class="learn-section-head">
-        <p class="learn-kicker">${escapeHtml(tx("otherCities"))}</p>
+        <p class="learn-kicker">${escapeHtml(tx("otherCities"))}${cities.length ? ` · ${escapeHtml(tx("cityCount", { n: cities.length }))}` : ""}</p>
         ${sectionListenBtn("cities")}
       </div>
       ${note ? `<p class="learn-city-note">${escapeHtml(note)}</p>` : ""}
@@ -430,6 +538,7 @@ function citiesHtml(country) {
           `;
         }).join("")}
       </div>
+      ${wikiSearchHtml()}
     </section>
   `;
 }
@@ -441,7 +550,28 @@ function joinSpeech(bits) {
     .join(zh() ? "。" : ". ");
 }
 
+function wikiRecord() {
+  if (!wikiPlace) return null;
+  return {
+    kind: "wiki",
+    index: "wiki",
+    name: wikiPlace.title,
+    nameZh: wikiPlace.title,
+    population: null,
+    role: tx("wikiBadge"),
+    roleZh: "維基百科",
+    setting: Number.isFinite(wikiPlace.lat) ? formatCoord(wikiPlace.lat, wikiPlace.lng) : tx("wikiNoCoord"),
+    settingZh: Number.isFinite(wikiPlace.lat) ? formatCoord(wikiPlace.lat, wikiPlace.lng) : tx("wikiNoCoord"),
+    intro: wikiPlace.extract,
+    introZh: wikiPlace.extract,
+    lat: wikiPlace.lat,
+    lng: wikiPlace.lng,
+    detail: { overview: wikiPlace.extract, overviewZh: wikiPlace.extract },
+  };
+}
+
 function placeRecord(country, index) {
+  if (index === "wiki") return wikiRecord();
   if (index === "capital" || index === -1) {
     const info = country.capitalInfo;
     return {
@@ -461,7 +591,8 @@ function placeRecord(country, index) {
       detail: info.detail,
     };
   }
-  const city = country.otherCities.cities[index];
+  const city = country.otherCities?.cities?.[index];
+  if (!city) return wikiRecord() || { kind: "city", index, name: "", nameZh: "", lat: country.lat, lng: country.lng, detail: {} };
   const geography = zh() ? city.detail?.geographyZh : city.detail?.geography;
   const setting = city.setting || (geography ? String(geography).split(zh() ? "。" : ".")[0] : "");
   const settingZh = city.settingZh || (city.detail?.geographyZh ? String(city.detail.geographyZh).split("。")[0] : "");
@@ -469,19 +600,26 @@ function placeRecord(country, index) {
 }
 
 function detailPlaces(country) {
-  return [{ key: "capital", label: zh() ? country.capitalInfo.nameZh : country.capitalInfo.name, badge: tx("capitalBadge") }].concat(
+  const places = [{ key: "capital", label: zh() ? country.capitalInfo.nameZh : country.capitalInfo.name, badge: tx("capitalBadge") }].concat(
     (country.otherCities?.cities || []).map((city, index) => ({
       key: String(index),
       label: zh() ? city.nameZh : city.name,
       badge: zh() ? city.roleZh : city.role,
     })),
   );
+  if (wikiPlace) places.push({ key: "wiki", label: wikiPlace.title, badge: tx("wikiBadge") });
+  return places;
 }
 
 function speechItems(country, section = "all") {
   const taiwan = byId.get("TW");
   const items = [];
   if (section === "modal") {
+    if (detailIndex === "wiki" && wikiPlace) {
+      items.push(...spokenSentences("modal", "modal-wiki-title", wikiPlace.title));
+      items.push(...spokenSentences("modal", "modal-wiki", wikiPlace.extract || ""));
+      return items;
+    }
     const place = placeRecord(country, detailIndex);
     const detail = place.detail || {};
     const blocks = [
@@ -491,6 +629,7 @@ function speechItems(country, section = "all") {
       ["modal-geo", zh() ? detail.geographyZh : detail.geography],
       ...(detail.landmarks || []).map((mark, i) => [`modal-mark-${i}`, `${zh() ? mark.nameZh : mark.name}. ${zh() ? mark.blurbZh : mark.blurb}`]),
     ];
+    if (enrichPage?.extract) blocks.push(["modal-wiki", enrichPage.extract]);
     for (const [key, text] of blocks) items.push(...spokenSentences("modal", key, text || ""));
     return items;
   }
@@ -680,7 +819,8 @@ export function mountLearn(options = {}) {
   setLearnPinPick((kind, index) => {
     const country = byId.get(selectedId);
     if (!country) return;
-    openDetail(country, kind === "capital" ? "capital" : String(index));
+    if (kind === "wiki") openWikiPlace(country, wikiPlace);
+    else openDetail(country, kind === "capital" ? "capital" : String(index));
   });
   setLearnHover((id) => {
     const tip = document.querySelector("#learn-tip");
@@ -719,6 +859,13 @@ export function refreshLearn() {
   paintLearnChrome();
   renderLearn();
   paintMap();
+  const country = currentCountry();
+  if (country && !country.otherCities) {
+    void ensureCountryCities(country).then(() => {
+      if (currentCountry()?.id === country.id) renderLearn();
+    });
+  }
+  if (detailIndex != null && detailIndex !== "wiki" && country) void enrichOpenPlace(country);
 }
 
 function bindLearn(root) {
@@ -870,7 +1017,7 @@ function mapPad() {
 function highlightOpenPlace() {
   if (detailIndex == null) return;
   const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
-  const place = country ? placeRecord(country, detailIndex) : null;
+  const place = country ? placeRecord(country, detailIndex) : wikiRecord();
   if (place?.lat) highlightLearnPlace(place.lat, place.lng, mapPad());
 }
 
@@ -917,6 +1064,10 @@ function openCountry(id, fly = true) {
   if (selectedId !== id) {
     stopLearnSpeech();
     closeDetail();
+    wikiHits = [];
+    wikiQuery = "";
+    wikiStatus = "";
+    wikiPlace = null;
   }
   selectedId = id;
   panel = "card";
@@ -924,6 +1075,13 @@ function openCountry(id, fly = true) {
   if (fly) selectCountryOnMap(id);
   const hash = `#/learn/${id}`;
   if (window.location.hash !== hash) history.replaceState(null, "", hash);
+  const token = ++cityToken;
+  const country = byId.get(id);
+  void ensureCountryCities(country).then(() => {
+    if (token !== cityToken || selectedId !== id) return;
+    renderLearn();
+    if (fly) selectCountryOnMap(id);
+  });
 }
 
 function cardHtml(country) {
@@ -1068,16 +1226,155 @@ function placeTime(lat, lng) {
 
 function openDetail(country, key) {
   stopLearnSpeech();
-  detailIndex = key === "capital" ? -1 : Number(key);
+  enrichPage = null;
+  if (key === "wiki") {
+    detailIndex = "wiki";
+  } else {
+    wikiPlace = null;
+    detailIndex = key === "capital" ? -1 : Number(key);
+  }
   renderDetail();
+  selectCountryOnMap(country.id);
   highlightOpenPlace();
+  if (detailIndex !== "wiki") void enrichOpenPlace(country);
 }
 
 function closeDetail() {
   if (detailIndex == null) return;
   detailIndex = null;
+  wikiPlace = null;
+  enrichPage = null;
   stopLearnSpeech();
   renderDetail();
+  if (selectedId) selectCountryOnMap(selectedId);
+}
+
+function currentCountry() {
+  return byId.get(panel === "daily" ? currentDaily().id : selectedId);
+}
+
+function findBuiltInPlace(country, title) {
+  const needle = String(title || "").toLowerCase();
+  const cap = country?.capitalInfo;
+  const capNames = [cap?.name, cap?.nameZh, country?.capital, country?.capitalZh].filter(Boolean);
+  if (capNames.some((name) => needle.includes(String(name).toLowerCase()) || String(name).toLowerCase().includes(needle))) return "capital";
+  const cities = country?.otherCities?.cities || [];
+  const index = cities.findIndex((city) => [city.name, city.nameZh].filter(Boolean).some((name) => needle.includes(String(name).toLowerCase()) || String(name).toLowerCase() === needle));
+  return index >= 0 ? String(index) : null;
+}
+
+async function runWikiSearch(country, query) {
+  const needle = String(query || "").trim();
+  wikiQuery = needle;
+  wikiHits = [];
+  if (!needle || !country) {
+    wikiStatus = "";
+    renderLearn();
+    renderDetail();
+    return;
+  }
+  const token = ++wikiToken;
+  wikiStatus = tx("wikiSearching");
+  renderLearn();
+  renderDetail();
+  try {
+    const hits = await searchWikiCities(needle, zh() ? country.nameZh || country.name : country.name, zh() ? "zh-TW" : "en");
+    if (token !== wikiToken) return;
+    wikiHits = hits;
+    wikiStatus = hits.length ? "" : tx("wikiNone");
+  } catch {
+    if (token !== wikiToken) return;
+    wikiHits = [];
+    wikiStatus = tx("wikiFail");
+  }
+  renderLearn();
+  renderDetail();
+}
+
+async function openWikiPlace(country, hit) {
+  if (!country || !hit?.title) return;
+  const builtIn = findBuiltInPlace(country, hit.title);
+  if (builtIn) {
+    wikiPlace = null;
+    openDetail(country, builtIn);
+    return;
+  }
+  stopLearnSpeech();
+  wikiStatus = tx("wikiSearching");
+  const token = ++wikiToken;
+  renderDetail();
+  try {
+    const page = await loadWikiCity(hit.title, hit.locale || (zh() ? "zh-TW" : "en"));
+    if (token !== wikiToken) return;
+    wikiPlace = page || hit;
+    wikiStatus = "";
+    detailIndex = "wiki";
+    enrichPage = null;
+    renderLearn();
+    renderDetail();
+    selectCountryOnMap(country.id);
+    highlightOpenPlace();
+  } catch {
+    if (token !== wikiToken) return;
+    wikiStatus = tx("wikiFail");
+    renderLearn();
+    renderDetail();
+  }
+}
+
+async function enrichOpenPlace(country) {
+  if (!country || detailIndex == null || detailIndex === "wiki") return;
+  const token = ++enrichToken;
+  const place = placeRecord(country, detailIndex);
+  try {
+    const page = await enrichWikiPlace({
+      name: place.name,
+      nameZh: place.nameZh,
+      countryName: country.name,
+      countryNameZh: country.nameZh,
+      locale: zh() ? "zh-TW" : "en",
+    });
+    if (token !== enrichToken || detailIndex === "wiki") return;
+    enrichPage = page;
+    paintWikiEnrichment();
+  } catch {
+    /* built-in copy stays visible */
+  }
+}
+
+function paintWikiEnrichment() {
+  const host = document.querySelector("#learn-detail");
+  if (!host || host.hidden || !enrichPage) return;
+  const photo = host.querySelector("[data-wiki-photo]");
+  if (photo && enrichPage.thumbnail) {
+    photo.hidden = false;
+    photo.innerHTML = `<img src="${escapeHtml(enrichPage.thumbnail)}" alt="${escapeHtml(tx("wikiPhoto"))}" />`;
+  }
+  const more = host.querySelector("[data-wiki-more]");
+  if (more && enrichPage.extract) {
+    more.hidden = false;
+    more.innerHTML = `
+      <summary>${escapeHtml(tx("wikiMore"))}</summary>
+      <p>${sentenceHtml("modal-wiki", enrichPage.extract)}</p>
+      ${enrichPage.url ? `<a href="${escapeHtml(enrichPage.url)}" target="_blank" rel="noreferrer">${escapeHtml(tx("wikiRead"))}</a>` : ""}
+    `;
+  }
+}
+
+function bindWikiUi(root) {
+  root.querySelector("[data-wiki-search]")?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const country = currentCountry();
+    const input = event.currentTarget.querySelector("input");
+    void runWikiSearch(country, input?.value || "");
+  });
+  root.querySelectorAll("[data-wiki-hit]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const country = currentCountry();
+      const hit = wikiHits[Number(button.dataset.wikiHit)];
+      if (country && hit) void openWikiPlace(country, hit);
+    });
+  });
 }
 
 function renderDetail() {
@@ -1090,16 +1387,25 @@ function renderDetail() {
     host.classList.remove("is-collapsed");
     return;
   }
-  const place = placeRecord(country, detailIndex);
+  const wikiOpen = detailIndex === "wiki";
+  const place = wikiOpen ? wikiRecord() : placeRecord(country, detailIndex);
+  if (!place) {
+    host.hidden = true;
+    host.innerHTML = "";
+    return;
+  }
   const detail = place.detail || {};
   const name = zh() ? place.nameZh || place.name : place.name;
   const other = zh() ? place.name : place.nameZh;
   const places = detailPlaces(country);
-  const currentKey = detailIndex < 0 ? "capital" : String(detailIndex);
+  const currentKey = wikiOpen ? "wiki" : detailIndex < 0 ? "capital" : String(detailIndex);
   const order = places.map((item) => item.key);
   const at = order.indexOf(currentKey);
   host.hidden = false;
   const setting = zh() ? place.settingZh || place.setting : place.setting || place.settingZh;
+  const photo = wikiOpen ? wikiPlace?.thumbnail : enrichPage?.thumbnail;
+  const wikiUrl = wikiOpen ? wikiPlace?.url : enrichPage?.url;
+  const canExplore = Number.isFinite(place.lat) && Number.isFinite(place.lng);
   host.innerHTML = `
     <article class="learn-detail-panel" role="dialog" aria-modal="false">
       <header class="learn-detail-top">
@@ -1115,29 +1421,44 @@ function renderDetail() {
         ${places.map((item) => `<button type="button" data-detail-tab="${item.key}" class="${item.key === currentKey ? "is-on" : ""}">${escapeHtml(item.label)}<small>${escapeHtml(item.badge)}</small></button>`).join("")}
       </div>
       <div class="learn-detail-meta">
-        <span class="learn-role-tag">${escapeHtml(place.kind === "capital" ? tx("capitalBadge") : zh() ? place.roleZh : place.role)}</span>
-        <span>${escapeHtml(tx("aboutPeople", { n: formatNumber(place.population, getLocale()) }))}</span>
+        <span class="learn-role-tag">${escapeHtml(place.kind === "capital" ? tx("capitalBadge") : place.kind === "wiki" ? tx("wikiBadge") : zh() ? place.roleZh : place.role)}</span>
+        ${Number.isFinite(place.population) ? `<span>${escapeHtml(tx("aboutPeople", { n: formatNumber(place.population, getLocale()) }))}</span>` : ""}
         ${setting ? `<span>${escapeHtml(setting)}</span>` : ""}
-        <span>${escapeHtml(tx("localTime"))} ${escapeHtml(placeTime(place.lat, place.lng))}</span>
+        ${canExplore ? `<span>${escapeHtml(tx("localTime"))} ${escapeHtml(placeTime(place.lat, place.lng))}</span>` : ""}
       </div>
+      <figure class="learn-wiki-photo" data-wiki-photo ${photo ? "" : "hidden"}>
+        ${photo ? `<img src="${escapeHtml(photo)}" alt="${escapeHtml(tx("wikiPhoto"))}" />` : ""}
+      </figure>
       ${listenBarHtml("modal")}
-      <section data-listen-section="modal">
-        <h3>${escapeHtml(tx("overviewHistory"))}</h3>
-        <p>${sentenceHtml("modal-overview", zh() ? detail.overviewZh : detail.overview)}</p>
-        <h3>${escapeHtml(tx("economy"))}</h3>
-        <p>${sentenceHtml("modal-economy", zh() ? detail.economyZh : detail.economy)}</p>
-        <h3>${escapeHtml(tx("cultureFood"))}</h3>
-        <p>${sentenceHtml("modal-culture", zh() ? detail.cultureZh : detail.culture)}</p>
-        <h3>${escapeHtml(tx("landmarksDistricts"))}</h3>
-        <ul class="learn-detail-marks">
-          ${(detail.landmarks || []).map((mark, i) => `<li><strong>${escapeHtml(zh() ? mark.nameZh : mark.name)}</strong><p>${sentenceHtml(`modal-mark-${i}`, zh() ? mark.blurbZh : mark.blurb)}</p></li>`).join("")}
-        </ul>
-        <h3>${escapeHtml(tx("geographyClimate"))}</h3>
-        <p>${sentenceHtml("modal-geo", zh() ? detail.geographyZh : detail.geography)}</p>
-      </section>
+      ${wikiOpen ? `
+        <section data-listen-section="modal">
+          <p>${sentenceHtml("modal-wiki-title", wikiPlace?.title || name)}</p>
+          <p>${sentenceHtml("modal-wiki", wikiPlace?.extract || "")}</p>
+          ${wikiUrl ? `<p><a class="learn-wiki-link" href="${escapeHtml(wikiUrl)}" target="_blank" rel="noreferrer">${escapeHtml(tx("wikiRead"))}</a></p>` : ""}
+        </section>
+      ` : `
+        <section data-listen-section="modal">
+          <h3>${escapeHtml(tx("overviewHistory"))}</h3>
+          <p>${sentenceHtml("modal-overview", zh() ? detail.overviewZh : detail.overview)}</p>
+          <h3>${escapeHtml(tx("economy"))}</h3>
+          <p>${sentenceHtml("modal-economy", zh() ? detail.economyZh : detail.economy)}</p>
+          <h3>${escapeHtml(tx("cultureFood"))}</h3>
+          <p>${sentenceHtml("modal-culture", zh() ? detail.cultureZh : detail.culture)}</p>
+          <h3>${escapeHtml(tx("landmarksDistricts"))}</h3>
+          <ul class="learn-detail-marks">
+            ${(detail.landmarks || []).map((mark, i) => `<li><strong>${escapeHtml(zh() ? mark.nameZh : mark.name)}</strong><p>${sentenceHtml(`modal-mark-${i}`, zh() ? mark.blurbZh : mark.blurb)}</p></li>`).join("")}
+          </ul>
+          <h3>${escapeHtml(tx("geographyClimate"))}</h3>
+          <p>${sentenceHtml("modal-geo", zh() ? detail.geographyZh : detail.geography)}</p>
+          <details class="learn-wiki-more" data-wiki-more ${enrichPage?.extract ? "" : "hidden"}>
+            ${enrichPage?.extract ? `<summary>${escapeHtml(tx("wikiMore"))}</summary><p>${sentenceHtml("modal-wiki", enrichPage.extract)}</p>${wikiUrl ? `<a href="${escapeHtml(wikiUrl)}" target="_blank" rel="noreferrer">${escapeHtml(tx("wikiRead"))}</a>` : ""}` : ""}
+          </details>
+        </section>
+      `}
+      ${wikiSearchHtml()}
       <footer class="learn-detail-foot">
         <button type="button" data-detail-step="-1">${escapeHtml(tx("prevCity"))}</button>
-        <button type="button" class="learn-capital-go" data-detail-explore>${escapeHtml(tx("exploreHere"))}</button>
+        <button type="button" class="learn-capital-go" data-detail-explore ${canExplore ? "" : "disabled"}>${escapeHtml(tx("exploreHere"))}</button>
         <button type="button" data-detail-step="1">${escapeHtml(tx("nextCity"))}</button>
       </footer>
     </article>
@@ -1152,6 +1473,7 @@ function renderDetail() {
   host.querySelectorAll("[data-detail-tab]").forEach((button) => button.addEventListener("click", () => openDetail(country, button.dataset.detailTab)));
   host.querySelector("[data-listen]")?.addEventListener("click", () => startLearnSpeech(speechItems(country, "modal")));
   host.querySelector("[data-detail-explore]")?.addEventListener("click", () => {
+    if (!canExplore) return;
     closeDetail();
     onExplore?.(country, { lat: place.lat, lng: place.lng });
   });
@@ -1159,6 +1481,8 @@ function renderDetail() {
     const next = order[(at + Number(button.dataset.detailStep) + order.length) % order.length];
     openDetail(country, next);
   }));
+  bindWikiUi(host);
+  if (!wikiOpen) paintWikiEnrichment();
   paintSpeechChrome();
 }
 
@@ -1259,7 +1583,17 @@ function openDaily() {
   closeDetail();
   panel = "daily";
   selectedId = currentDaily().id;
+  wikiHits = [];
+  wikiQuery = "";
+  wikiStatus = "";
   renderLearn();
+  const token = ++cityToken;
+  const country = currentDaily();
+  void ensureCountryCities(country).then(() => {
+    if (token !== cityToken || panel !== "daily") return;
+    renderLearn();
+    selectCountryOnMap(country.id);
+  });
 }
 
 function dailyHtml() {
@@ -1427,6 +1761,7 @@ function bindPanel(host) {
     if (!country) return;
     openDetail(country, node.dataset.openDetail);
   }));
+  bindWikiUi(host);
 }
 
 function onAction(action) {
