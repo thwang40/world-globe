@@ -146,6 +146,24 @@ teams = [
     {"id": "tsg", "league": "CPBL", "name": "TSG Hawks", "nameZh": "台鋼雄鷹", "stadiumId": "cpbl-chengching", "secondaryIds": ["cpbl-taipei-dome", "cpbl-chiayi", "cpbl-taitung"]},
 ]
 
+# 2026 league alignments. Athletics remain in the American League.
+CONFERENCE = {
+    "ath": "AL", "bal": "AL", "bos": "AL", "chw": "AL", "cle": "AL",
+    "det": "AL", "hou": "AL", "kc": "AL", "laa": "AL", "min": "AL",
+    "nyy": "AL", "sea": "AL", "tb": "AL", "tex": "AL", "tor": "AL",
+    "ari": "NL", "atl": "NL", "chc": "NL", "cin": "NL", "col": "NL",
+    "lad": "NL", "mia": "NL", "mil": "NL", "nym": "NL", "phi": "NL",
+    "pit": "NL", "sd": "NL", "sf": "NL", "stl": "NL", "wsh": "NL",
+    "giants": "Central", "tigers": "Central", "dragons": "Central",
+    "baystars": "Central", "carp": "Central", "swallows": "Central",
+    "hawks": "Pacific", "fighters": "Pacific", "marines": "Pacific",
+    "eagles": "Pacific", "buffaloes": "Pacific", "lions": "Pacific",
+}
+for team in teams:
+    conference = CONFERENCE.get(team["id"])
+    if conference:
+        team["conference"] = conference
+
 # Facts below follow Wikipedia stadium lists and club pages checked for the 2026 season.
 stadiums = [
     S("mlb-chase", "MLB", "Chase Field", "Chase Field", "Chase Field", ["ari"], "Phoenix", "鳳凰城", "US", 1998, 48330, "artificial", "retractable",
@@ -401,6 +419,7 @@ out.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
 print("teams", len(teams), "stadiums", len(stadiums), "bytes", out.stat().st_size)
 from collections import Counter
 print(Counter(t["league"] for t in teams))
+print(Counter(t.get("conference") for t in teams if t.get("conference")))
 print(Counter(s["league"] for s in stadiums))
 missing = [s["id"] for s in stadiums if s["lat"] is None]
 print("missing", missing)

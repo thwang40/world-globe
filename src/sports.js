@@ -4,12 +4,21 @@ import { bindLearnSpeech, paintSpeechChrome, speechAvailable, splitSentences, st
 import { createSportsMap, fitSportsStadiums, flySportsStadium, paintSportsMarkers, resizeSportsMap, setSportsPick } from "./sports-map.js";
 
 const LEAGUES = ["MLB", "NPB", "KBO", "CPBL"];
+const CONFERENCES = {
+  MLB: ["AL", "NL"],
+  NPB: ["Central", "Pacific"],
+};
+const FILTERS = ["MLB", "AL", "NL", "NPB", "Central", "Pacific", "KBO", "CPBL"];
 const TEXT = {
   en: {
     sports: "Sports",
     baseball: "Baseball",
     later: "More sports can be added here later.",
     allLeagues: "All leagues",
+    AL: "American League",
+    NL: "National League",
+    Central: "Central League",
+    Pacific: "Pacific League",
     stadiums: "Home stadiums",
     teams: "teams",
     parks: "stadiums",
@@ -44,6 +53,10 @@ const TEXT = {
     baseball: "棒球",
     later: "之後可以在這裡加入其他運動。",
     allLeagues: "全部聯盟",
+    AL: "美聯",
+    NL: "國聯",
+    Central: "中央聯盟",
+    Pacific: "太平洋聯盟",
     stadiums: "主場球場",
     teams: "隊",
     parks: "座球場",
@@ -112,12 +125,39 @@ async function loadData() {
   return data;
 }
 
-function visibleStadiums() {
-  return (data?.stadiums || []).filter((stadium) => !leagueFilter || stadium.league === leagueFilter);
+function filterLabel(id) {
+  if (!id) return tx("allLeagues");
+  return tx(id) || id;
+}
+
+function teamMatches(team, filter = leagueFilter) {
+  if (!filter) return true;
+  return team.league === filter || team.conference === filter;
 }
 
 function teamsFor(stadium) {
   return (data?.teams || []).filter((team) => stadium.teamIds.includes(team.id));
+}
+
+function stadiumGroup(stadium) {
+  const conferences = [...new Set(teamsFor(stadium).map((team) => team.conference).filter(Boolean))];
+  return conferences.length === 1 ? conferences[0] : stadium.league;
+}
+
+function visibleStadiums() {
+  return (data?.stadiums || [])
+    .filter((stadium) => teamsFor(stadium).some((team) => teamMatches(team)))
+    .map((stadium) => ({ ...stadium, group: stadiumGroup(stadium) }));
+}
+
+function teamLeagueLabel(team) {
+  return team.conference ? `${team.league} · ${filterLabel(team.conference)}` : team.league;
+}
+
+function stadiumLeagueLabel(stadium) {
+  const teams = teamsFor(stadium);
+  const labels = [...new Set(teams.map(teamLeagueLabel))];
+  return labels.join(zh() ? "、" : " · ") || stadium.league;
 }
 
 function sentenceHtml(text) {
@@ -150,31 +190,46 @@ async function loadPhoto(stadium) {
   return src;
 }
 
+function teamBlock(team) {
+  const primary = data.stadiums.find((stadium) => stadium.id === team.stadiumId);
+  const extras = (team.secondaryIds || [])
+    .map((id) => data.stadiums.find((stadium) => stadium.id === id))
+    .filter(Boolean);
+  return `
+    <div class="sports-team">
+      <button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamName(team))}</button>
+      <button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(primary ? stadiumName(primary) : "")}</button>
+      ${extras
+        .map((stadium) => `<button type="button" class="sports-park is-secondary" data-stadium="${escapeHtml(stadium.id)}">${escapeHtml(stadiumName(stadium))}</button>`)
+        .join("")}
+    </div>
+  `;
+}
+
 function listHtml() {
-  const teams = data.teams.filter((team) => !leagueFilter || team.league === leagueFilter);
-  return LEAGUES.filter((league) => !leagueFilter || league === leagueFilter)
+  const teams = data.teams.filter((team) => teamMatches(team));
+  return LEAGUES.filter((league) => teams.some((team) => team.league === league))
     .map((league) => {
       const leagueTeams = teams.filter((team) => team.league === league);
+      const conferences = CONFERENCES[league] || [];
+      const body = conferences.length
+        ? conferences
+            .filter((conference) => leagueTeams.some((team) => team.conference === conference))
+            .map((conference) => {
+              const groupTeams = leagueTeams.filter((team) => team.conference === conference);
+              return `
+                <section class="sports-conference">
+                  <h4>${escapeHtml(filterLabel(conference))} <span>${groupTeams.length} ${escapeHtml(tx("teams"))}</span></h4>
+                  ${groupTeams.map(teamBlock).join("")}
+                </section>
+              `;
+            })
+            .join("")
+        : leagueTeams.map(teamBlock).join("");
       return `
         <section class="sports-league">
           <h3>${escapeHtml(league)} <span>${leagueTeams.length} ${escapeHtml(tx("teams"))}</span></h3>
-          ${leagueTeams
-            .map((team) => {
-              const primary = data.stadiums.find((stadium) => stadium.id === team.stadiumId);
-              const extras = (team.secondaryIds || [])
-                .map((id) => data.stadiums.find((stadium) => stadium.id === id))
-                .filter(Boolean);
-              return `
-                <div class="sports-team">
-                  <button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamName(team))}</button>
-                  <button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(primary ? stadiumName(primary) : "")}</button>
-                  ${extras
-                    .map((stadium) => `<button type="button" class="sports-park is-secondary" data-stadium="${escapeHtml(stadium.id)}">${escapeHtml(stadiumName(stadium))}</button>`)
-                    .join("")}
-                </div>
-              `;
-            })
-            .join("")}
+          ${body}
         </section>
       `;
     })
@@ -183,12 +238,14 @@ function listHtml() {
 
 function detailHtml(stadium) {
   if (!stadium) return `<p class="sports-empty">${escapeHtml(tx("pick"))}</p>`;
-  const teams = teamsFor(stadium).map(teamName).join(zh() ? "、" : ", ");
+  const teams = teamsFor(stadium)
+    .map((team) => `${teamName(team)} (${teamLeagueLabel(team)})`)
+    .join(zh() ? "、" : ", ");
   const intro = zh() ? stadium.introZh : stadium.introEn;
   const note = zh() ? stadium.noteZh : stadium.noteEn;
   return `
     <article class="sports-card" data-listen-section="stadium">
-      <p class="sports-kicker">${escapeHtml(stadium.league)} · ${escapeHtml(stadium.secondary ? tx("secondary") : tx("stadiums"))}</p>
+      <p class="sports-kicker">${escapeHtml(stadiumLeagueLabel(stadium))} · ${escapeHtml(stadium.secondary ? tx("secondary") : tx("stadiums"))}</p>
       <h2>${escapeHtml(stadiumName(stadium))}</h2>
       <p class="sports-teams">${escapeHtml(teams)}</p>
       <div class="sports-photo" data-stadium-photo="${escapeHtml(stadium.id)}" hidden></div>
@@ -220,7 +277,7 @@ function render() {
   root.querySelector("[data-sports-title]").textContent = tx("baseball");
   root.querySelector("[data-sports-later]").textContent = tx("later");
   root.querySelector("[data-sports-filters]").innerHTML = [`<button type="button" data-league="" class="${leagueFilter ? "" : "is-on"}">${escapeHtml(tx("allLeagues"))}</button>`]
-    .concat(LEAGUES.map((league) => `<button type="button" data-league="${league}" class="${leagueFilter === league ? "is-on" : ""}">${league}</button>`))
+    .concat(FILTERS.map((filter) => `<button type="button" data-league="${filter}" class="${leagueFilter === filter ? "is-on" : ""}">${escapeHtml(filterLabel(filter))}</button>`))
     .join("");
   root.querySelector("[data-sports-list]").innerHTML = listHtml();
   const stadium = data.stadiums.find((item) => item.id === selectedId) || null;
@@ -245,7 +302,10 @@ function openStadium(id, fly = true) {
   const stadium = data?.stadiums.find((item) => item.id === id);
   if (!stadium) return;
   selectedId = id;
-  if (leagueFilter && stadium.league !== leagueFilter) leagueFilter = stadium.league;
+  if (leagueFilter && !teamsFor(stadium).some((team) => teamMatches(team))) {
+    const conferences = [...new Set(teamsFor(stadium).map((team) => team.conference).filter(Boolean))];
+    leagueFilter = conferences.length === 1 ? conferences[0] : stadium.league;
+  }
   const hash = `#/sports/baseball/${encodeURIComponent(id)}`;
   if (window.location.hash !== hash) history.replaceState(null, "", hash);
   render();
