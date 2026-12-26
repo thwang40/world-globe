@@ -10,6 +10,9 @@ const EMPTY = { type: "FeatureCollection", features: [] };
 let map = null;
 let ready = false;
 let onPick = null;
+let pendingStadiums = [];
+let pendingSelected = "";
+let pendingFly = null;
 
 export function destroySportsMap() {
   map?.remove();
@@ -26,6 +29,8 @@ export function setSportsPick(handler) {
 }
 
 export function paintSportsMarkers(stadiums, selectedId) {
+  pendingStadiums = stadiums || [];
+  pendingSelected = selectedId || "";
   if (!ready || !map?.getSource("sports-stadiums")) return;
   map.getSource("sports-stadiums").setData({
     type: "FeatureCollection",
@@ -42,7 +47,16 @@ export function paintSportsMarkers(stadiums, selectedId) {
   });
 }
 
+export function fitSportsStadiums(stadiums) {
+  pendingFly = null;
+  if (!ready || !map || !stadiums?.length) return;
+  const bounds = new maplibregl.LngLatBounds();
+  for (const stadium of stadiums) bounds.extend([stadium.lng, stadium.lat]);
+  map.fitBounds(bounds, { padding: 48, duration: 600, maxZoom: 4.2, essential: true });
+}
+
 export function flySportsStadium(stadium) {
+  pendingFly = stadium || null;
   if (!ready || !map || !stadium) return;
   map.easeTo({ center: [stadium.lng, stadium.lat], zoom: 11.2, duration: 700, essential: true });
 }
@@ -95,5 +109,8 @@ export function createSportsMap(container) {
     map.on("mouseleave", "sports-stadium-dot", () => {
       map.getCanvas().style.cursor = "";
     });
+    paintSportsMarkers(pendingStadiums, pendingSelected);
+    if (pendingFly) flySportsStadium(pendingFly);
+    else fitSportsStadiums(pendingStadiums);
   });
 }
