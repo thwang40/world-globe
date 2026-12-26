@@ -39,6 +39,7 @@ export function paintSportsMarkers(stadiums, selectedId) {
       properties: {
         id: stadium.id,
         league: stadium.league,
+        group: stadium.group || stadium.conference || stadium.league,
         name: stadium.name,
         selected: stadium.id === selectedId ? 1 : 0,
       },
@@ -88,7 +89,11 @@ export function createSportsMap(container) {
         "circle-radius": ["case", ["==", ["get", "selected"], 1], 9, 6.5],
         "circle-color": [
           "match",
-          ["get", "league"],
+          ["get", "group"],
+          "AL", "#c23b3b",
+          "NL", "#d06a1f",
+          "Central", "#245394",
+          "Pacific", "#5b3d9a",
           "MLB", "#c23b3b",
           "NPB", "#245394",
           "KBO", "#1e7a4c",

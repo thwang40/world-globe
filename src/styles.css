@@ -1137,7 +1137,10 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
 .sports-filters button.is-on { background: #14202b; color: #fff; border-color: #14202b; }
 .sports-league { margin: 0 0 12px; }
 .sports-league h3 { margin: 0 0 6px; font-size: 15px; }
-.sports-league h3 span { color: #6e6256; font-weight: 500; }
+.sports-league h3 span, .sports-conference h4 span { color: #6e6256; font-weight: 500; }
+.sports-conference { margin: 0 0 10px; }
+.sports-conference h4 { margin: 0 0 6px; font-size: 13px; }
+.sports-kicker { text-transform: none; }
 .sports-team { display: grid; gap: 4px; margin: 0 0 8px; }
 .sports-team button { text-align: left; border-radius: 10px; }
 .sports-park { font-size: 13px; color: #3d4c59; }
