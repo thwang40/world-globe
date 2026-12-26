@@ -1119,7 +1119,43 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
   min-height: 40px;
 }
 .views button[aria-selected="true"] { background: #f6f1e7; color: #14202b; }
-#learn-view { height: 100%; background: #f4efe6; color: #14202b; color-scheme: light; }
+#learn-view, #sports-view { height: 100%; background: #f4efe6; color: #14202b; color-scheme: light; }
+.sports-shell { height: 100%; display: grid; grid-template-columns: minmax(300px, 400px) minmax(0, 1fr); }
+.sports-side { overflow: auto; padding: 14px; background: #fffdf8; border-right: 1px solid #e4d9c8; }
+.sports-head h2 { margin: 0 0 4px; }
+.sports-head p, .sports-kicker, .sports-note, .sports-source, .sports-empty { color: #5c5348; }
+.sports-kicker { margin: 0; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; }
+.sports-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.sports-filters button, .sports-actions button, .sports-team button {
+  border: 1px solid #d7c4a4;
+  background: #fff;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font: inherit;
+  cursor: pointer;
+}
+.sports-filters button.is-on { background: #14202b; color: #fff; border-color: #14202b; }
+.sports-league { margin: 0 0 12px; }
+.sports-league h3 { margin: 0 0 6px; font-size: 15px; }
+.sports-league h3 span { color: #6e6256; font-weight: 500; }
+.sports-team { display: grid; gap: 4px; margin: 0 0 8px; }
+.sports-team button { text-align: left; border-radius: 10px; }
+.sports-park { font-size: 13px; color: #3d4c59; }
+.sports-park.is-secondary { color: #6e6256; }
+.sports-card { margin-top: 8px; padding: 12px; border-radius: 14px; background: #f7f4ee; border: 1px solid #e4d9c8; }
+.sports-card h2 { margin: 4px 0; }
+.sports-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0; }
+.sports-facts dt { font-size: 12px; color: #6e6256; }
+.sports-facts dd { margin: 0; font-weight: 700; }
+.sports-photo img { width: 100%; border-radius: 10px; display: block; }
+.sports-photo span { display: block; margin-top: 4px; font-size: 12px; color: #6e6256; }
+.sports-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.sports-map-wrap { position: relative; min-width: 0; }
+#sports-map { position: absolute; inset: 0; }
+@media (max-width: 860px) {
+  .sports-shell { grid-template-columns: 1fr; grid-template-rows: minmax(240px, 42vh) minmax(0, 1fr); }
+  .sports-map-wrap { order: -1; min-height: 240px; }
+}
 .learn-shell { position: relative; height: 100%; display: grid; grid-template-columns: var(--learn-side-width, 380px) 10px minmax(0, 1fr); }
 .learn-side { overflow: auto; padding: 14px; display: flex; flex-direction: column; gap: 12px; background: #fffdf8; color: #14202b; border-right: 0; }
 .learn-split {

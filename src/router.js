@@ -23,7 +23,13 @@ export function savedMode() {
 export function parseHash(hash = window.location.hash) {
   const path = hash.replace(/^#/, "") || "/";
   const parts = path.split("/").filter(Boolean).map((part) => decodeURIComponent(part));
-  const route = { view: "globe", countryId: null, cityId: null, pin: null, mode: null };
+  const route = { view: "globe", countryId: null, cityId: null, pin: null, mode: null, stadiumId: null };
+  if (parts[0] === "sports") {
+    route.view = "sports";
+    route.stadiumId = parts[1] === "baseball" && parts[2] ? parts[2] : null;
+    route.mode = savedMode();
+    return route;
+  }
   if (!parts.length || parts[0] === "learn") {
     route.view = "learn";
     if (parts[1]) route.countryId = parts[1].toUpperCase();
@@ -57,6 +63,7 @@ export function parseHash(hash = window.location.hash) {
 
 export function buildHash(route) {
   if (route?.view === "learn") return route.countryId ? `#/learn/${encodeURIComponent(route.countryId)}` : "#/";
+  if (route?.view === "sports") return route.stadiumId ? `#/sports/baseball/${encodeURIComponent(route.stadiumId)}` : "#/sports/baseball";
   if (!route || route.view !== "country" || !route.countryId) {
     if (route?.mode && route.mode !== "triple") return `#/explore/mode/${route.mode}`;
     return "#/explore";
