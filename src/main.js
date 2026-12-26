@@ -21,6 +21,7 @@ import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel
 import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
 import { buildHash, parseHash, rememberMode, savedMode } from "./router.js";
 import { hideLearn, loadLearnData, mountLearn, refreshLearn, showLearn } from "./learn.js";
+import { hideSports, mountSports, refreshSports, showSports } from "./sports.js";
 
 const state = {
   route: parseHash(),
@@ -81,6 +82,7 @@ function shell() {
       </form>
       <div id="views" class="views" role="tablist">
         <button type="button" data-view="learn"></button>
+        <button type="button" data-view="sports"></button>
         <button type="button" data-view="explorer"></button>
       </div>
       <div id="modes" class="modes" role="radiogroup"></div>
@@ -89,6 +91,7 @@ function shell() {
     </header>
     <div id="stage">
       <section id="learn-view" hidden></section>
+      <section id="sports-view" hidden></section>
       <section id="country-view">
         <div id="country-layout" class="country-layout is-panel-hidden">
           <div class="map-stage ${stageClass}" data-mode="${opening}">
@@ -276,6 +279,7 @@ function shell() {
     const button = event.target.closest("button[data-view]");
     if (!button) return;
     if (button.dataset.view === "learn") commit({ view: "learn", countryId: null, cityId: null, pin: null, mode: savedMode() });
+    else if (button.dataset.view === "sports") commit({ view: "sports", stadiumId: null, mode: savedMode() });
     else commit({ view: "globe", countryId: null, cityId: null, pin: null, mode: savedMode() });
   });
   const basemaps = document.querySelector("#basemap-switch");
@@ -580,6 +584,7 @@ function applyRoute() {
   state.resultsOpen = false;
   if (next.view === "learn") {
     hideLearn();
+    hideSports();
     document.querySelector("#country-view").hidden = true;
     pausePhotoreal();
     closeStreetView(document.querySelector("#street"));
@@ -588,7 +593,18 @@ function applyRoute() {
     document.title = getLocale() === "zh-TW" ? "認識國家 · 世界地球儀" : "Learn · World Globe Explorer";
     return;
   }
+  if (next.view === "sports") {
+    hideLearn();
+    document.querySelector("#country-view").hidden = true;
+    pausePhotoreal();
+    closeStreetView(document.querySelector("#street"));
+    render();
+    showSports(next.stadiumId);
+    document.title = getLocale() === "zh-TW" ? "棒球 · 世界地球儀" : "Baseball · World Globe Explorer";
+    return;
+  }
   hideLearn();
+  hideSports();
   if (next.view === "globe") {
     state.story = null;
     state.cityStory = null;
@@ -824,13 +840,17 @@ function paintChrome() {
   search.setAttribute("aria-label", t("searchLabel"));
   if (search.value !== state.query) search.value = state.query;
   const learning = state.route.view === "learn";
+  const sporting = state.route.view === "sports";
+  const quiet = learning || sporting;
   document.querySelector("#views")?.querySelectorAll("button").forEach((button) => {
-    const on = button.dataset.view === (learning ? "learn" : "explorer");
-    button.setAttribute("aria-selected", on ? "true" : "false");
-    button.textContent = button.dataset.view === "learn" ? (getLocale() === "zh-TW" ? "認識國家" : "Learn") : getLocale() === "zh-TW" ? "地圖探索" : "Explorer";
+    const current = sporting ? "sports" : learning ? "learn" : "explorer";
+    button.setAttribute("aria-selected", button.dataset.view === current ? "true" : "false");
+    if (button.dataset.view === "learn") button.textContent = getLocale() === "zh-TW" ? "認識國家" : "Learn";
+    else if (button.dataset.view === "sports") button.textContent = getLocale() === "zh-TW" ? "運動" : "Sports";
+    else button.textContent = getLocale() === "zh-TW" ? "地圖探索" : "Explorer";
   });
-  document.querySelector("#modes").hidden = learning;
-  document.querySelector("#search-form").hidden = learning;
+  document.querySelector("#modes").hidden = quiet;
+  document.querySelector("#search-form").hidden = quiet;
   document.querySelector("#modes").setAttribute("aria-label", t("modeGroup"));
   document.querySelectorAll("#modes button").forEach((button) => {
     const on = button.dataset.mode === state.route.mode;
@@ -847,8 +867,10 @@ function paintChrome() {
     button.setAttribute("aria-pressed", on ? "true" : "false");
     button.setAttribute("aria-label", t(button.dataset.labelKey));
   });
-  document.querySelector("#country-view").hidden = learning;
+  document.querySelector("#country-view").hidden = quiet;
   document.querySelector("#learn-view").hidden = !learning;
+  const sportsView = document.querySelector("#sports-view");
+  if (sportsView) sportsView.hidden = !sporting;
   document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
   paintBasemap();
   const pegman = document.querySelector("#pegman-control");
@@ -1429,8 +1451,7 @@ async function boot() {
   try {
     await loadData();
     await loadLearnData();
-    mountLearn({
-      onExplore: (country, coords) => {
+    const jumpToPlace = (country, coords) => {
         const lat = Number.isFinite(coords?.lat) ? coords.lat : country.lat;
         const lng = Number.isFinite(coords?.lng) ? coords.lng : country.lng;
         commit({ view: "country", countryId: country.id, cityId: null, pin: { lat, lng }, mode: "triple" });
@@ -1443,7 +1464,12 @@ async function boot() {
           if (Date.now() - started < 6000) window.setTimeout(land, 350);
         };
         window.setTimeout(land, 600);
-      },
+    };
+    mountLearn({
+      onExplore: (country, coords) => jumpToPlace(country, coords),
+    });
+    void mountSports({
+      onExplore: (stadium) => jumpToPlace({ id: stadium.country, lat: stadium.lat, lng: stadium.lng }, stadium),
     });
   } catch (error) {
     console.error(error);
@@ -1472,6 +1498,7 @@ async function boot() {
     void refreshBasemapLanguage();
     render();
     refreshLearn();
+    refreshSports();
     resizeCountryMap();
     resizePhotoreal();
   });
