@@ -1,7 +1,7 @@
 import { asset, escapeHtml } from "./format.js";
 import { getLocale } from "./i18n.js";
 import { bindLearnSpeech, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
-import { createSportsMap, flySportsStadium, paintSportsMarkers, resizeSportsMap, setSportsPick } from "./sports-map.js";
+import { createSportsMap, fitSportsStadiums, flySportsStadium, paintSportsMarkers, resizeSportsMap, setSportsPick } from "./sports-map.js";
 
 const LEAGUES = ["MLB", "NPB", "KBO", "CPBL"];
 const TEXT = {
@@ -229,6 +229,7 @@ function render() {
   bind(root);
   paintSpeechChrome();
   if (stadium) void paintPhoto(stadium);
+  else fitSportsStadiums(visibleStadiums());
 }
 
 async function paintPhoto(stadium) {
