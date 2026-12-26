@@ -21,6 +21,7 @@ let onHover = null;
 let onPin = null;
 let selectedAccent = "#e2a53a";
 let lastColors = null;
+let autoFit = true;
 
 export function destroyLearnMap() {
   map?.remove();
@@ -34,6 +35,7 @@ export function destroyLearnMap() {
   activePlace = null;
   countryGeo = null;
   lastColors = null;
+  autoFit = true;
 }
 
 export function resizeLearnMap() {
@@ -67,7 +69,16 @@ export function selectLearnCountry(id, nextCapital = null, nextCities = [], next
   if (!ready || !map?.getLayer("learn-selected")) return;
   map.setFilter("learn-selected", ["==", ["get", "id"], selectedId || "__none__"]);
   paintPins();
-  if (selectedId) fitSelectedCountry();
+  if (selectedId && autoFit) fitSelectedCountry();
+}
+
+export function setLearnAutoFit(enabled) {
+  autoFit = enabled !== false;
+}
+
+export function fitLearnWorld() {
+  if (!ready || !map) return;
+  map.easeTo({ center: [12, 18], zoom: 1.35, duration: 650, essential: true });
 }
 
 function fitSelectedCountry() {
