@@ -1,10 +1,11 @@
 import tzlookup from "tz-lookup";
 import { asset, escapeHtml, formatCoord, formatNumber, haversine } from "./format.js";
 import { getLocale } from "./i18n.js";
-import { createLearnMap, destroyLearnMap, focusLearnPlace, highlightLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnAccent, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
+import { createLearnMap, destroyLearnMap, fitLearnWorld, focusLearnPlace, highlightLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnAccent, setLearnAutoFit, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
 import { bindLearnSpeech, learnSpeechState, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
 import { applyCountryTheme, flavorOf, loadCountryPhoto, loadLearnFlavor, motifSvg, speakGreeting } from "./learn-flavor.js";
 import { loadLearnPassports, loadPassportCover, passportOf, passportWikiUrl } from "./learn-passports.js";
+import { alliesOf, diplomaticOf, diplomaticReady, loadLearnDiplomatic, nonAlliesOf } from "./learn-diplomatic.js";
 import { enrichWikiPlace, loadWikiCity, searchWikiCities } from "./learn-wiki.js";
 
 const PROGRESS_KEY = "wge-learn-progress";
@@ -15,7 +16,11 @@ const SIDE_WIDTH_DEFAULT = 380;
 const SIDE_WIDTH_MIN = 300;
 const TAIPEI = { lat: 25.033, lng: 121.5654, zone: "Asia/Taipei" };
 const CONTINENTS = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"];
-const THEMES = ["progress", "population", "area", "gdpCapita", "gdp", "continent", "language", "religion", "passportColor"];
+const THEMES = ["progress", "population", "area", "gdpCapita", "gdp", "continent", "language", "religion", "passportColor", "diplomaticCount"];
+const DIPLO_SELECTED = "#e2a53a";
+const DIPLO_ALLY = "#1e7a4c";
+const DIPLO_NONE = "#e4b4ae";
+const DIPLO_CHIP_LIMIT = 24;
 const PASSPORT_FAMILIES = ["red", "blue", "green", "black"];
 const PASSPORT_FAMILY_COLOR = {
   red: "#a62639",
@@ -24,6 +29,12 @@ const PASSPORT_FAMILY_COLOR = {
   black: "#272b33",
 };
 const PASSPORT_FAMILY_MUTED = "#d5ddd8";
+let diplomaticHighlight = false;
+let diplomaticTab = "allies";
+let diplomaticQuery = "";
+let diplomaticContinent = "";
+let diplomaticExpanded = false;
+let diplomaticToken = 0;
 
 const TEXT = {
   en: {
@@ -44,6 +55,7 @@ const TEXT = {
     language: "Main language group",
     religion: "Main religion",
     passportColorTheme: "Passport cover color",
+    diplomaticCountTheme: "Diplomatic ties count",
     passportRed: "Red",
     passportBlue: "Blue",
     passportGreen: "Green",
@@ -85,6 +97,26 @@ const TEXT = {
     passportEmblem: "Emblem & cover design",
     passportCredit: "Cover photo: Wikipedia / Wikimedia",
     passportFallback: "Stylized cover in the national passport colour",
+    diplomaticTitle: "Diplomatic relations",
+    diplomaticAllies: "Diplomatic allies",
+    diplomaticNone: "No formal ties",
+    diplomaticAlliesCount: "{n} diplomatic allies",
+    diplomaticNoneCount: "No formal ties: {n}",
+    diplomaticHighlight: "Highlight on map",
+    diplomaticHighlightOff: "Clear map highlight",
+    diplomaticSearch: "Search countries",
+    diplomaticShowAll: "Show all {n}",
+    diplomaticShowLess: "Show fewer",
+    diplomaticSource: "Source: Wikipedia",
+    diplomaticLoading: "Loading diplomatic relations…",
+    diplomaticAtlas: "out of {n} other countries in this atlas",
+    diplomaticSelected: "Selected country",
+    diplomaticAllyLegend: "Formal diplomatic allies",
+    diplomaticNoneLegend: "No formal diplomatic ties",
+    diplomaticClose: "Close highlight",
+    diplomaticHoverAlly: "Formal diplomatic ally",
+    diplomaticHoverNone: "No formal diplomatic ties",
+    diplomaticHoverSelf: "Selected country",
     capitalSpotlight: "Capital spotlight",
     capitalPop: "City / metro population",
     setting: "Setting",
@@ -203,6 +235,7 @@ const TEXT = {
     language: "主要語言",
     religion: "主要宗教",
     passportColorTheme: "護照顏色",
+    diplomaticCountTheme: "邦交國數量",
     passportRed: "紅色系",
     passportBlue: "藍色系",
     passportGreen: "綠色系",
@@ -244,6 +277,26 @@ const TEXT = {
     passportEmblem: "國徽與封面設計特色",
     passportCredit: "封面照片：維基百科／維基共享資源",
     passportFallback: "以該國護照代表色繪製的封面",
+    diplomaticTitle: "邦交國",
+    diplomaticAllies: "邦交國",
+    diplomaticNone: "無正式邦交",
+    diplomaticAlliesCount: "{n} 個邦交國",
+    diplomaticNoneCount: "無正式邦交：{n} 國",
+    diplomaticHighlight: "在地圖上標示邦交國",
+    diplomaticHighlightOff: "清除地圖標示",
+    diplomaticSearch: "搜尋國家",
+    diplomaticShowAll: "顯示全部 {n} 國",
+    diplomaticShowLess: "收合清單",
+    diplomaticSource: "資料來源：維基百科",
+    diplomaticLoading: "正在載入邦交資料…",
+    diplomaticAtlas: "本圖集其餘 {n} 國",
+    diplomaticSelected: "目前國家",
+    diplomaticAllyLegend: "正式邦交國",
+    diplomaticNoneLegend: "無正式邦交",
+    diplomaticClose: "關閉標示",
+    diplomaticHoverAlly: "正式邦交國",
+    diplomaticHoverNone: "無正式邦交",
+    diplomaticHoverSelf: "目前國家",
     capitalSpotlight: "首都介紹",
     capitalPop: "城市／都會人口",
     setting: "地理位置",
@@ -572,6 +625,92 @@ function passportStoryHtml(country) {
   `;
 }
 
+function countryIds() {
+  return countries.map((country) => country.id);
+}
+
+function diplomaticNote(countryId) {
+  const info = diplomaticOf(countryId);
+  if (!info) return "";
+  return zh() ? info.noteZh || info.noteEn : info.noteEn;
+}
+
+function diplomaticChipHtml(country) {
+  return `<button type="button" class="learn-diplo-chip" data-open="${escapeHtml(country.id)}"><img src="https://flagcdn.com/w40/${country.iso2.toLowerCase()}.png" alt="" width="20" height="14" /><span>${escapeHtml(countryName(country))}</span></button>`;
+}
+
+function diplomaticListHtml(country) {
+  const ids = diplomaticTab === "none" ? nonAlliesOf(country.id, countryIds()) : alliesOf(country.id, countryIds());
+  const needle = diplomaticQuery.trim().toLowerCase();
+  let list = ids.map((id) => byId.get(id)).filter(Boolean);
+  if (diplomaticContinent) list = list.filter((item) => item.continent === diplomaticContinent);
+  if (needle) {
+    list = list.filter((item) => `${item.name} ${item.nameZh} ${item.iso2} ${item.iso3}`.toLowerCase().includes(needle));
+  }
+  list.sort((a, b) => countryName(a).localeCompare(countryName(b), zh() ? "zh-Hant" : "en"));
+  const crowded = ids.length > DIPLO_CHIP_LIMIT;
+  const visible = crowded && !diplomaticExpanded && !needle && !diplomaticContinent ? list.slice(0, DIPLO_CHIP_LIMIT) : list;
+  const filters = crowded
+    ? `<div class="learn-diplo-tools">
+        <input type="search" data-diplo-search value="${escapeHtml(diplomaticQuery)}" placeholder="${escapeHtml(tx("diplomaticSearch"))}" />
+        <div class="learn-diplo-continents">
+          <button type="button" class="learn-diplo-continent${diplomaticContinent ? "" : " is-on"}" data-diplo-continent="">${escapeHtml(tx("all"))}</button>
+          ${CONTINENTS.map((name) => `<button type="button" class="learn-diplo-continent${diplomaticContinent === name ? " is-on" : ""}" data-diplo-continent="${escapeHtml(name)}">${escapeHtml(continentName(name))}</button>`).join("")}
+        </div>
+      </div>`
+    : "";
+  const more = crowded && !needle && !diplomaticContinent
+    ? `<button type="button" class="learn-diplo-more" data-diplo-more>${escapeHtml(diplomaticExpanded ? tx("diplomaticShowLess") : tx("diplomaticShowAll", { n: list.length }))}</button>`
+    : "";
+  return `
+    ${filters}
+    <div class="learn-diplo-chips">${visible.map(diplomaticChipHtml).join("") || `<p class="learn-empty">${escapeHtml(tx("emptyPool"))}</p>`}</div>
+    ${more}
+  `;
+}
+
+function diplomaticHtml(country) {
+  if (!diplomaticReady()) {
+    return `
+      <section class="learn-diplo" data-listen-section="diplomatic" data-diplomatic="${escapeHtml(country.id)}">
+        <div class="learn-section-head">
+          <h3>${escapeHtml(tx("diplomaticTitle"))}</h3>
+        </div>
+        <p class="learn-diplo-loading">${escapeHtml(tx("diplomaticLoading"))}</p>
+      </section>
+    `;
+  }
+  const info = diplomaticOf(country.id);
+  if (!info) return "";
+  const allies = alliesOf(country.id, countryIds());
+  const none = nonAlliesOf(country.id, countryIds());
+  const note = diplomaticNote(country.id);
+  const highlightOn = diplomaticHighlight ? " is-on" : "";
+  return `
+    <section class="learn-diplo" data-listen-section="diplomatic" data-diplomatic="${escapeHtml(country.id)}">
+      <div class="learn-section-head">
+        <h3>${escapeHtml(tx("diplomaticTitle"))}</h3>
+        <div class="learn-diplo-head-actions">
+          <button type="button" class="learn-diplo-highlight${highlightOn}" data-diplo-highlight aria-pressed="${diplomaticHighlight ? "true" : "false"}">${escapeHtml(diplomaticHighlight ? tx("diplomaticHighlightOff") : tx("diplomaticHighlight"))}</button>
+          ${sectionListenBtn("diplomatic")}
+        </div>
+      </div>
+      <div class="learn-diplo-badges">
+        <span class="learn-diplo-badge is-ally">${escapeHtml(tx("diplomaticAlliesCount", { n: allies.length }))}</span>
+        <span class="learn-diplo-badge is-none">${escapeHtml(tx("diplomaticNoneCount", { n: none.length }))}</span>
+        <span class="learn-diplo-atlas">${escapeHtml(tx("diplomaticAtlas", { n: Math.max(0, countries.length - 1) }))}</span>
+      </div>
+      <p>${sentenceHtml("diplomatic-note", note)}</p>
+      ${info.sourceUrl ? `<a class="learn-diplo-source" href="${escapeHtml(info.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tx("diplomaticSource"))}</a>` : ""}
+      <div class="learn-diplo-tabs" role="tablist">
+        <button type="button" role="tab" class="learn-diplo-tab${diplomaticTab === "allies" ? " is-on" : ""}" data-diplo-tab="allies" aria-selected="${diplomaticTab === "allies" ? "true" : "false"}">${escapeHtml(tx("diplomaticAllies"))} (${allies.length})</button>
+        <button type="button" role="tab" class="learn-diplo-tab${diplomaticTab === "none" ? " is-on" : ""}" data-diplo-tab="none" aria-selected="${diplomaticTab === "none" ? "true" : "false"}">${escapeHtml(tx("diplomaticNone"))} (${none.length})</button>
+      </div>
+      ${diplomaticListHtml(country)}
+    </section>
+  `;
+}
+
 function greetingHtml(country) {
   const flavor = flavorOf(country);
   const greeting = flavor?.greeting;
@@ -882,6 +1021,10 @@ function speechItems(country, section = "all") {
     }
     return items;
   }
+  if (section === "diplomatic") {
+    items.push(...spokenSentences("diplomatic", "diplomatic-note", diplomaticNote(country.id)));
+    return items;
+  }
   if (section === "all" || section === "country") {
     const flavor = flavorOf(country);
     items.push(...spokenSentences("country", "country-name", countryName(country)));
@@ -900,6 +1043,8 @@ function speechItems(country, section = "all") {
         items.push(...spokenSentences("passport", "passport-color", zh() ? passport.colorStoryZh : passport.colorStory));
         items.push(...spokenSentences("passport", "passport-emblem", zh() ? passport.emblemStoryZh : passport.emblemStory));
       }
+      const diploNote = diplomaticNote(country.id);
+      if (diploNote) items.push(...spokenSentences("diplomatic", "diplomatic-note", diploNote));
     }
     flavorList(flavor, "food").forEach((item, index) => {
       items.push(...spokenSentences("country", `country-food-${index}`, item));
@@ -1079,6 +1224,7 @@ export function mountLearn(options = {}) {
           <div id="learn-legend" class="learn-legend"></div>
         </div>
         <div id="learn-map"></div>
+        <div id="learn-diplo-map" class="learn-diplo-map" hidden></div>
         <div id="learn-tip" class="learn-tip" hidden></div>
       </div>
     </div>
@@ -1216,6 +1362,8 @@ function bindLearn(root) {
   root.querySelector("#learn-theme").addEventListener("change", (event) => {
     theme = event.target.value;
     if (theme !== "passportColor") passportFamilyFilter = "";
+    diplomaticHighlight = false;
+    setLearnAutoFit(true);
     void applyTheme();
   });
   root.querySelector("#learn-legend").addEventListener("click", (event) => {
@@ -1287,6 +1435,7 @@ function paintLearnChrome() {
     language: "language",
     religion: "religion",
     passportColor: "passportColorTheme",
+    diplomaticCount: "diplomaticCountTheme",
   };
   select.innerHTML = THEMES.map((key) => `<option value="${key}">${escapeHtml(tx(themeKeys[key]))}</option>`).join("");
   select.value = theme;
@@ -1342,6 +1491,15 @@ function passportColorLabel(countryId) {
 
 function hoverTipText(country) {
   const base = `${country.flag} ${countryName(country)}`;
+  if (diplomaticHighlight && selectedId) {
+    if (country.id === selectedId) return `${base} · ${tx("diplomaticHoverSelf")}`;
+    const allies = new Set(alliesOf(selectedId, countryIds()));
+    return `${base} · ${allies.has(country.id) ? tx("diplomaticHoverAlly") : tx("diplomaticHoverNone")}`;
+  }
+  if (theme === "diplomaticCount") {
+    const info = diplomaticOf(country.id);
+    if (info) return `${base} · ${tx("diplomaticAlliesCount", { n: info.allyCount })}`;
+  }
   if (theme !== "passportColor") return base;
   const color = passportColorLabel(country.id);
   return color ? `${base} · ${color}` : base;
@@ -1360,9 +1518,40 @@ async function ensurePassportStories() {
   return passportStories;
 }
 
+async function ensureDiplomatic() {
+  if (diplomaticReady()) return;
+  await loadLearnDiplomatic();
+}
+
 async function applyTheme() {
   if (theme === "passportColor") await ensurePassportStories();
+  if (theme === "diplomaticCount" || diplomaticHighlight) await ensureDiplomatic();
   renderLearn();
+}
+
+function paintDiplomaticMapLegend() {
+  const box = document.querySelector("#learn-diplo-map");
+  if (!box) return;
+  if (!diplomaticHighlight || !selectedId || !diplomaticReady()) {
+    box.hidden = true;
+    box.innerHTML = "";
+    return;
+  }
+  const country = byId.get(selectedId);
+  box.hidden = false;
+  box.innerHTML = `
+    <strong>${escapeHtml(country ? countryName(country) : "")}</strong>
+    <span><i style="background:${DIPLO_SELECTED}"></i>${escapeHtml(tx("diplomaticSelected"))}</span>
+    <span><i style="background:${DIPLO_ALLY}"></i>${escapeHtml(tx("diplomaticAllyLegend"))}</span>
+    <span><i style="background:${DIPLO_NONE}"></i>${escapeHtml(tx("diplomaticNoneLegend"))}</span>
+    <button type="button" data-diplo-close aria-label="${escapeHtml(tx("diplomaticClose"))}">×</button>
+  `;
+  box.querySelector("[data-diplo-close]")?.addEventListener("click", () => {
+    diplomaticHighlight = false;
+    setLearnAutoFit(true);
+    renderLearn();
+    if (selectedId) selectCountryOnMap(selectedId);
+  });
 }
 
 function paintLegend() {
@@ -1380,6 +1569,16 @@ function paintLegend() {
     const key = theme === "language" ? "langGroup" : "religionGroup";
     const groups = [...new Set(countries.map((country) => country[key]))];
     box.innerHTML = groups.map((name) => `<span><i style="background:${hashColor(name)}"></i>${escapeHtml(groupName(name))}</span>`).join("");
+    return;
+  }
+  if (theme === "diplomaticCount") {
+    const values = countries.map((country) => diplomaticOf(country.id)?.allyCount).filter((value) => Number.isFinite(value)).sort((a, b) => a - b);
+    if (!values.length) {
+      box.innerHTML = "";
+      return;
+    }
+    const marks = [0, 0.25, 0.5, 0.75, 1].map((part) => values[Math.min(values.length - 1, Math.floor(part * (values.length - 1)))]);
+    box.innerHTML = marks.map((value, index) => `<span><i style="background:${ramp(index / 4)}"></i>${escapeHtml(String(value))}</span>`).join("");
     return;
   }
   if (theme === "passportColor") {
@@ -1401,6 +1600,7 @@ function numeric(country) {
   if (theme === "area") return country.area;
   if (theme === "gdp") return country.gdp;
   if (theme === "gdpCapita") return country.gdpPerCapita;
+  if (theme === "diplomaticCount") return diplomaticOf(country.id)?.allyCount ?? null;
   return null;
 }
 
@@ -1410,7 +1610,12 @@ function paintMap() {
   const min = Math.min(...values);
   const max = Math.max(...values);
   for (const country of countries) {
-    if (theme === "progress") colors[country.id] = learned.has(country.id) ? "#1f8a78" : "#d5ddd8";
+    if (diplomaticHighlight && selectedId && diplomaticReady()) {
+      if (country.id === selectedId) colors[country.id] = DIPLO_SELECTED;
+      else if (alliesOf(selectedId, countryIds()).includes(country.id)) colors[country.id] = DIPLO_ALLY;
+      else colors[country.id] = DIPLO_NONE;
+    }
+    else if (theme === "progress") colors[country.id] = learned.has(country.id) ? "#1f8a78" : "#d5ddd8";
     else if (theme === "continent") colors[country.id] = CONTINENT_COLOR[country.continent] || "#d5ddd8";
     else if (theme === "language") colors[country.id] = hashColor(country.langGroup);
     else if (theme === "religion") colors[country.id] = hashColor(country.religionGroup);
@@ -1429,6 +1634,7 @@ function paintMap() {
   paintLearnMap(colors);
   selectCountryOnMap(selectedId);
   highlightOpenPlace();
+  paintDiplomaticMapLegend();
 }
 
 function mapPad() {
@@ -1498,6 +1704,9 @@ function openCountry(id, fly = true) {
   }
   selectedId = id;
   panel = "card";
+  diplomaticQuery = "";
+  diplomaticContinent = "";
+  diplomaticExpanded = false;
   renderLearn();
   if (fly) selectCountryOnMap(id);
   const hash = `#/learn/${id}`;
@@ -1508,6 +1717,11 @@ function openCountry(id, fly = true) {
     if (token !== cityToken || selectedId !== id) return;
     renderLearn();
     if (fly) selectCountryOnMap(id);
+  });
+  const diploToken = ++diplomaticToken;
+  void ensureDiplomatic().then(() => {
+    if (diploToken !== diplomaticToken || selectedId !== id) return;
+    renderLearn();
   });
 }
 
@@ -1531,6 +1745,7 @@ function cardHtml(country) {
       ${greetingHtml(country)}
       ${flagStoryHtml(country)}
       ${passportStoryHtml(country)}
+      ${diplomaticHtml(country)}
       <dl class="learn-stats">
         <div><dt>${escapeHtml(tx("capital"))}</dt><dd>${escapeHtml(capitalName(country))}</dd></div>
         <div><dt>${escapeHtml(tx("localTime"))}</dt><dd id="learn-clock">${escapeHtml(localTime(country))}</dd></div>
@@ -2054,6 +2269,11 @@ function openDaily() {
     renderLearn();
     selectCountryOnMap(country.id);
   });
+  const diploToken = ++diplomaticToken;
+  void ensureDiplomatic().then(() => {
+    if (diploToken !== diplomaticToken || panel !== "daily") return;
+    renderLearn();
+  });
 }
 
 function dailyHtml() {
@@ -2068,6 +2288,7 @@ function dailyHtml() {
       ${greetingHtml(country)}
       ${flagStoryHtml(country)}
       ${passportStoryHtml(country)}
+      ${diplomaticHtml(country)}
       <section class="learn-step" data-listen-section="country">
         <div class="learn-section-head">
           <p class="learn-step-label">${escapeHtml(tx("stepCountry"))}</p>
@@ -2181,6 +2402,46 @@ function answerQuiz(id) {
 
 function bindPanel(host) {
   host.querySelectorAll("[data-open]").forEach((button) => button.addEventListener("click", () => openCountry(button.dataset.open)));
+  host.querySelector("[data-diplo-highlight]")?.addEventListener("click", () => {
+    void ensureDiplomatic().then(() => {
+      diplomaticHighlight = !diplomaticHighlight;
+      setLearnAutoFit(!diplomaticHighlight);
+      renderLearn();
+      if (diplomaticHighlight) fitLearnWorld();
+      else if (selectedId) selectCountryOnMap(selectedId);
+    });
+  });
+  host.querySelectorAll("[data-diplo-tab]").forEach((button) => button.addEventListener("click", () => {
+    diplomaticTab = button.dataset.diploTab === "none" ? "none" : "allies";
+    diplomaticQuery = "";
+    diplomaticContinent = "";
+    diplomaticExpanded = false;
+    renderLearn();
+  }));
+  host.querySelector("[data-diplo-search]")?.addEventListener("input", (event) => {
+    diplomaticQuery = event.target.value;
+    const country = byId.get(panel === "daily" ? currentDaily().id : selectedId);
+    const chips = host.querySelector(".learn-diplo-chips");
+    if (!country || !chips) return;
+    const wrap = document.createElement("div");
+    wrap.innerHTML = diplomaticListHtml(country);
+    const nextChips = wrap.querySelector(".learn-diplo-chips");
+    const nextMore = wrap.querySelector("[data-diplo-more]");
+    if (nextChips) chips.replaceWith(nextChips);
+    const more = host.querySelector("[data-diplo-more]");
+    if (more && nextMore) more.replaceWith(nextMore);
+    else if (more && !nextMore) more.remove();
+    host.querySelectorAll(".learn-diplo-chips [data-open]").forEach((button) => button.addEventListener("click", () => openCountry(button.dataset.open)));
+  });
+  host.querySelectorAll("[data-diplo-continent]").forEach((button) => button.addEventListener("click", () => {
+    diplomaticContinent = button.dataset.diploContinent || "";
+    diplomaticExpanded = true;
+    renderLearn();
+  }));
+  host.querySelector("[data-diplo-more]")?.addEventListener("click", () => {
+    diplomaticExpanded = !diplomaticExpanded;
+    renderLearn();
+  });
   host.querySelectorAll("[data-list]").forEach((button) => button.addEventListener("click", () => {
     listFilter = button.dataset.list;
     renderLearn();
