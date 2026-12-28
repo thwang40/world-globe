@@ -3,12 +3,12 @@ import { getLocale } from "./i18n.js";
 import { bindLearnSpeech, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
 import { createSportsMap, fitSportsStadiums, flySportsStadium, paintSportsMarkers, resizeSportsMap, setSportsPick } from "./sports-map.js";
 
-const LEAGUES = ["MLB", "NPB", "KBO", "CPBL"];
+const LEAGUES = ["MLB", "NPB", "KBO", "CPBL", "ABL"];
 const CONFERENCES = {
   MLB: ["AL", "NL"],
   NPB: ["Central", "Pacific"],
 };
-const FILTERS = ["MLB", "AL", "NL", "NPB", "Central", "Pacific", "KBO", "CPBL"];
+const FILTERS = ["MLB", "AL", "NL", "NPB", "Central", "Pacific", "KBO", "CPBL", "ABL"];
 const TEXT = {
   en: {
     sports: "Sports",
@@ -317,7 +317,10 @@ function bind(root) {
   root.querySelectorAll("[data-league]").forEach((button) => {
     button.addEventListener("click", () => {
       leagueFilter = button.dataset.league || "";
+      const visible = visibleStadiums();
+      if (selectedId && !visible.some((stadium) => stadium.id === selectedId)) selectedId = "";
       render();
+      fitSportsStadiums(visibleStadiums());
     });
   });
   root.querySelectorAll("[data-stadium]").forEach((button) => {

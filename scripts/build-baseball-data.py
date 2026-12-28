@@ -30,6 +30,10 @@ EXTRA_COORDS = {
     "Gwangju-Kia Champions Field": (35.168139, 126.889111),
     "Asia-Pacific International Baseball Training Center": (23.06271, 120.23668),
     "Taitung Baseball Stadium": (22.787333, 121.128583),
+    "Blacktown Baseball Stadium": (-33.77046, 150.85535),
+    "Diamond Sports Stadium": (-34.94777778, 138.50833333),
+    "Holloway Field": (-27.43861111, 153.01111111),
+    "Empire Ballpark": (-32.05833333, 115.93666667),
 }
 
 WIKI_FIX = {
@@ -144,6 +148,11 @@ teams = [
     {"id": "guardians", "league": "CPBL", "name": "Fubon Guardians", "nameZh": "富邦悍將", "stadiumId": "cpbl-xinzhuang", "secondaryIds": ["cpbl-taipei-dome"]},
     {"id": "weichuan", "league": "CPBL", "name": "Wei Chuan Dragons", "nameZh": "味全龍", "stadiumId": "cpbl-tianmu", "secondaryIds": ["cpbl-taipei-dome", "cpbl-douliu", "cpbl-hualien"]},
     {"id": "tsg", "league": "CPBL", "name": "TSG Hawks", "nameZh": "台鋼雄鷹", "stadiumId": "cpbl-chengching", "secondaryIds": ["cpbl-taipei-dome", "cpbl-chiayi", "cpbl-taitung"]},
+    # ABL (2026–27 season)
+    {"id": "abl-adelaide", "league": "ABL", "name": "Adelaide Giants", "nameZh": "阿德雷德巨人", "stadiumId": "abl-adelaide-diamond"},
+    {"id": "abl-bandits", "league": "ABL", "name": "Brisbane Bandits", "nameZh": "布里斯本俠盜", "stadiumId": "abl-brisbane-viticon"},
+    {"id": "abl-heat", "league": "ABL", "name": "Perth Heat", "nameZh": "伯斯熱火", "stadiumId": "abl-perth-nsr"},
+    {"id": "abl-bluesox", "league": "ABL", "name": "Sydney Blue Sox", "nameZh": "雪梨藍襪", "stadiumId": "abl-sydney-bluesox"},
 ]
 
 # 2026 league alignments. Athletics remain in the American League.
@@ -391,6 +400,27 @@ stadiums = [
       "Taitung Baseball Village’s main stadium opened in 2006. In 2026 it hosted six CPBL games, used by the Uni-President Lions and TSG Hawks. Chinese Wikipedia lists a capacity of 6,500 and natural grass.",
       "臺東棒球村第一棒球場於 2006 年啟用。2026 年這裡舉辦 6 場中職賽事，由統一獅與台鋼雄鷹使用。中文維基百科記載容量 6,500 人，並使用天然草皮。",
       secondary=True),
+
+    S("abl-adelaide-diamond", "ABL", "Diamond Sports Stadium", "Dicolor Australia Stadium", "Dicolor Australia Stadium", ["abl-adelaide"], "Adelaide", "阿德雷德", "AU", 2016, 5000, "grass", "open",
+      "Dicolor Australia Stadium is the commercial name for Diamond Sports Stadium at Barratt Reserve in West Beach, Adelaide. A major AU$4 million renovation in 2016 rebuilt the park that now hosts the Adelaide Giants in the Australian Baseball League. Wikipedia lists a capacity of 5,000, natural grass, and a compact outfield; planes from nearby Adelaide Airport are part of the ballpark atmosphere.",
+      "Dicolor Australia Stadium 是阿德雷德 West Beach 巴拉特保留區 Diamond Sports Stadium 的冠名名稱。2016 年動用 400 萬澳元大幅整修後，這座球場成為澳洲職棒阿德雷德巨人的主場。維基百科記載容量 5,000 人、天然草皮與偏小的外野尺寸；鄰近阿德雷德機場，看球時常能看到飛機掠過。",
+      noteEn="Also known as Bennett Field at Adelaide Shores. Home of the Adelaide Giants in the 2026–27 ABL season (19 Nov 2026 – 31 Jan 2027).",
+      noteZh="又稱 Adelaide Shores 的 Bennett Field。2026–27 澳洲職棒球季（2026 年 11 月 19 日至 2027 年 1 月 31 日）巨人主場。"),
+    S("abl-brisbane-viticon", "ABL", "Holloway Field", "Viticon Stadium", "Viticon Stadium", ["abl-bandits"], "Brisbane", "布里斯本", "AU", 1964, 1500, "grass", "open",
+      "Viticon Stadium is the sponsorship name for Holloway Field in Newmarket, Brisbane, where the Brisbane Bandits have played since the 2013–14 ABL season. The Queensland Government-owned park opened on 10 May 1964 as Spencer Park and Wikipedia lists 1,500 seated capacity on natural grass. Night lights and clubhouse upgrades keep summer ABL baseball alive in a close neighborhood ballpark.",
+      "Viticon Stadium 是布里斯本 Newmarket 區 Holloway Field 的冠名名稱，布里斯本俠盜自 2013–14 澳洲職棒球季起以此為主場。這座州政府擁有的球場在 1964 年 5 月 10 日以 Spencer Park 之名啟用，維基百科記載座位約 1,500 人、使用天然草皮。夜間照明與會館升級，讓這座社區型球場在盛夏職棒賽季持續運作。",
+      noteEn="Also known as Holloway Field. Former names include Onehub Stadium.",
+      noteZh="又名 Holloway Field，過去也曾冠名為 Onehub Stadium。"),
+    S("abl-perth-nsr", "ABL", "Empire Ballpark", "NSR Hire Ballpark", "NSR Hire Ballpark", ["abl-heat"], "Perth", "伯斯", "AU", 2004, 4000, "grass", "open",
+      "NSR Hire Ballpark in Thornlie is the Perth Heat’s home for the 2026–27 Australian Baseball League season. The venue opened in 2004 as Perth’s first baseball-only stadium since Parry Field was demolished; Wikipedia lists 1,500 seats and standing room for about 2,500 more. Naming has changed over the years (Baseball Park, Barbagallo Ballpark, Empire Ballpark); theabl.com.au and the Heat market the park as NSR Hire Ballpark today.",
+      "NSR Hire Ballpark 位於 Thornlie，是伯斯熱火在 2026–27 澳洲職棒球季的主場。球場 2004 年啟用，是 Parry Field 拆遷後伯斯首座棒球專用場；維基百科記載 1,500 個座位，另有約 2,500 人站位空間。場地名稱歷經 Baseball Park、Barbagallo Ballpark、Empire Ballpark 等變化，熱火隊與 theabl.com.au 現以 NSR Hire Ballpark 為正式名稱。",
+      noteEn="Formerly Baseball Park / Empire Ballpark in the City of Perth’s southeastern suburbs.",
+      noteZh="過去也稱 Baseball Park／Empire Ballpark，位於伯斯都會區東南側。"),
+    S("abl-sydney-bluesox", "ABL", "Blacktown Baseball Stadium", "Blue Sox Stadium", "Blue Sox Stadium", ["abl-bluesox"], "Sydney", "雪梨", "AU", 1999, 3000, "grass", "open",
+      "Blue Sox Stadium is the Sydney Blue Sox home inside Blacktown International Sportspark in Rooty Hill, Western Sydney. The diamond opened in 1999 as part of Blacktown Olympic Park built for the 2000 Sydney Olympics baseball and softball tournaments. Wikipedia lists 3,000 capacity and natural grass; the wider sportspark also hosts cricket, soccer, and the Wanderers’ training base, but the main baseball stadium remains the Blue Sox’ ABL stage.",
+      "Blue Sox Stadium 是雪梨藍襪在雪梨西區 Rooty Hill 的 Blacktown International Sportspark 內的主場。這座球場 1999 年隨 Blacktown Olympic Park 啟用，園區曾承辦 2000 年雪梨奧運棒球與壘球賽事。維基百科記載容量 3,000 人、天然草皮；更大的運動園區還有板球、足球與西悉尼流浪者訓練設施，但主棒球場仍是藍襪的澳洲職棒舞台。",
+      noteEn="Inside Blacktown International Sportspark (Blacktown Olympic Park). Home of the Sydney Blue Sox since the ABL relaunch in 2010.",
+      noteZh="位於 Blacktown International Sportspark（Blacktown Olympic Park）內，藍襪自 2010 年澳洲職棒重啟後以此為主場。"),
 ]
 
 # Drop unknown opening years rather than inventing them.
@@ -410,6 +440,8 @@ payload = {
         "https://en.wikipedia.org/wiki/Jamsil_Baseball_Stadium",
         "https://en.wikipedia.org/wiki/Chinese_Professional_Baseball_League",
         "https://www.nownews.com/news/6789288",
+        "https://en.wikipedia.org/wiki/Australian_Baseball_League",
+        "https://theabl.com.au/",
     ],
     "teams": teams,
     "stadiums": stadiums,

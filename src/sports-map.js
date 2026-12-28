@@ -98,6 +98,7 @@ export function createSportsMap(container) {
           "NPB", "#245394",
           "KBO", "#1e7a4c",
           "CPBL", "#c47b12",
+          "ABL", "#0d6e8a",
           "#5c6b76",
         ],
         "circle-stroke-width": ["case", ["==", ["get", "selected"], 1], 3, 1.5],
