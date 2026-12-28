@@ -66,5 +66,10 @@
   {"id":"cpbl-aspac","league":"CPBL","wiki":"Asia-Pacific International Baseball Training Center","team":"Uni-President 7-Eleven Lions","teamZh":"統一7-ELEVEn獅","country":"TW"},
   {"id":"cpbl-chengching","league":"CPBL","wiki":"Chengcing Lake Baseball Stadium","team":"TSG Hawks","teamZh":"台鋼雄鷹","country":"TW"},
   {"id":"cpbl-hualien","league":"CPBL","wiki":"Hualien Baseball Stadium","team":"Wei Chuan Dragons","teamZh":"味全龍","country":"TW","secondary":true},
-  {"id":"cpbl-taitung","league":"CPBL","wiki":"Taitung Baseball Stadium","team":"Shared CPBL home","teamZh":"中職共用場地","country":"TW","secondary":true}
+  {"id":"cpbl-taitung","league":"CPBL","wiki":"Taitung Baseball Stadium","team":"Shared CPBL home","teamZh":"中職共用場地","country":"TW","secondary":true},
+
+  {"id":"abl-adelaide-diamond","league":"ABL","wiki":"Diamond Sports Stadium","team":"Adelaide Giants","teamZh":"阿德雷德巨人","country":"AU"},
+  {"id":"abl-brisbane-viticon","league":"ABL","wiki":"Holloway Field","team":"Brisbane Bandits","teamZh":"布里斯本俠盜","country":"AU"},
+  {"id":"abl-perth-nsr","league":"ABL","wiki":"Empire Ballpark","team":"Perth Heat","teamZh":"伯斯熱火","country":"AU"},
+  {"id":"abl-sydney-bluesox","league":"ABL","wiki":"Blacktown Baseball Stadium","team":"Sydney Blue Sox","teamZh":"雪梨藍襪","country":"AU"}
 ]
