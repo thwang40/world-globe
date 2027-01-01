@@ -1,0 +1,48 @@
+{
+  "stadiumId": "esports-std-spodek",
+  "nameZh": "天空鬥篷球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spodek",
+    "https://en.wikipedia.org/wiki/Intel_Extreme_Masters"
+  ],
+  "claims": [
+    {
+      "text": "Spodek opened in 1971",
+      "url": "https://en.wikipedia.org/wiki/Spodek"
+    },
+    {
+      "text": "IEM Katowice has used Spodek for major finals",
+      "url": "https://en.wikipedia.org/wiki/Intel_Extreme_Masters"
+    },
+    {
+      "text": "Capacity is about 11,332 for concerts",
+      "url": "https://en.wikipedia.org/wiki/Spodek"
+    },
+    {
+      "text": "Katowice is in Silesia, Poland",
+      "url": "https://en.wikipedia.org/wiki/Spodek"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Spodek opened in 1971 as a symbol of Katowice. Intel Extreme Masters made the city an annual Counter-Strike pilgrimage.",
+      "zh": "天空鬥篷球場一九七一年開幕，飛碟造型成為上西里西亞地標。IEM 卡托維治每年冬季聚集全球《絕對武力》觀眾，讓這座城市成為電競朝聖點。"
+    },
+    "architecture": {
+      "en": "The arena hangs from steel cables with a 35-meter internal height.",
+      "zh": "館體由鋼索懸掛，內部淨高約三十五米，可吊掛大型燈架與轉播平台，適合賽季瞬間改裝成反恐決賽舞台。"
+    },
+    "moments": {
+      "en": "Sold-out IEM Katowice crowds regularly pack Spodek for Sunday CS finals.",
+      "zh": "IEM 卡托維治週日決賽常在天空鬥篷球場滿座，波蘭與中歐觀眾的加油聲已成賽事品牌象徵。"
+    },
+    "homeTeam": {
+      "en": "ESL runs IEM Katowice each winter around the Spodek plaza.",
+      "zh": "ESL 每年冬季在球場廣場周邊設合作攤位與粉絲活動，決賽週整個街區都像電競嘉年華。"
+    },
+    "visiting": {
+      "en": "Katowice Główny railway station is a short tram ride from Spodek.",
+      "zh": "從卡托維治火車站搭電車不久即可抵達球場，寒冬夜間散場時電車班次會配合決賽日加密。"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-rogers",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_International_2018",
+    "https://en.wikipedia.org/wiki/The_International_(esports)"
+  ],
+  "claims": [
+    {
+      "text": "The International 2018 main event used Rogers Arena",
+      "url": "https://en.wikipedia.org/wiki/The_International_2018"
+    },
+    {
+      "text": "OG won The International 2018",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "Valve produces The International as Dota 2's annual championship",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "The event was held in Vancouver",
+      "url": "https://en.wikipedia.org/wiki/The_International_2018"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The International 2018 brought top Dota 2 teams to Rogers Arena in Vancouver. Valve ran the TI 2018 main-event bracket on a double-elimination stage.",
+      "zh": "國際邀請賽2018年將頂尖《DOTA2》隊伍帶到羅傑斯競技場。VALVE 以雙敗淘汰主賽制進行。"
+    },
+    "architecture": {
+      "en": "Rogers Arena provided the broadcast floor, analyst desks, and crowd seating for TI 2018.",
+      "zh": "羅傑斯競技場為該屆賽事提供主舞台轉播區、賽評席與觀眾席。"
+    },
+    "moments": {
+      "en": "OG lifted the Aegis of Champions after the 2018 grand final.",
+      "zh": "OG在2018年總決賽後舉起不朽盾。"
+    },
+    "homeTeam": {
+      "en": "The International 2018 direct invites combined DPC points with regional qualifier results that summer.",
+      "zh": "國際邀請賽2018年直邀席次結合當季積分與當年夏季區域外卡賽結果。"
+    },
+    "visiting": {
+      "en": "Spectators bought The International 2018 tickets through Valve’s event site when the lottery opened.",
+      "zh": "國際邀請賽2018年門票在 VALVE 活動頁抽選或限量販售時售罄。"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-worlds-playin-tbc",
+  "nameZh": "2027 世界賽入圍賽待公佈",
+  "sources": [
+    "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+  ],
+  "claims": [
+    {
+      "text": "Riot is evaluating whether the Demacia Cup could replace the traditional Worlds Play-In Stage in 2027",
+      "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+    },
+    {
+      "text": "No decisions have been finalized",
+      "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+    },
+    {
+      "text": "Riot will share more information as those plans develop",
+      "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+    },
+    {
+      "text": "Quarterfinals and Semifinals: Suwon Convention Center, Suwon, South Korea",
+      "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Worlds Play-In has historically sent minor-region champions into the Swiss Stage. Riot said in November 2026 that positive feedback on the Demacia Cup might change how teams qualify for Worlds 2027.",
+      "zh": "2027 世界賽入圍賽待公佈期間，Play-In 傳統上讓次級賽區冠軍進入瑞士輪。RIOT 於二〇二六年十一月稱德瑪西亞盃迴響良好，可能改變二〇二七年世界賽資格路線。"
+    },
+    "architecture": {
+      "en": "Without a confirmed Play-In host, the app shows a placeholder rather than a specific arena capacity or opened year.",
+      "zh": "2027 世界賽入圍賽待公佈期間，應用程式僅顯示占位標記，不包含具體館容量或啟用年分。"
+    },
+    "moments": {
+      "en": "Upset victories in Play-In rounds have become fan-favorite storylines before Swiss play begins.",
+      "zh": "Play-In 冷門晉級向來是瑞士輪開打前的熱門劇情。"
+    },
+    "homeTeam": {
+      "en": "If Demacia Cup replaces Play-In, domestic league champions could face different schedules to earn Worlds slots.",
+      "zh": "若德瑪西亞盃取代 Play-In，各區聯盟冠軍爭奪世界賽席次的時程可能與以往不同。"
+    },
+    "visiting": {
+      "en": "Follow lolesports.com and regional League sites for the final qualification path and ticket window.",
+      "zh": "請留意 lolesports.com 與各區聯盟網站，掌握最終資格賽制與售票時間。"
+    }
+  }
+}

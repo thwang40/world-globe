@@ -1,0 +1,48 @@
+{
+  "stadiumId": "esports-std-lanxess",
+  "nameZh": "朗盛競技場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lanxess_Arena",
+    "https://en.wikipedia.org/wiki/Intel_Extreme_Masters"
+  ],
+  "claims": [
+    {
+      "text": "LANXESS arena opened in 1998",
+      "url": "https://en.wikipedia.org/wiki/Lanxess_Arena"
+    },
+    {
+      "text": "IEM Cologne is held each August",
+      "url": "https://en.wikipedia.org/wiki/Intel_Extreme_Masters"
+    },
+    {
+      "text": "Capacity is 18,724 for concerts",
+      "url": "https://en.wikipedia.org/wiki/Lanxess_Arena"
+    },
+    {
+      "text": "The arena is on Willy-Brandt-Platz beside the Rhine",
+      "url": "https://en.wikipedia.org/wiki/Lanxess_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "LANXESS arena opened in 1998 on Willy-Brandt-Platz. Intel Extreme Masters added a summer stop called IEM Cologne.",
+      "zh": "朗盛競技場一九九八年於威利·布蘭特廣場開幕，後來 IEM 加入夏季科隆站。"
+    },
+    "architecture": {
+      "en": "The bowl lists 18,724 seats for concerts and similar end-stage esports finals.",
+      "zh": "館內端舞台佈局列明約一萬八千七百二十四座位，適合電競決賽。"
+    },
+    "moments": {
+      "en": "IEM Cologne mixes Counter-Strike playoffs with League of Legends showmatches.",
+      "zh": "科隆 IEM 在館內結合《絕對武力》季後賽與《英雄聯盟》表演賽。"
+    },
+    "homeTeam": {
+      "en": "Kölner Haie play DEL home games here between esports weeks.",
+      "zh": "科隆鯊魚在電競週空檔於此進行 DEL 主場比賽。"
+    },
+    "visiting": {
+      "en": "Deutzer Freiheit bridge links the arena to Cologne Hauptbahnhof.",
+      "zh": "道依茨自由橋連接競技場與科隆中央車站。"
+    }
+  }
+}
