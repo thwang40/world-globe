@@ -10,6 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = json.loads((ROOT / "scripts/football-catalog.json").read_text())
 ALIASES = json.loads((ROOT / "scripts/football-wiki-aliases.json").read_text())
+WIKI_BY_ID = json.loads(
+    (ROOT / "scripts/football-stadium-wiki-by-id.json").read_text(encoding="utf-8")
+)
 OUT = Path("/tmp/football-wiki-facts.json")
 UA = "WorldGlobeLearn/1.0 (educational football stadium dataset)"
 
@@ -74,7 +77,12 @@ def parse_extract_fallback(text):
 
 
 def main():
-    wiki_titles = sorted({ALIASES.get(s["wiki"], s["wiki"]) for s in CATALOG["stadiums"]})
+    wiki_titles = sorted(
+        {
+            ALIASES.get(WIKI_BY_ID.get(s["id"], s["wiki"]), WIKI_BY_ID.get(s["id"], s["wiki"]))
+            for s in CATALOG["stadiums"]
+        }
+    )
     title_to_qid = {}
     for i in range(0, len(wiki_titles), 20):
         batch = wiki_titles[i : i + 20]

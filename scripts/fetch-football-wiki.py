@@ -9,6 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = json.loads((ROOT / "scripts/football-catalog.json").read_text())
 ALIASES = json.loads((ROOT / "scripts/football-wiki-aliases.json").read_text())
+WIKI_BY_ID = json.loads(
+    (ROOT / "scripts/football-stadium-wiki-by-id.json").read_text(encoding="utf-8")
+)
 OUT = Path("/tmp/football-wiki.json")
 UA = "WorldGlobeLearn/1.0 (educational football stadium dataset)"
 
@@ -100,8 +103,12 @@ def fetch_zh_batch(titles):
     return out
 
 
+def stadium_wiki_title(stadium):
+    return WIKI_BY_ID.get(stadium["id"], stadium["wiki"])
+
+
 def main():
-    catalog_titles = sorted({item["wiki"] for item in CATALOG.get("stadiums", [])})
+    catalog_titles = sorted({stadium_wiki_title(s) for s in CATALOG.get("stadiums", [])})
     query_titles = sorted({ALIASES.get(t, t) for t in catalog_titles})
     alias_to_results = {}
     for i in range(0, len(query_titles), 10):
@@ -138,7 +145,10 @@ def main():
         time.sleep(0.8)
 
     for cat_title, info in results.items():
-        st = next((s for s in CATALOG["stadiums"] if s["wiki"] == cat_title), None)
+        st = next(
+            (s for s in CATALOG["stadiums"] if stadium_wiki_title(s) == cat_title),
+            None,
+        )
         zt = info.get("zhTitle")
         if not zt and st and st.get("nameZh") and st["nameZh"] != st.get("name"):
             if any("\u4e00" <= ch <= "\u9fff" for ch in st["nameZh"]):

@@ -17,6 +17,7 @@ WIKI_ALIASES = json.loads(
 )
 MLS_CONF_PATH = ROOT / "scripts/football-mls-conferences.json"
 OUT = ROOT / "scripts/football-catalog.json"
+STADIUM_WIKI_BY_ID = ROOT / "scripts/football-stadium-wiki-by-id.json"
 UA = "WorldGlobeLearn/1.0 (educational football stadium dataset)"
 
 
@@ -854,6 +855,13 @@ def main():
     for sid, tids in stadium_teams.items():
         if len(tids) > 1:
             stadium_defs[sid]["sharedVenue"] = True
+
+    if STADIUM_WIKI_BY_ID.exists():
+        for sid, wiki_title in json.loads(
+            STADIUM_WIKI_BY_ID.read_text(encoding="utf-8")
+        ).items():
+            if sid in stadium_defs:
+                stadium_defs[sid]["wiki"] = wiki_title
 
     zh_map = fetch_zh_titles(all_team_wiki)
     for t in teams:
