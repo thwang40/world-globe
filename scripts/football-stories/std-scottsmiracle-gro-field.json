@@ -1,58 +1,42 @@
 {
   "stadiumId": "std-scottsmiracle-gro-field",
-  "sources": [
-    "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
-  ],
+  "nameZh": "史考茲奇蹟球場",
+  "nameZhAliases": ["史考茲奇蹟"],
+  "sources": ["https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"],
   "claims": [
     {
-      "text": "ScottsMiracle-Gro Field is a soccer-specific stadium in Columbus, Ohio, United States, that serves primarily as the home stadium of the Columbus Crew of Major League Soccer and the future Columbus Flight of the National Women's Soccer Leagu",
+      "text": "Opened 2021 as Lower.com Field; $314 million Astor Park project",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     },
     {
-      "text": "It opened in 2021 as Lower.com Field, replacing the club's previous home, Historic Crew Stadium.",
+      "text": "Replaced Historic Crew Stadium for Columbus Crew",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     },
     {
-      "text": "The new stadium cost $314 million and is located at the center of the mixed-use Astor Park development adjacent to the Arena District and downtown.",
-      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
-    },
-    {
-      "text": "Opened 2021",
-      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
-    },
-    {
-      "text": "Capacity 20139",
-      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
-    },
-    {
-      "text": "Home: Columbus Crew",
+      "text": "20,371 seats with 30 suites and 1,900 club seats",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "ScottsMiracle-Gro Field is a soccer-specific stadium in Columbus, Ohio, United States, that serves primarily as the home stadium of the Columbus Crew of Major League Soccer and the future Columbus Flight of the National Women's Soccer League. It opened in 2021 as Lower.com Field, replacing the club's previous home, Historic Crew Stadium.",
-      "zh": "史考茲奇蹟球場位於哥倫布，是美國職業足球大聯盟哥倫布機員足球俱樂部使用的主場。建成年份可追溯到2021年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約20,139席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計史考茲奇蹟球場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。史考茲奇蹟球場。史考茲奇蹟球場在哥倫布的看臺分區與動線，配合2021年落成後的規模調整到約20139席規模，皆載於公開賽事檔案。"
+      "en": "Columbus Crew opened Lower.com Field in 2021 in Astor Park, ending MLS play at the 1999 Historic Crew Stadium nearby.",
+      "zh": "史考茲奇蹟球場2021年在Astor Park啟用（先稱Lower.com Field），結束在1999年歷史機員球場的主場歲月。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The $314 million soccer-specific stadium seats 20,371 with suites and club areas beside downtown Columbus and the Arena District.",
+      "zh": "史考茲奇蹟球場造價約3.14億美元，約20,371席，含30間包廂與1900席俱樂部座，毗鄰競技場區。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "Crew won MLS Cup 2020 at Historic Crew Stadium, then began the 2021 season in the new downtown bowl.",
+      "zh": "哥倫布機員2020年在舊機員球場奪冠，2021年起改在史考茲奇蹟球場進行美職主場。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Columbus Crew list ScottsMiracle-Gro Field as their MLS home.",
+      "zh": "哥倫布機員以史考茲奇蹟球場為美職主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "Astor Park sits between the Arena District and I-670 with Norfolk Southern Parkway access.",
+      "zh": "史考茲奇蹟球場位於競技場區與670號州際公路之間，可由Norfolk Southern Parkway進出。"
     }
-  },
-  "nameZh": "史考茲奇蹟球場",
-  "nameZhAliases": [
-    "史考茲奇蹟"
-  ]
+  }
 }

@@ -1,54 +1,42 @@
 {
   "stadiumId": "std-q2-stadium",
+  "nameZh": "Q2體育場",
+  "nameZhAliases": [
+    "Q2"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Q2_Stadium"
   ],
   "claims": [
     {
-      "text": "Q2 Stadium is a soccer-specific stadium in Austin, Texas, United States, and the home of Austin FC, a Major League Soccer (MLS) club.",
+      "text": "First event 16 June 2021: United States women v Nigeria friendly",
       "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
     },
     {
-      "text": "The stadium hosted its first event on June 16, 2021, during an international friendly between the United States women's national team and Nigeria.",
-      "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
-    },
-    {
-      "text": "Opened 2021",
-      "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
-    },
-    {
-      "text": "Capacity 20500",
-      "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
-    },
-    {
-      "text": "Home: Austin FC",
+      "text": "Soccer-specific home of Austin FC since 2021 MLS expansion",
       "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Q2 Stadium is a soccer-specific stadium in Austin, Texas, United States, and the home of Austin FC, a Major League Soccer (MLS) club. The stadium hosted its first event on June 16, 2021, during an international friendly between the United States women's national team and Nigeria. The stadium hosted its first event on June 16, 2021, during an international friendly between the United States women's national team and Nigeria.",
-      "zh": "Q2體育場位於奧斯汀，是美國職業足球大聯盟奧斯汀足球俱樂部使用的主場。建成年份可追溯到2021年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約20,500席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計Q2體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。Q2體育場。Q2體育場在奧斯汀的看臺分區與動線，配合2021年落成後的規模調整到約20500席規模，皆載於公開賽事檔案。"
+      "en": "Q2 Stadium debuted on 16 June 2021 when the U.S. women's team beat Nigeria in a friendly before Austin FC's first MLS home slate in North Austin.",
+      "zh": "Q2體育場體育場2021年6月16日由美國女足對奈及利亞友誼賽揭幕，奧斯汀FC同年以此為擴軍首季主場。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The 20,500-seat soccer-specific bowl anchors a mixed North Austin development with a grass surface.",
+      "zh": "Q2體育場體育場為約20,500席足球專用場，位於北奧斯汀綜合開發區，草皮看台坡度明顯。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "Austin FC hosted their first MLS playoff home match at Q2 Stadium in 2023.",
+      "zh": "奧斯汀FC2023年首次在Q2體育場進行美職季後賽主場。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Austin FC list Q2 Stadium as their MLS home.",
+      "zh": "奧斯汀FC以Q2體育場為美職主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The site lies near Austin's Domain district with highway access from MoPac and US 183.",
+      "zh": "Q2體育場體育場靠近奧斯汀Domain商圈，可由MoPac與183公路前往。"
     }
-  },
-  "nameZh": "Q2體育場",
-  "nameZhAliases": [
-    "Q2"
-  ]
+  }
 }

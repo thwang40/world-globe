@@ -1,60 +1,50 @@
 {
   "stadiumId": "std-jos-amalfitani-stadium",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Jos%C3%A9_Amalfitani_Stadium",
-    "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
-  ],
+  "nameZh": "何塞·阿馬爾菲塔尼體育場",
+  "nameZhAliases": ["何塞·阿馬爾菲塔尼", "何塞"],
+  "sources": ["https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"],
   "claims": [
     {
-      "text": "The José Amalfitani Stadium (also known as Estadio Vélez Sarsfield, nicknamed El Fortín de Liniers) is a football stadium located in the Liniers neighborhood of Buenos Aires, Argentina, near Liniers railway station.",
-      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Amalfitani_Stadium"
+      "text": "Nicknamed El Fortín de Liniers; also called Estadio Vélez Sarsfield",
+      "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
     },
     {
-      "text": "The venue is the home of the Argentine Primera División club Vélez Sarsfield.",
-      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Amalfitani_Stadium"
+      "text": "Built 1941–1943; inaugurated April 1943 with Vélez v River Plate friendly",
+      "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
     },
     {
-      "text": "The stadium was named after José Amalfitani, who was president of Vélez Sarsfield for 30 years.",
-      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Amalfitani_Stadium"
+      "text": "Renovated and enlarged before the 1978 FIFA World Cup",
+      "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
     },
     {
-      "text": "Opened 1943",
-      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Amalfitani_Stadium"
+      "text": "Named for president José Amalfitani, who led Vélez for 30 years",
+      "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
     },
     {
-      "text": "Capacity 50000",
-      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Amalfitani_Stadium"
-    },
-    {
-      "text": "Home: Vélez Sarsfield",
-      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Amalfitani_Stadium"
+      "text": "Beside Liniers railway station in Buenos Aires",
+      "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The José Amalfitani Stadium (also known as Estadio Vélez Sarsfield, nicknamed El Fortín de Liniers) is a football stadium located in the Liniers neighborhood of Buenos Aires, Argentina, near Liniers railway station. The stadium was named after José Amalfitani, who was president of Vélez Sarsfield for 30 years. The stadium was built between 1941 and 1943 and inaugurated in April 1943 in a friendly match between Vélez Sarsfield and River Plate.",
-      "zh": "何塞·阿馬爾菲塔尼體育場位於布宜諾斯艾利斯，是阿根廷甲級足球聯賽沙士菲足球俱樂部使用的主場。建成年份可追溯到1943年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約50,000席，數字會因座椅用途與賽事等級略為變動。歷年曾進行容量或設施升級世界盃期間曾調整媒體與安全分區何塞·阿馬爾菲塔尼體育場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "Vélez inaugurated El Fortín in April 1943 with a friendly against River Plate after a 1941–1943 build. Concrete reconstruction ran through the early 1950s, and the ground expanded again ahead of the 1978 World Cup.",
+      "zh": "何塞·阿馬爾菲塔尼體育場1941年至1943年成形，1943年4月對河床友誼賽揭幕；1947年至1951年改建混凝土主體，1978年世界盃前再擴建，場名紀念主席何塞·阿馬爾菲塔尼。"
     },
     "architecture": {
-      "en": "The stadium has a capacity of 50,000 spectators, although it does not provide seating for all of them like most Argentine stadia.",
-      "zh": "何塞·阿馬爾菲塔尼體育場足球賽事登錄約50,000席。"
+      "en": "The stadium lists about 49,540 spectators, though not every place is a fixed seat, typical of Argentine grounds.",
+      "zh": "何塞·阿馬爾菲塔尼體育場登錄約49,540人，部分區域仍為站位式看台。"
     },
     "moments": {
-      "en": "The stadium was built between 1941 and 1943 and inaugurated in April 1943 in a friendly match between Vélez Sarsfield and River Plate. It was then renovated and enlarged later in preparation for the 1978 FIFA World Cup.",
-      "zh": "1978年世界盃賽事曾在此進行。"
+      "en": "Vélez won domestic titles here, and the venue held 1978 World Cup fixtures after its pre-tournament rebuild.",
+      "zh": "沙士菲在此奪得多座國內冠軍；擴建後亦承辦1978年世界盃賽事。"
     },
     "homeTeam": {
-      "en": "Vélez Sarsfield play home matches at José Amalfitani Stadium in the Liga Profesional.",
-      "zh": "沙士菲等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Vélez Sarsfield play Liga Profesional home matches at the Liniers ground.",
+      "zh": "沙士菲長年以何塞·阿馬爾菲塔尼體育場為阿根廷甲級聯賽主場，暱稱「利涅爾斯堡壘」。"
     },
     "visiting": {
-      "en": "The José Amalfitani Stadium (also known as Estadio Vélez Sarsfield, nicknamed El Fortín de Liniers) is a football stadium located in the Liniers neighborhood of Buenos Aires, Argentina, near Liniers railway station.",
-      "zh": "何塞·阿馬爾菲塔尼體育場可由大眾運輸抵達，轉乘資訊詳見主辦單位與交通單位公告。"
+      "en": "The stadium lies next to Liniers railway station in western Buenos Aires.",
+      "zh": "何塞·阿馬爾菲塔尼體育場毗鄰利涅爾斯火車站，位於布宜諾斯艾利斯西側。"
     }
-  },
-  "nameZh": "何塞·阿馬爾菲塔尼體育場",
-  "nameZhAliases": [
-    "何塞·阿馬爾菲塔尼",
-    "何塞"
-  ]
+  }
 }

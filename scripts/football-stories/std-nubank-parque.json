@@ -1,59 +1,46 @@
 {
   "stadiumId": "std-nubank-parque",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Nubank_Parque"
-  ],
+  "nameZh": "安聯公園",
+  "nameZhAliases": ["安聯"],
+  "sources": ["https://en.wikipedia.org/wiki/Nubank_Parque"],
   "claims": [
     {
-      "text": "Nubank Parque (Brazilian Portuguese: [ˈaliɐ̃s ˈpaʁki] ) is a Brazilian football stadium in neighbourhood of Água Branca, São Paulo, and the home of Palmeiras.",
+      "text": "Construction 2010–November 2014 on Palestra Itália site in Água Branca, São Paulo",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "The stadium also serves as a multipurpose arena, and was built to receive concerts and other events besides football matches.",
+      "text": "Designed by Tomás Taveira; built by WTorre Properties",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "The stadium has a capacity of 43,713 spectators for football, and of 55,000 for concerts.",
+      "text": "43,713 capacity for football and 55,000 for concerts; FIFA-standard facilities",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "Opened 2014",
-      "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
-    },
-    {
-      "text": "Capacity 43713",
-      "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
-    },
-    {
-      "text": "Home: Palmeiras",
+      "text": "Branded Allianz Parque from 2014 until Nubank Parque renaming",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium also serves as a multipurpose arena, and was built to receive concerts and other events besides football matches. Its construction started in 2010 under the authorship of Portuguese architect Tomás Taveira, and completed in November 2014. The stadium was built by the company WTorre Properties/Arenas, belonging to WTorre Group.",
-      "zh": "安聯公園位於聖保羅，是巴西甲級足球聯賽彭美拉斯足球俱樂部使用的主場。建成年份可追溯到2014年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約43,713席，數字會因座椅用途與賽事等級略為變動。安聯公園主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
+      "en": "Palmeiras' new São Paulo ground rose from 2010 to November 2014 on the old Palestra Itália footprint in Água Branca. Sponsorship first called it Allianz Parque until the Nubank naming deal.",
+      "zh": "安聯公園2010年在聖保羅白水區、舊帕萊斯特拉義大利球場原址動工，2014年11月落成；2014年至2026年間曾名安聯公園，後改為 Nubank Parque。"
     },
     "architecture": {
-      "en": "The stadium has a capacity of 43,713 spectators for football, and of 55,000 for concerts. The stadium meets all of FIFA's standards, accrediting it to receive the most relevant sports tournaments.",
-      "zh": "安聯公園足球賽事登錄約43,713席。"
+      "en": "Tomás Taveira's multipurpose bowl seats 43,713 for football with concert layouts up to 55,000 and FIFA-certified media facilities.",
+      "zh": "安聯公園由 Tomás Taveira 設計，足球賽約43,713席、演唱會可達55,000人，並符合國際足總賽事標準。"
     },
     "moments": {
-      "en": "The stadium meets all of FIFA's standards, accrediting it to receive the most relevant sports tournaments.",
-      "zh": "安聯公園累積多場巴西甲級足球聯賽經典對戰。"
+      "en": "Palmeiras won domestic and Copa Libertadores titles at the Água Branca bowl after moving from Parque Antarctica.",
+      "zh": "彭美拉斯遷入安聯公園後在此奪得巴甲與解放者盃等多座冠軍。"
     },
     "homeTeam": {
-      "en": "Palmeiras play home matches at Allianz Parque in the Série A.",
-      "zh": "彭美拉斯等球隊在巴西甲級足球聯賽以此為主場出賽。"
+      "en": "SE Palmeiras stage Série A home matches at Nubank Parque.",
+      "zh": "彭美拉斯巴西甲級聯賽主場設於安聯公園（Nubank Parque）。"
     },
     "visiting": {
-      "en": "The stadium is located on the site previously occupied by Palestra Itália Stadium, also popularly known as Parque Antárctica, Palmeiras's former home ground.",
-      "zh": "安聯公園位於聖保羅，比賽日宜提早出發。"
+      "en": "Água Branca sits in western São Paulo with Barra Funda metro and bus connections.",
+      "zh": "安聯公園在聖保羅西側白水區，可經 Barra Funda 捷運與公車轉乘抵達。"
     }
-  },
-  "nameZh": "安聯公園",
-  "nameZhAliases": [
-    "安聯",
-    "安聯公園位於聖保羅"
-  ]
+  }
 }

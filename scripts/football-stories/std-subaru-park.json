@@ -1,59 +1,46 @@
 {
   "stadiumId": "std-subaru-park",
+  "nameZh": "速霸陸公園",
+  "nameZhAliases": [
+    "速霸陸"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Subaru_Park"
   ],
   "claims": [
     {
-      "text": "Subaru Park is a soccer-specific stadium in Chester, Pennsylvania, located next to Commodore Barry Bridge on the waterfront along the Delaware River.",
+      "text": "Chester waterfront stadium beside Commodore Barry Bridge opened 2010",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     },
     {
-      "text": "The venue is home to the Philadelphia Union of Major League Soccer.",
+      "text": "$30M Delaware County and $47M Pennsylvania construction support",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     },
     {
-      "text": "Subaru Park was designed as an initial step for economic development on the waterfront, with additional plans calling for a river walk and other entertainment, retail, and residential projects.",
-      "url": "https://en.wikipedia.org/wiki/Subaru_Park"
-    },
-    {
-      "text": "Opened 2010",
-      "url": "https://en.wikipedia.org/wiki/Subaru_Park"
-    },
-    {
-      "text": "Capacity 18500",
-      "url": "https://en.wikipedia.org/wiki/Subaru_Park"
-    },
-    {
-      "text": "Home: Philadelphia Union",
+      "text": "Home to Philadelphia Union",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Subaru Park is a soccer-specific stadium in Chester, Pennsylvania, located next to Commodore Barry Bridge on the waterfront along the Delaware River. The venue is home to the Philadelphia Union of Major League Soccer.",
-      "zh": "速霸陸公園位於切斯特，是美國職業足球大聯盟費城聯足球俱樂部使用的主場。建成年份可追溯到2010年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約18,500席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計速霸陸公園主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。速霸陸公園。速霸陸公園在切斯特的看臺分區與動線，配合2010年落成後的規模調整到約18500席規模，皆載於公開賽事檔案。"
+      "en": "Philadelphia Union opened Chester Waterfront Stadium in 2010 with county and state funding, moving MLS play to the Delaware River banks.",
+      "zh": "速霸陸公園2010年在切斯特德拉瓦河河岸啟用，獲得德拉瓦郡與賓州經費，成為費城聯固定主場。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The 18,500-seat soccer-specific bowl anchors a planned riverwalk under the Commodore Barry Bridge.",
+      "zh": "速霸陸公園約18,500席，位於准將巴里大橋下，為規劃河濱步道開發核心。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The Union have hosted MLS playoff series and U.S. Open Cup semifinals at Subaru Park since 2010.",
+      "zh": "自2010年起費城聯在速霸陸公園進行美職季後賽與美國公開賽盃四強主場。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Philadelphia Union list Subaru Park as their MLS home.",
+      "zh": "費城聯以速霸陸公園為美職主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "SEPTA regional rail serves Chester with bridge access from Philadelphia along I-95.",
+      "zh": "速霸陸公園通勤鐵路服務切斯特，可由費城經95號州際公路與大橋抵達速霸陸公園。"
     }
-  },
-  "nameZh": "速霸陸公園",
-  "nameZhAliases": [
-    "速霸陸",
-    "速霸陸公園位於切斯特"
-  ]
+  }
 }

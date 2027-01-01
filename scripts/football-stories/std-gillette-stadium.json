@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-gillette-stadium",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Gillette_Stadium"
-  ],
+  "nameZh": "吉列體育場",
+  "nameZhAliases": ["吉列"],
+  "sources": ["https://en.wikipedia.org/wiki/Gillette_Stadium"],
   "claims": [
     {
-      "text": "Gillette Stadium (https://en.wikipedia.org/wiki/Gillette_Stadium)",
+      "text": "Opened in 2002 in Foxborough, replacing adjacent Foxboro Stadium",
       "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
     },
     {
-      "text": "Opened 2002",
+      "text": "First official event was an MLS match on 11 May 2002 (Revolution 2–0 Dallas Burn)",
       "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
     },
     {
-      "text": "Capacity 20000",
+      "text": "Home to New England Revolution (MLS) and New England Patriots (NFL)",
       "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
     },
     {
-      "text": "Home: New England Revolution",
+      "text": "Originally named CMGI Field before Gillette naming rights",
+      "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
+    },
+    {
+      "text": "About 35 km southwest of downtown Boston along Route 1",
       "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Gillette Stadium (https://en.wikipedia.org/wiki/Gillette_Stadium)",
-      "zh": "吉列體育場位於福克斯堡，是美國職業足球大聯盟新英格蘭革命足球俱樂部使用的主場。建成年份可追溯到2002年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約20,000席，數字會因座椅用途與賽事等級略為變動。吉列體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。吉列體育場。吉列體育場在福克斯堡的看臺分區與動線，配合2002年落成後的規模調整到約20000席規模，皆載於公開賽事檔案。"
+      "en": "Foxborough voters approved Gillette Stadium on 6 December 1999 and construction began in March 2000. The Revolution's first match in the building was a 2–0 win over Dallas Burn on 11 May 2002, ending play at Foxboro Stadium next door.",
+      "zh": "吉列體育場於1999年12月通過福克斯堡公眾投票、2000年3月動工。2002年5月11日新英格蘭革命以2比0擊敗達拉斯燃燒，取代毗鄰的福克斯伯勒體育場；開幕初期曾名CMGI球場。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The multi-purpose bowl includes club seats and luxury suites; MLS listings use about 20,000 seats within the larger NFL seating bowl.",
+      "zh": "吉列體育場為多功能碗型設計，美職賽事登錄足球容量約20,000席，配置隨美式足球與足球賽事調整。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "New England Revolution have staged home openers and playoff legs here since 2002, including MLS Cup 2002 at Gillette Stadium.",
+      "zh": "革命隊自2002年起在此主場出賽，2002年美職總決賽亦在吉列體育場舉行。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "The Revolution share Gillette Stadium with the NFL's New England Patriots.",
+      "zh": "新英格蘭革命以吉列體育場為美職主場，與NFL新英格蘭愛國者共用場館。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium sits on Route 1 in Foxborough between Boston and Providence with dedicated event parking.",
+      "zh": "吉列體育場位於福克斯堡1號公路旁，介於波士頓與普羅維登斯之間，賽日多使用場館停車設施。"
     }
-  },
-  "nameZh": "吉列體育場",
-  "nameZhAliases": [
-    "吉列"
-  ]
+  }
 }

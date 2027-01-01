@@ -1,58 +1,46 @@
 {
   "stadiumId": "std-saputo-stadium",
+  "nameZh": "薩普託體育場",
+  "nameZhAliases": [
+    "薩普託"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Saputo_Stadium"
   ],
   "claims": [
     {
-      "text": "Saputo Stadium (French: Stade Saputo) is a soccer-specific stadium at Olympic Park in the borough of Mercier–Hochelaga-Maisonneuve in  Montreal, Quebec, Canada.",
+      "text": "Opened 21 May 2008 at Montreal Olympic Park beside Olympic Stadium tower",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
-      "text": "The stadium opened on May 21, 2008, and is the current home of CF Montréal (formerly the Montreal Impact).",
+      "text": "Built on 1976 Olympic practice track site; 19,619 capacity, second-largest Canadian soccer-specific stadium",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
-      "text": "The stadium is built on the former practice track and field site on the grounds of the 1976 Summer Olympics, while the stadium's east side has a view of Olympic Stadium's inclined tower.",
-      "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
-    },
-    {
-      "text": "Opened 2008",
-      "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
-    },
-    {
-      "text": "Capacity 19619",
-      "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
-    },
-    {
-      "text": "Home: CF Montréal",
+      "text": "Home of CF Montréal",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium opened on May 21, 2008, and is the current home of CF Montréal (formerly the Montreal Impact). The stadium is built on the former practice track and field site on the grounds of the 1976 Summer Olympics, while the stadium's east side has a view of Olympic Stadium's inclined tower. Saputo Stadium (French: Stade Saputo) is a soccer-specific stadium at Olympic Park in the borough of Mercier–Hochelaga-Maisonneuve in  Montreal, Quebec, Canada.",
-      "zh": "薩普託體育場位於蒙特利爾，是美國職業足球大聯盟蒙特利爾足球俱樂部使用的主場。建成年份可追溯到2008年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約19,619席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計薩普託體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。薩普託體育場。薩普託體育場在蒙特利爾的看臺分區與動線，配合2008年落成後的規模調整到約19619席規模，皆載於公開賽事檔案。"
+      "en": "CF Montréal opened Stade Saputo on 21 May 2008, leaving the Olympic Stadium interior for a soccer-specific bowl on the 1976 Olympic Park practice field.",
+      "zh": "薩普託體育場2008年5月21日啟用，蒙特利爾隊從奧運主場館移師1976年奧運公園舊田徑練習場原址。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The east sideline faces Olympic Stadium's inclined tower; 19,619 seats rank second among Canadian soccer-specific venues after Toronto's BMO Field.",
+      "zh": "薩普託體育場東側看台可見奧運體育場斜塔；約19,619席為加拿大第二大足球專用場。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "Montreal hosted CONCACAF Champions League semifinals and MLS playoff legs after opening Saputo Stadium.",
+      "zh": "遷入薩普託體育場後蒙特利爾隊曾在此進行中北美冠軍聯賽四強與美職季後賽。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "CF Montréal stage MLS home matches at Saputo Stadium.",
+      "zh": "薩普託體育場蒙特利爾在薩普託體育場主場出賽。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "Pie-IX metro on the Green Line serves Olympic Park a short walk from the soccer bowl.",
+      "zh": "綠線Pie-IX捷運站服務奧運公園，步行可達薩普託體育場。"
     }
-  },
-  "nameZh": "薩普託體育場",
-  "nameZhAliases": [
-    "薩普託"
-  ]
+  }
 }

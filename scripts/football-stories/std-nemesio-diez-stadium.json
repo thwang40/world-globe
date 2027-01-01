@@ -1,59 +1,50 @@
 {
   "stadiumId": "std-nemesio-diez-stadium",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
-  ],
+  "nameZh": "內梅西奧·狄茲球場",
+  "nameZhAliases": ["內梅西奧·狄茲", "內梅西奧"],
+  "sources": ["https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"],
   "claims": [
     {
-      "text": "Nemesio Diez Stadium (Estadio Nemesio Diez), sometimes referred to as La Bombonera (The Chocolate Box), for its resemblance, is an association football stadium located in Toluca, State of Mexico, Mexico.",
+      "text": "Opened 8 August 1954 in Toluca, State of Mexico",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Opened on 8 August 1954, the stadium has a capacity of 30,000 and serves as the home of Liga MX club Toluca FC and Liga MX Femenil club Toluca FC (women).",
+      "text": "Nicknamed La Bombonera for steep stands resembling Boca Juniors' stadium",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "It is one of the oldest football stadiums in Mexico.",
+      "text": "Hosted 1970 and 1986 FIFA World Cup matches",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Opened 1954",
+      "text": "Remodeled in 2017 to about 30,000 seats with modern technology",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Capacity 21091",
-      "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
-    },
-    {
-      "text": "Home: Toluca",
+      "text": "Pitch near 2,670 m altitude with east–west orientation",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium has hosted matches at the 1970 and 1986 FIFA World Cups, the 1975 Pan American Games, the 1983 FIFA World Youth Championship, and the 1990 Central American and Caribbean Games.",
-      "zh": "內梅西奧·狄茲球場位於託盧卡，是墨西哥足球超級聯賽托盧卡足球俱樂部使用的主場。建成年份可追溯到1954年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約21,091席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區內梅西奧·狄茲球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。內梅西奧·狄茲球場在託盧卡的看臺分區與動線，配合1954年落成後的規模調整到約21091席規模，皆載於公開賽事檔案。"
+      "en": "Toluca opened Estadio Nemesio Diez on 8 August 1954, naming it for a longtime club president. The venue later hosted 1970 and 1986 World Cup ties and was rebuilt in 2017 for modern Liga MX requirements.",
+      "zh": "內梅西奧·狄茲球場1954年8月8日在托盧卡啟用，紀念長年主席；1970年、1986年世界盃與1975年泛美運動會曾在此進行，2017年翻新至約三萬席。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Steep stands hug an east–west pitch at roughly 2,670 metres, one of Mexico's few top-flight grounds with that orientation.",
+      "zh": "內梅西奧·狄茲球場看台緊貼東西向草皮，海拔約2,670公尺；陡峭外形亦被稱為「小糖果盒」。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "World Cup fixtures in 1970 and 1986, the 1983 FIFA World Youth Championship, and the 1990 Central American and Caribbean Games all used the Toluca bowl.",
+      "zh": "內梅西奧·狄茲球場曾辦1970、1986年世界盃、1983年世青賽與1990年中加勒比運動會足球比賽。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Toluca FC and Toluca FC Femenil list Nemesio Diez as their Liga MX home.",
+      "zh": "托盧卡男足與女子隊均以內梅西奧·狄茲球場為墨西哥超級聯賽主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium sits in central Toluca, capital of Mexico State, west of Mexico City.",
+      "zh": "內梅西奧·狄茲球場位於墨西哥州首府托盧卡市區，約在墨西哥城西側65公里。"
     }
-  },
-  "nameZh": "內梅西奧·狄茲球場",
-  "nameZhAliases": [
-    "內梅西奧·狄茲",
-    "內梅西奧"
-  ]
+  }
 }

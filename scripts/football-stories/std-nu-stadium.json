@@ -1,58 +1,50 @@
 {
   "stadiumId": "std-nu-stadium",
+  "nameZh": "Nu體育場",
+  "nameZhAliases": [
+    "Nu"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Nu_Stadium"
   ],
   "claims": [
     {
-      "text": "Nu Stadium is a soccer-specific stadium in Miami, Florida, United States.",
+      "text": "26,700-seat soccer-specific stadium opened April 2026 in Miami",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     },
     {
-      "text": "Opened in April 2026, the 26,700-seat stadium is the home field of Inter Miami of Major League Soccer (MLS), replacing the interim Chase Stadium in Fort Lauderdale.",
+      "text": "Centerpiece of Miami Freedom Park near Miami International Airport",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     },
     {
-      "text": "Following a long process in which numerous locations were considered, the stadium was unveiled by team co-founder David Beckham in 2018, and approved by Miami City Council in 2022.",
+      "text": "David Beckham unveiled plans in 2018; Miami City Council approved site in 2022",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     },
     {
-      "text": "Opened 2026",
-      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
-    },
-    {
-      "text": "Capacity 26700",
-      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
-    },
-    {
-      "text": "Home: Inter Miami CF",
+      "text": "Replaced interim Chase Stadium in Fort Lauderdale for Inter Miami CF",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Opened in April 2026, the 26,700-seat stadium is the home field of Inter Miami of Major League Soccer (MLS), replacing the interim Chase Stadium in Fort Lauderdale.",
-      "zh": "Nu體育場位於邁阿密，是美國職業足球大聯盟邁阿密國際足球俱樂部使用的主場。建成年份可追溯到2026年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約26,700席，數字會因座椅用途與賽事等級略為變動。Nu體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。Nu體育場。Nu體育場在邁阿密的看臺分區與動線，配合2026年落成後的規模調整到約26700席規模，皆載於公開賽事檔案。球迷入場須遵循主辦單位公布的安全分區。"
+      "en": "Inter Miami's permanent home search ended when Freedom Park broke ground after 2022 council approval. Nu Stadium opened in April 2026, moving the club from Chase Stadium in Fort Lauderdale.",
+      "zh": "Nu體育場體育場於2022年市議通過自由公園計畫後動工，2026年4月啟用約26,700席，接替羅德岱堡的臨時主場。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The soccer-specific bowl anchors a mixed-use district with offices, retail, and public parks beside Miami International Airport.",
+      "zh": "Nu體育場體育場為足球專用場，座落邁阿密自由公園綜合開發區，鄰近邁阿密國際機場。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The April 2026 opening marked Inter Miami's first MLS season in a purpose-built Miami venue.",
+      "zh": "2026年4月開幕象徵邁阿密國際首次在邁阿密市區專用主場出戰美職。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Inter Miami CF list Nu Stadium as their MLS home after years at DRV PNK / Chase Stadium.",
+      "zh": "邁阿密國際以Nu體育場為美職主場，結束在DRV PNK體育場的過渡期。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "Freedom Park lies west of downtown Miami near the airport with roadway access from NW 7th Street.",
+      "zh": "Nu體育場體育場位於邁阿密機場附近、市區西側，可由第七街等幹道前往。"
     }
-  },
-  "nameZh": "Nu體育場",
-  "nameZhAliases": [
-    "Nu"
-  ]
+  }
 }

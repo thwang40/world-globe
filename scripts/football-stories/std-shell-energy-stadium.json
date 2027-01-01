@@ -1,58 +1,46 @@
 {
   "stadiumId": "std-shell-energy-stadium",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
-  ],
+  "nameZh": "殼牌能源體育場",
+  "nameZhAliases": ["殼牌能源"],
+  "sources": ["https://en.wikipedia.org/wiki/Shell_Energy_Stadium"],
   "claims": [
     {
-      "text": "Shell Energy Stadium is a multi-purpose stadium located in Houston, Texas, United States.",
+      "text": "Opened May 2012 in East Downtown Houston as BBVA Compass Stadium",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     },
     {
-      "text": "It is home to Houston Dynamo FC of the Major League Soccer and the Houston Dash of the National Women's Soccer League.",
+      "text": "First soccer-specific stadium in a major U.S. downtown; city $35.5M and Dynamo $60M funding",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     },
     {
-      "text": "Opened in May 2012, it is the first soccer-specific stadium built in a major American metropolitan downtown city.",
+      "text": "Home to Houston Dynamo FC and Houston Dash",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     },
     {
-      "text": "Opened 2012",
-      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
-    },
-    {
-      "text": "Capacity 22039",
-      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
-    },
-    {
-      "text": "Home: Houston Dynamo FC",
+      "text": "Shell Energy naming rights from January 2023",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Opened in May 2012, it is the first soccer-specific stadium built in a major American metropolitan downtown city. The naming rights to the stadium were formerly held by BBVA USA; the name was changed to that of PNC Financial Services due to BBVA's acquisition by PNC.",
-      "zh": "殼牌能源體育場位於休斯敦，是美國職業足球大聯盟休斯敦迪納摩足球俱樂部使用的主場。建成年份可追溯到2012年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約22,039席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計殼牌能源體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。殼牌能源體育場。殼牌能源體育場在休斯敦的看臺分區與動線，配合2012年落成後的規模調整到約22039席規模，皆載於公開賽事檔案。"
+      "en": "Houston Dynamo opened BBVA Compass Stadium in May 2012 downtown after Robertson Stadium. Naming later moved through PNC to Shell Energy in January 2023.",
+      "zh": "殼牌能源體育場2012年5月啟用，結束在羅伯遜體育場的歲月；冠名先後為BBVA、PNC，2023年起由殼牌能源冠名。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The 22,039-seat bowl occupies an East Downtown block bounded by Texas, Walker, Emancipation, and Hutchins streets.",
+      "zh": "殼牌能源體育場約22,039席，位於休斯敦東市中心，介於Texas、Walker等街之間。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium hosted 2017 CONCACAF Gold Cup knockout matches and multiple U.S. Open Cup finals since opening.",
+      "zh": "開幕後殼牌能源體育場曾承辦2017年金盃淘汰賽與多場美國公開賽盃決賽。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Houston Dynamo FC and Houston Dash play home matches at Shell Energy Stadium.",
+      "zh": "休斯敦迪納摩與休斯敦衝鋒以殼牌能源體育場為主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "East Downtown lies east of I-69/US-59; METRORail Green Line serves EaDo/Stadium station.",
+      "zh": "場館在東市中心、69號公路東側，METRORail綠線EaDo/Stadium站可達。"
     }
-  },
-  "nameZh": "殼牌能源體育場",
-  "nameZhAliases": [
-    "殼牌能源"
-  ]
+  }
 }

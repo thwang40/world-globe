@@ -1,59 +1,46 @@
 {
   "stadiumId": "std-yankee-stadium",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Yankee_Stadium"
-  ],
+  "nameZh": "洋基球場",
+  "nameZhAliases": ["洋基"],
+  "sources": ["https://en.wikipedia.org/wiki/Yankee_Stadium"],
   "claims": [
     {
-      "text": "Yankee Stadium (also referred to as New Yankee Stadium to distinguish it from the original) is a baseball stadium located in the Bronx, New York City.",
+      "text": "Opened April 2009 on Macombs Dam Park site north of 1923 Yankee Stadium",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "It is the home field of the New York Yankees of Major League Baseball.",
+      "text": "New York City FC MLS co-tenant since 2015 with temporary grass pitch",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "The stadium opened in April 2009, replacing the original Yankee Stadium that operated from 1923 to 2008; it is situated in the Concourse neighborhood of the Bronx on the 24-acre (9.7 ha) former site of Macombs Dam Park, one block north of t",
+      "text": "$2.3 billion project included $1.2 billion public subsidies",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "Opened 2009",
-      "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
-    },
-    {
-      "text": "Capacity 49642",
-      "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
-    },
-    {
-      "text": "Home: New York City FC",
+      "text": "Hosted 2009 and 2024 World Series for Yankees",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium opened in April 2009, replacing the original Yankee Stadium that operated from 1923 to 2008; it is situated in the Concourse neighborhood of the Bronx on the 24-acre (9.7 ha) former site of Macombs Dam Park, one block north of the original stadium's site. The $2.3 billion stadium was built with $1.2 billion in public subsidies and is one of the most expensive stadiums ever built.",
-      "zh": "洋基球場位於布朗克斯，是美國職業足球大聯盟紐約城足球俱樂部使用的主場。建成年份可追溯到2009年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約49,642席，數字會因座椅用途與賽事等級略為變動。洋基球場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。"
+      "en": "The current Yankee Stadium opened in April 2009 on the Macombs Dam Park block, replacing the 1923 ballpark. New York City FC joined as tenants in 2015, laying grass over the diamond for MLS dates.",
+      "zh": "洋基球場2009年4月在麥康伯斯丹公園原址啟用，取代1923年舊場；紐約城2015年起租用，賽日將草地鋪設於棒球內野上。"
     },
     "architecture": {
-      "en": "It has the fifth-largest seating capacity among the 30 stadiums of Major League Baseball.",
-      "zh": "洋基球場足球賽事登錄約49,642席。"
+      "en": "Populous and HOK reproduced the frieze and limestone look of the original with larger concourses; MLS uses a reduced soccer capacity inside the baseball shell.",
+      "zh": "洋基球場復刻舊場外立面與飛簷線條並擴大中庭；美職賽事在棒球場骨架下採縮減足球容量。"
     },
     "moments": {
-      "en": "Yankee Stadium hosted the 2009 and 2024 World Series.",
-      "zh": "洋基球場曾舉辦聯賽盃賽與國際足總賽事。"
+      "en": "Yankee Stadium hosted the 2009 and 2024 World Series, and NYCFC played CONCACAF Champions Cup knockout fixtures here in the 2020s.",
+      "zh": "洋基球場曾辦2009年、2024年世界大賽；紐約城2020年代亦在此進行中北美冠軍盃淘汰賽。"
     },
     "homeTeam": {
-      "en": "New York City FC play home matches at Yankee Stadium in the MLS.",
-      "zh": "紐約城等球隊在美國職業足球大聯盟以此為主場出賽。"
+      "en": "New York City FC list Yankee Stadium as their MLS home while planning a future soccer-specific venue.",
+      "zh": "紐約城現以洋基球場為美職主場，並規劃未來專用足球場。"
     },
     "visiting": {
-      "en": "Yankee Stadium (also referred to as New Yankee Stadium to distinguish it from the original) is a baseball stadium located in the Bronx, New York City. The stadium opened in April 2009, replacing the original Yankee Stadium that operated from 1923 to 2008; it is situated in the Concourse neighborhood of the Bronx on the 24-acre (9.7 ha) former site of Macombs Dam Park, one block north of the origin",
-      "zh": "洋基球場座落於the Bronx, New York City一帶，比賽日宜提早出發。"
+      "en": "161st Street–Yankee Stadium subway stops on the B, D, and 4 lines serve the Bronx site.",
+      "zh": "洋基球場毗鄰161街洋基球場地鐵站，可乘B、D、4號線抵達布朗克斯。"
     }
-  },
-  "nameZh": "洋基球場",
-  "nameZhAliases": [
-    "洋基",
-    "洋基球場位於布朗克斯"
-  ]
+  }
 }

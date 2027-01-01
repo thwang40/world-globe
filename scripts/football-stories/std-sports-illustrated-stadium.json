@@ -1,58 +1,50 @@
 {
   "stadiumId": "std-sports-illustrated-stadium",
+  "nameZh": "運動畫刊體育場",
+  "nameZhAliases": [
+    "運動畫刊"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
   ],
   "claims": [
     {
-      "text": "Sports Illustrated Stadium is a soccer-specific stadium in Harrison, New Jersey, United States, that is home to the New York Red Bulls of Major League Soccer and Gotham FC of the National Women's Soccer League.",
+      "text": "Opened 2010 as Red Bull Arena on Harrison Passaic River waterfront",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
     },
     {
-      "text": "It opened under its former name, Red Bull Arena, in 2010.",
+      "text": "25,000-seat soccer-specific stadium with transparent partial roof",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
     },
     {
-      "text": "Featuring a transparent partial roof, it is located on the waterfront in the Riverbend District of Harrison across the Passaic River from Newark and approximately 7 miles (12 km) west of Lower Manhattan, New York City.",
+      "text": "Renamed Sports Illustrated Stadium December 2024 on 13-year agreement",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
     },
     {
-      "text": "Opened 2010",
-      "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
-    },
-    {
-      "text": "Capacity 25189",
-      "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
-    },
-    {
-      "text": "Home: New York Red Bulls",
+      "text": "Home to New York Red Bulls and Gotham FC",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Sports Illustrated Stadium is a soccer-specific stadium in Harrison, New Jersey, United States, that is home to the New York Red Bulls of Major League Soccer and Gotham FC of the National Women's Soccer League. It opened under its former name, Red Bull Arena, in 2010.",
-      "zh": "運動畫刊體育場位於哈里森，是美國職業足球大聯盟紐約紅牛足球俱樂部使用的主場。建成年份可追溯到2010年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約25,189席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計運動畫刊體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。運動畫刊體育場。運動畫刊體育場在哈里森的看臺分區與動線，配合2010年落成後的規模調整到約25189席規模，皆載於公開賽事檔案。"
+      "en": "Red Bull Arena opened in March 2010 in Harrison's Riverbend district after Giants Stadium. A December 2024 deal rebranded the venue as Sports Illustrated Stadium.",
+      "zh": "運動畫刊體育場2010年3月在哈里森河畔啟用（先稱紅牛競技場）；2024年12月與《運動畫刊》十三年合作後更名。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The 25,000-seat bowl features a translucent roof canopy about seven miles west of Lower Manhattan across from Newark.",
+      "zh": "運動畫刊體育場約25,000席，配有半透明屋頂，在紐瓦克對岸、距曼哈頓下城約12公里。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium has hosted U.S. Open Cup finals, CONCACAF Champions Cup legs, and NWSL fixtures for Gotham FC.",
+      "zh": "運動畫刊體育場曾承辦美國公開賽盃決賽、中北美冠軍盃與高譚FC女子聯賽賽事。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "New York Red Bulls and Gotham FC share the Harrison waterfront ground.",
+      "zh": "紐約紅牛與高譚FC共用哈里森河畔的運動畫刊體育場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "PATH Harrison station sits beside the Riverbend site one stop from Newark Penn.",
+      "zh": "運動畫刊體育場鐵路哈里森站就在河岸場館旁，可一站至紐瓦克賓州站。"
     }
-  },
-  "nameZh": "運動畫刊體育場",
-  "nameZhAliases": [
-    "運動畫刊"
-  ]
+  }
 }

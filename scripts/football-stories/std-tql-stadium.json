@@ -1,58 +1,50 @@
 {
   "stadiumId": "std-tql-stadium",
+  "nameZh": "TQL體育場",
+  "nameZhAliases": [
+    "TQL"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/TQL_Stadium"
   ],
   "claims": [
     {
-      "text": "TQL Stadium is a soccer-specific stadium in Cincinnati, Ohio, United States.",
+      "text": "Opened 16 May 2021 in Cincinnati West End on former Stargel Stadium site",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "It is the home of Major League Soccer (MLS) team FC Cincinnati, who have played there since the stadium opened on May 16, 2021.",
+      "text": "Groundbreaking 18 December 2018; about $250 million project",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "The stadium holds approximately 26,000 spectators and is located in the West End neighborhood, at the former site of Stargel Stadium on Central Parkway at Wade Street.",
+      "text": "Bermuda grass installed 2024 replaced earlier hybrid turf",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "Opened 2021",
-      "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
-    },
-    {
-      "text": "Capacity 26000",
-      "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
-    },
-    {
-      "text": "Home: FC Cincinnati",
+      "text": "Home of FC Cincinnati",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "It is the home of Major League Soccer (MLS) team FC Cincinnati, who have played there since the stadium opened on May 16, 2021. A groundbreaking ceremony was held on December 18, 2018, and the stadium officially opened for the 2021 season at a total...",
-      "zh": "TQL體育場位於辛辛那提，是美國職業足球大聯盟辛辛那提足球俱樂部使用的主場。建成年份可追溯到2021年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約26,000席，數字會因座椅用途與賽事等級略為變動。動土儀式後進入主要結構施工TQL體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。TQL體育場。TQL體育場在辛辛那提的看臺分區與動線，配合2021年落成後的規模調整到約26000席規模，皆載於公開賽事檔案。"
+      "en": "FC Cincinnati broke ground in the West End on 18 December 2018 on the Stargel Stadium parcel. TQL Stadium opened on 16 May 2021, ending three seasons at Nippert Stadium.",
+      "zh": "TQL體育場體育場2018年12月18日在西區舊Stargel球場原址動土，2021年5月16日啟用，結束在辛辛那提大學足球場的美職歲月。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The roughly 26,000-seat soccer-specific stadium sits on Central Parkway at Wade Street facing downtown Cincinnati.",
+      "zh": "TQL體育場體育場約26,000席，座落Central Parkway與Wade街；2024年改鋪百慕達草。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "FC Cincinnati sold out early MLS seasons at TQL Stadium and hosted 2022 playoff matches in their first postseason berth.",
+      "zh": "遷入後辛辛那提FC連續季票售罄，2022年首次季後賽在TQL體育場主場出賽。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "FC Cincinnati list TQL Stadium as their MLS home.",
+      "zh": "辛辛那提FC以TQL體育場為美職主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The West End lies west of Interstate 75 with Cincinnati streetcar routes on Central Parkway.",
+      "zh": "TQL體育場體育場位於75號州際公路以西的西區，Central Parkway有路面電車與公車。"
     }
-  },
-  "nameZh": "TQL體育場",
-  "nameZhAliases": [
-    "TQL"
-  ]
+  }
 }

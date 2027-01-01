@@ -1,59 +1,46 @@
 {
   "stadiumId": "std-soldier-field",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Soldier_Field"
-  ],
+  "nameZh": "士兵球場",
+  "nameZhAliases": ["士兵"],
+  "sources": ["https://en.wikipedia.org/wiki/Soldier_Field"],
   "claims": [
     {
-      "text": "Soldier Field (historically often referred to as Soldiers' Field) is a multi-purpose stadium on the Near South Side of Chicago, Illinois, United States.",
+      "text": "Opened 1924 on Chicago Near South Side lakefront",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "Opened in 1924, the stadium has served as the home of the Chicago Bears of the National Football League (NFL) since 1971, as well as Chicago Fire FC of Major League Soccer (MLS) since 2020.",
+      "text": "Chicago Fire FC MLS tenant since 2020",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "It also regularly hosts stadium concerts and other large crowd events.",
+      "text": "2002–2003 interior rebuild lowered capacity; delisted as National Historic Landmark 2006",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "Opened 1924",
-      "url": "https://en.wikipedia.org/wiki/Soldier_Field"
-    },
-    {
-      "text": "Capacity 24955",
-      "url": "https://en.wikipedia.org/wiki/Soldier_Field"
-    },
-    {
-      "text": "Home: Chicago Fire FC",
+      "text": "Hosted 1994 FIFA World Cup and 1999 FIFA Women's World Cup",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "Opened in 1924, the stadium has served as the home of the Chicago Bears of the National Football League (NFL) since 1971, as well as Chicago Fire FC of Major League Soccer (MLS) since 2020. The stadium's interior was rebuilt as part of a major renovation project in 2002 and 2003, which modernized the facility but lowered its seating capacity, and eventually caused it to be delisted as a National Historic Landmark in 2006. It hosted the 1994 FIFA World Cup, the 1999 FIFA Women's World Cup, and multiple CONCACAF Gold Cup championships.",
-      "zh": "士兵球場位於芝加哥，是美國職業足球大聯盟芝加哥火焰足球俱樂部使用的主場。建成年份可追溯到1924年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約24,955席，數字會因座椅用途與賽事等級略為變動。歷年曾進行容量或設施升級世界盃期間曾調整媒體與安全分區士兵球場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。士兵球場。士兵球場在芝加哥的看臺分區與動線，配合1924年落成後的規模調整到約24955席規模，皆載於公開賽事檔案。"
+      "en": "Soldier Field opened in 1924 on the Lake Michigan lakefront. The Bears arrived in 1971 and Chicago Fire FC returned downtown in 2020 after the 2002–2003 bowl reconstruction.",
+      "zh": "士兵球場1924年在密西根湖畔啟用；芝加哥熊1971年進駐，芝加哥火焰2020年回到市中心，此前2002至2003年內部重建降低了容量。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Classical colonnades frame a modern inserted bowl; MLS soccer layouts use about 24,955 seats.",
+      "zh": "士兵球場古典柱廊包覆現代看台；美職賽事採用約24,955席的足球配置。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The ground held 1994 men's and 1999 women's World Cup fixtures plus CONCACAF Gold Cup finals before Fire's 2020 return.",
+      "zh": "士兵球場曾辦1994年男子、1999年女子世界盃與多場金盃決賽；火焰2020年重返後亦在此主場出賽。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Chicago Fire FC share Soldier Field with the NFL Bears for MLS dates.",
+      "zh": "芝加哥火焰以士兵球場為美職主場，與NFL芝加哥熊共用場館。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium sits in the Museum Campus Near South Side near Van Buren Street Metra and Roosevelt CTA.",
+      "zh": "士兵球場位於博物館校園近南區，可至Van Buren Metra與Roosevelt地鐵站。"
     }
-  },
-  "nameZh": "士兵球場",
-  "nameZhAliases": [
-    "士兵",
-    "士兵球場位於芝加哥"
-  ]
+  }
 }
