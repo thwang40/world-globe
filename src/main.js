@@ -609,6 +609,8 @@ function applyRoute() {
       document.title = getLocale() === "zh-TW" ? "一級方程式 · 世界地球儀" : "Formula 1 · World Globe Explorer";
     } else if (sport === "motogp") {
       document.title = getLocale() === "zh-TW" ? "MotoGP · 世界地球儀" : "MotoGP · World Globe Explorer";
+    } else if (sport === "tabletennis") {
+      document.title = getLocale() === "zh-TW" ? "桌球 · 世界地球儀" : "Table Tennis · World Globe Explorer";
     } else if (sport === "tennis") {
       document.title = getLocale() === "zh-TW" ? "網球 · 世界地球儀" : "Tennis · World Globe Explorer";
     } else if (sport === "nfl") {
@@ -627,6 +629,14 @@ function applyRoute() {
       document.title = getLocale() === "zh-TW" ? "自行車 · 世界地球儀" : "Cycling · World Globe Explorer";
     } else if (sport === "marathon") {
       document.title = getLocale() === "zh-TW" ? "馬拉松 · 世界地球儀" : "Marathon · World Globe Explorer";
+    } else if (sport === "winter") {
+      document.title = getLocale() === "zh-TW" ? "冬季運動 · 世界地球儀" : "Winter Sport · World Globe Explorer";
+    } else if (sport === "horseracing") {
+      document.title = getLocale() === "zh-TW" ? "賽馬 · 世界地球儀" : "Horse racing · World Globe Explorer";
+    } else if (sport === "sumo") {
+      document.title = getLocale() === "zh-TW" ? "相撲 · 世界地球儀" : "Sumo · World Globe Explorer";
+    } else if (sport === "badminton") {
+      document.title = getLocale() === "zh-TW" ? "羽毛球 · 世界地球儀" : "Badminton · World Globe Explorer";
     } else if (sport === "hosts") {
       document.title = getLocale() === "zh-TW" ? "主辦地 · 世界地球儀" : "Hosts · World Globe Explorer";
     } else if (sport === "esports") {

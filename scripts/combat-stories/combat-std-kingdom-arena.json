@@ -1,0 +1,48 @@
+{
+  "stadiumId": "combat-std-kingdom-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_Arena",
+    "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Oleksandr_Usyk",
+    "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Francis_Ngannou"
+  ],
+  "claims": [
+    {
+      "text": "Kingdom Arena opened in Riyadh in 2024",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
+    },
+    {
+      "text": "Tyson Fury vs Oleksandr Usyk was held at Kingdom Arena on 18 May 2024",
+      "url": "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Oleksandr_Usyk"
+    },
+    {
+      "text": "Anthony Joshua vs Francis Ngannou took place at Kingdom Arena on 8 March 2024",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Francis_Ngannou"
+    },
+    {
+      "text": "The arena seats about 26,000",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kingdom Arena opened in Riyadh in 2024 as part of the Riyadh Season entertainment build-out north of the city core. Saudi organizers have positioned the bowl for global boxing pay-per-views and UFC cards in the same calendar.",
+      "zh": "王國競技場於2024年在利雅德啟用，屬利雅德季節娛樂建設北擴計畫。沙國主辦方將此館定位為全球拳擊付費轉播與UFC賽事的共用場地。"
+    },
+    "architecture": {
+      "en": "The indoor arena seats about 26,000 under a contemporary shell designed for concerts, combat sports, and esports. Workers convert the floor from staging to a boxing ring or Octagon between event weeks.",
+      "zh": "室內館約兩萬六千席，當代外殼可承辦演唱會、格鬥與電競。賽事周之間可將地面從舞台轉為拳台或八角籠。"
+    },
+    "moments": {
+      "en": "Anthony Joshua stopped Francis Ngannou in the second round at Kingdom Arena on 8 March 2024 in a heavyweight bout that paired boxing with the former UFC champion. Oleksandr Usyk outpointed Tyson Fury over twelve rounds at the same venue on 18 May 2024 to unify the four major heavyweight belts.",
+      "zh": "2024年3月8日，Anthony Joshua在王國競技場第二回合終結前UFC冠軍Francis Ngannou。2024年5月18日，Oleksandr Usyk在同館十二回合點數擊敗Tyson Fury，統一四大重量級金腰帶。"
+    },
+    "homeTeam": {
+      "en": "General Entertainment Authority events and Riyadh Season programming book Kingdom Arena for combat-sport weekends.",
+      "zh": "沙國娛樂總局與利雅德季節節目安排王國競技場的格鬥周末。"
+    },
+    "visiting": {
+      "en": "The venue lies in Riyadh's northwest expansion district with road links toward King Khalid International Airport.",
+      "zh": "場館位於利雅德西北擴建區，道路可通往哈立德國王國際機場方向。"
+    }
+  }
+}

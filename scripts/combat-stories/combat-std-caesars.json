@@ -1,0 +1,48 @@
+{
+  "stadiumId": "combat-std-caesars",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Caesars_Palace",
+    "https://en.wikipedia.org/wiki/Larry_Holmes_vs._Gerry_Cooney",
+    "https://en.wikipedia.org/wiki/Riddick_Bowe_vs._Evander_Holyfield_II"
+  ],
+  "claims": [
+    {
+      "text": "Caesars Palace opened in 1966 on the Las Vegas Strip",
+      "url": "https://en.wikipedia.org/wiki/Caesars_Palace"
+    },
+    {
+      "text": "Larry Holmes vs Gerry Cooney was held on a temporary outdoor ring east of Caesars Palace on 11 June 1982",
+      "url": "https://en.wikipedia.org/wiki/Larry_Holmes_vs._Gerry_Cooney"
+    },
+    {
+      "text": "Evander Holyfield vs Riddick Bowe II took place outdoors at Caesars Palace on 6 November 1993",
+      "url": "https://en.wikipedia.org/wiki/Riddick_Bowe_vs._Evander_Holyfield_II"
+    },
+    {
+      "text": "The outdoor stadium seated about 15,000 for major fights",
+      "url": "https://en.wikipedia.org/wiki/Caesars_Palace"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Jay Sarno opened Caesars Palace in 1966 with Roman-themed architecture on the developing Las Vegas Strip. Promoters later built temporary outdoor grandstands east of the hotel for closed-circuit era heavyweight spectacles.",
+      "zh": "Jay Sarno於1966年以羅馬主題建築在拉斯維加斯大道開幕凱薩宮。日後推廣商在飯店東側搭建臨時戶外看台，承辦封閉場轉播時代的大型拳王戰。"
+    },
+    "architecture": {
+      "en": "The outdoor arena occupied a paved bowl beside the hotel towers, with portable seating rising in stacked sections under desert skies. Indoor showrooms inside the resort continued to host smaller cards when weather closed the stadium.",
+      "zh": "戶外場位於塔樓旁的鋪面洼地，可移動看台在沙漠天空下層層疊高。飯店內廳則在氣候不佳時承辦較小型賽事。"
+    },
+    "moments": {
+      "en": "Larry Holmes stopped Gerry Cooney in the thirteenth round on 11 June 1982 at the Caesars Palace outdoor stadium in a scheduled fifteen-rounder. Evander Holyfield recaptured the heavyweight title against Riddick Bowe in their rematch outdoors at Caesars on 6 November 1993 with a majority decision after twelve rounds.",
+      "zh": "1982年6月11日，Larry Holmes在凱薩戶外場第十三回合終結Gerry Cooney，原定十五回合。1993年11月6日，Evander Holyfield在凱薩戶外場與Riddick Bowe二戰十二回合後，以多數判決奪回重量級冠軍。"
+    },
+    "homeTeam": {
+      "en": "Don King and other Las Vegas promoters rented the Caesars outdoor bowl for pay-per-view heavyweight cards through the 1990s.",
+      "zh": "Don King等拉斯維加斯推廣商在1990年代租用凱薩戶外場舉辦重量級付費直播。"
+    },
+    "visiting": {
+      "en": "The resort address is 3570 South Las Vegas Boulevard on the west side of the Strip.",
+      "zh": "度假村地址為南拉斯維加斯大道3570號，位於大道西側。"
+    }
+  }
+}
