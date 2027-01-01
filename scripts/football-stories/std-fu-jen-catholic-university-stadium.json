@@ -2,7 +2,8 @@
   "stadiumId": "std-fu-jen-catholic-university-stadium",
   "nameZh": "輔仁大學足球場",
   "sources": [
-    "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
+    "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8",
+    "https://en.wikipedia.org/wiki/Football_at_the_2017_Summer_Universiade_%E2%80%93_Men%27s_tournament"
   ],
   "claims": [
     {
@@ -18,8 +19,8 @@
       "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
     },
     {
-      "text": "Hosted the 2017 Summer Universiade football final",
-      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
+      "text": "Men's gold medal match: Japan 1-0 France, 29 August 2017 at Fu Jen Catholic University Stadium",
+      "url": "https://en.wikipedia.org/wiki/Football_at_the_2017_Summer_Universiade_%E2%80%93_Men%27s_tournament"
     }
   ],
   "sections": {
