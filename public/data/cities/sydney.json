@@ -429,7 +429,7 @@
               {
                 "t": "link",
                 "v": "Virgin Australia",
-                "url": "https://www.virginaustralia.com/au/en/bookings/flights/",
+                "url": "https://www.virginaustralia.com/au/en/",
                 "checked": "2027-01-01"
               },
               {
@@ -495,7 +495,7 @@
               {
                 "t": "link",
                 "v": "澳洲航空",
-                "url": "https://www.qantas.com/au/zh-tw/book-a-trip/flights.html",
+                "url": "https://www.qantas.com/tw/en.html",
                 "checked": "2027-01-01"
               },
               {
@@ -1068,7 +1068,7 @@
           "src": "img/cities/sydney/sight-opera-house.webp",
           "captionEn": "Sydney Opera House visitor information.",
           "captionZh": "雪梨歌劇院參觀資訊。",
-          "sourceUrl": "https://www.sydneyoperahouse.com/visit-us",
+          "sourceUrl": "https://www.sydneyoperahouse.com/visit",
           "sourceTitleEn": "Sydney Opera House",
           "sourceTitleZh": "雪梨歌劇院",
           "captured": "2027-01-01"
@@ -1108,7 +1108,7 @@
           "src": "img/cities/sydney/sight-bondi-walk.webp",
           "captionEn": "Bondi to Coogee coastal walk (Waverley Council).",
           "captionZh": "邦迪至庫吉海岸步道（威佛利市府）。",
-          "sourceUrl": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk",
+          "sourceUrl": "https://www.waverley.nsw.gov.au/scenic-walks/bondi-coogee-coastal-walk",
           "sourceTitleEn": "Bondi–Coogee walk",
           "sourceTitleZh": "邦迪—庫吉步道",
           "captured": "2027-01-01"
@@ -1118,7 +1118,7 @@
         {
           "titleEn": "Sydney Opera House",
           "titleZh": "雪梨歌劇院",
-          "url": "https://www.sydneyoperahouse.com/visit-us",
+          "url": "https://www.sydneyoperahouse.com/visit",
           "checked": "2027-01-01"
         },
         {
@@ -1524,7 +1524,7 @@
               {
                 "t": "link",
                 "v": "Bondi–Coogee walk",
-                "url": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk",
+                "url": "https://www.waverley.nsw.gov.au/scenic-walks/bondi-coogee-coastal-walk",
                 "checked": "2027-01-01"
               }
             ],
@@ -1536,7 +1536,7 @@
               {
                 "t": "link",
                 "v": "邦迪—庫吉步道",
-                "url": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk",
+                "url": "https://www.waverley.nsw.gov.au/scenic-walks/bondi-coogee-coastal-walk",
                 "checked": "2027-01-01"
               }
             ]
@@ -1617,7 +1617,7 @@
               {
                 "t": "link",
                 "v": "Arnott’s Tim Tam",
-                "url": "https://www.arnotts.com/products/tim-tam",
+                "url": "https://www.arnotts.com.au/brands/tim-tam",
                 "checked": "2027-01-01"
               }
             ],
@@ -1629,7 +1629,7 @@
               {
                 "t": "link",
                 "v": "Arnott’s Tim Tam",
-                "url": "https://www.arnotts.com/products/tim-tam",
+                "url": "https://www.arnotts.com.au/brands/tim-tam",
                 "checked": "2027-01-01"
               }
             ]
@@ -1710,7 +1710,7 @@
               {
                 "t": "link",
                 "v": "Sydney.com — Haymarket",
-                "url": "https://www.sydney.com/destinations/sydney/sydney-city/haymarket",
+                "url": "https://www.sydney.com/destinations/sydney/sydney-city/chinatown-and-haymarket",
                 "checked": "2027-01-01"
               }
             ],
@@ -1722,7 +1722,7 @@
               {
                 "t": "link",
                 "v": "Sydney.com Haymarket",
-                "url": "https://www.sydney.com/destinations/sydney/sydney-city/haymarket",
+                "url": "https://www.sydney.com/destinations/sydney/sydney-city/chinatown-and-haymarket",
                 "checked": "2027-01-01"
               }
             ]

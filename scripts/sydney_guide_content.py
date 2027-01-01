@@ -145,7 +145,7 @@ GUIDE = {
                             {"t": "text", "v": " via Singapore; "},
                             {"t": "link", "v": "Qantas", "url": "https://www.qantas.com/au/en/book-a-trip/flights.html", "checked": CHECKED},
                             {"t": "text", "v": " or "},
-                            {"t": "link", "v": "Virgin Australia", "url": "https://www.virginaustralia.com/au/en/bookings/flights/", "checked": CHECKED},
+                            {"t": "link", "v": "Virgin Australia", "url": "https://www.virginaustralia.com/au/en/", "checked": CHECKED},
                             {"t": "text", "v": " via Brisbane or Melbourne; "},
                             {"t": "link", "v": "Japan Airlines", "url": "https://www.jal.co.jp/", "checked": CHECKED},
                             {"t": "text", "v": " or "},
@@ -160,7 +160,7 @@ GUIDE = {
                             {"t": "text", "v": " 或 "},
                             {"t": "link", "v": "酷航", "url": "https://www.flyscoot.com/zh", "checked": CHECKED},
                             {"t": "text", "v": "；經布里斯本或墨爾本轉 "},
-                            {"t": "link", "v": "澳洲航空", "url": "https://www.qantas.com/au/zh-tw/book-a-trip/flights.html", "checked": CHECKED},
+                            {"t": "link", "v": "澳洲航空", "url": "https://www.qantas.com/tw/en.html", "checked": CHECKED},
                             {"t": "text", "v": "／"},
                             {"t": "link", "v": "維珍澳洲", "url": "https://www.virginaustralia.com/au/zh-tw/bookings/flights/", "checked": CHECKED},
                             {"t": "text", "v": " 國內線；經東京搭 "},
@@ -488,7 +488,7 @@ GUIDE = {
                     "src": "img/cities/sydney/sight-opera-house.webp",
                     "captionEn": "Sydney Opera House visitor information.",
                     "captionZh": "雪梨歌劇院參觀資訊。",
-                    "sourceUrl": "https://www.sydneyoperahouse.com/visit-us",
+                    "sourceUrl": "https://www.sydneyoperahouse.com/visit",
                     "sourceTitleEn": "Sydney Opera House",
                     "sourceTitleZh": "雪梨歌劇院",
                     "captured": CHECKED,
@@ -528,7 +528,7 @@ GUIDE = {
                     "src": "img/cities/sydney/sight-bondi-walk.webp",
                     "captionEn": "Bondi to Coogee coastal walk (Waverley Council).",
                     "captionZh": "邦迪至庫吉海岸步道（威佛利市府）。",
-                    "sourceUrl": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk",
+                    "sourceUrl": "https://www.waverley.nsw.gov.au/scenic-walks/bondi-coogee-coastal-walk",
                     "sourceTitleEn": "Bondi–Coogee walk",
                     "sourceTitleZh": "邦迪—庫吉步道",
                     "captured": CHECKED,
@@ -538,7 +538,7 @@ GUIDE = {
                 {
                     "titleEn": "Sydney Opera House",
                     "titleZh": "雪梨歌劇院",
-                    "url": "https://www.sydneyoperahouse.com/visit-us",
+                    "url": "https://www.sydneyoperahouse.com/visit",
                     "checked": CHECKED,
                 },
                 {
@@ -757,11 +757,11 @@ GUIDE = {
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Paper-wrapped fish and chips taste best at seaside suburbs such as Bondi or Coogee."},
-                            {"t": "link", "v": "Bondi–Coogee walk", "url": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk", "checked": CHECKED},
+                            {"t": "link", "v": "Bondi–Coogee walk", "url": "https://www.waverley.nsw.gov.au/scenic-walks/bondi-coogee-coastal-walk", "checked": CHECKED},
                         ],
                         "zh": [
                             {"t": "text", "v": "炸魚薯條適合在邦迪、庫吉等海濱區外帶，邊走邊吃。"},
-                            {"t": "link", "v": "邦迪—庫吉步道", "url": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk", "checked": CHECKED},
+                            {"t": "link", "v": "邦迪—庫吉步道", "url": "https://www.waverley.nsw.gov.au/scenic-walks/bondi-coogee-coastal-walk", "checked": CHECKED},
                         ],
                     },
                 },
@@ -802,11 +802,11 @@ GUIDE = {
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Arnott’s chocolate biscuit stack—buy boxes at supermarkets for souvenirs."},
-                            {"t": "link", "v": "Arnott’s Tim Tam", "url": "https://www.arnotts.com/products/tim-tam", "checked": CHECKED},
+                            {"t": "link", "v": "Arnott’s Tim Tam", "url": "https://www.arnotts.com.au/brands/tim-tam", "checked": CHECKED},
                         ],
                         "zh": [
                             {"t": "text", "v": "Arnott’s 巧克力夾心餅 Tim Tam，超市可買整盒當伴手禮。"},
-                            {"t": "link", "v": "Arnott’s Tim Tam", "url": "https://www.arnotts.com/products/tim-tam", "checked": CHECKED},
+                            {"t": "link", "v": "Arnott’s Tim Tam", "url": "https://www.arnotts.com.au/brands/tim-tam", "checked": CHECKED},
                         ],
                     },
                 },
@@ -847,11 +847,11 @@ GUIDE = {
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Dumpling houses, late-night noodles and Asian groceries south of Town Hall in Haymarket."},
-                            {"t": "link", "v": "Sydney.com — Haymarket", "url": "https://www.sydney.com/destinations/sydney/sydney-city/haymarket", "checked": CHECKED},
+                            {"t": "link", "v": "Sydney.com — Haymarket", "url": "https://www.sydney.com/destinations/sydney/sydney-city/chinatown-and-haymarket", "checked": CHECKED},
                         ],
                         "zh": [
                             {"t": "text", "v": "市政廳以南 Haymarket 中國城／唐人街，有點心、宵夜麵食與亞洲食材店。"},
-                            {"t": "link", "v": "Sydney.com Haymarket", "url": "https://www.sydney.com/destinations/sydney/sydney-city/haymarket", "checked": CHECKED},
+                            {"t": "link", "v": "Sydney.com Haymarket", "url": "https://www.sydney.com/destinations/sydney/sydney-city/chinatown-and-haymarket", "checked": CHECKED},
                         ],
                     },
                 },

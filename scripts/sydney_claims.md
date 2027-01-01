@@ -37,11 +37,11 @@ Checked date: **2027-01-01** unless noted. Image captures: **2027-01-01**.
 | public/img/cities/sydney/airportlink-fares.webp | https://www.airportlink.com.au/ | 2027-01-01 |
 | public/img/cities/sydney/transport-trip-planner.webp | https://transportnsw.info/trip | 2027-01-01 |
 | public/img/cities/sydney/opal-network-map.webp | https://transportnsw.info/document/6027/opal-network-map-2026.pdf | 2027-01-01 |
-| public/img/cities/sydney/sight-opera-house.webp | https://www.sydneyoperahouse.com/visit-us | 2027-01-01 |
+| public/img/cities/sydney/sight-opera-house.webp | https://www.sydneyoperahouse.com/visit | 2027-01-01 |
 | public/img/cities/sydney/sight-bridgeclimb.webp | https://www.bridgeclimb.com/ | 2027-01-01 |
 | public/img/cities/sydney/sight-taronga.webp | https://taronga.org.au/sydney-zoo | 2027-01-01 |
 | public/img/cities/sydney/sight-blue-mountains.webp | https://www.sydney.com/destinations/blue-mountains | 2027-01-01 |
-| public/img/cities/sydney/sight-bondi-walk.webp | https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk | 2027-01-01 |
+| public/img/cities/sydney/sight-bondi-walk.webp | https://www.waverley.nsw.gov.au/scenic-walks/bondi-coogee-coastal-walk | 2027-01-01 |
 | public/img/cities/sydney/food-fish-market.webp | https://www.infrastructure.nsw.gov.au/projects-nsw/completed/new-sydney-fish-market/ | 2027-01-01 |
 | public/img/cities/sydney/food-sydney.webp | https://www.sydney.com/things-to-do/food-and-drink | 2027-01-01 |
 
