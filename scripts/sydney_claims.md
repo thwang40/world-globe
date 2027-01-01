@@ -46,7 +46,7 @@ Checked date for fetched pages: **2027-01-01** unless noted. Image captures: **2
 ## Items not verified in this pass
 
 - Exact **2027** nonstop TPE–SYD days, block times and per-airline frequency (airline sites blocked automated timetable fetch; screenshots show route pages only).
-- **SmartGate** eligibility rules (ABF SmartGate URLs returned 404 to automated fetch).
+- **SmartGate** eligibility detail (reader link to ABF SmartGate page added; not quoted verbatim in ledger).
 - **TRS minimum purchase threshold** amount (ATO TRS returned 403 to automated fetch; only programme description from Sydney Airport is stated).
 - **Opal fare cap dollar amounts** rendered on transportnsw.info SPA (figures taken from Opal_card article citing Transport for NSW 14 July 2025; hub page screenshot does not show the table in headless HTML).
 - **Bus route 420** specific stop sheet (transportnsw route page did not render trip detail in headless HTML).
