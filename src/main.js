@@ -925,7 +925,10 @@ function paintChrome() {
     if (button.dataset.mode === "split") button.setAttribute("aria-label", t("modeSplitHint"));
     if (button.dataset.mode === "triple") button.setAttribute("aria-label", t("modeTripleHint"));
   });
-  document.querySelector("#back").hidden = state.route.view !== "country" && state.route.view !== "cityGuide";
+  const backBtn = document.querySelector("#back");
+  backBtn.hidden = state.route.view !== "country" && state.route.view !== "cityGuide";
+  if (!backBtn.hidden && guiding) backBtn.textContent = t("backGuide");
+  else if (!backBtn.hidden && state.route.view === "country") backBtn.textContent = t("back");
   const labelToggle = document.querySelector("#label-toggle");
   labelToggle.hidden = !cityTilesWanted();
   labelToggle.setAttribute("aria-pressed", osmLabelsEnabled() ? "true" : "false");

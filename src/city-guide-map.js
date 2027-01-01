@@ -32,9 +32,10 @@ export function createCityGuideMap(container) {
     style: STYLE,
     center: [151.2093, -33.8688],
     zoom: 11,
-    attributionControl: true,
+    attributionControl: false,
   });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+  map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
   map.on("load", () => {
     ready = true;
     map.addSource("city-guide-pins", { type: "geojson", data: { type: "FeatureCollection", features: [] } });

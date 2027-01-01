@@ -243,7 +243,7 @@ GUIDE = {
         {
             "id": "airport",
             "titleEn": "Sydney Airport SYD",
-            "titleZh": "雪梨機場 SYD",
+            "titleZh": "雪梨機場",
             "blocks": [
                 {
                     "type": "p",
