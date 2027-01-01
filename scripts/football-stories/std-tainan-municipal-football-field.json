@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-tainan-municipal-football-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tainan_Municipal_Football_Field"
+  ],
+  "claims": [
+    {
+      "text": "Tainan Municipal Football Field (https://en.wikipedia.org/wiki/Tainan_Municipal_Football_Field)",
+      "url": "https://en.wikipedia.org/wiki/Tainan_Municipal_Football_Field"
+    },
+    {
+      "text": "Opened 2015",
+      "url": "https://en.wikipedia.org/wiki/Tainan_Municipal_Football_Field"
+    },
+    {
+      "text": "Capacity 2000",
+      "url": "https://en.wikipedia.org/wiki/Tainan_Municipal_Football_Field"
+    },
+    {
+      "text": "Home: Tainan City TSG",
+      "url": "https://en.wikipedia.org/wiki/Tainan_Municipal_Football_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Tainan Municipal Football Field opened in 2015 in Tainan City.",
+      "zh": "臺南市立足球場於2015年在臺南啟用，是TFPL常用比賽場地。公開資料登錄足球容量約2,000席。"
+    },
+    "architecture": {
+      "en": "Tainan Municipal Football Field lists about 2,000 seats for football.",
+      "zh": "臺南市立足球場設有足球用草皮與環繞看台，登錄容量約2,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Tainan Municipal Football Field hosts TFPL fixtures per the league schedule.",
+      "zh": "臺南市立足球場依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Tainan City TSG list Tainan Municipal Football Field as a home venue in the TFPL.",
+      "zh": "臺南市台鋼在TFPL以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Tainan City.",
+      "zh": "球場位於臺南，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "臺南市立足球場",
+  "nameZhAliases": [
+    "臺南市立足"
+  ]
+}

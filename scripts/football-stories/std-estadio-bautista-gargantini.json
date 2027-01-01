@@ -24,15 +24,15 @@
   "sections": {
     "history": {
       "en": "Estadio Bautista Gargantini opened in 1925 in Mendoza.",
-      "zh": "包蒂斯塔·加甘提尼球場——Estadio Bautista Gargantini於1925年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約14,000席。"
+      "zh": "包蒂斯塔·加甘提尼球場於1925年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約14,000席。"
     },
     "architecture": {
       "en": "Estadio Bautista Gargantini lists about 14,000 seats for football.",
-      "zh": "Estadio Bautista Gargantini設有足球用草皮與環繞看台，登錄容量約14,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "zh": "包蒂斯塔·加甘提尼球場設有足球用草皮與環繞看台，登錄容量約14,000席。媒體席與看台配置依聯賽安全規範維護。"
     },
     "moments": {
       "en": "Estadio Bautista Gargantini hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Bautista Gargantini依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "zh": "包蒂斯塔·加甘提尼球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
     },
     "homeTeam": {
       "en": "Independiente Rivadavia list Estadio Bautista Gargantini as a home venue in the Liga Profesional.",
@@ -46,7 +46,6 @@
   "nameZh": "包蒂斯塔·加甘提尼球場",
   "nameZhAliases": [
     "包蒂斯塔·加甘提尼",
-    "包蒂斯塔",
-    "加甘提尼球場"
+    "包蒂斯塔"
   ]
 }

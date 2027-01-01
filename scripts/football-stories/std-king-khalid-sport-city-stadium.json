@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-king-khalid-sport-city-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "King Khalid Sports City Stadium (https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+    },
+    {
+      "text": "Opened 1987",
+      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+    },
+    {
+      "text": "Capacity 151203",
+      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+    },
+    {
+      "text": "Home: Neom",
+      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "King Khalid Sports City Stadium opened in 1987 in Tabuk.",
+      "zh": "哈立德國王體育城球場於1987年在塔布克啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約151203席。"
+    },
+    "architecture": {
+      "en": "King Khalid Sports City Stadium is a large enclosed bowl built for football in Tabuk.",
+      "zh": "哈立德國王體育城球場設有足球用草皮與環繞看台，登錄容量約151203席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "King Khalid Sports City Stadium hosts Saudi Pro League fixtures per the league schedule.",
+      "zh": "哈立德國王體育城球場依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Neom list King Khalid Sports City Stadium as a home venue in the Saudi Pro League.",
+      "zh": "尼奧姆在Saudi Pro League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Tabuk.",
+      "zh": "球場位於塔布克，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "哈立德國王體育城球場",
+  "nameZhAliases": [
+    "哈立德國王體育城"
+  ]
+}

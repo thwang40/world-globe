@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-tiexi-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tiexi_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Tiexi Stadium (https://en.wikipedia.org/wiki/Tiexi_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Tiexi_Stadium"
+    },
+    {
+      "text": "Opened 2007",
+      "url": "https://en.wikipedia.org/wiki/Tiexi_Stadium"
+    },
+    {
+      "text": "Capacity 30000",
+      "url": "https://en.wikipedia.org/wiki/Tiexi_Stadium"
+    },
+    {
+      "text": "Home: Liaoning Tieren",
+      "url": "https://en.wikipedia.org/wiki/Tiexi_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Tiexi Stadium opened in 2007 in Shenyang.",
+      "zh": "瀋陽鐵西體育場於2007年在瀋陽啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約30,000席。"
+    },
+    "architecture": {
+      "en": "Tiexi Stadium lists about 30,000 seats for football.",
+      "zh": "瀋陽鐵西體育場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Tiexi Stadium hosts Chinese Super League fixtures per the league schedule.",
+      "zh": "瀋陽鐵西體育場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Liaoning Tieren list Tiexi Stadium as a home venue in the Chinese Super League.",
+      "zh": "遼寧鐵人在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Shenyang.",
+      "zh": "球場位於瀋陽，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "瀋陽鐵西體育場",
+  "nameZhAliases": [
+    "瀋陽鐵西"
+  ]
+}

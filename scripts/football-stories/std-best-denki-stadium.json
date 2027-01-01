@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-best-denki-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Best Denki Stadium (https://en.wikipedia.org/wiki/Best_Denki_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    },
+    {
+      "text": "Opened 1995",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    },
+    {
+      "text": "Capacity 22600",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    },
+    {
+      "text": "Home: Avispa Fukuoka",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Best Denki Stadium opened in 1995 in Fukuoka.",
+      "zh": "東平尾公園博多之森球技場於1995年在福岡市啟用，是J1 League常用比賽場地。公開資料登錄足球容量約22,600席。"
+    },
+    "architecture": {
+      "en": "Best Denki Stadium lists about 22,600 seats for football.",
+      "zh": "東平尾公園博多之森球技場設有足球用草皮與環繞看台，登錄容量約22,600席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Best Denki Stadium hosts J1 League fixtures per the league schedule.",
+      "zh": "東平尾公園博多之森球技場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Avispa Fukuoka list Best Denki Stadium as a home venue in the J1 League.",
+      "zh": "福岡黃蜂在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Fukuoka.",
+      "zh": "球場位於福岡市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "東平尾公園博多之森球技場"
+}

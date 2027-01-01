@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-al-majma-ah-sports-city-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Al-Majma'ah_Sports_City_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Majmaah Sports City Stadium (https://en.wikipedia.org/wiki/Al-Majma'ah_Sports_City_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Al-Majma'ah_Sports_City_Stadium"
+    },
+    {
+      "text": "Opened 1980",
+      "url": "https://en.wikipedia.org/wiki/Al-Majma'ah_Sports_City_Stadium"
+    },
+    {
+      "text": "Capacity 7000",
+      "url": "https://en.wikipedia.org/wiki/Al-Majma'ah_Sports_City_Stadium"
+    },
+    {
+      "text": "Home: Al-Faisaly",
+      "url": "https://en.wikipedia.org/wiki/Al-Majma'ah_Sports_City_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Majmaah Sports City Stadium opened in 1980 in Harmah.",
+      "zh": "馬季邁阿體育城球場於1980年在哈爾馬啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約7,000席。"
+    },
+    "architecture": {
+      "en": "Majmaah Sports City Stadium lists about 7,000 seats for football.",
+      "zh": "Majmaah Sports City Stadium設有足球用草皮與環繞看台，登錄容量約7,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Majmaah Sports City Stadium hosts Saudi Pro League fixtures per the league schedule.",
+      "zh": "Majmaah Sports City Stadium依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Al-Faisaly, Al-Fateh, Al-Fayha list Majmaah Sports City Stadium as a home venue in the Saudi Pro League.",
+      "zh": "費薩里、艾法特、艾費哈在Saudi Pro League以此為主場之一，賽季排程以聯賽官網為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Harmah.",
+      "zh": "球場位於哈爾馬，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "馬季邁阿體育城球場",
+  "nameZhAliases": [
+    "馬季邁阿體育城"
+  ]
+}

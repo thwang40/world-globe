@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-yodoko-sakura-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yodoko_Sakura_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Yanmar Hanasaka Stadium (https://en.wikipedia.org/wiki/Yodoko_Sakura_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Yodoko_Sakura_Stadium"
+    },
+    {
+      "text": "Opened 1987",
+      "url": "https://en.wikipedia.org/wiki/Yodoko_Sakura_Stadium"
+    },
+    {
+      "text": "Capacity 20500",
+      "url": "https://en.wikipedia.org/wiki/Yodoko_Sakura_Stadium"
+    },
+    {
+      "text": "Home: Cerezo Osaka",
+      "url": "https://en.wikipedia.org/wiki/Yodoko_Sakura_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Yanmar Hanasaka Stadium opened in 1987 in Nagai Park.",
+      "zh": "長居球技場於1987年在大阪啟用，是J1 League常用比賽場地。公開資料登錄足球容量約20,500席。"
+    },
+    "architecture": {
+      "en": "Yanmar Hanasaka Stadium lists about 20,500 seats for football.",
+      "zh": "長居球技場設有足球用草皮與環繞看台，登錄容量約20,500席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Yanmar Hanasaka Stadium hosts J1 League fixtures per the league schedule.",
+      "zh": "長居球技場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Cerezo Osaka list Yanmar Hanasaka Stadium as a home venue in the J1 League.",
+      "zh": "大阪櫻花在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Nagai Park.",
+      "zh": "球場位於大阪，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "長居球技場"
+}

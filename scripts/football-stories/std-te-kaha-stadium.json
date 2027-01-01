@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-te-kaha-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+  ],
+  "claims": [
+    {
+      "text": "One New Zealand Stadium (https://en.wikipedia.org/wiki/Te_Kaha_(stadium))",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Opened 2026",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Capacity 25000",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Home: Christchurch",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "One New Zealand Stadium opened in 2026 in Christchurch.",
+      "zh": "One New Zealand 體育場體育場體育場體育場體育場於2026年在基督城啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約25,000席。"
+    },
+    "architecture": {
+      "en": "One New Zealand Stadium lists about 25,000 seats for football.",
+      "zh": "One New Zealand 體育場體育場體育場體育場體育場設有足球用草皮與環繞看台，登錄容量約25,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "One New Zealand Stadium hosts A-League Men fixtures per the league schedule.",
+      "zh": "One New Zealand 體育場體育場體育場體育場體育場依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Christchurch list One New Zealand Stadium as a home venue in the A-League Men.",
+      "zh": "基督城在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Christchurch.",
+      "zh": "球場位於基督城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "One New Zealand 體育場",
+  "nameZhAliases": [
+    "One New Zealand "
+  ]
+}

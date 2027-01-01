@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-huanglong-sports-center",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+  ],
+  "claims": [
+    {
+      "text": "Huanglong Sports Center (https://en.wikipedia.org/wiki/Huanglong_Sports_Center)",
+      "url": "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+    },
+    {
+      "text": "Opened 2000",
+      "url": "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+    },
+    {
+      "text": "Capacity 51000",
+      "url": "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+    },
+    {
+      "text": "Home: Zhejiang",
+      "url": "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Huanglong Sports Center opened in 2000 in Hangzhou.",
+      "zh": "黃龍體育中心於2000年在杭州啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約51,000席。"
+    },
+    "architecture": {
+      "en": "Huanglong Sports Center lists about 51,000 seats for football.",
+      "zh": "黃龍體育中心設有足球用草皮與環繞看台，登錄容量約51,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Huanglong Sports Center hosts Chinese Super League fixtures per the league schedule.",
+      "zh": "黃龍體育中心依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Zhejiang list Huanglong Sports Center as a home venue in the Chinese Super League.",
+      "zh": "浙江在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Hangzhou.",
+      "zh": "球場位於杭州，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "黃龍體育中心"
+}

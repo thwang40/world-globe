@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-ming-chuan-university",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ming_Chuan_University"
+  ],
+  "claims": [
+    {
+      "text": "Ming Chuan University (https://en.wikipedia.org/wiki/Ming_Chuan_University)",
+      "url": "https://en.wikipedia.org/wiki/Ming_Chuan_University"
+    },
+    {
+      "text": "Opened 1957",
+      "url": "https://en.wikipedia.org/wiki/Ming_Chuan_University"
+    },
+    {
+      "text": "Capacity 5000",
+      "url": "https://en.wikipedia.org/wiki/Ming_Chuan_University"
+    },
+    {
+      "text": "Home: Ming Chuan University",
+      "url": "https://en.wikipedia.org/wiki/Ming_Chuan_University"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ming Chuan University opened in 1957 in Taoyuan City.",
+      "zh": "銘傳大學龜山校區於1957年在桃園啟用，校園運動設施支援各級賽事；如今也是TFPL常用比賽場地。公開資料登錄足球容量約5,000席。"
+    },
+    "architecture": {
+      "en": "Ming Chuan University lists about 5,000 seats for football.",
+      "zh": "銘傳大學設有足球用草皮與環繞看台，登錄容量約5,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Ming Chuan University hosts TFPL fixtures per the league schedule.",
+      "zh": "銘傳大學依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Ming Chuan University list Ming Chuan University as a home venue in the TFPL.",
+      "zh": "銘傳大學在TFPL以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Taoyuan City.",
+      "zh": "球場位於桃園，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "銘傳大學"
+}

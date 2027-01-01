@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-national-taiwan-sport-university",
+  "sources": [
+    "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+  ],
+  "claims": [
+    {
+      "text": "National Taiwan Sport University Athletic Field (https://en.wikipedia.org/wiki/National_Taiwan_Sport_University)",
+      "url": "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+    },
+    {
+      "text": "Opened 1987",
+      "url": "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+    },
+    {
+      "text": "Capacity 3000",
+      "url": "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+    },
+    {
+      "text": "Home: New Taipei Hang Yuan",
+      "url": "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "National Taiwan Sport University Athletic Field opened in 1987 in Taoyuan City.",
+      "zh": "國立體育大學於1987年在桃園啟用，是TFPL常用比賽場地。公開資料登錄足球容量約3,000席。"
+    },
+    "architecture": {
+      "en": "National Taiwan Sport University Athletic Field lists about 3,000 seats for football.",
+      "zh": "國立體育大學設有足球用草皮與環繞看台，登錄容量約3,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "National Taiwan Sport University Athletic Field hosts TFPL fixtures per the league schedule.",
+      "zh": "國立體育大學依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "New Taipei Hang Yuan list National Taiwan Sport University Athletic Field as a home venue in the TFPL.",
+      "zh": "航源在TFPL以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Taoyuan City.",
+      "zh": "球場位於桃園，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "國立體育大學"
+}

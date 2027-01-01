@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-saitama-stadium-2002",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+  ],
+  "claims": [
+    {
+      "text": "Saitama Stadium 2002 (https://en.wikipedia.org/wiki/Saitama_Stadium_2002)",
+      "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+    },
+    {
+      "text": "Opened 2001",
+      "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+    },
+    {
+      "text": "Capacity 63700",
+      "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+    },
+    {
+      "text": "Home: Urawa Red Diamonds",
+      "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Saitama Stadium 2002 opened in 2001 in Saitama.",
+      "zh": "埼玉2002體育場於2001年在埼玉啟用，是J1 League常用比賽場地。公開資料登錄足球容量約63,700席。"
+    },
+    "architecture": {
+      "en": "Saitama Stadium 2002 lists about 63,700 seats for football.",
+      "zh": "埼玉2002體育場設有足球用草皮與環繞看台，登錄容量約63,700席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Saitama Stadium 2002 hosts J1 League fixtures per the league schedule.",
+      "zh": "埼玉2002體育場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Urawa Red Diamonds list Saitama Stadium 2002 as a home venue in the J1 League.",
+      "zh": "浦和紅鑽在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Saitama.",
+      "zh": "球場位於埼玉，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "埼玉2002體育場",
+  "nameZhAliases": [
+    "埼玉2002",
+    "埼玉"
+  ]
+}

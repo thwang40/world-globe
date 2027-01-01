@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-fukuda-denshi-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Fukuda Denshi Arena (https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena)",
+      "url": "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
+    },
+    {
+      "text": "Opened 2005",
+      "url": "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
+    },
+    {
+      "text": "Capacity 19781",
+      "url": "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
+    },
+    {
+      "text": "Home: JEF United Chiba",
+      "url": "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Fukuda Denshi Arena opened in 2005 in Chiba.",
+      "zh": "千葉市蘇我球場於2005年在千葉啟用，是J1 League常用比賽場地。公開資料登錄足球容量約19,781席。"
+    },
+    "architecture": {
+      "en": "Fukuda Denshi Arena lists about 19,781 seats for football.",
+      "zh": "千葉市蘇我球場設有足球用草皮與環繞看台，登錄容量約19,781席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Fukuda Denshi Arena hosts J1 League fixtures per the league schedule.",
+      "zh": "千葉市蘇我球場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "JEF United Chiba list Fukuda Denshi Arena as a home venue in the J1 League.",
+      "zh": "市原千葉JEF聯在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Chiba.",
+      "zh": "球場位於千葉，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "千葉市蘇我球場",
+  "nameZhAliases": [
+    "千葉市蘇我"
+  ]
+}

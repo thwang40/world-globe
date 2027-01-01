@@ -1,16 +1,24 @@
 {
   "std-maracan-stadium": {
     "nameZh": "馬拉卡納球場",
-    "nameZhAliases": ["馬拉卡納"]
+    "nameZhAliases": [
+      "馬拉卡納"
+    ]
   },
-  "std-arena-mrv": { "nameZh": "MRV競技場" },
-  "std-arena-cond": { "nameZh": "孔達競技場" },
+  "std-arena-mrv": {
+    "nameZh": "MRV競技場"
+  },
+  "std-arena-cond": {
+    "nameZh": "孔達競技場"
+  },
   "std-est-dio-c-cero-de-souza-marques": {
     "nameZh": "西西羅·德索薩·馬克斯球場"
   },
   "std-estadio-diego-armando-maradona": {
     "nameZh": "馬拉度納球場",
-    "nameZhAliases": ["迪亞哥·馬拉度納球場"]
+    "nameZhAliases": [
+      "迪亞哥·馬拉度納球場"
+    ]
   },
   "std-estadio-jos-mar-a-minella": {
     "nameZh": "何塞·瑪利亞·米內利亞球場"
@@ -21,30 +29,39 @@
   "std-estadio-claudio-chiqui-tapia": {
     "nameZh": "克勞迪奧·奇基·塔皮亞球場"
   },
-  "std-el-gigante-de-alberdi": { "nameZh": "阿爾韋迪巨人體育場" },
-  "std-estadio-norberto-tito-tomaghello": {
-    "nameZh": "諾貝托·蒂托·托馬蓋洛球場"
+  "std-el-gigante-de-alberdi": {
+    "nameZh": "阿爾韋迪巨人體育場"
   },
-  "std-estadio-guillermo-laza": { "nameZh": "吉列爾莫·拉薩球場" },
+  "std-estadio-norberto-tito-tomaghello": {
+    "nameZh": "蒂託·馬蓋洛球場"
+  },
+  "std-estadio-guillermo-laza": {
+    "nameZh": "吉列爾莫·拉薩球場"
+  },
   "std-estadio-jorge-luis-hirschi": {
     "nameZh": "豪爾赫·路易斯·希爾奇球場"
   },
   "std-estadio-ciudad-de-r-o-cuarto": {
-    "nameZh": "裡奧夸爾托市球場"
+    "nameZh": "裡奧誇爾託市球場"
   },
   "std-estadio-juan-carmelo-zerillo": {
     "nameZh": "胡安·卡梅洛·澤里略球場",
-    "nameZhAliases": ["澤里略球場"]
+    "nameZhAliases": [
+      "澤里略球場"
+    ]
   },
   "std-estadio-v-ctor-legrotaglie": {
     "nameZh": "維克多·萊格羅塔列球場"
   },
   "std-estadio-tom-s-adolfo-duc": {
-    "nameZh": "托馬斯·阿道夫·杜科球場"
+    "nameZh": "湯瑪斯·阿道夫·杜科球場"
   },
   "std-estadio-libertadores-de-am-rica": {
     "nameZh": "美洲解放者球場",
-    "nameZhAliases": ["里卡多·恩里克·博奇尼球場", "獨立競技場"]
+    "nameZhAliases": [
+      "里卡多·恩里克·博奇尼球場",
+      "獨立競技場"
+    ]
   },
   "std-estadio-bautista-gargantini": {
     "nameZh": "包蒂斯塔·加甘提尼球場"
@@ -54,57 +71,133 @@
   },
   "std-estadio-ciudad-de-lan-s-n-stor-d-az-p-rez": {
     "nameZh": "拉努斯市球場",
-    "nameZhAliases": ["內斯特·迪亞茲·佩雷斯球場"]
+    "nameZhAliases": [
+      "內斯特·迪亞茲·佩雷斯球場"
+    ]
   },
-  "std-estadio-marcelo-bielsa": { "nameZh": "馬塞洛·貝爾薩球場" },
+  "std-estadio-marcelo-bielsa": {
+    "nameZh": "馬塞洛·貝爾薩球場"
+  },
   "std-estadio-ciudad-de-vicente-l-pez": {
     "nameZh": "維森特·洛佩斯市球場"
   },
   "std-el-cilindro": {
     "nameZh": "圓柱體球場",
-    "nameZhAliases": ["圓柱球場"]
+    "nameZhAliases": [
+      "圓柱球場"
+    ]
   },
   "std-estadio-gigante-de-arroyito": {
-    "nameZh": "阿羅約托巨人體育場"
+    "nameZh": "阿羅約巨人體育場"
   },
   "std-el-nuevo-gas-metro": {
     "nameZh": "佩德羅·比德蓋恩球場",
-    "nameZhAliases": ["新煤氣廠球場"]
+    "nameZhAliases": [
+      "新煤氣廠球場"
+    ]
   },
-  "std-estadio-eva-per-n": { "nameZh": "伊娃·貝隆球場" },
+  "std-estadio-eva-per-n": {
+    "nameZh": "伊娃·貝隆球場"
+  },
   "std-estadio-jos-dellagiovanna": {
     "nameZh": "何塞·德拉吉奧萬納球場"
   },
-  "std-soldier-field": { "nameZh": "士兵球場" },
-  "std-yankee-stadium": { "nameZh": "洋基球場" },
-  "std-toyota-stadium-texas": { "nameZh": "德州豐田體育場" },
-  "std-allianz-field": { "nameZh": "明尼蘇達安聯球場" },
+  "std-soldier-field": {
+    "nameZh": "士兵球場"
+  },
+  "std-yankee-stadium": {
+    "nameZh": "洋基球場"
+  },
+  "std-toyota-stadium-texas": {
+    "nameZh": "德州豐田體育場"
+  },
+  "std-allianz-field": {
+    "nameZh": "明尼蘇達安聯球場"
+  },
   "std-estadio-azteca": {
     "name": "Estadio Banorte",
     "nameZh": "班諾特球場",
-    "nameZhAliases": ["阿茲特克球場", "阿茲特克體育場"]
+    "nameZhAliases": [
+      "阿茲特克球場",
+      "阿茲特克體育場"
+    ]
   },
-  "std-estadio-libertad-financiera": { "nameZh": "金融自由球場" },
-  "std-estadio-le-n": { "nameZh": "萊昂球場" },
-  "std-estadio-victoria": { "nameZh": "阿瓜斯卡維多利亞體育場" },
-  "std-estadio-hidalgo": { "nameZh": "伊達爾戈球場" },
-  "std-estadio-cuauht-moc": { "nameZh": "夸烏特莫克球場" },
+  "std-estadio-libertad-financiera": {
+    "nameZh": "金融自由球場"
+  },
+  "std-estadio-le-n": {
+    "nameZh": "萊昂球場"
+  },
+  "std-estadio-victoria": {
+    "nameZh": "阿瓜斯卡維多利亞體育場"
+  },
+  "std-estadio-hidalgo": {
+    "nameZh": "伊達爾戈球場"
+  },
+  "std-estadio-cuauht-moc": {
+    "nameZh": "誇烏特莫克球場"
+  },
   "std-estadio-ol-mpico-universitario": {
     "nameZh": "大學奧林匹克體育場"
   },
-  "std-estadio-corregidora": { "nameZh": "科雷希多拉球場" },
-  "std-estadio-corona": { "nameZh": "科羅娜球場" },
+  "std-estadio-corregidora": {
+    "nameZh": "科雷希多拉球場"
+  },
+  "std-estadio-corona": {
+    "nameZh": "科羅娜球場"
+  },
   "std-estadio-universitario-uanl": {
     "nameZh": "蒙特雷大學體育場",
-    "nameZhAliases": ["大學體育場"]
+    "nameZhAliases": [
+      "大學體育場"
+    ]
   },
-  "std-estadio-caliente": { "nameZh": "火熱球場" },
+  "std-estadio-caliente": {
+    "nameZh": "火熱球場"
+  },
   "std-nemesio-diez-stadium": {
     "nameZh": "內梅西奧·狄茲球場",
-    "nameZhAliases": ["托盧卡球場"]
+    "nameZhAliases": [
+      "托盧卡球場"
+    ]
   },
   "std-mestalla-stadium": {
     "nameZh": "梅斯塔利亞球場",
-    "nameZhAliases": ["梅斯塔利亞"]
+    "nameZhAliases": [
+      "梅斯塔利亞"
+    ]
+  },
+  "std-shenzhen-sports-center-stadium": {
+    "nameZh": "深圳體育中心球場"
+  },
+  "std-prince-sultan-bin-abdulaziz-sports-city-stadium": {
+    "nameZh": "蘇丹親王體育城球場"
+  },
+  "std-al-ettifaq-club-stadium": {
+    "nameZh": "伊蒂法克球場"
+  },
+  "std-al-majma-ah-sports-city-stadium": {
+    "nameZh": "馬季邁阿體育城球場"
+  },
+  "std-al-hazem-club-stadium": {
+    "nameZh": "哈澤姆球場"
+  },
+  "std-al-shabab-club-stadium": {
+    "nameZh": "沙巴布球場"
+  },
+  "std-king-khalid-sport-city-stadium": {
+    "nameZh": "哈立德國王體育城球場"
+  },
+  "std-peace-stadium-connected-by-softbank": {
+    "nameZh": "和平球場"
+  },
+  "std-anyang-stadium": {
+    "nameZh": "安養綜合運動場"
+  },
+  "std-gangneung-stadium": {
+    "nameZh": "江陵HIGH1競技場"
+  },
+  "std-gimcheon-stadium": {
+    "nameZh": "金泉體育場"
   }
 }

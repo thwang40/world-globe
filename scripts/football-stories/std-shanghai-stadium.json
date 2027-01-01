@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-shanghai-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shanghai_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Shanghai Stadium (https://en.wikipedia.org/wiki/Shanghai_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
+    },
+    {
+      "text": "Opened 1997",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
+    },
+    {
+      "text": "Capacity 80000",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
+    },
+    {
+      "text": "Home: Shanghai Shenhua",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Shanghai Stadium opened in 1997 in Shanghai.",
+      "zh": "上海體育場於1997年在上海啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約80,000席。"
+    },
+    "architecture": {
+      "en": "Shanghai Stadium lists about 80,000 seats for football.",
+      "zh": "上海體育場設有足球用草皮與環繞看台，登錄容量約80,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Shanghai Stadium hosts Chinese Super League fixtures per the league schedule.",
+      "zh": "上海體育場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Shanghai Shenhua list Shanghai Stadium as a home venue in the Chinese Super League.",
+      "zh": "上海申花在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Shanghai.",
+      "zh": "球場位於上海，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "上海體育場",
+  "nameZhAliases": [
+    "上海",
+    "年在上海啟用"
+  ]
+}

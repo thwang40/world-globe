@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-xitun-football-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Xitun_Football_Field"
+  ],
+  "claims": [
+    {
+      "text": "Xitun Football Field (https://en.wikipedia.org/wiki/Xitun_Football_Field)",
+      "url": "https://en.wikipedia.org/wiki/Xitun_Football_Field"
+    },
+    {
+      "text": "Opened 2024",
+      "url": "https://en.wikipedia.org/wiki/Xitun_Football_Field"
+    },
+    {
+      "text": "Capacity 200",
+      "url": "https://en.wikipedia.org/wiki/Xitun_Football_Field"
+    },
+    {
+      "text": "Home: Taichung Futuro",
+      "url": "https://en.wikipedia.org/wiki/Xitun_Football_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Xitun Football Field opened in 2024 in Taichung City.",
+      "zh": "西屯區，西屯足球場於2024年在臺中市啟用，是臺灣企業甲級足球聯賽（TFPL）常用比賽場地。公開資料登錄足球容量約200席，屬於較精緻的社區型踢球環境。"
+    },
+    "architecture": {
+      "en": "Xitun Football Field lists about 200 seats for football.",
+      "zh": "西屯足球場設有足球用草皮與環繞看台，登錄容量約200席。媒體席與看台配置依聯賽安全規範維護，並配合主辦單位管制入場動線。"
+    },
+    "moments": {
+      "en": "Xitun Football Field hosts TFPL fixtures per the league schedule.",
+      "zh": "西屯足球場依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Taichung Futuro list Xitun Football Field as a home venue in the TFPL.",
+      "zh": "臺中FUTURO在TFPL以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Taichung City.",
+      "zh": "球場位於臺中，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "西屯區"
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-taiyuan-football-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+  ],
+  "claims": [
+    {
+      "text": "Taiyuan Football Field (https://en.wikipedia.org/wiki/Taiyuan_Football_Field)",
+      "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+    },
+    {
+      "text": "Opened 2017",
+      "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+    },
+    {
+      "text": "Capacity 600",
+      "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+    },
+    {
+      "text": "Home: Taichung Rock",
+      "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Taiyuan Football Field opened in 2017 in Taichung City.",
+      "zh": "臺中太原足球場於2017年在臺中啟用，是TFPL常用比賽場地。公開資料登錄足球容量約600席。"
+    },
+    "architecture": {
+      "en": "Taiyuan Football Field lists about 600 seats for football.",
+      "zh": "臺中太原足球場設有足球用草皮與環繞看台，登錄容量約600席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Taiyuan Football Field hosts TFPL fixtures per the league schedule.",
+      "zh": "臺中太原足球場依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Taichung Rock list Taiyuan Football Field as a home venue in the TFPL.",
+      "zh": "臺中磐石在TFPL以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Taichung City.",
+      "zh": "球場位於臺中，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "臺中太原足球場",
+  "nameZhAliases": [
+    "臺中太原足"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-gwangju-world-cup-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Gwangju World Cup Stadium (https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Opened 2001",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Capacity 42880",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Home: Gwangju FC",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Gwangju World Cup Stadium opened in 2001 in Gwangju.",
+      "zh": "光州世界盃競技場於2001年在光州廣域市啟用，是K League 1常用比賽場地。公開資料登錄足球容量約42,880席。"
+    },
+    "architecture": {
+      "en": "Gwangju World Cup Stadium lists about 42,880 seats for football.",
+      "zh": "光州世界盃競技場設有足球用草皮與環繞看台，登錄容量約42,880席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Gwangju World Cup Stadium hosts K League 1 fixtures per the league schedule.",
+      "zh": "光州世界盃競技場依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Gwangju FC list Gwangju World Cup Stadium as a home venue in the K League 1.",
+      "zh": "光州在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Gwangju.",
+      "zh": "球場位於光州廣域市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "光州世界盃競技場",
+  "nameZhAliases": [
+    "光州世界盃"
+  ]
+}

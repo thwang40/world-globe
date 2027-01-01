@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-jinan-olympic-sports-center-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jinan_Olympic_Sports_Center_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Jinan Olympic Sports Center Stadium (https://en.wikipedia.org/wiki/Jinan_Olympic_Sports_Center_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Jinan_Olympic_Sports_Center_Stadium"
+    },
+    {
+      "text": "Opened 2009",
+      "url": "https://en.wikipedia.org/wiki/Jinan_Olympic_Sports_Center_Stadium"
+    },
+    {
+      "text": "Capacity 60000",
+      "url": "https://en.wikipedia.org/wiki/Jinan_Olympic_Sports_Center_Stadium"
+    },
+    {
+      "text": "Home: Shandong Taishan",
+      "url": "https://en.wikipedia.org/wiki/Jinan_Olympic_Sports_Center_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Jinan Olympic Sports Center Stadium opened in 2009 in Jinan.",
+      "zh": "濟南奧林匹克體育中心體育場於2009年在濟南啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約60,000席。"
+    },
+    "architecture": {
+      "en": "Jinan Olympic Sports Center Stadium lists about 60,000 seats for football.",
+      "zh": "濟南奧林匹克體育中心體育場設有足球用草皮與環繞看台，登錄容量約60,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Jinan Olympic Sports Center Stadium hosts Chinese Super League fixtures per the league schedule.",
+      "zh": "濟南奧林匹克體育中心體育場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Shandong Taishan list Jinan Olympic Sports Center Stadium as a home venue in the Chinese Super League.",
+      "zh": "山東泰山在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Jinan.",
+      "zh": "球場位於濟南，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "濟南奧林匹克體育中心體育場",
+  "nameZhAliases": [
+    "濟南奧林匹克體育中心",
+    "濟南奧林匹克體育中心體育"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-perth-rectangular-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Perth Rectangular Stadium (https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Opened 1904",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Capacity 20441",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Home: Perth Glory",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Perth Rectangular Stadium opened in 1904 in Perth.",
+      "zh": "伯斯矩形體育場於1904年在伯斯啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約20,441席。"
+    },
+    "architecture": {
+      "en": "Perth Rectangular Stadium lists about 20,441 seats for football.",
+      "zh": "伯斯矩形體育場設有足球用草皮與環繞看台，登錄容量約20,441席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Perth Rectangular Stadium hosts A-League Men fixtures per the league schedule.",
+      "zh": "伯斯矩形體育場依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Perth Glory list Perth Rectangular Stadium as a home venue in the A-League Men.",
+      "zh": "珀斯光榮在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Perth.",
+      "zh": "球場位於伯斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "伯斯矩形體育場",
+  "nameZhAliases": [
+    "伯斯矩形"
+  ]
+}

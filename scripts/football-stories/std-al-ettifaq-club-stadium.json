@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-al-ettifaq-club-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Al-Ettifaq Club Stadium (https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "Opened 1983",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "Capacity 15000",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "Home: Al-Ettifaq",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Al-Ettifaq Club Stadium opened in 1983 in Dammam.",
+      "zh": "Al-Ettifaq Club Stadium於1983年在達曼 (沙烏地阿拉伯)啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約15,000席。"
+    },
+    "architecture": {
+      "en": "Al-Ettifaq Club Stadium lists about 15,000 seats for football.",
+      "zh": "Al-Ettifaq Club Stadium設有足球用草皮與環繞看台，登錄容量約15,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Al-Ettifaq Club Stadium hosts Saudi Pro League fixtures per the league schedule.",
+      "zh": "Al-Ettifaq Club Stadium依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Al-Ettifaq list Al-Ettifaq Club Stadium as a home venue in the Saudi Pro League.",
+      "zh": "伊蒂法克在Saudi Pro League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Dammam.",
+      "zh": "球場位於達曼 (沙烏地阿拉伯)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "伊蒂法克球場",
+  "nameZhAliases": [
+    "伊蒂法克"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-melbourne-rectangular-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Melbourne Rectangular Stadium (https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "Opened 2010",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "Capacity 30050",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "Home: Melbourne City",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Melbourne Rectangular Stadium opened in 2010 in Melbourne.",
+      "zh": "墨爾本矩形球場於2010年在墨爾本啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約30,050席。"
+    },
+    "architecture": {
+      "en": "Melbourne Rectangular Stadium lists about 30,050 seats for football.",
+      "zh": "墨爾本矩形球場設有足球用草皮與環繞看台，登錄容量約30,050席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Melbourne Rectangular Stadium hosts A-League Men fixtures per the league schedule.",
+      "zh": "墨爾本矩形球場依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Melbourne City, Melbourne Victory list Melbourne Rectangular Stadium as a home venue in the A-League Men.",
+      "zh": "墨爾本城、墨爾本勝利在A-League Men以此為主場之一，賽季排程以聯賽官網為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Melbourne.",
+      "zh": "球場位於墨爾本，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "墨爾本矩形球場",
+  "nameZhAliases": [
+    "墨爾本矩形"
+  ]
+}

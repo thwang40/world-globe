@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-nissan-stadium-yokohama",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
+  ],
+  "claims": [
+    {
+      "text": "Nissan Stadium (https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama))",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
+    },
+    {
+      "text": "Opened 1998",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
+    },
+    {
+      "text": "Capacity 72327",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
+    },
+    {
+      "text": "Home: Yokohama F. Marinos",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Nissan Stadium opened in 1998 in Yokohama.",
+      "zh": "日產體育場 (橫濱市)於1998年在橫濱市啟用，是J1 League常用比賽場地。公開資料登錄足球容量約72,327席。"
+    },
+    "architecture": {
+      "en": "Nissan Stadium lists about 72,327 seats for football.",
+      "zh": "日產體育場 (橫濱市)設有足球用草皮與環繞看台，登錄容量約72,327席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Nissan Stadium hosts J1 League fixtures per the league schedule.",
+      "zh": "日產體育場 (橫濱市)依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Yokohama F. Marinos list Nissan Stadium as a home venue in the J1 League.",
+      "zh": "橫濱水手在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Yokohama.",
+      "zh": "球場位於橫濱市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "橫濱日產體育場",
+  "nameZhAliases": [
+    "日產體育場"
+  ]
+}

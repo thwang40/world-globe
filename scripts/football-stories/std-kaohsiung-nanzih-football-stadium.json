@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-kaohsiung-nanzih-football-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Kaohsiung Nanzih Football Stadium (https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+    },
+    {
+      "text": "Opened 2020",
+      "url": "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+    },
+    {
+      "text": "Capacity 1200",
+      "url": "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+    },
+    {
+      "text": "Home: Kaohsiung Attackers",
+      "url": "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kaohsiung Nanzih Football Stadium opened in 2020 in Kaohsiung City.",
+      "zh": "高雄市立楠梓足球場於2020年在高雄啟用，是TFPL常用比賽場地。公開資料登錄足球容量約1,200席。"
+    },
+    "architecture": {
+      "en": "Kaohsiung Nanzih Football Stadium lists about 1,200 seats for football.",
+      "zh": "高雄市立楠梓足球場設有足球用草皮與環繞看台，登錄容量約1,200席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Kaohsiung Nanzih Football Stadium hosts TFPL fixtures per the league schedule.",
+      "zh": "高雄市立楠梓足球場依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Kaohsiung Attackers, Taipower list Kaohsiung Nanzih Football Stadium as a home venue in the TFPL.",
+      "zh": "高雄先鋒、臺電在TFPL以此為主場之一，賽季排程以聯賽官網為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Kaohsiung City.",
+      "zh": "球場位於高雄，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "高雄市立楠梓足球場",
+  "nameZhAliases": [
+    "高雄市立楠梓足"
+  ]
+}

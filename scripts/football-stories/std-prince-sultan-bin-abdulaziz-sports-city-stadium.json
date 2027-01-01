@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-prince-sultan-bin-abdulaziz-sports-city-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Prince Sultan bin Abdulaziz Sports City Stadium (https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+    },
+    {
+      "text": "Opened 1984",
+      "url": "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+    },
+    {
+      "text": "Capacity 5000",
+      "url": "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+    },
+    {
+      "text": "Home: Abha",
+      "url": "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Prince Sultan bin Abdulaziz Sports City Stadium opened in 1984 in Abha.",
+      "zh": "蘇丹親王體育城球場於1984年在艾卜哈啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約5,000席。"
+    },
+    "architecture": {
+      "en": "Prince Sultan bin Abdulaziz Sports City Stadium lists about 5,000 seats for football.",
+      "zh": "Prince Sultan bin Abdulaziz Sports City Stadium設有足球用草皮與環繞看台，登錄容量約5,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Prince Sultan bin Abdulaziz Sports City Stadium hosts Saudi Pro League fixtures per the league schedule.",
+      "zh": "Prince Sultan bin Abdulaziz Sports City Stadium依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Abha list Prince Sultan bin Abdulaziz Sports City Stadium as a home venue in the Saudi Pro League.",
+      "zh": "艾伯哈在Saudi Pro League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Abha.",
+      "zh": "球場位於艾卜哈，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "蘇丹親王體育城球場",
+  "nameZhAliases": [
+    "蘇丹親王體育城"
+  ]
+}

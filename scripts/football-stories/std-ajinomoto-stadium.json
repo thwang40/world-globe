@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-ajinomoto-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Ajinomoto Stadium (https://en.wikipedia.org/wiki/Ajinomoto_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
+    },
+    {
+      "text": "Opened 2001",
+      "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
+    },
+    {
+      "text": "Capacity 48013",
+      "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
+    },
+    {
+      "text": "Home: FC Tokyo",
+      "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ajinomoto Stadium opened in 2001 in Tokyo.",
+      "zh": "東京體育場於2001年在東京啟用，是J1 League常用比賽場地。公開資料登錄足球容量約48,013席。"
+    },
+    "architecture": {
+      "en": "Ajinomoto Stadium lists about 48,013 seats for football.",
+      "zh": "東京體育場設有足球用草皮與環繞看台，登錄容量約48,013席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Ajinomoto Stadium hosts J1 League fixtures per the league schedule.",
+      "zh": "東京體育場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "FC Tokyo, Tokyo Verdy list Ajinomoto Stadium as a home venue in the J1 League.",
+      "zh": "東京、東京綠茵在J1 League以此為主場之一，賽季排程以聯賽官網為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Tokyo.",
+      "zh": "球場位於東京，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "東京體育場",
+  "nameZhAliases": [
+    "東京",
+    "年在東京啟用"
+  ]
+}

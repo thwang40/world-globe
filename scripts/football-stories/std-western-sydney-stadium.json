@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-western-sydney-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Western Sydney Stadium (https://en.wikipedia.org/wiki/Western_Sydney_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    },
+    {
+      "text": "Opened 2019",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    },
+    {
+      "text": "Capacity 30000",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    },
+    {
+      "text": "Home: Western Sydney Wanderers",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Western Sydney Stadium opened in 2019 in Sydney.",
+      "zh": "西雪梨體育場於2019年在雪梨啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約30,000席。"
+    },
+    "architecture": {
+      "en": "Western Sydney Stadium lists about 30,000 seats for football.",
+      "zh": "西雪梨體育場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Western Sydney Stadium hosts A-League Men fixtures per the league schedule.",
+      "zh": "西雪梨體育場依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Western Sydney Wanderers list Western Sydney Stadium as a home venue in the A-League Men.",
+      "zh": "西悉尼流浪者在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Sydney.",
+      "zh": "球場位於雪梨，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "西雪梨體育場",
+  "nameZhAliases": [
+    "西雪梨"
+  ]
+}

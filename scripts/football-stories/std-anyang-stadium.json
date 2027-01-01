@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-anyang-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anyang_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Anyang Sports Complex (https://en.wikipedia.org/wiki/Anyang_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Stadium"
+    },
+    {
+      "text": "Opened 1986",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Stadium"
+    },
+    {
+      "text": "Capacity 17143",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Stadium"
+    },
+    {
+      "text": "Home: FC Anyang",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Anyang Sports Complex opened in 1986 in Dongan-gu.",
+      "zh": "安養綜合運動場於1986年在東安區啟用，是K League 1常用比賽場地。公開資料登錄足球容量約17,143席。"
+    },
+    "architecture": {
+      "en": "Anyang Sports Complex lists about 17,143 seats for football.",
+      "zh": "Anyang Sports Complex設有足球用草皮與環繞看台，登錄容量約17,143席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Anyang Sports Complex hosts K League 1 fixtures per the league schedule.",
+      "zh": "Anyang Sports Complex依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "FC Anyang list Anyang Sports Complex as a home venue in the K League 1.",
+      "zh": "安養在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Dongan-gu.",
+      "zh": "球場位於東安區，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "安養綜合運動場",
+  "nameZhAliases": [
+    "安養綜合"
+  ]
+}

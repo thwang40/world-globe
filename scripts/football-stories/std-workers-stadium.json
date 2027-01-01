@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-workers-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Workers'_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Workers' Stadium (https://en.wikipedia.org/wiki/Workers'_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Workers'_Stadium"
+    },
+    {
+      "text": "Opened 2023",
+      "url": "https://en.wikipedia.org/wiki/Workers'_Stadium"
+    },
+    {
+      "text": "Capacity 68000",
+      "url": "https://en.wikipedia.org/wiki/Workers'_Stadium"
+    },
+    {
+      "text": "Home: Beijing Guoan",
+      "url": "https://en.wikipedia.org/wiki/Workers'_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Workers' Stadium opened in 2023 in Beijing.",
+      "zh": "北京工人體育場於2023年在北京啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約68,000席。"
+    },
+    "architecture": {
+      "en": "Workers' Stadium lists about 68,000 seats for football.",
+      "zh": "北京工人體育場設有足球用草皮與環繞看台，登錄容量約68,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Workers' Stadium hosts Chinese Super League fixtures per the league schedule.",
+      "zh": "北京工人體育場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Beijing Guoan list Workers' Stadium as a home venue in the Chinese Super League.",
+      "zh": "北京國安在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Beijing.",
+      "zh": "球場位於北京，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "北京工人體育場",
+  "nameZhAliases": [
+    "北京工人"
+  ]
+}

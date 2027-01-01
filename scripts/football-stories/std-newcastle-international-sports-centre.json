@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-newcastle-international-sports-centre",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+  ],
+  "claims": [
+    {
+      "text": "Newcastle International Sports Centre (https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre)",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "Opened 1970",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "Capacity 33000",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "Home: Newcastle Jets",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Newcastle International Sports Centre opened in 1970 in Newcastle upon Tyne.",
+      "zh": "紐卡索國際體育中心於1970年在紐卡索啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約33,000席。"
+    },
+    "architecture": {
+      "en": "Newcastle International Sports Centre lists about 33,000 seats for football.",
+      "zh": "紐卡索國際體育中心設有足球用草皮與環繞看台，登錄容量約33,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Newcastle International Sports Centre hosts A-League Men fixtures per the league schedule.",
+      "zh": "紐卡索國際體育中心依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Newcastle Jets list Newcastle International Sports Centre as a home venue in the A-League Men.",
+      "zh": "紐卡索噴射機在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Newcastle upon Tyne.",
+      "zh": "球場位於紐卡索，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "紐卡索國際體育中心"
+}

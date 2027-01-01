@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-sanga-stadium-by-kyocera",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
+  ],
+  "claims": [
+    {
+      "text": "Sanga Stadium by Kyocera (https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera)",
+      "url": "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
+    },
+    {
+      "text": "Opened 2020",
+      "url": "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
+    },
+    {
+      "text": "Capacity 21600",
+      "url": "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
+    },
+    {
+      "text": "Home: Kyoto Sanga",
+      "url": "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sanga Stadium by Kyocera opened in 2020 in Kyoto.",
+      "zh": "京瓷桑加體育場於2020年在京都啟用，是J1 League常用比賽場地。公開資料登錄足球容量約21,600席。"
+    },
+    "architecture": {
+      "en": "Sanga Stadium by Kyocera lists about 21,600 seats for football.",
+      "zh": "京瓷桑加體育場設有足球用草皮與環繞看台，登錄容量約21,600席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Sanga Stadium by Kyocera hosts J1 League fixtures per the league schedule.",
+      "zh": "京瓷桑加體育場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Kyoto Sanga list Sanga Stadium by Kyocera as a home venue in the J1 League.",
+      "zh": "京都不死鳥在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Kyoto.",
+      "zh": "球場位於京都，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "京瓷桑加體育場",
+  "nameZhAliases": [
+    "京瓷桑加"
+  ]
+}

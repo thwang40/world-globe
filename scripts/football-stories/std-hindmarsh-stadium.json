@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-hindmarsh-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Hindmarsh Stadium (https://en.wikipedia.org/wiki/Hindmarsh_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "Opened 1960",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "Capacity 17000",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "Home: Adelaide United",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Hindmarsh Stadium opened in 1960 in Adelaide.",
+      "zh": "軒特馬殊球場於1960年在阿德雷德啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約17,000席。"
+    },
+    "architecture": {
+      "en": "Hindmarsh Stadium lists about 17,000 seats for football.",
+      "zh": "軒特馬殊球場設有足球用草皮與環繞看台，登錄容量約17,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Hindmarsh Stadium hosts A-League Men fixtures per the league schedule.",
+      "zh": "軒特馬殊球場依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Adelaide United list Hindmarsh Stadium as a home venue in the A-League Men.",
+      "zh": "阿德萊德聯在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Adelaide.",
+      "zh": "球場位於阿德雷德，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "軒特馬殊球場",
+  "nameZhAliases": [
+    "軒特馬殊"
+  ]
+}

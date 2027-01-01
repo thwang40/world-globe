@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-ulsan-munsu-football-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Ulsan Munsu Football Stadium (https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium"
+    },
+    {
+      "text": "Opened 2001",
+      "url": "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium"
+    },
+    {
+      "text": "Capacity 44102",
+      "url": "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium"
+    },
+    {
+      "text": "Home: Ulsan HD",
+      "url": "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ulsan Munsu Football Stadium opened in 2001 in Ok-dong.",
+      "zh": "蔚山文殊足球競技場於2001年在高陽啟用，是K League 1常用比賽場地。公開資料登錄足球容量約44,102席。"
+    },
+    "architecture": {
+      "en": "Ulsan Munsu Football Stadium lists about 44,102 seats for football.",
+      "zh": "蔚山文殊足球競技場設有足球用草皮與環繞看台，登錄容量約44,102席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Ulsan Munsu Football Stadium hosts K League 1 fixtures per the league schedule.",
+      "zh": "蔚山文殊足球競技場依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Ulsan HD list Ulsan Munsu Football Stadium as a home venue in the K League 1.",
+      "zh": "蔚山HD在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Ok-dong.",
+      "zh": "球場位於高陽，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "蔚山文殊足球競技場",
+  "nameZhAliases": [
+    "蔚山文殊足球"
+  ]
+}

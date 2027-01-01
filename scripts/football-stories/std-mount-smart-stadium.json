@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-mount-smart-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Mount Smart Stadium (https://en.wikipedia.org/wiki/Mount_Smart_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    },
+    {
+      "text": "Opened 1967",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    },
+    {
+      "text": "Capacity 30000",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    },
+    {
+      "text": "Home: Auckland FC",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mount Smart Stadium opened in 1967 in Auckland.",
+      "zh": "斯馬特山球場於1967年在奧克蘭啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約30,000席。"
+    },
+    "architecture": {
+      "en": "Mount Smart Stadium lists about 30,000 seats for football.",
+      "zh": "斯馬特山球場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Mount Smart Stadium hosts A-League Men fixtures per the league schedule.",
+      "zh": "斯馬特山球場依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Auckland FC list Mount Smart Stadium as a home venue in the A-League Men.",
+      "zh": "奧克蘭在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Auckland.",
+      "zh": "球場位於奧克蘭，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "斯馬特山球場",
+  "nameZhAliases": [
+    "斯馬特山"
+  ]
+}

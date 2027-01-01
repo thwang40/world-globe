@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-kingdom-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Kingdom Arena (https://en.wikipedia.org/wiki/Kingdom_Arena)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
+    },
+    {
+      "text": "Opened 2024",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
+    },
+    {
+      "text": "Capacity 26090",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
+    },
+    {
+      "text": "Home: Al-Hilal",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kingdom Arena opened in 2024 in Riyadh.",
+      "zh": "王國競技場於2024年在利雅德啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約26,090席。"
+    },
+    "architecture": {
+      "en": "Kingdom Arena lists about 26,090 seats for football.",
+      "zh": "王國競技場設有足球用草皮與環繞看台，登錄容量約26,090席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Kingdom Arena hosts Saudi Pro League fixtures per the league schedule.",
+      "zh": "王國競技場依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Al-Hilal list Kingdom Arena as a home venue in the Saudi Pro League.",
+      "zh": "希拉爾在Saudi Pro League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Riyadh.",
+      "zh": "球場位於利雅德，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "王國競技場",
+  "nameZhAliases": [
+    "王國"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-jfe-harenokuni-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "JFE Harenokuni Stadium (https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium"
+    },
+    {
+      "text": "Opened 1957",
+      "url": "https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium"
+    },
+    {
+      "text": "Capacity 20000",
+      "url": "https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium"
+    },
+    {
+      "text": "Home: Fagiano Okayama",
+      "url": "https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "JFE Harenokuni Stadium opened in 1957 in Okayama.",
+      "zh": "岡山縣綜合運動公園體育場於1957年在岡山市啟用，是J1 League常用比賽場地。公開資料登錄足球容量約20,000席。"
+    },
+    "architecture": {
+      "en": "JFE Harenokuni Stadium lists about 20,000 seats for football.",
+      "zh": "岡山縣綜合運動公園體育場設有足球用草皮與環繞看台，登錄容量約20,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "JFE Harenokuni Stadium hosts J1 League fixtures per the league schedule.",
+      "zh": "岡山縣綜合運動公園體育場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Fagiano Okayama list JFE Harenokuni Stadium as a home venue in the J1 League.",
+      "zh": "岡山綠雉在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Okayama.",
+      "zh": "球場位於岡山市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "岡山縣綜合運動公園體育場",
+  "nameZhAliases": [
+    "岡山縣綜合運動公園"
+  ]
+}

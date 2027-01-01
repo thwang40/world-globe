@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-shenzhen-sports-center-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Shenzhen Sports Center Stadium (https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "Opened 2018",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "Capacity 45000",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "Home: Shenzhen Peng City",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Shenzhen Sports Center Stadium opened in 2018 in Shenzhen.",
+      "zh": "深圳體育中心球場於2018年在深圳啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約45,000席。"
+    },
+    "architecture": {
+      "en": "Shenzhen Sports Center Stadium lists about 45,000 seats for football.",
+      "zh": "Shenzhen Sports Center Stadium設有足球用草皮與環繞看台，登錄容量約45,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Shenzhen Sports Center Stadium hosts Chinese Super League fixtures per the league schedule.",
+      "zh": "Shenzhen Sports Center Stadium依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Shenzhen Peng City list Shenzhen Sports Center Stadium as a home venue in the Chinese Super League.",
+      "zh": "深圳新鵬城在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Shenzhen.",
+      "zh": "球場位於深圳，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "深圳體育中心球場",
+  "nameZhAliases": [
+    "深圳體育中心"
+  ]
+}

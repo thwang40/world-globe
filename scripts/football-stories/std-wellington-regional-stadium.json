@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-wellington-regional-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "One New Zealand Stadium (https://en.wikipedia.org/wiki/Wellington_Regional_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    },
+    {
+      "text": "Opened 2000",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    },
+    {
+      "text": "Capacity 34500",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    },
+    {
+      "text": "Home: Wellington Phoenix",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "One New Zealand Stadium opened in 2000 in Wellington.",
+      "zh": "西太平洋銀行體育場於2000年在威靈頓啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約34,500席。"
+    },
+    "architecture": {
+      "en": "One New Zealand Stadium lists about 34,500 seats for football.",
+      "zh": "西太平洋銀行體育場設有足球用草皮與環繞看台，登錄容量約34,500席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "One New Zealand Stadium hosts A-League Men fixtures per the league schedule.",
+      "zh": "西太平洋銀行體育場依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Wellington Phoenix list One New Zealand Stadium as a home venue in the A-League Men.",
+      "zh": "威靈頓鳳凰在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Wellington.",
+      "zh": "球場位於威靈頓，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "西太平洋銀行體育場",
+  "nameZhAliases": [
+    "西太平洋銀行"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-phoenix-hill-football-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Phoenix Hill Football Stadium (https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
+    },
+    {
+      "text": "Opened 2021",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
+    },
+    {
+      "text": "Capacity 50695",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
+    },
+    {
+      "text": "Home: Chengdu Rongcheng",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Phoenix Hill Football Stadium opened in 2021 in Chengdu.",
+      "zh": "鳳凰山體育公園專業足球場於2021年在成都啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約50,695席。"
+    },
+    "architecture": {
+      "en": "Phoenix Hill Football Stadium lists about 50,695 seats for football.",
+      "zh": "鳳凰山體育公園專業足球場設有足球用草皮與環繞看台，登錄容量約50,695席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Phoenix Hill Football Stadium hosts Chinese Super League fixtures per the league schedule.",
+      "zh": "鳳凰山體育公園專業足球場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Chengdu Rongcheng list Phoenix Hill Football Stadium as a home venue in the Chinese Super League.",
+      "zh": "成都蓉城在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Chengdu.",
+      "zh": "球場位於成都，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "鳳凰山體育公園專業足球場",
+  "nameZhAliases": [
+    "鳳凰山體育公園專業足"
+  ]
+}

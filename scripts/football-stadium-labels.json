@@ -1569,11 +1569,11 @@
     "name": "Nemesio Diez Stadium",
     "nameZh": "內梅西奧·狄茲球場",
     "city": "Toluca",
-    "cityZh": "託盧卡"
+    "cityZh": "托盧卡"
   },
   "std-prince-sultan-bin-abdulaziz-sports-city-stadium": {
     "name": "Prince Sultan bin Abdulaziz Sports City Stadium",
-    "nameZh": "Prince Sultan bin Abdulaziz Sports City Stadium",
+    "nameZh": "蘇丹親王體育城球場",
     "city": "Abha",
     "cityZh": "艾卜哈"
   },
@@ -1585,19 +1585,19 @@
   },
   "std-al-ettifaq-club-stadium": {
     "name": "Al-Ettifaq Club Stadium",
-    "nameZh": "Al-Ettifaq Club Stadium",
+    "nameZh": "伊蒂法克球場",
     "city": "Dammam",
     "cityZh": "達曼 (沙烏地阿拉伯)"
   },
   "std-al-majma-ah-sports-city-stadium": {
     "name": "Majmaah Sports City Stadium",
-    "nameZh": "Majmaah Sports City Stadium",
+    "nameZh": "馬季邁阿體育城球場",
     "city": "Harmah",
     "cityZh": "哈爾馬"
   },
   "std-al-hazem-club-stadium": {
     "name": "Al-Hazem Club Stadium",
-    "nameZh": "Al-Hazem Club Stadium",
+    "nameZh": "哈澤姆球場",
     "city": "Ar Rass",
     "cityZh": "阿爾拉薩"
   },
@@ -1615,13 +1615,13 @@
   },
   "std-al-shabab-club-stadium": {
     "name": "Al-Shabab Club Stadium",
-    "nameZh": "Al-Shabab Club Stadium",
+    "nameZh": "沙巴布球場",
     "city": "Diriyah",
     "cityZh": "迪裡耶"
   },
   "std-king-khalid-sport-city-stadium": {
     "name": "King Khalid Sports City Stadium",
-    "nameZh": "King Khalid Sports City Stadium",
+    "nameZh": "哈立德國王體育城球場",
     "city": "Tabuk",
     "cityZh": "塔布克"
   },
@@ -1735,13 +1735,13 @@
   },
   "std-peace-stadium-connected-by-softbank": {
     "name": "Peace Stadium Connected by SoftBank",
-    "nameZh": "Peace Stadium Connected by SoftBank",
+    "nameZh": "和平球場",
     "city": "Nagasaki",
     "cityZh": "長崎"
   },
   "std-anyang-stadium": {
     "name": "Anyang Sports Complex",
-    "nameZh": "Anyang Sports Complex",
+    "nameZh": "安養綜合運動場",
     "city": "Dongan-gu",
     "cityZh": "東安區"
   },
@@ -1759,13 +1759,13 @@
   },
   "std-gangneung-stadium": {
     "name": "Gangneung HIGH1 ARENA",
-    "nameZh": "Gangneung HIGH1 ARENA",
+    "nameZh": "江陵HIGH1競技場",
     "city": "Gangneung",
     "cityZh": "江陵市"
   },
   "std-gimcheon-stadium": {
     "name": "Gimcheon Stadium",
-    "nameZh": "Gimcheon Stadium",
+    "nameZh": "金泉體育場",
     "city": "Gimcheon",
     "cityZh": "金泉市"
   },
@@ -1879,7 +1879,7 @@
   },
   "std-shenzhen-sports-center-stadium": {
     "name": "Shenzhen Sports Center Stadium",
-    "nameZh": "Shenzhen Sports Center Stadium",
+    "nameZh": "深圳體育中心球場",
     "city": "Shenzhen",
     "cityZh": "深圳"
   },

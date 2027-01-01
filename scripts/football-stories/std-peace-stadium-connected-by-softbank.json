@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-peace-stadium-connected-by-softbank",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
+  ],
+  "claims": [
+    {
+      "text": "Peace Stadium Connected by SoftBank (https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank)",
+      "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
+    },
+    {
+      "text": "Opened 2024",
+      "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
+    },
+    {
+      "text": "Capacity 20027",
+      "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
+    },
+    {
+      "text": "Home: V-Varen Nagasaki",
+      "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Peace Stadium Connected by SoftBank opened in 2024 in Nagasaki.",
+      "zh": "和平球場於2024年在長崎啟用，是J1 League常用比賽場地。公開資料登錄足球容量約20,027席。"
+    },
+    "architecture": {
+      "en": "Peace Stadium Connected by SoftBank lists about 20,027 seats for football.",
+      "zh": "Peace Stadium Connected by SoftBank設有足球用草皮與環繞看台，登錄容量約20,027席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Peace Stadium Connected by SoftBank hosts J1 League fixtures per the league schedule.",
+      "zh": "Peace Stadium Connected by SoftBank依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "V-Varen Nagasaki list Peace Stadium Connected by SoftBank as a home venue in the J1 League.",
+      "zh": "長崎成功丸在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Nagasaki.",
+      "zh": "球場位於長崎，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "和平球場",
+  "nameZhAliases": [
+    "和平"
+  ]
+}

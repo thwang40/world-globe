@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-edion-peace-wing-hiroshima",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+  ],
+  "claims": [
+    {
+      "text": "Edion Peace Wing Hiroshima (https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima)",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "Opened 1992",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "Capacity 28520",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "Home: Sanfrecce Hiroshima",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Edion Peace Wing Hiroshima opened in 1992 in Hiroshima.",
+      "zh": "Edion和平翼廣島球場和平翼廣島球場和平翼廣島球場和平翼廣島球場和平翼廣島球場於1992年在廣島啟用，是J1 League常用比賽場地。公開資料登錄足球容量約28,520席。"
+    },
+    "architecture": {
+      "en": "Edion Peace Wing Hiroshima lists about 28,520 seats for football.",
+      "zh": "Edion和平翼廣島球場和平翼廣島球場和平翼廣島球場和平翼廣島球場和平翼廣島球場設有足球用草皮與環繞看台，登錄容量約28,520席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Edion Peace Wing Hiroshima hosts J1 League fixtures per the league schedule.",
+      "zh": "Edion和平翼廣島球場和平翼廣島球場和平翼廣島球場和平翼廣島球場和平翼廣島球場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Sanfrecce Hiroshima list Edion Peace Wing Hiroshima as a home venue in the J1 League.",
+      "zh": "廣島三箭在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Hiroshima.",
+      "zh": "球場位於廣島，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Edion和平翼廣島球場",
+  "nameZhAliases": [
+    "Edion和平翼廣島"
+  ]
+}

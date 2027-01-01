@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-seoul-world-cup-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Seoul World Cup Stadium (https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+    },
+    {
+      "text": "Opened 2001",
+      "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+    },
+    {
+      "text": "Capacity 66806",
+      "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+    },
+    {
+      "text": "Home: FC Seoul",
+      "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Seoul World Cup Stadium opened in 2001 in Seongsan-dong.",
+      "zh": "首爾世界盃競技場於2001年在城山洞啟用，是K League 1常用比賽場地。公開資料登錄足球容量約66,806席。"
+    },
+    "architecture": {
+      "en": "Seoul World Cup Stadium lists about 66,806 seats for football.",
+      "zh": "首爾世界盃競技場設有足球用草皮與環繞看台，登錄容量約66,806席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Seoul World Cup Stadium hosts K League 1 fixtures per the league schedule.",
+      "zh": "首爾世界盃競技場依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "FC Seoul list Seoul World Cup Stadium as a home venue in the K League 1.",
+      "zh": "首爾在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Seongsan-dong.",
+      "zh": "球場位於城山洞，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "首爾世界盃競技場",
+  "nameZhAliases": [
+    "首爾世界盃"
+  ]
+}

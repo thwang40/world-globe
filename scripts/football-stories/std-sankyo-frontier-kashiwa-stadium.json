@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-sankyo-frontier-kashiwa-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Sankyo Frontier Kashiwa Stadium (https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
+    },
+    {
+      "text": "Opened 1985",
+      "url": "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
+    },
+    {
+      "text": "Capacity 15900",
+      "url": "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
+    },
+    {
+      "text": "Home: Kashiwa Reysol",
+      "url": "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sankyo Frontier Kashiwa Stadium opened in 1985 in Kashiwa.",
+      "zh": "日立柏足球場於1985年在柏市啟用，是J1 League常用比賽場地。公開資料登錄足球容量約15,900席。"
+    },
+    "architecture": {
+      "en": "Sankyo Frontier Kashiwa Stadium lists about 15,900 seats for football.",
+      "zh": "日立柏足球場設有足球用草皮與環繞看台，登錄容量約15,900席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Sankyo Frontier Kashiwa Stadium hosts J1 League fixtures per the league schedule.",
+      "zh": "日立柏足球場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Kashiwa Reysol list Sankyo Frontier Kashiwa Stadium as a home venue in the J1 League.",
+      "zh": "柏雷素爾在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Kashiwa.",
+      "zh": "球場位於柏市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "日立柏足球場",
+  "nameZhAliases": [
+    "日立柏足"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-longxing-football-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Longxing_Football_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Longxing Football Stadium (https://en.wikipedia.org/wiki/Longxing_Football_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Longxing_Football_Stadium"
+    },
+    {
+      "text": "Opened 2022",
+      "url": "https://en.wikipedia.org/wiki/Longxing_Football_Stadium"
+    },
+    {
+      "text": "Capacity 60295",
+      "url": "https://en.wikipedia.org/wiki/Longxing_Football_Stadium"
+    },
+    {
+      "text": "Home: Chongqing Tonglianglong",
+      "url": "https://en.wikipedia.org/wiki/Longxing_Football_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Longxing Football Stadium opened in 2022 in Chongqing.",
+      "zh": "重慶龍興足球場於2022年在重慶市啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約60,295席。"
+    },
+    "architecture": {
+      "en": "Longxing Football Stadium lists about 60,295 seats for football.",
+      "zh": "重慶龍興足球場設有足球用草皮與環繞看台，登錄容量約60,295席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Longxing Football Stadium hosts Chinese Super League fixtures per the league schedule.",
+      "zh": "重慶龍興足球場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Chongqing Tonglianglong list Longxing Football Stadium as a home venue in the Chinese Super League.",
+      "zh": "重慶銅梁龍在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Chongqing.",
+      "zh": "球場位於重慶市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "重慶龍興足球場",
+  "nameZhAliases": [
+    "重慶龍興足"
+  ]
+}

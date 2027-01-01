@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-suita-city-football-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Suita City Football Stadium (https://en.wikipedia.org/wiki/Suita_City_Football_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium"
+    },
+    {
+      "text": "Opened 2015",
+      "url": "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium"
+    },
+    {
+      "text": "Capacity 39694",
+      "url": "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium"
+    },
+    {
+      "text": "Home: Gamba Osaka",
+      "url": "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Suita City Football Stadium opened in 2015 in Suita.",
+      "zh": "市立吹田足球場於2015年在吹田啟用，是J1 League常用比賽場地。公開資料登錄足球容量約39,694席。"
+    },
+    "architecture": {
+      "en": "Suita City Football Stadium lists about 39,694 seats for football.",
+      "zh": "市立吹田足球場設有足球用草皮與環繞看台，登錄容量約39,694席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Suita City Football Stadium hosts J1 League fixtures per the league schedule.",
+      "zh": "市立吹田足球場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Gamba Osaka list Suita City Football Stadium as a home venue in the J1 League.",
+      "zh": "大阪飛腳在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Suita.",
+      "zh": "球場位於吹田，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "市立吹田足球場",
+  "nameZhAliases": [
+    "市立吹田足"
+  ]
+}
