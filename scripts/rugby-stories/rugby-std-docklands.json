@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-docklands",
+  "nameZh": "碼頭區球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Docklands_Stadium",
+    "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+  ],
+  "claims": [
+    {
+      "text": "The first match was on 9 March 2000",
+      "url": "https://en.wikipedia.org/wiki/Docklands_Stadium"
+    },
+    {
+      "text": "The stadium has a retractable roof",
+      "url": "https://en.wikipedia.org/wiki/Docklands_Stadium"
+    },
+    {
+      "text": "Seating capacity is 53,343",
+      "url": "https://en.wikipedia.org/wiki/Docklands_Stadium"
+    },
+    {
+      "text": "RWC 2027 lists Docklands Stadium as Melbourne's host venue",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Docklands Stadium was built in 2000 to replace Waverley Park. Essendon beat Adelaide in the first match on 9 March 2000. It was the first Australian rules ground built with a retractable roof. Rugby World Cup 2027 names it as a Melbourne host; seven matches were played here in 2003.",
+      "zh": "碼頭區球場為取代Waverley Park而建，於2000年啟用。首場比賽是2000年3月9日艾森頓對阿德萊德港，由艾森頓獲勝。它是澳洲首座興建時就有可開闔屋頂的澳式足球場。2027年橄欖球世界盃將此地列為墨爾本主辦場館；2003年世杯在此舉辦七場比賽。"
+    },
+    "architecture": {
+      "en": "Docklands Stadium has a retractable roof and lower-deck seats that can switch between oval and rectangular layouts. Seating capacity is 53,343. Rugby World Cup 2027 lists it as the tournament's only venue with a retractable roof.",
+      "zh": "碼頭區球場設有可開闔屋頂，地面層座位可從橢圓配置轉成矩形。座位容量為53,343人。2027年橄欖球世界盃指出，碼頭區球場是本屆唯一設有可開闔屋頂的場館。"
+    },
+    "moments": {
+      "en": "The first rectangular-configuration game was a Melbourne Storm match in July 2001. Rugby World Cup 2027 assigns the ground six pool matches and two round-of-16 games. The Stadium Business reported that the roof will remain closed for all Rugby World Cup matches.",
+      "zh": "首次以矩形配置比賽是2001年7月的墨爾本風暴賽事。2027年橄欖球世界盃安排此地舉辦六場分組賽與兩場十六強。The Stadium Business報導，世界盃期間屋頂將全程關閉。"
+    },
+    "homeTeam": {
+      "en": "Rugby World Cup 2027 lists Docklands Stadium as the Melbourne host. The Australia rugby union team has played selected matches at the ground.",
+      "zh": "2027年橄欖球世界盃將碼頭區球場列為墨爾本主辦場館。澳洲橄欖球隊曾在此舉行部分國際賽。"
+    },
+    "visiting": {
+      "en": "The stadium stands on Harbour Esplanade in Docklands. Southern Cross and Docklands stations serve the precinct.",
+      "zh": "球場位於碼頭區Harbour Esplanade。南十字站與碼頭區站可達這一帶。"
+    }
+  }
+}

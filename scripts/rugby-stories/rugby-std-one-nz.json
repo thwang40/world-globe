@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-one-nz",
+  "nameZh": "蒂卡哈One NZ球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)",
+    "https://super.rugby/teams/"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was formally opened on 27 March 2026",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "It has 25,000 permanent seats, expandable to 30,000",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "It replaced Lancaster Park",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "The Crusaders are a tenant from 2026",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "One New Zealand Stadium at Te Kaha replaced Lancaster Park, which was damaged in the 2011 Christchurch earthquake and demolished in 2019. The precinct name Te Kaha means \"the strength\" in Māori and was gifted by Ngāi Tūāhuriri. The stadium was formally opened on 27 March 2026. It is part of the Christchurch Central Recovery Plan developed in 2012.",
+      "zh": "蒂卡哈One NZ球場取代在2011年基督城地震中受損、並於2019年拆除的蘭開斯特公園。園區名稱Te Kaha在毛利語中意為「力量」，由Ngāi Tūāhuriri贈名。球場於2026年3月27日正式啟用。它屬於2012年制定的基督城中央重建計畫。"
+    },
+    "architecture": {
+      "en": "Populous and Warren and Mahoney designed the stadium. As of 2026 it has 25,000 permanent seats with capacity for a further 5,000 temporary seats. The venue is an indoor grass arena.",
+      "zh": "蒂卡哈One NZ球場的建築師列為Populous與Warren and Mahoney。截至2026年，球場有25,000個固定座位，並可再加5,000個臨時座位。此地為室內草地球場。"
+    },
+    "moments": {
+      "en": "The Crusaders are listed as tenants from 2026. Canterbury and Matatū are also listed as tenants from 2026. The sports record attendance is 29,152, set when New Zealand played France on 4 July 2026.",
+      "zh": "十字軍自2026年起列為使用球隊。坎特伯里與Matatū也自2026年起列為使用球隊。體育賽事觀眾紀錄為29,152人，是2026年7月4日紐西蘭對法國時創下。"
+    },
+    "homeTeam": {
+      "en": "The Crusaders have used One New Zealand Stadium at Te Kaha as their Super Rugby home since 2026. Super Rugby Pacific lists One NZ Stadium as the Crusaders' home ground.",
+      "zh": "十字軍自2026年起以蒂卡哈One NZ球場為超級橄欖球主場。超級橄欖球太平洋聯賽將One NZ Stadium列為十字軍主場。"
+    },
+    "visiting": {
+      "en": "The stadium address is 218 Madras Street, Christchurch. The ground is bordered by Hereford, Madras, Tuam and Barbadoes streets.",
+      "zh": "球場地址為基督城Madras Street 218號。場館四周為Hereford、Madras、Tuam與Barbadoes街。"
+    }
+  }
+}

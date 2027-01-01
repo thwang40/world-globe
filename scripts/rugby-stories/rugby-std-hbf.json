@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-hbf",
+  "nameZh": "伯斯HBF公園",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium",
+    "https://super.rugby/teams/"
+  ],
+  "claims": [
+    {
+      "text": "The ground was built in 1910",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Sports-mode capacity is 20,500",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Western Force have played here since 2010",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "HBF has held naming rights since 2021",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "HBF Park in Perth was built in 1910 as Perth Oval and has been Western Force's Super Rugby home since 2010. HBF has held naming rights since 2021.",
+      "zh": "伯斯HBF公園於1910年以伯斯橢圓場之名建成，西澳力量自2010年起以此為超級橄欖球主場。HBF自2021年起擁有冠名權。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

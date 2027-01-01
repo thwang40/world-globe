@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-stade-de-france",
+  "nameZh": "法蘭西體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_de_France",
+    "https://en.wikipedia.org/wiki/Six_Nations_Championship"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was inaugurated on 28 January 1998",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_France"
+    },
+    {
+      "text": "Capacity is 81,338 for football and rugby",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_France"
+    },
+    {
+      "text": "France's first rugby match here was on 2 February 1998",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_France"
+    },
+    {
+      "text": "The stadium hosted the 2007 Rugby World Cup final",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_France"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Construction of the Stade de France began on 2 May 1995, and the stadium was inaugurated on 28 January 1998 with a France versus Spain football friendly. The France rugby union team's first match here came five days later, on 2 February 1998, a 24–17 win over England. The ground later hosted matches at the 1999, 2007 and 2023 Rugby World Cups, including the 2007 final.",
+      "zh": "法蘭西體育場於1995年5月2日動工，1998年1月28日以法國對西班牙的足球友誼賽揭幕。五天後的1998年2月2日，法國橄欖球隊在此以24比17擊敗英格蘭，完成主場首戰。此地其後舉辦1999、2007與2023年橄欖球世界盃賽事，其中包括2007年決賽。"
+    },
+    "architecture": {
+      "en": "Michel Macary, Aymeric Zublena, Michel Regembal and Claude Constantini are listed as the architects. A movable stand can be retracted to uncover part of the athletics track. The elliptical roof covers about six hectares and was designed to shelter spectators without covering the pitch.",
+      "zh": "法蘭西體育場的建築師列為米歇爾·馬卡里、艾梅里克·祖布列納、米歇爾·雷讓巴爾與克勞德·康斯坦丁尼。可移動看台能後縮，露出部分田徑跑道。橢圓屋頂面積約六公頃，設計用來遮蔽觀眾席，而不覆蓋比賽場地。"
+    },
+    "moments": {
+      "en": "On 12 July 1998 France beat Brazil 3–0 in the FIFA World Cup final at the stadium. The 2007 Rugby World Cup final here drew a rugby record attendance of 80,430. A Six Nations match against Ireland on 11 February 2012 was cancelled just before kick-off because the pitch froze; the stadium was built without undersoil heating.",
+      "zh": "1998年7月12日，法國在法蘭西體育場以3比0擊敗巴西，贏得世界盃足球賽決賽。2007年橄欖球世界盃決賽吸引80,430名觀眾，創下此地橄欖球賽觀眾紀錄。2012年2月11日對愛爾蘭的六國賽因場地結冰、開賽前取消；球場興建時未設置地下加熱系統。"
+    },
+    "homeTeam": {
+      "en": "The France national rugby union team has used Stade de France since 1998. Stade Français and Racing 92 also play selected matches here.",
+      "zh": "法國國家橄欖球隊自1998年起使用法蘭西體育場。法蘭西體育會與Racing 92也在此舉行部分主場。"
+    },
+    "visiting": {
+      "en": "The stadium stands in Saint-Denis, north of Paris. Listed rail stops include Saint-Denis–Porte de Paris and Stade de France–Saint-Denis.",
+      "zh": "球場位於巴黎北側的聖但尼。列名的鐵路車站包括聖但尼－巴黎門站與法蘭西體育場－聖但尼站。"
+    }
+  }
+}

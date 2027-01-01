@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-nq",
+  "nameZh": "北昆士蘭球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/North_Queensland_Stadium",
+    "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+  ],
+  "claims": [
+    {
+      "text": "The stadium opened on 22 February 2020",
+      "url": "https://en.wikipedia.org/wiki/North_Queensland_Stadium"
+    },
+    {
+      "text": "Capacity is 25,455",
+      "url": "https://en.wikipedia.org/wiki/North_Queensland_Stadium"
+    },
+    {
+      "text": "RWC 2027 lists North Queensland Stadium as a debut host",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    },
+    {
+      "text": "The roof design is inspired by the pandanus plant",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "North Queensland Stadium in Townsville opened on 22 February 2020. Rugby World Cup 2027 lists it as a debut host and says the roof design is inspired by the tropical pandanus plant.",
+      "zh": "湯斯維爾北昆士蘭球場於2020年2月22日啟用。2027年橄欖球世界盃將此地列為首次主辦場館，並指出屋頂造型取材自北昆士蘭的熱帶露兜樹。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

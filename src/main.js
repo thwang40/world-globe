@@ -619,6 +619,8 @@ function applyRoute() {
       document.title = getLocale() === "zh-TW" ? "高爾夫 · 世界地球儀" : "Golf · World Globe Explorer";
     } else if (sport === "cricket") {
       document.title = getLocale() === "zh-TW" ? "板球 · 世界地球儀" : "Cricket · World Globe Explorer";
+    } else if (sport === "rugby") {
+      document.title = getLocale() === "zh-TW" ? "橄欖球 · 世界地球儀" : "Rugby · World Globe Explorer";
     } else {
       document.title = getLocale() === "zh-TW" ? "棒球 · 世界地球儀" : "Baseball · World Globe Explorer";
     }

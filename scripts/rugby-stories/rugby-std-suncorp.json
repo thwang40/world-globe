@@ -1,0 +1,49 @@
+{
+  "stadiumId": "rugby-std-suncorp",
+  "nameZh": "朗園球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lang_Park",
+    "https://super.rugby/teams/",
+    "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+  ],
+  "claims": [
+    {
+      "text": "Lang Park was established in 1914",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "Capacity is 52,500",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "The 2003 redevelopment brought capacity to 52,500",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "RWC 2027 lists Brisbane Stadium as a host venue",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lang Park was established in 1914 on the site of the former North Brisbane Cemetery and named after John Dunmore Lang. Brisbane Rugby League took over the lease in 1957, and the ground gained the nickname the Cauldron. The most recent major redevelopment came in 2003 and brought capacity to 52,500. The Queensland Reds have played Super Rugby here since 2005.",
+      "zh": "朗園球場於1914年在原北布里斯本墓園舊址設立，以約翰·鄧莫爾·朗命名。布里斯本橄欖球聯盟於1957年接手租約後，球場得到「大鍋」的暱稱。最近一次大規模改建在2003年，容量達到52,500人。昆士蘭紅軍自2005年起在此參加超級橄欖球。"
+    },
+    "architecture": {
+      "en": "HOK Sport and PDT Architects designed the 2003 redevelopment. The playing surface uses Strathayr turf. Stadiums Queensland has owned the ground since 2003.",
+      "zh": "2003年改建由HOK Sport與PDT Architects設計。場地使用Strathayr草皮。Stadiums Queensland自2003年起擁有此地。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "The Queensland Reds have played Super Rugby at Lang Park since 2005. Rugby World Cup 2027 assigns Brisbane Stadium six pool matches, two round-of-16 games and two quarter-finals.",
+      "zh": "昆士蘭紅軍自2005年起在朗園球場參加超級橄欖球。2027年橄欖球世界盃安排布里斯本球場舉辦六場分組賽、兩場十六強與兩場八強。"
+    },
+    "visiting": {
+      "en": "The stadium address is 40 Castlemaine Street, Milton. Milton and Roma Street stations serve the ground.",
+      "zh": "球場地址為米爾頓Castlemaine Street 40號。米爾頓站與Roma Street站可達此地。"
+    }
+  }
+}

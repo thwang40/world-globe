@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-gio",
+  "nameZh": "坎培拉GIO球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Canberra_Stadium",
+    "https://super.rugby/teams/"
+  ],
+  "claims": [
+    {
+      "text": "The stadium opened on 29 October 1977",
+      "url": "https://en.wikipedia.org/wiki/Canberra_Stadium"
+    },
+    {
+      "text": "Capacity is 25,011",
+      "url": "https://en.wikipedia.org/wiki/Canberra_Stadium"
+    },
+    {
+      "text": "The Brumbies have played here since 1996",
+      "url": "https://en.wikipedia.org/wiki/Canberra_Stadium"
+    },
+    {
+      "text": "GIO has held naming rights since 2014",
+      "url": "https://en.wikipedia.org/wiki/Canberra_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Canberra Stadium in Bruce opened on 29 October 1977 and is the ACT Brumbies' Super Rugby home. GIO Insurance has held naming rights since 2014.",
+      "zh": "坎培拉GIO球場位於布魯斯，於1977年10月29日啟用，是首都特區野馬的超級橄欖球主場。GIO保險自2014年起擁有冠名權。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

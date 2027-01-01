@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-principality",
+  "nameZh": "千年球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Millennium_Stadium",
+    "https://en.wikipedia.org/wiki/Six_Nations_Championship"
+  ],
+  "claims": [
+    {
+      "text": "The first major event was on 26 June 1999",
+      "url": "https://en.wikipedia.org/wiki/Millennium_Stadium"
+    },
+    {
+      "text": "Usual capacity is 73,931",
+      "url": "https://en.wikipedia.org/wiki/Millennium_Stadium"
+    },
+    {
+      "text": "The stadium has a retractable roof",
+      "url": "https://en.wikipedia.org/wiki/Millennium_Stadium"
+    },
+    {
+      "text": "Wales beat South Africa 29–19 in the first major match",
+      "url": "https://en.wikipedia.org/wiki/Millennium_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Millennium Stadium was built to host the 1999 Rugby World Cup and replaced the National Stadium at Cardiff Arms Park. It opened in June 1999, and the first major event was a rugby union international on 26 June 1999, when Wales beat South Africa 29–19. The Welsh Rugby Union renamed the ground Principality Stadium from early 2016 under a sponsorship deal with Principality Building Society.",
+      "zh": "千年球場為主辦1999年橄欖球世界盃而建，取代加的夫Arms Park的國家體育場。球場於1999年6月啟用，首場大型活動是1999年6月26日的橄欖球國際賽，威爾斯以29比19擊敗南非。威爾斯橄欖球聯盟依與Principality建築互助會的贊助合約，自2016年初將場館改名為Principality Stadium。"
+    },
+    "architecture": {
+      "en": "The stadium has a fully retractable roof and a usual capacity of 73,931. It is the fourth-largest stadium worldwide with a fully retractable roof and the second in Europe with that feature. Bligh Lobb Sports Architecture designed the ground.",
+      "zh": "千年球場設有全可開闔屋頂，常用容量為73,931人。它是全球第四大具備全可開闔屋頂的球場，也是歐洲第二座採用此設計的球場。場館由Bligh Lobb Sports Architecture設計。"
+    },
+    "moments": {
+      "en": "Wales's 29–19 win over South Africa on 26 June 1999 was the first time Wales had beaten the Springboks. The stadium hosted the 2017 UEFA Champions League final, won by Real Madrid. While Wembley was being rebuilt, the ground hosted FA Cup finals from 2001 to 2006.",
+      "zh": "1999年6月26日威爾斯以29比19擊敗南非，是威爾斯首次戰勝跳羚隊。千年球場舉辦過2017年歐洲冠軍聯賽決賽，由皇家馬德里奪冠。溫布利球場改建期間，此地於2001至2006年舉辦英格蘭足總盃決賽。"
+    },
+    "homeTeam": {
+      "en": "The Wales national rugby union team has played at the stadium since 1999. Wales hosts Six Nations home matches here.",
+      "zh": "威爾斯國家橄欖球隊自1999年起在千年球場出賽。威爾斯在此進行六國賽主場賽事。"
+    },
+    "visiting": {
+      "en": "The stadium stands on Westgate Street in Cardiff. Cardiff Central is the listed public-transit station.",
+      "zh": "球場位於加的夫Westgate Street。列名的大眾運輸車站是加的夫中央車站。"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-eden-park",
+  "nameZh": "伊甸公園",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eden_Park",
+    "https://super.rugby/teams/"
+  ],
+  "claims": [
+    {
+      "text": "Eden Park has been a sports ground since 1900",
+      "url": "https://en.wikipedia.org/wiki/Eden_Park"
+    },
+    {
+      "text": "The first rugby test was on 27 August 1921",
+      "url": "https://en.wikipedia.org/wiki/Eden_Park"
+    },
+    {
+      "text": "Eden Park hosted the 1987 and 2011 Rugby World Cup finals",
+      "url": "https://en.wikipedia.org/wiki/Eden_Park"
+    },
+    {
+      "text": "Standard football-code capacity is 50,000",
+      "url": "https://en.wikipedia.org/wiki/Eden_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Eden Park has been a sports ground since 1900, on land that was originally swampland. Harry Ryan persuaded landowner John Walters to lease part of the site for cricket, and the park began as a cricket ground in 1903. In 1913 the Auckland Rugby Football Union leased the park, and the first rugby test was held on 27 August 1921, when South Africa beat New Zealand. Eden Park is New Zealand's national stadium.",
+      "zh": "伊甸公園自1900年起作為運動場地，原址本是沼澤。哈里·瑞安說服地主約翰·沃爾特斯出租部分土地作為板球場，公園於1903年先以板球場起步。1913年奧克蘭橄欖球聯盟承租此地，1921年8月27日舉行首場橄欖球國際賽，南非擊敗紐西蘭。伊甸公園是紐西蘭的國家體育場。"
+    },
+    "architecture": {
+      "en": "The main stadium has a nominal capacity of 50,000 with standard seating. The playing surface uses MOTZ turf, introduced when the main oval was overhauled in 2003.",
+      "zh": "伊甸公園主場館在標準座位配置下的名義容量為50,000人。主橢圓場於2003年全面翻修時改用MOTZ草皮。"
+    },
+    "moments": {
+      "en": "The 1987 Rugby World Cup final was played at Eden Park, when New Zealand beat France 29-9. Eden Park also hosted the 2011 opening match, two semi-finals, and the final, where New Zealand edged France 8-7. It is the first stadium to stage two Rugby World Cup finals.",
+      "zh": "1987年橄欖球世界盃決賽在伊甸公園舉行，紐西蘭以29比9擊敗法國。2011年此地再辦開幕戰、兩場準決賽與決賽，紐西蘭在決賽以8比7擊敗法國。伊甸公園因而成為首座兩度主辦世界盃決賽的球場。"
+    },
+    "homeTeam": {
+      "en": "The Blues have played at Eden Park since 1996. Auckland Rugby has used the ground since 1913, and Auckland Cricket since 1903.",
+      "zh": "藍軍自1996年起在伊甸公園出賽。奧克蘭橄欖球自1913年起使用此地，奧克蘭板球則自1903年起使用。"
+    },
+    "visiting": {
+      "en": "Eden Park sits in Kingsland, about three kilometres southwest of the Auckland CBD, on the boundary of Mount Eden and Kingsland.",
+      "zh": "伊甸公園位於奧克蘭市中心西南約三公里的金斯蘭，地處伊甸山與金斯蘭交界。"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-hnry",
+  "nameZh": "威靈頓Hnry球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium",
+    "https://super.rugby/teams/"
+  ],
+  "claims": [
+    {
+      "text": "The stadium opened on 3 January 2000",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    },
+    {
+      "text": "Capacity is 34,500",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    },
+    {
+      "text": "It replaced Athletic Park",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    },
+    {
+      "text": "Hnry became naming sponsor from 1 March 2026",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Wellington Regional Stadium was built to replace Athletic Park and opened on 3 January 2000. It was the first bowl stadium built in New Zealand and stands on reclaimed railway land about one kilometre north of the CBD. Naming rights passed from Westpac to Sky in 2020, and Hnry became the naming sponsor from 1 March 2026. The ground is known colloquially as the Cake Tin.",
+      "zh": "威靈頓Hnry球場為取代Athletic Park而建，於2000年1月3日啟用。它是紐西蘭首座碗狀球場，建在市中心北側約一公里的鐵路填海地上。冠名權於2020年由Westpac轉給Sky，Hnry則自2026年3月1日起成為冠名贊助商。球場俗稱蛋糕罐。"
+    },
+    "architecture": {
+      "en": "Warren and Mahoney and Populous, then Bligh Lobb Sports Architecture, are listed as the architects. Fletcher Construction built the stadium. Capacity is 34,500.",
+      "zh": "威靈頓Hnry球場的建築師列為Warren and Mahoney，以及當時名為Bligh Lobb Sports Architecture的Populous。Fletcher Construction負責興建。容量為34,500人。"
+    },
+    "moments": {
+      "en": "The first men's ODI at the ground was New Zealand versus West Indies on 8–9 January 2000. In 2002, during an England cricket match, Peter Jackson recorded crowd noise later used for the Uruk-hai in The Two Towers. The Hurricanes have used the stadium since 2000.",
+      "zh": "此地首場男子一日國際賽是2000年1月8日至9日紐西蘭對西印度群島。2002年一場英格蘭板球賽期間，彼得·傑克森錄下觀眾聲浪，後來用於《雙城奇謀》中的強獸人。颶風隊自2000年起使用這座球場。"
+    },
+    "homeTeam": {
+      "en": "The Hurricanes have played Super Rugby at Hnry Stadium since 2000. The Wellington Lions also use the ground.",
+      "zh": "颶風隊自2000年起在威靈頓Hnry球場參加超級橄欖球。威靈頓雄獅也使用此地。"
+    },
+    "visiting": {
+      "en": "The stadium sits about one kilometre north of central Wellington, close to Wellington railway station.",
+      "zh": "球場位於威靈頓市中心北側約一公里，靠近威靈頓火車站。"
+    }
+  }
+}
