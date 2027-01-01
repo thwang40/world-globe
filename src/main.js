@@ -609,6 +609,8 @@ function applyRoute() {
       document.title = getLocale() === "zh-TW" ? "一級方程式 · 世界地球儀" : "Formula 1 · World Globe Explorer";
     } else if (sport === "motogp") {
       document.title = getLocale() === "zh-TW" ? "MotoGP · 世界地球儀" : "MotoGP · World Globe Explorer";
+    } else if (sport === "tabletennis") {
+      document.title = getLocale() === "zh-TW" ? "桌球 · 世界地球儀" : "Table Tennis · World Globe Explorer";
     } else if (sport === "tennis") {
       document.title = getLocale() === "zh-TW" ? "網球 · 世界地球儀" : "Tennis · World Globe Explorer";
     } else if (sport === "nfl") {
