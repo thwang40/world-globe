@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-yokohama",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yokohama_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%A9%AB%E6%BF%B1%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Yokohama Stadium (横浜スタジアム, Yokohama Sutajiamu) is a baseball stadium in Naka-ku, Yokohama, Japan. It is primarily used for baseball and is the home field of the Yokohama DeNA BayStars and has the nickname of \"Hamastar\" (ハマスタ) a mix of the words yokoHAMA, STAdium and baySTARs.",
+      "zh": "橫濱球場（日語：橫浜スタジアム／よこはまスタジアム， 羅馬化：Yokohama Sutajiamu， Yokohama Stadium）是位於日本橫濱市橫濱公園內的棒球場， 於1978年落成啟用， 為日本職棒橫濱DeNA海灣之星隊的主場， 2020年夏季奧林匹克運動會棒球比賽亦在此舉行。 營運機構為DeNA、橫濱銀行與橫濱市政府合資的第三部門企業「株式會社橫濱球場」（株式會社橫浜スタジアム）。 球場的主要贊助商為以橫濱為總部所在的日產汽車， 啟用以來1998年至2017年之間則由豐田汽車贊助， 因此場內可見日產汽車相關的大型廣告看板。"
+    },
+    "architecture": {
+      "en": "The stadium features dirt around the bases and pitcher's mound, but with dirt colored turf infield and base paths. The entire green portion of the field is also turfed.",
+      "zh": "特色 橫濱球場為日本第一座多用途體育場， 經過2017年至2020年的擴建及整修工程後， 座位最高容量達3萬5千席。"
+    },
+    "moments": {
+      "en": "As of 2026, the stadium had become a cashless stadium, being the 4th stadium in the NPB to adopt it.",
+      "zh": "橫濱球場（日語：橫浜スタジアム／よこはまスタジアム， 羅馬化：Yokohama Sutajiamu， Yokohama Stadium）是位於日本橫濱市橫濱公園內的棒球場， 於1978年落成啟用， 為日本職棒橫濱DeNA海灣之星隊的主場， 2020年夏季奧林匹克運動會棒球比賽亦在此舉行。 營運機構為DeNA、橫濱銀行與橫濱市政府合資的第三部門企業「株式會社橫濱球場」（株式會社橫浜スタジアム）。 特色 橫濱球場為日本第一座多用途體育場， 經過2017年至2020年的擴建及整修工程後， 座位最高容量達3萬5千席。"
+    },
+    "homeTeam": {
+      "en": "Yokohama DeNA BayStars list Yokohama Stadium as a primary home ballpark in the NPB.",
+      "zh": "橫濱DeNA海灣之星以橫濱球場作為NPB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Yokohama on peak weekends.",
+      "zh": "除了棒球、美式足球等體育賽事之外， 亦可供舉辦演唱會等藝文及娛樂展演；例如女子團體日向坂46每年4月初舉行的出道紀念公演「日向誕祭」， 自2023年起固定在此舉辦。"
+    }
+  }
+}

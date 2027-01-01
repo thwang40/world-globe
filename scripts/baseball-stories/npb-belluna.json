@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-belluna",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Belluna_Dome",
+    "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%B7%A8%E8%9B%8B"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The stadium was built in 1979 without the roof and named Seibu Lions Stadium (西武ライオンズ球場, Seibu Raionzu Kyūjō) as the new home field of the Lions that moved from Fukuoka to Tokorozawa that year.",
+      "zh": "結構 西武巨蛋於1979年落成時並無屋頂， 當時被稱為西武獅球場（西武ライオンズ球場）。 後來屋頂在1997年與1998年分成2階段完工， 於是在1998年日本職棒球季開始前改稱為現名。 屋頂採半開放式設計， 最外部並沒有架設牆壁， 因此內部空間沒有與外界完全隔離， 也使其成為一座「可以擊出場外全壘打的巨蛋球場」。"
+    },
+    "architecture": {
+      "en": "Belluna Dome (ベルーナドーム, Berūna Dōmu) (also named Seibu Dome (西武ドーム, Seibu Dōmu)) is a baseball stadium located in Tokorozawa, Saitama, Japan. The stadium has a roof over the field and the stands, like other indoor ballparks. However, it lacks a wall behind the stands so that natural air comes into the field.",
+      "zh": "西武巨蛋（日語：西武ドーム／せいぶドーム， 羅馬化：Seibu Domu， 英語：Seibu Dome）是位於日本關東地方埼玉縣所澤市的巨蛋式棒球場， 由西武集團興建營運， 同時亦是日本職棒西武獅隊的主場所在。 2022年起由Belluna取得冠名權， 稱為「Belluna巨蛋」（日語：ベルーナドーム， 英語：Belluna Dome）。 除了棒球比賽， 還可供其他體育賽事及演唱會等活動使用。 西武巨蛋亦為日本6座巨蛋其中之一， 其他5者為東京巨蛋、福岡巨蛋、札幌巨蛋、名古屋巨蛋、大阪巨蛋。"
+    },
+    "moments": {
+      "en": "New Japan Pro-Wrestling held the finals of the 2014 G1 Climax on August 10, 2014, at the arena. anime, held their final concert at Belluna Dome on June 21–22, 2025.",
+      "zh": "歷年演唱會 近年演唱會演出團體： 桃色幸運草Z（2012年、2013年、2016年、2019年、2022年）近年最高演出數團體☆ Mr. Children（1995年、2012年） AKB48（2011年） 乃木坂46（2015年） 偶像大師（2015年） BIGBANG（2013年） 歌之王子殿下（2017年、2018年、2020年， 2020年因新冠疫情延至2021年） Aqours（2017年、2018年、2019年、2022、2025年） 偶像大師 灰姑娘女孩（2018年、2022年） IDOLiSH7（2018年、2019年） 虹咲學園學園偶像同好會（2021年） BanG Dream!"
+    },
+    "homeTeam": {
+      "en": "Saitama Seibu Lions list Belluna Dome as a primary home ballpark in the NPB.",
+      "zh": "埼玉西武獅以Belluna Dome作為NPB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "The stadium is located in front of Seibukyūjō-mae Station, the terminal station of the Seibu Sayama Line railway (a branch of the Seibu Ikebukuro Line connecting Tokorozawa with Tokyo) and the Seibu Yamaguchi Line people mover. Both lines are operated by Seibu Railway, the owner of the stadium and the Lions.",
+      "zh": "(2022年11月12日) Liella! （2023年） Super Junior（2023年3月18日、19日） One Ok Rock（2023年4月22日、23日） SEVENTEEN（2023年11月23日、24日） SHINee (2026年6月5日、7日) 蓮之空女學院學園偶像俱樂部 (2026年7月11、12日) &TEAM （2026年9月5、6日） 交通 西武鐵道狹山線、山口線 西武球場前站 參考資料 外部連結 （日語）西武巨蛋 （頁面存檔備份， 存於互聯網檔案館）"
+    }
+  }
+}

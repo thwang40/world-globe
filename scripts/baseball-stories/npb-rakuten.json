@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-rakuten",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rakuten_Mobile_Saikyo_Park_Miyagi",
+    "https://zh.wikipedia.org/wiki/%E5%AE%AE%E5%9F%8E%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It was built in 1950 to host amateur baseball and countryside NPB games. After the 2004 NPB realignment, Rakuten created a new NPB team to be based in Sendai and renovated Miyagi Stadium in several phases. In the outfield, two full-LED video boards were erected and the amusement park was built.",
+      "zh": "宮城球場位於日本宮城縣仙台市， 目前是日本職棒東北樂天金鷲的主球場， 於1950年開幕。 It was built in 1950 to host amateur baseball and countryside NPB games."
+    },
+    "architecture": {
+      "en": "The 30,508-seat park is owned by the prefecture and operated by Rakuten, which has used it as the home field for the Tohoku Rakuten Golden Eagles of Nippon Professional Baseball (NPB) since 2005. Its symmetrical playing surface is the only all natural grass field in the Pacific League (PL). An amusement park, Smile Glico Park, is integrated into the stadium's left field seating and features a Ferris wheel and merry-go-round.",
+      "zh": "交通 JR東日本仙石線的宮城野原站位於宮城球場附近。"
+    },
+    "moments": {
+      "en": "In 1974, the Orions brought the stadium its first postseason games, however Japan Series games were not held in the stadium due to its relatively low seating capacity. The stadium hosted its first Climax Series and Japan Series in 2013, when the Eagles went on to win the championship.",
+      "zh": "The 30,508-seat park is owned by the prefecture and operated by Rakuten, which has used it as the home field for the Tohoku Rakuten Golden Eagles of Nippon Professional Baseball (NPB) since 2005."
+    },
+    "homeTeam": {
+      "en": "Tohoku Rakuten Golden Eagles list Rakuten Mobile Park Miyagi as a primary home ballpark in the NPB.",
+      "zh": "東北樂天金鷲以樂天行動最強公園宮城作為NPB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "With Major League Baseball stadiums as inspiration, the field was enlarged, the stadium's concourses were expanded, seating was updated, and its capacity was increased.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達仙台。"
+    }
+  }
+}

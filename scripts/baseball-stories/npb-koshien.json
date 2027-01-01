@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-koshien",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Koshien_Stadium",
+    "https://zh.wikipedia.org/wiki/%E9%98%AA%E7%A5%9E%E7%94%B2%E5%AD%90%E5%9C%92%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The stadium was built to host the national high school baseball tournaments, and opened on 1 August 1924 – the name Kōshien (甲子園) comes from said year rendered as the first pairing in the sexagenary cycle system i. e.",
+      "zh": "阪神甲子園球場的擁有者為阪神電氣鐵道， 該公司營運的阪神本線在球場旁設有甲子園站。 甲子園球場與東京的明治神宮棒球場分別為日本高校與大學野球聖地。 （高校野球の聖地） 概要 阪神甲子園球場是日本職棒阪神虎隊的主場， 也是日本每年春、夏兩季舉辦全國高中棒球聯賽時的指定球場， 因此廣為人知。 尤其是長期受到全國高中棒球聯賽宣傳的影響， “甲子園”三個字幾乎已成為日本高中棒球的代名詞， 所以在日本若提到“甲子園”， 一般就是指選拔高等學校野球大會（即春季甲子園大賽）或全國高等學校野球選手權大會（即夏季甲子園大賽）。"
+    },
+    "architecture": {
+      "en": "Hanshin Koshien Stadium (阪神甲子園球場, Hanshin Kōshien Kyūjō), commonly referred to as simply Koshien Stadium, is a baseball stadium located near Kobe in Nishinomiya, Hyōgo Prefecture, Japan. kōshi (甲子) or Wood Rat.",
+      "zh": "整建工程 由於阪神甲子園球場歷史悠久， 相關設施多已老舊， 再加上1995年阪神大地震也對球場造成了較小程度的破壞， 自2007年起， 在不影響高中棒球聯賽及日本職棒球季的情況下， 於非比賽期間展開三階段整建工程， 於2010年完工， 完工後變身成為一座具現代感與歷史傳承意義並存的棒球場， 由於整建的關係， 為提升看球時的舒適度及場內動線變更， 觀眾席的配置及座位總容量將有所改變。"
+    },
+    "moments": {
+      "en": "The stadium was built to host the national high school baseball tournaments, and opened on 1 August 1924 – the name Kōshien (甲子園) comes from said year rendered as the first pairing in the sexagenary cycle system i. e. In 1936 it became the home stadium for the Osaka Tigers (current Hanshin Tigers), now with the Central League.",
+      "zh": "日本高等學校女子硬式野球選手權大會第25（2021）、26（2022）屆決賽， 亦於本球場舉行。"
+    },
+    "homeTeam": {
+      "en": "Hanshin Tigers list Hanshin Koshien Stadium as a primary home ballpark in the NPB.",
+      "zh": "阪神虎以阪神甲子園球場作為NPB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "In addition to the annual National High School Baseball Championship, played in August, the stadium hosts the annual National High School Baseball Invitational Tournament in March, a smaller, invitational tournament. Both tournaments are generally known simply as Kōshien.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達西宮。"
+    }
+  }
+}

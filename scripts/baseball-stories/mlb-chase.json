@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-chase",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chase_Field",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It opened in 1998, the year the Diamondbacks debuted as an expansion team.",
+      "zh": "大通體育場（英語：Chase Field）， 舊名芝加哥第一銀行球場（Bank One Ballpark）， 是位於美國亞利桑那州鳳凰城的一座棒球場， 啟用於1998年。 現在是美國職棒大聯盟（MLB）亞利桑那響尾蛇的主場。 這座球場啟用時由芝加哥第一銀行（Bank One）取得冠名權， 2005年因Bank One被JP摩根大通銀行購併而改為現名。 球場為美國第一個、世界第三個活動式屋頂的棒球場。 球場原先為天然草皮， 但因當地氣候乾燥， 不利草皮正常生長， 在2019年改為人工草皮。"
+    },
+    "architecture": {
+      "en": "Chase Field, formerly Bank One Ballpark, is a retractable roof stadium in downtown Phoenix, Arizona, United States.",
+      "zh": "Chase Field, formerly Bank One Ballpark, is a retractable roof stadium in downtown Phoenix, Arizona, United States."
+    },
+    "moments": {
+      "en": "It opened in 1998, the year the Diamondbacks debuted as an expansion team.",
+      "zh": "大通體育場（英語：Chase Field）， 舊名芝加哥第一銀行球場（Bank One Ballpark）， 是位於美國亞利桑那州鳳凰城的一座棒球場， 啟用於1998年。 現在是美國職棒大聯盟（MLB）亞利桑那響尾蛇的主場。 這座球場啟用時由芝加哥第一銀行（Bank One）取得冠名權， 2005年因Bank One被JP摩根大通銀行購併而改為現名。 球場為美國第一個、世界第三個活動式屋頂的棒球場。 球場原先為天然草皮， 但因當地氣候乾燥， 不利草皮正常生長， 在2019年改為人工草皮。"
+    },
+    "homeTeam": {
+      "en": "Arizona Diamondbacks list Chase Field as a primary home ballpark in the MLB.",
+      "zh": "亞利桑那響尾蛇以Chase Field作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "It is the ballpark of Major League Baseball's Arizona Diamondbacks.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達鳳凰城。"
+    }
+  }
+}

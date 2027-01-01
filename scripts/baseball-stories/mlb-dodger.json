@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-dodger",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dodger_Stadium",
+    "https://zh.wikipedia.org/wiki/%E9%81%93%E5%A5%87%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Opened in 1962, it was constructed in less than three years at a cost of US$23 million. The stadium was also the home of the Los Angeles Angels from 1962 through 1965.",
+      "zh": "道奇體育場（英語：Dodger Stadium）， 是一座位於美國加州洛杉磯的棒球場， 也是美國職棒大聯盟洛杉磯道奇隊的主場。 它可提供56000個觀眾座位， 是目前世界上座位數第一多的棒球場。 歷史 著名事件 園區使用 道奇體育場也曾舉辦過其他體育賽事， 如拳擊、哈林籃球隊籃球賽和跳臺滑雪表演賽， 以及1984年夏季奧林匹克運動會棒球比賽， 目前與天使球場一起被指定為2028年奧運會棒球比賽的舉辦地。 奧運 1984年夏季奧林匹克運動會棒球比賽於本球場舉行。"
+    },
+    "architecture": {
+      "en": "It is the oldest ballpark in MLB west of the Mississippi River, and third-oldest overall, after Fenway Park in Boston (1912) and Wrigley Field in Chicago (1914), and is the largest baseball stadium in the world by seat capacity. A naming rights deal with Uniqlo resulted in the adoption of the alternative name Uniqlo Field at Dodger Stadium effective March 25, 2026.",
+      "zh": "It is the oldest ballpark in MLB west of the Mississippi River, and third-oldest overall, after Fenway Park in Boston (1912) and Wrigley Field in Chicago (1914), and is the largest baseball stadium in the world by seat capacity. A naming rights deal with Uniqlo resulted in the adoption of the alternative name Uniqlo Field at Dodger Stadium effective March 25, 2026."
+    },
+    "moments": {
+      "en": "The stadium hosted the Major League Baseball All-Star Game in 1980 and 2022, as well as the World Series twelve times (1963, 1965, 1966, 1974, 1977, 1978, 1981, 1988, 2017, 2018, 2024, and 2025). It also hosted the semifinals and finals of the 2009 and 2017 World Baseball Classics, as well as exhibition baseball during the 1984 Summer Olympics. The Los Angeles Kings and Anaheim Ducks played a regular season game in 2014 as part of the NHL Stadium Series.",
+      "zh": "道奇體育場（英語：Dodger Stadium）， 是一座位於美國加州洛杉磯的棒球場， 也是美國職棒大聯盟洛杉磯道奇隊的主場。 它可提供56000個觀眾座位， 是目前世界上座位數第一多的棒球場。 歷史 著名事件 園區使用 道奇體育場也曾舉辦過其他體育賽事， 如拳擊、哈林籃球隊籃球賽和跳臺滑雪表演賽， 以及1984年夏季奧林匹克運動會棒球比賽， 目前與天使球場一起被指定為2028年奧運會棒球比賽的舉辦地。"
+    },
+    "homeTeam": {
+      "en": "Los Angeles Dodgers list Dodger Stadium as a primary home ballpark in the MLB.",
+      "zh": "洛杉磯道奇以道奇球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "The stadium hosted a soccer tournament on August 3, 2013, featuring four clubs: the hometown team Los Angeles Galaxy, and Europe's Real Madrid, Everton, and Juventus.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達洛杉磯。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-jamsil",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jamsil_Baseball_Stadium",
+    "https://zh.wikipedia.org/wiki/%E8%A0%B6%E5%AE%A4%E6%A3%92%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Jamsil Baseball Stadium was renovated in 2007 for about 1. 5 billion won. They changed all seats except for the third floor, built a new locker room for the away team, and remodeled restrooms for fans. Before the 2020 season, the outfield seats were also renovated.",
+      "zh": "首爾綜合運動場棒球場（韓語：서울종합운동장 야구장／서울綜合運動場 野球場， 羅馬化：Seouljonghab-undongjang yagujang）， 簡稱蠶室棒球場（잠실 야구장／蠶室野球場， Jamsil Yagujang）， 是韓國的一座棒球場， 座落於首爾特別市松坡區， 是韓國職棒LG雙子和斗山熊的主場， 於1982年落成啟用至今， 韓國職棒各隊之間的比賽， 亦常常在蠶室球場舉行。 蠶室棒球場將於2026年底閉場拆除改建為蠶室巨蛋， 預定2032年3月啟用， 改建期間LG雙子和斗山熊兩支韓國職棒球隊以首爾奧林匹克主競技場為臨時主場。 2026年3月31日， KBO聯盟於會議上宣佈確認2026年KBO全明星賽於蠶室棒球場舉行， 也是蠶室棒球場最後一次舉辦全明星賽。"
+    },
+    "architecture": {
+      "en": "It is three stories high with a center-field distance of 125 metres (410 ft) and side distances of 100 metres (330 ft). Grass on the field was replaced, drains were installed, and sprinklers were upgraded to prevent heavy rain damage. The chairs have been replaced with folding chairs, allowing spectators sitting in the outfield seats to watch the game more comfortably.",
+      "zh": "It is three stories high with a center-field distance of 125 metres (410 ft) and side distances of 100 metres (330 ft). Grass on the field was replaced, drains were installed, and sprinklers were upgraded to prevent heavy rain damage. The chairs have been replaced with folding chairs, allowing spectators sitting in the outfield seats to watch the game more comfortably."
+    },
+    "moments": {
+      "en": "It makes up the Seoul Sports Complex along with the nearby Seoul Olympic Stadium, and hosted the baseball events during the 1988 Summer Olympics.",
+      "zh": "首爾綜合運動場棒球場（韓語：서울종합운동장 야구장／서울綜合運動場 野球場， 羅馬化：Seouljonghab-undongjang yagujang）， 簡稱蠶室棒球場（잠실 야구장／蠶室野球場， Jamsil Yagujang）， 是韓國的一座棒球場， 座落於首爾特別市松坡區， 是韓國職棒LG雙子和斗山熊的主場， 於1982年落成啟用至今， 韓國職棒各隊之間的比賽， 亦常常在蠶室球場舉行。 蠶室棒球場將於2026年底閉場拆除改建為蠶室巨蛋， 預定2032年3月啟用， 改建期間LG雙子和斗山熊兩支韓國職棒球隊以首爾奧林匹克主競技場為臨時主場。 2026年3月31日， KBO聯盟於會議上宣佈確認2026年KBO全明星賽於蠶室棒球場舉行， 也是蠶室棒球場最後一次舉辦全明星賽。"
+    },
+    "homeTeam": {
+      "en": "LG Twins and Doosan Bears list Jamsil Baseball Stadium as a primary home ballpark in the KBO.",
+      "zh": "LG雙子、斗山熊以蠶室棒球場作為KBO的主要主場之一。"
+    },
+    "visiting": {
+      "en": "The parking lot allows 2,200 cars to park. The stadium can be reached by Seoul Subway Line 2, Line 9, or by bus.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達首爾。"
+    }
+  }
+}

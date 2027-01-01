@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-nationals",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nationals_Park",
+    "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It was completed in 2008, and was the first LEED-certified green major professional sports stadium in the United States.",
+      "zh": "國民球場（英語：Nationals Park）是美國華盛頓特區的一座棒球場。 現為美國職棒大聯盟（MLB）華盛頓國民隊之主場。 落成於2008年， 可容納41,487人。 國民球場為美國第一個獲LEED認證的綠色職業體育場和少數沒有被企業冠名的球場， 除了屋頂的多重綠化設計概念外、球場外觀也以減少向空氣排放過多熱量為主。"
+    },
+    "architecture": {
+      "en": "The stadium has a capacity of 41,373. The Washington Monument and the Capitol building are visible from the upper decks on the first base side of the field.",
+      "zh": "參考資料 外部連結 球場官方網站（頁面存檔備份， 存於互聯網檔案館） （英文）"
+    },
+    "moments": {
+      "en": "It hosted games 3, 4, and 5 of the 2019 World Series, the first in the federal district since 1933.",
+      "zh": "國民球場（英語：Nationals Park）是美國華盛頓特區的一座棒球場。 現為美國職棒大聯盟（MLB）華盛頓國民隊之主場。 落成於2008年， 可容納41,487人。 國民球場為美國第一個獲LEED認證的綠色職業體育場和少數沒有被企業冠名的球場， 除了屋頂的多重綠化設計概念外、球場外觀也以減少向空氣排放過多熱量為主。 參考資料 外部連結 球場官方網站（頁面存檔備份， 存於互聯網檔案館） （英文）"
+    },
+    "homeTeam": {
+      "en": "Washington Nationals list Nationals Park as a primary home ballpark in the MLB.",
+      "zh": "華盛頓國民以國民球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Nationals Park is a baseball stadium along the Anacostia River in the Navy Yard neighborhood of Washington, D. C. It is the ballpark of Major League Baseball's Washington Nationals.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達華盛頓。"
+    }
+  }
+}

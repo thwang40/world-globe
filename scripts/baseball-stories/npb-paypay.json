@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-paypay",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mizuho_PayPay_Dome_Fukuoka",
+    "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B7%A8%E8%9B%8B"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Home to the Fukuoka SoftBank Hawks, the 40,000 seat stadium was built in 1993 and was originally named Fukuoka Dome.",
+      "zh": "福岡巨蛋（日語：福岡ドーム／ふくおかドーム， 羅馬化：Fukuoka Dōmu）， 是位於日本福岡縣福岡市海濱百道開發區的多功能室內體育館（巨蛋）， 為日本職棒主要球場之一， 於1993年落成啟用， 目前為福岡軟銀鷹的主場。 其屋頂可部分開啟。"
+    },
+    "architecture": {
+      "en": "The Mizuho PayPay Dome Fukuoka (みずほPayPayドーム福岡, Mizuho Peipei Dōmu Fukuoka), officially the Fukuoka Dome (福岡ドーム, Fukuoka Dōmu), is a domed baseball field located in Chūō-ku, Fukuoka, Japan.",
+      "zh": "2005年1月， 在大榮鷹隊被軟銀收購成為軟銀鷹隊之際， 福岡巨蛋導入冠名權， 由軟銀子公司雅虎日本取得， 於隔月25日更名為福岡雅虎日本巨蛋（日語：福岡Yahoo! Japanドーム；Fukuoka Yahoo!"
+    },
+    "moments": {
+      "en": "Home to the Fukuoka SoftBank Hawks, the 40,000 seat stadium was built in 1993 and was originally named Fukuoka Dome.",
+      "zh": "福岡巨蛋（日語：福岡ドーム／ふくおかドーム， 羅馬化：Fukuoka Dōmu）， 是位於日本福岡縣福岡市海濱百道開發區的多功能室內體育館（巨蛋）， 為日本職棒主要球場之一， 於1993年落成啟用， 目前為福岡軟銀鷹的主場。 其屋頂可部分開啟。 2005年1月， 在大榮鷹隊被軟銀收購成為軟銀鷹隊之際， 福岡巨蛋導入冠名權， 由軟銀子公司雅虎日本取得， 於隔月25日更名為福岡雅虎日本巨蛋（日語：福岡Yahoo!"
+    },
+    "homeTeam": {
+      "en": "Fukuoka SoftBank Hawks list Mizuho PayPay Dome Fukuoka as a primary home ballpark in the NPB.",
+      "zh": "福岡軟銀鷹以瑞穗PayPay福岡巨蛋作為NPB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Fukuoka on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達福岡。"
+    }
+  }
+}

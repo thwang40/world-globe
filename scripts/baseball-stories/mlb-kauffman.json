@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-kauffman",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kauffman_Stadium",
+    "https://zh.wikipedia.org/wiki/%E8%80%83%E5%A4%AB%E6%9B%BC%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Kauffman Stadium was built specifically for baseball during an era when building multisport \"cookie-cutter\" stadiums was commonplace. The stadium is the fifth-oldest stadium in the majors and has hosted the 1973 and the 2012 MLB All-Star Games, along with Royals home games during the 1980, 1985, 2014, and 2015 World Series.",
+      "zh": "簡介 1973年， 球場啟用， 並使用至今。 球場的名字是紀念美國企業家考夫曼（Ewing M."
+    },
+    "architecture": {
+      "en": "Since its last major renovation in 2009, its listed seating capacity is 37,903.",
+      "zh": "考夫曼體育場（英語：Kauffman Stadium）， 是位於美國密蘇裏州堪薩斯城的一座棒球場， 目前為美國職棒大聯盟堪薩斯市皇家的主場。 Kauffman）， 他在1968年標下堪薩斯市的新球隊經營權， 即堪薩斯市皇家的創立者兼擁有者。"
+    },
+    "moments": {
+      "en": "The stadium is the fifth-oldest stadium in the majors and has hosted the 1973 and the 2012 MLB All-Star Games, along with Royals home games during the 1980, 1985, 2014, and 2015 World Series.",
+      "zh": "考夫曼體育場（英語：Kauffman Stadium）， 是位於美國密蘇裏州堪薩斯城的一座棒球場， 目前為美國職棒大聯盟堪薩斯市皇家的主場。 簡介 1973年， 球場啟用， 並使用至今。 球場的名字是紀念美國企業家考夫曼（Ewing M."
+    },
+    "homeTeam": {
+      "en": "Kansas City Royals list Kauffman Stadium as a primary home ballpark in the MLB.",
+      "zh": "堪薩斯市皇家以考夫曼球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Kauffman Stadium () (nicknamed \"The K\") is a ballpark located in Kansas City, Missouri, and the home of Major League Baseball's Kansas City Royals. It is next door to Arrowhead Stadium, home of the National Football League's Kansas City Chiefs.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達堪薩斯市。"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "stadiumId": "npb-kobe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hotto_Motto_Field_Kobe"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It opened on March 6, 1988 and holds 35,000 people.",
+      "zh": "Hotto Motto Field 神戶又稱神戶綜合運動公園棒球場， 1988 年啟用。 這裡是歐力士猛牛的第二主場， 也曾舉辦阪神虎的比賽。 It opened on March 6, 1988 and holds 35,000 people."
+    },
+    "architecture": {
+      "en": "Kobe Sports Park Baseball Stadium (神戸総合運動公園野球場, Kōbe Sōgō-Undō-Kōen Yakyūjō) or officially Hotto Motto Field Kobe (ほっともっとフィールド神戸) is a baseball park at the Kobe Sports Park in Kobe, Japan. It is primarily used for baseball, and is one of two home fields for the Orix Buffaloes, the other being the Kyocera Dome Osaka. The Kobe stadium is occasionally used when the Osaka Dome hosts Hanshin Tigers games, due to their home field, Koshien Stadium, being used for the Spring Koshien and Summer Koshien baseball tournaments.",
+      "zh": "Kobe Sports Park Baseball Stadium (神戸総合運動公園野球場, Kōbe Sōgō-Undō-Kōen Yakyūjō) or officially Hotto Motto Field Kobe (ほっともっとフィールド神戸) is a baseball park at the Kobe Sports Park in Kobe, Japan. It is primarily used for baseball, and is one of two home fields for the Orix Buffaloes, the other being the Kyocera Dome Osaka."
+    },
+    "moments": {
+      "en": "It opened on March 6, 1988 and holds 35,000 people.",
+      "zh": "Hotto Motto Field 神戶又稱神戶綜合運動公園棒球場， 1988 年啟用。 這裡是歐力士猛牛的第二主場， 也曾舉辦阪神虎的比賽。 It opened on March 6, 1988 and holds 35,000 people."
+    },
+    "homeTeam": {
+      "en": "Orix Buffaloes list Hotto Motto Field Kobe as a primary home ballpark in the NPB.",
+      "zh": "歐力士猛牛以Hotto Motto Field 神戶作為NPB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Kobe on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達神戶。"
+    }
+  }
+}

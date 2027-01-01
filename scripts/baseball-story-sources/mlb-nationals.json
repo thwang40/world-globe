@@ -1,0 +1,24 @@
+{
+  "stadiumId": "mlb-nationals",
+  "name": "Nationals Park",
+  "nameZh": "國民球場",
+  "opened": 2008,
+  "capacity": 41373,
+  "wikiEn": "Nationals Park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nationals_Park",
+    "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E7%90%83%E5%A0%B4"
+  ],
+  "en": {
+    "title": "Nationals Park",
+    "pageid": 2252164,
+    "extract": "Nationals Park is a baseball stadium along the Anacostia River in the Navy Yard neighborhood of Washington, D.C. It is the ballpark of Major League Baseball's Washington Nationals. It was completed in 2008, and was the first LEED-certified green major professional sports stadium in the United States.\nDesigned by HOK Sport and Devrouax & Purnell Architects and Planners, the ballpark was initially expected to cost $670 million, with a later price tag of $693 million to build, financed almost entirely by D.C. This amount included $135 million in an upfront payment from taxpayer funds. The rest of the sum, about $535 million, was funded by municipal bonds, putting the city deeply into debt. An additional $84.2 million was spent on transportation, art, and infrastructure upgrades, bringing the total cost to $783.9 million. The stadium has a capacity of 41,373. The Washington Monument and the Capitol building are visible from the upper decks on the first base side of the field.\n\nNationals Park hosted the 2018 Major League Baseball All-Star Game, the first All-Star Game to be played in Washington, D.C., since 1969. It hosted games 3, 4, and 5 of the 2019 World Series, the first in the federal district since 1933.  It also hosted Banana Bowl I in October 2026.",
+    "url": "https://en.wikipedia.org/wiki/Nationals_Park"
+  },
+  "zh": {
+    "title": "國民球場",
+    "pageid": 2850423,
+    "extract": "國民球場（英語：Nationals Park）是美國華盛頓特區的一座棒球場。現為美國職棒大聯盟（MLB）華盛頓國民隊之主場。落成於2008年，可容納41,487人。國民球場為美國第一個獲LEED認證的綠色職業體育場和少數沒有被企業冠名的球場，除了屋頂的多重綠化設計概念外、球場外觀也以減少向空氣排放過多熱量為主。\n\n\n參考資料\n\n\n外部連結\n\n球場官方網站（页面存档备份，存于互联网档案馆） （英文）",
+    "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E7%90%83%E5%A0%B4"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-citi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Citi_Field",
+    "https://zh.wikipedia.org/wiki/%E8%8A%B1%E6%97%97%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Opened in 2009, Citi Field is the home of Major League Baseball's New York Mets. The ballpark was built as a replacement for the adjacent Shea Stadium, which had been demolished shortly before Citi Field's opening. The first game at Citi Field was on March 29, 2009, with a college baseball game between the St. The Mets played their first two games at the ballpark on April 3 and 4, 2009 against the Boston Red Sox as charity exhibition games.",
+      "zh": "花旗球場（英語: Citi Field）是一座位於美國紐約市皇后區的棒球場， 現在為美國職棒大聯盟（MLB）紐約大都會隊的主場。 這座體育場啟用於2009年， 取代了1964年啟用的謝亞球場。 體育場的外觀設計模擬自曾經在紐約的布魯克林道奇隊主場艾比茲球場（Ebbets Field）。 由花旗集團（Citigroup）取得冠名權， 每年2000萬美元。 球場啟用之初， 因全壘打牆距離較遠， 讓大都會隊的全壘打數下滑， 因此球團在2013年特地修正了全壘打牆的距離， 將左外野從371英呎下修到358， 右中外野415到398， 右外野則自378小降至375英呎。"
+    },
+    "architecture": {
+      "en": "Citi Field is a baseball stadium located in Flushing Meadows–Corona Park, in the borough of Queens, New York City, United States. Citi Field was designed by the company Populous. Citi Field hosted the 2013 Major League Baseball All-Star Game, marking the second time the Mets have hosted the event (the first being in 1964, the inaugural season of Shea Stadium).",
+      "zh": "特色 紐約市有『大蘋果』的暱稱， 當大都會球員擊出全壘打時， 一個印有隊徽的巨大蘋果模型便會從中外野升起， 這項特色是延續謝亞球場時期的傳統。 花旗球場本壘後方的主要入口， 球團規劃了傑基·羅賓森中庭（Jackie Robinson Rotunda）以紀念這位對大聯盟有重要意義的選手；同時， 花旗球場也規劃了名人堂， 表彰曾為大都會隊貢獻的人物， 大都會的吉祥物大都會先生（Mr."
+    },
+    "moments": {
+      "en": "Opened in 2009, Citi Field is the home of Major League Baseball's New York Mets. The first game at Citi Field was on March 29, 2009, with a college baseball game between the St.",
+      "zh": "花旗球場（英語: Citi Field）是一座位於美國紐約市皇后區的棒球場， 現在為美國職棒大聯盟（MLB）紐約大都會隊的主場。 這座體育場啟用於2009年， 取代了1964年啟用的謝亞球場。 體育場的外觀設計模擬自曾經在紐約的布魯克林道奇隊主場艾比茲球場（Ebbets Field）。 由花旗集團（Citigroup）取得冠名權， 每年2000萬美元。 球場啟用之初， 因全壘打牆距離較遠， 讓大都會隊的全壘打數下滑， 因此球團在2013年特地修正了全壘打牆的距離， 將左外野從371英呎下修到358， 右中外野415到398， 右外野則自378小降至375英呎。"
+    },
+    "homeTeam": {
+      "en": "New York Mets list Citi Field as a primary home ballpark in the MLB.",
+      "zh": "紐約大都會以花旗球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Queens on peak weekends.",
+      "zh": "2013年球季， 美國職棒大聯盟明星賽於花旗球場舉行， 是大都會隊自1964年以來再次舉辦明星賽。"
+    }
+  }
+}

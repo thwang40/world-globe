@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-pohang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pohang_Baseball_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%B5%A6%E9%A0%85%E6%A3%92%E7%90%83%E5%A0%B4"
+  ],
+  "short": true,
+  "sections": {
+    "history": {
+      "en": "Pohang Baseball Stadium is a baseball stadium in Pohang, South Korea. The stadium is currently being used as a second home of the KBO League team Samsung Lions.",
+      "zh": "浦項棒球場 2012 年啟用， 韓職將它列為三星獅的第二主場。 這裡的容量小於大邱三星獅棒球場。 浦項棒球場（韓語：포항야구장）， 是韓國的一座棒球場， 位於慶尚北道浦項市南區， 於2014年3月落成啟用， 為韓國職棒三星獅第二主場與二軍使用場地。"
+    },
+    "architecture": {
+      "en": "Pohang Baseball Stadium is a baseball stadium in Pohang, South Korea.",
+      "zh": "外部連結 浦項棒球場在臺灣棒球維基館上的頁面（繁體中文） Pohang Baseball Stadium is a baseball stadium in Pohang, South Korea."
+    },
+    "moments": {
+      "en": "Pohang Baseball Stadium is a baseball stadium in Pohang, South Korea. The stadium is currently being used as a second home of the KBO League team Samsung Lions.",
+      "zh": "浦項棒球場 2012 年啟用， 韓職將它列為三星獅的第二主場。 這裡的容量小於大邱三星獅棒球場。"
+    },
+    "homeTeam": {
+      "en": "Samsung Lions list Pohang Baseball Stadium as a primary home ballpark in the KBO.",
+      "zh": "三星獅以浦項棒球場作為KBO的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Pohang on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達浦項。"
+    }
+  }
+}

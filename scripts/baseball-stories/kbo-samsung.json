@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-samsung",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Daegu_Samsung_Lions_Park",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%82%B1%E4%B8%89%E6%98%9F%E7%8D%85%E6%A3%92%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The Daegu Samsung Lions Park (Korean: 대구삼성라이온즈파크) is a multi-use stadium in Daegu, South Korea. It is used mostly for baseball games and is the home stadium of KBO League club Samsung Lions. The stadium is located adjacent to Suseong Alpha City Station on the Daegu Metro Line 2.",
+      "zh": "重要賽事 韓國職棒首戰：2016年3月22日三星獅隊出戰LG雙子隊（熱身賽）、2016年4月1日三星獅隊出戰斗山熊隊（例行賽）。"
+    },
+    "architecture": {
+      "en": "The Daegu Samsung Lions Park (Korean: 대구삼성라이온즈파크) is a multi-use stadium in Daegu, South Korea.",
+      "zh": "大邱三星獅棒球場（韓語：대구 삼성 라이온즈 파크）， 是韓國的一座大型棒球場和韓國職棒三星獅的主場， 位於主要都市大邱廣域市的壽城區。"
+    },
+    "moments": {
+      "en": "The Daegu Samsung Lions Park (Korean: 대구삼성라이온즈파크) is a multi-use stadium in Daegu, South Korea. It is used mostly for baseball games and is the home stadium of KBO League club Samsung Lions.",
+      "zh": "大邱三星獅棒球場（韓語：대구 삼성 라이온즈 파크）， 是韓國的一座大型棒球場和韓國職棒三星獅的主場， 位於主要都市大邱廣域市的壽城區。 重要賽事 韓國職棒首戰：2016年3月22日三星獅隊出戰LG雙子隊（熱身賽）、2016年4月1日三星獅隊出戰斗山熊隊（例行賽）。"
+    },
+    "homeTeam": {
+      "en": "Samsung Lions list Daegu Samsung Lions Park as a primary home ballpark in the KBO.",
+      "zh": "三星獅以大邱三星獅棒球場作為KBO的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Daegu on peak weekends.",
+      "zh": "韓國職棒全明星賽：2017年 交通 大邱都市鐵道2號線大公園站5號出口步行50公尺即可抵達 參考資料 外部連結"
+    }
+  }
+}

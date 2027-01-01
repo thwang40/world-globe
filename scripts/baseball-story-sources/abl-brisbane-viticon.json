@@ -1,0 +1,18 @@
+{
+  "stadiumId": "abl-brisbane-viticon",
+  "name": "Viticon Stadium",
+  "nameZh": "Viticon Stadium",
+  "opened": 1964,
+  "capacity": 1500,
+  "wikiEn": "Holloway Field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Holloway_Field"
+  ],
+  "en": {
+    "title": "Holloway Field",
+    "pageid": 8648323,
+    "extract": "Holloway Field (officially Viticon Stadium, formerly Onehub Stadium, powered by Optus) is a baseball stadium in Newmarket, Brisbane, Queensland, Australia. It is the home to the Brisbane Bandits of the Australian Baseball League and Windsor Royals baseball club.",
+    "url": "https://en.wikipedia.org/wiki/Holloway_Field"
+  },
+  "zh": null
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-rate",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rate_Field",
+    "https://zh.wikipedia.org/wiki/%E4%BF%9D%E8%AD%89%E7%8E%87%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The stadium was built across 35th Street from the original Comiskey Park, which was demolished to make room for a parking lot.",
+      "zh": "保證率球場（英語：Rate Field）是美國芝加哥的一座棒球場， 啟用於1991年。 現在是美國職棒大聯盟（MLB）芝加哥白襪的主場。 命名 啟用時稱為Comiskey Park， 後於2003年改稱為美國行動通訊球場（U. S."
+    },
+    "architecture": {
+      "en": "Rate Field (formerly Comiskey Park II, U. S. Cellular Field, and Guaranteed Rate Field) is a baseball stadium on the South Side of Chicago, Illinois. Rate Field sits just west of the Dan Ryan Expressway in Chicago's Armour Square neighborhood, next to the more famous neighborhood of Bridgeport.",
+      "zh": "Cellular Field）。"
+    },
+    "moments": {
+      "en": "Built for $137 million, the park opened as Comiskey Park on April 18, 1991, taking its name from the original Comiskey Park, the team's home since 1910.",
+      "zh": "保證率球場（英語：Rate Field）是美國芝加哥的一座棒球場， 啟用於1991年。 現在是美國職棒大聯盟（MLB）芝加哥白襪的主場。 命名 啟用時稱為Comiskey Park， 後於2003年改稱為美國行動通訊球場（U. S."
+    },
+    "homeTeam": {
+      "en": "Chicago White Sox list Rate Field as a primary home ballpark in the MLB.",
+      "zh": "芝加哥白襪以Rate Field作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "The location of Old Comiskey's home plate is indicated by a marble plaque on the sidewalk next to Rate Field, with the foul lines painted in the parking lot. The east-northeasterly spectator ramp across 35th Street was designed to echo the contour of the old first-base grandstand.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達芝加哥。"
+    }
+  }
+}

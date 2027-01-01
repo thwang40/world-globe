@@ -1,0 +1,29 @@
+{
+  "stadiumId": "mlb-vegas",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Las_Vegas_Ballpark"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Construction of the $150 million stadium began in 2018 and was completed in time for the Aviators' 2019 season.",
+      "zh": "Construction of the $150 million stadium began in 2018 and was completed in time for the Aviators' 2019 season."
+    },
+    "architecture": {
+      "en": "It is the home field for the Las Vegas Aviators of the Pacific Coast League, who are currently affiliated with the Athletics. It replaced the team's previous home at Cashman Field, where the Aviators had resided since 1983 as the Stars and 51s, respectively.",
+      "zh": "Las Vegas Ballpark is a baseball stadium in Summerlin South, Nevada, United States. It is the home field for the Las Vegas Aviators of the Pacific Coast League, who are currently affiliated with the Athletics."
+    },
+    "moments": {
+      "en": "It replaced the team's previous home at Cashman Field, where the Aviators had resided since 1983 as the Stars and 51s, respectively.",
+      "zh": "It replaced the team's previous home at Cashman Field, where the Aviators had resided since 1983 as the Stars and 51s, respectively."
+    },
+    "homeTeam": {
+      "en": "Athletics list Las Vegas Ballpark as a primary home ballpark in the MLB.",
+      "zh": "運動家以拉斯維加斯棒球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "The stadium, along with its primary tenant, is owned by Seaport Entertainment Group.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達薩默林。"
+    }
+  }
+}

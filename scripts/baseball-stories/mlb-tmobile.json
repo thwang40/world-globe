@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-tmobile",
+  "sources": [
+    "https://en.wikipedia.org/wiki/T-Mobile_Park",
+    "https://zh.wikipedia.org/wiki/T-Mobile%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The first game at the stadium was played on July 15, 1999.",
+      "zh": "T-Mobile球場（英語：T-Mobile Park）， 是一座位於美國華盛頓州西雅圖的棒球場， 1995年， 華盛頓州議會同意以公眾經費來興建這個球場， 用來取代之前的國王巨蛋棒球場， 1999年落成啟用時稱為塞菲科球場（Safeco Field）， 2018年塞費柯保險的冠名合約到期不續約， 改由電信公司T-Mobile接手2019年至2043年之球場冠名權。 T-Mobile球場由美國職棒大聯盟（MLB）負責營運， 為西雅圖水手的主場， 具有可移動屋頂， 座位數為47,929個座位。"
+    },
+    "architecture": {
+      "en": "T-Mobile Park is a retractable roof ballpark in Seattle, Washington, United States. It is in Seattle's SoDo neighborhood, near the western terminus of Interstate 90 and is owned and operated by the Washington State Major League Baseball Stadium Public Facilities District. During the 1990s, the suitability of the Mariners' original stadium, the Kingdome, as an MLB facility came under question, and the team's ownership group threatened to relocate the team.",
+      "zh": "T-Mobile Park is a retractable roof ballpark in Seattle, Washington, United States. It is in Seattle's SoDo neighborhood, near the western terminus of Interstate 90 and is owned and operated by the Washington State Major League Baseball Stadium Public Facilities District. During the 1990s, the suitability of the Mariners' original stadium, the Kingdome, as an MLB facility came under question, and the team's ownership group threatened to relocate the team."
+    },
+    "moments": {
+      "en": "Shortly thereafter, the Mariners' first appearance in the MLB postseason and their victory in the 1995 American League Division Series (ALDS) revived public desire to keep the team in Seattle.",
+      "zh": "T-Mobile球場（英語：T-Mobile Park）， 是一座位於美國華盛頓州西雅圖的棒球場， 1995年， 華盛頓州議會同意以公眾經費來興建這個球場， 用來取代之前的國王巨蛋棒球場， 1999年落成啟用時稱為塞菲科球場（Safeco Field）， 2018年塞費柯保險的冠名合約到期不續約， 改由電信公司T-Mobile接手2019年至2043年之球場冠名權。 T-Mobile球場由美國職棒大聯盟（MLB）負責營運， 為西雅圖水手的主場， 具有可移動屋頂， 座位數為47,929個座位。"
+    },
+    "homeTeam": {
+      "en": "Seattle Mariners list T-Mobile Park as a primary home ballpark in the MLB.",
+      "zh": "西雅圖水手以T-Mobile Park作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "The stadium was originally named Safeco Field under a 20-year naming-rights deal with Seattle-based Safeco Insurance.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達西雅圖。"
+    }
+  }
+}

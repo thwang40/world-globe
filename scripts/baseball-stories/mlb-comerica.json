@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-comerica",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Comerica_Park",
+    "https://zh.wikipedia.org/wiki/%E8%81%AF%E4%BF%A1%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It has been the home of the Detroit Tigers of Major League Baseball (MLB) since its opening in 2000. It was built in the retro-classic style, and has a seating capacity of 41,083.",
+      "zh": "聯信球場（英語：Comerica Park）是一間位於美國密西根州底特律的棒球場， 現時為MLB底特律老虎隊的主場， 由聯信銀行取得冠名權。 該場館是為了取代老虎體育場所興建， 興建原址為底特律法學院。 備註 外部連結 Stadium site on tigers. com （頁面存檔備份， 存於互聯網檔案館） Video review of Comerica Park with on-site footage Comerica Park Tiger Sculptures （頁面存檔備份， 存於互聯網檔案館）"
+    },
+    "architecture": {
+      "en": "Comerica Park is an open-air baseball stadium in Detroit, Michigan, United States.",
+      "zh": "Comerica Park is an open-air baseball stadium in Detroit, Michigan, United States."
+    },
+    "moments": {
+      "en": "It has been the home of the Detroit Tigers of Major League Baseball (MLB) since its opening in 2000. The stadium is slated to be renamed Fifth Third Park prior to the start of the 2027 Major League Baseball season due to Comerica Bank being acquired by Fifth Third Bank in February 2026.",
+      "zh": "聯信球場（英語：Comerica Park）是一間位於美國密西根州底特律的棒球場， 現時為MLB底特律老虎隊的主場， 由聯信銀行取得冠名權。 該場館是為了取代老虎體育場所興建， 興建原址為底特律法學院。 備註 外部連結 Stadium site on tigers. com （頁面存檔備份， 存於互聯網檔案館） Video review of Comerica Park with on-site footage Comerica Park Tiger Sculptures （頁面存檔備份， 存於互聯網檔案館）"
+    },
+    "homeTeam": {
+      "en": "Detroit Tigers list Comerica Park as a primary home ballpark in the MLB.",
+      "zh": "底特律老虎以Comerica Park作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Detroit on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達底特律。"
+    }
+  }
+}

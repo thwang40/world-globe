@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-coors",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Coors_Field",
+    "https://zh.wikipedia.org/wiki/%E5%BA%AB%E7%88%BE%E6%96%AF%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Opened in 1995, the park is located in Denver's Lower Downtown neighborhood, two blocks from Union Station. During that time, Coors Field was constructed for a cost of $300 million.",
+      "zh": "庫爾斯球場是大聯盟眾主場中第一座擁有地熱系統的球場， 同時也是唯一座落位置不在平地上， 而在於高山上的球場。 因為其海拔標高達5,280英尺（1,610米）， 空氣較稀薄， 此地理因素造就了打者在擊球時容易擊出深遠的長打甚至是全壘打， 因此該球場常被稱作「投手墳場」、「打者天堂」， 有此考量之下， 球場本壘到外野的距離設計得比一般的距離還遠許多。 1998年庫爾斯球場舉辦了美國職棒大聯盟明星賽， 2007年球季， 洛磯隊首次打進了世界大賽， 不過在第四戰於主場庫爾斯球場敗給了波士頓紅襪隊， 未能拿下冠軍。"
+    },
+    "architecture": {
+      "en": "Coors Field is a baseball stadium in downtown Denver, Colorado, United States. It includes 63 luxury suites and 4,526 club seats. Coors Field has earned a reputation as a hitter's park, due to the effect of Denver's high elevation and semi-arid climate on the distances of batted balls.",
+      "zh": "Coors Field is a baseball stadium in downtown Denver, Colorado, United States. It includes 63 luxury suites and 4,526 club seats. Coors Field has earned a reputation as a hitter's park, due to the effect of Denver's high elevation and semi-arid climate on the distances of batted balls."
+    },
+    "moments": {
+      "en": "Coors has also hosted an outdoor hockey game from the 2016 NHL Stadium Series along with numerous concerts.",
+      "zh": "庫爾斯球場是大聯盟眾主場中第一座擁有地熱系統的球場， 同時也是唯一座落位置不在平地上， 而在於高山上的球場。 因為其海拔標高達5,280英尺（1,610米）， 空氣較稀薄， 此地理因素造就了打者在擊球時容易擊出深遠的長打甚至是全壘打， 因此該球場常被稱作「投手墳場」、「打者天堂」， 有此考量之下， 球場本壘到外野的距離設計得比一般的距離還遠許多。 1998年庫爾斯球場舉辦了美國職棒大聯盟明星賽， 2007年球季， 洛磯隊首次打進了世界大賽， 不過在第四戰於主場庫爾斯球場敗給了波士頓紅襪隊， 未能拿下冠軍。"
+    },
+    "homeTeam": {
+      "en": "Colorado Rockies list Coors Field as a primary home ballpark in the MLB.",
+      "zh": "科羅拉多洛磯以庫爾斯球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "It is the ballpark of Major League Baseball's Colorado Rockies.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達丹佛。"
+    }
+  }
+}

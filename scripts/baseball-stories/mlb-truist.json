@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-truist",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Truist_Park",
+    "https://zh.wikipedia.org/wiki/Truist%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Opened in 2017, it is the ballpark of Major League Baseball's Atlanta Braves. The stadium was constructed in a public–private partnership with a project budget of $622 million. The Braves hosted a soft opening for season ticket holders on March 31, 2017, in a preseason game against the New York Yankees. The first regular season game at the park was held on April 14, 2017, against the San Diego Padres.",
+      "zh": "Truist球場（英文：Truist Park）是一座位於美國喬治亞州亞特蘭大都會區郊區坎伯蘭的棒球場， 2017年成為MLB亞特蘭大勇士隊的主場， 是為了取代雖然較靠近亞特蘭大市中心， 但有交通及停車問題的透納球場所興建。"
+    },
+    "architecture": {
+      "en": "Truist Park is a baseball stadium in the Atlanta metropolitan area, approximately 10 miles (16 km) northwest of downtown Atlanta in the unincorporated community of Cumberland, in Cobb County, Georgia. The ballpark was originally named SunTrust Park after SunTrust Bank and was renamed Truist Park in 2020 following the bank’s merger that created Truist Financial.",
+      "zh": "球場在2014年9月14日破土開工時， 由當地企業太陽信託銀行取得25年的冠名權。 2019年2月太陽信託銀行被BB&T收購成為旗下子公司， 但當季球場名不變。 隨著BB&T於2019年12月改名為Truist金融， 球場方與Truist金融於2020年1月14日宣佈球場將改名為「Truist Park」。 備註 外部連結 Official website（頁面存檔備份， 存於互聯網檔案館） Construction Camera（頁面存檔備份， 存於互聯網檔案館）"
+    },
+    "moments": {
+      "en": "Opened in 2017, it is the ballpark of Major League Baseball's Atlanta Braves. The ballpark was originally named SunTrust Park after SunTrust Bank and was renamed Truist Park in 2020 following the bank’s merger that created Truist Financial.",
+      "zh": "Truist球場（英文：Truist Park）是一座位於美國喬治亞州亞特蘭大都會區郊區坎伯蘭的棒球場， 2017年成為MLB亞特蘭大勇士隊的主場， 是為了取代雖然較靠近亞特蘭大市中心， 但有交通及停車問題的透納球場所興建。 球場在2014年9月14日破土開工時， 由當地企業太陽信託銀行取得25年的冠名權。 2019年2月太陽信託銀行被BB&T收購成為旗下子公司， 但當季球場名不變。 隨著BB&T於2019年12月改名為Truist金融， 球場方與Truist金融於2020年1月14日宣佈球場將改名為「Truist Park」。"
+    },
+    "homeTeam": {
+      "en": "Atlanta Braves list Truist Park as a primary home ballpark in the MLB.",
+      "zh": "亞特蘭大勇士以Truist Park作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Cumberland on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達坎伯蘭。"
+    }
+  }
+}

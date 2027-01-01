@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-petco",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Petco_Park",
+    "https://zh.wikipedia.org/wiki/%E6%B2%9B%E5%8F%AF%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "On April 8, 2004, the Padres played their first game at the ballpark, defeating the San Francisco Giants 4–3 in ten innings.",
+      "zh": "沛可球場（英語：Petco Park）是一座位於美國加利福尼亞州聖地牙哥的棒球場， 也是美國職業棒球大聯盟聖地牙哥教士的主場， 2004年4月8日完工啟用。 2006年世界棒球經典賽的決賽在此舉行。"
+    },
+    "architecture": {
+      "en": "building, a historic warehouse incorporated into the ballpark; its southeast corner serves as the left field foul pole. Gallagher Square, located beyond the outfield wall, includes a community park and viewing terrace, among other features open to the public during stadium off-hours.",
+      "zh": "總公司位於聖地牙哥的Petco寵物用品公司於球場興建計畫時取得至2026年為止冠名權。 外部連結 Stadium site on padres. com （頁面存檔備份， 存於互聯網檔案館）"
+    },
+    "moments": {
+      "en": "On October 9, 2024, Petco Park achieved an attendance record for baseball during a game against the Los Angeles Dodgers, with 47,773 people in attendance.",
+      "zh": "沛可球場（英語：Petco Park）是一座位於美國加利福尼亞州聖地牙哥的棒球場， 也是美國職業棒球大聯盟聖地牙哥教士的主場， 2004年4月8日完工啟用。 2006年世界棒球經典賽的決賽在此舉行。 總公司位於聖地牙哥的Petco寵物用品公司於球場興建計畫時取得至2026年為止冠名權。"
+    },
+    "homeTeam": {
+      "en": "San Diego Padres list Petco Park as a primary home ballpark in the MLB.",
+      "zh": "聖地牙哥教士以Petco Park作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Petco Park is a ballpark in San Diego, California, United States. It is the home of the San Diego Padres of Major League Baseball (MLB).",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達聖地牙哥。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-globe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Globe_Life_Field",
+    "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Globe Life Field is a retractable roof stadium in Arlington, Texas, United States. It is the home ballpark of Major League Baseball's Texas Rangers. It is located just south of the Rangers' former home ballpark, Globe Life Park (originally known as \"The Ballpark in Arlington\" and renamed \"Choctaw Stadium\" after the Rangers' departure and subsequent reconfiguration).",
+      "zh": "全球人壽球場（英語：Globe Life Field）位於美國德克薩斯州阿靈頓， 是一座供棒球比賽使用的球場。 目前是美國職棒大聯盟德州遊騎兵的主場。 此球場落成於2020年， 造價為11億美元， 採用屋頂可開闔式設計， 場內為人工草皮。 這座球場與遊騎兵的前主場阿靈頓棒球場僅僅相隔往南走一條街的距離而已， 全球人壽與保險公司則擁有該球場的命名權， 期限到2048年為止。 開幕 全球人壽球場原訂於2020年3月23日於大聯盟開幕戰正式啟用， 不過因為COVID-19疫情而延後推遲。 5月29日， 該球場因應高中畢典而首次開放使用。 7月21日， 遊騎兵首次在裡面進行表演賽。 7月24日， 遊騎兵在延後的開幕戰正式啟用全球人壽球場。 2020年球季 由於疫情關係， 大聯盟宣佈該年球季的季後賽將採用第三方球場的方案。 而全球人壽球場和美粒果球場則被選為國聯分區賽和冠軍賽的場地， 其中全球人壽球場更是成為世界大賽的舉辦地。"
+    },
+    "architecture": {
+      "en": "Globe Life Field is a retractable roof stadium in Arlington, Texas, United States.",
+      "zh": "2018年初， 日本職棒的北海道日本火腿鬥士球團與德州遊騎兵球團簽署了合作協議， 遊騎兵為日本火腿提供了新球場設計的建議， 兩球團也都由美國建築事務所HKS公司操刀球場設計， 因此日本火腿新球場ES CON FIELD HOKKAIDO的結構及屋頂開闔方式與全球人壽球場相近。 場地大小 全球人壽球場的場內各地距離其實都有玄機， 這些數字都是特別紀念遊騎兵隊史的退休背號與特別的球季。"
+    },
+    "moments": {
+      "en": "Globe Life Field is a retractable roof stadium in Arlington, Texas, United States. It is the home ballpark of Major League Baseball's Texas Rangers.",
+      "zh": "全球人壽球場（英語：Globe Life Field）位於美國德克薩斯州阿靈頓， 是一座供棒球比賽使用的球場。 目前是美國職棒大聯盟德州遊騎兵的主場。 此球場落成於2020年， 造價為11億美元， 採用屋頂可開闔式設計， 場內為人工草皮。 這座球場與遊騎兵的前主場阿靈頓棒球場僅僅相隔往南走一條街的距離而已， 全球人壽與保險公司則擁有該球場的命名權， 期限到2048年為止。 2018年初， 日本職棒的北海道日本火腿鬥士球團與德州遊騎兵球團簽署了合作協議， 遊騎兵為日本火腿提供了新球場設計的建議， 兩球團也都由美國建築事務所HKS公司操刀球場設計， 因此日本火腿新球場ES CON FIELD HOKKAIDO的結構及屋頂開闔方式與全球人壽球場相近。"
+    },
+    "homeTeam": {
+      "en": "Texas Rangers list Globe Life Field as a primary home ballpark in the MLB.",
+      "zh": "德州遊騎兵以Globe Life Field作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Arlington on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達阿靈頓。"
+    }
+  }
+}

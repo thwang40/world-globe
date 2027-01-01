@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-camden",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards",
+    "https://zh.wikipedia.org/wiki/%E9%87%91%E9%B6%AF%E5%85%AC%E5%9C%92"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It is the home of Major League Baseball's (MLB) Baltimore Orioles, and the first of the \"retro\" major league ballparks constructed during the 1990s and early 2000s. It was completed in 1992 to replace Memorial Stadium.",
+      "zh": "金鶯球場（英語：Oriole Park）是一座位於美國馬裏蘭州巴爾的摩的棒球場， 1992年4月6日正式成為美國職棒大聯盟巴爾的摩金鶯（Baltimore Orioles）的主場。"
+    },
+    "architecture": {
+      "en": "Oriole Park at Camden Yards, commonly known as Camden Yards, is a ballpark in Baltimore, Maryland, United States.",
+      "zh": "設計與特色 坎登園區的金鶯球場所在地原為巴爾的摩與俄亥俄鐵路的坎登車站站場， 從球場內看去， 右外野方向就是以前巴爾的摩與俄亥俄鐵路的站房。 場內很多座位可以欣賞巴爾的摩鬧市區的天際線。 設計牛棚時曾公開徵求大眾意見， 後所採行的主隊牛棚與客隊牛棚以中外野上下層安排的設計， 是大聯盟球場首見。 牛棚後方有野餐區， 野餐桌上有橘色大陽傘提供遮蔭。 球場的座位都是綠色的， 只有兩處例外。 其一在左外野， 紀念小卡爾·瑞普肯（Cal Ripken, Jr. ）在1993年7月15日達成生涯第278支全壘打（打破厄尼·班克斯（Ernie Banks）所保持的遊擊手最多全壘打紀錄）；另一在右外野， 紀念艾迪·莫瑞（Eddie Murray）生涯第五百支全壘打。"
+    },
+    "moments": {
+      "en": "座位數 48,041（1992–1996） 48,079（1997–2000） 48,190（2001–2004） 48,290（2005–2010） 45,971（2011–目前） 其他 左外野全壘打牆 2022年1月， 金鶯總管Mike Elias宣佈將改建左外野的全壘打牆， 藉以因應這個場地偏向打者的特性。 牆的高度從原先的7英尺（2. 1公尺）增建為13英尺（4公尺）， 位置亦後移了26尺半。 左外野的席位數因此削減了10排， 大聯盟官方核可了這項變動， 也使得場內的左外野邊角、以及中左外野（球場牛棚附近）的面積相對增加了。 改造之前， 金鶯公園的左外野標竿距離（333尺）是平均程度， 但中左外野的距離相當短， 改造之後的左外野面積則是冠於美聯所有球場。",
+      "zh": "座位數 48,041（1992–1996） 48,079（1997–2000） 48,190（2001–2004） 48,290（2005–2010） 45,971（2011–目前） 其他 左外野全壘打牆 2022年1月， 金鶯總管Mike Elias宣佈將改建左外野的全壘打牆， 藉以因應這個場地偏向打者的特性。 牆的高度從原先的7英尺（2. 1公尺）增建為13英尺（4公尺）， 位置亦後移了26尺半。 左外野的席位數因此削減了10排， 大聯盟官方核可了這項變動， 也使得場內的左外野邊角、以及中左外野（球場牛棚附近）的面積相對增加了。 改造之前， 金鶯公園的左外野標竿距離（333尺）是平均程度， 但中左外野的距離相當短， 改造之後的左外野面積則是冠於美聯所有球場。"
+    },
+    "homeTeam": {
+      "en": "Baltimore Orioles list Oriole Park at Camden Yards as a primary home ballpark in the MLB.",
+      "zh": "巴爾的摩金鶯以金鶯公園作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Baltimore on peak weekends.",
+      "zh": "金鶯球場（英語：Oriole Park）是一座位於美國馬裏蘭州巴爾的摩的棒球場， 1992年4月6日正式成為美國職棒大聯盟巴爾的摩金鶯（Baltimore Orioles）的主場。"
+    }
+  }
+}

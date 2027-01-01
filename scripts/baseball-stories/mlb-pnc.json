@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-pnc",
+  "sources": [
+    "https://en.wikipedia.org/wiki/PNC_Park",
+    "https://zh.wikipedia.org/wiki/PNC%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Opened during the 2001 MLB season, PNC Park sits along the Allegheny River with a view of the Downtown Pittsburgh skyline. Constructed of steel and limestone, it has a natural grass playing surface and can seat 38,747 people for baseball. It was built just to the east of its predecessor, Three Rivers Stadium, which was demolished in 2001. Lawrence Convention Center, the park was built for $216 million in 24 months, faster than most modern stadiums.",
+      "zh": "PNC球場， 是座落在美國賓州匹茲堡的棒球場， 為美國職棒大聯盟匹茲堡海盜隊主場， 於西元2001年啟用， 並由當地起家的PNC金融服務集團取得命名權。"
+    },
+    "architecture": {
+      "en": "Built in the \"retro-classic\" style modeled after past venues such as Pittsburgh's Forbes Field, PNC Park also introduced unique features, such as the use of limestone in the building's facade. Several writers have called PNC Park one of the best baseball stadiums in America, citing its location, views of the Pittsburgh skyline and Allegheny River, timeless design, and clear angles of the field from every seat.",
+      "zh": "特色 PNC球場以其優美的建築特色聞名， 露天的外野看臺， 提供一個觀看匹茲堡市區天際線的最佳視野。 左外野外面有一座螺旋造型圓形看臺， 可以透過電梯或樓梯來往各層， 各層皆為露天， 球迷可以在看臺上同時欣賞球賽跟河景。 球場座落在亞利加尼河（Allegheny River）河畔， 右外野方向的全壘打球有可能會落入河中， 謂為奇景之一。"
+    },
+    "moments": {
+      "en": "Opened during the 2001 MLB season, PNC Park sits along the Allegheny River with a view of the Downtown Pittsburgh skyline. It was built just to the east of its predecessor, Three Rivers Stadium, which was demolished in 2001.",
+      "zh": "PNC球場， 是座落在美國賓州匹茲堡的棒球場， 為美國職棒大聯盟匹茲堡海盜隊主場， 於西元2001年啟用， 並由當地起家的PNC金融服務集團取得命名權。 特色 PNC球場以其優美的建築特色聞名， 露天的外野看臺， 提供一個觀看匹茲堡市區天際線的最佳視野。"
+    },
+    "homeTeam": {
+      "en": "Pittsburgh Pirates list PNC Park as a primary home ballpark in the MLB.",
+      "zh": "匹茲堡海盜以PNC Park作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "The park has a riverside concourse, steel truss work, an extensive out-of-town scoreboard, and local eateries.",
+      "zh": "從市中心徒步到球場可選擇經過羅伯託·克萊門特橋， 這座橋樑座落在球場的左外野後側， 只要是球賽開始前， 橋樑會進行交通管制， 只允許行人通行。 因球場的地理位置所致， 甚至有人選擇以划船的方式前往球場。 PNC球場中的美食在大聯盟中也享有盛名， 食物反應出匹茲堡當地的特色。"
+    }
+  }
+}

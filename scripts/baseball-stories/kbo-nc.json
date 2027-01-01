@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-nc",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Changwon_NC_Park",
+    "https://zh.wikipedia.org/wiki/%E6%98%8C%E5%8E%9FNC%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The stadium was designed by architecture firm Populous and hosted its first game on March 23, 2019.",
+      "zh": "昌原NC球場（韓語：창원NC파크）， 是韓國的一座棒球場， 位於慶尚南道昌原市馬山會原區， 於2019年3月18日落成啟用。 落成後韓國職棒NC恐龍隊便將主場遷於此， 取代旁邊的馬山棒球場。 重要賽事 韓國職棒首戰：2019年3月23日NC恐龍隊出戰三星獅隊 韓國職棒全明星賽：2019年 交通 可乘坐巴士至馬山或搭乘KTX高速列車至馬山站再轉搭計程車至球場 事故 2025年3月29日， 一名20多歲的女球迷於昌原NC球場觀賽時， 遭球場結構物墜落而砸傷， 送醫後仍不治身亡。 事故發生後， 韓國棒球協會宣佈從4月1日至3日進入哀悼期， 取消4月1日的所有比賽。 之後官方宣佈NC恐龍的主場將暫時搬遷至釜山社稷球場， 而且現場將不會有官方應援。"
+    },
+    "architecture": {
+      "en": "Changwon NC Park (Korean: 창원NC파크 is a baseball stadium in Changwon, South Korea. The stadium replaced the nearby Masan Baseball Stadium as the home of KBO club NC Dinos.",
+      "zh": "設施簡介 球場共有4層， 三壘側有烤肉區， 還有螢幕輔助， 外野設有6人座桌席及家庭野餐區， 球場合計約22,000個座位。"
+    },
+    "moments": {
+      "en": "The stadium was designed by architecture firm Populous and hosted its first game on March 23, 2019.",
+      "zh": "昌原NC球場（韓語：창원NC파크）， 是韓國的一座棒球場， 位於慶尚南道昌原市馬山會原區， 於2019年3月18日落成啟用。 落成後韓國職棒NC恐龍隊便將主場遷於此， 取代旁邊的馬山棒球場。 設施簡介 球場共有4層， 三壘側有烤肉區， 還有螢幕輔助， 外野設有6人座桌席及家庭野餐區， 球場合計約22,000個座位。"
+    },
+    "homeTeam": {
+      "en": "NC Dinos list Changwon NC Park as a primary home ballpark in the KBO.",
+      "zh": "NC恐龍以昌原NC球場作為KBO的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Changwon on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達昌原。"
+    }
+  }
+}

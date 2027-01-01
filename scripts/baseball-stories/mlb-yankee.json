@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-yankee",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yankee_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%9F%BA%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The $2. 3 billion stadium was built with $1. 2 billion in public subsidies and is one of the most expensive stadiums ever built. Yankee Stadium hosted the 2009 and 2024 World Series.",
+      "zh": "洋基體育場（英語：Yankee Stadium）是一座位於美國紐約州紐約市布朗克斯的棒球場， 為美國職棒大聯盟紐約洋基隊的主場。 它取代1923年啟用的舊洋基體育場。 新舊球場之間僅相隔一條街， 地點位於麥康柏斯丹公園（Macombs Dam Park）舊址。 新的洋基體育場在2009年4月4日啟用， 同年4月16日舉行的開幕戰由洋基隊對戰克里夫蘭印地安人隊。 動工 新球場的動土典禮在2006年8月16日舉行， 當天正是貝比·魯斯逝世58週年紀念日， 典禮由球隊老闆、紐約州長保陶基、紐約市長彭博， 以及重要的紐約球員共同參與。 除了棒球比賽外， 改建後的洋基球場可改作使用美式足球及英式足球使用。 可供大學美式足球球隊使用。 在2012年7月22日， 舉行首場英式足球比賽， 英格蘭球隊切爾西與法國球隊巴黎聖日耳曼舉行友誼賽， 雙方以1-1平手。"
+    },
+    "architecture": {
+      "en": "It is the home field of the New York Yankees of Major League Baseball. It has the fifth-largest seating capacity among the 30 stadiums of Major League Baseball. Yankee Stadium became the home field of MLS expansion team New York City FC in 2015, which is owned by City Football Group and the Yankees.",
+      "zh": "其他 此外， 新球場將有60間豪華包廂， 位於第二層和上層看臺之間。 舊的球場僅有16間豪華包廂， 位於媒體包廂的兩側、本壘的正後方。"
+    },
+    "moments": {
+      "en": "Yankee Stadium hosted the 2009 and 2024 World Series.",
+      "zh": "洋基體育場（英語：Yankee Stadium）是一座位於美國紐約州紐約市布朗克斯的棒球場， 為美國職棒大聯盟紐約洋基隊的主場。 它取代1923年啟用的舊洋基體育場。 新舊球場之間僅相隔一條街， 地點位於麥康柏斯丹公園（Macombs Dam Park）舊址。 新的洋基體育場在2009年4月4日啟用， 同年4月16日舉行的開幕戰由洋基隊對戰克里夫蘭印地安人隊。"
+    },
+    "homeTeam": {
+      "en": "New York Yankees list Yankee Stadium as a primary home ballpark in the MLB.",
+      "zh": "紐約洋基以洋基球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Yankee Stadium (also referred to as New Yankee Stadium to distinguish it from the original) is a baseball stadium located in the Bronx, New York City.",
+      "zh": "設計 新的體育場由「HOK Sport」公司設計， 由兩個分開的建築結構組成。"
+    }
+  }
+}

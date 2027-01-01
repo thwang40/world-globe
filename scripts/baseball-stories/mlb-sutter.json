@@ -1,0 +1,29 @@
+{
+  "stadiumId": "mlb-sutter",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sutter_Health_Park"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Known as Raley Field from 2000 to 2019, the facility was built on the site of old warehouses and rail yards, across the Sacramento River from the state capitol building.",
+      "zh": "Known as Raley Field from 2000 to 2019, the facility was built on the site of old warehouses and rail yards, across the Sacramento River from the state capitol building."
+    },
+    "architecture": {
+      "en": "While serving as home of the Athletics, it is currently the smallest ballpark in MLB by capacity.",
+      "zh": "Sutter Health Park is a ballpark in West Sacramento, California, directly adjacent to downtown Sacramento. It is the home of the minor league Sacramento River Cats of the Pacific Coast League (PCL) and the temporary home of the Athletics of Major League Baseball (MLB)."
+    },
+    "moments": {
+      "en": "Known as Raley Field from 2000 to 2019, the facility was built on the site of old warehouses and rail yards, across the Sacramento River from the state capitol building.",
+      "zh": "Known as Raley Field from 2000 to 2019, the facility was built on the site of old warehouses and rail yards, across the Sacramento River from the state capitol building."
+    },
+    "homeTeam": {
+      "en": "Athletics list Sutter Health Park as a primary home ballpark in the MLB.",
+      "zh": "運動家以Sutter Health Park作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in West Sacramento on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達西薩克拉門託。"
+    }
+  }
+}

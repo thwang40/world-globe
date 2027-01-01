@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-gabp",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_American_Ball_Park",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%BE%8E%E5%88%A9%E5%A0%85%E6%A3%92%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It is the ballpark of Major League Baseball's Cincinnati Reds, and opened on March 31, 2003, replacing Cinergy Field (formerly Riverfront Stadium), the Reds' former ballpark from 1970 to 2002.",
+      "zh": "大美國球場（英語：Great American Ball Park）是一座位於美國俄亥俄州辛辛那提的棒球場， 現為美國職棒大聯盟辛辛那提紅人隊的主場。 球場啟用於2003年， 可容納42,319名觀眾。 2015年美國職棒大聯盟全明星賽在此舉辦。"
+    },
+    "architecture": {
+      "en": "Great American Ball Park is a baseball stadium in Cincinnati, Ohio, United States. Great American Insurance bought the naming rights to the new stadium at US$75 million for 30 years.",
+      "zh": "參考資料 外部連結 Stadium site on reds. com（頁面存檔備份， 存於互聯網檔案館）"
+    },
+    "moments": {
+      "en": "It is the ballpark of Major League Baseball's Cincinnati Reds, and opened on March 31, 2003, replacing Cinergy Field (formerly Riverfront Stadium), the Reds' former ballpark from 1970 to 2002.",
+      "zh": "大美國球場（英語：Great American Ball Park）是一座位於美國俄亥俄州辛辛那提的棒球場， 現為美國職棒大聯盟辛辛那提紅人隊的主場。 球場啟用於2003年， 可容納42,319名觀眾。 2015年美國職棒大聯盟全明星賽在此舉辦。 參考資料 外部連結 Stadium site on reds. com（頁面存檔備份， 存於互聯網檔案館）"
+    },
+    "homeTeam": {
+      "en": "Cincinnati Reds list Great American Ball Park as a primary home ballpark in the MLB.",
+      "zh": "辛辛那提紅人以大美國棒球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Cincinnati on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達辛辛那提。"
+    }
+  }
+}

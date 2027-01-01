@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-xinzhuang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Xinzhuang_Baseball_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E6%96%B0%E8%8E%8A%E6%A3%92%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The stadium can hold 12,500 people and was opened in 1997.",
+      "zh": "新北市立新莊棒球場， 又稱新莊體育場棒球場， 位於臺灣新北市新莊區新北市新莊體育園區內， 簡稱新莊棒球場， 於1997年落成， 是新北市最重要的棒球場。 富邦集團旗下的富邦育樂自2017年起已取得10年經營權， 做為中華職棒大聯盟富邦悍將的主場。 球場歷史 本球場於1997年落成， 是新北市第一座可做為職棒比賽的棒球場。 新莊棒球場落成初期整個球場的觀眾席數只有七千五百席， 因此當時的臺北縣政府在2003年10月5日完成外野座席的整建工程， 將整個新莊棒球場的座席數提高到一萬席， 而擴建工程同時包括了大螢幕的安裝， 成為當時臺灣第三個擁有大螢幕的棒球場。 2005年時臺北縣政府在內野看臺上擴建三樓看臺， 進一步地將觀眾席數擴大到一萬兩千五百席， 但三樓看臺因太過向前且高度不足， 會影響後方球迷的視野而遭人詬病。 另外像2013年世界棒球經典賽資格賽、2017年臺北世大運的棒球項目等國際賽也都於新莊棒球場舉行。 重要日期 職棒首戰：1997年10月19日（總冠軍賽）、1998年3月1日（例行賽） 明星賽：1998年、1999年、2001年、2004年、2006年、2012年、2016年、2019年 季後賽：2007年、2018年 總冠軍賽：1997年、1998年、1999年、2001年、2002年、2004年、2006年、2008年、2009年、2010年、2013年、2014年、2015年 週邊設施 新莊國民運動中心 新莊體育館 新莊田徑場 新泰游泳池 交通資訊 公車 新莊棒球場站：299、299區間車（三重客運、大都會客運）、99、藍18（首都客運、臺北客運）、805（臺北客運、三重客運）、616、820（中興巴士）， 下車後即可見到球場。"
+    },
+    "architecture": {
+      "en": "The Xinzhuang Baseball Stadium (traditional Chinese: 新莊棒球場; simplified Chinese: 新庄棒球场; pinyin: Xīnzhuāng Bàngqiúchǎng) is a baseball stadium in Xinzhuang District, New Taipei City, Taiwan. It is currently mostly used for CPBL baseball games.",
+      "zh": "The Xinzhuang Baseball Stadium (traditional Chinese: 新莊棒球場; simplified Chinese: 新莊棒球場; pinyin: Xīnzhuāng Bàngqiúchǎng) is a baseball stadium in Xinzhuang District, New Taipei City, Taiwan. It is currently mostly used for CPBL baseball games."
+    },
+    "moments": {
+      "en": "The stadium can hold 12,500 people and was opened in 1997.",
+      "zh": "捷運新莊站：111*、513、635、635副線、636、637、638、639、810（三重客運）235、663、802、885、藍2（首都客運）797、799、800、801（指南客運）、1803（國光客運）9102（三重客運、桃園客運）， 下車後於不遠處穿越斑馬線於新莊區公所旁建興街進入直行（由新莊、樹林、迴龍、龜山搭車者）、於建興街右轉（由臺北市區、三重搭車者）， 至公園路口再左轉， 也可穿越運動公園或新莊國民運動中心進入球場（路程約十分鐘）。"
+    },
+    "homeTeam": {
+      "en": "Fubon Guardians list Xinzhuang Baseball Stadium as a primary home ballpark in the CPBL.",
+      "zh": "富邦悍將以新莊棒球場作為CPBL的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in New Taipei on peak weekends.",
+      "zh": "接駁車 北捷板南線之新埔站至新莊棒球場 臺北捷運 由 板南線新埔站下車， 由五號出口出站後， 可搭乘藍18, 99， 805， 並在例行賽時有免費棒球專車直達棒球場。 機場捷運 自行開車 中山高速公路五股交流道， 取新五路接中環路直行， 至新泰路左轉， 或由北二高土城交流道接臺65線至新莊中正路匝道下接中環路， 於新泰路右轉， 至復興路一段左轉後即可抵達。"
+    }
+  }
+}

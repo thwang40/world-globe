@@ -1,0 +1,24 @@
+{
+  "stadiumId": "kbo-kt",
+  "name": "Suwon KT Wiz Park",
+  "nameZh": "水原KT巫師球場",
+  "opened": 1989,
+  "capacity": 20000,
+  "wikiEn": "Suwon KT Wiz Park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Suwon_KT_Wiz_Park",
+    "https://zh.wikipedia.org/wiki/%E6%B0%B4%E5%8E%9F%E6%A3%92%E7%90%83%E5%A0%B4"
+  ],
+  "en": {
+    "title": "Suwon KT Wiz Park",
+    "pageid": 4076140,
+    "extract": "The Suwon KT Wiz Park (Korean: 수원 케이티 위즈 파크), also known as the Suwon Baseball Stadium (Korean: 수원야구장), is a baseball stadium in Suwon, South Korea. Since 2015, it has been the home of KBO club KT Wiz. The stadium has a capacity of 20,000, and is part of the Suwon Sports Complex.\nThe stadium was the home of the Hyundai Unicorns from 1989 to 2007. In 2013, the stadium was renovated and expanded.",
+    "url": "https://en.wikipedia.org/wiki/Suwon_KT_Wiz_Park"
+  },
+  "zh": {
+    "title": "水原棒球場",
+    "pageid": 590757,
+    "extract": "水原綜合運動場棒球場（韓語：수원종합운동장야구장），簡稱為水原棒球場（수원야구장），是韓國的一個棒球場，位於京畿道水原市長安區，於1988年落成啟用，觀眾容量為25000人。2000年至2007年為韓國職棒現代獨角獸的主場；2013年韓國職棒KT巫師成軍後以水原棒球場為主場，並於2014年開始投入二軍賽事、2015年正式加入一軍賽事，該年起取得冠名權將球場命名為水原KT巫師球場（수원케이티위즈파크）。",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E5%8E%9F%E6%A3%92%E7%90%83%E5%A0%B4"
+  }
+}

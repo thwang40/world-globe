@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-citizens",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Citizens_Bank_Park",
+    "https://zh.wikipedia.org/wiki/%E5%B8%82%E6%B0%91%E9%8A%80%E8%A1%8C%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Home to Major League Baseball's Philadelphia Phillies, the stadium opened April 3, 2004. The 42,901-seat ballpark was built to replace the 33-year-old Veterans Stadium, a multipurpose football and baseball facility that was demolished in 2004.",
+      "zh": "市民銀行球場（英語：Citizens Bank Park）， 是位於美國賓夕法尼亞州費城的一座棒球場， 2004年啟用， 現為美國職棒大聯盟的費城費城人隊的主場。 其名來自美國東部的大型銀行——公民金融集團（Citizens Financial Group, Inc. ）， 該銀行以9500萬美元取得25年冠名權。 歷史 2004年， 費城人隊搬到市民銀行球場， 也成為他們新的主場。"
+    },
+    "architecture": {
+      "en": "Citizens Bank Park features a natural grass-and-dirt playing field and Philadelphia-style food stands that serve cheesesteak sandwiches, hoagies, Tastykakes, soft pretzels, Yards and Yuengling beer, and other regional specialties. It sits on the northeast corner of the South Philadelphia Sports Complex, which includes Lincoln Financial Field, Xfinity Mobile Arena, and Stateside Live! , a dining and entertainment venue which often serves as a media hub for various live broadcasts.",
+      "zh": "中外野看臺後方的31公尺高的鐵塔上， 有一座高16公尺、寬11公尺， 仿照自由鐘輪廓所設計的大鐘。 這座鐘在費城人隊的球員打出全壘打的時候以及球隊贏球之後會鳴響， 並且會左右擺動、發出彩色的閃光。"
+    },
+    "moments": {
+      "en": "Home to Major League Baseball's Philadelphia Phillies, the stadium opened April 3, 2004. The 42,901-seat ballpark was built to replace the 33-year-old Veterans Stadium, a multipurpose football and baseball facility that was demolished in 2004.",
+      "zh": "市民銀行球場（英語：Citizens Bank Park）， 是位於美國賓夕法尼亞州費城的一座棒球場， 2004年啟用， 現為美國職棒大聯盟的費城費城人隊的主場。 其名來自美國東部的大型銀行——公民金融集團（Citizens Financial Group, Inc. ）， 該銀行以9500萬美元取得25年冠名權。 歷史 2004年， 費城人隊搬到市民銀行球場， 也成為他們新的主場。"
+    },
+    "homeTeam": {
+      "en": "Philadelphia Phillies list Citizens Bank Park as a primary home ballpark in the MLB.",
+      "zh": "費城費城人以公民銀行球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Citizens Bank Park is a baseball stadium in Philadelphia, Pennsylvania, United States.",
+      "zh": "特色 本球場為八邊形， 韓國的大邱三星獅棒球場也仿照了此球場的設計。"
+    }
+  }
+}

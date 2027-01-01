@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-progressive",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Progressive_Field",
+    "https://zh.wikipedia.org/wiki/%E9%80%B2%E6%AD%A5%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The ballpark opened as Jacobs Field in 1994 to replace Cleveland Stadium, which the Guardians, then known as the Indians, had shared with the Cleveland Browns of the National Football League. Jacobs, who had acquired naming rights when the facility opened.",
+      "zh": "進步球場是克里夫蘭市中心區重獲新生的因素之一。 它在1994年啟用， 取代了先前和NFL的克里夫蘭布朗隊合用的， 對印地安人隊完全體現了「巨大」一詞的克里夫蘭體育場。 1990年5月， 凱霍加縣（Cuyahoga County）選民投票通過對煙酒交易徵收十五年的罪惡稅（sin tax）， 以資助新建的綜合運動設施。 1992年6月， 在傑克布斯球場的預定地上投出儀式性的第一球之後， 營建工程正式展開。 1994年4月4日， 印地安人隊終於進駐傑克布斯球場， 和西雅圖水手展開第一場比賽。 比爾·克林頓（Bill Clinton）總統到場開球， 而印地安人也以4:3旗開得勝。"
+    },
+    "architecture": {
+      "en": "Progressive Field is a baseball stadium in the downtown area of Cleveland, Ohio. Modifications over the years resulted in several moderate changes to the capacity, peaking at 45,569 in 2010. As of 2026, the official seating capacity is listed at 33,530 people, making it the smallest MLB stadium by total maximum capacity, though additional fans can be accommodated through standing room areas and temporary seating.",
+      "zh": "印地安人進駐「傑克」(the Jake)的同時， 強大的新生代戰力也終於形成；自此， 印地安人隊成為克里夫蘭最炙手可熱的職業運動球隊。 自1995年到2001年季初， 傑克布斯球場以連續455場滿座刷新大聯盟紀錄；對門票的需求大到連開幕戰都還沒打， 當季81場主場球賽的門票即已在三個不同的售票點銷售一空。 印地安人隊將球衣號碼455號「退休」， 以紀念這項難得的紀錄；「455號 球迷」這幾個字母也和其他退休號碼一起刻在右外野牆上。 進步球場的計分板是全美國最大的獨立式計分板， 它在2004年重新翻修， 引進了全球用於體育賽事最大的顯示螢幕， 由南達科塔州的Daktronics公司製造。 這個螢幕高達36呎， 寬149呎。 同樣在2004年， 中外野觀眾席後方， 原先由次看臺（auxiliary bleacher）所佔用的餐飲區， 也改成了酒吧區， 名為「打者之眼」(Batter's Eye)酒吧。"
+    },
+    "moments": {
+      "en": "In the 1997 season, it became one of the few facilities in baseball history to host the MLB All-Star Game and games of the World Series in the same season. The stadium has hosted games of the World Series three times: in 1995, 1997, and 2016.",
+      "zh": "進步球場（Progressive Field）是一個座落於俄亥俄州克里夫蘭市中心的棒球場， 現為美國職棒大聯盟（MLB）克里夫蘭守護者隊的主場。 它和NBA克里夫蘭騎士隊的主場快速貸款球館（Quicken Loan Arena）同為門廊體育娛樂綜合場館（Gateway Sports and Entertainment Complex）一部份， 是為了取代克里夫蘭體育場而興建的。 球場歷史 原本的名稱為傑克布斯球場， 已經在2009年正式更名為進步球場。"
+    },
+    "homeTeam": {
+      "en": "Cleveland Guardians list Progressive Field as a primary home ballpark in the MLB.",
+      "zh": "克里夫蘭守護者以Progressive Field作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "It is the ballpark of the Cleveland Guardians of Major League Baseball and, together with Rocket Arena, is part of the Gateway Sports and Entertainment Complex. It was ranked as MLB's best ballpark in a 2008 Sports Illustrated fan opinion poll.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達克里夫蘭。"
+    }
+  }
+}

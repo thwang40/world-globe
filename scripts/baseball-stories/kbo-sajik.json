@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-sajik",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sajik_Baseball_Stadium",
+    "https://zh.wikipedia.org/wiki/%E7%A4%BE%E7%A8%B7%E6%A3%92%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It was built in 1985 and is the home stadium of KBO club Lotte Giants.",
+      "zh": "社稷棒球場（韓語：사직야구장／社稷野球場， 羅馬化：Sajik Yagujang）， 是韓國的一座大型棒球場， 位於全球大都市釜山的東萊區， 是韓國職棒樂天巨人的主場。 社稷棒球場也曾經主辦過2002年亞洲運動會棒球項目。 參見 外部連結 社稷棒球場在臺灣棒球維基館上的頁面（繁體中文）"
+    },
+    "architecture": {
+      "en": "It has a seating capacity of 24,500.",
+      "zh": "It has a seating capacity of 24,500."
+    },
+    "moments": {
+      "en": "It was built in 1985 and is the home stadium of KBO club Lotte Giants.",
+      "zh": "社稷棒球場（韓語：사직야구장／社稷野球場， 羅馬化：Sajik Yagujang）， 是韓國的一座大型棒球場， 位於全球大都市釜山的東萊區， 是韓國職棒樂天巨人的主場。 社稷棒球場也曾經主辦過2002年亞洲運動會棒球項目。 參見 外部連結 社稷棒球場在臺灣棒球維基館上的頁面（繁體中文）"
+    },
+    "homeTeam": {
+      "en": "Lotte Giants list Sajik Baseball Stadium as a primary home ballpark in the KBO.",
+      "zh": "樂天巨人以社稷棒球場作為KBO的主要主場之一。"
+    },
+    "visiting": {
+      "en": "The stadium can be accessed via Sajik station which is on Busan Metro Line 3.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達釜山。"
+    }
+  }
+}

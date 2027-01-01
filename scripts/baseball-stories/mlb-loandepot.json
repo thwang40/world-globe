@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-loandepot",
+  "sources": [
+    "https://en.wikipedia.org/wiki/LoanDepot_Park",
+    "https://zh.wikipedia.org/wiki/%E9%BE%8D%E5%B8%9D%E9%9C%B8%E5%85%AC%E5%9C%92%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "Construction was completed in March 2012 for that year's season. LoanDepot Park was LEED certified as the greenest MLB park in 2012.",
+      "zh": "龍帝霸公園球場（英語：LoanDepot Park， 或譯作貸得寶公園）是位於美國佛羅裏達州邁阿密的球場， 並於2012年3月5日正式開幕啟用， 於同年4月4日開幕戰由同時更名後的邁阿密馬林魚對戰聖路易紅雀。"
+    },
+    "architecture": {
+      "en": "LoanDepot Park (officially stylized as loanDepot park, and named Marlins Park until 2021) is a stadium with a retractable roof located in Miami, Florida, United States. The building is the sixth MLB stadium to have a retractable roof.",
+      "zh": "馬林魚球場目前是美國職業棒球大聯盟邁阿密馬林魚隊的主場地。 2021年， 貸得寶公司（LoanDepot）購得馬林魚球場的冠名權， 因此該球場更名為貸得寶公園球場。"
+    },
+    "moments": {
+      "en": "The facility hosted a second-round pool of the 2013 World Baseball Classic, a first-round pool of the 2017 World Baseball Classic, the 2017 Major League Baseball All-Star Game, and the championship game of the 2023 World Baseball Classic, as well as the host of the semifinal and championship games of the 2026 World Baseball Classic.",
+      "zh": "龍帝霸公園球場（英語：LoanDepot Park， 或譯作貸得寶公園）是位於美國佛羅裏達州邁阿密的球場， 並於2012年3月5日正式開幕啟用， 於同年4月4日開幕戰由同時更名後的邁阿密馬林魚對戰聖路易紅雀。 馬林魚球場目前是美國職業棒球大聯盟邁阿密馬林魚隊的主場地。 2021年， 貸得寶公司（LoanDepot）購得馬林魚球場的冠名權， 因此該球場更名為貸得寶公園球場。"
+    },
+    "homeTeam": {
+      "en": "Miami Marlins list loanDepot park as a primary home ballpark in the MLB.",
+      "zh": "邁阿密馬林魚以loanDepot park作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "It is the ballpark of Major League Baseball's Miami Marlins. It is located on 17 acres (6. 9 ha) on the site of the former Miami Orange Bowl in Little Havana about 2 miles (3 km) west of Downtown Miami.",
+      "zh": "歷史 參考資料 外部連結 Miami Marlins Official Homepage Archive-It的存檔， 存檔日期2011-11-12 Live Webcams of Marlins' new ballpark construction （頁面存檔備份， 存於互聯網檔案館） Moss & Associates, construction manager of the Marlins Ballpark （頁面存檔備份， 存於互聯網檔案館） Hunt/Moss Joint Venture for Marlins Ballpark Construction 龍帝霸公園球場的X（前Twitter）賬號"
+    }
+  }
+}

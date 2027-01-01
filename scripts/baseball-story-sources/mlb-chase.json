@@ -1,0 +1,24 @@
+{
+  "stadiumId": "mlb-chase",
+  "name": "Chase Field",
+  "nameZh": "Chase Field",
+  "opened": 1998,
+  "capacity": 48330,
+  "wikiEn": "Chase Field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chase_Field",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "en": {
+    "title": "Chase Field",
+    "pageid": 243068,
+    "extract": "Chase Field, formerly Bank One Ballpark, is a retractable roof stadium in downtown Phoenix, Arizona, United States. It is the ballpark of Major League Baseball's Arizona Diamondbacks. It opened in 1998, the year the Diamondbacks debuted as an expansion team. Chase Field was the first stadium built in the United States with a retractable roof over a natural grass playing surface, although it has used artificial turf since 2019.",
+    "url": "https://en.wikipedia.org/wiki/Chase_Field"
+  },
+  "zh": {
+    "title": "大通體育場",
+    "pageid": 5024871,
+    "extract": "大通體育場（英語：Chase Field），舊名芝加哥第一銀行球場（Bank One Ballpark），是位於美國亞利桑那州鳳凰城的一座棒球場，啟用於1998年。現在是美國職棒大聯盟（MLB）亞利桑那響尾蛇的主場。\n這座球場啟用時由芝加哥第一銀行（Bank One）取得冠名權，2005年因Bank One被JP摩根大通銀行購併而改為現名。球場為美國第一個、世界第三個活動式屋頂的棒球場。球場原先為天然草皮，但因當地氣候乾燥，不利草皮正常生長，在2019年改為人工草皮。\n\n\n參考資料",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E9%AB%94%E8%82%B2%E5%A0%B4"
+  }
+}

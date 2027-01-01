@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-escon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Es_Con_Field_Hokkaido",
+    "https://zh.wikipedia.org/wiki/ES_CON_FIELD_HOKKAIDO"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "The ballpark is owned by and operated by Nippon Ham, which has used it as the home field for the Hokkaido Nippon-Ham Fighters of Nippon Professional Baseball (NPB) since its opening in 2023. The first game was held on March 30, 2023, between the Nippon-Ham Fighters and the Tohoku Rakuten Golden Eagles, with former Nippon Ham Fighters managers Hideki Kuriyama, Masataka Nashida and Trey Hillman throwing out the first pitch to celebrate the opening of the stadium.",
+      "zh": "ES CON FIELD HOKKAIDO（日語：エスコン フィールド HOKKAIDO， 羅馬化：Esukon Fīrudo Hokkaidō）是位於日本北海道北廣島市的棒球場， 為日本職棒球團北海道日本火腿鬥士（以下簡稱「火腿鬥士」）的主場。 其屋頂大部分可開啟， 為日本少見非圓頂型態的開闔式球場。 2020年4月動工興建， 由美國HKS公司與大林組設計， 施工則由大林組與北海道在地企業巖田地崎建設負責；2023年3月作為火腿鬥士的新主場及專用球場開業， 取代此前使用的札幌巨蛋。 其營運及所有單位為火腿鬥士與其他企業的合資公司「株式會社鬥士育樂」（株式會社ファイターズスポーツ&エンターテイメント）， 球場冠名權則由不動產公司ES-CON（エスコン）持有。 2021年11月22日， 鬥士育樂公司宣佈將在同一球場舉行2023年夏季高中棒球錦標賽北海道南區及北海道北區的半決賽和決賽共六場比賽。 2022年8月8日， 日本棒球機構執行委員會決定了2023年職業棒球賽程的大綱， 火腿鬥士主場開幕戰於3月30日在此球場舉行。 10月24日， 北廣島市宣佈隔年1月1日起， 球場所在町名將從原本的「共榮」（共栄）改為與球場園區同名的「F村」（Fビレッジ）。 2023年1月5日， 舉行完工儀式。"
+    },
+    "architecture": {
+      "en": "Es Con Field Hokkaido (エスコンフィールド北海道, Esukon Fīrudo Hokkaidō) is a baseball stadium located in Kitahiroshima, Hokkaido, Japan. It is Japan's second retractable roof facility and its asymmetrical playing surface is only the third natural turf field in NPB.",
+      "zh": "設計 ES CON FIELD HOKKAIDO是繼福岡市的福岡巨蛋之後， 日本職棒第二座可開闔屋頂的比賽場地， 也是日本首個“伸縮式屋頂棒球場”， 它的特點是使用日職球場較為少用的天然草皮。 屋頂在寒冷多雪的冬季關閉。 外野側的外牆設計為一面巨大的玻璃帷幕， 即使在屋頂關閉時， 仍可讓陽光照射到草皮， 促進生長。 與一般圓頂的巨蛋式球場不同， 這座球場具有三角形屋頂， 以北海道傳統房屋風格設計。 此球場是日本職棒第五座天然草地球場， 也是繼馬自達球場之後第二座擁有不對稱外野牆的球場。 另一方面， 牛棚設置在界內區全壘打牆與外野觀眾席之間。 由於札幌巨蛋也被用作足球場， 它的界外區面積大約是日本職棒其他球場的兩倍， 但 ES CON FIELD HOKKAIDO 比札幌巨蛋小15%， 從本壘板到後方的圍牆， 距離為15米， 兩翼為100米。"
+    },
+    "moments": {
+      "en": "The ballpark is owned by and operated by Nippon Ham, which has used it as the home field for the Hokkaido Nippon-Ham Fighters of Nippon Professional Baseball (NPB) since its opening in 2023. The first game was held on March 30, 2023, between the Nippon-Ham Fighters and the Tohoku Rakuten Golden Eagles, with former Nippon Ham Fighters managers Hideki Kuriyama, Masataka Nashida and Trey Hillman throwing out the first pitch to celebrate the opening of the stadium.",
+      "zh": "ES CON FIELD HOKKAIDO（日語：エスコン フィールド HOKKAIDO， 羅馬化：Esukon Fīrudo Hokkaidō）是位於日本北海道北廣島市的棒球場， 為日本職棒球團北海道日本火腿鬥士（以下簡稱「火腿鬥士」）的主場。 其屋頂大部分可開啟， 為日本少見非圓頂型態的開闔式球場。 2020年4月動工興建， 由美國HKS公司與大林組設計， 施工則由大林組與北海道在地企業巖田地崎建設負責；2023年3月作為火腿鬥士的新主場及專用球場開業， 取代此前使用的札幌巨蛋。 其營運及所有單位為火腿鬥士與其他企業的合資公司「株式會社鬥士育樂」（株式會社ファイターズスポーツ&エンターテイメント）， 球場冠名權則由不動產公司ES-CON（エスコン）持有。 沿革 興建背景 2016年初， 火腿鬥士的母公司日本火腿開始考慮在札幌或其周邊地區建造新球場。"
+    },
+    "homeTeam": {
+      "en": "Hokkaido Nippon-Ham Fighters list ES CON Field Hokkaido as a primary home ballpark in the NPB.",
+      "zh": "北海道日本火腿鬥士以ES CON FIELD HOKKAIDO作為NPB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Kitahiroshima on peak weekends.",
+      "zh": "交通 JR北海道千歲線北廣島車站是距離球場最近的車站， 但步行需要約20分鐘。 為因應球場於2023年啟用， 車站西口已擴建， 並增加了一個接駁巴士總站， 使觀眾可從車站搭乘巴士進入球場。 2019年公佈了一項臨時計劃， 在千歲線北廣島車站和上野幌車站之間建立一個與體育場直接相連的新站， 暫名為「北海道棒球園區車站」（北海道ボールパーク駅）。 然而， 新車站預定施工時程約為4年， 將來不及趕上球場的開幕， 預計於2027年啟用。"
+    }
+  }
+}

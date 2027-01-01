@@ -1,0 +1,29 @@
+{
+  "stadiumId": "abl-sydney-bluesox",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_Baseball_Stadium"
+  ],
+  "short": true,
+  "sections": {
+    "history": {
+      "en": "Blacktown Baseball Stadium is a baseball facility located in Rooty Hill, a suburb in Sydney, Australia.",
+      "zh": "Blue Sox Stadium 是雪梨藍襪在雪梨西區 Rooty Hill 的 Blacktown International Sportspark 內的主場。 這座球場 1999 年隨 Blacktown Olympic Park 啟用， 園區曾承辦 2000 年雪梨奧運棒球與壘球賽事。 維基百科記載容量 3,000 人、天然草皮；更大的運動園區還有板球、足球與西悉尼流浪者訓練設施， 但主棒球場仍是藍襪的澳洲職棒舞臺。"
+    },
+    "architecture": {
+      "en": "Blacktown Baseball Stadium is a baseball facility located in Rooty Hill, a suburb in Sydney, Australia.",
+      "zh": "Blue Sox Stadium 是雪梨藍襪在雪梨西區 Rooty Hill 的 Blacktown International Sportspark 內的主場。 這座球場 1999 年隨 Blacktown Olympic Park 啟用， 園區曾承辦 2000 年雪梨奧運棒球與壘球賽事。 維基百科記載容量 3,000 人、天然草皮；更大的運動園區還有板球、足球與西悉尼流浪者訓練設施， 但主棒球場仍是藍襪的澳洲職棒舞臺。"
+    },
+    "moments": {
+      "en": "Blacktown Baseball Stadium is a baseball facility located in Rooty Hill, a suburb in Sydney, Australia.",
+      "zh": "Blue Sox Stadium 是雪梨藍襪在雪梨西區 Rooty Hill 的 Blacktown International Sportspark 內的主場。 這座球場 1999 年隨 Blacktown Olympic Park 啟用， 園區曾承辦 2000 年雪梨奧運棒球與壘球賽事。 維基百科記載容量 3,000 人、天然草皮；更大的運動園區還有板球、足球與西悉尼流浪者訓練設施， 但主棒球場仍是藍襪的澳洲職棒舞台。"
+    },
+    "homeTeam": {
+      "en": "Sydney Blue Sox list Blue Sox Stadium as a primary home ballpark in the ABL.",
+      "zh": "雪梨藍襪以Blue Sox Stadium作為ABL的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Sydney on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達雪梨。"
+    }
+  }
+}

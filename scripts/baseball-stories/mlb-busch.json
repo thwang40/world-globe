@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-busch",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Busch_Stadium",
+    "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%B8%8C%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "A commercial area dubbed Ballpark Village was built adjacent to the stadium over the remainder of the former stadium's footprint. The stadium opened on April 4, 2006, with an exhibition between the minor league Memphis Redbirds and Springfield Cardinals (both affiliates of the St. The first major league game occurred on April 10, 2006, as the Cardinals defeated the Milwaukee Brewers 6–4 behind an Albert Pujols home run and winning pitcher Mark Mulder.",
+      "zh": "重大賽事 棒球季後賽 2006年：聖路易紅雀以4勝1負擊敗底特律老虎獲得2006年世界大賽冠軍。"
+    },
+    "architecture": {
+      "en": "It has a seating capacity of 44,383, with 3,706 club seats and 61 luxury suites. Louis Cardinals), which Springfield won 5–3 with right-hander Mike Parisi recording the first win.",
+      "zh": "布希體育場（Busch Stadium）， 位於美國密蘇裏州聖路易斯， 目前是美國職棒大聯盟聖路易紅雀隊的主場。 該球場的冠名是根據美國最大的啤酒釀造公司安海斯-布希而得， 因爲安海斯-布希的發源地和總部都在聖路易斯。 2011年：聖路易紅雀以4勝3負擊敗德州遊騎兵獲得2011年世界大賽冠軍。"
+    },
+    "moments": {
+      "en": "The first major league game occurred on April 10, 2006, as the Cardinals defeated the Milwaukee Brewers 6–4 behind an Albert Pujols home run and winning pitcher Mark Mulder.",
+      "zh": "布希體育場（Busch Stadium）， 位於美國密蘇里州聖路易斯， 目前是美國職棒大聯盟聖路易紅雀隊的主場。 該球場的冠名是根據美國最大的啤酒釀造公司安海斯-布希而得， 因爲安海斯-布希的發源地和總部都在聖路易斯。 重大賽事 棒球季後賽 2006年：聖路易紅雀以4勝1負擊敗底特律老虎獲得2006年世界大賽冠軍。"
+    },
+    "homeTeam": {
+      "en": "St. Louis Cardinals list Busch Stadium as a primary home ballpark in the MLB.",
+      "zh": "聖路易紅雀以布希球場作為MLB的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Busch Stadium (also referred to informally as \"New Busch Stadium\" or \"Busch Stadium III\") is a baseball stadium located in St. Louis, Missouri, United States.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達聖路易。"
+    }
+  }
+}

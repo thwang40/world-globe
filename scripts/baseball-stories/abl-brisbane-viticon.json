@@ -1,0 +1,29 @@
+{
+  "stadiumId": "abl-brisbane-viticon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Holloway_Field"
+  ],
+  "short": true,
+  "sections": {
+    "history": {
+      "en": "Holloway Field (officially Viticon Stadium, formerly Onehub Stadium, powered by Optus) is a baseball stadium in Newmarket, Brisbane, Queensland, Australia. It is the home to the Brisbane Bandits of the Australian Baseball League and Windsor Royals baseball club.",
+      "zh": "Viticon Stadium 是布里斯本 Newmarket 區 Holloway Field 的冠名名稱， 布里斯本俠盜自 2013–14 澳洲職棒球季起以此為主場。 這座州政府擁有的球場在 1964 年 5 月 10 日以 Spencer Park 之名啟用， 維基百科記載座位約 1,500 人、使用天然草皮。 夜間照明與會館升級， 讓這座社區型球場在盛夏職棒賽季持續運作。"
+    },
+    "architecture": {
+      "en": "Holloway Field (officially Viticon Stadium, formerly Onehub Stadium, powered by Optus) is a baseball stadium in Newmarket, Brisbane, Queensland, Australia.",
+      "zh": "Holloway Field (officially Viticon Stadium, formerly Onehub Stadium, powered by Optus) is a baseball stadium in Newmarket, Brisbane, Queensland, Australia."
+    },
+    "moments": {
+      "en": "Holloway Field (officially Viticon Stadium, formerly Onehub Stadium, powered by Optus) is a baseball stadium in Newmarket, Brisbane, Queensland, Australia. It is the home to the Brisbane Bandits of the Australian Baseball League and Windsor Royals baseball club.",
+      "zh": "Viticon Stadium 是布里斯本 Newmarket 區 Holloway Field 的冠名名稱， 布里斯本俠盜自 2013–14 澳洲職棒球季起以此為主場。 這座州政府擁有的球場在 1964 年 5 月 10 日以 Spencer Park 之名啟用， 維基百科記載座位約 1,500 人、使用天然草皮。 夜間照明與會館升級， 讓這座社區型球場在盛夏職棒賽季持續運作。"
+    },
+    "homeTeam": {
+      "en": "Brisbane Bandits list Viticon Stadium as a primary home ballpark in the ABL.",
+      "zh": "布里斯本俠盜以Viticon Stadium作為ABL的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Brisbane on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達布里斯本。"
+    }
+  }
+}

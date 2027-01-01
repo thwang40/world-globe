@@ -1,0 +1,18 @@
+{
+  "stadiumId": "abl-sydney-bluesox",
+  "name": "Blue Sox Stadium",
+  "nameZh": "Blue Sox Stadium",
+  "opened": 1999,
+  "capacity": 3000,
+  "wikiEn": "Blacktown Baseball Stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_Baseball_Stadium"
+  ],
+  "en": {
+    "title": "Blacktown Baseball Stadium",
+    "pageid": 8642174,
+    "extract": "Blacktown Baseball Stadium is a baseball facility located in Rooty Hill, a suburb in Sydney, Australia.",
+    "url": "https://en.wikipedia.org/wiki/Blacktown_Baseball_Stadium"
+  },
+  "zh": null
+}

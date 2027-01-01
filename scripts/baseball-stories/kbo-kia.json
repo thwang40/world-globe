@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-kia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gwangju-Kia_Champions_Field",
+    "https://zh.wikipedia.org/wiki/%E5%85%89%E5%B7%9E%E8%B5%B7%E4%BA%9E%E5%86%A0%E8%BB%8D%E7%90%83%E5%A0%B4"
+  ],
+  "short": false,
+  "sections": {
+    "history": {
+      "en": "It has been the home of KBO club Kia Tigers since 2014, replacing Gwangju Mudeung Baseball Stadium.",
+      "zh": "光州起亞冠軍球場（韓語：광주 기아 챔피언스 필드）， 是韓國一座棒球場， 位於光州廣域市北區， 座落在光州無等綜合競技場棒球場旁邊。 此棒球場原本是光州無等綜合競技場棒球場的田徑場， 於2011年11月24日拆除田徑場、開工建設棒球場， 2014年3月落成啟用。 本球場是韓國職棒起亞虎的主場， 所有權為光州廣域市政府， 起亞虎自球場落成起擁有此球場的使用權至2039年， 並分擔球場建設總經費994億韓元中的300億。"
+    },
+    "architecture": {
+      "en": "The Gwangju-Kia Champions Field (Korean: 광주 KIA 챔피언스 필드) is a baseball stadium in Gwangju, South Korea.",
+      "zh": "外部連結 光州起亞冠軍球場在臺灣棒球維基館上的頁面（繁體中文）"
+    },
+    "moments": {
+      "en": "It has been the home of KBO club Kia Tigers since 2014, replacing Gwangju Mudeung Baseball Stadium.",
+      "zh": "光州起亞冠軍球場（韓語：광주 기아 챔피언스 필드）， 是韓國一座棒球場， 位於光州廣域市北區， 座落在光州無等綜合競技場棒球場旁邊。 此棒球場原本是光州無等綜合競技場棒球場的田徑場， 於2011年11月24日拆除田徑場、開工建設棒球場， 2014年3月落成啟用。 本球場是韓國職棒起亞虎的主場， 所有權為光州廣域市政府， 起亞虎自球場落成起擁有此球場的使用權至2039年， 並分擔球場建設總經費994億韓元中的300億。 外部連結 光州起亞冠軍球場在臺灣棒球維基館上的頁面（繁體中文）"
+    },
+    "homeTeam": {
+      "en": "KIA Tigers list Gwangju-Kia Champions Field as a primary home ballpark in the KBO.",
+      "zh": "起亞虎以光州起亞冠軍球場作為KBO的主要主場之一。"
+    },
+    "visiting": {
+      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Gwangju on peak weekends.",
+      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達光州。"
+    }
+  }
+}
