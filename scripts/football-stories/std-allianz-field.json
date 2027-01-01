@@ -2,8 +2,7 @@
   "stadiumId": "std-allianz-field",
   "nameZh": "明尼蘇達安聯球場",
   "nameZhAliases": [
-    "明尼蘇達安聯",
-    "Allianz Field"
+    "明尼蘇達安聯"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Allianz_Field"

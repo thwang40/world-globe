@@ -2,7 +2,10 @@
   "stadiumId": "std-estadio-claudio-chiqui-tapia",
   "nameZh": "克勞迪奧·奇基·塔皮亞球場",
   "nameZhAliases": [
-    "奇基·塔皮亞球場"
+    "克勞迪奧·奇基·塔皮亞",
+    "克勞迪奧",
+    "奇基",
+    "塔皮亞球場"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Claudio_%22Chiqui%22_Tapia"

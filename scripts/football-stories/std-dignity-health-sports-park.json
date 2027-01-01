@@ -2,9 +2,7 @@
   "stadiumId": "std-dignity-health-sports-park",
   "nameZh": "尊嚴健康體育公園",
   "nameZhAliases": [
-    "Dignity Health Sports Park",
-    "Home Depot Center",
-    "StubHub Center"
+    "尊嚴健康體育"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"

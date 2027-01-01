@@ -1,8 +1,13 @@
 {
   "stadiumId": "std-providence-park",
   "nameZh": "普羅維登斯公園",
-  "nameZhAliases": ["普羅維登斯"],
-  "sources": ["https://en.wikipedia.org/wiki/Providence_Park"],
+  "nameZhAliases": [
+    "普羅維登斯",
+    "普羅維登斯公園仍保留"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Providence_Park"
+  ],
   "claims": [
     {
       "text": "Timbers roots since 1975; site used since 1893 and stadium completed 1926",

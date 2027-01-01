@@ -1,8 +1,14 @@
 {
   "stadiumId": "std-shell-energy-stadium",
   "nameZh": "殼牌能源體育場",
-  "nameZhAliases": ["殼牌能源"],
-  "sources": ["https://en.wikipedia.org/wiki/Shell_Energy_Stadium"],
+  "nameZhAliases": [
+    "殼牌能源",
+    "年起由殼牌能源冠名",
+    "殼牌能源體育場約"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+  ],
   "claims": [
     {
       "text": "Opened May 2012 in East Downtown Houston as BBVA Compass Stadium",

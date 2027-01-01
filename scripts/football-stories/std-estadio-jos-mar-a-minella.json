@@ -2,7 +2,9 @@
   "stadiumId": "std-estadio-jos-mar-a-minella",
   "nameZh": "何塞·瑪利亞·米內利亞球場",
   "nameZhAliases": [
-    "米內利亞球場"
+    "何塞·瑪利亞·米內利亞",
+    "何塞",
+    "瑪利亞"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"

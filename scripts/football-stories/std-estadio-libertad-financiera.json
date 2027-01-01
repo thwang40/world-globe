@@ -2,7 +2,8 @@
   "stadiumId": "std-estadio-libertad-financiera",
   "nameZh": "金融自由球場",
   "nameZhAliases": [
-    "金融自由"
+    "金融自由",
+    "現因贊助稱金融自由"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"

@@ -1,13 +1,29 @@
 {
   "stadiumId": "std-toyota-stadium-texas",
   "nameZh": "德州豐田體育場",
-  "nameZhAliases": ["豐田體育場", "Toyota Stadium"],
-  "sources": ["https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"],
+  "nameZhAliases": [
+    "德州豐田"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+  ],
   "claims": [
-    {"text": "Opened 6 August 2005 in Frisco, Texas as a city-built MLS soccer-specific stadium", "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"},
-    {"text": "Primary tenant FC Dallas; also hosts National Soccer Hall of Fame exhibits", "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"},
-    {"text": "Listed capacity about 20,500 for soccer", "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"},
-    {"text": "Frisco ISD uses the venue for high school football under its partnership with the city", "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"}
+    {
+      "text": "Opened 6 August 2005 in Frisco, Texas as a city-built MLS soccer-specific stadium",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    },
+    {
+      "text": "Primary tenant FC Dallas; also hosts National Soccer Hall of Fame exhibits",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    },
+    {
+      "text": "Listed capacity about 20,500 for soccer",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    },
+    {
+      "text": "Frisco ISD uses the venue for high school football under its partnership with the city",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    }
   ],
   "sections": {
     "history": {

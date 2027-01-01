@@ -2,7 +2,8 @@
   "stadiumId": "std-estadio-guillermo-laza",
   "nameZh": "吉列爾莫·拉薩球場",
   "nameZhAliases": [
-    "吉列爾莫·拉薩"
+    "吉列爾莫·拉薩",
+    "吉列爾莫"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"

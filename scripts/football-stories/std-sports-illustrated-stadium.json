@@ -2,7 +2,8 @@
   "stadiumId": "std-sports-illustrated-stadium",
   "nameZh": "運動畫刊體育場",
   "nameZhAliases": [
-    "運動畫刊"
+    "運動畫刊",
+    "運動畫刊體育場約"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"

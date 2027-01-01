@@ -1,10 +1,8 @@
 {
   "stadiumId": "std-arena-fonte-nova",
-  "nameZh": "豐特諾瓦競技場",
+  "nameZh": "新水源體育場",
   "nameZhAliases": [
-    "Arena Fonte Nova",
-    "Octávio Mangabeira",
-    "豐特諾瓦"
+    "新水源"
   ],
   "sources": [
     "https://pt.wikipedia.org/wiki/Arena_Fonte_Nova",
@@ -35,7 +33,7 @@
   "sections": {
     "history": {
       "en": "Salvador’s Fonte Nova replaced the 1951 Estádio Octávio Mangabeira, imploded in 2010 after a 2007 terrace failure killed seven fans. President Dilma Rousseff attended the 5 April 2013 inauguration before Bahia and Vitória met in the Ba-Vi derby.",
-      "zh": "薩爾瓦多的豐特諾瓦取代1951年啟用的奧克塔維奧·曼加貝拉球場；2007年看台坍塌致七人罹難後，2010年爆破舊館重建。2013年4月5日迪爾瑪總統出席啟用，兩天後巴伊亞與維多利亞上演巴維德比。"
+      "zh": "新水源體育場，薩爾瓦多的豐特諾瓦取代1951年啟用的奧克塔維奧·曼加貝拉球場；2007年看台坍塌致七人罹難後，2010年爆破舊館重建。2013年4月5日迪爾瑪總統出席啟用，兩天後巴伊亞與維多利亞上演巴維德比。"
     },
     "architecture": {
       "en": "The horseshoe arena opens toward the Dique do Tororó lagoon, with three rings of covered seats and a footprint modeled on European multi-use venues such as Ajax’s Johan Cruijff Arena.",

@@ -2,9 +2,8 @@
   "stadiumId": "std-estadio-universitario-uanl",
   "nameZh": "蒙特雷大學體育場",
   "nameZhAliases": [
-    "蒙特雷大學體育場",
-    "火山球場",
-    "El Volcán"
+    "大學體育場",
+    "蒙特雷大學"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"

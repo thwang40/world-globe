@@ -2,7 +2,9 @@
   "stadiumId": "std-maracan-stadium",
   "nameZh": "馬拉卡納球場",
   "nameZhAliases": [
-    "馬拉卡納"
+    "馬拉卡納",
+    "馬拉卡納球場為",
+    "納社區直呼馬拉卡納"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"

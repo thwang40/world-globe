@@ -1,8 +1,12 @@
 {
   "stadiumId": "std-yankee-stadium",
   "nameZh": "洋基球場",
-  "nameZhAliases": ["洋基"],
-  "sources": ["https://en.wikipedia.org/wiki/Yankee_Stadium"],
+  "nameZhAliases": [
+    "洋基"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yankee_Stadium"
+  ],
   "claims": [
     {
       "text": "Opened April 2009 on Macombs Dam Park site north of 1923 Yankee Stadium",

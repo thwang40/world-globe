@@ -1,8 +1,12 @@
 {
   "stadiumId": "std-gillette-stadium",
   "nameZh": "吉列體育場",
-  "nameZhAliases": ["吉列"],
-  "sources": ["https://en.wikipedia.org/wiki/Gillette_Stadium"],
+  "nameZhAliases": [
+    "吉列"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gillette_Stadium"
+  ],
   "claims": [
     {
       "text": "Opened in 2002 in Foxborough, replacing adjacent Foxboro Stadium",

@@ -1,7 +1,11 @@
 {
   "stadiumId": "std-estadio-v-ctor-legrotaglie",
   "nameZh": "維克多·萊格羅塔列球場",
-  "nameZhAliases": ["維克多·萊格羅塔列", "萊格羅塔列球場"],
+  "nameZhAliases": [
+    "維克多·萊格羅塔列",
+    "維克多",
+    "萊格羅塔列球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
   ],

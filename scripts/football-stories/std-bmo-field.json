@@ -2,8 +2,7 @@
   "stadiumId": "std-bmo-field",
   "nameZh": "BMO球場",
   "nameZhAliases": [
-    "BMO Field",
-    "Toronto Stadium"
+    "BMO"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/BMO_Field"

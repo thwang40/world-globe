@@ -2,7 +2,9 @@
   "stadiumId": "std-estadio-eva-per-n",
   "nameZh": "伊娃·貝隆球場",
   "nameZhAliases": [
-    "伊娃·貝隆"
+    "伊娃·貝隆",
+    "伊娃",
+    "貝隆球場"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"

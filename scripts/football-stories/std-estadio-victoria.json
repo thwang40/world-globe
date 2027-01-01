@@ -1,7 +1,9 @@
 {
   "stadiumId": "std-estadio-victoria",
   "nameZh": "阿瓜斯卡維多利亞體育場",
-  "nameZhAliases": ["阿瓜斯卡維多利亞", "維多利亞體育場"],
+  "nameZhAliases": [
+    "阿瓜斯卡維多利亞"
+  ],
   "sources": [
     "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
   ],

@@ -2,7 +2,8 @@
   "stadiumId": "std-estadio-hidalgo",
   "nameZh": "伊達爾戈球場",
   "nameZhAliases": [
-    "伊達爾戈"
+    "伊達爾戈",
+    "名稱紀念伊達爾戈"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
