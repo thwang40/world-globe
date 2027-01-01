@@ -485,6 +485,7 @@ GUIDE = {
                 },
                 {
                     "type": "image",
+                    "pinId": "opera-house",
                     "src": "img/cities/sydney/sight-opera-house.webp",
                     "captionEn": "Sydney Opera House visitor information.",
                     "captionZh": "雪梨歌劇院參觀資訊。",
@@ -495,6 +496,7 @@ GUIDE = {
                 },
                 {
                     "type": "image",
+                    "pinId": "harbour-bridge",
                     "src": "img/cities/sydney/sight-bridgeclimb.webp",
                     "captionEn": "Sydney Harbour Bridge — BridgeClimb and Pylon Lookout.",
                     "captionZh": "雪梨港灣大橋 — BridgeClimb 與橋塔展望台。",
@@ -505,6 +507,7 @@ GUIDE = {
                 },
                 {
                     "type": "image",
+                    "pinId": "taronga-zoo",
                     "src": "img/cities/sydney/sight-taronga.webp",
                     "captionEn": "Taronga Zoo Sydney.",
                     "captionZh": "塔隆加動物園。",
@@ -515,6 +518,7 @@ GUIDE = {
                 },
                 {
                     "type": "image",
+                    "pinId": "katoomba",
                     "src": "img/cities/sydney/sight-blue-mountains.webp",
                     "captionEn": "Blue Mountains day-trip hub (Three Sisters, Katoomba).",
                     "captionZh": "藍山一日遊（三姐妹岩、卡通巴）。",
@@ -525,6 +529,7 @@ GUIDE = {
                 },
                 {
                     "type": "image",
+                    "pinId": "bondi-beach",
                     "src": "img/cities/sydney/sight-bondi-walk.webp",
                     "captionEn": "Bondi to Coogee coastal walk (Waverley Council).",
                     "captionZh": "邦迪至庫吉海岸步道（威佛利市府）。",
@@ -692,6 +697,7 @@ GUIDE = {
                 },
                 {
                     "type": "card",
+                    "pinId": "harrys-pie",
                     "titleEn": "Meat pie",
                     "titleZh": "肉派",
                     "segments": {
@@ -737,6 +743,7 @@ GUIDE = {
                 },
                 {
                     "type": "card",
+                    "pinId": "fish-market",
                     "titleEn": "Barramundi & Sydney rock oyster",
                     "titleZh": "尖吻鱸與雪梨岩蠔",
                     "segments": {
@@ -842,6 +849,7 @@ GUIDE = {
                 },
                 {
                     "type": "card",
+                    "pinId": "haymarket",
                     "titleEn": "Haymarket Chinatown",
                     "titleZh": "中國城 Haymarket",
                     "segments": {
@@ -857,6 +865,7 @@ GUIDE = {
                 },
                 {
                     "type": "card",
+                    "pinId": "cabramatta",
                     "titleEn": "Cabramatta",
                     "titleZh": "卡布拉馬達",
                     "segments": {
@@ -885,6 +894,7 @@ GUIDE = {
                 },
                 {
                     "type": "image",
+                    "pinId": "fish-market",
                     "src": "img/cities/sydney/food-fish-market.webp",
                     "captionEn": "New Sydney Fish Market at Blackwattle Bay.",
                     "captionZh": "Blackwattle Bay 新雪梨魚市場。",

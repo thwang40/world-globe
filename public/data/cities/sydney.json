@@ -1065,6 +1065,7 @@
         },
         {
           "type": "image",
+          "pinId": "opera-house",
           "src": "img/cities/sydney/sight-opera-house.webp",
           "captionEn": "Sydney Opera House visitor information.",
           "captionZh": "雪梨歌劇院參觀資訊。",
@@ -1075,6 +1076,7 @@
         },
         {
           "type": "image",
+          "pinId": "harbour-bridge",
           "src": "img/cities/sydney/sight-bridgeclimb.webp",
           "captionEn": "Sydney Harbour Bridge — BridgeClimb and Pylon Lookout.",
           "captionZh": "雪梨港灣大橋 — BridgeClimb 與橋塔展望台。",
@@ -1085,6 +1087,7 @@
         },
         {
           "type": "image",
+          "pinId": "taronga-zoo",
           "src": "img/cities/sydney/sight-taronga.webp",
           "captionEn": "Taronga Zoo Sydney.",
           "captionZh": "塔隆加動物園。",
@@ -1095,6 +1098,7 @@
         },
         {
           "type": "image",
+          "pinId": "katoomba",
           "src": "img/cities/sydney/sight-blue-mountains.webp",
           "captionEn": "Blue Mountains day-trip hub (Three Sisters, Katoomba).",
           "captionZh": "藍山一日遊（三姐妹岩、卡通巴）。",
@@ -1105,6 +1109,7 @@
         },
         {
           "type": "image",
+          "pinId": "bondi-beach",
           "src": "img/cities/sydney/sight-bondi-walk.webp",
           "captionEn": "Bondi to Coogee coastal walk (Waverley Council).",
           "captionZh": "邦迪至庫吉海岸步道（威佛利市府）。",
@@ -1389,6 +1394,7 @@
         },
         {
           "type": "card",
+          "pinId": "harrys-pie",
           "titleEn": "Meat pie",
           "titleZh": "肉派",
           "segments": {
@@ -1482,6 +1488,7 @@
         },
         {
           "type": "card",
+          "pinId": "fish-market",
           "titleEn": "Barramundi & Sydney rock oyster",
           "titleZh": "尖吻鱸與雪梨岩蠔",
           "segments": {
@@ -1699,6 +1706,7 @@
         },
         {
           "type": "card",
+          "pinId": "haymarket",
           "titleEn": "Haymarket Chinatown",
           "titleZh": "中國城 Haymarket",
           "segments": {
@@ -1730,6 +1738,7 @@
         },
         {
           "type": "card",
+          "pinId": "cabramatta",
           "titleEn": "Cabramatta",
           "titleZh": "卡布拉馬達",
           "segments": {
@@ -1790,6 +1799,7 @@
         },
         {
           "type": "image",
+          "pinId": "fish-market",
           "src": "img/cities/sydney/food-fish-market.webp",
           "captionEn": "New Sydney Fish Market at Blackwattle Bay.",
           "captionZh": "Blackwattle Bay 新雪梨魚市場。",
@@ -1841,7 +1851,11 @@
       "summaryEn": "Performing arts icon on Bennelong Point; book tours or a show.",
       "summaryZh": "本納隆角上的表演藝術地標，可參觀或看演出。",
       "transitEn": "City circle train or bus to Circular Quay, then a short harbour-front walk.",
-      "transitZh": "搭火車或公車至 Circular Quay，沿海灣步行數分鐘。"
+      "transitZh": "搭火車或公車至 Circular Quay，沿海灣步行數分鐘。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/sydney/sight-opera-house.webp",
+      "officialUrl": "https://www.sydneyoperahouse.com/visit-us"
     },
     {
       "id": "harbour-bridge",
@@ -1852,7 +1866,11 @@
       "summaryEn": "Cross on foot, visit the Pylon Lookout or book BridgeClimb.",
       "summaryZh": "可步行過橋、登橋塔展望台或預約 BridgeClimb。",
       "transitEn": "Train to Milsons Point or Circular Quay; The Rocks is at the southern end.",
-      "transitZh": "火車至 Milsons Point 或 Circular Quay，南端即岩石區。"
+      "transitZh": "火車至 Milsons Point 或 Circular Quay，南端即岩石區。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/sydney/sight-bridgeclimb.webp",
+      "officialUrl": "https://www.bridgeclimb.com/"
     },
     {
       "id": "the-rocks",
@@ -1863,7 +1881,10 @@
       "summaryEn": "Colonial-era lanes, weekend markets and pubs under the bridge.",
       "summaryZh": "大橋下的殖民街巷、週末市集與酒吧。",
       "transitEn": "Circular Quay station; follow George Street into the precinct.",
-      "transitZh": "Circular Quay 站出來沿 George Street 進入。"
+      "transitZh": "Circular Quay 站出來沿 George Street 進入。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "officialUrl": "https://www.sydney.com/destinations/sydney/sydney-city/the-rocks"
     },
     {
       "id": "circular-quay",
@@ -1874,7 +1895,10 @@
       "summaryEn": "Ferry, train and bus hub between Opera House and The Rocks.",
       "summaryZh": "歌劇院與岩石區之間的渡輪、火車與公車樞紐。",
       "transitEn": "All City Circle lines stop here; ferries leave from the wharves.",
-      "transitZh": "城市圈火車皆停此站，渡輪由碼頭出發。"
+      "transitZh": "城市圈火車皆停此站，渡輪由碼頭出發。",
+      "kind": "hub",
+      "sectionId": "transit",
+      "officialUrl": "https://transportnsw.info/plan/trip/t#/station/21"
     },
     {
       "id": "botanic-garden",
@@ -1885,7 +1909,10 @@
       "summaryEn": "Harbour-view lawns and the famous sandstone lookout.",
       "summaryZh": "港景草坪與著名砂岩望海椅。",
       "transitEn": "Walk from Circular Quay or Martin Place through the Domain.",
-      "transitZh": "由 Circular Quay 或 Martin Place 步行經 Domain 進入。"
+      "transitZh": "由 Circular Quay 或 Martin Place 步行經 Domain 進入。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "officialUrl": "https://www.botanicgardens.org.au/royal-botanic-garden"
     },
     {
       "id": "darling-harbour",
@@ -1896,7 +1923,10 @@
       "summaryEn": "Waterfront dining, museums and event spaces west of the CBD.",
       "summaryZh": "CBD 西側的海灣餐飲、博物館與活動場地。",
       "transitEn": "Light rail L1/L2/L3 to Pyrmont Bay or Convention stations.",
-      "transitZh": "輕軌 L1／L2／L3 至 Pyrmont Bay 或會展站。"
+      "transitZh": "輕軌 L1／L2／L3 至 Pyrmont Bay 或會展站。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "officialUrl": "https://www.darlingharbour.com/"
     },
     {
       "id": "bondi-beach",
@@ -1907,7 +1937,11 @@
       "summaryEn": "Surf beach and coastal start of the Bondi–Coogee walk.",
       "summaryZh": "衝浪海灘，亦為邦迪—庫吉步道起點。",
       "transitEn": "Bus 333 or other Bondi services from Central or Circular Quay.",
-      "transitZh": "由 Central 或 Circular Quay 搭 333 等往邦迪公車。"
+      "transitZh": "由 Central 或 Circular Quay 搭 333 等往邦迪公車。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/sydney/sight-bondi-walk.webp",
+      "officialUrl": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk"
     },
     {
       "id": "manly",
@@ -1918,7 +1952,10 @@
       "summaryEn": "Harbour beach suburb reached by scenic ferry from Circular Quay.",
       "summaryZh": "可由循環碼頭搭景觀渡輪前往的海灣社區。",
       "transitEn": "Ferry F1 from Circular Quay wharf 3; check Transport for NSW for current timetables.",
-      "transitZh": "Circular Quay 3 號碼頭搭 F1 渡輪，時刻請查 Transport for NSW。"
+      "transitZh": "Circular Quay 3 號碼頭搭 F1 渡輪，時刻請查 Transport for NSW。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "officialUrl": "https://transportnsw.info/routes/details/fren/061FL2/061FL2"
     },
     {
       "id": "taronga-zoo",
@@ -1929,7 +1966,11 @@
       "summaryEn": "Harbour-side zoo with Sky Safari cable car to the entrance.",
       "summaryZh": "港畔動物園，可乘 Sky Safari 纜車至入口。",
       "transitEn": "Ferry to Taronga Zoo wharf, then bus or sky ride to the top gate.",
-      "transitZh": "渡輪至 Taronga Zoo 碼頭，再搭接駁公車或纜車。"
+      "transitZh": "渡輪至 Taronga Zoo 碼頭，再搭接駁公車或纜車。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/sydney/sight-taronga.webp",
+      "officialUrl": "https://taronga.org.au/sydney-zoo"
     },
     {
       "id": "qvb",
@@ -1940,7 +1981,10 @@
       "summaryEn": "Restored 1890s arcade with boutiques and cafes.",
       "summaryZh": "修復的十九世紀拱廊商場。",
       "transitEn": "Town Hall station exits into the QVB levels.",
-      "transitZh": "Town Hall 站出口即連通 QVB。"
+      "transitZh": "Town Hall 站出口即連通 QVB。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "officialUrl": "https://www.qvb.com.au/"
     },
     {
       "id": "katoomba",
@@ -1951,7 +1995,11 @@
       "summaryEn": "Blue Mountains lookout village; connect by NSW TrainLink from Central.",
       "summaryZh": "藍山展望小鎮，可由 Central 搭城際火車。",
       "transitEn": "Blue Mountains Line train to Katoomba (~2 hours); Explorer bus to Echo Point.",
-      "transitZh": "藍山線火車至 Katoomba（約 2 小時），再轉公車至 Echo Point。"
+      "transitZh": "藍山線火車至 Katoomba（約 2 小時），再轉公車至 Echo Point。",
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/sydney/sight-blue-mountains.webp",
+      "officialUrl": "https://www.sydney.com/destinations/blue-mountains"
     },
     {
       "id": "fish-market",
@@ -1962,7 +2010,11 @@
       "summaryEn": "Working seafood market and eateries at Blackwattle Bay.",
       "summaryZh": "Blackwattle Bay 的海鮮批發與餐飲。",
       "transitEn": "Light rail to Wentworth Park or bus along Pyrmont Bridge Road.",
-      "transitZh": "輕軌至 Wentworth Park 或搭 Pyrmont Bridge Road 沿線公車。"
+      "transitZh": "輕軌至 Wentworth Park 或搭 Pyrmont Bridge Road 沿線公車。",
+      "kind": "food",
+      "sectionId": "food",
+      "imageSrc": "img/cities/sydney/food-fish-market.webp",
+      "officialUrl": "https://www.sydneyfishmarket.com.au/"
     },
     {
       "id": "haymarket",
@@ -1973,7 +2025,10 @@
       "summaryEn": "Dumplings, late-night noodles and Asian groceries south of Town Hall.",
       "summaryZh": "Town Hall 以南的點心、宵夜與亞洲食材。",
       "transitEn": "Light rail L2/L3 Capitol Square or Central station.",
-      "transitZh": "輕軌 Capitol Square 站或 Central 站。"
+      "transitZh": "輕軌 Capitol Square 站或 Central 站。",
+      "kind": "food",
+      "sectionId": "food",
+      "officialUrl": "https://www.sydney.com/destinations/sydney/sydney-city/haymarket"
     },
     {
       "id": "cabramatta",
@@ -1984,7 +2039,10 @@
       "summaryEn": "South-west hub for Vietnamese and wider South-East Asian dining.",
       "summaryZh": "西南區越南與東南亞料理重鎮。",
       "transitEn": "T2 South Line train to Cabramatta (~50 minutes from Central).",
-      "transitZh": "T2 南線火車至 Cabramatta（自 Central 約 50 分鐘）。"
+      "transitZh": "T2 南線火車至 Cabramatta（自 Central 約 50 分鐘）。",
+      "kind": "food",
+      "sectionId": "food",
+      "officialUrl": "https://www.sydney.com/destinations/sydney/sydney-west/cabramatta"
     },
     {
       "id": "harrys-pie",
@@ -1995,7 +2053,39 @@
       "summaryEn": "Iconic pie cart in Woolloomooloo near the naval dockyard.",
       "summaryZh": "Woolloomooloo 軍港邊的經典肉派小店。",
       "transitEn": "Walk from Kings Cross or take bus along William Street.",
-      "transitZh": "由 Kings Cross 步行或搭 William Street 公車。"
+      "transitZh": "由 Kings Cross 步行或搭 William Street 公車。",
+      "kind": "food",
+      "sectionId": "food",
+      "officialUrl": "https://www.harryscafedewheels.com.au/"
+    },
+    {
+      "id": "sydney-airport",
+      "nameEn": "Sydney Airport SYD",
+      "nameZh": "雪梨機場",
+      "lat": -33.9461,
+      "lng": 151.177,
+      "summaryEn": "International and domestic terminals for TPE–SYD flights.",
+      "summaryZh": "台北—雪梨航班使用的國際與國內航廈。",
+      "transitEn": "Train T8 Airport Line; airport station access fee applies on top of Opal caps.",
+      "transitZh": "機場鐵路 T8；車站附加費不計入 Opal 日週上限。",
+      "kind": "hub",
+      "sectionId": "airport",
+      "imageSrc": "img/cities/sydney/airport-t1-arrivals.webp",
+      "officialUrl": "https://www.sydneyairport.com.au/"
+    },
+    {
+      "id": "central-station",
+      "nameEn": "Central Station",
+      "nameZh": "中央車站",
+      "lat": -33.8833,
+      "lng": 151.2065,
+      "summaryEn": "Main rail hub for suburban lines, NSW TrainLink and airport trains.",
+      "summaryZh": "市郊鐵路、城際火車與機場線的主要鐵道樞紐。",
+      "transitEn": "All suburban lines, light rail L2/L3, and T8 to the airport.",
+      "transitZh": "市郊各路線、輕軌 L2/L3，以及 T8 機場線。",
+      "kind": "hub",
+      "sectionId": "airport-to-city",
+      "officialUrl": "https://transportnsw.info/plan/trip/t#/station/21"
     }
   ],
   "schemaVersion": 1

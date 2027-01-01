@@ -79,6 +79,8 @@ def validate_guide_payload(payload: dict, root: Path) -> None:
                 errors.append(f"section {sid}: incomplete source entry")
 
     for pin in payload.get("pins") or []:
+        if pin.get("kind") not in ("sight", "food", "hub", None):
+            errors.append(f"pin {pin.get('id')}: invalid kind {pin.get('kind')!r}")
         for field in ("nameEn", "nameZh", "summaryEn", "summaryZh", "transitEn", "transitZh"):
             z = pin.get(field) or ""
             if field.endswith("Zh") and z and zh_contains_simplified(z):

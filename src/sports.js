@@ -1,5 +1,6 @@
 import { asset, escapeHtml } from "./format.js";
-import { getLocale } from "./i18n.js";
+import { getLocale, t } from "./i18n.js";
+import { bindPanelSplit } from "./panel-split.js";
 import { bindLearnSpeech, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
 import { countryLabel, getSportConfig, sportText } from "./sports-config.js";
 import {
@@ -13,6 +14,7 @@ import {
 } from "./sports-map.js";
 
 const caches = Object.create(null);
+let unbindSportsSplit = null;
 const state = {
   sportId: "baseball",
   leagueFilter: "",
@@ -1227,11 +1229,20 @@ export async function mountSports(options = {}) {
           <div class="sports-detail" data-sports-detail></div>
           <div class="sports-list" data-sports-list></div>
         </aside>
+        <div class="panel-split" data-panel-split-handle role="separator" aria-orientation="vertical" tabindex="0"></div>
         <div class="sports-map-wrap"><div id="sports-map"></div></div>
       </div>
     `;
     bindLearnSpeech(root);
     setSportsPick((id) => openStadium(id));
+    unbindSportsSplit = bindPanelSplit({
+      shell: root.querySelector(".sports-shell"),
+      handle: root.querySelector("[data-panel-split-handle]"),
+      storageKey: "wge-sports-split-ratio",
+      defaultRatio: 0.38,
+      onResize: () => resizeSportsMap(),
+      label: t("resizePanel"),
+    });
   }
   if (options.sport && getSportConfig(options.sport)) state.sportId = options.sport;
   const ok = await ensureData();

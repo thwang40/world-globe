@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from city_guide_common import validate_guide_payload  # noqa: E402
 from sydney_guide_content import GUIDE as SYDNEY_GUIDE  # noqa: E402
+from sydney_pin_enrich import enrich_sydney_pins  # noqa: E402
 
 GUIDES = {
     "sydney": SYDNEY_GUIDE,
@@ -21,6 +22,8 @@ def build(city_id: str) -> dict:
     if city_id not in GUIDES:
         raise SystemExit(f"unknown city guide id: {city_id}")
     payload = dict(GUIDES[city_id])
+    if city_id == "sydney":
+        enrich_sydney_pins(payload)
     payload["schemaVersion"] = 1
     return payload
 
