@@ -2,9 +2,9 @@
   "season": "2027",
   "sources": [
     "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship",
+    "https://www.europeantour.com/dpworld-tour/article/dp-world-tour-announces-its-2027-global-tournament-schedule",
+    "https://www.lpga.com/news/2026/lpga-tour-announces-2027-schedule",
     "https://www.skysports.com/golf/news/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more",
-    "https://www.golfchannel.com/lpga/news/lpgas-2027-schedule-features-33-events-upped-prize-money-smarter-routing",
-    "https://www.lpga.com/tournaments",
     "https://www.theplayers.com/tickets",
     "https://www.rydercup.com/news-media/dates-announced-for-the-2027-ryder-cup",
     "https://www.randa.org/en/articles/the-open-returns-to-the-home-of-golf-in-2027"
@@ -13,17 +13,21 @@
     {
       "id": "golf-evt-players",
       "league": "Players",
-      "filterTags": [],
+      "filterTags": [
+        "PGA"
+      ],
       "name": "The Players Championship",
       "nameZh": "球員錦標賽",
       "stadiumId": "golf-crs-tpc-sawgrass",
-      "eventStart": "2027-03-11",
+      "eventStart": "2027-03-08",
       "eventEnd": "2027-03-14"
     },
     {
       "id": "golf-evt-masters",
       "league": "MensMajor",
       "filterTags": [
+        "PGA",
+        "DPWorld",
         "Famous"
       ],
       "name": "Masters Tournament",
@@ -35,7 +39,9 @@
     {
       "id": "golf-evt-chevron",
       "league": "WomensMajor",
-      "filterTags": [],
+      "filterTags": [
+        "LPGA"
+      ],
       "name": "The Chevron Championship",
       "nameZh": "雪佛龍錦標賽",
       "stadiumId": "golf-crs-memorial-park",
@@ -45,7 +51,10 @@
     {
       "id": "golf-evt-pga-championship",
       "league": "MensMajor",
-      "filterTags": [],
+      "filterTags": [
+        "PGA",
+        "DPWorld"
+      ],
       "name": "PGA Championship",
       "nameZh": "PGA錦標賽",
       "stadiumId": "golf-crs-pga-frisco",
@@ -55,7 +64,9 @@
     {
       "id": "golf-evt-us-womens-open",
       "league": "WomensMajor",
-      "filterTags": [],
+      "filterTags": [
+        "LPGA"
+      ],
       "name": "US Women's Open",
       "nameZh": "美國女子公開賽",
       "stadiumId": "golf-crs-inverness",
@@ -66,6 +77,8 @@
       "id": "golf-evt-us-open",
       "league": "MensMajor",
       "filterTags": [
+        "PGA",
+        "DPWorld",
         "Famous"
       ],
       "name": "US Open",
@@ -77,7 +90,9 @@
     {
       "id": "golf-evt-womens-pga",
       "league": "WomensMajor",
-      "filterTags": [],
+      "filterTags": [
+        "LPGA"
+      ],
       "name": "KPMG Women's PGA Championship",
       "nameZh": "KPMG女子PGA錦標賽",
       "stadiumId": "golf-crs-congressional",
@@ -87,7 +102,9 @@
     {
       "id": "golf-evt-evian",
       "league": "WomensMajor",
-      "filterTags": [],
+      "filterTags": [
+        "LPGA"
+      ],
       "name": "The Amundi Evian Championship",
       "nameZh": "阿蒙迪愛維養錦標賽",
       "stadiumId": "golf-crs-evian",
@@ -98,6 +115,8 @@
       "id": "golf-evt-open",
       "league": "MensMajor",
       "filterTags": [
+        "PGA",
+        "DPWorld",
         "Famous"
       ],
       "name": "The Open Championship",
@@ -109,7 +128,9 @@
     {
       "id": "golf-evt-womens-open",
       "league": "WomensMajor",
-      "filterTags": [],
+      "filterTags": [
+        "LPGA"
+      ],
       "name": "AIG Women's Open",
       "nameZh": "AIG英國女子公開賽",
       "stadiumId": "golf-crs-royal-st-georges",
@@ -119,12 +140,278 @@
     {
       "id": "golf-evt-ryder-cup",
       "league": "RyderCup",
-      "filterTags": [],
+      "filterTags": [
+        "PGA",
+        "DPWorld"
+      ],
       "name": "Ryder Cup",
       "nameZh": "萊德盃",
       "stadiumId": "golf-crs-adare-manor",
       "eventStart": "2027-09-17",
       "eventEnd": "2027-09-19"
+    },
+    {
+      "id": "golf-evt-sentry",
+      "league": "Signature",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "The Sentry",
+      "nameZh": "哨兵錦標賽",
+      "stadiumId": "golf-crs-torrey-pines-south",
+      "eventStart": "2027-01-25",
+      "eventEnd": "2027-01-30"
+    },
+    {
+      "id": "golf-evt-pebble-pro-am",
+      "league": "Signature",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "AT&T Pebble Beach Pro-Am",
+      "nameZh": "AT&T圓石灘職業業餘配對賽",
+      "stadiumId": "golf-crs-pebble-beach",
+      "eventStart": "2027-02-01",
+      "eventEnd": "2027-02-07"
+    },
+    {
+      "id": "golf-evt-genesis",
+      "league": "Signature",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "The Genesis Invitational",
+      "nameZh": "創世邀請賽",
+      "stadiumId": "golf-crs-riviera",
+      "eventStart": "2027-02-15",
+      "eventEnd": "2027-02-21"
+    },
+    {
+      "id": "golf-evt-arnold-palmer",
+      "league": "Signature",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "Arnold Palmer Invitational presented by Mastercard",
+      "nameZh": "阿諾·帕爾默邀請賽",
+      "stadiumId": "golf-crs-bay-hill",
+      "eventStart": "2027-03-15",
+      "eventEnd": "2027-03-21"
+    },
+    {
+      "id": "golf-evt-rbc-heritage",
+      "league": "Signature",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "RBC Heritage",
+      "nameZh": "RBC傳承賽",
+      "stadiumId": "golf-crs-harbour-town",
+      "eventStart": "2027-04-12",
+      "eventEnd": "2027-04-18"
+    },
+    {
+      "id": "golf-evt-memorial",
+      "league": "Signature",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "the Memorial Tournament presented by Workday",
+      "nameZh": "紀念高爾夫錦標賽",
+      "stadiumId": "golf-crs-muirfield-village",
+      "eventStart": "2027-05-31",
+      "eventEnd": "2027-06-06"
+    },
+    {
+      "id": "golf-evt-travelers",
+      "league": "Signature",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "Travelers Championship",
+      "nameZh": "旅行者錦標賽",
+      "stadiumId": "golf-crs-tpc-river-highlands",
+      "eventStart": "2027-06-21",
+      "eventEnd": "2027-06-27"
+    },
+    {
+      "id": "golf-evt-scottish-open",
+      "league": "CoSanction",
+      "filterTags": [
+        "PGA",
+        "DPWorld"
+      ],
+      "name": "Genesis Scottish Open",
+      "nameZh": "創世蘇格蘭公開賽",
+      "stadiumId": "golf-crs-renaissance-club",
+      "eventStart": "2027-07-05",
+      "eventEnd": "2027-07-11",
+      "datesByTour": {
+        "PGA": {
+          "eventStart": "2027-07-05",
+          "eventEnd": "2027-07-11"
+        },
+        "DPWorld": {
+          "eventStart": "2027-07-08",
+          "eventEnd": "2027-07-11"
+        }
+      }
+    },
+    {
+      "id": "golf-evt-fedex-st-jude",
+      "league": "Playoffs",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "FedEx St. Jude Championship",
+      "nameZh": "聯邦快遞聖裘德錦標賽",
+      "stadiumId": "golf-crs-tpc-southwind",
+      "eventStart": "2027-08-09",
+      "eventEnd": "2027-08-15"
+    },
+    {
+      "id": "golf-evt-bmw-championship",
+      "league": "Playoffs",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "BMW Championship",
+      "nameZh": "BMW錦標賽",
+      "stadiumId": "golf-crs-liberty-national",
+      "eventStart": "2027-08-16",
+      "eventEnd": "2027-08-22"
+    },
+    {
+      "id": "golf-evt-tour-championship",
+      "league": "Playoffs",
+      "filterTags": [
+        "PGA"
+      ],
+      "name": "TOUR Championship",
+      "nameZh": "巡迴錦標賽",
+      "stadiumId": "golf-crs-east-lake",
+      "eventStart": "2027-08-23",
+      "eventEnd": "2027-08-29"
+    },
+    {
+      "id": "golf-evt-dubai-desert",
+      "league": "DpWorldTour",
+      "filterTags": [
+        "DPWorld"
+      ],
+      "name": "Hero Dubai Desert Classic",
+      "nameZh": "英雄杜拜沙漠經典賽",
+      "stadiumId": "golf-crs-emirates-golf-club",
+      "eventStart": "2027-01-21",
+      "eventEnd": "2027-01-24"
+    },
+    {
+      "id": "golf-evt-irish-open",
+      "league": "DpWorldTour",
+      "filterTags": [
+        "DPWorld"
+      ],
+      "name": "Amgen Irish Open",
+      "nameZh": "安進愛爾蘭公開賽",
+      "stadiumId": "golf-crs-k-club",
+      "eventStart": "2027-07-01",
+      "eventEnd": "2027-07-04"
+    },
+    {
+      "id": "golf-evt-open-de-france",
+      "league": "DpWorldTour",
+      "filterTags": [
+        "DPWorld"
+      ],
+      "name": "FedEx Open de France",
+      "nameZh": "聯邦快遞法國公開賽",
+      "stadiumId": "golf-crs-le-golf-national",
+      "eventStart": "2027-09-09",
+      "eventEnd": "2027-09-12"
+    },
+    {
+      "id": "golf-evt-bmw-pga",
+      "league": "DpWorldTour",
+      "filterTags": [
+        "DPWorld"
+      ],
+      "name": "BMW PGA Championship",
+      "nameZh": "BMW PGA錦標賽",
+      "stadiumId": "golf-crs-wentworth",
+      "eventStart": "2027-09-23",
+      "eventEnd": "2027-09-26"
+    },
+    {
+      "id": "golf-evt-hong-kong-open",
+      "league": "DpWorldTour",
+      "filterTags": [
+        "DPWorld"
+      ],
+      "name": "Hong Kong Open",
+      "nameZh": "香港公開賽",
+      "stadiumId": "golf-crs-fanling",
+      "eventStart": "2027-10-21",
+      "eventEnd": "2027-10-24"
+    },
+    {
+      "id": "golf-evt-abu-dhabi",
+      "league": "DpWorldTour",
+      "filterTags": [
+        "DPWorld"
+      ],
+      "name": "Abu Dhabi Championship",
+      "nameZh": "阿布達比錦標賽",
+      "stadiumId": "golf-crs-yas-links",
+      "eventStart": "2027-11-04",
+      "eventEnd": "2027-11-07"
+    },
+    {
+      "id": "golf-evt-dp-world-tour-championship",
+      "league": "DpWorldTour",
+      "filterTags": [
+        "DPWorld"
+      ],
+      "name": "DP World Tour Championship",
+      "nameZh": "DP World Tour錦標賽",
+      "stadiumId": "golf-crs-jumeirah-earth",
+      "eventStart": "2027-11-11",
+      "eventEnd": "2027-11-14"
+    },
+    {
+      "id": "golf-evt-bmw-ladies",
+      "league": "LpgaTour",
+      "filterTags": [
+        "LPGA"
+      ],
+      "name": "BMW Ladies Championship",
+      "nameZh": "BMW女子錦標賽",
+      "stadiumId": "golf-crs-korea-venue-tbc",
+      "eventStart": "2027-10-11",
+      "eventEnd": "2027-10-17"
+    },
+    {
+      "id": "golf-evt-toto-japan",
+      "league": "LpgaTour",
+      "filterTags": [
+        "LPGA"
+      ],
+      "name": "TOTO Japan Classic",
+      "nameZh": "TOTO日本經典賽",
+      "stadiumId": "golf-crs-taiheiyo-minori",
+      "eventStart": "2027-11-01",
+      "eventEnd": "2027-11-07"
+    },
+    {
+      "id": "golf-evt-cme-tour-championship",
+      "league": "LpgaTour",
+      "filterTags": [
+        "LPGA"
+      ],
+      "name": "CME Group Tour Championship",
+      "nameZh": "CME巡迴錦標賽",
+      "stadiumId": "golf-crs-tiburon",
+      "eventStart": "2027-11-15",
+      "eventEnd": "2027-11-21"
     }
   ],
   "stadiums": [
@@ -257,8 +544,10 @@
       "lengthM": 6514,
       "wikiHost": "en.wikipedia.org",
       "teamIds": [
-        "golf-evt-us-open"
+        "golf-evt-us-open",
+        "golf-evt-pebble-pro-am"
       ],
+      "sharedVenue": true,
       "detail": {
         "historyEn": "Pebble Beach began as part of the Hotel del Monte resort, with Jack Neville and Douglas Grant routing a figure eight to put as many holes as possible on the rocky coastline. Alister MacKenzie and Robert Hunter worked on it in 1927, and Chandler Egan revised it extensively in 1928. Jack Nicklaus created a new 5th hole in 1998, and Arnold Palmer and Thad Layton renovated the course in 2016. Marion Hollins won the first women's championship here in 1923, and the 1929 US Amateur was its first major event.",
         "historyZh": "圓石灘高爾夫球場原本是蒙特雷 Hotel del Monte 度假飯店的一部分，傑克·內維爾與道格拉斯·格蘭特以「8」字形路線，盡量讓更多球洞沿著海岸。阿利斯特·麥肯齊與羅伯特·杭特在 1927 年參與調整，錢德勒·伊根則在 1928 年大幅改造。傑克·尼克勞斯 1998 年打造新的第 5 洞，阿諾·帕瑪與泰德·雷頓 2016 年再度整修。1923 年瑪麗安·霍林斯拿下首屆圓石灘女子錦標賽，1929 年美國業餘賽則是這裡第一場大型賽事。",
@@ -667,6 +956,898 @@
           "https://www.adaremanor.com/adare-manor-in-2027/",
           "https://www.adaremanor.com/wp-content/uploads/pdf/The-Golf-Course-at-Adare-Manor-Information-Pack-2026.pdf",
           "https://www.rydercup.com/news-media/europe-win-2025-ryder-cup-bethpage-black"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-torrey-pines-south",
+      "league": "Signature",
+      "name": "Torrey Pines Golf Course, South Course",
+      "nameZh": "托里派恩斯高爾夫球場南場",
+      "city": "La Jolla",
+      "cityZh": "拉荷亞",
+      "country": "US",
+      "lat": 32.904,
+      "lng": -117.245,
+      "opened": 1957,
+      "eventHereSince": 1968,
+      "par": 72,
+      "lengthYards": 7765,
+      "lengthNoteEn": "2027 Sentry Championship setup",
+      "lengthNoteZh": "2027 哨兵錦標賽設定",
+      "designer": "Rees Jones (2001 rebuild)",
+      "designerZh": "里斯·瓊斯（2001 年重建）",
+      "introEn": "Torrey Pines South towers above the Pacific in San Diego and has hosted PGA Tour golf for decades. The Sentry Championship brings the season-opening signature week to this municipal layout.",
+      "introZh": "托里派恩斯南場矗立在太平洋畔，聖地牙哥市民球場長年舉辦 PGA Tour 賽事。哨兵錦標賽以此作為賽季開幕的頂級賽舞台。",
+      "wiki": "Torrey Pines Golf Course",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Torrey_Pines_Golf_Course",
+      "lengthM": 7100,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-sentry"
+      ],
+      "detail": {
+        "historyEn": "William Francis Bell laid out Torrey Pines on city-owned bluffs north of La Jolla during the late 1950s. Rees Jones rebuilt it before the 2001 US Open and again stretched key holes ahead of Tiger Woods's playoff win in 2008. San Diego's public layout has hosted PGA Tour golf since the 1968 San Diego Open.",
+        "historyZh": "威廉·貝爾在拉荷亞北側市立懸崖上規劃托里派恩斯高爾夫球場南場，五○年代末開始供球。里斯·瓊斯二〇〇一年美國公開賽前重建球場，二〇〇八年老虎·伍茲延長賽奪冠前又加長關鍵球洞。這座聖地牙哥公眾球場自一九六八年聖地牙哥公開賽起便是 PGA Tour 常客。",
+        "architectureEn": "The South Course rides Pacific cliffs with kikuyu fairways and small, firm poa annua greens. The reachable par-5 18th and the bunker cut into the 4th fairway are postcard holes. Rees Jones pushed the 2027 Sentry Championship setup beyond 7,700 yards at par 72.",
+        "architectureZh": "托里派恩斯南場順著太平洋懸崖鋪展，肯亞草球道搭配小而硬的早熟禾果嶺。可攻的第 18 洞五桿洞與切進第 4 洞球道的沙坑是標誌景觀。里斯·瓊斯把二〇二七年哨兵錦標賽設定推到標準桿 72、總長逾 7,700 碼。",
+        "momentsEn": "Tiger Woods won the 2008 US Open here on a broken leg, beating Rocco Mediate in a Monday playoff. Jon Rahm seized the 2021 US Open with birdies on the final two holes. Tiger Woods also won the annual tour stop five times on the South Course.",
+        "momentsZh": "二〇〇八年老虎·伍茲帶傷在此贏得美國公開賽，週一延長賽擊敗羅科·梅迪亞特。二〇二一年瓊·拉姆在最後兩洞連續抓鳥奪冠美國公開賽。伍茲也曾在此座南場五度贏得年度巡迴賽。",
+        "teamEn": "The Farmers Insurance Open called Torrey Pines home for decades before the PGA Tour folded it into the season-opening Sentry Championship for 2027. Phil Mickelson grew up minutes away and remains the crowd favourite each January. South Course daily play stays among the most prized tee times in American public golf.",
+        "teamZh": "農夫保險公開賽在此辦了多年，二〇二七年起賽季揭幕的哨兵錦標賽接手這座主場。菲爾·米克爾森自小在附近長大，每年一月仍是球迷最支持的在地球星。南場日常開球枱仍是美國公眾球場最難訂的時段之一。",
+        "visitEn": "Residents and visitors book South tee times through the city's golf reservation site up to a month ahead, with higher non-resident fees. South parking sits closest to the cliff-side closing holes.",
+        "visitZh": "市民與旅客可透過聖地牙哥高爾夫訂位網站提前一個月預約南場，非居民費率較高。想看懸崖邊收尾球洞，南場停車場步行最近。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Torrey_Pines_Golf_Course",
+          "https://en.wikipedia.org/wiki/2008_U.S._Open_(golf)",
+          "https://en.wikipedia.org/wiki/2021_U.S._Open_(golf)",
+          "https://en.wikipedia.org/wiki/Farmers_Insurance_Open"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-riviera",
+      "league": "Signature",
+      "name": "The Riviera Country Club",
+      "nameZh": "里維埃拉鄉村俱樂部",
+      "city": "Pacific Palisades",
+      "cityZh": "太平洋帕利塞茲",
+      "country": "US",
+      "lat": 34.046,
+      "lng": -118.502,
+      "opened": 1927,
+      "eventHereSince": 1929,
+      "par": 71,
+      "lengthYards": 7322,
+      "lengthNoteEn": "2027 Genesis Invitational setup",
+      "lengthNoteZh": "2027 創世邀請賽設定",
+      "designer": "George C. Thomas Jr., William P. Bell",
+      "designerZh": "喬治·托馬斯、威廉·貝爾",
+      "introEn": "Riviera's kikuyu fairways and barranca hazards frame the Genesis Invitational each February. Tiger Woods hosts the signature event on this Los Angeles canyon layout.",
+      "introZh": "里維埃拉以身旁溪溝與肯亞草球道聞名，每年二月舉辦創世邀請賽。老虎·伍茲在這座洛杉磯峽谷球場擔任邀請賽東道主。",
+      "wiki": "Riviera Country Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Riviera_Country_Club",
+      "lengthM": 6695,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-genesis"
+      ],
+      "detail": {
+        "historyEn": "George C Thomas and William P Bell carved Riviera into a Pacific Palisades canyon for the Los Angeles Athletic Club in 1927, and a 1938 Los Angeles Open here launched Byron Nelson's streak of eleven straight PGA Tour wins. The Genesis Invitational has kept world-class fields on these fairways each February since the modern era.",
+        "historyZh": "喬治·托馬斯與威廉·貝爾為洛杉磯運動俱樂部在太平洋帕利塞茲峽谷開挖里維埃拉鄉村俱樂部，球場一九二七年啟用。一九三八年洛杉磯公開賽上，拜倫·尼爾森在此展開連贏十一場 PGA Tour 的紀錄。現代賽事裡，創世邀請賽每年二月都把頂尖陣容帶回這些球道。",
+        "architectureEn": "Kikuyu grass fairways tumble past barranca washes, and Thomas's bunkers pinch the line on holes such as the par-4 10th. The tiny 6th green is entirely encircled by sand, and eucalyptus lines the property. The Genesis setup plays about 7,300 yards at par 71.",
+        "architectureZh": "里維埃拉球道為肯亞草，蜿蜒經過溪溝，托馬斯的沙坑在第 10 洞等位置夾擊球線。第 6 洞果嶺極小，四周幾乎全被沙坑包圍，園區還種滿尤加利。創世邀請賽設定約標準桿 71、7,300 碼。",
+        "momentsEn": "Ben Hogan's famous 1-iron into the 18th green helped him win the 1948 United States Open played here. Tiger Woods has won the Los Angeles event a record eight times. Max Homa and Hideki Matsuyama delivered recent hometown and international storylines.",
+        "momentsZh": "一九四八年美國公開賽，班·霍根在第 18 洞以知名的一號鐵桿攻果嶺並最終奪冠。老虎·伍茲八度贏得洛杉磯站，創下賽事紀錄。馬克斯·霍馬與松山英樹近年也分別寫下在地與亞洲選手的佳話。",
+        "teamEn": "Tiger Woods became tournament host when the event rebranded as the Genesis Invitational, steering proceeds to his TGR Foundation. The invitational stays an early-season elevated purse stop on the PGA Tour schedule. Riviera remains a private club, so the February tournament is the main public window.",
+        "teamZh": "賽事改版為創世邀請賽後，老虎·伍茲擔任東道主，收益支援 TGR 基金會。這項邀請賽是 PGA Tour 賽季初獎金加碼的重要一站。里維埃拉為私人俱樂部，二月賽事是一般球迷最主要的入場機會。",
+        "visitEn": "General play requires a member invitation, while the Genesis Invitational sells tickets and hospitality through the tournament site each winter. The canyon entrance is off Sunset Boulevard in Pacific Palisades.",
+        "visitZh": "日常下場需會員邀請，創世邀請賽則每年冬季透過賽事官網販售門票與款待方案。峽谷入口位於太平洋帕利塞茲的日落大道旁。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Riviera_Country_Club",
+          "https://en.wikipedia.org/wiki/Genesis_Invitational",
+          "https://en.wikipedia.org/wiki/Los_Angeles_Open"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-bay-hill",
+      "league": "Signature",
+      "name": "Arnold Palmer's Bay Hill Club & Lodge",
+      "nameZh": "阿諾·帕爾默灣山俱樂部",
+      "city": "Orlando",
+      "cityZh": "奧蘭多",
+      "country": "US",
+      "lat": 28.458,
+      "lng": -81.509,
+      "opened": 1961,
+      "eventHereSince": 1979,
+      "par": 72,
+      "lengthYards": 7466,
+      "lengthNoteEn": "2027 Arnold Palmer Invitational setup",
+      "lengthNoteZh": "2027 阿諾·帕爾默邀請賽設定",
+      "designer": "Dick Wilson; Rees Jones (2009 renovation)",
+      "designerZh": "迪克·威爾森；里斯·瓊斯（2009 年翻新）",
+      "introEn": "Bay Hill rolls through central Florida live oaks and serves as Arnold Palmer's lasting tournament home. The signature invitational plays firm, Bermuda fairways each March.",
+      "introZh": "灣山球場穿梭佛州中部橡樹林，是阿諾·帕爾默生前最掛唸的賽事基地。每年三月的頂級邀請賽在百慕大草球道上演。",
+      "wiki": "Bay Hill Club and Lodge",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bay_Hill_Club_and_Lodge",
+      "lengthM": 6827,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-arnold-palmer"
+      ],
+      "detail": {
+        "historyEn": "Dick Wilson shaped Bay Hill on former Florida citrus land in Orlando, and the club opened in 1961 before Arnold Palmer bought into the property. Palmer's Bay Hill Invitational began in 1979 and carried his name until the modern Arnold Palmer Invitational era. Rees Jones refreshed bunkers and greens in 2009 to keep the test current for tour pros.",
+        "historyZh": "迪克·威爾森在奧蘭多舊柑橘園上打造阿諾·帕爾默灣山俱樂部，一九六一年啟用，之後帕爾默成為球場主人。一九七九年起的灣山邀請賽承載帕爾默名號，演變為今日的阿諾·帕爾默邀請賽。里斯·瓊斯二〇〇九年翻新沙坑與果嶺，讓難度貼近年巡賽水準。",
+        "architectureEn": "Rolling Bermuda fairways weave through live oaks and lakes, with Wilson's bold green complexes punishing short approach shots. The long par-4 18th along the clubhouse lake closes tournaments. March setup stretches near 7,500 yards at par 72.",
+        "architectureZh": "灣山百慕大草球道穿梭橡樹與湖泊，威爾森果嶺群懲罰短打失誤。臨會館湖的長四桿第 18 洞是賽事終點。三月邀請賽設定約標準桿 72、近 7,500 碼。",
+        "momentsEn": "Tiger Woods won at Bay Hill a record nine times between 2000 and 2013. Phil Mickelson's final-round comeback in 2007 and Rory McIlroy's eight-shot win in 2012 stand out among modern champions. Palmer's statue greets players beside the 1st tee.",
+        "momentsZh": "老虎·伍茲二〇〇〇至二〇一三年在此九度奪冠，創邀請賽紀錄。菲爾·米克爾森二〇〇七年決賽輪逆轉與羅伊·麥克羅伊二〇一二年八桿大勝同樣經典。帕爾默雕像矗立第 1 洞發球檯旁迎送球員。",
+        "teamEn": "The Arnold Palmer Invitational is a designated elevated event and one of the last stops before the Masters each March. The Palmer family and Bay Hill staff keep Palmer's locker and memorabilia on display for players. Lodging packages tie into the on-site lodge for members and guests.",
+        "teamZh": "阿諾·帕爾默邀請賽為獎金升級賽，也是每年三月名人賽前的重點熱身。帕爾默家族與灣山團隊保留帕爾默衣櫃與紀念品供球員參觀。會館旅宿方案與園區飯店結合，服務會員與旅客。",
+        "visitEn": "Bay Hill is private, though limited guest play is possible with member sponsors and resort bookings. Arnold Palmer Invitational tickets release each winter through the PGA Tour ticket hub.",
+        "visitZh": "灣山為私人俱樂部，需會員引薦或住宿方案才能有限度下場。阿諾·帕爾默邀請賽門票每年冬季於 PGA Tour 售票平臺釋出。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bay_Hill_Club_and_Lodge",
+          "https://en.wikipedia.org/wiki/Arnold_Palmer_Invitational"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-harbour-town",
+      "league": "Signature",
+      "name": "Harbour Town Golf Links",
+      "nameZh": "海港城高爾夫林克斯",
+      "city": "Hilton Head Island",
+      "cityZh": "希爾頓黑德島",
+      "country": "US",
+      "lat": 32.139,
+      "lng": -80.813,
+      "opened": 1969,
+      "eventHereSince": 1969,
+      "par": 71,
+      "lengthYards": 7099,
+      "lengthNoteEn": "2027 RBC Heritage setup",
+      "lengthNoteZh": "2027 RBC 傳承賽設定",
+      "designer": "Pete Dye, Jack Nicklaus",
+      "designerZh": "皮特·戴、傑克·尼克勞斯",
+      "introEn": "Harbour Town Golf Links wraps a red-and-white lighthouse on Calibogue Sound. The RBC Heritage brings a post-Masters stop to this Sea Pines resort track each April.",
+      "introZh": "海港城林克斯環繞卡拉博格灣紅白燈塔，是海松度假村經典一環。RBC 傳承賽每年四月在名人賽後於此舉行。",
+      "wiki": "Harbour Town Golf Links",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Harbour_Town_Golf_Links",
+      "lengthM": 6491,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-rbc-heritage"
+      ],
+      "detail": {
+        "historyEn": "Pete Dye and Jack Nicklaus jointly routed Harbour Town Golf Links through Sea Pines plantation pines on Hilton Head Island in 1969, hosting the inaugural Heritage Classic that spring. The RBC Heritage has remained on the scorecard every April since. Dye's lighthouse beside the 18th green became the tournament's trademark image.",
+        "historyZh": "皮特·戴與傑克·尼克勞斯在海松度假村松林中共同規劃海港城高爾夫林克斯，一九六九年啟用。同年首屆傳承賽起，RBC 傳承賽年年在此舉行。戴在第 18 洞果嶺旁建的燈塔成為賽事標誌。",
+        "architectureEn": "Narrow Bermuda fairways demand precision, with small crowned greens and pot bunkers typical of a Lowcountry links. Live oaks frame the watery par-4 18th finishing beside Calibogue Sound. The April setup plays about 7,100 yards at par 71.",
+        "architectureZh": "海港城球道窄、百慕大草，小皇冠果嶺與罐形沙坑帶低地林克斯味道。活橡樹框住臨卡拉博格灣收尾的第 18 洞四桿洞。四月賽事設定約標準桿 71、7,100 碼。",
+        "momentsEn": "Arnold Palmer won the inaugural Heritage Classic here. Davis Love III owns five RBC Heritage titles, tying the tournament record. Maverick McNealy's 2025 playoff win continued a streak of close finishes on the 18th harbor hole.",
+        "momentsZh": "阿諾·帕爾默贏得首屆傳承賽。戴維斯·拉夫三世五度奪冠，平賽事紀錄。二〇二五年麥佛瑞克·麥克尼利延長賽勝出，延續第 18 港灣洞激戰傳統。",
+        "teamEn": "The RBC Heritage is the PGA Tour's traditional stop the week after the Masters, drawing stars who want a relaxed island test. Sea Pines residents manage access through the plantation's security gates. Charity proceeds support Hilton Head community programs each April.",
+        "teamZh": "RBC 傳承賽是名人賽後一週的固定島嶼站，吸引想放鬆應戰的球星。海松住戶經園區門禁進入海港城區域。每年四月慈善收益回饋希爾頓黑德社區計畫。",
+        "visitEn": "Public tee times require a Sea Pines resort stay or guest pass, and the lighthouse viewing area fills during tournament week. Bikes are the easiest way to reach the course inside the plantation.",
+        "visitZh": "想下場需預訂海松度假村或使用訪客證，賽事週燈塔觀景區人潮擁擠。園區內騎腳踏車是往返海港城最方便的方式。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Harbour_Town_Golf_Links",
+          "https://en.wikipedia.org/wiki/RBC_Heritage"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-muirfield-village",
+      "league": "Signature",
+      "name": "Muirfield Village Golf Club",
+      "nameZh": "繆爾菲爾德村高爾夫俱樂部",
+      "city": "Dublin",
+      "cityZh": "都柏林",
+      "country": "US",
+      "lat": 40.073,
+      "lng": -83.141,
+      "opened": 1974,
+      "eventHereSince": 1976,
+      "par": 72,
+      "lengthYards": 7533,
+      "lengthNoteEn": "2027 Memorial Tournament setup",
+      "lengthNoteZh": "2027 紀念賽設定",
+      "designer": "Jack Nicklaus",
+      "designerZh": "傑克·尼克勞斯",
+      "introEn": "Muirfield Village is Jack Nicklaus's laboratory in Ohio, built to recall the Open layout in Scotland. The Memorial Tournament honors golf legends on these rolling fairways each late May.",
+      "introZh": "繆爾菲爾德村是尼克勞斯在俄亥俄打造的球場，致敬蘇格蘭公開賽格局。每年五月下旬的紀念賽在此向高爾夫傳奇致敬。",
+      "wiki": "Muirfield Village",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muirfield_Village",
+      "lengthM": 6888,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-memorial"
+      ],
+      "detail": {
+        "historyEn": "Jack Nicklaus designed Muirfield Village in suburban Dublin, Ohio, naming it for the Scottish club where he won his first Open Championship, and it opened in 1974. The Memorial Tournament debuted in 1976 to honour golf's legends and raise Midwest children's hospital funds. Nicklaus has tweaked bunkers and tees for decades to keep the layout tournament sharp.",
+        "historyZh": "傑克·尼克勞斯在俄亥俄州都柏林郊區設計繆爾菲爾德村高爾夫俱樂部，名字取自他首奪英國公開賽的蘇格蘭球場，一九七四年啟用。一九七六年首屆紀念賽向高爾夫傳奇致敬，並為中西區兒童醫院募款。尼克勞斯數十年來持續調整沙坑與發球檯，維持賽事難度。",
+        "architectureEn": "The routing flows through mature hardwoods with Nicklaus's glacier-formed ridges creating uneven lies. Large greens accept bold iron play yet shed shots that miss the proper tier. The Memorial setup stretches past 7,500 yards at par 72 each May.",
+        "architectureZh": "繆爾菲爾德村球道穿梭在茂密硬木林，冰河地形造就尼克勞斯招牌的起伏站位。大果嶺容許強攻，卻會把打錯層級的球推向坡外。五月紀念賽設定超過標準桿 72、7,500 碼。",
+        "momentsEn": "Nicklaus won the first two Memorial Tournaments in 1976 and 1977. Tiger Woods posted a tournament-record total in 2000 and returned to win again in 2012. Scottie Scheffler captured multiple recent titles on the high, fast spring fairways.",
+        "momentsZh": "尼克勞斯一九七六、一九七七年贏得頭兩屆紀念賽。老虎·伍茲二〇〇〇年寫下賽事紀錄總桿，二〇一二年再度奪冠。史考蒂·薛夫勒近年也在快乾的春季球道上多次封王。",
+        "teamEn": "The Memorial Tournament is a designated event on the PGA Tour calendar, with Jack Nicklaus hosting each May. Honorary chairs rotate among major champions, and the tournament funds Nationwide Children's Hospital projects. The on-site Muirfield clubhouse displays Nicklaus major trophies and design sketches.",
+        "teamZh": "紀念賽是 PGA Tour 獎金升級賽，每年五月由尼克勞斯親自主持。榮譽主席輪替重大冠軍，收益支援 Nationwide 兒童醫院計畫。會館展出尼克勞斯大滿貫獎盃與設計草圖。",
+        "visitEn": "Muirfield Village is private, but Memorial Tournament tickets and weekly badges go on sale each spring through the event website. Parking trams run from county lots to the main spectator mounds behind the 18th green.",
+        "visitZh": "繆爾菲爾德村為私人俱樂部，紀念賽門票與週票每年春天於官網開賣。接駁車從郡立停車場載球迷至第 18 洞果嶺後的觀賽土丘。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Muirfield_Village",
+          "https://en.wikipedia.org/wiki/Memorial_Tournament"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-tpc-river-highlands",
+      "league": "Signature",
+      "name": "TPC River Highlands",
+      "nameZh": "TPC河高地球場",
+      "city": "Cromwell",
+      "cityZh": "克倫威爾",
+      "country": "US",
+      "lat": 41.632,
+      "lng": -72.684,
+      "opened": 1984,
+      "eventHereSince": 1984,
+      "par": 70,
+      "lengthYards": 6841,
+      "lengthNoteEn": "2027 Travelers Championship setup",
+      "lengthNoteZh": "2027 旅行者錦標賽設定",
+      "designer": "Pete Dye; Bobby Jones Design restoration",
+      "designerZh": "皮特·戴；鮑比·瓊斯設計修復",
+      "introEn": "TPC River Highlands sits in the Connecticut River valley and rewards accurate iron play. The Travelers Championship ends June with a signature purse on this TPC layout.",
+      "introZh": "TPC河高地坐落康乃狄克河谷，考驗鐵桿精準度。六月底的旅行者錦標賽在這座 TPC 球場以高獎金收束初夏賽程。",
+      "wiki": "TPC River Highlands",
+      "sourceUrl": "https://en.wikipedia.org/wiki/TPC_River_Highlands",
+      "lengthM": 6255,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-travelers"
+      ],
+      "detail": {
+        "historyEn": "Pete Dye routed the Hartford Golf Club through the Connecticut River valley, and the track became TPC River Highlands when it joined the Tournament Players Club network in 1984. The Greater Hartford Open moved in the same year and later became the Travelers Championship. Fairway bunkers were trimmed ahead of the 2016 redesign to encourage aggressive play.",
+        "historyZh": "皮特·戴在康乃狄克河谷規劃哈特福德高爾夫俱樂部，一九八四年加入 TPC 體系後成為 TPC河高地球場。同年大哈特福公開賽遷入，後來改名旅行者錦標賽。二〇一六年改版前削掉部分球道沙坑，鼓勵積極攻略。",
+        "architectureEn": "The course is a parkland layout with modest elevation, smallish greens and the river lurking on several holes. The short par-4 15th and reachable par-4 18th produce late-week birdie flurries. Travelers setups play near 6,800 yards at par 70.",
+        "architectureZh": "TPC河高地是起伏不大的公園式球場，果嶺偏小，多洞臨河。短四桿第 15 洞與可攻的第 18 洞四桿洞常在週末掀起抓鳥潮。旅行者賽設定約標準桿 70、6,800 碼。",
+        "momentsEn": "Ken Green's bunker explosion on the 18th sealed the 1989 NEC title, a signature Travelers moment. Jordan Spieth's playoff win in 2017 and Rory McIlroy's 2024 eight-shot romp showed the course's scoring range. Patrick Cantlay has claimed multiple titles in Cromwell.",
+        "momentsZh": "一九八九年肯·格林在第 18 洞沙坑神救，成為旅行者賽經典畫面。二〇一七年喬丹·史皮斯延長賽勝出，二〇二四年羅伊·麥克羅伊八桿大勝展現高低分差距。帕特里克·坎特雷也在克倫威爾多次奪冠。",
+        "teamEn": "The Travelers Championship is Connecticut's stop on the PGA Tour each June, ending the early-summer swing before the majors resume. TPC River Highlands remains a public course with member and daily-fee options outside tournament week. Proceeds support local charities through the Travelers umbrella.",
+        "teamZh": "旅行者錦標賽是每年六月康乃狄克站的 PGA Tour 賽事，銜接初夏賽程。非賽事週 TPC河高地仍開放會員與一日旅客擊球。收益透過旅行者公司慈善計畫回饋在地。",
+        "visitEn": "Daily tee times release online for TPC River Highlands when the course is not hosting the championship. Travelers week uses shuttles from Rentschler Field lots in East Hartford.",
+        "visitZh": "非錦標賽週可線上預約 TPC河高地開球時間。旅行者賽週接駁車自東哈特福德 Rentschler 停車場出發。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/TPC_River_Highlands",
+          "https://en.wikipedia.org/wiki/Travelers_Championship"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-tpc-southwind",
+      "league": "Playoffs",
+      "name": "TPC Southwind",
+      "nameZh": "TPC南風球場",
+      "city": "Memphis",
+      "cityZh": "曼菲斯",
+      "country": "US",
+      "lat": 35.056,
+      "lng": -89.782,
+      "opened": 1989,
+      "eventHereSince": 1989,
+      "par": 70,
+      "lengthYards": 7538,
+      "lengthNoteEn": "2027 FedEx St. Jude Championship setup",
+      "lengthNoteZh": "2027 聯邦快遞聖裘德錦標賽設定",
+      "designer": "Ron Prichard (2005 redesign)",
+      "designerZh": "榮·普里查德（2005 年改版）",
+      "introEn": "TPC Southwind is a tree-lined parkland test east of Memphis. It opens the FedExCup Playoffs as the FedEx St. Jude Championship each August.",
+      "introZh": "TPC南風是曼菲斯東側樹蔭公園式球場。每年八月以聯邦快遞聖裘德錦標賽揭開聯邦快遞盃季後賽。",
+      "wiki": "TPC Southwind",
+      "sourceUrl": "https://en.wikipedia.org/wiki/TPC_Southwind",
+      "lengthM": 6893,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-fedex-st-jude"
+      ],
+      "detail": {
+        "historyEn": "TPC Southwind opened in 1989 east of Memphis on former cotton fields, becoming the permanent home of what is now the FedEx St Jude Championship. Ron Prichard reworked bunkers and lengths in 2005 ahead of the course's first WGC event. The tournament became the opening playoff leg when the FedExCup format launched.",
+        "historyZh": "TPC南風球場一九八九年在曼菲斯東側舊棉田上啟用，成為現今聯邦快遞聖裘德錦標賽的固定主場。榮·普里查德二〇〇五年調整沙坑與洞長，迎接首場 WGC 賽事。聯邦快遞盃季後賽推行後，這裡成為季後賽揭幕站。",
+        "architectureEn": "Mature pines and water hazards frame narrow Bermuda fairways typical of Memphis parkland designs. The par-3 14th over water and the risk-reward par-5 16th decide many championships. Playoff event setups stretch beyond 7,500 yards at par 70.",
+        "architectureZh": "TPC南風有曼菲斯公園式球場特色：老松夾道、百慕大草球道狹窄且多水障。越水三桿第 14 洞與可博的五桿第 16 洞常決定冠軍。季後賽設定標準桿 70、總長逾 7,500 碼。",
+        "momentsEn": "Dustin Johnson set the 54-hole scoring record when he won the 2020 FedEx playoff opener here. Justin Thomas and Rory McIlroy have each captured multiple titles at Southwind. St Jude Children's Research Hospital partnerships surround every August week.",
+        "momentsZh": "二〇二〇年達斯汀·約翰遜以 54 洞低桿紀錄贏得聯邦快遞季後賽開幕戰。賈斯汀·托馬斯與羅伊·麥克羅伊也都曾在南風多次奪冠。每年八月賽事與聖裘德兒童研究醫院合作募款。",
+        "teamEn": "The FedEx St Jude Championship is the first FedExCup Playoffs event, granting a 2,000-point boost toward the season title. FedEx and St Jude branding fills the grounds, with players visiting hospital families during the week. TPC Southwind operates as a private club between championship years.",
+        "teamZh": "聯邦快遞聖裘德錦標賽是聯邦快遞盃季後賽首戰，冠軍可獲兩千分積分衝刺年度第一。場內充滿聯邦快遞與聖裘德標誌，球員賽間也會探視病童。非賽事年 TPC南風以私人俱樂部運作。",
+        "visitEn": "Tournament tickets and hospitality packages sell through the FedEx St Jude Championship site each summer. Spectators enter off PGA Tour Boulevard with rideshare lots on the north side.",
+        "visitZh": "夏季可於聯邦快遞聖裘德錦標賽官網購買門票與款待方案。球迷從 PGA Tour 大道入場，北側有共乘停車區。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/TPC_Southwind",
+          "https://en.wikipedia.org/wiki/FedEx_St._Jude_Championship"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-liberty-national",
+      "league": "Playoffs",
+      "name": "Liberty National Golf Club",
+      "nameZh": "自由國家高爾夫俱樂部",
+      "city": "Jersey City",
+      "cityZh": "澤西市",
+      "country": "US",
+      "lat": 40.697,
+      "lng": -74.067,
+      "opened": 2006,
+      "eventHereSince": 2009,
+      "par": 72,
+      "lengthYards": 7425,
+      "lengthNoteEn": "2027 BMW Championship setup",
+      "lengthNoteZh": "2027 BMW錦標賽設定",
+      "designer": "Tom Kite, Bob Cupp",
+      "designerZh": "湯姆·凱特、鮑勃·卡普",
+      "introEn": "Liberty National overlooks the Manhattan skyline across New York Harbor. The 2027 BMW Championship returns the FedExCup Playoffs to this harbor-side layout.",
+      "introZh": "自由國家球場眺望紐約港對岸的曼哈頓天際線。2027 年 BMW 錦標賽讓季後賽重返這座港邊球場。",
+      "wiki": "Liberty National Golf Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Liberty_National_Golf_Club",
+      "lengthM": 6789,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-bmw-championship"
+      ],
+      "detail": {
+        "historyEn": "Tom Kite and Bob Cupp built Liberty National on a Hudson River landfill in Jersey City, and the course opened in 2006 with Manhattan skyline views. The PGA Tour's BMW Championship came here in 2009 and returned for the 2019 Northern Trust playoff event. Liberty hosts the BMW Championship again in 2027 as part of the FedExCup Playoffs.",
+        "historyZh": "湯姆·凱特與鮑勃·卡普在澤西市哈德遜河填海地上建造自由國家高爾夫俱樂部，二〇〇六年啟用，可遠眺曼哈頓天際線。PGA Tour 的 BMW 錦標賽二〇〇九年首次來此，二〇一九年北信託季後賽也辦過一屆。二〇二七年 BMW 錦標賽再度回到這座港邊球場。",
+        "architectureEn": "Fairways sweep between freshwater lakes and sandy waste areas, with forced carries from tee to green on several holes. The par-3 14th green sits closest to the Statue of Liberty sightline. Championship setups play about 7,400 yards at par 72.",
+        "architectureZh": "自由國家球道在淡水湖與沙荒地間穿梭，多洞需強制越水開球。三桿第 14 洞果嶺最靠近自由女神像視線。錦標賽設定約標準桿 72、7,400 碼。",
+        "momentsEn": "Tiger Woods won the inaugural tour event at Liberty National in 2009. Justin Thomas captured the 2019 Northern Trust in a playoff over Patrick Cantlay. International players often cite the helicopter approach past New York Harbor as a thrill.",
+        "momentsZh": "老虎·伍茲二〇〇九年贏得自由國家首屆巡迴賽。賈斯汀·托馬斯二〇一九年北信託延長賽擊敗帕特里克·坎特雷奪冠。國際球員常說搭直升機掠過紐約港的抵達過程令人難忘。",
+        "teamEn": "The BMW Championship brings one of the FedExCup Playoffs events to the New York metro crowd each cycle it is scheduled here. Liberty National is a private club with a commuter-ferry dock for members. Corporate hospitality looks toward Lower Manhattan across the harbor.",
+        "teamZh": "BMW 錦標賽每次排定在此，就把聯邦快遞盃季後賽帶給紐約都會區球迷。自由國家為私人俱樂部，會員可乘通勤渡輪進場。企業款待區眺望港對岸的下曼哈頓。",
+        "visitEn": "Liberty National is invitation-only for golf, so championship week tickets are the primary visitor access. Shuttle buses run from Hudson Bergen Light Rail stations during the BMW.",
+        "visitZh": "自由國家打球需受邀，BMW 錦標賽週門票是一般旅客主要入場方式。BMW 週有接駁車往返哈德遜輕軌站。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Liberty_National_Golf_Club",
+          "https://en.wikipedia.org/wiki/BMW_Championship_(PGA_Tour)"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-east-lake",
+      "league": "Playoffs",
+      "name": "East Lake Golf Club",
+      "nameZh": "東湖高爾夫俱樂部",
+      "city": "Atlanta",
+      "cityZh": "亞特蘭大",
+      "country": "US",
+      "lat": 33.742,
+      "lng": -84.304,
+      "opened": 1908,
+      "eventHereSince": 2005,
+      "par": 70,
+      "lengthYards": 7346,
+      "lengthNoteEn": "2027 Tour Championship setup",
+      "lengthNoteZh": "2027 巡迴錦標賽設定",
+      "designer": "Tom Bendelow; Rees Jones (restoration)",
+      "designerZh": "湯姆·本德洛；里斯·瓊斯（修復）",
+      "introEn": "East Lake in Atlanta is where Bobby Jones learned the game and where the FedExCup season now ends. The Tour Championship crowns the PGA Tour champion on this restored Donald Ross routing.",
+      "introZh": "亞特蘭大東湖是鮑比·瓊斯學球之地，如今也是聯邦快遞盃賽季終點。巡迴錦標賽在修復後的唐納德·羅斯路線上決定年度冠軍。",
+      "wiki": "East Lake Golf Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/East_Lake_Golf_Club",
+      "lengthM": 6717,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-tour-championship"
+      ],
+      "detail": {
+        "historyEn": "Tom Bendelow laid out East Lake Golf Club in Atlanta for the East Lake Land Company, and the course opened in 1908 before Donald Ross reworked it in 1913. Bobby Jones learned to play on these fairways, and Rees Jones led a modern restoration that returned the layout to Ross features. The Tour Championship moved here permanently in 2005 as the FedExCup finale.",
+        "historyZh": "湯姆·本德洛為東湖土地公司設計亞特蘭大東湖高爾夫俱樂部，一九〇八年啟用，唐納德·羅斯一九一三年改修。鮑比·瓊斯在此學球，里斯·瓊斯後來主持修復，找回羅斯格局。巡迴錦標賽自二〇〇五年固定在此作為聯邦快遞盃決戰。",
+        "architectureEn": "The reversed-nine routing climbs to the clubhouse on the par-3 6th island green and the lake-front closing holes. Bermuda fairways and sloped Ross greens reward precise iron play. The Tour Championship uses a staggered-start format on the final round at about 7,300 yards, par 70.",
+        "architectureZh": "東湖採逆轉九洞設計，第 6 洞島果嶺與臨湖收尾洞爬升回會館。百慕大草球道搭配羅斯斜面果嶺，考驗鐵桿落點。巡迴錦標賽決賽輪採錯開開球，設定約標準桿 70、7,300 碼。",
+        "momentsEn": "Vijay Singh captured the 2002 Tour Championship and Tiger Woods won the first FedExCup here in 2007. Rory McIlroy's 2016 FedEx-clinching win and Scottie Scheffler's 2024 title continued East Lake's spotlight. A Bobby Jones memorial sits near the practice range.",
+        "momentsZh": "維傑·辛格二〇〇二年贏得巡迴錦標賽，老虎·伍茲二〇〇七年在此拿下首屆聯邦快遞盃。羅伊·麥克羅伊二〇一六年封王與史考蒂·薛夫勒二〇二四年奪冠延續東湖熱度。練習場旁有鮑比·瓊斯紀念設施。",
+        "teamEn": "Only the top thirty FedExCup points earners start the Tour Championship, and the staggered start assigns starting scores based on standings. East Lake Foundation uses tournament proceeds to revitalize the surrounding Atlanta neighborhood. The club remains private except during the late-August championship.",
+        "teamZh": "僅聯邦快遞盃前三十名進入巡迴錦標賽，決賽輪依積分錯開起點桿數。東湖基金會把賽事收益投入亞特蘭大周邊社區更新。俱樂部平日不對外，僅八月錦標賽週開放球迷。",
+        "visitEn": "Tour Championship tickets sell through the PGA Tour each summer, with practice-round access included on select days. Parking is distributed to lots around the East Lake neighborhood with MARTA bus connections.",
+        "visitZh": "巡迴錦標賽門票每年夏天於 PGA Tour 平臺販售，部分日子開放練習日。停車場散佈東湖社區，可轉乘 MARTA 巴士進場。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/East_Lake_Golf_Club",
+          "https://en.wikipedia.org/wiki/Tour_Championship"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-renaissance-club",
+      "league": "CoSanction",
+      "name": "The Renaissance Club",
+      "nameZh": "文藝復興俱樂部",
+      "city": "North Berwick",
+      "cityZh": "北貝里克",
+      "country": "GB",
+      "lat": 56.043,
+      "lng": -2.786,
+      "opened": 2008,
+      "eventHereSince": 2019,
+      "par": 71,
+      "lengthYards": 7231,
+      "lengthNoteEn": "2027 Genesis Scottish Open setup",
+      "lengthNoteZh": "2027 創世蘇格蘭公開賽設定",
+      "designer": "Tom Doak",
+      "designerZh": "湯姆·多克",
+      "introEn": "The Renaissance Club is a modern links on the Firth of Forth beside North Berwick. It hosts the Genesis Scottish Open, co-sanctioned by the PGA Tour and DP World Tour in July.",
+      "introZh": "文藝復興俱樂部位於福斯灣畔、北貝里克旁，是現代林克斯球場。七月舉辦由 PGA Tour 與 DP World Tour 共同認證的創世蘇格蘭公開賽。",
+      "wiki": "The Renaissance Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Renaissance_Club",
+      "lengthM": 6612,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-scottish-open"
+      ],
+      "detail": {
+        "historyEn": "Tom Doak routed the Renaissance Club along the Firth of Forth shoreline beside North Berwick, and the private links opened in 2008. The club agreed to host the Scottish Open when the event needed a modern links with space for grandstands. Genesis became title sponsor as the tournament joined the PGA Tour and DP World Tour schedules in 2023.",
+        "historyZh": "湯姆·多克在北貝里克旁沿福斯灣海岸規劃文藝復興俱樂部，這座私人林克斯二〇〇八年啟用。蘇格蘭公開賽需要現代林克斯與看台空間時，文藝復興便承接賽事。創世公司成為冠名贊助，二〇二三起賽事同步列入 PGA Tour 與 DP World Tour。",
+        "architectureEn": "Greens sit on natural dunes with views across to Muirfield and the Bass Rock seabird colony. Doak kept turf edges crisp and wind exposure high, so club selection shifts hourly. Tournament setups land near 7,200 yards at par 71.",
+        "architectureZh": "文藝復興俱樂部果嶺落在沙丘上，可遠眺繆爾菲爾德與巴斯岩海鳥島。多克維持草線銳利、受風面大，球桿選擇隨時刻變化。大賽設定約標準桿 71、7,200 碼。",
+        "momentsEn": "Viktor Hovland won the first Scottish Open hosted here in 2019. Collin Morikawa's 2021 victory came a week before he won the Open Championship at Royal St George's. Xander Schauffele and Rory McIlroy traded late birdies in the 2023 Genesis Scottish Open.",
+        "momentsZh": "維克多·霍夫蘭二〇一九年在文藝復興贏得首屆蘇格蘭公開賽。柯林·莫里卡二〇二一年勝出後一週即在皇家聖喬治奪英國公開賽。二〇二三年創世蘇格蘭公開賽，謝德·紹斐勒與羅伊·麥克羅伊決賽輪互飆抓鳥。",
+        "teamEn": "The Genesis Scottish Open is co-sanctioned, giving PGA Tour members a links tune-up before the Open Championship. Renaissance operates as an extremely private membership, lending the course only for tournament weeks. Scottish football flags and North Berwick rail links bring locals into the gallery.",
+        "teamZh": "創世蘇格蘭公開賽雙重認證，讓 PGA Tour 選手在英國公開賽前適應林克斯。文藝復興俱樂部會員極少，僅賽事週出借球場。北貝里克火車站在地與足球旗幟為當地球迷提供便利。",
+        "visitEn": "Public tickets for the Genesis Scottish Open release each spring on the DP World Tour site. Walking from North Berwick station takes about twenty minutes to the spectator village.",
+        "visitZh": "創世蘇格蘭公開賽門票每年春天於 DP World Tour 網站開賣。從北貝里克車站步行約二十分鐘可到觀眾村。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Renaissance_Club",
+          "https://en.wikipedia.org/wiki/Scottish_Open_(golf)"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-wentworth",
+      "league": "DpWorldTour",
+      "name": "Wentworth Club, West Course",
+      "nameZh": "溫特沃思俱樂部西場",
+      "city": "Virginia Water",
+      "cityZh": "維吉尼亞沃特",
+      "country": "GB",
+      "lat": 51.383,
+      "lng": -0.593,
+      "opened": 1924,
+      "eventHereSince": 1984,
+      "par": 72,
+      "lengthYards": 7267,
+      "lengthNoteEn": "2027 BMW PGA Championship setup",
+      "lengthNoteZh": "2027 BMW PGA錦標賽設定",
+      "designer": "Harry Colt; Ernie Els (2010 redesign)",
+      "designerZh": "哈利·科爾特；厄尼·艾爾斯（2010 年改版）",
+      "introEn": "Wentworth's West Course in Surrey is the long-time home of the BMW PGA Championship. The DP World Tour Rolex Series event anchors the European spring on tree-lined fairways.",
+      "introZh": "薩里郡溫特沃思西場長年舉辦 BMW PGA 錦標賽。這項 DP World Tour 勞力士系列賽在林蔭球道為歐洲賽季定下基調。",
+      "wiki": "Wentworth Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wentworth_Club",
+      "lengthM": 6645,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-bmw-pga"
+      ],
+      "detail": {
+        "historyEn": "Harry Colt designed the West Course at Wentworth Club in the Surrey heathland west of London, and it opened in 1924. Ernie Els rebuilt the West Course bunkers and greens in 2010 ahead of modern BMW PGA Championship setups. The European circuit has crowned its champions on these fairways since the mid-1980s.",
+        "historyZh": "哈利·科爾特在倫敦西側薩里荒原上設計溫特沃思俱樂部西場，一九二四年啟用。厄尼·艾爾斯二〇一〇年重建西場沙坑與果嶺，迎接現代 BMW PGA 錦標賽設定。自一九八○年代中期起，歐洲巡迴賽多次在此決定冠軍。",
+        "architectureEn": "Heathland fairways run through pine and birch with Colt's square-edged bunkers guarding long approaches. The par-5 17th and tight par-4 18th close the championship loop beside the clubhouse lawn. Rolex Series setups stretch near 7,300 yards at par 72.",
+        "architectureZh": "溫特沃思西場球道穿過松木與樺樹荒地，科爾特方正沙坑守護長鐵進攻。五桿第 17 洞與窄四桿第 18 洞在會館草坪旁收尾。勞力士系列設定約標準桿 72、7,300 碼。",
+        "momentsEn": "Seve Ballesteros won five BMW PGA titles at Wentworth, electrifying European galleries. Paul Casey won three in a row from 2009 to 2011 after the Els renovation. Olivier Rozner became the first French winner in 2025 with a closing 64.",
+        "momentsZh": "塞維·巴列斯特羅斯在溫特沃思五度贏得 BMW PGA，點燃歐洲球迷。保羅·凱西在艾爾斯翻新後二〇〇九至二〇一一年實現三連霸。二〇二五年奧利維耶·羅澤納以收尾 64 桿成為首位法國冠軍。",
+        "teamEn": "The BMW PGA Championship anchors the DP World Tour Rolex Series each May. Wentworth members split time between the West, East and Edinburgh courses inside the estate. The clubhouse lawn hosts trophy presentations and player clinics during championship week.",
+        "teamZh": "BMW PGA 錦標賽是每年五月 DP World Tour 勞力士系列的重頭戲。溫特沃思會員可輪流使用莊園內西、東與愛丁堡三座球場。賽事週會館草坪舉行頒獎與球員教學活動。",
+        "visitEn": "BMW PGA tickets and hospitality sell on the DP World Tour ticket portal each spring. Parking fields sit along the A30 with shuttles to the main entrance near Virginia Water.",
+        "visitZh": "BMW PGA 門票與款待於春天在 DP World Tour 售票網上架。A30 公路旁有停車區，接駁車往維吉尼亞沃特主入口。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wentworth_Club",
+          "https://en.wikipedia.org/wiki/BMW_PGA_Championship"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-jumeirah-earth",
+      "league": "DpWorldTour",
+      "name": "Jumeirah Golf Estates, Earth Course",
+      "nameZh": "朱美拉高爾夫莊園地球場",
+      "city": "Dubai",
+      "cityZh": "杜拜",
+      "country": "AE",
+      "lat": 25.019,
+      "lng": 55.172,
+      "opened": 2009,
+      "eventHereSince": 2009,
+      "par": 72,
+      "lengthYards": 7548,
+      "lengthNoteEn": "2027 DP World Tour Championship setup",
+      "lengthNoteZh": "2027 DP World Tour 錦標賽設定",
+      "designer": "Greg Norman Golf Course Design",
+      "designerZh": "葛瑞格·諾曼高爾夫設計",
+      "introEn": "The Earth Course at Jumeirah Golf Estates closes the DP World Tour season in Dubai. Its dramatic bunkering and finales host the DP World Tour Championship each November.",
+      "introZh": "朱美拉山莊地球場在杜拜為 DP World Tour 賽季畫下句點。誇張沙坑與終洞設計每年十一月承辦 DP World Tour 錦標賽。",
+      "wiki": "Jumeirah Golf Estates",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jumeirah_Golf_Estates",
+      "lengthM": 6902,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-dp-world-tour-championship"
+      ],
+      "detail": {
+        "historyEn": "Greg Norman's team sculpted the Earth Course through former desert scrub at Jumeirah Golf Estates in Dubai near the end of the 2000s. The course immediately became the home of the season-ending DP World Tour Championship. Tour officials lengthened landing zones as Dubai pros kept adding distance.",
+        "historyZh": "葛瑞格·諾曼團隊在杜拜朱美拉山莊舊沙漠灌叢上塑造地球場，二十一世紀初落成。球場隨即成為 DP World Tour 年終總決賽主場。隨球員距離增加，巡迴賽單位也逐步加長落球區。",
+        "architectureEn": "Dramatic bunkers shaped like continents and fast double-cut fairways define the Earth Course look. Water steps into play on the closing stretch, including the risky par-5 18th. Finale setups exceed 7,500 yards at par 72.",
+        "architectureZh": "朱美拉高爾夫莊園地球場以大洲造型沙坑與雙層剪草快球道聞名。收官幾洞有水障夾擊，包含可博的五桿第 18 洞。年終賽設定超過標準桿 72、7,500 碼。",
+        "momentsEn": "Henrik Stenson and Jon Rahm produced record-low totals in back-to-back 2016 and 2017 Dubai finales. Rory McIlroy's 2012 eight-shot win clinched his first Race to Dubai title. Night-time laser shows accompany the trophy ceremony each November.",
+        "momentsZh": "二〇一六年與二〇一七年杜拜年終賽，亨利克·斯滕森與瓊·拉姆寫下低桿紀錄。羅伊·麥克羅伊二〇一二年八桿大勝，首度贏得杜拜賽季第一名。每年十一月頒獎搭配夜間雷射表演。",
+        "teamEn": "The DP World Tour Championship distributes the bonus pool to the top performers after fifty-four holes on Earth. Fire and Earth courses share the Jumeirah Golf Estates clubhouse and academy. Dubai Sports City shuttles connect the estate to downtown hotels during finale week.",
+        "teamZh": "DP World Tour 錦標賽在地球場打完五十四洞後分配獎金池。火場與地球場共用朱美拉山莊會館與學院。年終週有接駁車連接杜拜運動城與市區飯店。",
+        "visitEn": "Resort guests can book Earth tee times when the course is not closed for the championship. DP World Tour Championship tickets include access to the season-finale concert village.",
+        "visitZh": "非錦標賽週度假村旅客可預約地球場開球。DP World Tour 錦標賽門票含年終賽事音樂村入場。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Jumeirah_Golf_Estates",
+          "https://en.wikipedia.org/wiki/DP_World_Tour_Championship"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-emirates-golf-club",
+      "league": "DpWorldTour",
+      "name": "Emirates Golf Club, Majlis Course",
+      "nameZh": "阿聯酋高爾夫俱樂部議事場",
+      "city": "Dubai",
+      "cityZh": "杜拜",
+      "country": "AE",
+      "lat": 25.088,
+      "lng": 55.156,
+      "opened": 1988,
+      "eventHereSince": 1989,
+      "par": 72,
+      "lengthYards": 7445,
+      "lengthNoteEn": "2027 Hero Dubai Desert Classic setup",
+      "lengthNoteZh": "2027 英雄杜拜沙漠經典賽設定",
+      "designer": "Karl Litten",
+      "designerZh": "卡爾·利滕",
+      "introEn": "Emirates Golf Club's Majlis Course was the Middle East's first grass tournament course. It opens the DP World Tour season with the Hero Dubai Desert Classic in January.",
+      "introZh": "阿聯酋俱樂部議事場是中東第一座草地錦標賽球場。每年一月以英雄杜拜沙漠經典賽揭開 DP World Tour 序幕。",
+      "wiki": "Emirates Golf Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Emirates_Golf_Club",
+      "lengthM": 6808,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-dubai-desert"
+      ],
+      "detail": {
+        "historyEn": "Karl Litten's Majlis Course opened at Emirates Golf Club in 1988 as the first full-grass championship layout in the Middle East. The Hero Dubai Desert Classic joined the European circuit in 1989 and later became a DP World Tour Rolex Series stop. Night lighting installed in 2016 allows twilight rounds on the Majlis.",
+        "historyZh": "卡爾·利滕設計的議事場於一九八八年在阿聯酋高爾夫俱樂部啟用，是中東首座完整草地錦標賽球場。英雄杜拜沙漠經典賽一九八九年加入歐洲賽程，後成 DP World Tour 勞力士系列站。二〇一六年裝設夜間照明，議事場可打黃昏球。",
+        "architectureEn": "Bermuda fairways weave past lakes and date palms with downtown Dubai towers as backdrop. The par-5 18th along the club lake often decides the Desert Classic. January setups play near 7,450 yards at par 72.",
+        "architectureZh": "阿聯酋高爾夫俱樂部議事場百慕大草球道繞湖穿過椰棗樹，背景是杜拜天樓。臨會館湖的五桿第 18 洞常決定沙漠經典賽冠軍。一月賽事設定約標準桿 72、7,450 碼。",
+        "momentsEn": "Ernie Els won three consecutive Desert Classics in the early 1990s. Tiger Woods and Rory McIlroy have captured multiple titles on the Majlis. Bryson DeChambeau's 2024 playoff win showcased how firm desert fairways run out.",
+        "momentsZh": "厄尼·艾爾斯九○年代初在議事場三連霸沙漠經典賽。老虎·伍茲與羅伊·麥克羅伊也都多次在此奪冠。二〇二四年布萊森·德尚博延長賽勝出，展現沙漠硬球道滾動之遠。",
+        "teamEn": "The Hero Dubai Desert Classic opens the DP World Tour season each January with a strong field before the West Coast PGA swing. Emirates Golf Club members share the Majlis and Faldo Course within the resort. Arabian Ranches villas surround the property's practice range.",
+        "teamZh": "英雄杜拜沙漠經典賽每年一月為 DP World Tour 揭幕，在 PGA 西岸賽前集結強陣。阿聯酋俱樂部會員可打議事場與法爾杜球場。阿拉比亞牧場住宅環繞球場練習區。",
+        "visitEn": "Public tee times on the Majlis release through Emirates Golf Club booking when tournament overlays are not in place. Desert Classic weekly tickets include access to the concert stage beside the range.",
+        "visitZh": "非賽事期間可於阿聯酋俱樂部官網預約議事場開球。沙漠經典賽週票含練習場旁音樂舞台區。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Emirates_Golf_Club",
+          "https://en.wikipedia.org/wiki/Dubai_Desert_Classic"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-yas-links",
+      "league": "DpWorldTour",
+      "name": "Yas Links Abu Dhabi",
+      "nameZh": "亞斯林克斯阿布達比",
+      "city": "Abu Dhabi",
+      "cityZh": "阿布達比",
+      "country": "AE",
+      "lat": 24.457,
+      "lng": 54.603,
+      "opened": 2010,
+      "eventHereSince": 2010,
+      "par": 72,
+      "lengthYards": 7214,
+      "lengthNoteEn": "2027 Abu Dhabi Championship setup",
+      "lengthNoteZh": "2027 阿布達比錦標賽設定",
+      "designer": "Kyle Phillips",
+      "designerZh": "凱爾·菲利普斯",
+      "introEn": "Yas Links brings true links golf to Yas Island with views of the Abu Dhabi skyline. The Abu Dhabi Championship sits among the DP World Tour's November playoff events.",
+      "introZh": "亞斯林克斯在亞斯島重現林克斯風格，眺望阿布達比天際線。阿布達比錦標賽是 DP World Tour 十一月季末系列的一環。",
+      "wiki": "Yas Links",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yas_Links",
+      "lengthM": 6596,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-abu-dhabi"
+      ],
+      "detail": {
+        "historyEn": "Kyle Phillips carved Yas Links through Yas Island dunes with Arabian Gulf views early in the 2010s. The Abu Dhabi HSBC Championship rotated courses before settling stages at Yas Links for the Abu Dhabi Championship playoff swing event. Native ghaf trees and salt-tolerant grasses frame the layout.",
+        "historyZh": "凱爾·菲利普斯在亞斯島沙丘上開出亞斯林克斯阿布達比，眺望阿拉伯灣。阿布達比錦標賽曾輪流多座球場，後在季末系列固定使用亞斯林克斯。園內種植本土皁角樹並採用耐鹽草種。",
+        "architectureEn": "The links stretches along coastal dunes with pot bunkers and firm running lies reminiscent of British seaside tests. Wind off the gulf turns the par-3 17th into a daily puzzle. Championship setups land near 7,200 yards at par 72.",
+        "architectureZh": "亞斯林克斯沿海沙丘延伸，罐形沙坑與硬球道滾動像英國海濱林克斯。海風讓三桿第 17 洞每天難度不同。錦標賽設定約標準桿 72、7,200 碼。",
+        "momentsEn": "Martin Kaymer and Rory McIlroy duelled in the 2013 Abu Dhabi event before McIlroy closed with a 66. Thomas Pieters and Tyrrell Hatton posted late leaderboards when the playoff series visited Yas Island. Amateur medals use the links for national team practice before Asia-Pacific events.",
+        "momentsZh": "二〇一三年阿布達比賽，馬丁·凱默與羅伊·麥克羅伊激戰，麥克羅伊決賽輪 66 桿勝出。湯瑪斯·彼得斯與泰瑞爾·哈頓在季末系列來到亞斯島時都曾領先。亞太賽事前，業餘國手常到此林克斯集訓。",
+        "teamEn": "The Abu Dhabi Championship joins the DP World Tour playoffs each November alongside Dubai events. Yas Marina Circuit and Ferrari World sit minutes away, bundling motorsport tourism with golf. Yas Links academy runs junior programs tied to Abu Dhabi Sports Council grants.",
+        "teamZh": "阿布達比錦標賽每年十一月與杜拜賽事一同列入 DP World Tour 季末系列。亞斯碼頭賽道與法拉利主題樂園就在附近，可結合賽車觀光。亞斯林克斯學院與阿布達比體育委員會合作推動青少年計畫。",
+        "visitEn": "Daily-fee tee times post on the Yas Links website outside championship builds. Shuttle loops connect the course to Yas Mall and the Grand Prix hotels during playoff week.",
+        "visitZh": "非錦標賽週可於亞斯林克斯官網預約一日球費。季末系列週有接駁車往返亞斯購物中心與大獎賽飯店。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Yas_Links",
+          "https://en.wikipedia.org/wiki/Abu_Dhabi_Golf_Championship"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-fanling",
+      "league": "DpWorldTour",
+      "name": "Hong Kong Golf Club, Fanling",
+      "nameZh": "香港高爾夫球會粉嶺球場",
+      "city": "Fanling",
+      "cityZh": "粉嶺",
+      "country": "HK",
+      "lat": 22.492,
+      "lng": 114.13,
+      "opened": 1911,
+      "eventHereSince": 1959,
+      "par": 70,
+      "lengthYards": 6642,
+      "lengthNoteEn": "2027 Hong Kong Open setup",
+      "lengthNoteZh": "2027 香港公開賽設定",
+      "designer": "Historic layout evolved over decades",
+      "designerZh": "歷史悠久的球場歷經多次調整",
+      "introEn": "Fanling has hosted the Hong Kong Open since the tournament began in 1959. The 2027 DP World Tour returns the championship to these subtropical parkland fairways in October.",
+      "introZh": "粉嶺自 1959 年香港公開賽創辦以來便是賽事主場。2027 年 DP World Tour 於十月重返這片亞熱帶公園式球道。",
+      "wiki": "Hong Kong Golf Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Golf_Club",
+      "lengthM": 6073,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-hong-kong-open"
+      ],
+      "detail": {
+        "historyEn": "The Hong Kong Golf Club laid out nine holes at Fanling in 1911, expanding into the Old and New Courses that now host the Hong Kong Open. Japanese occupation earthworks altered bunkers before members restored the parkland after the Second World War. The DP World Tour returned the championship to Fanling in 2015 after seasons at other Asian venues.",
+        "historyZh": "香港高爾夫球會一九一一年在粉嶺畫出九洞，後擴建成舊場與新場，承辦香港公開賽。日佔時期地形改動不少沙坑，戰後會員修復這片公園式球場。二〇一五年 DP World Tour 把錦標賽帶回粉嶺，結束數年在其他亞洲球場巡迴。",
+        "architectureEn": "Subtropical tree lines tighten fairways on the Old Course, while the New Course adds length for modern pros. Elevated bermuda greens drain quickly during October humidity. Tournament routing alternates nines across both courses at about 6,600 yards, par 70.",
+        "architectureZh": "粉嶺舊場亞熱帶樹林夾擊球道，新場則加長距離迎戰現代球星。百慕大草果嶺地勢高，十月潮濕時仍能快速排水。大賽輪流使用兩座九洞，總長約標準桿 70、6,600 碼。",
+        "momentsEn": "Miguel Angel Jimenez won twice at Fanling, delighting galleries with his cigar celebrations. Rafa Cabrera Bello and Paul Casey lifted recent Hong Kong Open trophies on the Old Course. Local amateurs from the club feed the Hong Kong team in Asian Games qualifying.",
+        "momentsZh": "米格爾·安赫爾·希門尼斯兩度在粉嶺奪冠，抽雪茄慶祝成球迷回憶。拉法·卡布雷拉·貝洛與保羅·凱西近年也在舊場捧起香港公開賽獎盃。球會業餘好手常代表香港出戰亞運資格賽。",
+        "teamEn": "The Hong Kong Open is one of the DP World Tour's long-running Asian stops each October. The club remains members-only, so tournament hospitality is the primary visitor experience. Volunteer marshals come from Hong Kong schools and corporate partners each autumn.",
+        "teamZh": "香港公開賽是 DP World Tour 歷史悠久的十月亞洲站。香港高爾夫球會粉嶺球場僅限會員，賽事款待是主要觀賽方式。每年秋天有大量本地學校與企業志工擔任糾察。",
+        "visitEn": "Hong Kong Open tickets sell through the DP World Tour each autumn, with shuttle buses from Fanling MTR station. Spectators respect the club dress code of collared shirts and soft spikes.",
+        "visitZh": "香港公開賽門票每年秋天於 DP World Tour 開賣，粉嶺港鐵站有接駁巴士。觀眾需遵守球會著裝規定，穿有領上衣與軟釘鞋。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hong_Kong_Golf_Club",
+          "https://en.wikipedia.org/wiki/Hong_Kong_Open_(golf)"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-tiburon",
+      "league": "LpgaTour",
+      "name": "Tiburón Golf Club",
+      "nameZh": "提布隆高爾夫俱樂部",
+      "city": "Naples",
+      "cityZh": "那不勒斯",
+      "country": "US",
+      "lat": 26.251,
+      "lng": -81.692,
+      "opened": 2000,
+      "eventHereSince": 2012,
+      "par": 72,
+      "lengthYards": 6556,
+      "lengthNoteEn": "2027 CME Group Tour Championship setup",
+      "lengthNoteZh": "2027 CME巡迴錦標賽設定",
+      "designer": "Greg Norman Golf Course Design",
+      "designerZh": "葛瑞格·諾曼高爾夫設計",
+      "introEn": "Tiburón Golf Club wraps the Ritz-Carlton resort in Naples, Florida. It hosts the LPGA season finale, the CME Group Tour Championship, each November.",
+      "introZh": "提布隆球場環繞佛羅里達那不勒斯麗思卡爾頓度假村。每年十一月在此舉辦 LPGA 季末 CME 巡迴錦標賽。",
+      "wiki": "Tiburón Golf Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tibur%C3%B3n_Golf_Club",
+      "lengthM": 5995,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-cme-tour-championship"
+      ],
+      "detail": {
+        "historyEn": "Greg Norman's design team opened Tiburón Golf Club within the Ritz-Carlton Naples resort in 2000. The course replaced older Collier County layouts as the LPGA's Florida season finale host. CME Group took over the purse when the event became the Tour Championship in 2011.",
+        "historyZh": "葛瑞格·諾曼團隊二〇〇〇年在那不勒斯麗思卡爾頓度假村內啟用提布隆高爾夫俱樂部。球場取代科利爾郡舊場，成為 LPGA 佛州季末決戰主場。二〇一一年賽事改為巡迴錦標賽後，CME 集團接手獎金冠名。",
+        "architectureEn": "Wide fairways and lakes built for resort guests still demand precise wedge play into large bermuda greens. Water guards the reachable par-5 18th, the CME Group Tour Championship finishing hole. November setups play near 6,550 yards at par 72.",
+        "architectureZh": "提布隆球道寬敞、湖泊點綴，仍要求精準挖起桿上大型百慕大果嶺。可攻的五桿第 18 洞臨水，是 CME 巡迴錦標賽終點。十一月賽事設定約標準桿 72、6,550 碼。",
+        "momentsEn": "Charley Hull's 2016 breakthrough win here announced her among LPGA stars. Jin Young Ko and Nelly Korda have captured recent CME titles on the 18th lake hole. The 72-player field is limited to the top LPGA money leaders after the autumn Asian swing.",
+        "momentsZh": "二〇一六年查莉·赫爾在此突破奪冠，躋身 LPGA 一線。金孝周與妮莉·柯達近年也在第 18 湖洞贏得 CME 巡迴錦標賽。僅前七十二名 LPGA 獎金榜選手在秋季亞洲賽後取得資格。",
+        "teamEn": "The CME Group Tour Championship awards the season's largest purse and crowns the Race to the CME Globe winner. Ritz-Carlton guests receive preferred tee times on Tiburón's Gold and Black courses. Collier Area Transit buses reach the resort from Naples Airport.",
+        "teamZh": "CME 巡迴錦標賽發出球季最高獎金，並決定 CME 地球獎得主。麗思卡爾頓住客可優先預訂提布隆金場與黑場。科利爾地區巴士從那不勒斯機場可至度假村。",
+        "visitEn": "Resort guests book Tiburón tee times through the Ritz-Carlton golf shop when the LPGA is not setting up. CME championship tickets include access to the family zone beside the 18th green.",
+        "visitZh": "LPGA 佈置期外，麗思卡爾頓高爾夫櫃台可為住客預約提布隆開球。CME 錦標賽門票含第 18 洞果嶺旁親子區。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tibur%C3%B3n_Golf_Club",
+          "https://en.wikipedia.org/wiki/CME_Group_Tour_Championship"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-k-club",
+      "league": "DpWorldTour",
+      "name": "The K Club, Palmer Course",
+      "nameZh": "K俱樂部帕爾默球場",
+      "city": "Straffan",
+      "cityZh": "斯特拉凡",
+      "country": "IE",
+      "lat": 53.311,
+      "lng": -6.631,
+      "opened": 1991,
+      "eventHereSince": 1995,
+      "par": 72,
+      "lengthYards": 7101,
+      "lengthNoteEn": "2027 Amgen Irish Open setup",
+      "lengthNoteZh": "2027 安進愛爾蘭公開賽設定",
+      "designer": "Arnold Palmer, Ed Seay",
+      "designerZh": "阿諾·帕爾默、艾德·錫伊",
+      "introEn": "The K Club beside the River Liffey hosted the 2006 Ryder Cup and remains Ireland's premier resort course. The 2027 Amgen Irish Open returns the national open to this Palmer design in early July.",
+      "introZh": "K俱樂部位於利菲河畔，曾承辦 2006 年萊德盃，是愛爾蘭頂級度假村球場。2027 年七月初，安進愛爾蘭公開賽重返這座帕爾默設計球場。",
+      "wiki": "The K Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_K_Club",
+      "lengthM": 6493,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-irish-open"
+      ],
+      "detail": {
+        "historyEn": "Arnold Palmer and Ed Seay routed the Palmer Course through County Kildare farmland along the River Liffey, and The K Club opened in 1991. The resort built hotel wings and a Ryder Cup arena that hosted Europe's 2006 victory over the United States. The Irish Open returned annually before Amgen became title sponsor for 2027.",
+        "historyZh": "阿諾·帕爾默與艾德·錫伊在利菲河畔的基爾代爾農地上設計帕爾默球場，K俱樂部一九九一年開幕。度假村增建飯店與萊德盃競技區，二〇〇六年歐洲隊在此擊敗美國隊奪盃。愛爾蘭公開賽年年回訪，二〇二七年由安進冠名。",
+        "architectureEn": "Palmer's design weaves water on ten holes with large bent-grass greens and sculptured bunkers. The island 16th green and drivable par-4 17th create late-round drama. Irish Open setups play about 7,100 yards at par 72.",
+        "architectureZh": "K俱樂部帕爾默球場十洞臨水，大果嶺為翦股穎草並有造型沙坑。島果嶺第 16 洞與可開球上果嶺的第 17 洞四桿洞製造高潮。愛爾蘭公開賽設定約標準桿 72、7,100 碼。",
+        "momentsEn": "Darren Clarke sealed the 2006 Ryder Cup for Europe with a singles win on Sunday. Smylie Kaufman fired a final-round 61 to win the 2015 Irish Open here. Padraig Harrington and Jon Rahm lifted national heroes' trophies in front of packed Straffan grandstands.",
+        "momentsZh": "二〇〇六年達倫·克拉克在單打為歐洲隊拿下決勝分，守住萊德盃。二〇一五年斯邁利·考夫曼決賽輪 61 桿贏得愛爾蘭公開賽。帕德里哥·哈靈頓與瓊·拉姆也曾在斯特拉凡看台人海前捧盃。",
+        "teamEn": "The Amgen Irish Open in 2027 pairs with Ireland's Ryder Cup marketing as Adare Manor hosts the matches later that September. K Club members rotate between the Palmer and Smurfit courses on the estate. Resort spa and equestrian centers keep non-golf guests busy during championship week.",
+        "teamZh": "二〇二七年安進愛爾蘭公開賽與同月稍後在阿代爾莊園的萊德盃呼應行銷。K俱樂部會員可在帕爾默與斯莫菲特兩座球場間輪流下場。賽事週非高球旅客也可使用度假村水療與馬術設施。",
+        "visitEn": "Hotel guests may book Palmer Course tee times through the resort concierge when the European tour is not on site. Irish Open tickets include shuttle parking from Straffan village fields.",
+        "visitZh": "歐巡賽未佔用時，飯店住客可透過櫃臺預約帕爾默球場。愛爾蘭公開賽門票含斯特拉凡村外停車區接駁。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_K_Club",
+          "https://en.wikipedia.org/wiki/2006_Ryder_Cup",
+          "https://en.wikipedia.org/wiki/Irish_Open_(golf)"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-le-golf-national",
+      "league": "DpWorldTour",
+      "name": "Le Golf National, Albatros Course",
+      "nameZh": "法國國家高爾夫球場信天翁場",
+      "city": "Saint-Quentin-en-Yvelines",
+      "cityZh": "聖康坦昂伊夫林",
+      "country": "FR",
+      "lat": 48.771,
+      "lng": 2.073,
+      "opened": 1990,
+      "eventHereSince": 1991,
+      "par": 72,
+      "lengthYards": 7181,
+      "lengthNoteEn": "2027 FedEx Open de France setup",
+      "lengthNoteZh": "2027 聯邦快遞法國公開賽設定",
+      "designer": "Hubert Chesneau, Robert von Hagge",
+      "designerZh": "於貝·切諾、羅伯特·馮哈格",
+      "introEn": "Le Golf National's Albatros Course staged the 2018 Ryder Cup and annual French Opens. The 2027 FedEx Open de France plays here the week before the Ryder Cup at Adare Manor.",
+      "introZh": "法國國家球場信天翁場曾舉辦 2018 年萊德盃與多年法國公開賽。2027 年聯邦快遞法國公開賽在阿代爾莊園萊德盃前一週於此舉行。",
+      "wiki": "Golf National",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Golf_National",
+      "lengthM": 6566,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-open-de-france"
+      ],
+      "detail": {
+        "historyEn": "Hubert Chesneau and Robert von Hagge built Golf National southwest of Paris for the French federation, and the Albatros Course opened in 1990. The French Open moved in the next year and the course later staged the 2018 Ryder Cup where Europe won convincingly. FedEx became title sponsor of the Open de France ahead of the 2027 week before the Ryder Cup in Ireland.",
+        "historyZh": "於貝·切諾與羅伯特·馮哈格在巴黎西南為法國總會建造法國國家高爾夫球場信天翁場，一九九〇年啟用。隔年法國公開賽遷入，二〇一八年萊德盃歐洲隊在此大勝。二〇二七年聯邦快遞冠名法國公開賽，為愛爾蘭萊德盃預熱。",
+        "architectureEn": "Lakes dominate the Albatros routing, including the amphitheatre green complex on the 1st and water-lined 15th and 16th holes. Crowned fairways and deep pot bunkers recall von Hagge's American portfolio. FedEx Open setups stretch near 7,200 yards at par 72.",
+        "architectureZh": "信天翁場湖泊遍佈，第 1 洞果嶺像競技場，第 15、16 洞也臨水。拱形球道與深罐沙坑帶有馮哈格美式風格。聯邦快遞法國公開賽設定約標準桿 72、7,200 碼。",
+        "momentsEn": "Francesco Molinari went five for five in 2018 to anchor Europe's Ryder Cup rout. Jon Rahm and Viktor Hovland recorded recent French Open triumphs on the Albatros lakes. French federation juniors train on the Aigle Course beside the championship loop.",
+        "momentsZh": "二〇一八年弗朗切斯科·莫里納里五戰五勝，撐起歐洲隊萊德盃大勝。瓊·拉姆與維克多·霍夫蘭近年也在信天翁水障旁贏得法國公開賽。法國總會青少年在錦標賽旁的老鷹場集訓。",
+        "teamEn": "The FedEx Open de France is a DP World Tour flagship each August, rotating hospitality villages beside Lake 16. Golf National's stadium mounding lets tens of thousands follow the closing holes. RER trains from central Paris reach Saint-Quentin-en-Yvelines in under an hour.",
+        "teamZh": "聯邦快遞法國公開賽是每年八月 DP World Tour 旗艦賽，款待村臨十六號湖。法國國家球場看台土坡讓數萬球迷跟完收官洞。巴黎市中心搭 RER 不到一小時可到聖康坦昂伊夫林。",
+        "visitEn": "Daily green fees on the Albatros release through Golf National's booking site outside major weeks. FedEx Open tickets include metro-shuttle combos from Paris Montparnasse.",
+        "visitZh": "非大賽週可於法國國家球場官網預約信天翁場果嶺費。聯邦快遞法國公開賽門票含從巴黎蒙帕納斯出發的捷運接駁。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Golf_National",
+          "https://en.wikipedia.org/wiki/2018_Ryder_Cup",
+          "https://en.wikipedia.org/wiki/Open_de_France"
+        ]
+      }
+    },
+    {
+      "id": "golf-crs-korea-venue-tbc",
+      "league": "LpgaTour",
+      "name": "BMW Ladies Championship venue, 2027 TBC",
+      "nameZh": "BMW女子錦標賽賽場，2027賽場待公佈",
+      "city": "Seoul",
+      "cityZh": "首爾",
+      "country": "KR",
+      "lat": 37.566,
+      "lng": 126.978,
+      "opened": null,
+      "openedUnknown": true,
+      "openedLabelEn": "Venue not announced for 2027",
+      "openedLabelZh": "2027 年賽場尚未公佈",
+      "eventHereSince": 2027,
+      "par": 72,
+      "lengthYards": 6800,
+      "lengthNoteEn": "typical LPGA setup once venue is named",
+      "lengthNoteZh": "賽場公佈後依官方設定為準",
+      "designer": "To be announced",
+      "designerZh": "待公佈",
+      "introEn": "The 2027 BMW Ladies Championship is scheduled for mid-October in South Korea. The LPGA has not yet confirmed the host course; this map pin marks the event until a venue is named.",
+      "introZh": "2027 年 BMW 女子錦標賽排定於十月在韓國舉行。LPGA 尚未公佈承辦球場，地圖暫以賽事資訊標示，待官方確認後更新。",
+      "wiki": "BMW Ladies Championship",
+      "sourceUrl": "https://en.wikipedia.org/wiki/BMW_Ladies_Championship",
+      "venueUnannounced": true,
+      "lengthM": 6218,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-bmw-ladies"
+      ],
+      "detail": {
+        "historyEn": "The BMW Ladies Championship joined the LPGA schedule in 2018 as a limited-field event in South Korea. Past editions rotated between LPGA Sky72 in Incheon and club venues around Seoul when travel rules shifted. Organisers have not yet announced which course will host the 2027 championship in mid-October.",
+        "historyZh": "BMW女子錦標賽二〇一八年加入 LPGA，是韓國舉辦的小型名單賽。過去幾屆因旅運規定，在仁川 Sky72 與首爾周邊球場輪流。主辦單位尚未公佈二〇二七年十月 BMW女子錦標賽賽場的承辦球場。",
+        "architectureEn": "Without a named 2027 host, the map uses a typical championship-length parkland profile common to Seoul-area resorts. Expect tree-lined fairways, bent or bermuda greens and gallery mounds similar to recent Korean LPGA stops. Exact yardages and par will follow once the LPGA confirms the venue.",
+        "architectureZh": "二〇二七年賽場未定，地圖暫以首爾近郊常見的錦標賽公園式規模示意。預期仍是樹蔭球道、翦股穎或百慕大果嶺，以及近期韓國 LPGA 站類似的觀眾土丘。LPGA 公佈 BMW女子錦標賽賽場後，才會確定碼數與標準桿。",
+        "momentsEn": "Danielle Kang won the first two BMW Ladies titles on home soil before the event took a short hiatus. A Lim Kim claimed the 2023 edition with a closing 67 at Bear's Best in Yongin. The winners list highlights how Korean fans travel whenever the LPGA returns.",
+        "momentsZh": "姜孝琳在前兩屆於家鄉連續奪冠，賽事一度短暫停辦。二〇二三年金阿林在龍仁 Bear's Best 決賽輪 67 桿勝出。韓國球迷每逢 LPGA 回國都會大量跟場。",
+        "teamEn": "The 2027 BMW Ladies Championship stays on the LPGA calendar for mid-October with a limited 78-player field. BMW Korea and LPGA media teams will publish the host course once contracts are signed. This placeholder keeps the event visible on the globe until officials confirm the stadium pin.",
+        "teamZh": "二〇二七年 BMW女子錦標賽仍排定在 LPGA 十月賽程，名額約 78 人。BMW 韓國與 LPGA 將在簽約後公佈正式賽場。在官方確認前，地圖僅標示 BMW女子錦標賽賽場與首爾賽區，待主辦方鎖定承辦球場。",
+        "visitEn": "Ticket guidance will follow the venue announcement; past BMW Ladies weeks used shuttle buses from Seoul hotels. International fans should monitor LPGA.com for the host club credential rules once revealed.",
+        "visitZh": "售票資訊將隨賽場公佈，過去 BMW 女子週多安排首爾飯店接駁車。海外球迷可留意 LPGA 官網，待主辦方揭曉入場規定。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/BMW_Ladies_Championship",
+          "https://en.wikipedia.org/wiki/LPGA"
+        ]
+      },
+      "nameZhAliases": [
+        "BMW女子錦標賽賽場"
+      ]
+    },
+    {
+      "id": "golf-crs-taiheiyo-minori",
+      "league": "LpgaTour",
+      "name": "Taiheiyo Club Minori Course",
+      "nameZh": "太平洋俱樂部美野里球場",
+      "city": "Minori",
+      "cityZh": "美野里町",
+      "country": "JP",
+      "lat": 36.433,
+      "lng": 140.477,
+      "opened": 1975,
+      "eventHereSince": 2021,
+      "par": 72,
+      "lengthYards": 6540,
+      "lengthNoteEn": "2027 LPGA Japan event setup",
+      "lengthNoteZh": "2027 LPGA 日本站設定",
+      "designer": "Taiheiyo Club",
+      "designerZh": "太平洋俱樂部",
+      "introEn": "Taiheiyo Club's Minori Course in Ibaraki hosts the LPGA's autumn stop in Japan. Tree-lined fairways and precise greens make it a popular Tour venue each November.",
+      "introZh": "茨城縣太平洋俱樂部美野里球場承辦 LPGA 秋季日本站。樹影球道與精準果嶺使它成為十一月常客。",
+      "wiki": "Taiheiyo Club",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taiheiyo_Club",
+      "lengthM": 5980,
+      "wikiHost": "en.wikipedia.org",
+      "teamIds": [
+        "golf-evt-toto-japan"
+      ],
+      "detail": {
+        "historyEn": "Taiheiyo Club opened the Minori Course in Ibaraki Prefecture in 1975 as part of its resort network outside Tokyo. The LPGA chose Minori for a Japan autumn event once travel calendars reopened after the pandemic. Tree crews thin pines each offseason to keep fairways bright for November broadcasts.",
+        "historyZh": "太平洋俱樂部一九七五年在茨城縣啟用美野里球場，成為東京外圍度假網絡的一站。疫情後 LPGA 把秋季日本站選在距東京約一小時車程的美野里。球隊每年休賽季疏伐松樹，讓十一月轉播時球道透光。",
+        "architectureEn": "Minori flows through pine corridors with compact greens and subtle boron in the soil that produces firm turf. The par-5 18th bends around a lake toward a shallow green that repels conservative layups. LPGA setups play near 6,540 yards at par 72.",
+        "architectureZh": "太平洋俱樂部美野里球場穿行松樹走廊，果嶺緊湊，土壤含硼讓草皮硬實。五桿第 18 洞繞湖收尾，淺果嶺不易保守兩桿上。LPGA 日本站設定約標準桿 72、6,540 碼。",
+        "momentsEn": "Hinako Shibuno won the 2021 LPGA Japan event at Minori in front of home fans. American stars such as Nelly Korda tested the course during the 2024 autumn swing. Pacific Dunlop sponsorship boards surround the practice green each November.",
+        "momentsZh": "二〇二一年澀野日向子在家鄉球迷面前於美野里贏得 LPGA 日本站。二〇二四年秋季賽程，妮莉·柯達等美國球星也前來試場。每年十一月練習果嶺周圍都是太平洋鄧祿普贊助看板。",
+        "teamEn": "The LPGA's Japan stop closes the Asia swing before the CME finale in Florida. Taiheiyo Club members split time between Minori and other championship layouts in Chiba and Yamanashi. JR Joban Line trains connect Tokyo to Mito, with taxis finishing the trip to the gate.",
+        "teamZh": "LPGA 日本站在佛州 CME 決戰前結束亞洲賽程。太平洋俱樂部會員除美野里外，也可打千葉與山梨的其他冠軍球場。JR 常磐線從東京到水戶，再搭計程車到球場。",
+        "visitEn": "Visitor tee times require a Taiheiyo Club member introduction or stay packages in nearby hot-spring towns. LPGA week sells daily tickets at the main gate with cashless concessions inside the ropes.",
+        "visitZh": "旅客下場需會員引薦或入住鄰近溫泉町套票。LPGA 週在主入口售一日票，場內攤位多為無現金支付。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Taiheiyo_Club",
+          "https://en.wikipedia.org/wiki/LPGA_Tour"
         ]
       }
     }

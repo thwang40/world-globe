@@ -9,8 +9,10 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "public/data/golf.json"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from golf_events import EXPECTED_TOUR_COUNTS  # noqa: E402
 from golf_seed import EVENTS, SEASON, SOURCES, STADIUMS  # noqa: E402
 from golf_venue_details import DETAILS as GOLF_DETAILS  # noqa: E402
+from golf_venue_details_extra import DETAILS_EXTRA  # noqa: E402
 from sports_build_common import (  # noqa: E402
     assert_intro_opened_match,
     assert_no_trailing_paren_name,
@@ -28,7 +30,8 @@ from sports_venue_detail import (  # noqa: E402
     _split_sentences,
 )
 
-EXPECTED_EVENTS_BY_LEAGUE = {"MensMajor": 4, "WomensMajor": 5, "Players": 1, "RyderCup": 1}
+GOLF_DETAILS_ALL = {**GOLF_DETAILS, **DETAILS_EXTRA}
+LEGACY_EVENT_COUNT = 11
 FAMOUS_COURSES = {"golf-crs-augusta-national", "golf-crs-st-andrews", "golf-crs-pebble-beach"}
 YARDS_TO_METRES = 0.9144
 
@@ -74,22 +77,30 @@ def ensure_detail_mentions_stadium_name_zh(stadium):
         detail["visitZh"] = lead + visit
 
 
-def build_payload():
-    teams = [
-        {
-            "id": event_id,
-            "league": league,
-            "filterTags": list(tags),
-            "name": name,
-            "nameZh": name_zh,
-            "stadiumId": stadium_id,
-            "eventStart": start,
-            "eventEnd": end,
-        }
-        for event_id, league, tags, name, name_zh, stadium_id, start, end in EVENTS
-    ]
+def on_tour(team, tour):
+    return tour in (team.get("filterTags") or [])
 
-    stadiums = []
+
+def build_payload():
+    teams = []
+    for t in EVENTS:
+        team = {
+            "id": t["id"],
+            "league": t["league"],
+            "filterTags": list(t.get("filterTags") or []),
+            "name": t["name"],
+            "nameZh": t["nameZh"],
+            "stadiumId": t["stadiumId"],
+            "eventStart": t.get("eventStart") or "",
+            "eventEnd": t.get("eventEnd") or "",
+        }
+        if t.get("datesByTour"):
+            team["datesByTour"] = t["datesByTour"]
+        if t.get("datesUnannounced"):
+            team["datesUnannounced"] = True
+        teams.append(team)
+
+    stadium_by_id = {}
     for sid, std in STADIUMS.items():
         hosted = [team for team in teams if team["stadiumId"] == sid]
         rec = {
@@ -100,27 +111,52 @@ def build_payload():
             "wikiHost": "en.wikipedia.org",
             "teamIds": [team["id"] for team in hosted],
         }
-        merge_detail_into_stadium(rec, GOLF_DETAILS.get(sid))
+        if len(hosted) > 1:
+            rec["sharedVenue"] = True
+        merge_detail_into_stadium(rec, GOLF_DETAILS_ALL.get(sid))
         ensure_detail_mentions_stadium_name_zh(rec)
-        stadiums.append(rec)
+        stadium_by_id[sid] = rec
 
+    stadiums = list(stadium_by_id.values())
     return {"season": SEASON, "sources": SOURCES, "teams": teams, "stadiums": stadiums}
 
 
 def assert_counts(payload):
     teams, stadiums = payload["teams"], payload["stadiums"]
-    counts = {}
-    for team in teams:
-        counts[team["league"]] = counts.get(team["league"], 0) + 1
-    if counts != EXPECTED_EVENTS_BY_LEAGUE:
-        raise SystemExit(f"event counts by league {counts} != {EXPECTED_EVENTS_BY_LEAGUE}")
+    legacy = {e["id"] for e in EVENTS if e["id"].startswith("golf-evt-")}  # all
+    # Ensure original headline events remain
+    original_ids = {
+        "golf-evt-players",
+        "golf-evt-masters",
+        "golf-evt-chevron",
+        "golf-evt-pga-championship",
+        "golf-evt-us-womens-open",
+        "golf-evt-us-open",
+        "golf-evt-womens-pga",
+        "golf-evt-evian",
+        "golf-evt-open",
+        "golf-evt-womens-open",
+        "golf-evt-ryder-cup",
+    }
+    got_ids = {t["id"] for t in teams}
+    if not original_ids <= got_ids:
+        raise SystemExit(f"missing legacy golf events {original_ids - got_ids}")
+    for tour, expected in EXPECTED_TOUR_COUNTS.items():
+        count = sum(1 for t in teams if on_tour(t, tour))
+        if count != expected:
+            raise SystemExit(f"{tour} tour events {count} != {expected}")
     stadium_ids = {stadium["id"] for stadium in stadiums}
-    event_stadium_ids = [team["stadiumId"] for team in teams]
-    if len(stadium_ids) != len(stadiums) or sorted(event_stadium_ids) != sorted(stadium_ids):
-        raise SystemExit("each course must host exactly one listed event")
-    famous = {team["stadiumId"] for team in teams if "Famous" in team["filterTags"]}
+    for team in teams:
+        if team["stadiumId"] not in stadium_ids:
+            raise SystemExit(f"unknown stadium {team['stadiumId']} for {team['id']}")
+    if len(stadium_ids) != len(stadiums):
+        raise SystemExit("duplicate stadium ids")
+    famous = {team["stadiumId"] for team in teams if "Famous" in team.get("filterTags", [])}
     if famous != FAMOUS_COURSES:
         raise SystemExit(f"famous courses {famous} != {FAMOUS_COURSES}")
+    missing_detail = [s["id"] for s in stadiums if s["id"] not in GOLF_DETAILS_ALL]
+    if missing_detail:
+        raise SystemExit(f"missing venue detail for {missing_detail}")
 
 
 def assert_golf_fields(stadiums):
@@ -140,10 +176,11 @@ def assert_golf_fields(stadiums):
 def validate_payload(payload):
     assert_counts(payload)
     teams, stadiums = payload["teams"], payload["stadiums"]
+    team_fields = ["id", "league", "name", "nameZh", "stadiumId"]
     assert_required_fields(
         teams,
         stadiums,
-        ["id", "league", "name", "nameZh", "stadiumId", "eventStart", "eventEnd"],
+        team_fields,
         [
             "id",
             "name",
@@ -167,6 +204,11 @@ def validate_payload(payload):
             "sourceUrl",
         ],
     )
+    for team in teams:
+        if team.get("datesUnannounced"):
+            continue
+        if not team.get("eventStart") or not team.get("eventEnd"):
+            raise SystemExit(f"{team['id']} missing dates")
     assert_golf_fields(stadiums)
     assert_no_trailing_paren_name(stadiums)
     assert_sport_zh_tw(teams, stadiums)
@@ -189,7 +231,13 @@ def main():
         payload = build_payload()
     validate_payload(payload)
     if args.validate_only:
-        print(f"OK: {OUT} ({len(payload['teams'])} events, {len(payload['stadiums'])} courses)")
+        pga = sum(1 for t in payload["teams"] if on_tour(t, "PGA"))
+        lpga = sum(1 for t in payload["teams"] if on_tour(t, "LPGA"))
+        dp = sum(1 for t in payload["teams"] if on_tour(t, "DPWorld"))
+        print(
+            f"OK: {OUT} ({len(payload['teams'])} events, {len(payload['stadiums'])} courses; "
+            f"PGA {pga}, LPGA {lpga}, DPWorld {dp})"
+        )
         return
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {OUT} ({len(payload['teams'])} events, {len(payload['stadiums'])} courses)")
