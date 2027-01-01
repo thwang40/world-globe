@@ -1,0 +1,48 @@
+{
+  "stadiumId": "combat-std-ufc-apex",
+  "sources": [
+    "https://en.wikipedia.org/wiki/UFC_Apex",
+    "https://en.wikipedia.org/wiki/UFC_252",
+    "https://en.wikipedia.org/wiki/UFC_Performance_Institute"
+  ],
+  "claims": [
+    {
+      "text": "UFC Apex is located on the UFC Performance Institute campus in Enterprise, Nevada",
+      "url": "https://en.wikipedia.org/wiki/UFC_Apex"
+    },
+    {
+      "text": "UFC Apex opened in 2019",
+      "url": "https://en.wikipedia.org/wiki/UFC_Apex"
+    },
+    {
+      "text": "UFC 252 headlined Stipe Miocic vs Daniel Cormier 3 at UFC Apex on 15 August 2020",
+      "url": "https://en.wikipedia.org/wiki/UFC_252"
+    },
+    {
+      "text": "The venue has about 1,000 seats for spectators",
+      "url": "https://en.wikipedia.org/wiki/UFC_Apex"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "UFC Apex opened in 2019 beside the UFC Performance Institute in Enterprise, Nevada. The promotion shifted Las Vegas Fight Night cards into the sound stage during 2020 and 2021 when larger Strip arenas were unavailable.",
+      "zh": "UFC Apex於2019年在內華達州恩特普賴斯的UFC表現學院旁啟用。2020至2021年大型大道館舍無法使用時，推廣方將拉斯維加斯Fight Night移入此攝影棚場館。"
+    },
+    "architecture": {
+      "en": "The building is a broadcast-ready sound stage with about 1,000 seats hugging the Octagon. Overhead rigs and LED panels were built for television-first shows rather than arena-scale crowds.",
+      "zh": "館內為電視規格攝影棚，約一千席緊貼八角籠。上空桁架與LED面以轉播優先，而非大體育館人潮。"
+    },
+    "moments": {
+      "en": "Stipe Miocic finished Daniel Cormier in the UFC 252 heavyweight trilogy main event at UFC Apex on 15 August 2020. The card aired globally from the small room that became the promotion's pandemic-era Las Vegas base.",
+      "zh": "2020年8月15日，Stipe Miocic在UFC Apex的UFC 252主賽終結Daniel Cormier，完成重量級三部曲。該夜全球直播，小型場館成為疫情期拉斯維加斯基地。"
+    },
+    "homeTeam": {
+      "en": "The UFC owns and books UFC Apex for Fight Night cards and featured bouts tied to the Performance Institute.",
+      "zh": "UFC擁有並排程Apex，用於Fight Night與和表現學院連動的焦點戰。"
+    },
+    "visiting": {
+      "en": "The campus address is 6650 El Camino Road in Enterprise, southwest of the Strip resort corridor.",
+      "zh": "園區地址為恩特普賴斯El Camino Road 6650號，位於大道度假區西南方。"
+    }
+  }
+}

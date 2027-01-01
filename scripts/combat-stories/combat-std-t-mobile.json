@@ -1,0 +1,49 @@
+{
+  "stadiumId": "combat-std-t-mobile",
+  "sources": [
+    "https://en.wikipedia.org/wiki/T-Mobile_Arena",
+    "https://en.wikipedia.org/wiki/UFC_200",
+    "https://en.wikipedia.org/wiki/UFC_264",
+    "https://en.wikipedia.org/wiki/Saúl_Álvarez_vs._Julio_César_Chávez_Jr."
+  ],
+  "claims": [
+    {
+      "text": "T-Mobile Arena opened on 6 April 2016",
+      "url": "https://en.wikipedia.org/wiki/T-Mobile_Arena"
+    },
+    {
+      "text": "UFC 200 took place at T-Mobile Arena on 9 July 2016",
+      "url": "https://en.wikipedia.org/wiki/UFC_200"
+    },
+    {
+      "text": "UFC 264 featured Conor McGregor vs Dustin Poirier 3 at T-Mobile Arena on 10 July 2021",
+      "url": "https://en.wikipedia.org/wiki/UFC_264"
+    },
+    {
+      "text": "Canelo Álvarez vs Julio César Chávez Jr. was held at T-Mobile Arena on 6 May 2017",
+      "url": "https://en.wikipedia.org/wiki/Saúl_Álvarez_vs._Julio_César_Chávez_Jr."
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "T-Mobile Arena opened on 6 April 2016 between New York-New York and Park MGM on the Las Vegas Strip. MGM Resorts International and Anschutz Entertainment Group developed the joint venture arena to host hockey, boxing, and UFC pay-per-views.",
+      "zh": "T-Mobile Arena於2016年4月6日在拉斯維加斯大道紐約-紐約與Park MGM之間啟用。美高梅國際與安舒茨合資興建，承辦冰球、拳擊與UFC付費直播。"
+    },
+    "architecture": {
+      "en": "The facade stacks perforated metal panels above a glass lobby facing the Strip. Interior seating scales to roughly 20,000 for combat sports, with floor sections hugging a raised ring or cage.",
+      "zh": "立面以穿孔金屬板疊於面向大道的玻璃入口之上。室內格鬥運動座位約兩萬，內場環繞升高拳台或鐵籠。"
+    },
+    "moments": {
+      "en": "UFC 200 anchored the arena's first summer in Las Vegas on 9 July 2016 with a stacked pay-per-view card. Canelo Álvarez defeated Julio César Chávez Jr. over twelve rounds at T-Mobile Arena on 6 May 2017 in front of a boxing-record indoor crowd for Nevada. Conor McGregor's trilogy rubber match with Dustin Poirier closed UFC 264 at the same building on 10 July 2021.",
+      "zh": "2016年7月9日，UFC 200在拉斯維加斯為館舍首個夏季扛鼎付費直播。2017年5月6日，Canelo Álvarez在此十二回合擊敗Julio César Chávez Jr.，寫下內華達室內拳擊觀眾紀錄。2021年7月10日，UFC 264在同館舉行McGregor對Poirier三戰。"
+    },
+    "homeTeam": {
+      "en": "The Vegas Golden Knights are permanent tenants, while the UFC and major boxing promoters book the building for marquee weekends.",
+      "zh": "維加斯黃金騎士為固定租客，UFC與大型拳擊推廣商則租用周末主打卡。"
+    },
+    "visiting": {
+      "en": "The arena sits at 3780 South Las Vegas Boulevard within the MGM Resorts campus.",
+      "zh": "館址為南拉斯維加斯大道3780號，位於美高梅度假村園區內。"
+    }
+  }
+}

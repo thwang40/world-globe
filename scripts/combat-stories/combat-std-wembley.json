@@ -1,0 +1,48 @@
+{
+  "stadiumId": "combat-std-wembley",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wembley_Stadium",
+    "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Wladimir_Klitschko",
+    "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Dillian_Whyte"
+  ],
+  "claims": [
+    {
+      "text": "The current Wembley Stadium opened in 2007",
+      "url": "https://en.wikipedia.org/wiki/Wembley_Stadium"
+    },
+    {
+      "text": "Anthony Joshua vs Wladimir Klitschko was held at Wembley Stadium on 29 April 2017",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Wladimir_Klitschko"
+    },
+    {
+      "text": "Tyson Fury vs Dillian Whyte took place at Wembley Stadium on 23 April 2022",
+      "url": "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Dillian_Whyte"
+    },
+    {
+      "text": "The stadium can exceed 90,000 spectators for major events",
+      "url": "https://en.wikipedia.org/wiki/Wembley_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The present Wembley Stadium opened in 2007 with the arch that replaced the old Twin Towers. English football remains the primary tenant, but Matchroom Boxing has repeatedly brought outdoor heavyweight cards to the national stadium bowl.",
+      "zh": "現代溫布利球場於2007年啟用，拱門取代舊雙塔。英式足球為主要住戶，Matchroom Boxing亦多次將戶外重量級賽事帶入國家體育場內場。"
+    },
+    "architecture": {
+      "en": "The sunken bowl and partial roof let boxing crews install a ring on the pitch while upper tiers hold six-figure crowds. The arch provides structural support without pillars blocking sightlines in the upper decks.",
+      "zh": "下凹碗型與局部屋頂讓拳擊團隊可在球場草地搭台，上層看台可容十萬級觀眾。拱門提供結構支撐，上層看台無柱遮蔽視線。"
+    },
+    "moments": {
+      "en": "Anthony Joshua stopped Wladimir Klitschko in the eleventh round at Wembley Stadium on 29 April 2017 before about 90,000 fans. Tyson Fury knocked out Dillian Whyte with an uppercut in the sixth round of their WBC heavyweight title fight at the same ground on 23 April 2022.",
+      "zh": "2017年4月29日，Anthony Joshua在溫布利第十一回合擊倒Wladimir Klitschko，現場約九萬人。2022年4月23日，Tyson Fury在同場第六回合上勾擊倒Dillian Whyte，奪下WBC重量級金腰帶。"
+    },
+    "homeTeam": {
+      "en": "The Football Association owns Wembley; boxing promoters lease the pitch and bowl for single-night shows.",
+      "zh": "英格蘭足球總會擁有溫布利；拳擊推廣商以單晚租用草地與看台。"
+    },
+    "visiting": {
+      "en": "Wembley Stadium sits beside Wembley Park on the London Underground Metropolitan and Jubilee lines.",
+      "zh": "溫布利球場毗鄰溫布利公園站，可搭乘倫敦地鐵大都會線與朱比利線。"
+    }
+  }
+}

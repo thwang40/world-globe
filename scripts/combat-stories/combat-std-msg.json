@@ -1,0 +1,49 @@
+{
+  "stadiumId": "combat-std-msg",
+  "nameZh": "麥迪遜廣場花園",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+    "https://en.wikipedia.org/wiki/Fight_of_the_Century",
+    "https://en.wikipedia.org/wiki/UFC_205"
+  ],
+  "claims": [
+    {
+      "text": "The fourth Madison Square Garden opened on 16 February 1968",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    },
+    {
+      "text": "Muhammad Ali vs Joe Frazier I took place at Madison Square Garden on 8 March 1971",
+      "url": "https://en.wikipedia.org/wiki/Fight_of_the_Century"
+    },
+    {
+      "text": "UFC 205 headlined Conor McGregor vs Eddie Alvarez at Madison Square Garden on 12 November 2016",
+      "url": "https://en.wikipedia.org/wiki/UFC_205"
+    },
+    {
+      "text": "Madison Square Garden sits atop Pennsylvania Station in Manhattan",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The present Madison Square Garden opened on 16 February 1968 as the fourth arena on the Midtown block above Pennsylvania Station. Boxing has headlined the building since the relocation, and the UFC made its New York debut at the same address in 2016 after state law changed.",
+      "zh": "現址麥迪遜廣場花園於1968年2月16日啟用，為賓州車站上方第四座館舍。搬遷後拳擊賽長期在此主辦，2016年紐約州修法後，UFC也在同一地址首次登場。"
+    },
+    "architecture": {
+      "en": "The Garden's cylindrical shell rises directly over the commuter rail concourse, so event crowds share the Penn Station transit hub. Interior configurations swing from ice hockey to concert seating to a raised ring or Octagon in the main bowl.",
+      "zh": "花園圓柱形外殼聳立於通勤鐵路大廳上方，賽事人潮與賓州車站轉運動線交疊。內場可從冰球、演唱會切換為拳台或八角籠配置。"
+    },
+    "moments": {
+      "en": "Joe Frazier handed Muhammad Ali his first professional loss in the billed Fight of the Century at Madison Square Garden on 8 March 1971 before a sold-out crowd. On 12 November 2016, UFC 205 crowned Conor McGregor as the promotion's first simultaneous two-division champion by finishing Eddie Alvarez at the same venue.",
+      "zh": "1971年3月8日，Joe Frazier在麥迪遜廣場花園的「世紀之戰」擊敗Muhammad Ali，寫下阿里首敗。2016年11月12日，UFC 205在同館舉行，Conor McGregor擊倒Eddie Alvarez，成為UFC首位同時持有兩個量級冠軍的選手。"
+    },
+    "homeTeam": {
+      "en": "No single promotion owns the Garden; Top Rank, Matchroom, and the UFC rent the building for individual cards.",
+      "zh": "沒有單一推廣商擁有花園；Top Rank、Matchroom與UFC均以租用方式在此舉辦個別賽事。"
+    },
+    "visiting": {
+      "en": "The arena address is 4 Pennsylvania Plaza; Penn Station and the 34 Street subway complex serve fight nights.",
+      "zh": "館址為賓州廣場4號；賽事夜可經賓州車站與34街地鐵轉運。"
+    }
+  }
+}
