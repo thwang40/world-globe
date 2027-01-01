@@ -611,6 +611,8 @@ function applyRoute() {
       document.title = getLocale() === "zh-TW" ? "網球 · 世界地球儀" : "Tennis · World Globe Explorer";
     } else if (sport === "nfl") {
       document.title = getLocale() === "zh-TW" ? "NFL · 世界地球儀" : "NFL · World Globe Explorer";
+    } else if (sport === "nhl") {
+      document.title = getLocale() === "zh-TW" ? "NHL · 世界地球儀" : "NHL · World Globe Explorer";
     } else {
       document.title = getLocale() === "zh-TW" ? "棒球 · 世界地球儀" : "Baseball · World Globe Explorer";
     }

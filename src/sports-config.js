@@ -233,10 +233,34 @@ export const SPORTS = {
     showCountryForLeagues: [],
     sharedVenueLeagues: [],
   },
+  nhl: {
+    id: "nhl",
+    dataPath: "data/nhl.json",
+    leagues: ["NHL"],
+    conferences: {
+      NHL: ["Atlantic", "Metropolitan", "Central", "Pacific"],
+    },
+    filters: ["NHL", "Eastern", "Western"],
+    markerColors: {
+      NHL: "#000000",
+      Eastern: "#c8102e",
+      Western: "#041e42",
+      Atlantic: "#003e7e",
+      Metropolitan: "#c8102e",
+      Central: "#fcb514",
+      Pacific: "#00843d",
+    },
+    filterChipColors: {
+      Eastern: "#c8102e",
+      Western: "#041e42",
+    },
+    showCountryForLeagues: [],
+    sharedVenueLeagues: [],
+  },
 };
 
 /** Sports tab switcher / hash route order */
-export const SPORT_IDS = ["baseball", "basketball", "football", "f1", "tennis", "nfl"];
+export const SPORT_IDS = ["baseball", "basketball", "football", "f1", "tennis", "nfl", "nhl"];
 
 const SHARED_TEXT = {
   en: {
