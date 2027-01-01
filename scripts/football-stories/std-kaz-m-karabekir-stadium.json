@@ -41,7 +41,7 @@
   "sections": {
     "history": {
       "en": "Opened in 1968 as the Cemal Gürsel Stadium, it was renovated in 1999 and 2010. The 2012 decision renamed it for General Kâzım Karabekir of the independence war’s eastern front.",
-      "zh": "Kazım Karabekir體育場ım Karabekir體育場ım Karabekir體育場ım Karabekir體育場ım Karabekir體育場1968年以 Cemal Gürsel 之名啟用，1999與2010年整修；2012年改名紀念獨立戰爭東線指揮官卡拉貝基爾。"
+      "zh": "卡齊姆·卡拉貝基爾體育場1968年以 Cemal Gürsel 之名啟用，1999與2010年整修；2012年改名紀念獨立戰爭東線指揮官卡拉貝基爾。"
     },
     "architecture": {
       "en": "The 1999 works brought floodlights, and the seats are decorated in blue and white. The stands behind the goals were later rebuilt.",
@@ -53,15 +53,17 @@
     },
     "homeTeam": {
       "en": "Erzurumspor FK play their home matches here, following the earlier Erzurumspor that used the ground until 2015.",
-      "zh": "Kazım Karabekir體育場ım Karabekir體育場ım Karabekir體育場ım Karabekir體育場以此為主場，承繼2015年以前在此作賽的舊球會傳統。"
+      "zh": "埃爾祖魯姆體育足球俱樂部以此為主場，承繼2015年以前在此作賽的舊隊傳統。"
     },
     "visiting": {
       "en": "The stadium is on Aziziye Street in Erzurum, a high-altitude city in eastern Anatolia. Dress warmly in the colder months.",
       "zh": "球場位於安納托利亞東部高原城市埃爾祖魯姆的 Aziziye 大街，寒季觀賽請注意保暖。"
     }
   },
-  "nameZh": "Kazım Karabekir體育場",
+  "nameZh": "卡齊姆·卡拉貝基爾體育場",
   "nameZhAliases": [
-    "Kazım Karabekir"
+    "卡拉貝基爾體育場",
+    "卡齊姆·卡拉貝基爾",
+    "卡齊姆"
   ]
 }

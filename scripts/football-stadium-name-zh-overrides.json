@@ -218,5 +218,11 @@
   "std-wellington-regional-stadium": {
     "nameZh": "威靈頓地區體育場",
     "name": "Hnry Stadium"
+  },
+  "std-kaz-m-karabekir-stadium": {
+    "nameZh": "卡齊姆·卡拉貝基爾體育場",
+    "nameZhAliases": [
+      "卡拉貝基爾體育場"
+    ]
   }
 }
