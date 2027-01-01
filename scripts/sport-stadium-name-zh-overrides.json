@@ -1,0 +1,603 @@
+{
+  "baseball": {
+    "mlb-chase": {
+      "nameZh": "大通銀行球場",
+      "nameZhAliases": [
+        "第一銀行球場"
+      ]
+    },
+    "mlb-vegas": {
+      "nameZh": "拉斯維加斯球場",
+      "nameZhAliases": [
+        "拉斯維加斯"
+      ]
+    },
+    "mlb-camden": {
+      "nameZh": "金鶯公園",
+      "nameZhAliases": [
+        "金鶯公園"
+      ]
+    },
+    "mlb-wrigley": {
+      "nameZh": "瑞格利球場",
+      "nameZhAliases": [
+        "瑞格利球場"
+      ]
+    },
+    "mlb-gabp": {
+      "nameZh": "大美國棒球場",
+      "nameZhAliases": [
+        "大美國棒球場"
+      ]
+    },
+    "mlb-progressive": {
+      "nameZh": "Progressive Field",
+      "nameZhAliases": [
+        "Jacobs Field",
+        "Progressive"
+      ]
+    },
+    "mlb-coors": {
+      "nameZh": "庫爾斯球場",
+      "nameZhAliases": [
+        "庫爾斯球場"
+      ]
+    },
+    "mlb-comerica": {
+      "nameZh": "康美利加球場",
+      "nameZhAliases": [
+        "Comerica銀行",
+        "Comerica Park"
+      ]
+    },
+    "mlb-daikin": {
+      "nameZh": "大金球場",
+      "nameZhAliases": [
+        "大金",
+        "Minute Maid Park",
+        "Enron Field"
+      ]
+    },
+    "mlb-kauffman": {
+      "nameZh": "考夫曼球場",
+      "nameZhAliases": [
+        "考夫曼球場",
+        "Royals Stadium"
+      ]
+    },
+    "mlb-angel": {
+      "nameZh": "天使球場",
+      "nameZhAliases": [
+        "天使球場"
+      ]
+    },
+    "mlb-dodger": {
+      "nameZh": "道奇球場",
+      "nameZhAliases": [
+        "道奇",
+        "Dodger Stadium"
+      ]
+    },
+    "mlb-loandepot": {
+      "nameZh": "loanDepot park",
+      "nameZhAliases": [
+        "Marlins Park",
+        "loanDepot"
+      ]
+    },
+    "mlb-amfam": {
+      "nameZh": "美國家族球場",
+      "nameZhAliases": [
+        "Miller Park",
+        "American Family"
+      ]
+    },
+    "mlb-yankee": {
+      "nameZh": "洋基球場",
+      "nameZhAliases": [
+        "洋基"
+      ]
+    },
+    "mlb-oracle": {
+      "nameZh": "甲骨文球場",
+      "nameZhAliases": [
+        "Oracle Park",
+        "Pacific Bell Park",
+        "AT&T"
+      ]
+    },
+    "mlb-tmobile": {
+      "nameZh": "T-Mobile球場",
+      "nameZhAliases": [
+        "T-Mobile Park",
+        "Safeco Field",
+        "T-Mobile"
+      ]
+    },
+    "mlb-tropicana": {
+      "nameZh": "純品康納球場",
+      "nameZhAliases": [
+        "Tropicana"
+      ]
+    },
+    "mlb-globe": {
+      "nameZh": "Globe Life Field",
+      "nameZhAliases": [
+        "Globe Life Field",
+        "Globe Life"
+      ]
+    },
+    "mlb-rogers": {
+      "nameZh": "羅傑斯中心",
+      "nameZhAliases": [
+        "SkyDome",
+        "Rogers"
+      ]
+    },
+    "mlb-nationals": {
+      "nameZh": "國民球場",
+      "nameZhAliases": [
+        "國民球場"
+      ]
+    },
+    "npb-escon": {
+      "nameZh": "ES CON FIELD北海道",
+      "nameZhAliases": [
+        "ES CON FIELD",
+        "北海道棒球園區 F 村"
+      ]
+    },
+    "npb-belluna": {
+      "nameZh": "Belluna巨蛋",
+      "nameZhAliases": [
+        "Belluna 巨蛋"
+      ]
+    },
+    "npb-zozo": {
+      "nameZh": "ZOZO海洋球場",
+      "nameZhAliases": [
+        "幕張新都心",
+        "千葉羅德海洋"
+      ]
+    },
+    "npb-kyocera": {
+      "nameZh": "京瓷大阪巨蛋",
+      "nameZhAliases": [
+        "大阪巨蛋"
+      ]
+    },
+    "npb-kobe": {
+      "nameZh": "Hotto Motto Field神戶",
+      "nameZhAliases": [
+        "神戶",
+        "KOBE"
+      ]
+    },
+    "npb-paypay": {
+      "nameZh": "PayPay巨蛋",
+      "nameZhAliases": [
+        "福岡巨蛋",
+        "PayPay",
+        "Yahuoku"
+      ]
+    },
+    "npb-vantelin": {
+      "nameZh": "萬特力巨蛋",
+      "nameZhAliases": [
+        "名古屋巨蛋",
+        "萬特力"
+      ]
+    },
+    "npb-koshien": {
+      "nameZh": "阪神甲子園球場",
+      "nameZhAliases": [
+        "甲子園"
+      ]
+    },
+    "npb-mazda": {
+      "nameZh": "馬自達Zoom-Zoom廣島球場",
+      "nameZhAliases": [
+        "馬自達",
+        "Zoom-Zoom"
+      ]
+    },
+    "kbo-hanwha": {
+      "nameZh": "大田韓華生命棒球場",
+      "nameZhAliases": [
+        "韓華生命棒球場",
+        "大田"
+      ]
+    },
+    "kbo-landers": {
+      "nameZh": "仁川SSG登陸者球場",
+      "nameZhAliases": [
+        "文鶴棒球場",
+        "SSG登陸者"
+      ]
+    },
+    "kbo-samsung": {
+      "nameZh": "大邱三星獅棒球場",
+      "nameZhAliases": [
+        "三星獅棒球場",
+        "大邱"
+      ]
+    },
+    "kbo-pohang": {
+      "nameZh": "浦項棒球場",
+      "nameZhAliases": [
+        "浦項"
+      ]
+    },
+    "kbo-nc": {
+      "nameZh": "昌原NC球場",
+      "nameZhAliases": [
+        "昌原 NC 球場",
+        "NC球場"
+      ]
+    },
+    "kbo-kia": {
+      "nameZh": "光州起亞冠軍球場",
+      "nameZhAliases": [
+        "冠軍球場",
+        "起亞冠軍球場"
+      ]
+    },
+    "kbo-gocheok": {
+      "nameZh": "高尺天空巨蛋",
+      "nameZhAliases": [
+        "高尺巨蛋",
+        "高尺"
+      ]
+    },
+    "cpbl-aspac": {
+      "nameZh": "亞太國際棒球訓練中心",
+      "nameZhAliases": [
+        "亞太國際棒球訓練中心",
+        "成棒主場"
+      ]
+    },
+    "cpbl-taitung": {
+      "nameZh": "臺東棒球村第一棒球場",
+      "nameZhAliases": [
+        "臺東棒球村",
+        "第一棒球場"
+      ]
+    },
+    "abl-perth-nsr": {
+      "nameZh": "NSR Hire Ballpark",
+      "nameZhAliases": [
+        "NSR Hire",
+        "Baseball Park",
+        "Parry Field"
+      ]
+    }
+  },
+  "basketball": {
+    "nba-aac": {
+      "nameZh": "美國航空中心",
+      "nameZhAliases": [
+        "美國航空中心"
+      ]
+    },
+    "nba-delta": {
+      "nameZh": "達美中心",
+      "nameZhAliases": [
+        "達美中心",
+        "Salt Lake Ice Center",
+        "Salt Palace"
+      ]
+    },
+    "nba-fedex": {
+      "nameZh": "聯邦快遞廣場",
+      "nameZhAliases": [
+        "FedExForum",
+        "聯邦快遞廣場"
+      ]
+    },
+    "nba-gainbridge": {
+      "nameZh": "Gainbridge Fieldhouse",
+      "nameZhAliases": [
+        "Gainbridge",
+        "Conseco Fieldhouse",
+        "Bankers Life Fieldhouse"
+      ]
+    },
+    "nba-kia": {
+      "nameZh": "Kia Center",
+      "nameZhAliases": [
+        "Kia",
+        "Amway Center"
+      ]
+    },
+    "nba-scotiabank": {
+      "nameZh": "Scotiabank Arena",
+      "nameZhAliases": [
+        "Scotiabank",
+        "Air Canada Centre"
+      ]
+    },
+    "nba-statefarm": {
+      "nameZh": "State Farm Arena",
+      "nameZhAliases": [
+        "State Farm",
+        "Philips Arena"
+      ]
+    },
+    "nba-toyota-hou": {
+      "nameZh": "豐田中心",
+      "nameZhAliases": [
+        "豐田中心"
+      ]
+    },
+    "nba-united": {
+      "nameZh": "聯合中心",
+      "nameZhAliases": [
+        "聯合中心"
+      ]
+    },
+    "b1-chiba-port": {
+      "nameZh": "千葉銀行體育館",
+      "nameZhAliases": [
+        "千葉銀行體育館",
+        "千葉市"
+      ]
+    },
+    "b1-toyota-tokyo": {
+      "nameZh": "豐田競技場東京",
+      "nameZhAliases": [
+        "豐田競技場東京",
+        "Palette Town"
+      ]
+    },
+    "b1-lala": {
+      "nameZh": "LaLa arena TOKYO-BAY",
+      "nameZhAliases": [
+        "LaLaport",
+        "船橋",
+        "LaLa arena"
+      ]
+    },
+    "b1-todoroki": {
+      "nameZh": "川崎市立等々力體育館",
+      "nameZhAliases": [
+        "等等力體育館",
+        "東急Dresser等等力體育館",
+        "等等力"
+      ]
+    },
+    "b1-brex": {
+      "nameZh": "Brex Arena Utsunomiya",
+      "nameZhAliases": [
+        "宇都宮市體育館",
+        "Brex Arena"
+      ]
+    },
+    "b1-yokohama": {
+      "nameZh": "橫濱國際游泳池",
+      "nameZhAliases": [
+        "國際游泳池",
+        "橫濱海盜"
+      ]
+    },
+    "b1-kobe": {
+      "nameZh": "神戶世界紀念大廳",
+      "nameZhAliases": [
+        "神戶世界紀念大廳",
+        "World"
+      ]
+    },
+    "b1-okinawa": {
+      "nameZh": "沖繩體育館",
+      "nameZhAliases": [
+        "沖繩三得利體育館",
+        "沖繩體育館"
+      ]
+    },
+    "kbl-sajik": {
+      "nameZh": "釜山社稷體育館",
+      "nameZhAliases": [
+        "社稷",
+        "社稷體育館"
+      ]
+    },
+    "kbl-suwon": {
+      "nameZh": "水原KT競技場",
+      "nameZhAliases": [
+        "水原體育館",
+        "KT音爆",
+        "Sonicboom"
+      ]
+    },
+    "kbl-ulsan": {
+      "nameZh": "東川體育館",
+      "nameZhAliases": [
+        "東川體育館",
+        "東春體育館"
+      ]
+    },
+    "cba-liaoning": {
+      "nameZh": "遼寧體育館",
+      "nameZhAliases": [
+        "遼寧體育館",
+        "本館"
+      ]
+    },
+    "cba-guoxin": {
+      "nameZh": "國信體育館",
+      "nameZhAliases": [
+        "國信體育館",
+        "本館"
+      ]
+    },
+    "el-bdc": {
+      "nameZh": "籃球發展中心",
+      "nameZhAliases": [
+        "籃球發展中心",
+        "新基地"
+      ]
+    },
+    "el-unipol": {
+      "nameZh": "Unipol Forum",
+      "nameZhAliases": [
+        "Forum",
+        "Mediolanum Forum",
+        "FilaForum",
+        "DatchForum"
+      ]
+    },
+    "el-palau": {
+      "nameZh": "帕勞聖喬治宮",
+      "nameZhAliases": [
+        "藍紅宮",
+        "帕勞聖喬治宮"
+      ]
+    },
+    "el-belgrade": {
+      "nameZh": "貝爾格勒球館",
+      "nameZhAliases": [
+        "貝爾格勒體育館",
+        "貝爾格勒球館"
+      ]
+    },
+    "el-coca": {
+      "nameZh": "可口可樂體育館",
+      "nameZhAliases": [
+        "可口可樂體育館",
+        "City Walk"
+      ]
+    },
+    "el-ulker": {
+      "nameZh": "烏爾克體育館",
+      "nameZhAliases": [
+        "烏爾克體育館",
+        "大球館"
+      ]
+    },
+    "el-menora": {
+      "nameZh": "梅諾拉體育館",
+      "nameZhAliases": [
+        "Menora Mivtachim",
+        "梅諾拉"
+      ]
+    },
+    "el-buesa": {
+      "nameZh": "Buesa Arena",
+      "nameZhAliases": [
+        "Pabellón Araba",
+        "Buesa"
+      ]
+    },
+    "el-ldlc": {
+      "nameZh": "LDLC Arena",
+      "nameZhAliases": [
+        "LDLC Arena",
+        "Astroballe"
+      ]
+    },
+    "el-oaka": {
+      "nameZh": "雅典奧體",
+      "nameZhAliases": [
+        "Telekom Center Athens",
+        "奧林匹克園區"
+      ]
+    },
+    "el-adidas": {
+      "nameZh": "Adidas Arena",
+      "nameZhAliases": [
+        "Adidas Arena",
+        "Paris Arena II"
+      ]
+    },
+    "el-movistar": {
+      "nameZh": "Movistar Arena",
+      "nameZhAliases": [
+        "Movistar Arena",
+        "WiZink Center",
+        "體育宮"
+      ]
+    },
+    "el-roig": {
+      "nameZh": "Roig Arena",
+      "nameZhAliases": [
+        "Roig Arena",
+        "Fonteta",
+        "La Fonteta"
+      ]
+    },
+    "el-zalgiris-arena": {
+      "nameZh": "Žalgirio Arena",
+      "nameZhAliases": [
+        "Žalgirio Arena",
+        "考納斯體育館"
+      ]
+    },
+    "nbl-adelaide": {
+      "nameZh": "阿德雷德娛樂中心",
+      "nameZhAliases": [
+        "阿德雷德娛樂中心",
+        "阿德雷德"
+      ]
+    },
+    "nbl-brisbane": {
+      "nameZh": "布里斯本娛樂中心",
+      "nameZhAliases": [
+        "布里斯本娛樂中心",
+        "本德爾"
+      ]
+    },
+    "nbl-cairns": {
+      "nameZh": "凱恩斯會展中心",
+      "nameZhAliases": [
+        "凱恩斯會展中心",
+        "會展中心"
+      ]
+    },
+    "nbl-wollongong": {
+      "nameZh": "臥龍崗娛樂中心",
+      "nameZhAliases": [
+        "臥龍崗娛樂中心",
+        "沙坑"
+      ]
+    },
+    "nbl-john": {
+      "nameZh": "約翰凱恩體育館",
+      "nameZhAliases": [
+        "John Cain",
+        "Melbourne Arena",
+        "Hisense Arena",
+        "Vodafone"
+      ]
+    },
+    "nbl-auckland": {
+      "nameZh": "奧克蘭體育館",
+      "nameZhAliases": [
+        "Spark Arena",
+        "Vector Arena",
+        "奧克蘭體育館"
+      ]
+    },
+    "nbl-perth": {
+      "nameZh": "RAC Arena",
+      "nameZhAliases": [
+        "RAC Arena",
+        "RAC"
+      ]
+    },
+    "nbl-sydney": {
+      "nameZh": "雪梨超級巨蛋",
+      "nameZhAliases": [
+        "超級巨蛋",
+        "Afterpay Arena",
+        "Qudos"
+      ]
+    },
+    "nbl-hobart": {
+      "nameZh": "德文特娛樂中心",
+      "nameZhAliases": [
+        "MyState Bank Arena",
+        "德文特娛樂中心",
+        "格倫諾基"
+      ]
+    }
+  }
+}
