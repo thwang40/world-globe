@@ -354,6 +354,40 @@ function f1FactsHtml(stadium, teams) {
   return rows.join("");
 }
 
+const VENUE_DETAIL_SECTIONS = [
+  ["venueHistory", "history"],
+  ["venueArchitecture", "architecture"],
+  ["venueMoments", "moments"],
+  ["venueTeamStory", "team"],
+  ["venueVisitTips", "visit"],
+];
+
+function venueFullStoryHtml(stadium) {
+  const detail = stadium?.detail;
+  if (!detail) return "";
+  const blocks = VENUE_DETAIL_SECTIONS.map(([labelKey, field]) => {
+    const text = zh() ? detail[`${field}Zh`] : detail[`${field}En`];
+    if (!text?.trim()) return "";
+    return `<section class="sports-venue-story-section"><h3>${escapeHtml(tx(labelKey))}</h3><p>${sentenceHtml(text)}</p></section>`;
+  }).filter(Boolean);
+  if (!blocks.length) return "";
+  const sources = (detail.sources || []).filter(Boolean);
+  const sourceList = sources.length
+    ? `<p class="sports-venue-story-sources"><strong>${escapeHtml(tx("venueStorySources"))}</strong> ${sources
+        .map((url) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(url.replace(/^https?:\/\//, ""))}</a>`)
+        .join(zh() ? "、" : ", ")}</p>`
+    : "";
+  return `
+    <details class="sports-venue-story">
+      <summary>${escapeHtml(tx("venueFullStory"))}</summary>
+      <div class="sports-venue-story-body">
+        ${blocks.join("")}
+        ${sourceList}
+      </div>
+    </details>
+  `;
+}
+
 function detailHtml(stadium) {
   if (!stadium) return `<p class="sports-empty">${escapeHtml(pickMessage())}</p>`;
   const homeTeams = teamsFor(stadium);
@@ -419,6 +453,7 @@ function detailHtml(stadium) {
       </dl>
       ${note ? `<p class="sports-note">${escapeHtml(note)}</p>` : ""}
       <p>${sentenceHtml(intro)}</p>
+      ${venueFullStoryHtml(stadium)}
       <div class="learn-listen-bar" data-listen-bar hidden>
         <button type="button" data-listen-pause data-pause-label="${escapeHtml(tx("pause"))}" data-resume-label="${escapeHtml(tx("resume"))}">${escapeHtml(tx("pause"))}</button>
         <button type="button" data-listen-stop>${escapeHtml(tx("stop"))}</button>

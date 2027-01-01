@@ -16,6 +16,15 @@ from sports_build_common import (  # noqa: E402
     assert_required_fields,
     assert_sport_zh_tw,
 )
+from sports_venue_detail import (  # noqa: E402
+    assert_all_venue_details,
+    merge_detail_into_stadium,
+)
+
+try:
+    from nfl_venue_details import DETAILS as NFL_DETAILS  # noqa: E402
+except ImportError:
+    NFL_DETAILS = {}
 
 EXPECTED_TEAMS = 32
 EXPECTED_STADIUMS = 30
@@ -70,6 +79,7 @@ def build_payload():
             "sourceUrl": std["sourceUrl"],
             "teamIds": [],
         }
+        merge_detail_into_stadium(stadium_by_id[sid], NFL_DETAILS.get(sid))
 
     for team in teams:
         stadium_by_id[team["stadiumId"]]["teamIds"].append(team["id"])
@@ -126,6 +136,11 @@ def validate_payload(payload):
     assert_no_trailing_paren_name(stadiums)
     assert_sport_zh_tw(teams, stadiums)
     assert_intro_opened_match(stadiums)
+    detail_errors = assert_all_venue_details(
+        stadiums, require_all=len(NFL_DETAILS) >= EXPECTED_STADIUMS
+    )
+    if detail_errors:
+        raise SystemExit("venue detail validation:\n" + str(detail_errors[:12]))
 
 
 def main():
