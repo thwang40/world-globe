@@ -1,6 +1,7 @@
 import tzlookup from "tz-lookup";
 import { asset, escapeHtml, formatCoord, formatNumber, haversine } from "./format.js";
 import { getLocale } from "./i18n.js";
+import { bindPanelSplit } from "./panel-split.js";
 import { createLearnMap, destroyLearnMap, fitLearnWorld, focusLearnPlace, highlightLearnPlace, paintLearnMap, resizeLearnMap, selectLearnCountry, setLearnAccent, setLearnAutoFit, setLearnHover, setLearnPick, setLearnPinPick } from "./learn-map.js";
 import { bindLearnSpeech, learnSpeechState, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
 import { applyCountryTheme, flavorOf, loadCountryPhoto, loadLearnFlavor, motifSvg, speakGreeting } from "./learn-flavor.js";
@@ -12,8 +13,6 @@ const PROGRESS_KEY = "wge-learn-progress";
 const QUIZ_KEY = "wge-learn-quiz";
 const SHOW_TW_KEY = "wge-learn-show-taiwan";
 const SIDE_WIDTH_KEY = "wge-learn-side-width";
-const SIDE_WIDTH_DEFAULT = 380;
-const SIDE_WIDTH_MIN = 300;
 const TAIPEI = { lat: 25.033, lng: 121.5654, zone: "Asia/Taipei" };
 const CONTINENTS = ["Asia", "Europe", "Africa", "North America", "South America", "Oceania"];
 const THEMES = ["progress", "population", "area", "gdpCapita", "gdp", "continent", "language", "religion", "passportColor", "diplomaticCount"];
@@ -475,7 +474,7 @@ let enrichToken = 0;
 let enrichPage = null;
 let flagStories = {};
 let passportStories = {};
-let sideWidth = SIDE_WIDTH_DEFAULT;
+let unbindLearnSplit = null;
 
 const CONTINENT_FILE = {
   Asia: "asia",
@@ -1220,7 +1219,7 @@ export function mountLearn(options = {}) {
         <div id="learn-panel" class="learn-panel"></div>
       </aside>
       <div id="learn-detail" class="learn-detail" hidden></div>
-      <div id="learn-split" class="learn-split" role="separator" aria-orientation="vertical" tabindex="0"></div>
+      <div id="learn-split" class="learn-split panel-split" data-panel-split-handle role="separator" aria-orientation="vertical" tabindex="0"></div>
       <div class="learn-map-wrap">
         <div class="learn-theme">
           <label><span id="learn-theme-label"></span>
@@ -1297,69 +1296,20 @@ export function refreshLearn() {
   if (detailIndex != null && detailIndex !== "wiki" && country) void enrichOpenPlace(country);
 }
 
-function clampSideWidth(width) {
-  const max = Math.max(SIDE_WIDTH_MIN, Math.round(window.innerWidth * 0.65));
-  return Math.max(SIDE_WIDTH_MIN, Math.min(max, Math.round(width)));
-}
-
-function applySideWidth(width, persist = false) {
-  sideWidth = clampSideWidth(width);
-  document.querySelector("#learn-view")?.style.setProperty("--learn-side-width", `${sideWidth}px`);
-  if (persist) {
-    try {
-      localStorage.setItem(SIDE_WIDTH_KEY, String(sideWidth));
-    } catch {
-      /* private mode */
-    }
-  }
-  resizeLearnMap();
-  highlightOpenPlace();
-}
-
-function readSideWidth() {
-  try {
-    const raw = Number(localStorage.getItem(SIDE_WIDTH_KEY));
-    sideWidth = Number.isFinite(raw) && raw > 0 ? raw : SIDE_WIDTH_DEFAULT;
-  } catch {
-    sideWidth = SIDE_WIDTH_DEFAULT;
-  }
-  applySideWidth(sideWidth);
-}
-
 function bindLearnSplit(root) {
-  readSideWidth();
-  const split = root.querySelector("#learn-split");
-  const shell = root.querySelector(".learn-shell");
-  if (!split || !shell) return;
-  split.setAttribute("aria-label", tx("resizePanel"));
-  split.title = tx("resizePanel");
-  let dragging = false;
-  const onMove = (event) => {
-    if (!dragging) return;
-    applySideWidth(event.clientX - shell.getBoundingClientRect().left);
-  };
-  const onUp = () => {
-    if (!dragging) return;
-    dragging = false;
-    split.classList.remove("is-dragging");
-    shell.classList.remove("is-resizing");
-    applySideWidth(sideWidth, true);
-    window.removeEventListener("pointermove", onMove);
-    window.removeEventListener("pointerup", onUp);
-  };
-  split.addEventListener("pointerdown", (event) => {
-    if (window.innerWidth <= 860) return;
-    event.preventDefault();
-    dragging = true;
-    split.classList.add("is-dragging");
-    shell.classList.add("is-resizing");
-    split.setPointerCapture?.(event.pointerId);
-    window.addEventListener("pointermove", onMove);
-    window.addEventListener("pointerup", onUp);
-  });
-  split.addEventListener("dblclick", () => applySideWidth(SIDE_WIDTH_DEFAULT, true));
-  window.addEventListener("resize", () => {
-    applySideWidth(sideWidth);
+  unbindLearnSplit?.();
+  unbindLearnSplit = bindPanelSplit({
+    shell: root.querySelector(".learn-shell"),
+    handle: root.querySelector("#learn-split"),
+    storageKey: "wge-learn-split-ratio",
+    defaultRatio: 0.36,
+    onResize: () => {
+      resizeLearnMap();
+      highlightOpenPlace();
+    },
+    label: tx("resizePanel"),
+    disabledMaxWidth: 860,
+    migratePixelKey: SIDE_WIDTH_KEY,
   });
 }
 
