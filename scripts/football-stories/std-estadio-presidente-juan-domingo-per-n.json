@@ -1,7 +1,10 @@
 {
   "stadiumId": "std-estadio-presidente-juan-domingo-per-n",
   "nameZh": "貝隆總統紀念球場",
-  "nameZhAliases": ["貝隆總統紀念", "阿爾塔科爾多巴紀念球場"],
+  "nameZhAliases": [
+    "貝隆總統紀念",
+    "隆總統紀念球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
   ],

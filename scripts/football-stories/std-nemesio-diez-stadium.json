@@ -1,8 +1,14 @@
 {
   "stadiumId": "std-nemesio-diez-stadium",
   "nameZh": "內梅西奧·狄茲球場",
-  "nameZhAliases": ["內梅西奧·狄茲", "內梅西奧"],
-  "sources": ["https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"],
+  "nameZhAliases": [
+    "內梅西奧·狄茲",
+    "內梅西奧",
+    "狄茲球場"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
+  ],
   "claims": [
     {
       "text": "Opened 8 August 1954 in Toluca, State of Mexico",

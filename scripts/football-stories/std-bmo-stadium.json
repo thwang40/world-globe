@@ -2,8 +2,7 @@
   "stadiumId": "std-bmo-stadium",
   "nameZh": "BMO體育場",
   "nameZhAliases": [
-    "BMO Stadium",
-    "Banc of California Stadium"
+    "BMO"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/BMO_Stadium"

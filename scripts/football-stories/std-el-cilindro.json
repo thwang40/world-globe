@@ -1,9 +1,7 @@
 {
   "stadiumId": "std-el-cilindro",
-  "nameZh": "柱體球場",
+  "nameZh": "圓柱體球場",
   "nameZhAliases": [
-    "El Cilindro",
-    "佩隆總統球場",
     "柱體"
   ],
   "sources": [

@@ -2,7 +2,8 @@
   "stadiumId": "std-estadio-ol-mpico-universitario",
   "nameZh": "大學奧林匹克體育場",
   "nameZhAliases": [
-    "大學奧林匹克"
+    "大學奧林匹克",
+    "匹克體育場"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"

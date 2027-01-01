@@ -1,7 +1,10 @@
 {
   "stadiumId": "std-estadio-tom-s-adolfo-duc",
   "nameZh": "湯瑪斯·阿道夫·杜科球場",
-  "nameZhAliases": ["湯瑪斯·阿道夫·杜科", "杜科宮"],
+  "nameZhAliases": [
+    "湯瑪斯·阿道夫·杜科",
+    "阿道夫"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
   ],

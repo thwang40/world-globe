@@ -2,9 +2,7 @@
   "stadiumId": "std-energizer-park",
   "nameZh": "勁量公園球場",
   "nameZhAliases": [
-    "Energizer Park",
-    "CityPark",
-    "Centene Stadium"
+    "勁量公園"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Energizer_Park"
@@ -34,7 +32,7 @@
   "sections": {
     "history": {
       "en": "After voters rejected earlier public stadium plans, the Taylor-led ownership group privately built CityPark beside Union Station; it opened 16 November 2022. St. Louis City SC’s MLS debut at home came 4 March 2023, and Energizer took naming rights in 2025.",
-      "zh": "市民否決公帑方案後，泰勒家族私募在聯合車站旁建成 CityPark，2022年11月16日啟用。2023年3月4日聖路易斯城美職主場首秀，2025年勁量電池接手冠名。"
+      "zh": "勁量公園球場，市民否決公帑方案後，泰勒家族私募在聯合車站旁建成 CityPark，2022年11月16日啟用。2023年3月4日聖路易斯城美職主場首秀，2025年勁量電池接手冠名。"
     },
     "architecture": {
       "en": "The bowl sinks 12 metres below Market Street with a clear canopy, every seat within 37 metres of the grass, plus a 3,000-plus safe-standing north end.",

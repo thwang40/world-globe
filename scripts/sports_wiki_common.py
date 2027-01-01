@@ -77,6 +77,15 @@ _ZH_PROPER_NOUN_PAIRS = (
     ("秋田莊內", "秋田庄內"),
     ("鳥棲", "鳥栖"),
     ("拉茨瓦維採", "拉茨瓦維采"),
+    # OpenCC s2t maps 托→託; Taiwan transliterations keep 托 (Toluca, Torreón, etc.).
+    ("託盧卡", "托盧卡"),
+    ("託雷翁", "托雷翁"),
+    ("託馬蓋洛", "托馬蓋洛"),
+    ("蒂託", "蒂托"),
+    ("布拉幹蒂諾", "布拉干蒂諾"),
+    ("勒佈萊", "勒布萊"),
+    ("佈雷斯特", "布雷斯特"),
+    ("樸泰俊", "朴泰俊"),
 )
 
 
@@ -93,6 +102,9 @@ def _zh_norm_variant_pairs(text):
         .replace("牀", "床")
         .replace("羣", "群")
         .replace("喫", "吃")
+        .replace("託", "托")
+        .replace("纔", "才")
+        .replace("樸", "朴")
     )
 
 
@@ -374,7 +386,13 @@ def opening_years_in_sentence(sentence):
         return [int(m.group(1))] if m else []
     if not OPENING_CTX.search(scrubbed):
         return []
-    return [int(m) for m in YEAR_RE.findall(scrubbed)]
+    years = [int(m) for m in YEAR_RE.findall(scrubbed)]
+    reno = re.compile(
+        r"((?:18|19|20)\d{2})\s*年[^。；]*?(?:整修|翻新|改建|擴建|升級|修繕|renov|refurb)",
+        re.I,
+    )
+    reno_years = {int(m.group(1)) for m in reno.finditer(scrubbed)}
+    return [y for y in years if y not in reno_years]
 
 
 def scrub_intro_years(intro, opened):

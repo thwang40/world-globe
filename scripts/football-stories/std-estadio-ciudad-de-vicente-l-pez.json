@@ -2,7 +2,9 @@
   "stadiumId": "std-estadio-ciudad-de-vicente-l-pez",
   "nameZh": "維森特·洛佩斯市球場",
   "nameZhAliases": [
-    "維森特·洛佩斯"
+    "維森特·洛佩斯市",
+    "維森特",
+    "洛佩斯市球場"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"

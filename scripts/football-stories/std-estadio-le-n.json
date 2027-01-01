@@ -2,8 +2,7 @@
   "stadiumId": "std-estadio-le-n",
   "nameZh": "萊昂球場",
   "nameZhAliases": [
-    "萊昂",
-    "Nou Camp"
+    "萊昂"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
@@ -33,7 +32,7 @@
   "sections": {
     "history": {
       "en": "Construction ran from August 1965 through 1966, and Estadio León opened on 1 March 1967 when Santos beat River Plate 2–1. Grupo Pachuca announced the purchase in July 2021 after years of ownership disputes.",
-      "zh": "萊昂球場1965年8月動工，1967年3月1日開幕戰山度士二比一勝河床。歷經產權爭議後，帕丘卡集團2021年7月宣布收購。"
+      "zh": "萊昂球場1965年8月動工，1967年3月1日開幕戰山度士二比一勝河床。歷經產權爭議後，帕丘卡集團2021年7月宣佈收購。"
     },
     "architecture": {
       "en": "The bowl lists about 27,432 seats on a 105 by 68 metre grass pitch in central Mexico's Bajío region.",

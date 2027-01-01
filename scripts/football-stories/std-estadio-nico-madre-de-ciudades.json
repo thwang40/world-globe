@@ -1,8 +1,13 @@
 {
   "stadiumId": "std-estadio-nico-madre-de-ciudades",
   "nameZh": "城市之母球場",
-  "nameZhAliases": ["城市之母"],
-  "sources": ["https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"],
+  "nameZhAliases": [
+    "城市之母",
+    "日啟用城市之母球場"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
+  ],
   "claims": [
     {
       "text": "Inaugurated 4 March 2021 in Santiago del Estero",

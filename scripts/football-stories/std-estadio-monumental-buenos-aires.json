@@ -1,8 +1,12 @@
 {
   "stadiumId": "std-estadio-monumental-buenos-aires",
   "nameZh": "紀念碑球場",
-  "nameZhAliases": ["紀念碑"],
-  "sources": ["https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"],
+  "nameZhAliases": [
+    "紀念碑"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
+  ],
   "claims": [
     {
       "text": "Opened 26 May 1938 in Belgrano, Buenos Aires",

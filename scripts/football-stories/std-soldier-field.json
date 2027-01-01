@@ -1,8 +1,12 @@
 {
   "stadiumId": "std-soldier-field",
   "nameZh": "士兵球場",
-  "nameZhAliases": ["士兵"],
-  "sources": ["https://en.wikipedia.org/wiki/Soldier_Field"],
+  "nameZhAliases": [
+    "士兵"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Soldier_Field"
+  ],
   "claims": [
     {
       "text": "Opened 1924 on Chicago Near South Side lakefront",

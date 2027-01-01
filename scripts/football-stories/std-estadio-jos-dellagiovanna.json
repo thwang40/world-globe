@@ -2,8 +2,10 @@
   "stadiumId": "std-estadio-jos-dellagiovanna",
   "nameZh": "何塞·德拉吉奧萬納球場",
   "nameZhAliases": [
+    "何塞·德拉吉奧萬納",
+    "何塞",
     "德拉吉奧萬納球場",
-    "維多利亞競技場"
+    "萬納"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"

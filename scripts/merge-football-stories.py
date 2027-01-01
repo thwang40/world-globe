@@ -255,30 +255,25 @@ def intro_zh_from_detail(stadium: dict) -> str:
     if not hist:
         return ""
     parts = re.split(r"(?<=[。！？])", hist)
-    out = ""
     for part in parts:
         part = part.strip()
-        if not part:
-            continue
-        out += part
-        if len(out) >= 100 or out.count("。") >= 2:
-            break
-    return (out or hist[:140]).strip()
+        if part:
+            return part
+    return hist[:140].strip()
 
 
 def sync_intro_zh_from_detail(stadiums: list[dict]) -> None:
-    """Card 繁中摘要：有 sourced detail 時以 historyZh 開頭句取代英文 wiki 摘要。"""
+    """Card 繁中摘要：有 sourced detail 時以 historyZh 開頭句取代 wiki 英文摘要。"""
     for stadium in stadiums:
         if not stadium.get("detail"):
-            continue
-        intro_zh = (stadium.get("introZh") or "").strip()
-        intro_en = (stadium.get("introEn") or "").strip()
-        if _zh_has_cjk(intro_zh) and intro_zh != intro_en:
-            stadium["introZh"] = _replace_qiuhui_in_zh(_apply_tor_to(intro_zh))
             continue
         derived = intro_zh_from_detail(stadium)
         if derived:
             stadium["introZh"] = _replace_qiuhui_in_zh(_apply_tor_to(derived))
+            continue
+        intro_zh = (stadium.get("introZh") or "").strip()
+        if intro_zh:
+            stadium["introZh"] = _replace_qiuhui_in_zh(_apply_tor_to(intro_zh))
 
 
 def load_name_zh_overrides() -> dict:
