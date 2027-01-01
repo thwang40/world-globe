@@ -1,0 +1,2024 @@
+{
+  "std-emirates-stadium": {
+    "name": "Emirates Stadium",
+    "nameZh": "酋長球場",
+    "city": "London",
+    "cityZh": "倫敦"
+  },
+  "std-villa-park": {
+    "name": "Villa Park",
+    "nameZh": "維拉公園球場",
+    "city": "Birmingham",
+    "cityZh": "伯明翰"
+  },
+  "std-dean-court": {
+    "name": "Dean Court",
+    "nameZh": "活力球場",
+    "city": "Bournemouth",
+    "cityZh": "伯恩茅斯"
+  },
+  "std-brentford-community-stadium": {
+    "name": "Brentford Community Stadium",
+    "nameZh": "賓福特社群球場",
+    "city": "London",
+    "cityZh": "倫敦"
+  },
+  "std-american-express-stadium": {
+    "name": "American Express Stadium",
+    "nameZh": "法爾馬球場",
+    "city": "Falmer",
+    "cityZh": "法爾默"
+  },
+  "std-turf-moor": {
+    "name": "Turf Moor",
+    "nameZh": "摩亞球場",
+    "city": "Burnley",
+    "cityZh": "伯恩利"
+  },
+  "std-stamford-bridge-stadium": {
+    "name": "Stamford Bridge (stadium)",
+    "nameZh": "史丹福橋球場",
+    "city": "London",
+    "cityZh": "倫敦"
+  },
+  "std-selhurst-park": {
+    "name": "Selhurst Park",
+    "nameZh": "塞爾赫斯特公園球場",
+    "city": "London",
+    "cityZh": "倫敦"
+  },
+  "std-hill-dickinson-stadium": {
+    "name": "Hill Dickinson Stadium",
+    "nameZh": "艾佛頓體育場",
+    "city": "Liverpool",
+    "cityZh": "利物浦"
+  },
+  "std-craven-cottage": {
+    "name": "Craven Cottage",
+    "nameZh": "卡雲農舍球場",
+    "city": "London",
+    "cityZh": "倫敦"
+  },
+  "std-elland-road": {
+    "name": "Elland Road",
+    "nameZh": "艾蘭路球場",
+    "city": "Leeds",
+    "cityZh": "裡茲"
+  },
+  "std-anfield": {
+    "name": "Anfield",
+    "nameZh": "安菲爾德球場",
+    "city": "Liverpool",
+    "cityZh": "利物浦"
+  },
+  "std-etihad-stadium": {
+    "name": "Etihad Stadium",
+    "nameZh": "阿提哈德球場",
+    "city": "Manchester",
+    "cityZh": "曼徹斯特"
+  },
+  "std-old-trafford": {
+    "name": "Old Trafford",
+    "nameZh": "老特拉福德球場",
+    "city": "Manchester",
+    "cityZh": "曼徹斯特"
+  },
+  "std-st-james-park": {
+    "name": "St James' Park",
+    "nameZh": "聖佔士公園球場",
+    "city": "Newcastle upon Tyne",
+    "cityZh": "紐卡索"
+  },
+  "std-city-ground": {
+    "name": "City Ground",
+    "nameZh": "城市足球場",
+    "city": "Nottingham",
+    "cityZh": "諾丁漢"
+  },
+  "std-stadium-of-light": {
+    "name": "Stadium of Light",
+    "nameZh": "光明球場",
+    "city": "Sunderland",
+    "cityZh": "桑德蘭"
+  },
+  "std-tottenham-hotspur-stadium": {
+    "name": "Tottenham Hotspur Stadium",
+    "nameZh": "托特納姆熱刺球場",
+    "city": "London",
+    "cityZh": "倫敦"
+  },
+  "std-london-stadium": {
+    "name": "London Stadium",
+    "nameZh": "倫敦球場",
+    "city": "London",
+    "cityZh": "倫敦"
+  },
+  "std-molineux-stadium": {
+    "name": "Molineux Stadium",
+    "nameZh": "莫利紐球場",
+    "city": "Wolverhampton",
+    "cityZh": "伍爾弗漢普頓"
+  },
+  "std-mendizorrotza-stadium": {
+    "name": "Mendizorrotza Stadium",
+    "nameZh": "門迪索羅薩球場",
+    "city": "Vitoria-Gasteiz",
+    "cityZh": "維多利亞"
+  },
+  "std-san-mam-s-stadium": {
+    "name": "San Mamés Stadium (2013)",
+    "nameZh": "聖馬梅斯球場 (2013年)",
+    "city": "Bilbao",
+    "cityZh": "畢爾巴鄂"
+  },
+  "std-metropolitano-stadium": {
+    "name": "Metropolitano Stadium",
+    "nameZh": "大都會球場",
+    "city": "Madrid",
+    "cityZh": "馬德里"
+  },
+  "std-camp-nou": {
+    "name": "Camp Nou",
+    "nameZh": "諾坎普球場",
+    "city": "Barcelona",
+    "cityZh": "巴塞隆納"
+  },
+  "std-bala-dos-stadium": {
+    "name": "Balaídos Stadium",
+    "nameZh": "巴拉伊多斯球場",
+    "city": "Vigo",
+    "cityZh": "維戈"
+  },
+  "std-estadio-mart-nez-valero": {
+    "name": "Estadio Martínez Valero",
+    "nameZh": "曼努埃爾·馬丁內斯·巴萊羅球場",
+    "city": "Elche",
+    "cityZh": "埃爾切"
+  },
+  "std-rcde-stadium": {
+    "name": "RCDE Stadium",
+    "nameZh": "RCDE球場",
+    "city": "Cornellà de Llobregat",
+    "cityZh": "科內利亞德略佈雷加特"
+  },
+  "std-coliseum-stadium": {
+    "name": "Estadio Coliseum",
+    "nameZh": "體育館球場",
+    "city": "Getafe",
+    "cityZh": "赫塔費"
+  },
+  "std-estadi-montilivi": {
+    "name": "Estadio Municipal de Montilivi",
+    "nameZh": "蒙蒂利維球場",
+    "city": "Girona",
+    "cityZh": "赫羅納"
+  },
+  "std-estadio-ciutat-de-val-ncia": {
+    "name": "Estadio Ciutat de València",
+    "nameZh": "巴倫西亞城市球場",
+    "city": "Valencia",
+    "cityZh": "瓦倫西亞"
+  },
+  "std-estadi-mallorca-son-moix": {
+    "name": "Estadi Mallorca Son Moix",
+    "nameZh": "馬略卡松莫什體育場",
+    "city": "Palma de Mallorca",
+    "cityZh": "帕爾馬 (西班牙)"
+  },
+  "std-el-sadar-stadium": {
+    "name": "El Sadar Stadium",
+    "nameZh": "薩達爾球場",
+    "city": "Pamplona",
+    "cityZh": "潘普洛納 (西班牙)"
+  },
+  "std-estadio-carlos-tartiere": {
+    "name": "Estadio Carlos Tartiere",
+    "nameZh": "卡洛斯·塔爾蒂耶雷球場",
+    "city": "Oviedo",
+    "cityZh": "奧維耶多"
+  },
+  "std-campo-de-f-tbol-de-vallecas": {
+    "name": "Vallecas Stadium",
+    "nameZh": "巴列卡斯球場",
+    "city": "Madrid",
+    "cityZh": "馬德里"
+  },
+  "std-estadio-de-la-cartuja": {
+    "name": "Estadio de La Cartuja",
+    "nameZh": "拉卡圖哈體育場",
+    "city": "Seville",
+    "cityZh": "塞維利亞"
+  },
+  "std-bernab-u-stadium": {
+    "name": "Santiago Bernabéu Stadium",
+    "nameZh": "伯納烏球場",
+    "city": "Madrid",
+    "cityZh": "馬德里"
+  },
+  "std-reale-arena": {
+    "name": "Anoeta Stadium",
+    "nameZh": "阿諾埃塔體育場",
+    "city": "San Sebastián",
+    "cityZh": "聖塞瓦斯蒂安"
+  },
+  "std-ram-n-s-nchez-pizju-n-stadium": {
+    "name": "Ramón Sánchez-Pizjuán Stadium",
+    "nameZh": "拉蒙·桑切斯·皮斯胡安球場",
+    "city": "Seville",
+    "cityZh": "塞維利亞"
+  },
+  "std-mestalla-stadium": {
+    "name": "Mestalla Stadium",
+    "nameZh": "馬斯泰拿球場",
+    "city": "Valencia",
+    "cityZh": "瓦倫西亞"
+  },
+  "std-estadio-de-la-cer-mica": {
+    "name": "Estadio de la Cerámica",
+    "nameZh": "陶瓷球場",
+    "city": "Villarreal",
+    "cityZh": "比利亞雷亞爾"
+  },
+  "std-augsburg-arena": {
+    "name": "Augsburg Arena",
+    "nameZh": "WWK競技場",
+    "city": "Augsburg",
+    "cityZh": "奧格斯堡"
+  },
+  "std-stadion-an-der-alten-f-rsterei": {
+    "name": "Stadion An der Alten Försterei",
+    "nameZh": "老林務所旁體育場",
+    "city": "Berlin",
+    "cityZh": "柏林"
+  },
+  "std-weserstadion": {
+    "name": "Weserstadion",
+    "nameZh": "威悉體育場",
+    "city": "Bremen",
+    "cityZh": "不來梅"
+  },
+  "std-westfalenstadion": {
+    "name": "Signal Iduna Park",
+    "nameZh": "西格納伊度納公園",
+    "city": "Dortmund",
+    "cityZh": "多特蒙德"
+  },
+  "std-waldstadion-frankfurt": {
+    "name": "Deutsche Bank Park",
+    "nameZh": "德意志銀行公園",
+    "city": "Frankfurt",
+    "cityZh": "美因河畔法蘭克福"
+  },
+  "std-europa-park-stadion": {
+    "name": "Europa-Park Stadion",
+    "nameZh": "歐洲公園體育場",
+    "city": "Freiburg im Breisgau",
+    "cityZh": "弗賴堡"
+  },
+  "std-volksparkstadion": {
+    "name": "Volksparkstadion",
+    "nameZh": "人民公園球場",
+    "city": "Hamburg",
+    "cityZh": "漢堡"
+  },
+  "std-voith-arena": {
+    "name": "Voith-Arena",
+    "nameZh": "福伊特競技場",
+    "city": "Heidenheim an der Brenz",
+    "cityZh": "海登海姆"
+  },
+  "std-rhein-neckar-arena": {
+    "name": "Rhein-Neckar-Arena",
+    "nameZh": "SNP競技場",
+    "city": "Sinsheim",
+    "cityZh": "辛斯海姆"
+  },
+  "std-rheinenergiestadion": {
+    "name": "RheinEnergieStadion",
+    "nameZh": "萊茵能源體育場",
+    "city": "Cologne",
+    "cityZh": "科隆"
+  },
+  "std-red-bull-arena-leipzig": {
+    "name": "Red Bull Arena (Leipzig)",
+    "nameZh": "紅牛競技場 (萊比錫)",
+    "city": "Leipzig",
+    "cityZh": "萊比錫"
+  },
+  "std-bayarena": {
+    "name": "BayArena",
+    "nameZh": "拜耳競技場",
+    "city": "Leverkusen",
+    "cityZh": "勒沃庫森"
+  },
+  "std-mewa-arena": {
+    "name": "Mewa Arena",
+    "nameZh": "美瓦競技場",
+    "city": "Mainz",
+    "cityZh": "美因茨"
+  },
+  "std-borussia-park": {
+    "name": "Borussia-Park",
+    "nameZh": "普魯士公園體育場",
+    "city": "Mönchengladbach",
+    "cityZh": "門興格拉德巴赫"
+  },
+  "std-allianz-arena": {
+    "name": "Allianz Arena",
+    "nameZh": "安聯球場",
+    "city": "Munich",
+    "cityZh": "慕尼黑"
+  },
+  "std-millerntor-stadion": {
+    "name": "Millerntor-Stadion",
+    "nameZh": "米勒門體育場",
+    "city": "Hamburg",
+    "cityZh": "漢堡"
+  },
+  "std-mhparena": {
+    "name": "MHPArena",
+    "nameZh": "曼合普競技場",
+    "city": "Stuttgart",
+    "cityZh": "斯圖加特"
+  },
+  "std-volkswagen-arena": {
+    "name": "Volkswagen Arena",
+    "nameZh": "大眾汽車競技場",
+    "city": "Wolfsburg",
+    "cityZh": "沃爾夫斯堡"
+  },
+  "std-stadio-atleti-azzurri-d-italia": {
+    "name": "Stadio di Bergamo",
+    "nameZh": "貝加莫體育場",
+    "city": "Bergamo",
+    "cityZh": "貝加莫"
+  },
+  "std-stadio-renato-dall-ara": {
+    "name": "Stadio Renato Dall'Ara",
+    "nameZh": "雷納託·達爾阿拉球場",
+    "city": "Bologna",
+    "cityZh": "博洛尼亞"
+  },
+  "std-unipol-domus": {
+    "name": "Unipol Domus",
+    "nameZh": "撒丁島競技場",
+    "city": "Cagliari",
+    "cityZh": "卡利亞裡"
+  },
+  "std-stadio-giuseppe-sinigaglia": {
+    "name": "Stadio Giuseppe Sinigaglia",
+    "nameZh": "朱塞佩·西尼加利亞球場",
+    "city": "Como",
+    "cityZh": "科莫"
+  },
+  "std-stadio-giovanni-zini": {
+    "name": "Stadio Giovanni Zini",
+    "nameZh": "Stadio Giovanni Zini",
+    "city": "Cremona",
+    "cityZh": "克雷莫納"
+  },
+  "std-stadio-artemio-franchi": {
+    "name": "Stadio Artemio Franchi",
+    "nameZh": "弗蘭基球場",
+    "city": "Florence",
+    "cityZh": "佛羅倫薩"
+  },
+  "std-stadio-luigi-ferraris": {
+    "name": "Stadio Luigi Ferraris",
+    "nameZh": "費拉里斯球場",
+    "city": "Genoa",
+    "cityZh": "熱那亞"
+  },
+  "std-stadio-marcantonio-bentegodi": {
+    "name": "Stadio Marcantonio Bentegodi",
+    "nameZh": "本特戈蒂體育場",
+    "city": "Verona",
+    "cityZh": "維羅納"
+  },
+  "std-san-siro": {
+    "name": "San Siro",
+    "nameZh": "聖西羅球場",
+    "city": "Milan",
+    "cityZh": "米蘭"
+  },
+  "std-juventus-stadium": {
+    "name": "Juventus Stadium",
+    "nameZh": "尤文圖斯球場",
+    "city": "Turin",
+    "cityZh": "杜林"
+  },
+  "std-stadio-olimpico": {
+    "name": "Stadio Olimpico",
+    "nameZh": "羅馬奧林匹克體育場",
+    "city": "Rome",
+    "cityZh": "羅馬"
+  },
+  "std-stadio-via-del-mare": {
+    "name": "Stadio Via del mare",
+    "nameZh": "維亞·德爾·馬雷球場",
+    "city": "Lecce",
+    "cityZh": "萊切"
+  },
+  "std-stadio-diego-armando-maradona": {
+    "name": "Stadio Diego Armando Maradona",
+    "nameZh": "迭戈·阿曼多·馬拉多納球場",
+    "city": "Naples",
+    "cityZh": "那不勒斯"
+  },
+  "std-stadio-ennio-tardini": {
+    "name": "Stadio Ennio Tardini",
+    "nameZh": "泰甸尼球場",
+    "city": "Parma",
+    "cityZh": "帕爾馬 (義大利)"
+  },
+  "std-arena-garibaldi-stadio-romeo-anconetani": {
+    "name": "Arena Garibaldi – Stadio Romeo Anconetani",
+    "nameZh": "Arena Garibaldi – Stadio Romeo Anconetani",
+    "city": "Pisa",
+    "cityZh": "比薩"
+  },
+  "std-mapei-stadium-citt-del-tricolore": {
+    "name": "Mapei Stadium – Città del Tricolore",
+    "nameZh": "三色旗球場",
+    "city": "Sassuolo",
+    "cityZh": "薩索洛"
+  },
+  "std-stadio-olimpico-grande-torino": {
+    "name": "Stadio Olimpico Grande Torino",
+    "nameZh": "都靈奧林匹克體育場",
+    "city": "Turin",
+    "cityZh": "杜林"
+  },
+  "std-stadio-friuli": {
+    "name": "Bluenergy Stadium",
+    "nameZh": "弗留利球場",
+    "city": "Udine",
+    "cityZh": "烏迪內"
+  },
+  "std-stade-raymond-kopa": {
+    "name": "Stade Raymond Kopa",
+    "nameZh": "雷蒙·科帕球場",
+    "city": "Angers",
+    "cityZh": "昂熱"
+  },
+  "std-stade-abb-deschamps": {
+    "name": "Stade de l'Abbé-Deschamps",
+    "nameZh": "阿比迪甘斯球場",
+    "city": "Auxerre",
+    "cityZh": "歐塞爾"
+  },
+  "std-stade-francis-le-bl": {
+    "name": "Stade Francis-Le Blé",
+    "nameZh": "法蘭西斯·勒布萊球場",
+    "city": "Brest",
+    "cityZh": "Brest"
+  },
+  "std-stade-oc-ane": {
+    "name": "Stade Océane",
+    "nameZh": "海洋球場",
+    "city": "Le Havre",
+    "cityZh": "勒阿弗爾"
+  },
+  "std-stade-bollaert-delelis": {
+    "name": "Stade Bollaert-Delelis",
+    "nameZh": "博拉爾特-德勒利球場",
+    "city": "Lens",
+    "cityZh": "透鏡"
+  },
+  "std-stade-pierre-mauroy": {
+    "name": "Stade Pierre-Mauroy",
+    "nameZh": "皮埃爾·莫魯瓦球場",
+    "city": "Villeneuve-d'Ascq",
+    "cityZh": "阿斯克新城"
+  },
+  "std-stade-du-moustoir": {
+    "name": "Stade du Moustoir",
+    "nameZh": "穆斯圖瓦球場",
+    "city": "Lorient",
+    "cityZh": "洛里昂"
+  },
+  "std-parc-olympique-lyonnais": {
+    "name": "Groupama Stadium",
+    "nameZh": "奧林匹克里昂體育場",
+    "city": "Décines-Charpieu",
+    "cityZh": "里昂"
+  },
+  "std-stade-v-lodrome": {
+    "name": "Stade Vélodrome",
+    "nameZh": "韋洛德羅姆球場",
+    "city": "Marseille",
+    "cityZh": "馬賽"
+  },
+  "std-stade-saint-symphorien": {
+    "name": "Stade Saint-Symphorien",
+    "nameZh": "聖桑福裡安球場",
+    "city": "Longeville-lès-Metz",
+    "cityZh": "隆日維萊萊梅斯"
+  },
+  "std-stade-louis-ii": {
+    "name": "Stade Louis II",
+    "nameZh": "路易二世體育場",
+    "city": "Monaco",
+    "cityZh": "摩納哥"
+  },
+  "std-stade-de-la-beaujoire": {
+    "name": "Stade de la Beaujoire",
+    "nameZh": "博茹瓦爾球場",
+    "city": "Nantes",
+    "cityZh": "南特"
+  },
+  "std-allianz-riviera": {
+    "name": "Allianz Riviera",
+    "nameZh": "安聯裡維耶拉球場",
+    "city": "Nice",
+    "cityZh": "尼斯"
+  },
+  "std-stade-jean-bouin-paris": {
+    "name": "Stade Jean-Bouin (Paris)",
+    "nameZh": "Stade Jean-Bouin (Paris)",
+    "city": "Paris",
+    "cityZh": "巴黎"
+  },
+  "std-parc-des-princes": {
+    "name": "Parc des Princes",
+    "nameZh": "王子公園體育場",
+    "city": "Paris",
+    "cityZh": "巴黎"
+  },
+  "std-roazhon-park": {
+    "name": "Roazhon Park",
+    "nameZh": "雷恩公園球場",
+    "city": "Rennes",
+    "cityZh": "雷恩"
+  },
+  "std-stade-de-la-meinau": {
+    "name": "Stade de la Meinau",
+    "nameZh": "梅瑙球場",
+    "city": "Strasbourg",
+    "cityZh": "斯特拉斯堡"
+  },
+  "std-stadium-de-toulouse": {
+    "name": "Stadium de Toulouse",
+    "nameZh": "圖盧茲球場",
+    "city": "Toulouse",
+    "cityZh": "圖盧茲"
+  },
+  "std-complexo-desportivo-fc-alverca": {
+    "name": "Complexo Desportivo FC Alverca",
+    "nameZh": "阿爾韋卡足球綜合設施",
+    "city": "Alverca do Ribatejo",
+    "cityZh": "阿爾韋卡"
+  },
+  "std-est-dio-municipal-de-arouca": {
+    "name": "Estádio Municipal de Arouca",
+    "nameZh": "Estádio Municipal de Arouca",
+    "city": "Arouca",
+    "cityZh": "阿羅卡"
+  },
+  "std-est-dio-do-cd-aves": {
+    "name": "Estádio do CD Aves",
+    "nameZh": "Estádio do CD Aves",
+    "city": "Vila das Aves",
+    "cityZh": "阿維斯"
+  },
+  "std-est-dio-da-luz": {
+    "name": "Estádio da Luz",
+    "nameZh": "盧斯球場",
+    "city": "Lisbon",
+    "cityZh": "里斯本"
+  },
+  "std-est-dio-municipal-de-braga": {
+    "name": "Estádio Municipal de Braga",
+    "nameZh": "布拉加市立體育場",
+    "city": "Braga",
+    "cityZh": "布拉加"
+  },
+  "std-est-dio-municipal-de-rio-maior": {
+    "name": "Estádio Municipal de Rio Maior",
+    "nameZh": "Estádio Municipal de Rio Maior",
+    "city": "Rio Maior",
+    "cityZh": "裡奧馬約爾"
+  },
+  "std-est-dio-ant-nio-coimbra-da-mota": {
+    "name": "Estádio António Coimbra da Mota",
+    "nameZh": "Estádio António Coimbra da Mota",
+    "city": "Estoril",
+    "cityZh": "埃斯托裡爾"
+  },
+  "std-est-dio-jos-gomes": {
+    "name": "Estádio José Gomes",
+    "nameZh": "若澤·戈梅斯球場",
+    "city": "Amadora",
+    "cityZh": "阿馬多拉"
+  },
+  "std-est-dio-municipal-22-de-junho": {
+    "name": "Estádio Municipal 22 de Junho",
+    "nameZh": "Estádio Municipal 22 de Junho",
+    "city": "Vila Nova de Famalicão",
+    "cityZh": "法馬利康新鎮"
+  },
+  "std-est-dio-cidade-de-barcelos": {
+    "name": "Estádio Cidade de Barcelos",
+    "nameZh": "Estádio Cidade de Barcelos",
+    "city": "Barcelos",
+    "cityZh": "巴塞盧什"
+  },
+  "std-parque-de-jogos-comendador-joaquim-de-almeida-freitas": {
+    "name": "Estádio Comendador Joaquim de Almeida Freitas",
+    "nameZh": "Estádio Comendador Joaquim de Almeida Freitas",
+    "city": "Moreira de Cónegos",
+    "cityZh": "莫雷拉德科尼戈斯"
+  },
+  "std-est-dio-da-madeira": {
+    "name": "Estádio da Madeira",
+    "nameZh": "馬德拉體育場",
+    "city": "Funchal",
+    "cityZh": "豐沙爾"
+  },
+  "std-est-dio-do-drag-o": {
+    "name": "Estádio do Dragão",
+    "nameZh": "火龍球場",
+    "city": "Porto",
+    "cityZh": "波爾圖"
+  },
+  "std-est-dio-do-rio-ave-fc": {
+    "name": "Estádio do Rio Ave FC",
+    "nameZh": "Estádio do Rio Ave FC",
+    "city": "Vila do Conde",
+    "cityZh": "孔迪鎮"
+  },
+  "std-est-dio-de-s-o-miguel-ponta-delgada": {
+    "name": "Estádio de São Miguel (Ponta Delgada)",
+    "nameZh": "聖米格爾球場 (蓬塔德爾加達)",
+    "city": "Ponta Delgada",
+    "cityZh": "蓬塔德爾加達"
+  },
+  "std-est-dio-jos-alvalade": {
+    "name": "Estádio José Alvalade",
+    "nameZh": "阿爾瓦拉德球場",
+    "city": "Lisbon",
+    "cityZh": "里斯本"
+  },
+  "std-est-dio-jo-o-cardoso": {
+    "name": "Estádio João Cardoso",
+    "nameZh": "Estádio João Cardoso",
+    "city": "Tondela",
+    "cityZh": "通德拉"
+  },
+  "std-est-dio-d-afonso-henriques": {
+    "name": "Estádio D. Afonso Henriques",
+    "nameZh": "阿方索·亨裡克斯球場",
+    "city": "Guimarães",
+    "cityZh": "吉馬朗伊什"
+  },
+  "std-johan-cruyff-arena": {
+    "name": "Johan Cruyff Arena",
+    "nameZh": "約翰·克魯伊夫競技場",
+    "city": "Amsterdam",
+    "cityZh": "阿姆斯特丹"
+  },
+  "std-afas-stadion": {
+    "name": "AFAS Stadion",
+    "nameZh": "AFAS體育場",
+    "city": "Alkmaar",
+    "cityZh": "阿爾克馬爾"
+  },
+  "std-van-donge-de-roo-stadion": {
+    "name": "Stadion Woudestein",
+    "nameZh": "伍德斯廷公園運動場",
+    "city": "Rotterdam",
+    "cityZh": "鹿特丹"
+  },
+  "std-de-kuip": {
+    "name": "De Kuip",
+    "nameZh": "飛燕諾球場",
+    "city": "Rotterdam",
+    "cityZh": "鹿特丹"
+  },
+  "std-fortuna-sittard-stadion": {
+    "name": "Fortuna Sittard Stadion",
+    "nameZh": "幸運薛達體育場",
+    "city": "Sittard",
+    "cityZh": "錫塔德"
+  },
+  "std-de-adelaarshorst": {
+    "name": "De Adelaarshorst",
+    "nameZh": "迪阿迪拿索特運動場",
+    "city": "Deventer",
+    "cityZh": "代芬特爾"
+  },
+  "std-euroborg": {
+    "name": "Euroborg",
+    "nameZh": "歐羅堡球場",
+    "city": "Groningen",
+    "cityZh": "格羅寧根"
+  },
+  "std-abe-lenstra-stadion": {
+    "name": "Abe Lenstra Stadion",
+    "nameZh": "阿貝倫斯特拉體育場",
+    "city": "Heerenveen",
+    "cityZh": "海倫芬"
+  },
+  "std-asito-stadion": {
+    "name": "Asito Stadion",
+    "nameZh": "波曼體育場",
+    "city": "Almelo",
+    "cityZh": "阿爾默洛"
+  },
+  "std-rat-verlegh-stadion": {
+    "name": "Rat Verlegh Stadion",
+    "nameZh": "Rat Verlegh Stadion",
+    "city": "Breda",
+    "cityZh": "佈雷達"
+  },
+  "std-goffertstadion": {
+    "name": "Goffertstadion",
+    "nameZh": "Goffertstadion",
+    "city": "Nijmegen",
+    "cityZh": "奈梅亨"
+  },
+  "std-mac-park-stadion": {
+    "name": "MAC3PARK Stadion",
+    "nameZh": "MAC³PARK運動場",
+    "city": "Zwolle",
+    "cityZh": "茲沃勒"
+  },
+  "std-philips-stadion": {
+    "name": "Philips Stadion",
+    "nameZh": "飛利浦球場",
+    "city": "Eindhoven",
+    "cityZh": "埃因霍溫"
+  },
+  "std-sparta-stadion-het-kasteel": {
+    "name": "Sparta Stadion Het Kasteel",
+    "nameZh": "斯巴達城堡運動場",
+    "city": "Rotterdam",
+    "cityZh": "鹿特丹"
+  },
+  "std-sportpark-schoonenberg": {
+    "name": "Sportpark Schoonenberg",
+    "nameZh": "Sportpark Schoonenberg",
+    "city": "Velsen",
+    "cityZh": "費爾森"
+  },
+  "std-de-grolsch-veste": {
+    "name": "De Grolsch Veste",
+    "nameZh": "赫羅爾斯城堡球場",
+    "city": "Enschede",
+    "cityZh": "恩斯赫德"
+  },
+  "std-stadion-galgenwaard": {
+    "name": "Stadion Galgenwaard",
+    "nameZh": "高根華德運動場",
+    "city": "Utrecht",
+    "cityZh": "烏得勒支"
+  },
+  "std-kras-stadion": {
+    "name": "Kras Stadion",
+    "nameZh": "卡拉斯運動場",
+    "city": "Volendam",
+    "cityZh": "福倫丹"
+  },
+  "std-constant-vanden-stock-stadium": {
+    "name": "Constant Vanden Stock Stadium",
+    "nameZh": "孔斯坦範登斯托克球場",
+    "city": "Anderlecht",
+    "cityZh": "安德萊赫特"
+  },
+  "std-bosuilstadion": {
+    "name": "Bosuilstadion",
+    "nameZh": "博蘇爾球場",
+    "city": "Antwerp",
+    "cityZh": "安特衛普"
+  },
+  "std-jan-breydel-stadium": {
+    "name": "Jan Breydel Stadium",
+    "nameZh": "揚·佈雷德爾體育場",
+    "city": "Bruges",
+    "cityZh": "布魯日"
+  },
+  "std-stade-du-pays-de-charleroi": {
+    "name": "Stade du Pays de Charleroi",
+    "nameZh": "沙勒羅瓦球場",
+    "city": "Charleroi",
+    "cityZh": "沙勒羅瓦"
+  },
+  "std-van-roystadion": {
+    "name": "Dender Football Complex",
+    "nameZh": "Dender Football Complex",
+    "city": "Denderleeuw",
+    "cityZh": "登德爾萊烏"
+  },
+  "std-cegeka-arena": {
+    "name": "Cegeka Arena",
+    "nameZh": "Cegeka Arena",
+    "city": "Genk",
+    "cityZh": "亨克"
+  },
+  "std-planet-group-arena": {
+    "name": "Planet Group Arena",
+    "nameZh": "Planet Group Arena",
+    "city": "Ghent",
+    "cityZh": "根特"
+  },
+  "std-easi-arena": {
+    "name": "Easi Arena",
+    "nameZh": "Easi Arena",
+    "city": "La Louvière",
+    "cityZh": "拉盧維耶爾"
+  },
+  "std-achter-de-kazerne": {
+    "name": "AFAS-stadion Achter de Kazerne",
+    "nameZh": "AFAS-stadion Achter de Kazerne",
+    "city": "Mechelen",
+    "cityZh": "梅赫倫"
+  },
+  "std-den-dreef": {
+    "name": "Den Dreef",
+    "nameZh": "登德里夫球場",
+    "city": "Leuven",
+    "cityZh": "魯汶"
+  },
+  "std-stayen": {
+    "name": "Stayen",
+    "nameZh": "Stayen",
+    "city": "Sint-Truiden",
+    "cityZh": "聖特賴登"
+  },
+  "std-stade-maurice-dufrasne": {
+    "name": "Stade Maurice Dufrasne",
+    "nameZh": "莫里斯·迪弗拉納體育場",
+    "city": "Liège",
+    "cityZh": "列日"
+  },
+  "std-stade-joseph-marien": {
+    "name": "Joseph Marien Stadium",
+    "nameZh": "Joseph Marien Stadium",
+    "city": "Forest",
+    "cityZh": "森林"
+  },
+  "std-het-kuipje": {
+    "name": "Het Kuipje",
+    "nameZh": "Het Kuipje",
+    "city": "Westerlo",
+    "cityZh": "韋斯特洛 (比利時)"
+  },
+  "std-elindus-arena": {
+    "name": "Elindus Arena",
+    "nameZh": "彩虹體育場",
+    "city": "Waregem",
+    "cityZh": "瓦勒海姆"
+  },
+  "std-pittodrie-stadium": {
+    "name": "Pittodrie Stadium",
+    "nameZh": "皮託德里球場",
+    "city": "Aberdeen",
+    "cityZh": "阿伯丁"
+  },
+  "std-celtic-park": {
+    "name": "Celtic Park",
+    "nameZh": "些路迪公園",
+    "city": "Parkhead",
+    "cityZh": "帕克黑德"
+  },
+  "std-dens-park": {
+    "name": "Dens Park",
+    "nameZh": "丹斯公園球場",
+    "city": "Dundee",
+    "cityZh": "鄧迪"
+  },
+  "std-tannadice-park": {
+    "name": "Tannadice Park",
+    "nameZh": "坦納迪斯公園球場",
+    "city": "Dundee",
+    "cityZh": "鄧迪"
+  },
+  "std-falkirk-stadium": {
+    "name": "Falkirk Stadium",
+    "nameZh": "Falkirk Stadium",
+    "city": "Falkirk",
+    "cityZh": "福爾柯克"
+  },
+  "std-tynecastle-park": {
+    "name": "Tynecastle Park",
+    "nameZh": "泰因河城堡球場",
+    "city": "Edinburgh",
+    "cityZh": "愛丁堡"
+  },
+  "std-rugby-park": {
+    "name": "Rugby Park",
+    "nameZh": "橄欖球公園球場",
+    "city": "Edinburgh",
+    "cityZh": "愛丁堡"
+  },
+  "std-almondvale-stadium": {
+    "name": "Almondvale Stadium",
+    "nameZh": "Almondvale Stadium",
+    "city": "Edinburgh",
+    "cityZh": "愛丁堡"
+  },
+  "std-fir-park": {
+    "name": "Fir Park",
+    "nameZh": "Fir Park",
+    "city": "Edinburgh",
+    "cityZh": "愛丁堡"
+  },
+  "std-ibrox-stadium": {
+    "name": "Ibrox Stadium",
+    "nameZh": "埃布羅克斯球場",
+    "city": "Edinburgh",
+    "cityZh": "愛丁堡"
+  },
+  "std-st-mirren-park": {
+    "name": "St Mirren Park",
+    "nameZh": "St Mirren Park",
+    "city": "Edinburgh",
+    "cityZh": "愛丁堡"
+  },
+  "std-alanya-oba-stadium": {
+    "name": "Alanya Oba Stadium",
+    "nameZh": "Alanya Oba Stadium",
+    "city": "Alanya",
+    "cityZh": "阿拉尼亞"
+  },
+  "std-antalya-stadium": {
+    "name": "Antalya Stadium",
+    "nameZh": "Antalya Stadium",
+    "city": "Antalya",
+    "cityZh": "安塔利亞"
+  },
+  "std-ba-ak-ehir-fatih-terim-stadium": {
+    "name": "Başakşehir Fatih Terim Stadium",
+    "nameZh": "Başakşehir Fatih Terim Stadium",
+    "city": "Başakşehir",
+    "cityZh": "巴夏克謝希爾"
+  },
+  "std-be-ikta-stadium": {
+    "name": "Beşiktaş Stadium",
+    "nameZh": "比錫達斯體育場",
+    "city": "Beşiktaş",
+    "cityZh": "貝希克塔什"
+  },
+  "std-recep-tayyip-erdo-an-stadium": {
+    "name": "Recep Tayyip Erdoğan Stadium",
+    "nameZh": "雷傑普·塔伊普·艾爾多安體育場",
+    "city": "Eyüpsultan",
+    "cityZh": "埃於普蘇丹"
+  },
+  "std-atat-rk-olympic-stadium": {
+    "name": "Atatürk Olympic Stadium",
+    "nameZh": "阿塔圖克奧林匹克體育場",
+    "city": "Fatih",
+    "cityZh": "法蒂赫"
+  },
+  "std-kr-saraco-lu-stadium": {
+    "name": "Şükrü Saracoğlu Stadium",
+    "nameZh": "許克呂·薩拉吉奧盧體育場",
+    "city": "Kadıköy",
+    "cityZh": "卡德柯伊"
+  },
+  "std-rams-park": {
+    "name": "Rams Park",
+    "nameZh": "拉姆斯公園",
+    "city": "Sarıyer",
+    "cityZh": "薩勒耶爾"
+  },
+  "std-gaziantep-stadium": {
+    "name": "Gaziantep Stadium",
+    "nameZh": "加濟安泰普體育場",
+    "city": "Gaziantep",
+    "cityZh": "加濟安泰普"
+  },
+  "std-eryaman-stadium": {
+    "name": "Eryaman Stadium",
+    "nameZh": "Eryaman Stadium",
+    "city": "Yenimahalle",
+    "cityZh": "耶尼馬哈勒"
+  },
+  "std-g-rsel-aksel-stadium": {
+    "name": "Gürsel Aksel Stadium",
+    "nameZh": "Gürsel Aksel Stadium",
+    "city": "Göztepe",
+    "cityZh": "戈茲特佩"
+  },
+  "std-kadir-has-stadium": {
+    "name": "Kadir Has Stadium",
+    "nameZh": "Kadir Has Stadium",
+    "city": "Kayseri",
+    "cityZh": "開塞利"
+  },
+  "std-kocaeli-stadium": {
+    "name": "Kocaeli Stadium",
+    "nameZh": "Kocaeli Stadium",
+    "city": "İzmit",
+    "cityZh": "伊茲密特"
+  },
+  "std-konya-metropolitan-municipality-stadium": {
+    "name": "Konya Metropolitan Municipality Stadium",
+    "nameZh": "Konya Metropolitan Municipality Stadium",
+    "city": "Konya",
+    "cityZh": "科尼亞"
+  },
+  "std-rize-city-stadium": {
+    "name": "Rize City Stadium",
+    "nameZh": "Rize City Stadium",
+    "city": "Rize",
+    "cityZh": "裡澤"
+  },
+  "std-samsun-19-may-s-stadium": {
+    "name": "Samsun 19 May Stadium",
+    "nameZh": "Samsun 19 May Stadium",
+    "city": "Samsun",
+    "cityZh": "薩姆松"
+  },
+  "std-enol-g-ne-stadium": {
+    "name": "Papara Park",
+    "nameZh": "帕帕拉公園球場",
+    "city": "Trabzon",
+    "cityZh": "特拉布宗"
+  },
+  "std-arena-da-baixada": {
+    "name": "Arena da Baixada",
+    "nameZh": "拜沙達競技場",
+    "city": "Curitiba",
+    "cityZh": "庫裡蒂巴"
+  },
+  "std-arena-mrv": {
+    "name": "Arena MRV",
+    "nameZh": "Arena MRV",
+    "city": "Belo Horizonte",
+    "cityZh": "貝洛奧裡藏特"
+  },
+  "std-arena-fonte-nova": {
+    "name": "Arena Fonte Nova",
+    "nameZh": "新水源體育場",
+    "city": "Salvador",
+    "cityZh": "薩爾瓦多 (消歧義)"
+  },
+  "std-arena-cond": {
+    "name": "Arena Condá",
+    "nameZh": "Arena Condá",
+    "city": "Chapecó",
+    "cityZh": "沙佩科"
+  },
+  "std-arena-corinthians": {
+    "name": "Arena Corinthians",
+    "nameZh": "哥林多人競技場",
+    "city": "São Paulo",
+    "cityZh": "聖保羅"
+  },
+  "std-maracan-stadium": {
+    "name": "Maracanã Stadium",
+    "nameZh": "馬拉簡拿運動場",
+    "city": "Rio de Janeiro",
+    "cityZh": "裡約熱內盧"
+  },
+  "std-arena-do-gr-mio": {
+    "name": "Arena do Grêmio",
+    "nameZh": "格雷米奧競技場",
+    "city": "Porto Alegre",
+    "cityZh": "阿雷格里港"
+  },
+  "std-est-dio-beira-rio": {
+    "name": "Estádio Beira-Rio",
+    "nameZh": "河岸球場",
+    "city": "Porto Alegre",
+    "cityZh": "阿雷格里港"
+  },
+  "std-nubank-parque": {
+    "name": "Nubank Parque",
+    "nameZh": "安聯公園 (巴西)",
+    "city": "São Paulo",
+    "cityZh": "聖保羅"
+  },
+  "std-est-dio-c-cero-de-souza-marques": {
+    "name": "Estádio Cícero de Souza Marques",
+    "nameZh": "Estádio Cícero de Souza Marques",
+    "city": "Bragança Paulista",
+    "cityZh": "布拉幹薩-保利斯塔"
+  },
+  "std-est-dio-do-morumbi": {
+    "name": "Estádio do Morumbi",
+    "nameZh": "莫倫比體育場",
+    "city": "São Paulo",
+    "cityZh": "聖保羅"
+  },
+  "std-estadio-jos-mar-a-minella": {
+    "name": "Estadio José María Minella",
+    "nameZh": "Estadio José María Minella",
+    "city": "Mar del Plata",
+    "cityZh": "馬德普拉塔"
+  },
+  "std-estadio-diego-armando-maradona": {
+    "name": "Estadio Diego Armando Maradona",
+    "nameZh": "Estadio Diego Armando Maradona",
+    "city": "Buenos Aires",
+    "cityZh": "布宜諾斯艾利斯"
+  },
+  "std-estadio-monumental-jos-fierro": {
+    "name": "Estadio Monumental José Fierro",
+    "nameZh": "Estadio Monumental José Fierro",
+    "city": "San Miguel de Tucumán",
+    "cityZh": "聖米格爾-德相簿曼"
+  },
+  "std-estadio-florencio-sola": {
+    "name": "Estadio Florencio Sola",
+    "nameZh": "弗洛倫西奧·索拉球場",
+    "city": "Banfield",
+    "cityZh": "班菲爾德"
+  },
+  "std-estadio-claudio-chiqui-tapia": {
+    "name": "Estadio Claudio Chiqui Tapia",
+    "nameZh": "Estadio Claudio Chiqui Tapia",
+    "city": "Buenos Aires",
+    "cityZh": "布宜諾斯艾利斯"
+  },
+  "std-el-gigante-de-alberdi": {
+    "name": "El Gigante de Alberdi",
+    "nameZh": "El Gigante de Alberdi",
+    "city": "Córdoba",
+    "cityZh": "科爾多巴"
+  },
+  "std-la-bombonera": {
+    "name": "La Bombonera",
+    "nameZh": "阿爾韋託·J·阿曼多體育場",
+    "city": "Buenos Aires",
+    "cityZh": "布宜諾斯艾利斯"
+  },
+  "std-estadio-nico-madre-de-ciudades": {
+    "name": "Estadio Único Madre de Ciudades",
+    "nameZh": "城市之母球場",
+    "city": "Santiago del Estero",
+    "cityZh": "聖地亞哥-德爾埃斯特羅"
+  },
+  "std-estadio-norberto-tito-tomaghello": {
+    "name": "Estadio Norberto \"Tito\" Tomaghello",
+    "nameZh": "Estadio Norberto \"Tito\" Tomaghello",
+    "city": "Florencio Varela",
+    "cityZh": "弗洛倫西奧·巴雷拉"
+  },
+  "std-estadio-guillermo-laza": {
+    "name": "Estadio Guillermo Laza",
+    "nameZh": "Estadio Guillermo Laza",
+    "city": "Buenos Aires",
+    "cityZh": "布宜諾斯艾利斯"
+  },
+  "std-estadio-jorge-luis-hirschi": {
+    "name": "Estadio Jorge Luis Hirschi",
+    "nameZh": "Estadio Jorge Luis Hirschi",
+    "city": "La Plata",
+    "cityZh": "拉普拉塔"
+  },
+  "std-estadio-ciudad-de-r-o-cuarto": {
+    "name": "Estadio Ciudad de Río Cuarto",
+    "nameZh": "Estadio Ciudad de Río Cuarto",
+    "city": "Río Cuarto",
+    "cityZh": "裡奧誇爾託"
+  },
+  "std-estadio-juan-carmelo-zerillo": {
+    "name": "Estadio Juan Carmelo Zerillo",
+    "nameZh": "Estadio Juan Carmelo Zerillo",
+    "city": "La Plata",
+    "cityZh": "拉普拉塔"
+  },
+  "std-estadio-v-ctor-legrotaglie": {
+    "name": "Estadio Víctor Legrotaglie",
+    "nameZh": "Estadio Víctor Legrotaglie",
+    "city": "Mendoza",
+    "cityZh": "門多薩"
+  },
+  "std-estadio-tom-s-adolfo-duc": {
+    "name": "Estadio Tomás Adolfo Ducó",
+    "nameZh": "Estadio Tomás Adolfo Ducó",
+    "city": "Buenos Aires",
+    "cityZh": "布宜諾斯艾利斯"
+  },
+  "std-estadio-libertadores-de-am-rica": {
+    "name": "Estadio Libertadores de América – Ricardo Enrique Bochini",
+    "nameZh": "Estadio Libertadores de América – Ricardo Enrique Bochini",
+    "city": "Avellaneda",
+    "cityZh": "阿韋利亞內達 (阿根廷)"
+  },
+  "std-estadio-bautista-gargantini": {
+    "name": "Estadio Bautista Gargantini",
+    "nameZh": "Estadio Bautista Gargantini",
+    "city": "Mendoza",
+    "cityZh": "門多薩"
+  },
+  "std-estadio-presidente-juan-domingo-per-n": {
+    "name": "Estadio Monumental Presidente Perón",
+    "nameZh": "Estadio Monumental Presidente Perón",
+    "city": "Córdoba",
+    "cityZh": "科爾多巴"
+  },
+  "std-estadio-ciudad-de-lan-s-n-stor-d-az-p-rez": {
+    "name": "Estadio Ciudad de Lanús – Néstor Díaz Pérez",
+    "nameZh": "Estadio Ciudad de Lanús – Néstor Díaz Pérez",
+    "city": "Lanús",
+    "cityZh": "拉努斯"
+  },
+  "std-estadio-marcelo-bielsa": {
+    "name": "Estadio Marcelo Bielsa",
+    "nameZh": "Estadio Marcelo Bielsa",
+    "city": "Rosario",
+    "cityZh": "羅薩裡奧"
+  },
+  "std-estadio-ciudad-de-vicente-l-pez": {
+    "name": "Estadio Ciudad de Vicente López",
+    "nameZh": "Estadio Ciudad de Vicente López",
+    "city": "Florida Este",
+    "cityZh": "東佛羅裡達"
+  },
+  "std-el-cilindro": {
+    "name": "El Cilindro",
+    "nameZh": "El Cilindro",
+    "city": "Avellaneda",
+    "cityZh": "阿韋利亞內達 (阿根廷)"
+  },
+  "std-estadio-monumental-buenos-aires": {
+    "name": "Estadio Monumental (Buenos Aires)",
+    "nameZh": "紀念碑球場",
+    "city": "Buenos Aires",
+    "cityZh": "布宜諾斯艾利斯"
+  },
+  "std-estadio-gigante-de-arroyito": {
+    "name": "Estadio Gigante de Arroyito",
+    "nameZh": "Estadio Gigante de Arroyito",
+    "city": "Rosario",
+    "cityZh": "羅薩裡奧"
+  },
+  "std-el-nuevo-gas-metro": {
+    "name": "Estadio Pedro Bidegain",
+    "nameZh": "Estadio Pedro Bidegain",
+    "city": "Buenos Aires",
+    "cityZh": "布宜諾斯艾利斯"
+  },
+  "std-estadio-eva-per-n": {
+    "name": "Estadio Eva Perón",
+    "nameZh": "Estadio Eva Perón",
+    "city": "Junín",
+    "cityZh": "胡寧"
+  },
+  "std-estadio-mario-alberto-kempes": {
+    "name": "Estadio Mario Alberto Kempes",
+    "nameZh": "馬里奧·阿爾韋託·肯佩斯體育場",
+    "city": "Córdoba",
+    "cityZh": "科爾多巴"
+  },
+  "std-estadio-jos-dellagiovanna": {
+    "name": "Estadio José Dellagiovanna",
+    "nameZh": "Estadio José Dellagiovanna",
+    "city": "Victoria",
+    "cityZh": "維多利亞"
+  },
+  "std-estadio-15-de-abril": {
+    "name": "Estadio 15 de Abril",
+    "nameZh": "四月十五日體育場",
+    "city": "Santa Fe",
+    "cityZh": "聖菲"
+  },
+  "std-jos-amalfitani-stadium": {
+    "name": "José Amalfitani Stadium",
+    "nameZh": "何塞·阿馬爾菲塔尼體育場",
+    "city": "Buenos Aires",
+    "cityZh": "布宜諾斯艾利斯"
+  },
+  "std-mercedes-benz-stadium": {
+    "name": "Mercedes-Benz Stadium",
+    "nameZh": "梅賽德斯-賓士體育場",
+    "city": "Atlanta",
+    "cityZh": "亞特蘭大"
+  },
+  "std-q2-stadium": {
+    "name": "Q2 Stadium",
+    "nameZh": "Q2體育場",
+    "city": "Austin",
+    "cityZh": "奧斯汀"
+  },
+  "std-saputo-stadium": {
+    "name": "Saputo Stadium",
+    "nameZh": "薩普託體育場",
+    "city": "Mercier–Hochelaga-Maisonneuve",
+    "cityZh": "蒙特利爾"
+  },
+  "std-bank-of-america-stadium": {
+    "name": "Bank of America Stadium",
+    "nameZh": "美國銀行體育場",
+    "city": "Charlotte",
+    "cityZh": "夏洛特"
+  },
+  "std-soldier-field": {
+    "name": "Soldier Field",
+    "nameZh": "軍人球場",
+    "city": "Chicago",
+    "cityZh": "芝加哥"
+  },
+  "std-dick-s-sporting-goods-park": {
+    "name": "Dick's Sporting Goods Park",
+    "nameZh": "迪克體育用品公園",
+    "city": "Commerce City",
+    "cityZh": "科默斯城"
+  },
+  "std-scottsmiracle-gro-field": {
+    "name": "ScottsMiracle-Gro Field",
+    "nameZh": "史考茲奇蹟球場",
+    "city": "Columbus",
+    "cityZh": "哥倫布"
+  },
+  "std-audi-field": {
+    "name": "Audi Field",
+    "nameZh": "奧迪球場",
+    "city": "Buzzard Point",
+    "cityZh": "鷲角"
+  },
+  "std-tql-stadium": {
+    "name": "TQL Stadium",
+    "nameZh": "TQL體育場",
+    "city": "Cincinnati",
+    "cityZh": "辛辛那提"
+  },
+  "std-toyota-stadium-texas": {
+    "name": "Toyota Stadium (Texas)",
+    "nameZh": "豐田體育場 (德克薩斯州)",
+    "city": "Frisco",
+    "cityZh": "弗里斯科"
+  },
+  "std-shell-energy-stadium": {
+    "name": "Shell Energy Stadium",
+    "nameZh": "殼牌能源體育場",
+    "city": "Houston",
+    "cityZh": "休斯敦"
+  },
+  "std-nu-stadium": {
+    "name": "Nu Stadium",
+    "nameZh": "Nu體育場",
+    "city": "Miami",
+    "cityZh": "邁阿密"
+  },
+  "std-dignity-health-sports-park": {
+    "name": "Dignity Health Sports Park",
+    "nameZh": "尊嚴健康體育公園",
+    "city": "Carson",
+    "cityZh": "卡森"
+  },
+  "std-bmo-stadium": {
+    "name": "BMO Stadium",
+    "nameZh": "BMO體育場",
+    "city": "Los Angeles",
+    "cityZh": "洛杉磯"
+  },
+  "std-allianz-field": {
+    "name": "Allianz Field",
+    "nameZh": "安聯體育場 (美國)",
+    "city": "Saint Paul",
+    "cityZh": "聖保羅"
+  },
+  "std-geodis-park": {
+    "name": "Geodis Park",
+    "nameZh": "喬達公園",
+    "city": "Nashville",
+    "cityZh": "納什維爾"
+  },
+  "std-gillette-stadium": {
+    "name": "Gillette Stadium",
+    "nameZh": "吉列體育場",
+    "city": "Foxborough",
+    "cityZh": "福克斯堡"
+  },
+  "std-yankee-stadium": {
+    "name": "Yankee Stadium",
+    "nameZh": "洋基體育場",
+    "city": "The Bronx",
+    "cityZh": "布朗克斯"
+  },
+  "std-sports-illustrated-stadium": {
+    "name": "Sports Illustrated Stadium",
+    "nameZh": "運動畫刊體育場",
+    "city": "Harrison",
+    "cityZh": "哈里森"
+  },
+  "std-inter-co-stadium": {
+    "name": "Inter.co Stadium",
+    "nameZh": "Inter&Co體育場",
+    "city": "Orlando",
+    "cityZh": "奧蘭多"
+  },
+  "std-subaru-park": {
+    "name": "Subaru Park",
+    "nameZh": "速霸陸公園",
+    "city": "Chester",
+    "cityZh": "切斯特"
+  },
+  "std-providence-park": {
+    "name": "Providence Park",
+    "nameZh": "普羅維登斯公園",
+    "city": "Portland",
+    "cityZh": "波特蘭"
+  },
+  "std-america-first-field": {
+    "name": "America First Field",
+    "nameZh": "美國第一球場",
+    "city": "Sandy",
+    "cityZh": "桑迪"
+  },
+  "std-snapdragon-stadium": {
+    "name": "Snapdragon Stadium",
+    "nameZh": "驍龍體育場",
+    "city": "San Diego",
+    "cityZh": "聖迭戈"
+  },
+  "std-paypal-park": {
+    "name": "PayPal Park",
+    "nameZh": "PayPal公園",
+    "city": "San Jose",
+    "cityZh": "聖荷西"
+  },
+  "std-lumen-field": {
+    "name": "Lumen Field",
+    "nameZh": "流明球場",
+    "city": "Seattle",
+    "cityZh": "西雅圖"
+  },
+  "std-sporting-park": {
+    "name": "Sporting Park",
+    "nameZh": "兒童慈善公園",
+    "city": "Kansas City",
+    "cityZh": "堪薩斯城"
+  },
+  "std-energizer-park": {
+    "name": "Energizer Park",
+    "nameZh": "勁量公園球場",
+    "city": "Philadelphia",
+    "cityZh": "費城"
+  },
+  "std-bmo-field": {
+    "name": "BMO Field",
+    "nameZh": "BMO球場",
+    "city": "Toronto",
+    "cityZh": "多倫多"
+  },
+  "std-bc-place": {
+    "name": "BC Place",
+    "nameZh": "卑詩體育館",
+    "city": "Vancouver",
+    "cityZh": "溫哥華"
+  },
+  "std-estadio-azteca": {
+    "name": "Estadio Azteca",
+    "nameZh": "阿茲特克體育場",
+    "city": "Mexico City",
+    "cityZh": "墨西哥城"
+  },
+  "std-estadio-jalisco": {
+    "name": "Estadio Jalisco",
+    "nameZh": "哈利斯科體育場",
+    "city": "Guadalajara",
+    "cityZh": "瓜達拉哈拉 (墨西哥)"
+  },
+  "std-estadio-libertad-financiera": {
+    "name": "Estadio Libertad Financiera",
+    "nameZh": "Estadio Libertad Financiera",
+    "city": "San Luis Potosí City",
+    "cityZh": "聖路易斯波託西"
+  },
+  "std-estadio-akron": {
+    "name": "Estadio Akron",
+    "nameZh": "阿克倫球場",
+    "city": "Zapopan",
+    "cityZh": "薩波潘"
+  },
+  "std-estadio-ol-mpico-benito-ju-rez": {
+    "name": "Estadio Olímpico Benito Juárez",
+    "nameZh": "貝尼託華雷斯奧林匹克運動場",
+    "city": "Ciudad Juárez",
+    "cityZh": "華雷斯城"
+  },
+  "std-estadio-le-n": {
+    "name": "Estadio León",
+    "nameZh": "Estadio León",
+    "city": "León",
+    "cityZh": "Leon"
+  },
+  "std-estadio-bbva": {
+    "name": "Estadio BBVA",
+    "nameZh": "BBVA體育場",
+    "city": "Guadalupe",
+    "cityZh": "瓜達盧佩"
+  },
+  "std-estadio-victoria": {
+    "name": "Estadio Victoria",
+    "nameZh": "維多利亞運動場 (墨西哥)",
+    "city": "Aguascalientes City",
+    "cityZh": "阿瓜斯卡連特斯"
+  },
+  "std-estadio-hidalgo": {
+    "name": "Estadio Hidalgo",
+    "nameZh": "Estadio Hidalgo",
+    "city": "Pachuca",
+    "cityZh": "帕丘卡"
+  },
+  "std-estadio-cuauht-moc": {
+    "name": "Estadio Cuauhtémoc",
+    "nameZh": "Estadio Cuauhtémoc",
+    "city": "Puebla",
+    "cityZh": "普埃布拉州"
+  },
+  "std-estadio-ol-mpico-universitario": {
+    "name": "Estadio Olímpico Universitario",
+    "nameZh": "Estadio Olímpico Universitario",
+    "city": "Mexico City",
+    "cityZh": "墨西哥城"
+  },
+  "std-estadio-corregidora": {
+    "name": "Estadio Corregidora",
+    "nameZh": "Estadio Corregidora",
+    "city": "Querétaro City",
+    "cityZh": "克雷塔羅"
+  },
+  "std-estadio-corona": {
+    "name": "Estadio Corona",
+    "nameZh": "Estadio Corona",
+    "city": "Torreón",
+    "cityZh": "託雷翁"
+  },
+  "std-estadio-universitario-uanl": {
+    "name": "Estadio Universitario (UANL)",
+    "nameZh": "Estadio Universitario (UANL)",
+    "city": "San Nicolás de los Garza",
+    "cityZh": "聖尼古拉斯-德洛斯加爾薩"
+  },
+  "std-estadio-caliente": {
+    "name": "Estadio Caliente",
+    "nameZh": "Estadio Caliente",
+    "city": "Tijuana",
+    "cityZh": "提華納"
+  },
+  "std-nemesio-diez-stadium": {
+    "name": "Nemesio Diez Stadium",
+    "nameZh": "Nemesio Diez Stadium",
+    "city": "Toluca",
+    "cityZh": "託盧卡"
+  },
+  "std-prince-sultan-bin-abdulaziz-sports-city-stadium": {
+    "name": "Prince Sultan bin Abdulaziz Sports City Stadium",
+    "nameZh": "Prince Sultan bin Abdulaziz Sports City Stadium",
+    "city": "Abha",
+    "cityZh": "艾卜哈"
+  },
+  "std-king-abdullah-sports-city-stadium": {
+    "name": "King Abdullah Sports City Stadium",
+    "nameZh": "阿卜杜拉國王體育城",
+    "city": "Jeddah",
+    "cityZh": "吉達"
+  },
+  "std-al-ettifaq-club-stadium": {
+    "name": "Al-Ettifaq Club Stadium",
+    "nameZh": "Al-Ettifaq Club Stadium",
+    "city": "Dammam",
+    "cityZh": "達曼 (沙烏地阿拉伯)"
+  },
+  "std-al-majma-ah-sports-city-stadium": {
+    "name": "Majmaah Sports City Stadium",
+    "nameZh": "Majmaah Sports City Stadium",
+    "city": "Harmah",
+    "cityZh": "哈爾馬"
+  },
+  "std-majmaah-sports-city-stadium": {
+    "name": "Majmaah Sports City Stadium",
+    "nameZh": "Majmaah Sports City Stadium",
+    "city": "Majmaah",
+    "cityZh": "邁季邁阿赫"
+  },
+  "std-al-hazem-club-stadium": {
+    "name": "Al-Hazem Club Stadium",
+    "nameZh": "Al-Hazem Club Stadium",
+    "city": "Ar Rass",
+    "cityZh": "阿爾拉薩"
+  },
+  "std-kingdom-arena": {
+    "name": "Kingdom Arena",
+    "nameZh": "王國競技場",
+    "city": "Riyadh",
+    "cityZh": "利雅德"
+  },
+  "std-prince-mohamed-bin-fahd-stadium": {
+    "name": "Prince Mohamed bin Fahd Stadium",
+    "nameZh": "穆罕默德·本·法赫德王子體育場",
+    "city": "Saihat",
+    "cityZh": "賽哈特"
+  },
+  "std-al-shabab-club-stadium": {
+    "name": "Al-Shabab Club Stadium",
+    "nameZh": "Al-Shabab Club Stadium",
+    "city": "Diriyah",
+    "cityZh": "迪裡耶"
+  },
+  "std-king-khalid-sport-city-stadium": {
+    "name": "King Khalid Sports City Stadium",
+    "nameZh": "King Khalid Sports City Stadium",
+    "city": "Tabuk",
+    "cityZh": "塔布克"
+  },
+  "std-kashima-soccer-stadium": {
+    "name": "Kashima Soccer Stadium",
+    "nameZh": "鹿島足球場",
+    "city": "Kashima",
+    "cityZh": "鹿嶋"
+  },
+  "std-mito-shinkin-bank-stadium": {
+    "name": "Mito Shinkin Bank Stadium",
+    "nameZh": "笠松運動公園陸上競技場",
+    "city": "Naka",
+    "cityZh": "那珂市"
+  },
+  "std-saitama-stadium-2002": {
+    "name": "Saitama Stadium 2002",
+    "nameZh": "埼玉2002體育場",
+    "city": "Saitama",
+    "cityZh": "埼玉"
+  },
+  "std-fukuda-denshi-arena": {
+    "name": "Fukuda Denshi Arena",
+    "nameZh": "千葉市蘇我球場",
+    "city": "Chiba",
+    "cityZh": "千葉"
+  },
+  "std-sankyo-frontier-kashiwa-stadium": {
+    "name": "Sankyo Frontier Kashiwa Stadium",
+    "nameZh": "日立柏足球場",
+    "city": "Kashiwa",
+    "cityZh": "柏市"
+  },
+  "std-ajinomoto-stadium": {
+    "name": "Ajinomoto Stadium",
+    "nameZh": "東京體育場",
+    "city": "Tokyo",
+    "cityZh": "東京"
+  },
+  "std-machida-gion-stadium": {
+    "name": "Machida GION Stadium",
+    "nameZh": "町田市立陸上競技場",
+    "city": "Machida",
+    "cityZh": "町田市"
+  },
+  "std-uvance-todoroki-stadium-by-fujitsu": {
+    "name": "Uvance Todoroki Stadium by Fujitsu",
+    "nameZh": "等等力陸上競技場",
+    "city": "Yokohama",
+    "cityZh": "橫濱"
+  },
+  "std-nissan-stadium-yokohama": {
+    "name": "Nissan Stadium (Yokohama)",
+    "nameZh": "日產體育場 (橫濱市)",
+    "city": "Yokohama",
+    "cityZh": "橫濱市"
+  },
+  "std-iai-stadium-nihondaira": {
+    "name": "IAI Stadium Nihondaira",
+    "nameZh": "IAI日本平體育場",
+    "city": "Shizuoka",
+    "cityZh": "靜岡"
+  },
+  "std-toyota-stadium-japan": {
+    "name": "Toyota Stadium (Japan)",
+    "nameZh": "豐田體育場",
+    "city": "Nagoya",
+    "cityZh": "名古屋"
+  },
+  "std-sanga-stadium-by-kyocera": {
+    "name": "Sanga Stadium by Kyocera",
+    "nameZh": "京瓷桑加體育場",
+    "city": "Kyoto",
+    "cityZh": "京都"
+  },
+  "std-suita-city-football-stadium": {
+    "name": "Suita City Football Stadium",
+    "nameZh": "市立吹田足球場",
+    "city": "Suita",
+    "cityZh": "吹田"
+  },
+  "std-yodoko-sakura-stadium": {
+    "name": "Yanmar Hanasaka Stadium",
+    "nameZh": "長居球技場",
+    "city": "Nagai Park",
+    "cityZh": "大阪"
+  },
+  "std-noevir-stadium-kobe": {
+    "name": "Noevir Stadium Kobe",
+    "nameZh": "御崎公園球技場",
+    "city": "Kobe",
+    "cityZh": "神戶"
+  },
+  "std-jfe-harenokuni-stadium": {
+    "name": "JFE Harenokuni Stadium",
+    "nameZh": "岡山縣綜合運動公園體育場",
+    "city": "Okayama",
+    "cityZh": "岡山市"
+  },
+  "std-edion-peace-wing-hiroshima": {
+    "name": "Edion Peace Wing Hiroshima",
+    "nameZh": "Edion和平翼廣島球場",
+    "city": "Hiroshima",
+    "cityZh": "廣島"
+  },
+  "std-best-denki-stadium": {
+    "name": "Best Denki Stadium",
+    "nameZh": "東平尾公園博多之森球技場",
+    "city": "Fukuoka",
+    "cityZh": "福岡市"
+  },
+  "std-peace-stadium-connected-by-softbank": {
+    "name": "Peace Stadium Connected by SoftBank",
+    "nameZh": "Peace Stadium Connected by SoftBank",
+    "city": "Nagasaki",
+    "cityZh": "長崎"
+  },
+  "std-anyang-stadium": {
+    "name": "Anyang Sports Complex",
+    "nameZh": "Anyang Sports Complex",
+    "city": "Dongan-gu",
+    "cityZh": "東安區"
+  },
+  "std-bucheon-stadium": {
+    "name": "Bucheon Stadium",
+    "nameZh": "富川綜合運動場",
+    "city": "Bucheon",
+    "cityZh": "富川市"
+  },
+  "std-daejeon-world-cup-stadium": {
+    "name": "Daejeon World Cup Stadium",
+    "nameZh": "大田世界盃競技場",
+    "city": "Noeun-dong",
+    "cityZh": "盤石洞"
+  },
+  "std-gangneung-stadium": {
+    "name": "Gangneung HIGH1 ARENA",
+    "nameZh": "Gangneung HIGH1 ARENA",
+    "city": "Gangneung",
+    "cityZh": "江陵市"
+  },
+  "std-gimcheon-stadium": {
+    "name": "Gimcheon Stadium",
+    "nameZh": "Gimcheon Stadium",
+    "city": "Gimcheon",
+    "cityZh": "金泉市"
+  },
+  "std-gwangju-world-cup-stadium": {
+    "name": "Gwangju World Cup Stadium",
+    "nameZh": "光州世界盃競技場",
+    "city": "Gwangju",
+    "cityZh": "光州廣域市"
+  },
+  "std-incheon-football-stadium": {
+    "name": "Incheon Football Stadium",
+    "nameZh": "仁川足球場",
+    "city": "Incheon",
+    "cityZh": "仁川"
+  },
+  "std-jeju-world-cup-stadium": {
+    "name": "Jeju World Cup Stadium",
+    "nameZh": "濟州世界盃競技場",
+    "city": "Seogwipo",
+    "cityZh": "西歸浦市"
+  },
+  "std-jeonju-world-cup-stadium": {
+    "name": "Jeonju World Cup Stadium",
+    "nameZh": "全州世界盃競技場",
+    "city": "Jeonju",
+    "cityZh": "全州市"
+  },
+  "std-pohang-steel-yard": {
+    "name": "Pohang Steel Yard",
+    "nameZh": "浦項鋼園球場",
+    "city": "Pohang",
+    "cityZh": "浦項市"
+  },
+  "std-seoul-world-cup-stadium": {
+    "name": "Seoul World Cup Stadium",
+    "nameZh": "首爾世界盃競技場",
+    "city": "Seongsan-dong",
+    "cityZh": "城山洞"
+  },
+  "std-ulsan-munsu-football-stadium": {
+    "name": "Ulsan Munsu Football Stadium",
+    "nameZh": "蔚山文殊足球競技場",
+    "city": "Ok-dong",
+    "cityZh": "高陽"
+  },
+  "std-pudong-football-stadium": {
+    "name": "Pudong Football Stadium",
+    "nameZh": "浦東足球場",
+    "city": "Shanghai",
+    "cityZh": "上海"
+  },
+  "std-shanghai-stadium": {
+    "name": "Shanghai Stadium",
+    "nameZh": "上海體育場",
+    "city": "Shanghai",
+    "cityZh": "上海"
+  },
+  "std-phoenix-hill-football-stadium": {
+    "name": "Phoenix Hill Football Stadium",
+    "nameZh": "鳳凰山體育公園專業足球場",
+    "city": "Chengdu",
+    "cityZh": "成都"
+  },
+  "std-workers-stadium": {
+    "name": "Workers' Stadium",
+    "nameZh": "北京工人體育場",
+    "city": "Beijing",
+    "cityZh": "北京"
+  },
+  "std-jinan-olympic-sports-center-stadium": {
+    "name": "Jinan Olympic Sports Center Stadium",
+    "nameZh": "濟南奧林匹克體育中心體育場",
+    "city": "Jinan",
+    "cityZh": "濟南"
+  },
+  "std-teda-soccer-stadium": {
+    "name": "TEDA Soccer Stadium",
+    "nameZh": "泰達足球場",
+    "city": "Tianjin",
+    "cityZh": "天津"
+  },
+  "std-huanglong-sports-center": {
+    "name": "Huanglong Sports Center",
+    "nameZh": "黃龍體育中心",
+    "city": "Hangzhou",
+    "cityZh": "杭州"
+  },
+  "std-yuxi-plateau-sports-center-stadium": {
+    "name": "Yuxi Plateau Sports Center Stadium",
+    "nameZh": "玉溪高原體育運動中心體育場",
+    "city": "Yuxi",
+    "cityZh": "玉溪市"
+  },
+  "std-qingdao-west-coast-university-city-sports-center": {
+    "name": "Qingdao West Coast University City Sports Center",
+    "nameZh": "青島西海岸大學城體育中心",
+    "city": "Qingdao",
+    "cityZh": "青島"
+  },
+  "std-hanghai-stadium": {
+    "name": "Hanghai Stadium",
+    "nameZh": "航海體育場",
+    "city": "Zhengzhou",
+    "cityZh": "鄭州市"
+  },
+  "std-dalian-suoyuwan-football-stadium": {
+    "name": "Dalian Suoyuwan Football Stadium",
+    "nameZh": "大連梭魚灣專業足球場",
+    "city": "Dalian",
+    "cityZh": "大連市"
+  },
+  "std-shenzhen-sports-center-stadium": {
+    "name": "Shenzhen Sports Center Stadium",
+    "nameZh": "Shenzhen Sports Center Stadium",
+    "city": "Shenzhen",
+    "cityZh": "深圳"
+  },
+  "std-wuhan-sports-center-stadium": {
+    "name": "Wuhan Sports Center",
+    "nameZh": "武漢體育中心",
+    "city": "Wuhan",
+    "cityZh": "武漢市"
+  },
+  "std-qingdao-youth-football-stadium": {
+    "name": "Qingdao Youth Football Stadium",
+    "nameZh": "青島青春足球場",
+    "city": "Qingdao",
+    "cityZh": "青島"
+  },
+  "std-tiexi-stadium": {
+    "name": "Tiexi Stadium",
+    "nameZh": "瀋陽鐵西體育場",
+    "city": "Shenyang",
+    "cityZh": "瀋陽"
+  },
+  "std-longxing-football-stadium": {
+    "name": "Longxing Football Stadium",
+    "nameZh": "重慶龍興足球場",
+    "city": "Chongqing",
+    "cityZh": "重慶市"
+  },
+  "std-hindmarsh-stadium": {
+    "name": "Hindmarsh Stadium",
+    "nameZh": "軒特馬殊球場",
+    "city": "Adelaide",
+    "cityZh": "阿德雷德"
+  },
+  "std-mount-smart-stadium": {
+    "name": "Mount Smart Stadium",
+    "nameZh": "斯馬特山球場",
+    "city": "Auckland",
+    "cityZh": "奧克蘭"
+  },
+  "std-lang-park": {
+    "name": "Lang Park",
+    "nameZh": "布里斯本體育場",
+    "city": "Brisbane",
+    "cityZh": "布里斯本"
+  },
+  "std-central-coast-stadium": {
+    "name": "Central Coast Stadium",
+    "nameZh": "中岸球場",
+    "city": "Gosford",
+    "cityZh": "戈斯福德"
+  },
+  "std-campbelltown-sports-stadium": {
+    "name": "Campbelltown Sports Stadium",
+    "nameZh": "金寶鎮體育場",
+    "city": "Sydney",
+    "cityZh": "雪梨"
+  },
+  "std-melbourne-rectangular-stadium": {
+    "name": "Melbourne Rectangular Stadium",
+    "nameZh": "墨爾本矩形球場",
+    "city": "Melbourne",
+    "cityZh": "墨爾本"
+  },
+  "std-newcastle-international-sports-centre": {
+    "name": "Newcastle International Sports Centre",
+    "nameZh": "紐卡索國際體育中心",
+    "city": "Newcastle upon Tyne",
+    "cityZh": "紐卡索"
+  },
+  "std-perth-rectangular-stadium": {
+    "name": "Perth Rectangular Stadium",
+    "nameZh": "伯斯矩形體育場",
+    "city": "Perth",
+    "cityZh": "伯斯"
+  },
+  "std-sydney-football-stadium-2022": {
+    "name": "Sydney Football Stadium (2022)",
+    "nameZh": "雪梨足球場 (2022年)",
+    "city": "Sydney",
+    "cityZh": "雪梨"
+  },
+  "std-wellington-regional-stadium": {
+    "name": "Wellington Regional Stadium",
+    "nameZh": "西太平洋銀行體育場",
+    "city": "Wellington",
+    "cityZh": "威靈頓"
+  },
+  "std-te-kaha-stadium": {
+    "name": "Te Kaha (stadium)",
+    "nameZh": "Te Kaha (stadium)",
+    "city": "Christchurch",
+    "cityZh": "基督城"
+  },
+  "std-western-sydney-stadium": {
+    "name": "Western Sydney Stadium",
+    "nameZh": "西雪梨體育場",
+    "city": "Sydney",
+    "cityZh": "雪梨"
+  },
+  "std-kaohsiung-nanzih-football-stadium": {
+    "name": "Kaohsiung Nanzih Football Stadium",
+    "nameZh": "高雄市立楠梓足球場",
+    "city": "Kaohsiung City",
+    "cityZh": "高雄"
+  },
+  "std-national-taiwan-sport-university": {
+    "name": "National Taiwan Sport University Athletic Field",
+    "nameZh": "國立體育大學",
+    "city": "Taoyuan City",
+    "cityZh": "桃園"
+  },
+  "std-taipei-municipal-stadium": {
+    "name": "Taipei Municipal Stadium",
+    "nameZh": "臺北田徑場",
+    "city": "Taipei City",
+    "cityZh": "臺北"
+  },
+  "std-xitun-football-field": {
+    "name": "Xitun Football Field",
+    "nameZh": "西屯區",
+    "city": "Taichung City",
+    "cityZh": "臺中"
+  },
+  "std-taiyuan-football-field": {
+    "name": "Taiyuan Football Field",
+    "nameZh": "臺中太原足球場",
+    "city": "Taichung City",
+    "cityZh": "臺中"
+  },
+  "std-tainan-municipal-football-field": {
+    "name": "Tainan Municipal Football Field",
+    "nameZh": "臺南市立足球場",
+    "city": "Tainan City",
+    "cityZh": "臺南"
+  },
+  "std-fu-jen-catholic-university-stadium": {
+    "name": "Fu Jen Catholic University Stadium",
+    "nameZh": "輔仁大學",
+    "city": "New Taipei City",
+    "cityZh": "新北"
+  },
+  "std-ming-chuan-university": {
+    "name": "Ming Chuan University",
+    "nameZh": "銘傳大學",
+    "city": "Taoyuan City",
+    "cityZh": "桃園"
+  }
+}

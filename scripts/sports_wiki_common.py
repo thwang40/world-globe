@@ -346,8 +346,65 @@ def intro_zh_from_wiki(info):
     return trim_sentences(scrub_wiki_lead_artifacts(to_traditional_zh(raw)), 4, 2)
 
 
+VENUE_NAME_HINTS = (
+    "stadium",
+    "park",
+    "arena",
+    "field",
+    "ground",
+    "stade",
+    "estádio",
+    "estadio",
+    "stadion",
+    "coliseum",
+    "dome",
+    "bowl",
+    "kompleks",
+    "complex",
+    "Centre",
+    "Center",
+)
+
+
+def looks_like_venue_display_name(name):
+    if not name:
+        return False
+    low = name.lower()
+    return any(h.lower() in low for h in VENUE_NAME_HINTS)
+
+
+CITY_INVALID_RE = re.compile(
+    r"\||=|rowspan|colspan|data-sort-value|style=|scope=|!!|wikitable",
+    re.I,
+)
+
+
+def clean_location_cell(raw):
+    if not raw:
+        return ""
+    t = raw.strip()
+    t = re.sub(r"^\|+", "", t)
+    if "|" in t and re.search(r"rowspan|colspan|data-sort-value|style=", t, re.I):
+        t = t.split("|")[-1].strip()
+    t = re.sub(r"\{\{[^}]*\}\}", "", t)
+    t = re.sub(r"<ref[^>]*>.*?</ref>", "", t, flags=re.S)
+    t = re.sub(r"<ref[^/]*/>", "", t)
+    t = re.sub(r"'''+?", "", t)
+    t = re.sub(r"\[\[([^|\]]+)(?:\|[^\]]+)?\]\]", r"\1", t)
+    t = re.sub(r"<[^>]+>", "", t)
+    return t.strip()
+
+
+def city_field_invalid(value):
+    if not value or not str(value).strip():
+        return True
+    v = str(value).strip()
+    return bool(CITY_INVALID_RE.search(v))
+
+
 def load_json(path, default=None):
     p = Path(path)
     if not p.exists():
         return default if default is not None else {}
     return json.loads(p.read_text())
+
