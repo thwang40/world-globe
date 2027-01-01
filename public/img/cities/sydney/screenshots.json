@@ -1,0 +1,108 @@
+{
+  "captured": "2027-01-01",
+  "shots": [
+    {
+      "id": "flights-china-airlines",
+      "file": "flights-china-airlines.webp",
+      "sourceUrl": "https://www.china-airlines.com/tw/zh/fly/routes-map",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "flights-eva-air",
+      "file": "flights-eva-air.webp",
+      "sourceUrl": "https://www.evaair.com/zh-tw/plan-and-book/network/",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "airport-terminal-maps",
+      "file": "airport-terminal-maps.webp",
+      "sourceUrl": "https://www.sydneyairport.com.au/airport-guide/arriving/international/maps",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "airport-t1-arrivals",
+      "file": "airport-t1-arrivals.webp",
+      "sourceUrl": "https://www.sydneyairport.com.au/airport-guide/arriving/international",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "abf-food",
+      "file": "abf-food.webp",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "airport-trs",
+      "file": "airport-trs.webp",
+      "sourceUrl": "https://www.sydneyairport.com.au/info-sheet/tourist-refund-scheme-article",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "airportlink-fares",
+      "file": "airportlink-fares.webp",
+      "sourceUrl": "https://www.airportlink.com.au/",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "transport-trip-planner",
+      "file": "transport-trip-planner.webp",
+      "sourceUrl": "https://transportnsw.info/trip",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "opal-network-map",
+      "file": "opal-network-map.webp",
+      "sourceUrl": "https://transportnsw.info/document/6027/opal-network-map-2026.pdf",
+      "captured": "2027-01-01",
+      "method": "pdf_render"
+    },
+    {
+      "id": "opal-fares",
+      "file": "opal-fares.webp",
+      "sourceUrl": "https://transportnsw.info/tickets-opal/opal-fares",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "sight-opera-house",
+      "file": "sight-opera-house.webp",
+      "sourceUrl": "https://www.sydneyoperahouse.com/visit-us",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "sight-bridgeclimb",
+      "file": "sight-bridgeclimb.webp",
+      "sourceUrl": "https://www.bridgeclimb.com/",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "sight-taronga",
+      "file": "sight-taronga.webp",
+      "sourceUrl": "https://taronga.org.au/sydney-zoo",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "sight-blue-mountains",
+      "file": "sight-blue-mountains.webp",
+      "sourceUrl": "https://www.sydney.com/destinations/blue-mountains",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "sight-bondi-walk",
+      "file": "sight-bondi-walk.webp",
+      "sourceUrl": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-fish-market",
+      "file": "food-fish-market.webp",
+      "sourceUrl": "https://www.infrastructure.nsw.gov.au/projects-nsw/completed/new-sydney-fish-market/",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-sydney",
+      "file": "food-sydney.webp",
+      "sourceUrl": "https://www.sydney.com/things-to-do/food-and-drink",
+      "captured": "2027-01-01"
+    }
+  ]
+}
