@@ -364,6 +364,50 @@ function teamLabel(team) {
   return teamName(team);
 }
 
+function listShowsEventDates() {
+  return (
+    state.sportId === "tennis" ||
+    state.sportId === "tabletennis" ||
+    state.sportId === "golf" ||
+    state.sportId === "cycling" ||
+    state.sportId === "marathon" ||
+    state.sportId === "badminton" ||
+    state.sportId === "horseracing" ||
+    state.sportId === "hosts" ||
+    state.sportId === "cricket" ||
+    state.sportId === "rugby" ||
+    state.sportId === "sumo" ||
+    state.sportId === "winter" ||
+    state.sportId === "esports"
+  );
+}
+
+function teamCardMetaHtml(team, primary) {
+  const bits = [];
+  if (listShowsEventDates() && (teamEventDates(team).eventStart || team.datesUnannounced)) {
+    bits.push(`<span class="sports-team-meta">${escapeHtml(formatEventRange(teamEventDates(team).eventStart, teamEventDates(team).eventEnd, team))}</span>`);
+  }
+  if (
+    (state.sportId === "golf" || state.sportId === "badminton" || state.sportId === "tabletennis" || state.sportId === "esports") &&
+    (primary?.venueUnannounced || team.venueUnannounced)
+  ) {
+    bits.push(`<span class="sports-team-meta">${escapeHtml(tx("venueUnannounced"))}</span>`);
+  }
+  if (state.sportId === "cycling" && primary && (primary.routeStatus === "partial" || primary.routeStatus === "unannounced")) {
+    bits.push(
+      `<span class="sports-team-meta">${escapeHtml(zh() ? primary.noteZh || tx("routeUnannounced") : primary.noteEn || tx("routeUnannounced"))}</span>`,
+    );
+  }
+  return bits.join("");
+}
+
+function venueSubtitleHtml(stadium, title) {
+  if (!stadium) return "";
+  const venue = stadiumName(stadium);
+  if (!venue || venue === title) return "";
+  return `<span class="sports-team-venue">📍 ${escapeHtml(venue)}</span>`;
+}
+
 function teamBlock(team) {
   const payload = data();
   const config = cfg();
@@ -372,44 +416,31 @@ function teamBlock(team) {
     .map((id) => payload.stadiums.find((stadium) => stadium.id === id))
     .filter(Boolean);
   const shared = config.sharedVenueLeagues.includes(team.league) && !team.stadiumId;
+  const selectedIds = new Set([team.stadiumId, ...(team.secondaryIds || [])].filter(Boolean));
+  const selected = selectedIds.has(state.selectedId);
+  const title = teamLabel(team);
   return `
     <div class="sports-team">
       ${
         shared
-          ? `<button type="button">${escapeHtml(teamName(team))}</button>
-             <p class="sports-park sports-park-muted">${escapeHtml(tx("pbaNoHome"))}</p>`
-          : `<button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamLabel(team))}</button>
-             ${primary ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>` : ""}
-             ${
-               (state.sportId === "tennis" ||
-                 state.sportId === "tabletennis" ||
-                 state.sportId === "golf" ||
-                 state.sportId === "cycling" ||
-                 state.sportId === "marathon" ||
-                 state.sportId === "badminton" || state.sportId === "horseracing" ||
-                 state.sportId === "hosts" ||
-                 state.sportId === "cricket" ||
-                 state.sportId === "rugby" ||
-                 state.sportId === "sumo" || state.sportId === "winter" || state.sportId === "esports") &&
-               teamEventDates(team).eventStart || team.datesUnannounced
-                 ? `<p class="sports-park sports-park-muted">${escapeHtml(formatEventRange(teamEventDates(team).eventStart, teamEventDates(team).eventEnd, team))}</p>`
-                 : ""
-             }
-             ${
-               (state.sportId === "golf" || state.sportId === "badminton" || state.sportId === "tabletennis" || state.sportId === "esports") &&
-               (primary?.venueUnannounced || team.venueUnannounced)
-                 ? `<p class="sports-park sports-park-muted">${escapeHtml(tx("venueUnannounced"))}</p>`
-                 : ""
-             }
-             ${
-               state.sportId === "cycling" && primary && (primary.routeStatus === "partial" || primary.routeStatus === "unannounced")
-                 ? `<p class="sports-park sports-park-muted">${escapeHtml(zh() ? primary.noteZh || tx("routeUnannounced") : primary.noteEn || tx("routeUnannounced"))}</p>`
-                 : ""
-             }`
+          ? `<div class="sports-team-card is-static">
+               <span class="sports-team-name">${escapeHtml(teamName(team))}</span>
+               <span class="sports-team-meta">${escapeHtml(tx("pbaNoHome"))}</span>
+             </div>`
+          : `<div class="sports-team-card${selected ? " is-on" : ""}">
+               <button type="button" class="sports-team-main" data-stadium="${escapeHtml(team.stadiumId)}">
+                 <span class="sports-team-name">${escapeHtml(title)}</span>
+                 ${venueSubtitleHtml(primary, title)}
+                 ${teamCardMetaHtml(team, primary)}
+               </button>
+               ${extras
+                 .map(
+                   (stadium) =>
+                     `<button type="button" class="sports-team-extra${stadium.id === state.selectedId ? " is-on" : ""}" data-stadium="${escapeHtml(stadium.id)}">📍 ${escapeHtml(stadiumName(stadium))}</button>`,
+                 )
+                 .join("")}
+             </div>`
       }
-      ${extras
-        .map((stadium) => `<button type="button" class="sports-park is-secondary" data-stadium="${escapeHtml(stadium.id)}">${escapeHtml(stadiumName(stadium))}</button>`)
-        .join("")}
     </div>
   `;
 }
@@ -467,8 +498,12 @@ function listHtml() {
           .join(zh() ? "、" : ", ");
         return `
           <div class="sports-team">
-            <button type="button" class="sports-park" data-stadium="${escapeHtml(stadium.id)}">${escapeHtml(stadiumName(stadium))}</button>
-            <p class="sports-park-muted">${escapeHtml(names)}</p>
+            <div class="sports-team-card${stadium.id === state.selectedId ? " is-on" : ""}">
+              <button type="button" class="sports-team-main" data-stadium="${escapeHtml(stadium.id)}">
+                <span class="sports-team-name">${escapeHtml(stadiumName(stadium))}</span>
+                <span class="sports-team-venue">${escapeHtml(names)}</span>
+              </button>
+            </div>
           </div>
         `;
       })

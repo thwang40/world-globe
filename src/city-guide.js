@@ -1,0 +1,290 @@
+import { asset, escapeHtml, safeHttps } from "./format.js";
+import { getLocale } from "./i18n.js";
+
+import {
+  createCityGuideMap,
+  destroyCityGuideMap,
+  fitCityGuidePins,
+  flyCityGuidePin,
+  paintCityGuidePins,
+  resizeCityGuideMap,
+  setCityGuidePick,
+} from "./city-guide-map.js";
+
+const cache = Object.create(null);
+let exploreHandler = null;
+
+const state = {
+  guideId: "sydney",
+  selectedPinId: "",
+  mounted: false,
+};
+
+export function setCityGuideExplore(handler) {
+  exploreHandler = handler;
+}
+
+function zh() {
+  return getLocale() === "zh-TW";
+}
+
+function t(en, zht) {
+  return zh() ? zht : en;
+}
+
+async function loadGuide(id) {
+  if (cache[id]) return cache[id];
+  const response = await fetch(asset(`data/cities/${id}.json`));
+  if (!response.ok) throw new Error("guide");
+  const data = await response.json();
+  cache[id] = data;
+  return data;
+}
+
+function renderSegments(segments, localeKey) {
+  const parts = segments?.[localeKey] || segments?.en || [];
+  return parts
+    .map((part) => {
+      if (part.t === "link") {
+        const href = safeHttps(part.url);
+        if (!href) return escapeHtml(part.v);
+        const label = escapeHtml(part.v);
+        const title = part.checked ? `${part.v} (${part.checked})` : part.v;
+        const date = part.checked
+          ? `<time class="city-guide-link-date" datetime="${escapeHtml(part.checked)}">${escapeHtml(part.checked)}</time>`
+          : "";
+        return `<sup class="city-guide-cite"><a class="city-guide-inline-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(title)}">${label}</a>${date}</sup>`;
+      }
+      return escapeHtml(part.v || "");
+    })
+    .join("");
+}
+
+function renderSources(sources) {
+  if (!sources?.length) return "";
+  const items = sources
+    .map((src) => {
+      const href = safeHttps(src.url);
+      if (!href) return "";
+      const title = zh() ? src.titleZh || src.titleEn : src.titleEn || src.titleZh;
+      return `<li><a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a> <time datetime="${escapeHtml(src.checked)}">${escapeHtml(src.checked)}</time></li>`;
+    })
+    .filter(Boolean);
+  return `
+    <footer class="city-guide-sources">
+      <h4>${escapeHtml(t("Sources checked", "參考來源（查核日）"))}</h4>
+      <ul>${items.join("")}</ul>
+    </footer>`;
+}
+
+function renderImage(block) {
+  const src = asset(block.src);
+  const cap = zh() ? block.captionZh : block.captionEn;
+  const sourceHref = safeHttps(block.sourceUrl);
+  const sourceTitle = zh() ? block.sourceTitleZh || block.sourceTitleEn : block.sourceTitleEn;
+  return `
+    <figure class="city-guide-figure">
+      <button type="button" class="city-guide-img-btn" data-zoom="${escapeHtml(src)}">
+        <img src="${escapeHtml(src)}" alt="${escapeHtml(cap || "")}" loading="lazy" />
+      </button>
+      <figcaption>
+        <p>${escapeHtml(cap || "")}</p>
+        ${sourceHref ? `<p class="city-guide-img-credit"><a href="${escapeHtml(sourceHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sourceTitle || sourceHref)}</a> · ${escapeHtml(block.captured || "")}</p>` : ""}
+      </figcaption>
+    </figure>`;
+}
+
+function renderSection(section, guide) {
+  const title = zh() ? section.titleZh : section.titleEn;
+  const rendered = [];
+  let cardRun = [];
+  const flushCards = () => {
+    if (!cardRun.length) return;
+    rendered.push(`<div class="city-guide-card-grid">${cardRun.join("")}</div>`);
+    cardRun = [];
+  };
+  for (const block of section.blocks || []) {
+    if (block.type === "card") {
+      const cardTitle = zh() ? block.titleZh || block.titleEn : block.titleEn || block.titleZh;
+      cardRun.push(`
+    <article class="city-guide-card">
+      <h4 class="city-guide-card-title">${escapeHtml(cardTitle || "")}</h4>
+      <p class="city-guide-card-body">${renderSegments(block.segments, zh() ? "zh" : "en")}</p>
+    </article>`);
+      continue;
+    }
+    flushCards();
+    if (block.type === "p") {
+      rendered.push(`<p class="city-guide-p">${renderSegments(block.segments, zh() ? "zh" : "en")}</p>`);
+    } else if (block.type === "image") {
+      rendered.push(renderImage(block));
+    }
+  }
+  flushCards();
+  const blocks = rendered.join("");
+  return `
+    <section class="city-guide-section" id="guide-${escapeHtml(section.id)}">
+      <h3>${escapeHtml(title)}</h3>
+      ${blocks}
+      ${renderSources(section.sources)}
+    </section>`;
+}
+
+function renderPinCard(pin, guide) {
+  if (!pin) {
+    return `<p class="muted">${escapeHtml(t("Tap a map pin for a sight or food stop.", "點選地圖標記查看景點或美食站點。"))}</p>`;
+  }
+  const name = zh() ? pin.nameZh : pin.nameEn;
+  const summary = zh() ? pin.summaryZh : pin.summaryEn;
+  const transit = zh() ? pin.transitZh : pin.transitEn;
+  return `
+    <article class="city-guide-pin-card">
+      <h4>${escapeHtml(name)}</h4>
+      <p>${escapeHtml(summary || "")}</p>
+      <p><strong>${escapeHtml(t("Getting there", "交通方式"))}</strong> ${escapeHtml(transit || "")}</p>
+      <button type="button" class="text-link" data-explore-pin>${escapeHtml(t("Open on globe", "在地圖上開啟"))}</button>
+    </article>`;
+}
+
+function renderGuide(guide) {
+  const name = zh() ? guide.nameZh : guide.name;
+  const sections = (guide.sections || []).map((s) => renderSection(s, guide)).join("");
+  const chips = (guide.sections || [])
+    .map((s) => {
+      const label = zh() ? s.titleZh : s.titleEn;
+      return `<button type="button" data-scroll="${escapeHtml(s.id)}">${escapeHtml(label)}</button>`;
+    })
+    .join("");
+  const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
+  return `
+    <div class="city-guide-layout">
+      <aside class="city-guide-panel">
+        <header class="city-guide-head">
+          <p class="city-guide-kicker">${escapeHtml(t("City guide", "城市指南"))}</p>
+          <h2>${escapeHtml(name)}</h2>
+          <nav class="city-guide-chips" aria-label="${escapeHtml(t("Sections", "章節"))}">${chips}</nav>
+        </header>
+        <div class="city-guide-scroll">${sections}</div>
+        <img class="city-guide-zoom" hidden data-zoom-overlay alt="" />
+      </aside>
+      <div class="city-guide-map-col">
+        <div class="city-guide-pin-panel" data-pin-panel>${renderPinCard(pin, guide)}</div>
+        <div id="city-guide-map" class="city-guide-map"></div>
+      </div>
+    </div>`;
+}
+
+function bindUi(root, guide) {
+  root.querySelectorAll("[data-scroll]").forEach((button) => {
+    button.addEventListener("click", () => {
+      root.querySelector(`#guide-${button.dataset.scroll}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+  root.querySelectorAll("[data-zoom]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const overlay = root.querySelector("[data-zoom-overlay]");
+      if (!overlay) return;
+      overlay.src = button.dataset.zoom;
+      overlay.hidden = false;
+    });
+  });
+  root.querySelector("[data-zoom-overlay]")?.addEventListener("click", (e) => {
+    if (e.target?.hasAttribute?.("data-zoom-overlay")) {
+      e.target.hidden = true;
+      e.target.removeAttribute("src");
+    }
+  });
+  root.querySelector("[data-explore-pin]")?.addEventListener("click", () => {
+    const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
+    if (pin && exploreHandler) exploreHandler({ lat: pin.lat, lng: pin.lng, countryId: guide.countryId });
+  });
+}
+
+async function render() {
+  const root = document.querySelector("#city-guide-view");
+  if (!root || root.hidden) return;
+  try {
+    const guide = await loadGuide(state.guideId);
+    const scrollEl = root.querySelector(".city-guide-scroll");
+    const panel = root.querySelector("[data-pin-panel]");
+    if (scrollEl) scrollEl.outerHTML = (guide.sections || []).map((s) => renderSection(s, guide)).join("");
+    else {
+      root.innerHTML = renderGuide(guide);
+      bindUi(root, guide);
+      destroyCityGuideMap();
+      createCityGuideMap(document.querySelector("#city-guide-map"));
+    }
+    if (panel) {
+      const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
+      panel.innerHTML = renderPinCard(pin, guide);
+      panel.querySelector("[data-explore-pin]")?.addEventListener("click", () => {
+        if (pin && exploreHandler) exploreHandler({ lat: pin.lat, lng: pin.lng, countryId: guide.countryId });
+      });
+    } else bindUi(root, guide);
+    paintCityGuidePins(guide.pins, state.selectedPinId);
+    const pin = guide.pins.find((p) => p.id === state.selectedPinId);
+    if (pin) flyCityGuidePin(pin);
+    requestAnimationFrame(() => resizeCityGuideMap());
+  } catch {
+    root.innerHTML = `<p class="muted">${escapeHtml(t("Could not load this city guide.", "無法載入這份城市指南。"))}</p>`;
+  }
+}
+
+export async function mountCityGuide(options = {}) {
+  const root = document.querySelector("#city-guide-view");
+  if (!root) return;
+  setCityGuidePick((id) => {
+    state.selectedPinId = id;
+    void render();
+  });
+  if (options.guideId) state.guideId = options.guideId;
+  if (options.pinId !== undefined) state.selectedPinId = options.pinId || "";
+  state.mounted = true;
+  root.innerHTML = `<p class="muted">${escapeHtml(t("Loading…", "載入中…"))}</p>`;
+  try {
+    const guide = await loadGuide(state.guideId);
+    root.innerHTML = renderGuide(guide);
+    bindUi(root, guide);
+    destroyCityGuideMap();
+    createCityGuideMap(document.querySelector("#city-guide-map"));
+    paintCityGuidePins(guide.pins, state.selectedPinId);
+    if (!state.selectedPinId) fitCityGuidePins(guide.pins);
+    else {
+      const pin = guide.pins.find((p) => p.id === state.selectedPinId);
+      if (pin) flyCityGuidePin(pin);
+    }
+    requestAnimationFrame(() => resizeCityGuideMap());
+  } catch {
+    root.innerHTML = `<p class="muted">${escapeHtml(t("Could not load this city guide.", "無法載入這份城市指南。"))}</p>`;
+  }
+}
+
+export function showCityGuide(guideId, pinId) {
+  const root = document.querySelector("#city-guide-view");
+  if (root) root.hidden = false;
+  if (guideId) state.guideId = guideId;
+  if (pinId !== undefined) state.selectedPinId = pinId || "";
+  void mountCityGuide({ guideId: state.guideId, pinId: state.selectedPinId });
+}
+
+export function hideCityGuide() {
+  const root = document.querySelector("#city-guide-view");
+  if (root) {
+    root.hidden = true;
+    root.innerHTML = "";
+  }
+  destroyCityGuideMap();
+  state.mounted = false;
+}
+
+export function refreshCityGuide() {
+  if (!document.querySelector("#city-guide-view") || document.querySelector("#city-guide-view").hidden) return;
+  void render();
+  resizeCityGuideMap();
+}
+
+export const CITY_GUIDE_IDS = new Set(["sydney"]);
+
+export function isCityGuideId(id) {
+  return CITY_GUIDE_IDS.has(id);
+}

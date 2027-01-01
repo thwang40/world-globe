@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Build public/data/cities/<id>.json for city travel guides."""
+import argparse
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT_DIR = ROOT / "public/data/cities"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from city_guide_common import validate_guide_payload  # noqa: E402
+from sydney_guide_content import GUIDE as SYDNEY_GUIDE  # noqa: E402
+
+GUIDES = {
+    "sydney": SYDNEY_GUIDE,
+}
+
+
+def build(city_id: str) -> dict:
+    if city_id not in GUIDES:
+        raise SystemExit(f"unknown city guide id: {city_id}")
+    payload = dict(GUIDES[city_id])
+    payload["schemaVersion"] = 1
+    return payload
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--city", default="sydney")
+    parser.add_argument("--validate-only", action="store_true")
+    parser.add_argument("--write", action="store_true", help="write JSON (default when not validate-only)")
+    args = parser.parse_args()
+    payload = build(args.city)
+    validate_guide_payload(payload, ROOT)
+    if args.validate_only and not args.write:
+        print(f"OK {args.city} guide ({len(payload.get('sections') or [])} sections, {len(payload.get('pins') or [])} pins)")
+        return
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out = OUT_DIR / f"{args.city}.json"
+    out.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+    print(f"Wrote {out}")
+
+
+if __name__ == "__main__":
+    main()
