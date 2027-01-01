@@ -41,11 +41,11 @@ function tx(key) {
 function venueWord() {
   if (state.sportId === "f1") return tx("circuits");
   if (state.sportId === "golf") return tx("courses");
-  return state.sportId === "basketball" || state.sportId === "nhl" ? tx("arenas") : tx("stadiums");
+  return ["basketball", "nhl", "volleyball"].includes(state.sportId) ? tx("arenas") : tx("stadiums");
 }
 
 function venueCountWord() {
-  return state.sportId === "basketball" || state.sportId === "nhl" ? tx("venues") : tx("parks");
+  return ["basketball", "nhl", "volleyball"].includes(state.sportId) ? tx("venues") : tx("parks");
 }
 
 function pickMessage() {
@@ -53,6 +53,7 @@ function pickMessage() {
   if (state.sportId === "tennis") return tx("pickVenue");
   if (state.sportId === "nfl") return tx("pickNfl");
   if (state.sportId === "nhl") return tx("pickNhl");
+  if (state.sportId === "volleyball") return tx("pickVolleyball");
   if (state.sportId === "golf") return tx("pickGolf");
   return state.sportId === "basketball" ? tx("pickArena") : tx("pickStadium");
 }
@@ -64,6 +65,7 @@ function loadingMessage() {
   if (state.sportId === "tennis") return tx("loadingTennis");
   if (state.sportId === "nfl") return tx("loadingNfl");
   if (state.sportId === "nhl") return tx("loadingNhl");
+  if (state.sportId === "volleyball") return tx("loadingVolleyball");
   if (state.sportId === "golf") return tx("loadingGolf");
   return tx("loadingBaseball");
 }
@@ -75,6 +77,7 @@ function failMessage() {
   if (state.sportId === "tennis") return tx("failTennis");
   if (state.sportId === "nfl") return tx("failNfl");
   if (state.sportId === "nhl") return tx("failNhl");
+  if (state.sportId === "volleyball") return tx("failVolleyball");
   if (state.sportId === "golf") return tx("failGolf");
   return tx("failBaseball");
 }
@@ -151,6 +154,8 @@ function visibleStadiums() {
 
 function teamLeagueLabel(team) {
   if (state.sportId === "golf") return filterLabel(team.league);
+  // Volleyball league ids are not display names, and division labels already name the league.
+  if (state.sportId === "volleyball") return filterLabel(team.conference || team.league);
   return team.conference ? `${team.league} · ${filterLabel(team.conference)}` : team.league;
 }
 
@@ -198,6 +203,7 @@ function speechPartsForStadium(stadium, includeStory) {
 
 async function loadPhoto(stadium) {
   if (photoCache.has(stadium.id)) return photoCache.get(stadium.id);
+  if (!stadium.wiki) return "";
   let src = "";
   try {
     const params = new URLSearchParams({
@@ -293,6 +299,7 @@ function listHtml() {
 
 function leagueSection(league, leagueTeams) {
   const config = cfg();
+  const teamsWord = state.sportId === "volleyball" ? tx("volleyballTeams") : tx("teams");
   let ordered = leagueTeams;
   if (state.sportId === "f1" && league === "Calendar") {
     ordered = [...leagueTeams].sort((a, b) => (a.round || 0) - (b.round || 0));
@@ -311,14 +318,14 @@ function leagueSection(league, leagueTeams) {
           const groupTeams = ordered.filter((team) => team.conference === conference);
           return `
             <section class="sports-conference">
-              <h4>${escapeHtml(filterLabel(conference))} <span>${groupTeams.length} ${escapeHtml(tx("teams"))}</span></h4>
+              <h4>${escapeHtml(filterLabel(conference))} <span>${groupTeams.length} ${escapeHtml(teamsWord)}</span></h4>
               ${groupTeams.map(teamBlock).join("")}
             </section>
           `;
         })
         .join("")
     : ordered.map(teamBlock).join("");
-  let countLabel = tx("teams");
+  let countLabel = teamsWord;
   if (state.sportId === "f1" && league === "Calendar") {
     countLabel = zh() ? "場大獎賽" : "Grands Prix";
   } else if (state.sportId === "f1" && league === "Constructors") {
@@ -537,7 +544,7 @@ function detailHtml(stadium) {
         <button type="button" data-stadium-listen ${speechAvailable() ? "" : "hidden"}>🔊 ${escapeHtml(tx("listen"))}</button>
         <button type="button" data-stadium-explore>${escapeHtml(tx("explore"))}</button>
       </div>
-      <a class="sports-source" href="${escapeHtml(stadium.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tx("source"))}: ${escapeHtml(stadium.wiki)}</a>
+      <a class="sports-source" href="${escapeHtml(stadium.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tx("source"))}: ${escapeHtml(stadium.wiki || new URL(stadium.sourceUrl).hostname)}</a>
     </article>
   `;
 }
@@ -689,6 +696,7 @@ export async function mountSports(options = {}) {
               <button type="button" data-sport="tennis"></button>
               <button type="button" data-sport="nfl"></button>
               <button type="button" data-sport="nhl"></button>
+              <button type="button" data-sport="volleyball"></button>
               <button type="button" data-sport="golf"></button>
             </div>
             <h2 data-sports-title></h2>
