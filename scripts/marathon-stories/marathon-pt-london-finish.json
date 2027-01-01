@@ -1,0 +1,50 @@
+{
+  "stadiumId": "marathon-pt-london-finish",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Mall,_London",
+    "https://en.wikipedia.org/wiki/London_Marathon",
+    "https://www.londonmarathonevents.co.uk/london-marathon/london-marathon-facts-and-figures",
+    "https://www.londonmarathonevents.co.uk/london-marathon/event-overview",
+    "https://www.worldathletics.org/en/news/sawe-two-hour-assefa-world-record-london-marathon"
+  ],
+  "claims": [
+    {
+      "text": "The London Marathon finishes on The Mall",
+      "url": "https://en.wikipedia.org/wiki/The_Mall,_London"
+    },
+    {
+      "text": "Sabastian Sawe set the men's course record of 1:59:30 in 2026",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/london-marathon-facts-and-figures"
+    },
+    {
+      "text": "Paula Radcliffe holds the mixed women's course record of 2:15:25 from 2003",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/london-marathon-facts-and-figures"
+    },
+    {
+      "text": "On 24 April 2027 the Mall finish closes at 17:30",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/event-overview"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The London Marathon has finished on The Mall since the early editions, using the ceremonial road that runs toward Buckingham Palace. Race organisers still list The Mall as the Saturday finish line for 2027.",
+      "zh": "倫敦馬拉松從早期開始就在林蔭大道結束，借用通往白金漢宮的儀典道路。2027 年賽事總覽仍把林蔭大道列為星期六終點。"
+    },
+    "architecture": {
+      "en": "The Mall runs about one kilometre between Admiralty Arch and the Victoria Memorial. Plane trees line the road, with St James's Park on the south side. Finish gantries sit on this processional straight rather than inside a closed arena.",
+      "zh": "林蔭大道從海軍拱門到維多利亞紀念碑約一公里。道路兩旁是法國梧桐，南側是聖詹姆斯公園。終點拱門立在這段儀典直線上，而不是封閉競技場內。倫敦馬拉松終點借用的是城市典禮空間。"
+    },
+    "moments": {
+      "en": "On 26 April 2026 Sabastian Sawe finished on The Mall in 1:59:30, the first official sub-two-hour marathon and the current course record. Tigst Assefa won the women's race in 2:15:41, the women-only world record, while Paula Radcliffe's 2:15:25 from 2003 remains the mixed-race course record. Yomif Kejelcha was second in 1:59:41 on debut.",
+      "zh": "2026 年 4 月 26 日，薩巴斯蒂安·薩維在林蔭大道以 1 小時 59 分 30 秒完賽，成為史上第一場正式認證的兩小時內馬拉松，也是現行男子賽道紀錄。蒂格斯特·阿塞法以 2 小時 15 分 41 秒拿下女子冠軍，寫下女子組世界紀錄；寶拉·拉德克利夫 2003 年的 2 小時 15 分 25 秒仍是混合賽女子賽道紀錄。約米夫·凱傑爾查首次挑戰即以 1 小時 59 分 41 秒名列第二。倫敦馬拉松終點在同一天見證兩項世界級成績。"
+    },
+    "homeTeam": {
+      "en": "London Marathon Events publishes separate 2027 cut-offs: 17:30 on Saturday and a Green Park secondary finish until 23:59:59 on Sunday.",
+      "zh": "London Marathon Events 公布 2027 年不同關門時間：星期六 17 時 30 分，星期日綠園備用終點則到 23 時 59 分 59 秒。"
+    },
+    "visiting": {
+      "en": "Charing Cross, Embankment and Green Park stations all feed the finish side. The Mall itself is closed, so spectators use the park paths.",
+      "zh": "查令十字、堤岸與綠園站都能走到終點這一側。林蔭大道本身封閉，觀眾改走公園步道。"
+    }
+  }
+}

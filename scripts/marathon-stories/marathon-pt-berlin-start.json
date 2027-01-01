@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-berlin-start",
+  "sources": [
+    "https://www.generali-berlin-marathon.com/en/race-weekend/race-day-for-participants",
+    "https://www.generali-berlin-marathon.com/en/",
+    "https://en.wikipedia.org/wiki/Straße_des_17._Juni",
+    "https://en.wikipedia.org/wiki/Berlin_Marathon"
+  ],
+  "claims": [
+    {
+      "text": "The 2027 Berlin Marathon starts on 26 September 2027 on Straße des 17. Juni between the Brandenburg Gate and Kleiner Stern",
+      "url": "https://www.generali-berlin-marathon.com/en/race-weekend/race-day-for-participants"
+    },
+    {
+      "text": "Straße des 17. Juni serves as the starting point for the Berlin Marathon",
+      "url": "https://en.wikipedia.org/wiki/Straße_des_17._Juni"
+    },
+    {
+      "text": "The Berlin Marathon was established in 1974",
+      "url": "https://en.wikipedia.org/wiki/Berlin_Marathon"
+    },
+    {
+      "text": "Generali is the title partner from 2027",
+      "url": "https://www.generali-berlin-marathon.com/en/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Horst Milde founded the Berlin Marathon in 1974 with 244 finishers in West Berlin. After the Wall fell, the start stayed near the Brandenburg Gate while the course spread across both halves of the city. The 2027 race is the first under the Generali title, on 26 September.",
+      "zh": "霍斯特·米爾德 1974 年在西柏林創辦柏林馬拉松，當年有 244 人完賽。圍牆倒塌後，起點仍靠近布蘭登堡門，路線則擴及城市兩邊。2027 年柏林馬拉松起點迎來首屆 Generali 冠名賽，日期是 9 月 26 日。"
+    },
+    "architecture": {
+      "en": "Straße des 17. Juni is the east-west boulevard through the Tiergarten. The start sits between the Brandenburg Gate and the Kleiner Stern, with the Victory Column farther west. The wide avenue can hold a huge corral without a stadium.",
+      "zh": "六月十七日大街是穿越蒂爾加滕的東西向林蔭大道。起點位於布蘭登堡門與小星廣場之間，勝利紀念柱還在更西側。這條寬闊大道不必靠體育場就能容納巨大起跑架。柏林馬拉松起點就排在這段路上。"
+    },
+    "moments": {
+      "en": "The street takes its name from the East German uprising of 17 June 1953. On race morning it becomes a start chute rather than a traffic artery. Eliud Kipchoge left this start in 2022 and later set the men's course record of 2:01:09.",
+      "zh": "這條街以 1953 年 6 月 17 日東德起義命名。比賽早晨它變成起跑通道，不再是交通幹道。埃魯德·基普喬蓋 2022 年從柏林馬拉松起點出發，其後以 2 小時 01 分 09 秒寫下男子賽道紀錄。"
+    },
+    "homeTeam": {
+      "en": "SCC EVENTS organises the race. The official 2027 page says the start is on Straße des 17. Juni regardless of weather unless the German Weather Service issues warnings.",
+      "zh": "賽事由 SCC EVENTS 主辦。2027 年賽事頁面寫明，除非德國氣象局發布警報，否則不論天氣都會在六月十七日大街起跑。"
+    },
+    "visiting": {
+      "en": "Brandenburger Tor station is the closest rail stop. Spectators usually stand on the Tiergarten edges because the start pens occupy the boulevard.",
+      "zh": "布蘭登堡門站是最近的鐵路站。起跑架佔用林蔭大道，觀眾多半站在蒂爾加滕邊緣觀看。"
+    }
+  }
+}

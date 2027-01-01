@@ -1,0 +1,50 @@
+{
+  "stadiumId": "marathon-pt-sydney-finish",
+  "sources": [
+    "https://www.tcssydneymarathon.com/marathon",
+    "https://en.wikipedia.org/wiki/Sydney_Marathon",
+    "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+    "https://www.tcssydneymarathon.com/post/three-records-fall-as-tcs-sydney-marathon-with-the-fastest-marathon-ever-run-on-australian-soil",
+    "https://www.worldathletics.org/en/news/sydney-marathon-2025-hassan-kiros"
+  ],
+  "claims": [
+    {
+      "text": "The Sydney Marathon finishes at the Sydney Opera House",
+      "url": "https://www.tcssydneymarathon.com/marathon"
+    },
+    {
+      "text": "Addisu Gobena set the men's course record of 2:04:42 in 2026",
+      "url": "https://www.tcssydneymarathon.com/post/three-records-fall-as-tcs-sydney-marathon-with-the-fastest-marathon-ever-run-on-australian-soil"
+    },
+    {
+      "text": "Sifan Hassan set the women's course record of 2:18:22 in 2025",
+      "url": "https://www.worldathletics.org/en/news/sydney-marathon-2025-hassan-kiros"
+    },
+    {
+      "text": "The Opera House sits on Bennelong Point on Sydney Harbour",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The modern course returns from the eastern suburbs and ends in front of the Sydney Opera House. That harbour finish replaced the older Olympic-era routing that once ended farther west. The 2027 race page still lists the Opera House as the finish.",
+      "zh": "現行路線從東區折返，在雪梨歌劇院前結束。這處港灣終點取代了早期奧運路線較偏西的收賽點。2027 年賽事頁仍把歌劇院列為終點。雪梨馬拉松終點因此與這座港灣建築綁在一起。"
+    },
+    "architecture": {
+      "en": "The Opera House shells sit on Bennelong Point, with the Harbour Bridge upstream and the Botanic Garden beside the last kilometre. Finish gantries face the water rather than a city square. The setting is why the race sells the last mile as a harbour postcard.",
+      "zh": "歌劇院的帆形屋頂立在貝尼朗岬，上游是港灣大橋，最後一公里旁是植物園。終點拱門面向水面，不是城市廣場。雪梨馬拉松終點因此把最後一英里當成港灣明信片。"
+    },
+    "moments": {
+      "en": "Sifan Hassan finished here in 2:18:22 in 2025, the women's course record and the fastest women's marathon then run in Australia. Addisu Gobena won in 2026 in 2:04:42, the men's course record and the fastest men's marathon on Australian soil.",
+      "zh": "西凡·哈桑 2025 年在此以 2 小時 18 分 22 秒完賽，寫下女子賽道紀錄，也是當時澳洲最快的女子馬拉松。阿迪蘇·戈貝納 2026 年以 2 小時 04 分 42 秒奪冠，成為男子賽道紀錄與澳洲土地上最快的男子馬拉松。雪梨馬拉松終點因此掛著現行兩項紀錄。"
+    },
+    "homeTeam": {
+      "en": "The seven-hour cut-off is listed on the official marathon page. Mini Marathon runners also finish at the Opera House on the day before the full race.",
+      "zh": "馬拉松賽事頁列出七小時關門時間。迷你馬拉松跑者也在全程賽前一天於歌劇院結束。"
+    },
+    "visiting": {
+      "en": "Circular Quay is the ferry, train and light-rail hub for the finish. Harbour-side paths fill early, so many spectators watch from the Botanic Garden edge.",
+      "zh": "環形碼頭是終點的渡輪、火車與輕軌樞紐。港邊步道很早擠滿，許多觀眾改在植物園邊緣觀看。"
+    }
+  }
+}

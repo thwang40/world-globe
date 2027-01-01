@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-chicago-start",
+  "sources": [
+    "https://www.chicagomarathon.com/event-info/event-faqs/",
+    "https://www.chicagomarathon.com/event-info/participant-information/",
+    "https://en.wikipedia.org/wiki/Chicago_Marathon",
+    "https://en.wikipedia.org/wiki/Grant_Park_(Chicago)"
+  ],
+  "claims": [
+    {
+      "text": "The 49th Chicago Marathon will take place on Sunday 10 October 2027",
+      "url": "https://www.chicagomarathon.com/event-info/event-faqs/"
+    },
+    {
+      "text": "Grant Park opens to runners at 5:30 a.m. on race day",
+      "url": "https://www.chicagomarathon.com/event-info/participant-information/"
+    },
+    {
+      "text": "The modern Chicago Marathon began on 25 September 1977 as the Mayor Daley Marathon",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Marathon"
+    },
+    {
+      "text": "The race generally begins and ends in Grant Park",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Marathon"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The modern Chicago Marathon began on 25 September 1977 as the Mayor Daley Marathon, with 4,200 runners. The start settled in Grant Park, the downtown lakefront lawn between the Loop and Lake Michigan. The 49th race is listed for 10 October 2027.",
+      "zh": "現代芝加哥馬拉松始於 1977 年 9 月 25 日，當時叫戴利市長馬拉松，有 4200 名跑者。起點後來固定在 Loop 商業區與密西根湖之間的格蘭特公園。第 49 屆賽事列於 2027 年 10 月 10 日。芝加哥馬拉松起點因此與這座湖畔公園綁在一起。"
+    },
+    "architecture": {
+      "en": "Grant Park is a long downtown park, not a closed stadium. Start corrals occupy Columbus Drive and the park lawns, with Buckingham Fountain and the skyline nearby. The field then heads north through the Loop before the neighbourhood loop.",
+      "zh": "格蘭特公園是狹長的市中心公園，不是封閉體育場。起跑架佔用哥倫布大道與公園草坪，附近有白金漢噴泉與天際線。隊伍先向北穿過 Loop，再進入各社區環線。芝加哥馬拉松起點就排在這片湖畔草地上。"
+    },
+    "moments": {
+      "en": "Kelvin Kiptum left Grant Park in 2023 and later ran 2:00:35, the men's course record. Ruth Chepngetich started here in 2024 and later set the women's course record of 2:09:56. Both times were also world records when they were run.",
+      "zh": "凱爾文·基普圖姆 2023 年從格蘭特公園出發，其後跑出 2 小時 00 分 35 秒男子賽道紀錄。露絲·切普恩蓋蒂奇 2024 年從這裡起跑，其後寫下 2 小時 09 分 56 秒女子賽道紀錄。兩項成績在當時也都是世界紀錄。芝加哥馬拉松起點因此送出過兩場世界紀錄。"
+    },
+    "homeTeam": {
+      "en": "Bank of America has sponsored and organised the race since 2008. Organisers schedule the marathon stays on the second Sunday of October.",
+      "zh": "美國銀行自 2008 年起贊助並主辦這場賽事。賽事安排寫明馬拉松固定在十月第二個星期日。"
+    },
+    "visiting": {
+      "en": "Grant Park opens to runners at 5:30 on race morning. The closest rail stops are the Loop elevated stations west of the park.",
+      "zh": "比賽早晨格蘭特公園於 5 時 30 分對跑者開放。最近的鐵路站是公園西側的 Loop 高架車站。"
+    }
+  }
+}

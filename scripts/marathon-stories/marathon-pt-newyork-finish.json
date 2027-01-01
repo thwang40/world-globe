@@ -1,0 +1,50 @@
+{
+  "stadiumId": "marathon-pt-newyork-finish",
+  "sources": [
+    "https://en.wikipedia.org/wiki/New_York_City_Marathon",
+    "https://en.wikipedia.org/wiki/Central_Park",
+    "https://worldathletics.org/news/report/new-york-city-marathon-2023-obiri-tola",
+    "https://www.worldathletics.org/competitions/world-athletics-label-road-races/news/obiri-new-york-marathon-course-record",
+    "https://prod.nyrr.org/media-center/news/2025/11/02/hellen-obiri-benson-kipruto-marcel-hug-and-susannah-scaroni-win-2025-tcs-new-york-city"
+  ],
+  "claims": [
+    {
+      "text": "The New York City Marathon finishes in Central Park",
+      "url": "https://en.wikipedia.org/wiki/New_York_City_Marathon"
+    },
+    {
+      "text": "Tamirat Tola set the men's course record of 2:04:58 in 2023",
+      "url": "https://worldathletics.org/news/report/new-york-city-marathon-2023-obiri-tola"
+    },
+    {
+      "text": "Hellen Obiri set the women's course record of 2:19:51 in 2025",
+      "url": "https://www.worldathletics.org/competitions/world-athletics-label-road-races/news/obiri-new-york-marathon-course-record"
+    },
+    {
+      "text": "The first marathon in 1970 was run entirely in Central Park",
+      "url": "https://en.wikipedia.org/wiki/New_York_City_Marathon"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The 1970 race never left Central Park, with 127 starters and Gary Muhrcke as the winner. After the five-borough redesign in 1976, the park remained the finish even as the start moved to Staten Island. The last miles still climb Central Park South and turn onto the park drives.",
+      "zh": "1970 年賽事沒有離開中央公園，127 人起跑，蓋瑞·穆爾克奪冠。1976 年改成五大區路線後，即使起點移到史泰登島，終點仍留在公園。最後幾英里仍會爬上中央公園南緣，再轉進園內車道。紐約馬拉松終點因此從第一屆就與這座公園有關。"
+    },
+    "architecture": {
+      "en": "The finish pin sits on the west side of Central Park near the 67th Street transverse, not at the park's geographic centre. Tree-lined drives replace city avenues for the closing kilometres. The park finish is quieter than Fifth Avenue, yet it is still a public road race.",
+      "zh": "終點圖釘落在中央公園西側、靠近 67 街橫貫道，不是公園的幾何中心。最後幾公里從城市大道換成林蔭園道。公園終點比第五大道安靜，但仍是公開的公路賽。紐約馬拉松終點借用的是園內道路，不是體育場。"
+    },
+    "moments": {
+      "en": "Tamirat Tola finished here in 2:04:58 in 2023, the men's course record and the first time under 2:05 in this race. Hellen Obiri won in 2025 in 2:19:51, cutting Margaret Okayo's 2003 mark of 2:22:31. The 2026 race was won by Andreas Almgren and Sheila Chepkirui without lowering those records.",
+      "zh": "塔米拉特·托拉 2023 年在此以 2 小時 04 分 58 秒完賽，寫下男子賽道紀錄，也是這場比賽首次跑進 2 小時 05 分。海倫·奧比里 2025 年以 2 小時 19 分 51 秒奪冠，改寫瑪格麗特·奧卡約 2003 年 2 小時 22 分 31 秒的舊紀錄。2026 年由安德烈亞斯·阿爾姆格倫與希拉·切普基魯伊奪冠，但沒有再破這兩項紀錄。紐約馬拉松終點因此仍掛著現行男女紀錄。"
+    },
+    "homeTeam": {
+      "en": "New York Road Runners stages the finish inside the park. The race was cancelled in 2012 after Hurricane Sandy and in 2020 during the pandemic.",
+      "zh": "紐約路跑協會在公園內調度終點。賽事曾在 2012 年珊迪颶風後取消，也在 2020 年疫情期間取消。"
+    },
+    "visiting": {
+      "en": "The closest subway stops are on Central Park West and Broadway in the upper West Side. Park drives close on race day, so spectators use the park paths.",
+      "zh": "最近的地鐵站在上西城的中央公園西路與百老匯。比賽日園內車道封閉，觀眾改走公園步道。"
+    }
+  }
+}

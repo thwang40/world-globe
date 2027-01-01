@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-boston-start",
+  "sources": [
+    "https://www.baa.org/races/boston-marathon/history/",
+    "https://en.wikipedia.org/wiki/Boston_Marathon",
+    "https://en.wikipedia.org/wiki/Hopkinton,_Massachusetts",
+    "https://www.baa.org/news/qualifier-registration-for-131st-boston-marathon-presented-by-bank-of-america-begins-today/"
+  ],
+  "claims": [
+    {
+      "text": "The 131st Boston Marathon will be held on Monday 19 April 2027",
+      "url": "https://www.baa.org/news/qualifier-registration-for-131st-boston-marathon-presented-by-bank-of-america-begins-today/"
+    },
+    {
+      "text": "The start moved to Hopkinton in 1924",
+      "url": "https://en.wikipedia.org/wiki/Boston_Marathon"
+    },
+    {
+      "text": "The first Boston Marathon was held on 19 April 1897",
+      "url": "https://www.baa.org/races/boston-marathon/history/"
+    },
+    {
+      "text": "Hopkinton is a town in Middlesex County, Massachusetts",
+      "url": "https://en.wikipedia.org/wiki/Hopkinton,_Massachusetts"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The first Boston Marathon in 1897 started at Metcalf's Mill in Ashland. In 1924 the start moved to neighbouring Hopkinton, where it has stayed. The 131st race leaves this town on Patriots Day, 19 April 2027.",
+      "zh": "1897 年首屆波士頓馬拉松從阿什蘭的梅特卡夫磨坊出發。1924 年起點遷到鄰鎮霍普金頓，此後未再搬離。第 131 屆賽事訂於 2027 年 4 月 19 日愛國者日從波士頓馬拉松起點出發。"
+    },
+    "architecture": {
+      "en": "Hopkinton Common is a small New England town centre, not a stadium bowl. Wave corrals fill the streets west of the common before the field drops toward Ashland. The point-to-point layout is why Boston times are ineligible for world records.",
+      "zh": "霍普金頓公地是新英格蘭小鎮中心，不是體育場看台。分波起跑架排在公地西側街道，選手隨後下坡前往阿什蘭。波士頓馬拉松起點採點對點路線，因此成績不能列為世界紀錄。"
+    },
+    "moments": {
+      "en": "John Korir left Hopkinton in 2026 and later ran 2:01:52, the current men's course record. The start village still uses school buses to bring waves from Boston hotels. Patriots Day remains the only Monday race among the majors listed here.",
+      "zh": "約翰·科里爾 2026 年從霍普金頓出發，其後跑出 2 小時 01 分 52 秒，成為現行男子賽道紀錄。起點村仍用校車把各波選手從波士頓旅館載來。波士頓馬拉松起點也是這批大賽裡唯一的星期一賽事。"
+    },
+    "homeTeam": {
+      "en": "The Boston Athletic Association has organised the race since 1897. Qualifying times, not a public ballot, decide most of the Hopkinton field.",
+      "zh": "波士頓體育協會自 1897 年起主辦這場賽事。多數能站上霍普金頓起跑線的選手靠達標成績，而非公開抽籤。"
+    },
+    "visiting": {
+      "en": "Race-morning trains and buses run from Boston toward Hopkinton and Ashland. Spectators who stay in town usually pick a later mile rather than the crowded start pens.",
+      "zh": "比賽早晨有列車與巴士從波士頓開往霍普金頓與阿什蘭。留在鎮上的觀眾多半改看後面幾英里，避開擁擠的起跑架。"
+    }
+  }
+}

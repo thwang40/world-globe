@@ -1,0 +1,48 @@
+{
+  "stadiumId": "marathon-pt-sydney-start",
+  "sources": [
+    "https://www.tcssydneymarathon.com/marathon",
+    "https://en.wikipedia.org/wiki/Sydney_Marathon",
+    "https://en.wikipedia.org/wiki/North_Sydney,_New_South_Wales"
+  ],
+  "claims": [
+    {
+      "text": "The 2027 TCS Sydney Marathon is on Sunday 29 August 2027 and starts on Miller Street, North Sydney",
+      "url": "https://www.tcssydneymarathon.com/marathon"
+    },
+    {
+      "text": "The mass start is listed at 6:30am",
+      "url": "https://www.tcssydneymarathon.com/marathon"
+    },
+    {
+      "text": "The course begins in North Sydney and crosses the Sydney Harbour Bridge",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Marathon"
+    },
+    {
+      "text": "Miller Street is the main commercial street in North Sydney",
+      "url": "https://en.wikipedia.org/wiki/North_Sydney,_New_South_Wales"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Sydney Marathon began in 2000 as a Host City Marathon test for the Olympics. After two assessments it joined the World Marathon Majors and first ran as a Major on 31 August 2025. The 2027 start stays on Miller Street in North Sydney on 29 August.",
+      "zh": "雪梨馬拉松 2000 年以奧運測試賽「地主城市馬拉松」起跑。通過兩次評估後加入世界馬拉松大滿貫，並在 2025 年 8 月 31 日首次以大滿貫身分舉行。2027 年雪梨馬拉松起點仍在北雪梨米勒街，日期是 8 月 29 日。"
+    },
+    "architecture": {
+      "en": "Miller Street is North Sydney's commercial spine, lined with office towers rather than a stadium. The field leaves the high street and soon reaches the Harbour Bridge approach. That first bridge crossing is the start's signature, not a lap of a park.",
+      "zh": "米勒街是北雪梨的商業主軸，兩旁是辦公大樓而不是體育場。隊伍離開這條大街後很快抵達港灣大橋引道。雪梨馬拉松起點的招牌是第一次過橋，不是繞公園跑圈。"
+    },
+    "moments": {
+      "en": "Sydney moved from September to late August when it became a Major. The 2027 mass start is listed at 6:30, with elite wheelchairs at 6:15. Addisu Gobena started here in 2026 and later set the men's course record of 2:04:42.",
+      "zh": "雪梨升格為大滿貫後，賽期從九月改到八月下旬。2027 年大眾組起跑時間列為 6 時 30 分，輪椅菁英則是 6 時 15 分。阿迪蘇·戈貝納 2026 年從雪梨馬拉松起點出發，其後以 2 小時 04 分 42 秒寫下男子賽道紀錄。"
+    },
+    "homeTeam": {
+      "en": "TCS is the title sponsor and ASICS is the presenting partner named on the 2027 marathon page. The race also serves as the Australian marathon championship.",
+      "zh": "2027 年賽事頁列出的冠名贊助是 TCS，指定合作夥伴是 ASICS。這場比賽同時作為澳洲馬拉松錦標賽。"
+    },
+    "visiting": {
+      "en": "North Sydney and Victoria Cross stations sit close to Miller Street. Bridge road closures start before dawn because of the 6:30 gun.",
+      "zh": "北雪梨站與維多利亞十字站都靠近米勒街。因為 6 時 30 分鳴槍，大橋道路在天亮前就會封閉。"
+    }
+  }
+}
