@@ -97,7 +97,7 @@ def ensure_detail_mentions_stadium_name_zh(stadium):
                 return
     detail = stadium.get("detail") or {}
     visit = (detail.get("visitZh") or "").strip()
-    lead = f"賽事與地圖標題使用「{nz}」這個正式館名。"
+    lead = f"前往{nz}："
     detail["visitZh"] = lead + visit
 
 
