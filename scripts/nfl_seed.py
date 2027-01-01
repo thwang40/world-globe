@@ -235,7 +235,7 @@ STADIUMS = {
         'lat': 44.5013,
         'lng': -88.0622,
         'city': 'Green Bay',
-        'cityZh': '格林貝',
+        'cityZh': '綠灣',
         'country': 'US',
         'opened': 1957,
         'capacity': 81441,
@@ -361,7 +361,7 @@ STADIUMS = {
         'surface': 'artificial',
         'roof': 'open',
         'introEn': "MetLife Stadium in the New Jersey Meadowlands hosts both the Giants and Jets with the NFL's largest listed seating capacity. It opened in 2010, replacing Giants Stadium as a two-team home.",
-        'introZh': 'MetLife體育場位於紐澤西草甸蘭，巨人與噴氣機共用，列座席數居聯盟之冠。2010 年啟用，接替巨人體育場成為雙主場。',
+        'introZh': 'MetLife體育場位於紐澤西梅多蘭茲，巨人與噴射機共用，列座席數居聯盟之冠。2010 年啟用，接替巨人體育場成為雙主場。',
         'sourceUrl': 'https://en.wikipedia.org/wiki/MetLife_Stadium',
     },
     'nfl-std-nrg-stadium': {
@@ -523,7 +523,7 @@ TEAMS = [
     {
         "id": "nfl-buffalo-bills",
         "name": "Buffalo Bills",
-        "nameZh": "比爾",
+        "nameZh": "水牛城比爾",
         "stadiumId": "nfl-std-highmark-stadium",
         "conference": "AFC East",
         "filterTags": ["AFC"],
@@ -531,7 +531,7 @@ TEAMS = [
     {
         "id": "nfl-miami-dolphins",
         "name": "Miami Dolphins",
-        "nameZh": "海豚",
+        "nameZh": "邁阿密海豚",
         "stadiumId": "nfl-std-hard-rock-stadium",
         "conference": "AFC East",
         "filterTags": ["AFC"],
@@ -539,7 +539,7 @@ TEAMS = [
     {
         "id": "nfl-new-england-patriots",
         "name": "New England Patriots",
-        "nameZh": "愛國者",
+        "nameZh": "新英格蘭愛國者",
         "stadiumId": "nfl-std-gillette-stadium",
         "conference": "AFC East",
         "filterTags": ["AFC"],
@@ -547,7 +547,7 @@ TEAMS = [
     {
         "id": "nfl-new-york-jets",
         "name": "New York Jets",
-        "nameZh": "噴氣機",
+        "nameZh": "紐約噴射機",
         "stadiumId": "nfl-std-metlife-stadium",
         "conference": "AFC East",
         "filterTags": ["AFC"],
@@ -555,7 +555,7 @@ TEAMS = [
     {
         "id": "nfl-baltimore-ravens",
         "name": "Baltimore Ravens",
-        "nameZh": "烏鴉",
+        "nameZh": "巴爾的摩烏鴉",
         "stadiumId": "nfl-std-mt-bank-stadium",
         "conference": "AFC North",
         "filterTags": ["AFC"],
@@ -563,7 +563,7 @@ TEAMS = [
     {
         "id": "nfl-cincinnati-bengals",
         "name": "Cincinnati Bengals",
-        "nameZh": "猛虎",
+        "nameZh": "辛辛那提猛虎",
         "stadiumId": "nfl-std-paycor-stadium",
         "conference": "AFC North",
         "filterTags": ["AFC"],
@@ -571,7 +571,7 @@ TEAMS = [
     {
         "id": "nfl-cleveland-browns",
         "name": "Cleveland Browns",
-        "nameZh": "布朗",
+        "nameZh": "克里夫蘭布朗",
         "stadiumId": "nfl-std-huntington-bank-field",
         "conference": "AFC North",
         "filterTags": ["AFC"],
@@ -579,7 +579,7 @@ TEAMS = [
     {
         "id": "nfl-pittsburgh-steelers",
         "name": "Pittsburgh Steelers",
-        "nameZh": "鋼人",
+        "nameZh": "匹茲堡鋼人",
         "stadiumId": "nfl-std-acrisure-stadium",
         "conference": "AFC North",
         "filterTags": ["AFC"],
@@ -587,7 +587,7 @@ TEAMS = [
     {
         "id": "nfl-houston-texans",
         "name": "Houston Texans",
-        "nameZh": "德州人",
+        "nameZh": "休士頓德州人",
         "stadiumId": "nfl-std-nrg-stadium",
         "conference": "AFC South",
         "filterTags": ["AFC"],
@@ -595,7 +595,7 @@ TEAMS = [
     {
         "id": "nfl-indianapolis-colts",
         "name": "Indianapolis Colts",
-        "nameZh": "小馬",
+        "nameZh": "印第安納波利斯小馬",
         "stadiumId": "nfl-std-lucas-oil-stadium",
         "conference": "AFC South",
         "filterTags": ["AFC"],
@@ -603,7 +603,7 @@ TEAMS = [
     {
         "id": "nfl-jacksonville-jaguars",
         "name": "Jacksonville Jaguars",
-        "nameZh": "美洲虎",
+        "nameZh": "傑克遜維爾美洲虎",
         "stadiumId": "nfl-std-everbank-stadium",
         "conference": "AFC South",
         "filterTags": ["AFC"],
@@ -611,7 +611,7 @@ TEAMS = [
     {
         "id": "nfl-tennessee-titans",
         "name": "Tennessee Titans",
-        "nameZh": "泰坦",
+        "nameZh": "田納西泰坦",
         "stadiumId": "nfl-std-nissan-stadium",
         "conference": "AFC South",
         "filterTags": ["AFC"],
@@ -619,7 +619,7 @@ TEAMS = [
     {
         "id": "nfl-kansas-city-chiefs",
         "name": "Kansas City Chiefs",
-        "nameZh": "酋長",
+        "nameZh": "堪薩斯城酋長",
         "stadiumId": "nfl-std-arrowhead-stadium",
         "conference": "AFC West",
         "filterTags": ["AFC"],
@@ -627,7 +627,7 @@ TEAMS = [
     {
         "id": "nfl-denver-broncos",
         "name": "Denver Broncos",
-        "nameZh": "野馬",
+        "nameZh": "丹佛野馬",
         "stadiumId": "nfl-std-empower-field-at-mile-high",
         "conference": "AFC West",
         "filterTags": ["AFC"],
@@ -635,7 +635,7 @@ TEAMS = [
     {
         "id": "nfl-las-vegas-raiders",
         "name": "Las Vegas Raiders",
-        "nameZh": "突襲者",
+        "nameZh": "拉斯維加斯突襲者",
         "stadiumId": "nfl-std-allegiant-stadium",
         "conference": "AFC West",
         "filterTags": ["AFC"],
@@ -643,7 +643,7 @@ TEAMS = [
     {
         "id": "nfl-los-angeles-chargers",
         "name": "Los Angeles Chargers",
-        "nameZh": "充電器",
+        "nameZh": "洛杉磯充電器",
         "stadiumId": "nfl-std-sofi-stadium",
         "conference": "AFC West",
         "filterTags": ["AFC"],
@@ -651,7 +651,7 @@ TEAMS = [
     {
         "id": "nfl-dallas-cowboys",
         "name": "Dallas Cowboys",
-        "nameZh": "牛仔",
+        "nameZh": "達拉斯牛仔",
         "stadiumId": "nfl-std-att-stadium",
         "conference": "NFC East",
         "filterTags": ["NFC"],
@@ -659,7 +659,7 @@ TEAMS = [
     {
         "id": "nfl-new-york-giants",
         "name": "New York Giants",
-        "nameZh": "巨人",
+        "nameZh": "紐約巨人",
         "stadiumId": "nfl-std-metlife-stadium",
         "conference": "NFC East",
         "filterTags": ["NFC"],
@@ -667,7 +667,7 @@ TEAMS = [
     {
         "id": "nfl-philadelphia-eagles",
         "name": "Philadelphia Eagles",
-        "nameZh": "老鷹",
+        "nameZh": "費城老鷹",
         "stadiumId": "nfl-std-lincoln-financial-field",
         "conference": "NFC East",
         "filterTags": ["NFC"],
@@ -675,7 +675,7 @@ TEAMS = [
     {
         "id": "nfl-washington-commanders",
         "name": "Washington Commanders",
-        "nameZh": "指揮官",
+        "nameZh": "華盛頓指揮官",
         "stadiumId": "nfl-std-northwest-stadium",
         "conference": "NFC East",
         "filterTags": ["NFC"],
@@ -683,7 +683,7 @@ TEAMS = [
     {
         "id": "nfl-chicago-bears",
         "name": "Chicago Bears",
-        "nameZh": "熊",
+        "nameZh": "芝加哥熊",
         "stadiumId": "nfl-std-soldier-field",
         "conference": "NFC North",
         "filterTags": ["NFC"],
@@ -691,7 +691,7 @@ TEAMS = [
     {
         "id": "nfl-detroit-lions",
         "name": "Detroit Lions",
-        "nameZh": "雄獅",
+        "nameZh": "底特律雄獅",
         "stadiumId": "nfl-std-ford-field",
         "conference": "NFC North",
         "filterTags": ["NFC"],
@@ -699,7 +699,7 @@ TEAMS = [
     {
         "id": "nfl-green-bay-packers",
         "name": "Green Bay Packers",
-        "nameZh": "包裝工",
+        "nameZh": "綠灣包裝工",
         "stadiumId": "nfl-std-lambeau-field",
         "conference": "NFC North",
         "filterTags": ["NFC"],
@@ -707,7 +707,7 @@ TEAMS = [
     {
         "id": "nfl-minnesota-vikings",
         "name": "Minnesota Vikings",
-        "nameZh": "維京人",
+        "nameZh": "明尼蘇達維京人",
         "stadiumId": "nfl-std-us-bank-stadium",
         "conference": "NFC North",
         "filterTags": ["NFC"],
@@ -715,7 +715,7 @@ TEAMS = [
     {
         "id": "nfl-atlanta-falcons",
         "name": "Atlanta Falcons",
-        "nameZh": "獵鷹",
+        "nameZh": "亞特蘭大獵鷹",
         "stadiumId": "nfl-std-mercedes-benz-stadium",
         "conference": "NFC South",
         "filterTags": ["NFC"],
@@ -723,7 +723,7 @@ TEAMS = [
     {
         "id": "nfl-carolina-panthers",
         "name": "Carolina Panthers",
-        "nameZh": "黑豹",
+        "nameZh": "卡羅萊納黑豹",
         "stadiumId": "nfl-std-bank-of-america-stadium",
         "conference": "NFC South",
         "filterTags": ["NFC"],
@@ -731,7 +731,7 @@ TEAMS = [
     {
         "id": "nfl-new-orleans-saints",
         "name": "New Orleans Saints",
-        "nameZh": "聖徒",
+        "nameZh": "紐奧良聖徒",
         "stadiumId": "nfl-std-caesars-superdome",
         "conference": "NFC South",
         "filterTags": ["NFC"],
@@ -739,7 +739,7 @@ TEAMS = [
     {
         "id": "nfl-tampa-bay-buccaneers",
         "name": "Tampa Bay Buccaneers",
-        "nameZh": "海盜",
+        "nameZh": "坦帕灣海盜",
         "stadiumId": "nfl-std-raymond-james-stadium",
         "conference": "NFC South",
         "filterTags": ["NFC"],
@@ -747,7 +747,7 @@ TEAMS = [
     {
         "id": "nfl-arizona-cardinals",
         "name": "Arizona Cardinals",
-        "nameZh": "紅雀",
+        "nameZh": "亞利桑那紅雀",
         "stadiumId": "nfl-std-state-farm-stadium",
         "conference": "NFC West",
         "filterTags": ["NFC"],
@@ -755,7 +755,7 @@ TEAMS = [
     {
         "id": "nfl-los-angeles-rams",
         "name": "Los Angeles Rams",
-        "nameZh": "公羊",
+        "nameZh": "洛杉磯公羊",
         "stadiumId": "nfl-std-sofi-stadium",
         "conference": "NFC West",
         "filterTags": ["NFC"],
@@ -763,7 +763,7 @@ TEAMS = [
     {
         "id": "nfl-san-francisco-49ers",
         "name": "San Francisco 49ers",
-        "nameZh": "49人",
+        "nameZh": "舊金山49人",
         "stadiumId": "nfl-std-levis-stadium",
         "conference": "NFC West",
         "filterTags": ["NFC"],
@@ -771,7 +771,7 @@ TEAMS = [
     {
         "id": "nfl-seattle-seahawks",
         "name": "Seattle Seahawks",
-        "nameZh": "海鷹",
+        "nameZh": "西雅圖海鷹",
         "stadiumId": "nfl-std-lumen-field",
         "conference": "NFC West",
         "filterTags": ["NFC"],
