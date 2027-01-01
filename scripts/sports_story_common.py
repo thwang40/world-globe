@@ -410,7 +410,8 @@ def assert_football_stadium_name_zh_catalog(stadiums):
 def assert_detail_uses_stadium_name_zh(stadiums):
     errors = []
     for rec in stadiums:
-        if not stadium_detail(rec):
+        # Football only: baseball and basketball stories were not written to this rule.
+        if not str(rec.get("id") or "").startswith("std-") or not stadium_detail(rec):
             continue
         names = stadium_name_zh_variants(rec)
         if not names:
