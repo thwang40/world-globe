@@ -10,7 +10,7 @@ VENUE_DETAILS = {
             "The BWF 2027 calendar lists Unifi Arena as the Malaysia Open venue in Kuala Lumpur."
         ),
         "historyZh": (
-            "優霓費體育館位於武吉加里爾國家體育園區內的布特拉室內體育館。"
+            "優霓費體育館即武吉加里爾國家體育園區內的布特拉室內體育館。"
             "2017年1月改稱愛施達體育館，2026年3月起使用優霓費體育館名稱。"
             "羽聯2027年賽曆將優霓費體育館列為吉隆坡馬來西亞公開賽場館。"
         ),
@@ -35,11 +35,11 @@ VENUE_DETAILS = {
             "馬來西亞公開賽超級系列賽事多次在此登場。"
         ),
         "teamEn": (
-            "Malaysia Open joins Malaysia Masters among tenant events named on the arena page. "
+            "The arena has hosted the Malaysia Open and the Malaysia Masters. "
             "KL Sports City operates the building for Malaysian government-owned Perbadanan Stadium Malaysia."
         ),
         "teamZh": (
-            "場館資料載明馬來西亞公開賽與馬來西亞大師賽等賽事在優霓費體育館舉行。"
+            "優霓費體育館曾舉辦馬來西亞公開賽與馬來西亞大師賽。"
             "馬來西亞體育場館管理局名下場館由吉隆坡運動城營運。"
         ),
         "visitEn": (
@@ -76,19 +76,17 @@ VENUE_DETAILS = {
         ),
         "momentsEn": (
             "Shi Yuqi and An Se-young won the 2025 All England singles titles at Utilita Arena Birmingham. "
-            "The 115th All England in 2025 drew more than 37,000 spectators across the week per Badminton England."
         ),
         "momentsZh": (
             "2025年全英公開賽單打冠軍石宇奇與安洗瑩在優力特體育館奪冠。"
-            "英格蘭羽總稱該屆全英週現場觀眾超過3萬7000人次。"
         ),
         "teamEn": (
             "Badminton England stages the All England as a Super 1000 stop on the BWF World Tour. "
-            "The 2027 calendar lists main draw dates of 4–14 March."
+            "The 2027 All England is scheduled for 4–14 March."
         ),
         "teamZh": (
             "英格蘭羽總將全英賽列為羽聯巡迴賽超級1000站。"
-            "2027年賽曆載明正賽為3月4日至14日。"
+            "2027年全英公開賽排在3月4日至14日。"
         ),
         "visitEn": (
             "Birmingham New Street station links to city buses and trams toward Broad Street. "
@@ -118,20 +116,18 @@ VENUE_DETAILS = {
         "architectureEn": (
             "The multifunction gym seats about 12,000 and meets FIBA-scale arena spans. "
             "It sits at 313 Jilong Road in the Chengdu Hi-tech Zone. "
-            "LED scoreboards and court flooring meet international federation checks."
         ),
         "architectureZh": (
             "成都高新體育中心體育館多功能館約1萬2000座，空間符合國際籃聯球館尺度。"
             "館址位於高新區吉龍路313號。"
-            "場內LED屏與地板通過國際單項認證檢驗。"
         ),
         "momentsEn": (
-            "The venue also held ITTF World Team Table Tennis Championships and Universiade table tennis sessions. "
-            "China Open 2027 runs 2–12 September as the first eleven-day Super 1000 on the new calendar."
+            "The venue has hosted table tennis at the Chengdu Universiade, the 2022 World Team Table Tennis Championships and the 2024 Thomas and Uber Cup. "
+            "China Open 2027 runs 2–12 September with the schedule extended to eleven days."
         ),
         "momentsZh": (
-            "成都高新體育中心也曾承辦世界乒羽團體錦標賽與大運會桌球賽。"
-            "2027年中國公開賽於9月2日至12日進行，是新版賽曆首站11天超級1000賽。"
+            "成都高新體育中心曾承辦成都大運會乒乓球賽、2022年世界乒乓球團體錦標賽與2024年湯優盃。"
+            "2027年中國公開賽於9月2日至12日進行，賽程延長為11天。"
         ),
         "teamEn": (
             "The Chinese Badminton Association partners with the BWF on the Chengdu Super 1000 contract through 2030. "
@@ -156,30 +152,28 @@ VENUE_DETAILS = {
     },
     "badminton-ven-shenzhen-arena": {
         "historyEn": (
-            "Shenzhen Arena staged the 2025 China Masters Super 750 tournament. "
+            "Shenzhen Arena staged the 2025 and 2026 China Masters Super 750 tournaments. "
             "Guangdong's Shenzhen City won the 2027–2030 China Masters bid on the BWF tour map. "
             "The 2027 China Masters week is scheduled 2–7 November in Shenzhen."
         ),
         "historyZh": (
-            "深圳體育館曾承辦2025年中國大師賽超級750賽事。"
-            "深圳市取得2027至2030年週期中國大師賽申辦權。"
+            "深圳體育館承辦2025年與2026年中國大師賽超級750賽事。"
+            "深圳市取得2027至2030年週期中國大師賽主辦權。"
             "2027年賽曆將中國大師賽訂於11月2日至7日在深圳舉行。"
         ),
         "architectureEn": (
             "Shenzhen Arena is a municipal indoor stadium in Futian District. "
-            "The hall supports international badminton court layouts and media tribunes."
+            "The original hall opened in the 1980s, was demolished in 2019 and rebuilt on the same site, reopening in 2024 with a capacity of about 16,000."
         ),
         "architectureZh": (
             "深圳體育館位於福田區，為市立綜合室內場館。"
-            "場地可配置國際羽聯賽事球道與記者席。"
+            "原館於上世紀八〇年代落成，2019年拆除後原地重建，2024年重新啟用，改建後可容納約1萬6000人。"
         ),
         "momentsEn": (
             "Weng Hongyang won the 2025 China Masters men's singles title at Shenzhen Arena. "
-            "The Super 750 stop remains on the autumn slot in the BWF calendar."
         ),
         "momentsZh": (
             "2025年中國大師賽男子單打冠軍翁鴻陽在深圳體育館奪冠。"
-            "超級750賽持續落在羽聯賽曆秋季檔期。"
         ),
         "teamEn": (
             "The Chinese Badminton Association lists Shenzhen on the 2027–2030 Super 750 schedule. "
@@ -202,57 +196,9 @@ VENUE_DETAILS = {
             "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
         ],
     },
-    "badminton-ven-taipei-arena": {
-        "historyEn": (
-            "Taipei Arena is Songshan District's main indoor venue for Taipei City. "
-            "The 2024 and 2025 Yonex Taipei Open Super 300 tournaments were held here. "
-            "The BWF 2027 calendar lists the Taipei Open week with venue TBC while recent editions used Taipei Arena."
-        ),
-        "historyZh": (
-            "臺北小巨蛋是松山區主要室內場館。"
-            "2024與2025年優乃克臺北公開賽超級300在此舉行。"
-            "羽聯2027年賽曆場館仍待公佈，近年賽事使用臺北小巨蛋。"
-        ),
-        "architectureEn": (
-            "A dome roof covers the multi-purpose floor with retractable seating. "
-            "The arena sits above Taipei Arena station on the Taipei Metro."
-        ),
-        "architectureZh": (
-            "臺北小巨蛋圓頂覆蓋多功能地面並搭配可收納看台。"
-            "館址上方即臺北捷運臺北小巨蛋站。"
-        ),
-        "momentsEn": (
-            "Chou Tien-chen has won several Taipei Open men's singles titles at this hall. "
-            "Lin Chun-yi lifted the 2024 men's trophy at Taipei Arena."
-        ),
-        "momentsZh": (
-            "周天成曾多次在臺北小巨蛋奪得臺北公開賽男子單打冠軍。"
-            "2024年男子冠軍林俊易在同館封王。"
-        ),
-        "teamEn": (
-            "Chinese Taipei Badminton Association co-hosts the Super 300 week with Taipei City. "
-            "The 2027 calendar runs 4–9 May with prize money of 290,000 US dollars."
-        ),
-        "teamZh": (
-            "中華台北羽球協會與臺北市政府共同主辦超級300週。"
-            "2027年賽曆為5月4日至9日，獎金二十九萬美元。"
-        ),
-        "visitEn": (
-            "Take Taipei Metro to Taipei Arena station on the Songshan–Xindian line. "
-            "Exits open toward Nanjing East Road and the arena plaza."
-        ),
-        "visitZh": (
-            "搭松山新店線至臺北小巨蛋站。"
-            "出口面向南京東路與館前廣場。"
-        ),
-        "sources": [
-            "https://en.wikipedia.org/wiki/2024_Taipei_Open",
-            "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-        ],
-    },
 }
 
 DETAILS = {**VENUE_DETAILS, **CITY_DETAILS}
 
-assert len(VENUE_DETAILS) == 5
+assert len(VENUE_DETAILS) == 4
 assert len(DETAILS) == 12

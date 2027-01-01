@@ -1,158 +1,115 @@
-"""Minimal venue cards for host cities whose 2027 competition venue is still TBC on the BWF calendar."""
+"""Venue cards for host cities whose 2027 competition venue is still TBC on the BWF calendar.
 
-def _city_detail(city_en, city_zh, event_en, event_zh, sources):
-    return {
-        "historyEn": (
-            f"The BWF 2027 calendar schedules {event_en} in {city_en} with the competition venue still marked TBC. "
-            f"Dates and prize level on the published World Tour list govern travel plans until the BWF names a hall."
-        ),
-        "historyZh": (
-            f"羽聯2027年賽曆將{event_zh}訂於{city_zh}舉行，比賽場館仍標示待公佈。"
-            f"在羽聯公告場館前，行程宜以公開賽曆的日期與級別為準。"
-        ),
-        "architectureEn": (
-            f"{city_en} will need an indoor hall that meets BWF court and clearance rules once the venue is announced. "
-            "Shuttlecock speed, lighting and warm-up courts are set after the draw is staged."
-        ),
-        "architectureZh": (
-            f"主辦方待確定的室內館須符合羽聯場地與燈光規範。"
-            "抽籤後會發佈暖身場與已用球速率等細節。"
-        ),
-        "momentsEn": (
-            f"Super tour stops in {city_en} have drawn travelling fans when dates align with public holidays. "
-            "Ticket on-sales follow the host association and BWF once the arena is confirmed."
-        ),
-        "momentsZh": (
-            f"{city_zh}承辦巡迴賽時，賽期若連假常吸引遠道球迷。"
-            "場館確定後，售票由主辦協會與羽聯公告。"
-        ),
-        "teamEn": (
-            "The national association listed on the BWF calendar organises court requests and accreditation for this week. "
-            "Broadcasters receive the venue map only after the arena contract is signed."
-        ),
-        "teamZh": (
-            "賽曆上的主辦協會負責本週場地與記者證協調。"
-            "轉播單位在簽約後才收到場館平面圖。"
-        ),
-        "visitEn": (
-            f"Hold flights and hotels in {city_en} until the BWF posts the arena address. "
-            "Use metro or airport rail maps for the city centre, then adjust when gates open."
-        ),
-        "visitZh": (
-            f"在羽聯發佈{city_zh}比賽館地址前，可先預留機位與住宿彈性。"
-            "市區捷運與機場聯運可在場館公開後再細調動線。"
-        ),
-        "sources": sources,
-    }
+Each card names the host city and the most recent verified venue of that event.
+"""
 
+WT = "https://en.wikipedia.org/wiki/2027_BWF_World_Tour"
 
 CITY_DETAILS = {
-    "badminton-pin-jakarta-tbc": _city_detail(
-        "Jakarta",
-        "雅加達",
-        "Indonesia Open 2027",
-        "2027年印尼公開賽",
-        [
-            "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-            "https://en.wikipedia.org/wiki/Jakarta",
-        ],
-    ),
-    "badminton-pin-odense-tbc": _city_detail(
-        "Odense",
-        "歐登塞",
-        "Denmark Open 2027",
-        "2027年丹麥公開賽",
-        [
-            "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-            "https://en.wikipedia.org/wiki/Odense",
-        ],
-    ),
-    "badminton-pin-delhi-tbc": _city_detail(
-        "New Delhi",
-        "新德里",
-        "India Open 2027",
-        "2027年印度公開賽",
-        [
-            "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-            "https://en.wikipedia.org/wiki/New_Delhi",
-        ],
-    ),
-    "badminton-pin-hong-kong-tbc": _city_detail(
-        "Hong Kong",
-        "香港",
-        "Hong Kong Open 2027",
-        "2027年香港公開賽",
-        [
-            "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-            "https://en.wikipedia.org/wiki/Hong_Kong",
-        ],
-    ),
-    "badminton-pin-tokyo-tbc": _city_detail(
-        "Tokyo",
-        "東京",
-        "Japan Open 2027",
-        "2027年日本公開賽",
-        [
-            "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-            "https://en.wikipedia.org/wiki/Tokyo",
-        ],
-    ),
-    "badminton-pin-paris-tbc": _city_detail(
-        "Paris",
-        "巴黎",
-        "French Open 2027",
-        "2027年法國公開賽",
-        [
-            "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-            "https://en.wikipedia.org/wiki/Paris",
-        ],
-    ),
+    "badminton-pin-jakarta-tbc": {
+        "historyEn": "The BWF 2027 calendar schedules the Indonesia Open for 27 May to 6 June in Jakarta, with the competition venue still marked TBC.",
+        "historyZh": "羽聯2027年賽曆將印尼公開賽排在5月27日至6月6日於雅加達舉行，比賽場館仍標示待公佈。雅加達・場館待公佈的地圖標記只代表主辦城市。",
+        "architectureEn": "The 2026 Indonesia Open was played at Istora Gelora Bung Karno, inside the Gelora Bung Karno sports complex in Central Jakarta.",
+        "architectureZh": "2026年印尼公開賽在雅加達中區的蘇卡諾體育園區伊斯托拉體育館舉行。",
+        "momentsEn": "Victor Lai won the 2026 Indonesia Open men's singles title, and An Se-young won the women's singles title.",
+        "momentsZh": "2026年印尼公開賽男子單打由賴浩俊奪冠，女子單打由安洗瑩奪冠。",
+        "teamEn": "The Indonesia Open is one of the Super 1000 events on the 2027 BWF World Tour, with prize money of two million US dollars.",
+        "teamZh": "印尼公開賽是2027年羽聯世界巡迴賽的超級1000賽之一，總獎金兩百萬美元。",
+        "visitEn": "Travel plans can follow the published dates until the BWF or the Indonesian association names the 2027 hall.",
+        "visitZh": "在2027年比賽場館公佈前，觀賽行程可先依賽曆日期安排。2026年賽事總獎金為一百四十五萬美元。",
+        "sources": [WT, "https://en.wikipedia.org/wiki/2026_Indonesia_Open"],
+    },
+    "badminton-pin-odense-tbc": {
+        "historyEn": "The BWF 2027 calendar schedules the Denmark Open for 14 to 24 October in Odense, with the competition venue still marked TBC.",
+        "historyZh": "羽聯2027年賽曆將丹麥公開賽排在10月14日至24日於歐登塞舉行，比賽場館仍標示待公佈。歐登塞・場館待公佈的地圖標記只代表主辦城市。",
+        "architectureEn": "The 2026 Denmark Open was played at Arena Fyn in Odense from 13 to 18 October.",
+        "architectureZh": "2026年丹麥公開賽於10月13日至18日在歐登塞的Arena Fyn舉行。",
+        "momentsEn": "Alex Lanier won the 2026 Denmark Open men's singles title, and An Se-young won the women's singles title.",
+        "momentsZh": "2026年丹麥公開賽男子單打由拉尼耶奪冠，女子單打由安洗瑩奪冠。",
+        "teamEn": "From the 2027 cycle the Denmark Open is a Super 1000 event, one of five at that level.",
+        "teamZh": "丹麥公開賽從2027年週期起升為超級1000賽，是該級別的五站之一。",
+        "visitEn": "The 2027 calendar lists prize money of two million US dollars for the Denmark Open.",
+        "visitZh": "2027年賽曆所列丹麥公開賽總獎金為兩百萬美元，是超級1000賽的標準獎金。",
+        "sources": [WT, "https://en.wikipedia.org/wiki/2026_Denmark_Open"],
+    },
+    "badminton-pin-delhi-tbc": {
+        "historyEn": "The BWF 2027 calendar schedules the India Open for 2 to 7 February in New Delhi, with the competition venue still marked TBC.",
+        "historyZh": "羽聯2027年賽曆將印度公開賽排在2月2日至7日於新德里舉行，比賽場館仍標示待公佈。新德里・場館待公佈的地圖標記只代表主辦城市。",
+        "architectureEn": "The 2026 India Open was played at the Indira Gandhi Arena in New Delhi from 13 to 18 January.",
+        "architectureZh": "2026年印度公開賽於1月13日至18日在新德里的英迪拉甘地體育館舉行。",
+        "momentsEn": "Lin Chun-yi of Taiwan won the 2026 India Open men's singles title, and An Se-young won the women's singles title.",
+        "momentsZh": "2026年印度公開賽男子單打由台灣選手林俊易奪冠，女子單打由安洗瑩奪冠。",
+        "teamEn": "The India Open is a Super 750 event on the 2027 BWF World Tour, with prize money of 1.1 million US dollars.",
+        "teamZh": "印度公開賽是2027年羽聯世界巡迴賽的超級750賽，總獎金一百一十萬美元。",
+        "visitEn": "The India Open opens the 2027 Super 750 season in February.",
+        "visitZh": "印度公開賽是2027年2月登場的超級750賽事，也是該年最早舉行的超級750賽。",
+        "sources": [WT, "https://en.wikipedia.org/wiki/2026_India_Open"],
+    },
+    "badminton-pin-hong-kong-tbc": {
+        "historyEn": "The BWF 2027 calendar schedules the Hong Kong Open for 18 to 23 May in Hong Kong, with the competition venue still marked TBC.",
+        "historyZh": "羽聯2027年賽曆將香港公開賽排在5月18日至23日舉行，比賽場館仍標示待公佈。香港・場館待公佈的地圖標記只代表主辦城市。",
+        "architectureEn": "The 2025 Hong Kong Open was held at Hong Kong Coliseum. The 2026 edition moved to Kai Tak Arena.",
+        "architectureZh": "2025年香港公開賽在香港體育館舉行，2026年賽事移師啟德體藝館。",
+        "momentsEn": "Li Shifeng won the 2025 Hong Kong Open men's singles title and Anders Antonsen won it in 2026; Wang Zhiyi won the women's singles title in both years. The Hong Kong Open is a Super 750 event on the 2027 BWF World Tour.",
+        "momentsZh": "2025年香港公開賽男子單打由李詩灃奪冠，2026年男子單打由安東森奪冠；兩屆女子單打冠軍都是王祉怡。香港公開賽是2027年羽聯世界巡迴賽的超級750賽。",
+        "teamEn": "The 2027 calendar lists prize money of 1.1 million US dollars for the Hong Kong Open.",
+        "teamZh": "2027年賽曆所列香港公開賽總獎金為一百一十萬美元。",
+        "visitEn": "The 2027 venue will be confirmed by the organisers closer to the event.",
+        "visitZh": "2027年的比賽場館待主辦單位後續公佈。",
+        "sources": [WT, "https://en.wikipedia.org/wiki/2026_Hong_Kong_Open_(badminton)", "https://en.wikipedia.org/wiki/2025_Hong_Kong_Open_(badminton)"],
+    },
+    "badminton-pin-tokyo-tbc": {
+        "historyEn": "The BWF 2027 calendar schedules the Japan Open for 24 to 29 August in Tokyo, with the competition venue still marked TBC.",
+        "historyZh": "羽聯2027年賽曆將日本公開賽排在8月24日至29日於東京舉行，比賽場館仍標示待公佈。東京・場館待公佈的地圖標記只代表主辦城市。",
+        "architectureEn": "The 2026 Japan Open was played at Tokyo Metropolitan Gymnasium from 14 to 19 July. That gymnasium hosted gymnastics at the 1964 Olympics and table tennis at the 2020 Olympics.",
+        "architectureZh": "2026年日本公開賽於7月14日至19日在東京體育館舉行。東京體育館曾舉辦1964年奧運體操比賽，以及2020年奧運桌球比賽。",
+        "momentsEn": "Christo Popov won the 2026 Japan Open men's singles title, and P. V. Sindhu won the women's singles title.",
+        "momentsZh": "2026年日本公開賽男子單打由克里斯托・波波夫奪冠，女子單打由辛度奪冠。",
+        "teamEn": "The Japan Open is a Super 750 event on the 2027 BWF World Tour, with prize money of 1.1 million US dollars.",
+        "teamZh": "日本公開賽是2027年羽聯世界巡迴賽的超級750賽，總獎金一百一十萬美元。",
+        "visitEn": "The 2027 venue will be confirmed by the organisers closer to the event.",
+        "visitZh": "2027年的比賽場館待主辦單位後續公佈。",
+        "sources": [WT, "https://en.wikipedia.org/wiki/2026_Japan_Open", "https://en.wikipedia.org/wiki/Tokyo_Metropolitan_Gymnasium"],
+    },
+    "badminton-pin-paris-tbc": {
+        "historyEn": "The BWF 2027 calendar schedules the French Open for 5 to 10 October with Paris as host, and the competition venue is still marked TBC.",
+        "historyZh": "羽聯2027年賽曆將法國公開賽排在10月5日至10日，主辦城市列為巴黎，比賽場館仍標示待公佈。巴黎・場館待公佈的地圖標記只代表主辦城市。",
+        "architectureEn": "The 2025 French Open was played at Glaz Arena in Cesson-Sevigne, near Rennes. The 2026 edition moved to Arena Grand Paris in Tremblay-en-France, in the Paris region.",
+        "architectureZh": "2025年法國公開賽在雷恩近郊塞松塞維涅的Glaz Arena舉行；2026年移師巴黎近郊特朗布萊昂法蘭西的大巴黎體育館。",
+        "momentsEn": "Christo Popov won the 2026 French Open men's singles title, and An Se-young won the women's singles title.",
+        "momentsZh": "2026年法國公開賽男子單打由克里斯托・波波夫奪冠，女子單打由安洗瑩奪冠。",
+        "teamEn": "The French Open is a Super 750 event on the 2027 BWF World Tour, with prize money of 1.1 million US dollars.",
+        "teamZh": "法國公開賽是2027年羽聯世界巡迴賽的超級750賽，總獎金一百一十萬美元。",
+        "visitEn": "The 2027 venue will be confirmed by the organisers closer to the event.",
+        "visitZh": "2027年的比賽場館待主辦單位後續公佈。",
+        "sources": [WT, "https://en.wikipedia.org/wiki/2026_French_Open_(badminton)", "https://en.wikipedia.org/wiki/2025_French_Open_(badminton)"],
+    },
+    "badminton-pin-taipei-tbc": {
+        "historyEn": "The BWF 2027 calendar schedules the Taipei Open for 4 to 9 May in Taipei, with the competition venue still marked TBC.",
+        "historyZh": "羽聯2027年賽曆將臺北公開賽排在5月4日至9日於臺北舉行，比賽場館仍標示待公佈。臺北・場館待公佈的地圖標記只代表主辦城市。",
+        "architectureEn": "The Taipei Open was held at Taipei Heping Basketball Gymnasium in 2022 and at Tianmu Arena in 2023. The 2024, 2025 and 2026 editions were held at Taipei Arena.",
+        "architectureZh": "臺北公開賽2022年在臺北和平籃球館舉行，2023年在天母體育館舉行，2024至2026年在臺北小巨蛋舉行。",
+        "momentsEn": "Chou Tien-chen has won the Taipei Open men's singles title four times. Lin Chun-yi won it in 2024, and Yudai Okimoto won it in 2026.",
+        "momentsZh": "周天成曾四度奪得臺北公開賽男子單打冠軍。林俊易在2024年奪冠，沖本優大在2026年奪冠。",
+        "teamEn": "The Taipei Open is a Super 300 event organised by the Chinese Taipei Badminton Association and Taipei City Government. The 2027 calendar lists prize money of 290,000 US dollars.",
+        "teamZh": "臺北公開賽是超級300賽，由中華民國羽球協會與臺北市政府共同主辦。2027年賽曆所列總獎金為二十九萬美元。",
+        "visitEn": "The 2027 venue will be confirmed by the organisers closer to the event.",
+        "visitZh": "2027年的比賽場館待主辦單位後續公佈。",
+        "sources": [WT, "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E7%BE%BD%E7%90%83%E5%85%AC%E9%96%8B%E8%B3%BD", "https://en.wikipedia.org/wiki/2026_Taipei_Open"],
+    },
     "badminton-pin-finals-tbc": {
-        "historyEn": (
-            "The BWF calendar lists the 2027 HSBC BWF World Tour Finals on 1–5 December with host city and venue both TBC. "
-            "Only season-qualified players reach the eight-man and eight-woman singles groups and the doubles groups."
-        ),
-        "historyZh": (
-            "羽聯賽曆將2027年巡迴賽總決賽訂於12月1日至5日，主辦城市與場館皆待公佈。"
-            "僅依年度積分晉級的選手進入單打與雙打的小組八強。"
-        ),
-        "architectureEn": (
-            "Finals week needs a broadcast-ready indoor hall with warm-up gyms and medical rooms sized for the elite field. "
-            "The BWF will publish court count after the host bid is ratified."
-        ),
-        "architectureZh": (
-            "總決賽週需要可轉播的室內主館與符合頂尖選手需求的暖身與醫療空間。"
-            "場館數量在主辦地確定後由羽聯發佈。"
-        ),
-        "momentsEn": (
-            "The tour Finals crown the year’s Super 1000, 750, 500 and 300 points race in one arena each December. "
-            "Hangzhou hosted the 2023 edition at the Olympic Sports Expo Center before this 2027 slot reopened bidding."
-        ),
-        "momentsZh": (
-            "巡迴賽總決賽每年12月統計超級1000、750、500與300的年度積分排名。"
-            "杭州奧體博覽城中心曾承辦2023年總決賽；2027年檔期主辦地尚未公告。"
-        ),
-        "teamEn": (
-            "The Badminton World Federation sets the round-robin format and prize fund once the host contract is signed. "
-            "2027 prize money remains TBC on the calendar published so far."
-        ),
-        "teamZh": (
-            "羽聯在主辦合約簽訂後發佈小組循環賽制與獎金。"
-            "目前公開的2027年賽曆仍待發佈總決賽獎金。"
-        ),
-        "visitEn": (
-            "Do not book flights until the BWF names the 2027 Finals host city. "
-            "Prior editions moved between Southeast Asia and China when bids rotated."
-        ),
-        "visitZh": (
-            "在羽聯發佈2027年總決賽主辦城市前，請保留機位彈性。"
-            "過往總決賽曾依申辦輪替於東南亞與中國等城市舉行。"
-        ),
-        "sources": [
-            "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-            "https://en.wikipedia.org/wiki/2023_BWF_World_Tour_Finals",
-        ],
+        "historyEn": "The BWF calendar lists the 2027 BWF World Tour Finals on 1 to 5 December, with host city and venue both TBC.",
+        "historyZh": "羽聯賽曆將2027年巡迴賽總決賽排在12月1日至5日，主辦城市與場館皆待公佈。2027年總決賽・主辦地待公佈的地圖標記暫放在羽聯總部所在的吉隆坡，不代表主辦地。",
+        "architectureEn": "The Finals bring together the top eight players or pairs of the season in each discipline. They are split into two groups of four, and the top two in each group reach the semi-finals.",
+        "architectureZh": "總決賽匯集各項目年度排名前八的選手或組合，分成兩組、每組四人以循環賽進行，各組前兩名晉級四強。",
+        "momentsEn": "The 2023, 2025 and 2026 World Tour Finals were all held in Hangzhou.",
+        "momentsZh": "2023年、2025年與2026年巡迴賽總決賽都在杭州舉行。",
+        "teamEn": "Anders Antonsen won the 2026 Finals men's singles title, and Wang Zhiyi won the women's singles title.",
+        "teamZh": "2026年總決賽男子單打由安東森奪冠，女子單打由王祉怡奪冠。",
+        "visitEn": "Prize money for the 2027 Finals is still listed as TBC on the calendar.",
+        "visitZh": "2027年總決賽的獎金在賽曆上仍列為待公佈。",
+        "sources": [WT, "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals", "https://en.wikipedia.org/wiki/2025_BWF_World_Tour_Finals"],
     },
 }
 
-assert len(CITY_DETAILS) == 7
+assert len(CITY_DETAILS) == 8
