@@ -1,50 +1,48 @@
 {
   "stadiumId": "std-estadio-presidente-juan-domingo-per-n",
   "nameZh": "貝隆總統紀念球場",
-  "nameZhAliases": [
-    "貝隆總統紀念"
-  ],
+  "nameZhAliases": ["貝隆總統紀念", "阿爾塔科爾多巴紀念球場"],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
+    "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
   ],
   "claims": [
     {
-      "text": "Opened 15 August 1951 in Alta Córdoba for Instituto",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
+      "text": "Opened 15 August 1951 in Alta Córdoba with friendly vs Racing",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
     },
     {
-      "text": "Perón-era loan financed construction; debt cancelled 1959",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
+      "text": "Built with $1.5 million Perón-era loan forgiven in 1959",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
     },
     {
-      "text": "Capacity about 32,535; renamed Monumental Presidente Perón 2024",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
+      "text": "Owned by Instituto; capacity about 26,000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
     },
     {
-      "text": "1951 inauguration friendly vs Racing Club",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
+      "text": "LED lighting and Wi-Fi upgrade announced May 2022",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
     }
   ],
   "sections": {
     "history": {
-      "en": "Instituto opened the Monumental on 15 August 1951 in Alta Córdoba after a Perón government loan; Arturo Frondizi later cancelled the remaining debt in 1959.",
-      "zh": "競技學院1951年8月15日在阿爾塔科爾多瓦啟用貝隆總統紀念球場，當年貝隆政府貸款建造，1959年債務獲免。"
+      "en": "Instituto opened Estadio Monumental Presidente Perón on 15 August 1951 in Alta Córdoba after a Perón-era national loan funded the Jujuy Street project; the debt was cancelled in 1959 under President Guido.",
+      "zh": "學院1951年8月15日在阿爾塔科爾多巴啟用貝隆總統紀念球場，資金來自貝隆時期國家貸款，1959年吉多政府免除欠款。"
     },
     "architecture": {
-      "en": "Morchio and Souberan’s high stand on Jujuy Street anchors a grass bowl holding about 32,535 fans for Instituto’s hillside barrio.",
-      "zh": "貝隆總統紀念球場以胡胡伊街高看台為標誌，草地球場約32,535席服務山坡社區。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Night football arrived in 1957 with lights tested against Vélez, and 2022 projects added LED flooding advertised as Córdoba’s first smart stadium.",
-      "zh": "1957年對維勒斯測試照明開啟夜賽；2022年更換LED燈並推動智慧場館計畫。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Instituto Atlético Central Córdoba have played Liga Profesional home games here since 1951.",
-      "zh": "科爾多瓦競技學院自1951年起以此為甲級主場。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground stands at 2750 Jujuy Street in Alta Córdoba, north-central Córdoba city.",
-      "zh": "球場位於科爾多瓦市阿爾塔區胡胡伊街2750號。"
+      "en": "",
+      "zh": ""
     }
   }
 }

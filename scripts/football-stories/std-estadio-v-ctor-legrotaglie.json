@@ -1,50 +1,48 @@
 {
   "stadiumId": "std-estadio-v-ctor-legrotaglie",
   "nameZh": "維克多·萊格羅塔列球場",
-  "nameZhAliases": [
-    "萊格羅塔列球場"
-  ],
+  "nameZhAliases": ["維克多·萊格羅塔列", "萊格羅塔列球場"],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+    "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
   ],
   "claims": [
     {
       "text": "Opened 25 March 1934 in General San Martín Park, Mendoza",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     },
     {
-      "text": "Renamed 1975 for Víctor Legrotaglie",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "text": "Named 1975 for club idol Víctor Legrotaglie",
+      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     },
     {
-      "text": "Hosted Grape Harvest festival in 1936–37",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "text": "First Mendoza ground with full lighting, inaugurated 13 February 1943",
+      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     },
     {
-      "text": "Capacity about 11,500",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "text": "Capacity about 11,000 after 2011 refurbishment",
+      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     }
   ],
   "sections": {
     "history": {
-      "en": "Gimnasia y Esgrima (Mendoza) opened the park stadium on 25 March 1934 and renamed it for Víctor Legrotaglie in 1975.",
-      "zh": "門多薩體操擊劍1934年3月25日啟用聖馬丁公園球場，1975年更名維克多·萊格羅塔列球場。"
+      "en": "Gimnasia y Esgrima Mendoza opened their General San Martín Park stadium on 25 March 1934 and renamed it for midfielder idol Víctor Legrotaglie in 1975 after decades of expansions and Mendoza’s first floodlit match in 1943.",
+      "zh": "門多薩體操擊劍1934年3月25日在聖馬丁將軍公園啟用主場，1975年改以傳奇中場萊格羅塔列命名；1943年率先在全城裝設照明。"
     },
     "architecture": {
-      "en": "A 2011 remodel added a pitch moat and artificial training turf while keeping about 11,500 seats on 100 by 68 metre grass.",
-      "zh": "2011年整修增護城河與人工草訓練場，主場約11,500席、草地100乘68公尺。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "The Grape Harvest festival used the ground in 1936 and 1937 before football reclaimed San Martín Park.",
-      "zh": "1936與1937年葡萄收穫節曾在此舉行，之後回歸足球聯賽用途。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Gimnasia y Esgrima (M) play Liga Profesional home matches at Víctor Legrotaglie.",
-      "zh": "門多薩體操擊劍以維克多·萊格羅塔列球場為甲級主場。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "General San Martín Park lies west of Mendoza city centre beneath the Andes foothills.",
-      "zh": "球場在門多薩市西側聖馬丁公園，背靠安第斯山麓。"
+      "en": "",
+      "zh": ""
     }
   }
 }

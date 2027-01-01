@@ -1,51 +1,52 @@
 {
   "stadiumId": "std-estadio-universitario-uanl",
   "nameZh": "蒙特雷大學體育場",
-  "nameZhAliases": [
-    "大學體育場",
-    "蒙特雷大學"
-  ],
+  "nameZhAliases": ["蒙特雷大學體育場", "火山球場", "El Volcán"],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
   ],
   "claims": [
     {
-      "text": "Opened 30 May 1967 on UANL campus; nickname El Volcán",
+      "text": "Opened 30 May 1967 on UANL campus in San Nicolás de los Garza",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Hosted five 1986 FIFA World Cup matches",
+      "text": "Nicknamed El Volcán; hosted five 1986 World Cup matches",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Queen drew more than 150,000 fans in 1981",
+      "text": "West Germany beat Mexico on penalties in 1986 quarter-final here",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Capacity about 45,257 for Tigres UANL",
+      "text": "Queen drew over 150,000 for two shows on 9 October 1981",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
+    },
+    {
+      "text": "Capacity about 41,886 for football",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     }
   ],
   "sections": {
     "history": {
-      "en": "UANL dedicated Estadio Universitario on 30 May 1967 in San Nicolás de los Garza, scaling back an original 90,000-seat plan.",
-      "zh": "自治大學1967年5月30日在聖尼古拉斯啟用蒙特雷大學體育場，原九萬席計畫縮減後落成。"
+      "en": "UANL dedicated Estadio Universitario on 30 May 1967 after scaling back an original 90,000-seat plan. Tigres have kept El Volcán as their Monterrey home while Monterrey itself briefly shared the ground in the 1970s and 1980s.",
+      "zh": "新萊昂自治大學1967年5月30日啟用蒙特雷大學體育場，原本九萬席規模縮減落成。堤格雷斯長期以此為蒙特雷主場，蒙特雷隊亦曾短期共用。"
     },
     "architecture": {
-      "en": "Fans call the sunken bowl El Volcán at about 45,257 seats on natural grass within the Monterrey campus.",
-      "zh": "球迷稱「火山」碗型看台，校園天然草皮約45,257席。"
+      "en": "The bowl rises on the San Nicolás campus with Metro Universidad nearby; post-1986 safety work reduced listed football capacity to about 41,886.",
+      "zh": "球場矗立聖尼古拉斯校園，鄰近大學城地鐵站；1986年世界盃後安全改造使足球容量約41,886席。"
     },
     "moments": {
-      "en": "West Germany eliminated Mexico on penalties here in the 1986 World Cup quarter-finals; Queen played to more than 150,000 in 1981.",
-      "zh": "1986年世界盃八強西德在此點球淘汰墨西哥；1981年皇后樂團演唱會人潮超十五萬。"
+      "en": "West Germany eliminated hosts Mexico on penalties after a 0–0 quarter-final on 21 June 1986 before roughly 41,700 fans.",
+      "zh": "1986年6月21日八強戰近四萬二千名觀眾見證墨西哥與西德零比零，十二碼中西德晉級。"
     },
     "homeTeam": {
-      "en": "Tigres UANL have played Liga MX home fixtures at El Volcán since 1967.",
-      "zh": "老虎大學自1967年起以蒙特雷大學體育場為墨超主場。"
+      "en": "Tigres UANL list Estadio Universitario as their primary Liga MX venue under Sinergia Deportiva operations.",
+      "zh": "堤格雷斯UANL在辛納基亞體育運營下，以蒙特雷大學體育場為墨超主場。"
     },
     "visiting": {
-      "en": "Metrorrey’s Universidad station serves the UANL campus in San Nicolás de los Garza.",
-      "zh": "蒙特雷捷運大學站服務聖尼古拉斯校園。"
+      "en": "The stadium sits inside the UANL campus in San Nicolás de los Garza within the Monterrey metro area.",
+      "zh": "場館位於蒙特雷都會區聖尼古拉斯-德洛斯加爾薩自治大學校園內。"
     }
   }
 }

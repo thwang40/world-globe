@@ -1,51 +1,52 @@
 {
   "stadiumId": "std-estadio-tom-s-adolfo-duc",
   "nameZh": "湯瑪斯·阿道夫·杜科球場",
-  "nameZhAliases": [
-    "阿道夫",
-    "杜科球場"
-  ],
+  "nameZhAliases": ["湯瑪斯·阿道夫·杜科", "杜科宮"],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
+    "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
   ],
   "claims": [
     {
-      "text": "Opened 7 September 1947; Huracán beat Boca 4–3",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
+      "text": "Opened 7 September 1947; Huracán beat Boca 4–3 in reopening match",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
     },
     {
-      "text": "CGO architects built Palacio Ducó 1941–47",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
+      "text": "Architects Curutchet, Giraldez & Olivera; built 1941–1947",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
     },
     {
-      "text": "Named 1967 for president Tomás Adolfo Ducó",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
+      "text": "Renamed Tomás Adolfo Ducó in September 1967 for longtime president",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
+    },
+    {
+      "text": "Featured in Oscar-winning film The Secret in Their Eyes (2009)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
     },
     {
       "text": "Capacity about 48,314",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
     }
   ],
   "sections": {
     "history": {
-      "en": "Huracán opened the concrete Palacio Ducó on 7 September 1947 with a 4–3 win over Boca and renamed it for Tomás Adolfo Ducó in 1967.",
-      "zh": "颶風1947年9月7日以四比三勝博卡揭幕混凝土宮殿杜科，1967年更名湯瑪斯·阿道夫·杜科球場紀念推動重建的主席。"
+      "en": "Huracán replaced wooden Jorge Newbery stands with concrete from 1941 and reopened on 7 September 1947 beating Boca Juniors 4–3. The Parque Patricios ground took colonel Tomás Adolfo Ducó’s name in September 1967.",
+      "zh": "颶風1941年起以混凝土重建帕特里西奧斯公園主場，1947年9月7日四比三勝博卡揭幕；1967年9月冠以杜科主席之名。"
     },
     "architecture": {
-      "en": "Curutchet, Giraldez and Olivera’s firm lists about 48,314 seats on a 105 by 70 metre grass pitch in Parque Patricios.",
-      "zh": "庫魯切特事務所設計之看台約48,314席，帕特里西奧斯公園內球場105乘70公尺。"
+      "en": "Curutchet, Giraldez & Olivera shaped the Palacio Ducó on Amancio Alcorta 2570 with a 105 by 70 metre pitch listing about 48,314 seats.",
+      "zh": "庫魯切特團隊在阿曼西奧·阿爾科塔2570號打造杜科宮，105乘70公尺草皮約48,314席。"
     },
     "moments": {
-      "en": "The Secret in Their Eyes filmed a Huracán–Racing scene here, and Iron Maiden sold out the Palacio Ducó in December 2024.",
-      "zh": "電影《謎情眼底》在此拍攝颶風對競賽會段落；2024年鐵娘子樂隊亦在此售罄演唱會。"
+      "en": "Ricardo Darín’s inspector watched a Huracán–Racing match here in The Secret in Their Eyes, and Iron Maiden played the Ducó on 1 December 2024.",
+      "zh": "電影《謎樣的雙眼》在湯瑪斯·阿道夫·杜科球場拍攝颶風對競賽會一幕；2024年12月1日鐵娘子亦在此開唱。"
     },
     "homeTeam": {
-      "en": "Club Atlético Huracán play Liga Profesional home matches at Tomás Adolfo Ducó.",
-      "zh": "競技颶風隊阿根廷甲級主場固定於杜科球場。"
+      "en": "Club Atlético Huracán stage every Liga Profesional home match at the Ducó, averaging over 30,000 in 2024.",
+      "zh": "颶風在阿根廷甲級賽事皆於湯瑪斯·阿道夫·杜科球場主場出賽，2024年平均上座逾三萬。"
     },
     "visiting": {
-      "en": "Parque Patricios hugs Amancio Alcorta avenue in southern Buenos Aires.",
-      "zh": "球場在布宜諾斯艾利斯南帕特里西奧斯公園，臨阿曼西奧·阿爾科塔大道。"
+      "en": "The stadium occupies the block of Amancio Alcorta and Luna in southern Parque Patricios.",
+      "zh": "球場位於南帕特里西奧斯區阿曼西奧·阿爾科塔與盧納街角。"
     }
   }
 }

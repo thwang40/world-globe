@@ -1,50 +1,48 @@
 {
   "stadiumId": "std-estadio-victoria",
   "nameZh": "阿瓜斯卡維多利亞體育場",
-  "nameZhAliases": [
-    "阿瓜斯卡維多利亞"
-  ],
+  "nameZhAliases": ["阿瓜斯卡維多利亞", "維多利亞體育場"],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Victoria"
+    "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
   ],
   "claims": [
     {
-      "text": "Opened 26 July 2003 in Aguascalientes for Necaxa",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+      "text": "Opened 26 July 2003 in Aguascalientes; home of Club Necaxa",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
     },
     {
-      "text": "State-owned; built for about MXN 1.6 billion",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+      "text": "Capacity 25,500 on 105 by 68 metre pitch; municipal owner",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
     },
     {
-      "text": "Opening weekend: Necaxa vs Guadalajara and Mexico 8–0 Dominica",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+      "text": "Necaxa won 2016 Clausura ascenso final here before returning to Liga MX",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
     },
     {
-      "text": "Capacity about 35,000; Victoria beer brand name",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+      "text": "Mexico beat Dominica 8–0 in 2006 World Cup qualifier 27 June 2004",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
     }
   ],
   "sections": {
     "history": {
-      "en": "Necaxa relocated from Mexico City and opened Estadio Victoria on 26 July 2003 with Grupo Modelo’s Victoria beer branding.",
-      "zh": "內卡沙2003年7月26日遷至阿瓜斯卡連特斯啟用阿瓜斯卡維多利亞體育場，名稱來自維多利亞啤酒。"
+      "en": "Club Necaxa relocated from Mexico City and inaugurated Estadio Victoria on 26 July 2003 in Aguascalientes’ Héroes district, on the former municipal baseball site within the city sports area.",
+      "zh": "內卡沙2003年7月26日在阿瓜斯卡連特斯英雄區啟用阿瓜斯卡維多利亞體育場，取代墨西哥城主場，址在原市立棒球場所在的綜合運動園區。"
     },
     "architecture": {
-      "en": "The state-funded grass bowl on Manuel Madrigal street lists about 35,000 seats after a MXN 1.6 billion build.",
-      "zh": "州政府出資16億比索建成天然草看台，曼努埃爾·馬德里加爾街旁約35,000席。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Opening weekend paired Necaxa against Guadalajara with a Mexico 8–0 rout of Dominica on the same pitch.",
-      "zh": "開幕週末內卡沙對瓜達拉哈拉，墨西哥國家隊同場八比零勝多米尼克。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Club Necaxa list Estadio Victoria as their Liga MX home since 2003.",
-      "zh": "內卡沙自2003年起以此為墨超主場。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The stadium sits in Aguascalientes city in the Bajío between León and Mexico City.",
-      "zh": "球場在萊昂與墨西哥城之間的巴希奧地區阿瓜斯卡連特斯市。"
+      "en": "",
+      "zh": ""
     }
   }
 }

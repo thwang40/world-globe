@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-est-dio-do-morumbi",
   "nameZh": "莫倫比體育場",
-  "nameZhAliases": [
-    "莫倫比"
-  ],
+  "nameZhAliases": ["莫倫比", "MorumBIS"],
   "sources": [
+    "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi",
     "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
   ],
   "claims": [
     {
-      "text": "Opened 2 October 1960; formal name Cícero Pompeu de Toledo",
+      "text": "Opened 2 October 1960; formal name Estádio Cícero Pompeu de Toledo",
       "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
     },
     {
-      "text": "Architect João Batista Vilanova Artigas",
+      "text": "Designed by João Batista Vilanova Artigas; cultural heritage site since 2018",
       "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
     },
     {
-      "text": "Largest privately owned stadium in Brazil; about 71,200 seats",
+      "text": "Record attendance 146,082 Corinthians 1–2 Ponte Preta, 9 October 1977",
       "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
     },
     {
-      "text": "São Paulo listed it as cultural heritage in 2018",
+      "text": "Hosted 2019 Copa América opener Brazil 3–0 Bolivia on 14 June",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+    },
+    {
+      "text": "Renamed MorumBIS in December 2023; capacity about 66,795",
       "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
     }
   ],
   "sections": {
     "history": {
-      "en": "São Paulo FC opened Morumbi on 2 October 1960, naming the formal title for chairman Cícero Pompeu de Toledo, who died before inauguration.",
-      "zh": "聖保羅1960年10月2日啟用莫倫比體育場，全名紀念未能親見落成的主席西西羅·龐佩烏·德托萊多。"
+      "en": "São Paulo FC broke ground in Morumbi on 15 August 1952 and opened the Cícero Pompeu de Toledo stadium on 2 October 1960 when Peixinho scored in a 1–0 win over Sporting CP. Mondelez naming made it MorumBIS in December 2023.",
+      "zh": "聖保羅FC1952年8月15日動工，1960年10月2日揭幕戰小魚攻入唯一進球擊敗士砵亭。2023年12月蒙德里茲冠名為MorumBIS。"
     },
     "architecture": {
-      "en": "Vilanova Artigas shaped a modernist bowl seating about 71,200, protected as cultural heritage in 2018 under the MorumBIS sponsorship brand.",
-      "zh": "維拉諾瓦·阿蒂加斯設計的現代主義混凝土看台約71,200席，2018年列入聖保羅文化建築並有MorumBIS冠名。"
+      "en": "João Batista Vilanova Artigas shaped a Brazilian modernist bowl that São Paulo listed as cultural heritage in 2018, now seating about 66,795 on natural grass.",
+      "zh": "維拉諾瓦·阿蒂加斯設計的巴西現代主義看台2018年列入文化遺產，天然草皮容量約66,795席。"
     },
     "moments": {
-      "en": "The stadium staged 1970 World Cup sessions and long served Brazil when newer arenas were unavailable.",
-      "zh": "場館曾承辦1970年世界盃賽事及多場巴西國家隊比賽。"
+      "en": "Corinthians drew 138,032 for a 1977 state final here, and Brazil beat Bolivia 3–0 in the 2019 Copa América opener on 14 June.",
+      "zh": "1977年州決賽科林蒂安斯主場創13萬人上座紀錄；2019年6月14日美洲盃開幕戰巴西三比零玻利維亞亦在莫倫比體育場上演。"
     },
     "homeTeam": {
-      "en": "São Paulo FC and rotating Série A tenants use Morumbi for high-demand fixtures.",
-      "zh": "聖保羅隊與其他球隊在需求高時共用莫倫比體育場主場。"
+      "en": "São Paulo FC have played at Morumbi since 1960; Corinthians shared the ground from 1962 until 2008.",
+      "zh": "聖保羅自1960年起以此為家；科林蒂安斯1962至2008年亦曾共用莫倫比體育場。"
     },
     "visiting": {
-      "en": "The Morumbi district rises in southern São Paulo off Professor Manoel Pedro Pimentel avenue.",
-      "zh": "球場在聖保羅南莫倫比區，毗鄰曼努埃爾·佩德羅·皮門特爾教授大道。"
+      "en": "Praça Roberto Gomes Pedrosa 1 links to Morumbi station on the São Paulo metro and adjacent bus terminal.",
+      "zh": "羅貝托·戈麥斯·佩德羅薩廣場1號毗鄰莫倫比地鐵站與公車轉運站。"
     }
   }
 }

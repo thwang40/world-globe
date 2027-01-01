@@ -1,50 +1,52 @@
 {
   "stadiumId": "std-geodis-park",
   "nameZh": "喬達公園",
-  "nameZhAliases": [
-    "喬達"
-  ],
+  "nameZhAliases": ["喬達", "Geodis Park"],
   "sources": [
     "https://en.wikipedia.org/wiki/Geodis_Park"
   ],
   "claims": [
     {
-      "text": "Opened 1 May 2022 at Nashville Fairgrounds",
+      "text": "Opened 1 May 2022 at Nashville Fairgrounds; inaugural match vs Philadelphia Union",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "30,109-seat soccer-specific stadium by Populous",
+      "text": "Populous design; 30,109-seat soccer-specific stadium, largest in U.S./Canada",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "Geodis naming rights March 2022",
+      "text": "Groundbreaking 22 July 2020; Geodis naming rights announced 10 March 2022",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "Hosted 2025 FIFA Club World Cup; nine 2028 Olympic soccer matches planned",
+      "text": "Hosted three 2025 FIFA Club World Cup matches",
+      "url": "https://en.wikipedia.org/wiki/Geodis_Park"
+    },
+    {
+      "text": "Selected for nine soccer matches at 2028 Summer Olympics",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Nashville SC opened Geodis Park on 1 May 2022 at the historic fairgrounds after Metro financing talks and a 2020 deal for the club to fund construction.",
-      "zh": "納什維爾2022年5月1日在博覽會舊址啟用喬達公園，經多年市政融資談判後由球隊承擔新球場造價。"
+      "en": "After years of fairgrounds lawsuits and revised deals, Nashville SC broke ground on 22 July 2020 and opened Geodis Park on 1 May 2022 against Philadelphia Union. Geodis secured naming rights on 10 March 2022.",
+      "zh": "歷經園區訴訟與協議修訂，拿舒維爾2020年7月22日動工，2022年5月1日對費城聯揭幕喬達公園；2022年3月10日公布Geodis冠名。"
     },
     "architecture": {
-      "en": "Populous designed the largest U.S. soccer-specific stadium at 30,109 seats with six lounges and a grass surface.",
-      "zh": "Populous設計的美加最大足球專用場約30,109席、六間貴賓廳與天然草皮。"
+      "en": "Populous and Walter P Moore delivered a 30,109-seat grass bowl—the largest soccer-specific stadium in the United States or Canada—with six lounges and 24 suites at 501 Benton Ave.",
+      "zh": "Populous 與 Walter P Moore 在班頓大道501號建成30,109席天然草專用場，為美加最大足球專用場，含六間貴賓廳與24間包廂。"
     },
     "moments": {
-      "en": "The 2025 FIFA Club World Cup visited Nashville, and nine Olympic soccer matches are scheduled for 2028.",
-      "zh": "2025年世俱盃多組賽事在此舉行，2028年奧運足球亦預定九場比賽。"
+      "en": "LAFC, Boca Juniors, and Al-Hilal each played 2025 Club World Cup group games here, and the venue is slated for nine Olympic soccer fixtures in 2028.",
+      "zh": "2025年世俱盃多支球隊在此小組賽亮相；場館亦入選2028年奧運九場足球賽事。"
     },
     "homeTeam": {
-      "en": "Nashville SC list Geodis Park as their MLS home since the 1 May 2022 opener against Philadelphia Union.",
-      "zh": "納什維爾自2022年5月1日對費城聯隊首戰起以喬達公園為美職主場。"
+      "en": "Nashville SC have listed Geodis Park as their MLS home since the 2022 opener.",
+      "zh": "拿舒維爾自2022年開幕戰起以喬達公園為美職主場。"
     },
     "visiting": {
-      "en": "WeGo transit stops on Benton Avenue serve the fairgrounds about three miles south of downtown Nashville.",
-      "zh": "本頓大道有WeGo公車站，博覽會場距納什維爾市中心約三英里。"
+      "en": "The stadium sits on the historic Nashville Fairgrounds southwest of downtown with WeGo bus stops nearby.",
+      "zh": "球場在市中心西南歷史悠久的納什維爾博覽會園區，鄰近WeGo公車站。"
     }
   }
 }
