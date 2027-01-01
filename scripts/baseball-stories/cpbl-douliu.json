@@ -1,30 +1,30 @@
 {
   "stadiumId": "cpbl-douliu",
   "sources": [
-    "https://en.wikipedia.org/wiki/Douliu_Baseball_Stadium",
-    "https://zh.wikipedia.org/wiki/%E6%96%97%E5%85%AD%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E6%96%97%E5%85%AD%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.weichuan-dragons.com/",
+    "https://www.cpbl.com.tw"
   ],
-  "short": true,
   "sections": {
     "history": {
-      "en": "It was opened in 2005 and has a capacity of 15,000 people.",
-      "zh": "斗六棒球場是臺灣一座棒球場， 位於雲林縣斗六市朱丹灣地區， 原本以坐落地區命名為「朱丹灣棒球場」， 但因地方居民對此命名有疑義， 考量到整體地理名稱和知名度， 經過重新票選命名為「斗六棒球場」。 現為味全龍隊二軍基地。 球場規劃 球場面積7. 47公頃， 總腹地面積近59公頃。 球場內， 中外野距離400英尺（121. 9米）， 左右兩側各330英尺（100. 6米）。"
+      "en": "Douliu Baseball Stadium opened in 2005 as Yunlin County’s flagship diamond for national high-school finals and pro exhibitions. The Wei Chuan Dragons now route southern weekend home dates here, giving central-south fans a modern 15,000-seat bowl without driving to Taichung or Tainan every series.",
+      "zh": "斗六棒球場2005年啟用，是雲林縣指標球場，青棒與業餘決賽常客。味全龍將部分南部主場挪到斗六，讓中南部球迷不必每週北上臺中。容量登錄15,000席。"
     },
     "architecture": {
-      "en": "The Douliou Baseball Stadium (Chinese: 斗六棒球場; pinyin: Dòuliù Bàngqiú Chǎng) is a baseball stadium in Douliu City, Yunlin County, Taiwan. The ballpark has hosted a number of games of the CPBL as well as of the Asia Winter Baseball League, most recently in November/December 2023.",
-      "zh": "The Douliou Baseball Stadium (Chinese: 斗六棒球場; pinyin: Dòuliù Bàngqiú Chǎng) is a baseball stadium in Douliu City, Yunlin County, Taiwan. The ballpark has hosted a number of games of the CPBL as well as of the Asia Winter Baseball League, most recently in November/December 2023."
+      "en": "Open-air bowl with symmetrical foul lines and a broad outfield typical of Taiwan municipal builds after 2000. Shade is limited along the first-base line until late afternoon; night games under LED rigs suit Yunlin’s humid summers.",
+      "zh": "開放式對稱型市立場，外野寬、一壘下午日照強，雲林夏夜濕熱，夜場搭配LED較舒適。"
     },
     "moments": {
-      "en": "It was opened in 2005 and has a capacity of 15,000 people. The ballpark has hosted a number of games of the CPBL as well as of the Asia Winter Baseball League, most recently in November/December 2023.",
-      "zh": "斗六棒球場是臺灣一座棒球場， 位於雲林縣斗六市朱丹灣地區， 原本以坐落地區命名為「朱丹灣棒球場」， 但因地方居民對此命名有疑義， 考量到整體地理名稱和知名度， 經過重新票選命名為「斗六棒球場」。 現為味全龍隊二軍基地。 球場規劃 球場面積7. 47公頃， 總腹地面積近59公頃。"
+      "en": "Black Leopard Cup high-school title games packed the seats before CPBL moved in. Dragons southern home openers tested whether Yunlin could sustain weeknight ticket habits beyond Taipei media glare.",
+      "zh": "黑豹旗等青棒決賽在職棒進駐前即常滿座。龍隊南區主場開幕則測試雲林平日票房。"
     },
     "homeTeam": {
-      "en": "Wei Chuan Dragons list Douliu Baseball Stadium as a primary home ballpark in the CPBL.",
-      "zh": "味全龍以斗六棒球場作為CPBL的主要主場之一。"
+      "en": "Wei Chuan lists Douliu as a secondary home alongside Tianmu and Taipei Dome, marketing central-south family packages on school breaks.",
+      "zh": "味全將斗六列為次主場，與天母、大巨蛋搭配，寒暑假主打親子套票。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Douliu on peak weekends.",
-      "zh": "停車場規劃700部小型車、500部機車與30多輛巴士停放。"
+      "en": "Taiwan High-Speed Rail Yunlin Station plus county buses reach Douliu urban sections; taxis finish the hop to the sports park. Local douhua and braised-pork stands fuel tailgates. Parking lots surround the field—affordable compared with Taipei but dusty on dry March nights.",
+      "zh": "高鐵雲林站轉縣內公車到斗六市區，再短程計程車到球場。周邊豆花、爌肉便當是球迷宵夜。平面停車充足、費用低於北部，三月底乾風夜留意沙塵。"
     }
   }
 }

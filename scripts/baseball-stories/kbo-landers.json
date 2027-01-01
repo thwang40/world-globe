@@ -2,29 +2,29 @@
   "stadiumId": "kbo-landers",
   "sources": [
     "https://en.wikipedia.org/wiki/Incheon_SSG_Landers_Field",
-    "https://zh.wikipedia.org/wiki/%E6%96%87%E9%B6%B4%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E6%96%87%E9%B6%B4%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.ssglanders.com/stadium/map"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The Incheon SSG Landers Field (Korean: 인천 SSG 랜더스필드) is a baseball stadium located in Incheon, South Korea. Formerly named the Munhak Baseball Stadium, it is the home of the KBO League team SSG Landers. The stadium has been remodeled with Shinsegae affiliate brands, including Starbucks, No Brand Burger, and the convenience store e-mart 24.",
-      "zh": "仁川SSG登陸者棒球場（韓語：인천SSG랜더스필드／仁川SSG랜더스필드， 羅馬化：Incheon SSG laendeoseu pildeu）， 是韓國的一座棒球場， 位於仁川廣域市彌鄒忽區， 於2002年落成啟用。 歷史 球場啟用當時名為仁川文鶴體育場棒球場（인천문학경기장 야구장）， 簡稱文鶴棒球場（문학야구장）， 同時做為SK飛龍的主場。 2015年由SK飛龍取得冠名權， 更名為仁川SK幸福Dream球場（인천 SK 행복드림구장）。 2021年1月， SK飛龍球隊賣給新世界百貨， 球隊更名為SSG登陸者， 球場隨之更為現名。"
+      "en": "Munhak Baseball Stadium opened in 2002 beside the World Cup football ground and gave the young SK Wyverns a modern home. SK built a dynasty here. In 2021 retail giant Shinsegae bought the club, renamed it the SSG Landers and refreshed the park with its own brands and a red-and-yellow palette.",
+      "zh": "文鶴棒球場 2002 年啟用，緊鄰世界盃足球場，讓年輕的 SK 飛龍有了現代化主場，並在此打造王朝。2021 年新世界集團收購球團，改名 SSG 登陸者，球場換上紅黃主色，也引進旗下餐飲品牌。"
     },
     "architecture": {
-      "en": "The SSG Landers Field has changed its main theme color to red and yellow, which represents the team's historical color used since the SK Wyverns.",
-      "zh": "參見 外部連結 文鶴棒球場在臺灣棒球維基館上的頁面（繁體中文）"
+      "en": "Relatively short fences make this one of the league's friendliest parks for sluggers. A giant outfield video board dominates the view, and the stands mix ordinary seats with barbecue zones, grass picnic areas and party decks. Shinsegae has added a Starbucks and its burger chain inside. Listed capacity is 23,000.",
+      "zh": "外野牆距離偏短，是韓職出名的打者天堂。外野巨型螢幕十分搶眼，看台除了一般座位，還有烤肉區、草地野餐席和派對露台。場內有星巴克與集團自營漢堡店。登錄容量 23,000 人。"
     },
     "moments": {
-      "en": "The Incheon SSG Landers Field (Korean: 인천 SSG 랜더스필드) is a baseball stadium located in Incheon, South Korea. Formerly named the Munhak Baseball Stadium, it is the home of the KBO League team SSG Landers.",
-      "zh": "仁川SSG登陸者棒球場（韓語：인천SSG랜더스필드／仁川SSG랜더스필드， 羅馬化：Incheon SSG laendeoseu pildeu）， 是韓國的一座棒球場， 位於仁川廣域市彌鄒忽區， 於2002年落成啟用。 歷史 球場啟用當時名為仁川文鶴體育場棒球場（인천문학경기장 야구장）， 簡稱文鶴棒球場（문학야구장）， 同時做為SK飛龍的主場。 2015年由SK飛龍取得冠名權， 更名為仁川SK幸福Dream球場（인천 SK 행복드림구장）。 2021年1月， SK飛龍球隊賣給新世界百貨， 球隊更名為SSG登陸者， 球場隨之更為現名。"
+      "en": "SK won its first Korean Series with a Game 6 victory here in 2007. In Game 5 of 2022, 40-year-old pinch-hitter Kim Kang-min hit a walk-off three-run homer, and the Landers sealed a wire-to-wire title the next night. On May 13, 2025, Choi Jeong became the first KBO player to reach 500 career home runs.",
+      "zh": "2007 年 SK 在此拿下第 6 戰，首度問鼎韓國大賽。2022 年大賽第 5 戰，40 歲代打金江珉敲出再見三分砲，隔天球隊完成從開季領先到封王的完美賽季。2025 年 5 月 13 日崔廷轟出韓職史上第一個生涯 500 號全壘打。"
     },
     "homeTeam": {
-      "en": "SSG Landers list Incheon SSG Landers Field as a primary home ballpark in the KBO.",
-      "zh": "SSG登陸者以仁川SSG登陸者球場作為KBO的主要主場之一。"
+      "en": "The SSG Landers inherit the Wyverns' championship habits. Third baseman Choi Jeong, a one-franchise star and the league's home-run king, is the face of the side. The dog and alien-themed mascots and themed nights tied to Shinsegae's shops give Incheon games a distinctly retail-park flair.",
+      "zh": "SSG 登陸者延續飛龍時代的冠軍血統。三壘手崔廷生涯效力同一球團，是韓職全壘打王，也是看板球星。母企業本業是百貨零售，常推出聯名主題日與限定商品，逛賣場的樂趣是仁川主場的特色。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Incheon on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達仁川。"
+      "en": "Take Incheon Subway Line 1 to Munhak Sports Complex Station; the park is a short walk away. From Seoul, ride Line 1 to Bupyeong and transfer, allowing over an hour. Incheon's sweet-and-spicy fried chicken bites (dakgangjeong) from Sinpo Market make good ballpark takeaway, and Chinatown suits a pre-game lunch.",
+      "zh": "搭仁川地鐵 1 號線到「文鶴競技場站」，出站步行即到。從首爾可搭首都圈 1 號線到富平站轉乘，車程抓一小時以上。新浦市場的甜辣炸雞塊適合外帶進場，看日場前也能先到仁川中華街吃炸醬麵。"
     }
   }
 }

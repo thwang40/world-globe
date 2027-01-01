@@ -2,29 +2,29 @@
   "stadiumId": "npb-belluna",
   "sources": [
     "https://en.wikipedia.org/wiki/Belluna_Dome",
-    "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%B7%A8%E8%9B%8B"
+    "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%AD%A6%E5%B7%A8%E8%9B%8B",
+    "https://www.seibulions.jp/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The stadium was built in 1979 without the roof and named Seibu Lions Stadium (西武ライオンズ球場, Seibu Raionzu Kyūjō) as the new home field of the Lions that moved from Fukuoka to Tokorozawa that year.",
-      "zh": "結構 西武巨蛋於1979年落成時並無屋頂， 當時被稱為西武獅球場（西武ライオンズ球場）。 後來屋頂在1997年與1998年分成2階段完工， 於是在1998年日本職棒球季開始前改稱為現名。 屋頂採半開放式設計， 最外部並沒有架設牆壁， 因此內部空間沒有與外界完全隔離， 也使其成為一座「可以擊出場外全壘打的巨蛋球場」。"
+      "en": "When the Seibu group moved the Lions from Fukuoka to Tokorozawa in 1979, it opened an open-air ground for them in the Sayama hills. A roof was added in two off-season stages after 1997 and 1998 rather than building a new dome in central Tokyo. Sponsors have renamed it several times since; Belluna's name arrived in 2022.",
+      "zh": "1979 年西武集團把獅隊從福岡遷到所澤，在狹山丘陵啟用露天的西武球場。球團後來放棄到東京市區另蓋新巨蛋，改在 1997、1998 年兩個休季分階段替原球場加上屋頂。冠名企業幾度更換，2022 年起稱為 Belluna 巨蛋。"
     },
     "architecture": {
-      "en": "Belluna Dome (ベルーナドーム, Berūna Dōmu) (also named Seibu Dome (西武ドーム, Seibu Dōmu)) is a baseball stadium located in Tokorozawa, Saitama, Japan. The stadium has a roof over the field and the stands, like other indoor ballparks. However, it lacks a wall behind the stands so that natural air comes into the field.",
-      "zh": "西武巨蛋（日語：西武ドーム／せいぶドーム， 羅馬化：Seibu Domu， 英語：Seibu Dome）是位於日本關東地方埼玉縣所澤市的巨蛋式棒球場， 由西武集團興建營運， 同時亦是日本職棒西武獅隊的主場所在。 2022年起由Belluna取得冠名權， 稱為「Belluna巨蛋」（日語：ベルーナドーム， 英語：Belluna Dome）。 除了棒球比賽， 還可供其他體育賽事及演唱會等活動使用。 西武巨蛋亦為日本6座巨蛋其中之一， 其他5者為東京巨蛋、福岡巨蛋、札幌巨蛋、名古屋巨蛋、大阪巨蛋。"
+      "en": "This is a dome without walls: the lid rests above the old bowl while the sides stay open to the surrounding forest. Home runs can genuinely leave the building, and the air inside follows the weather, sweltering in July and chilly in April. Fans enter near the top and walk down into a field set into the hillside; capacity is listed at 33,556.",
+      "zh": "它是一座「沒有牆的巨蛋」：屋頂蓋在原有看台上方，四周直接通向樹林。全壘打真的可能飛出球場外，場內溫度也跟著天氣走，盛夏悶熱、早春寒涼。球場順著丘陵下挖，觀眾多半從高處進場再往下走，登錄容量 33,556 人。"
     },
     "moments": {
-      "en": "New Japan Pro-Wrestling held the finals of the 2014 G1 Climax on August 10, 2014, at the arena. anime, held their final concert at Belluna Dome on June 21–22, 2025.",
-      "zh": "歷年演唱會 近年演唱會演出團體： 桃色幸運草Z（2012年、2013年、2016年、2019年、2022年）近年最高演出數團體☆ Mr. Children（1995年、2012年） AKB48（2011年） 乃木坂46（2015年） 偶像大師（2015年） BIGBANG（2013年） 歌之王子殿下（2017年、2018年、2020年， 2020年因新冠疫情延至2021年） Aqours（2017年、2018年、2019年、2022、2025年） 偶像大師 灰姑娘女孩（2018年、2022年） IDOLiSH7（2018年、2019年） 虹咲學園學園偶像同好會（2021年） BanG Dream!"
+      "en": "In 1983 the Lions beat the Giants in a seven-game Japan Series that ended on this field. Two years later Hanshin won Game 6 here to claim its first Japan championship. In the 1987 Series, a young Kazuhiro Kiyohara famously wept at first base before the final out against the Giants, the team that had passed him over in the draft.",
+      "zh": "1983 年日本大賽與巨人纏鬥七場，獅隊在此封王。1985 年阪神虎在這裡贏下第 6 戰，拿到隊史首座日本一。1987 年對巨人的封王戰，年輕的清原和博在最後一個出局數前於一壘落淚，因為當年選秀正是巨人沒有選他。"
     },
     "homeTeam": {
-      "en": "Saitama Seibu Lions list Belluna Dome as a primary home ballpark in the NPB.",
-      "zh": "埼玉西武獅以Belluna Dome作為NPB的主要主場之一。"
+      "en": "The Lions dominated the Pacific League through the 1980s and early 1990s and later launched Daisuke Matsuzaka. Taiwanese fans remember ace Kuo Tai-yuan, who pitched for Seibu for more than a decade, and infielder Wu Nien-ting also came through the club. Navy uniforms and the white lion mascots anchor the home side.",
+      "zh": "獅隊在 1980 到 1990 年代初稱霸洋聯，之後又捧出「平成怪物」松坂大輔。台灣球迷最難忘的是郭泰源，他在西武效力超過十年，吳念庭也曾是隊中一員。深藍色應援海和白獅吉祥物是主場的招牌風景。"
     },
     "visiting": {
-      "en": "The stadium is located in front of Seibukyūjō-mae Station, the terminal station of the Seibu Sayama Line railway (a branch of the Seibu Ikebukuro Line connecting Tokorozawa with Tokyo) and the Seibu Yamaguchi Line people mover. Both lines are operated by Seibu Railway, the owner of the stadium and the Lions.",
-      "zh": "(2022年11月12日) Liella! （2023年） Super Junior（2023年3月18日、19日） One Ok Rock（2023年4月22日、23日） SEVENTEEN（2023年11月23日、24日） SHINee (2026年6月5日、7日) 蓮之空女學院學園偶像俱樂部 (2026年7月11、12日) &TEAM （2026年9月5、6日） 交通 西武鐵道狹山線、山口線 西武球場前站 參考資料 外部連結 （日語）西武巨蛋 （頁面存檔備份， 存於互聯網檔案館）"
+      "en": "Seibukyujo-mae Station sits right outside the gates. From Ikebukuro, take the Seibu Ikebukuro Line and change for the Sayama Line, or ride a direct game-day train when offered; allow about an hour. Dress for outdoor temperatures despite the roof, carry water in summer, and expect a crowded platform after the final out.",
+      "zh": "出「西武球場前站」就是球場入口。從池袋搭西武池袋線，在西所澤轉狹山線，比賽日有時有直達列車，車程抓一小時比較保險。雖然有屋頂，穿著請比照露天球場，夏天多補水。散場時月台大排長龍，趕末班車的人不要拖到最後。"
     }
   }
 }

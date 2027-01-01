@@ -1,29 +1,30 @@
 {
   "stadiumId": "npb-kobe",
   "sources": [
-    "https://en.wikipedia.org/wiki/Hotto_Motto_Field_Kobe"
+    "https://en.wikipedia.org/wiki/Hotto_Motto_Field_Kobe",
+    "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%87%8E%E7%90%83%E5%A0%B4",
+    "https://www.buffaloes.co.jp/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "It opened on March 6, 1988 and holds 35,000 people.",
-      "zh": "Hotto Motto Field 神戶又稱神戶綜合運動公園棒球場， 1988 年啟用。 這裡是歐力士猛牛的第二主場， 也曾舉辦阪神虎的比賽。 It opened on March 6, 1988 and holds 35,000 people."
+      "en": "The ballpark opened in 1988 inside Kobe Sports Park, in the western hills of the city. It became the Orix BlueWave's home and the stage for Ichiro's breakthrough years. After the merger that created the Buffaloes, Kobe shifted to a secondary role, hosting a selection of Orix dates each season and an occasional Hanshin game.",
+      "zh": "球場 1988 年在神戶西郊的綜合運動公園啟用，後來成為歐力士藍浪的主場，也是鈴木一朗崛起的舞台。猛牛整併後主場重心移往大阪，神戶轉為第二主場，每季分到部分賽事，阪神虎偶爾也來這裡出賽。"
     },
     "architecture": {
-      "en": "Kobe Sports Park Baseball Stadium (神戸総合運動公園野球場, Kōbe Sōgō-Undō-Kōen Yakyūjō) or officially Hotto Motto Field Kobe (ほっともっとフィールド神戸) is a baseball park at the Kobe Sports Park in Kobe, Japan. It is primarily used for baseball, and is one of two home fields for the Orix Buffaloes, the other being the Kyocera Dome Osaka. The Kobe stadium is occasionally used when the Osaka Dome hosts Hanshin Tigers games, due to their home field, Koshien Stadium, being used for the Spring Koshien and Summer Koshien baseball tournaments.",
-      "zh": "Kobe Sports Park Baseball Stadium (神戸総合運動公園野球場, Kōbe Sōgō-Undō-Kōen Yakyūjō) or officially Hotto Motto Field Kobe (ほっともっとフィールド神戸) is a baseball park at the Kobe Sports Park in Kobe, Japan. It is primarily used for baseball, and is one of two home fields for the Orix Buffaloes, the other being the Kyocera Dome Osaka."
+      "en": "This is one of very few Japanese parks with an American-style surface: grass in both infield and outfield, with dirt base paths. The stands are low and open, so sunsets and summer breezes come straight into the seats. Listed capacity is 35,000, roomy for the crowds a secondary home usually draws.",
+      "zh": "這是日本少數採美式配置的球場：內外野全鋪天然草，只有壘間跑道是紅土。看台低緩開闊，夕陽和晚風直接吹進座位區。登錄容量 35,000 人，以第二主場的觀眾量來說坐起來相當寬敞。"
     },
     "moments": {
-      "en": "It opened on March 6, 1988 and holds 35,000 people.",
-      "zh": "Hotto Motto Field 神戶又稱神戶綜合運動公園棒球場， 1988 年啟用。 這裡是歐力士猛牛的第二主場， 也曾舉辦阪神虎的比賽。 It opened on March 6, 1988 and holds 35,000 people."
+      "en": "After the January 1995 Great Hanshin earthquake, Orix played with the slogan \"Ganbaro Kobe\" stitched on the sleeve and won the pennant that season. In 1996 the BlueWave clinched the league again on an Ichiro walk-off hit, then beat the Giants to win the Japan Series on this grass.",
+      "zh": "1995 年 1 月阪神大地震後，藍浪在袖子繡上「加油神戶」，當季奪下聯盟冠軍。1996 年一朗以再見安打鎖定連霸，球隊接著擊敗讀賣巨人，就在這片草皮上慶祝日本一，成為重建中城市的共同記憶。"
     },
     "homeTeam": {
-      "en": "Orix Buffaloes list Hotto Motto Field Kobe as a primary home ballpark in the NPB.",
-      "zh": "歐力士猛牛以Hotto Motto Field 神戶作為NPB的主要主場之一。"
+      "en": "For the Orix Buffaloes, Kobe dates are a homecoming to the BlueWave years, often marked with retro uniforms, post-game fireworks or themed light shows. Expect a relaxed, family-heavy crowd and shorter queues than at Kyocera Dome. Check the season schedule early, because only a handful of games are played here.",
+      "zh": "對歐力士猛牛來說，回神戶出賽等於回到藍浪年代，常搭配復刻球衣、賽後煙火或燈光秀。現場以家庭客為主，步調悠閒，排隊壓力也比京瓷巨蛋小。每季在此的場次有限，訂機票前先看清楚賽程。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Kobe on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達神戶。"
+      "en": "Ride the Kobe Municipal Subway Seishin-Yamate Line from Sannomiya or Shin-Kobe to Sogo Undo Koen Station; the park is right outside, about 25 minutes from the centre. Bring sunscreen for day games and an extra layer for evenings, then head back to Sannomiya for Kobe beef or a late bowl of noodles.",
+      "zh": "從三宮或新神戶搭神戶市營地下鐵西神山手線到「總合運動公園站」，出站就到，市中心過來約 25 分鐘。日場記得防曬，夜場山邊偏涼帶件薄外套。賽後回三宮覓食，神戶牛或拉麵任選。"
     }
   }
 }

@@ -2,29 +2,29 @@
   "stadiumId": "mlb-fenway",
   "sources": [
     "https://en.wikipedia.org/wiki/Fenway_Park",
+    "https://www.mlb.com/redsox/ballpark",
     "https://zh.wikipedia.org/wiki/%E8%8A%AC%E5%A8%81%E7%90%83%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "Since 1912, it has been the home field of Major League Baseball's (MLB) Boston Red Sox.",
-      "zh": "芬威球場（英語：Fenway Park）， 是美國一座棒球場， 座落於馬薩諸塞州首府波士頓， 目前為美國職棒大聯盟波士頓紅襪隊的主場。 此球場落成於1912年， 為現今大聯盟所使用中的最古老場地。 綠色怪物 芬威球場最廣為人知的， 就是俗稱「綠色怪物」的左外野全壘打牆， 因為自1912年芬威球場建好之後， 由於左外野的長度太短， 僅有310至315英尺（94至96米）， 導致很容易被擊出左外野方向的全壘打， 但又因位於市中心而無法擴建， 故便將全壘打牆建高至11. 3公尺以彌補左外野太短的缺點。"
+      "en": "Fenway Park opened on 20 April 1912—five days after the loss of Titanic—with a Red Sox 7–6, 11-inning win over the Highlanders. Owner John I. Taylor built the park in the Fenway neighborhood so fans could watch from the street-car route, which is why Lansdowne and Jersey streets still pinch the footprint today. After fires and uneven seasons in the early years, a major 1934 reconstruction reshaped the steel-and-concrete bowl under new owner Tom Yawkey, adding the higher left-field wall and much of the character fans still see. Threatened replacement led to the “Save Fenway Park” push in the 1990s; John Henry’s 2002 ownership poured money into seating, concourses, rooftop additions, and year-round use while keeping the park Major League Baseball’s oldest active stadium.",
+      "zh": "芬威球場於1912年4月20日啟用，五天前鐵達尼號才沉沒；開幕戰紅襪以11局7比6擊敗高地人（今洋基前身）。老闆約翰·I·泰勒刻意把球場建在芬威區電車軸線旁，讓通勤旅客也能遠眺外野，因而今日子孫街與蘭斯多恩街仍緊貼球場邊線。早年多次火災與成績起伏後，1934年鮑比·野基接手後大規模重建鋼筋水泥看台，加高左外野牆，塑造今日氛圍。1990年代新建球場計畫引爆「拯救芬威」運動；2002年約翰·亨利入主後，持續投資座位、通道、屋頂增建與全年活動，維持大聯盟最老現役球場地位。"
     },
     "architecture": {
-      "en": "Because of its age and constrained location in Boston's dense Fenway–Kenmore neighborhood, the park has many quirky features, including \"The Triangle\", Pesky's Pole, and the Green Monster in left field. It is the fifth-smallest among MLB ballparks by seating capacity, second-smallest by total capacity, and one of nine that cannot accommodate at least 40,000 spectators.",
-      "zh": "圖片 參考文獻 外部連結 Fenway Park info, including information on visiting Fenway Park facts, photos, statistics and trivia（頁面存檔備份， 存於互聯網檔案館） Boston Ballpark History."
+      "en": "The Green Monster is a 37-foot (11.3 m) left-field wall, originally concrete with a hand-operated scoreboard, painted green in 1947. The 2003 Monster Seats added perch-style seating atop the wall. Pesky’s Pole in right—barely 302 feet (92 m) down the line—honors Johnny Pesky. The deep “Triangle” in center-left creates oddly angled caroms. A red-painted seat in right field marks Ted Williams’s estimated 502-foot (153 m) homer on 9 June 1946. The manually updated scoreboard, short foul territory, and unpredictable pop flies off the Monster remain the park’s calling cards.",
+      "zh": "左外野綠色怪獸高37英尺（約11.3公尺），最初是混凝土手動計分板牆面，1947年起漆成綠色；2003年增設Monster Seats可坐在牆頂俯視球場。右外野Pesky竿距本壘僅約302英尺（92公尺），紀念強尼·佩斯基。中外野「三角區」深度大、角度怪，彈跳難料。右外野一顆紅漆座位標示1946年6月9日泰德·威廉斯據稱502英尺（153公尺）全壘打落點。手動計分板、狭縫狹窄界外與怪獸牆反彈球，仍是芬威最鮮明的視覺與戰術特色。"
     },
     "moments": {
-      "en": "Since 1912, it has been the home field of Major League Baseball's (MLB) Boston Red Sox.",
-      "zh": "芬威球場（英語：Fenway Park）， 是美國一座棒球場， 座落於馬薩諸塞州首府波士頓， 目前為美國職棒大聯盟波士頓紅襪隊的主場。 此球場落成於1912年， 為現今大聯盟所使用中的最古老場地。 綠色怪物 芬威球場最廣為人知的， 就是俗稱「綠色怪物」的左外野全壘打牆， 因為自1912年芬威球場建好之後， 由於左外野的長度太短， 僅有310至315英尺（94至96米）， 導致很容易被擊出左外野方向的全壘打， 但又因位於市中心而無法擴建， 故便將全壘打牆建高至11. 3公尺以彌補左外野太短的缺點。"
+      "en": "The 1975 World Series Game 6—Carlton Fisk waving his 12th-inning homer fair—is the park’s defining TV moment. In the 2004 ALCS, Boston came back from an 0–3 deficit to beat the Yankees, with Games 4 and 5 extra-inning Fenway victories sealing the reversal on the way to breaking the “Curse.” The 1999 MLB All-Star Game returned midsummer glory to Lansdowne Street. Eleven World Series have been played here; the Red Sox have won six of those championships at home.",
+      "zh": "1975年世界大賽第六戰卡爾頓·費斯克第12局全壘打後對著界內手勢奔跑，成為電視史上最經典春泥瀨之一。2004年美聯冠軍賽紅襪從0比3落後大戰逆轉洋基，第4、5戰在芬威延長局取勝，最終終結巴哈姆特詛咒並奪冠。1999年明星賽讓年中盛會重返蘭斯多恩街。芬威共辦過11次世界大賽，紅襪在其中六度於主場奪冠。"
     },
     "homeTeam": {
-      "en": "Boston Red Sox list Fenway Park as a primary home ballpark in the MLB.",
-      "zh": "波士頓紅襪以芬威球場作為MLB的主要主場之一。"
+      "en": "The Boston Red Sox have played at Fenway since 1912, tying the franchise to New England identity through Williams, Yaz, Rice, Ortiz, and recent title runs in 2004, 2007, 2013, and 2018. Capacity is listed at 37,755 for the modern configuration. “Sweet Caroline” in the eighth inning and sellout streaks defined the Henry-era experience long before official records changed.",
+      "zh": "波士頓紅襪自1912年起以芬威為家，威廉斯、雅澤、萊斯、大衛·歐提茲等球星把球隊與新英格蘭認同緊綁；2004、2007、2013、2018年四度奪冠更強化主場傳奇。現代賽事登錄容量37,755席。第八局《Sweet Caroline》與亨利時代的連年售完，早已成芬威日常儀式。"
     },
     "visiting": {
-      "en": "Fenway Park is a ballpark in Boston, Massachusetts, United States, close to Kenmore Square.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達波士頓。"
+      "en": "Kenmore Square station on the MBTA Green Line (B, C, and D branches) is the classic walk-up stop; commuter rail uses Lansdowne (formerly Yawkey) beside the park. Arrive early for photographable gates and Jersey Street merch. Monster Seats and right-field roof boxes feel different from grandstand bench seats. Fenway Franks are the ballpark staple; hour-long walking tours run on many non-game mornings. Weekend and rivalry games crowd Kenmore quickly, so subway beats game-day parking.",
+      "zh": "最直覺的交通是搭麻省灣交通局綠線B、C、D支線到Kenmore站再步行；通勤鐵路可走球場旁的Lansdowne站。開賽前提早到可拍經典大門與球衣街周邊。Monster Seats與右外野屋頂區視野與內野看台完全不同。芬威熱狗是招牌小吃；不少非比賽日上午有導覽行程。週末或世仇賽在Kenmore人潮暴增，捷運通常比臨停車位實際。"
     }
   }
 }

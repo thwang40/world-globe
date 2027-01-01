@@ -1,29 +1,30 @@
 {
   "stadiumId": "abl-perth-nsr",
   "sources": [
-    "https://en.wikipedia.org/wiki/Empire_Ballpark"
+    "https://en.wikipedia.org/wiki/Empire_Ballpark",
+    "https://theabl.com.au/",
+    "https://www.perthheat.com.au/"
   ],
-  "short": true,
   "sections": {
     "history": {
-      "en": "Empire Ballpark is a baseball stadium in Perth, Australia. This is the first baseball-exclusive stadium in Perth since the demolition of Parry Field in the mid-1990s.",
-      "zh": "Empire Ballpark is a baseball stadium in Perth, Australia. This is the first baseball-exclusive stadium in Perth since the demolition of Parry Field in the mid-1990s."
+      "en": "Perth lost Parry Field in the mid-1990s and played nomadic Claxton Shield seasons until Baseball WA opened a baseball-only park in Thornlie in 2004—roughly a thirteen-million-dollar build for Western Australia’s first dedicated diamond in a generation. A 2007 upgrade preceded hosting that year’s Claxton Shield (19–27 January). Naming rights rotated from Baseball Park to Barbagallo, Harley-Davidson, Empire, and now NSR Hire as staged renovations through 2019 pushed total seating and terrace capacity toward the listed 4,000.",
+      "zh": "1990 年代中期 Parry Field 拆除後，伯斯 Claxton Shield 一度四處借場，直到 2004 年 Baseball WA 在 Thornlie 啟用專屬棒球場，是當地一代人以來首座棒球场專用館。2007 年增修後同月 hosting 該屆 Claxton Shield（1 月 19 日至 27 日）。冠名歷經 Baseball Park、Barbagallo、Harley-Davidson、Empire 到現今 NSR Hire，2019 年前分階段整修把座位與站席推進登錄的 4,000 人規模。"
     },
     "architecture": {
-      "en": "Empire Ballpark is a baseball stadium in Perth, Australia.",
-      "zh": "Empire Ballpark is a baseball stadium in Perth, Australia."
+      "en": "The bowl blends about 1,500 chair seats with terrace standing room under light towers that were rebuilt across two development stages. Centre field carries a batter’s eye and electronic scoreboard; outfield fences were brought in during ABL-era work to cure earlier home-run droughts. The infield has moved from semi-skinned mixes toward truer grass while corporate boxes and a permanent terrace bar ring the infield for Perth’s dry summer nights.",
+      "zh": "場內約 1,500 個座椅加梯田站席，照明塔歷經兩期重建。中堅設打者視線板與電子記分看板；職棒化工程曾內移外野柵以改善早年全壘打稀缺。內野由碎石混合逐步改善為草皮品質，企業包廂與固定吧台環繞內野，服務伯斯乾燥夏夜。"
     },
     "moments": {
-      "en": "Baseball Park was the venue of the 2007 Claxton Shield, which ran from 19 to 27 January 2007. The facility was known as Barbagallo Ballpark between mid-2010 and mid-2015, until Perth Harley-Davidson purchased the naming rights to the stadium in 2017 for a 3-year deal.",
-      "zh": "Baseball Park was the venue of the 2007 Claxton Shield, which ran from 19 to 27 January 2007. The facility was known as Barbagallo Ballpark between mid-2010 and mid-2015, until Perth Harley-Davidson purchased the naming rights to the stadium in 2017 for a 3-year deal."
+      "en": "The January 2007 Claxton Shield showcased the new park to a national audience weeks after capacity bumps. ABL relaunch preparations in 2010 added fencing, members’ lounges, and numbered seats before the Heat’s modern league era. Empire Capital Partners’ December 2020 naming deal coincided with another roster-heavy season opener, continuing a Perth tradition of December-January night baseball under banks of rebuilt lights.",
+      "zh": "2007 年 1 月 Claxton Shield 在全國眼前驗收新場，距擴容僅數週。2010 年職棒重啟前增設圍欄、會員區與對號座位，熱火踏入現代聯盟紀元。2020 年 12 月 Empire 冠名交易搭配強陣開季，延續伯斯在重建燈塔下打 12–1 月夜賽的傳統。"
     },
     "homeTeam": {
-      "en": "Perth Heat list NSR Hire Ballpark as a primary home ballpark in the ABL.",
-      "zh": "伯斯熱火以NSR Hire Ballpark作為ABL的主要主場之一。"
+      "en": "Perth Heat market NSR Hire Ballpark as the west-coast anchor: imported arms, fireworks nights, and Baseball WA youth pipelines all point back to Thornlie. The Heat lean on terrace culture—standing-room groups behind dugouts—more than eastern clubs with smaller footprints.",
+      "zh": "伯斯熱火以西岸旗艦場自居：洋投、煙火夜與 Baseball WA 青訓敘事都指向 Thornlie。相較東岸小場，熱火更倚重梯田站席文化，休息區後方常擠滿立式觀眾。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Perth on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達伯斯。"
+      "en": "The ballpark lies at Wilfred and Nicholson roads in Thornlie; park in the gravel lots off Nicholson—summer sell-outs fill them before first pitch. Transperth’s Armadale Line to Thornlie Station plus a ten-minute bus or rideshare completes the trip from Perth CBD. Evening games dodge peak heat but not mosquitoes near the lights. Concessions mix classic stadium food with local craft options; the terrace bar behind home plate is the social hub. Confirm gate times on the Heat site when double-headers follow WA state championships on the same diamond.",
+      "zh": "球場在 Thornlie 的 Wilfred 與 Nicholson 路口；Nicholson 側礫石停車場在票房日易滿。市中心可乘 Armadale 線到 Thornlie 站，再轉公車或計程車約十分鐘。夜場避開酷暑但仍需注意燈下蚊蟲。小吃混和球場經典與在地精釀；本後方吧台是社交中心。若與州錦標共用日子，先上熱火官網確認開門時間。"
     }
   }
 }

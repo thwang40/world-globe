@@ -2,29 +2,29 @@
   "stadiumId": "mlb-progressive",
   "sources": [
     "https://en.wikipedia.org/wiki/Progressive_Field",
+    "https://www.mlb.com/guardians/ballpark",
     "https://zh.wikipedia.org/wiki/%E9%80%B2%E6%AD%A5%E7%90%83%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The ballpark opened as Jacobs Field in 1994 to replace Cleveland Stadium, which the Guardians, then known as the Indians, had shared with the Cleveland Browns of the National Football League. Jacobs, who had acquired naming rights when the facility opened.",
-      "zh": "進步球場是克里夫蘭市中心區重獲新生的因素之一。 它在1994年啟用， 取代了先前和NFL的克里夫蘭布朗隊合用的， 對印地安人隊完全體現了「巨大」一詞的克里夫蘭體育場。 1990年5月， 凱霍加縣（Cuyahoga County）選民投票通過對煙酒交易徵收十五年的罪惡稅（sin tax）， 以資助新建的綜合運動設施。 1992年6月， 在傑克布斯球場的預定地上投出儀式性的第一球之後， 營建工程正式展開。 1994年4月4日， 印地安人隊終於進駐傑克布斯球場， 和西雅圖水手展開第一場比賽。 比爾·克林頓（Bill Clinton）總統到場開球， 而印地安人也以4:3旗開得勝。"
+      "en": "Cleveland’s club had rattled around a lakefront stadium that held some 78,000, shared with the football Browns. Voters rejected a domed proposal in 1984, then narrowly backed a tax on alcohol and tobacco in 1990 to build the Gateway complex with a neighboring arena. The park opened in April 1994 as Jacobs Field, named for the owning brothers’ purchase of rights, and Progressive, an insurer based in the suburbs, took over the name in 2008.",
+      "zh": "克里夫蘭球隊長年與美式足球布朗隊共用可容約七萬八千人的湖濱球場，看起來總是空蕩。1984年巨蛋方案遭選民否決，1990年以菸酒稅籌款的Gateway園區案才驚險過關，球場與隔壁室內館一起興建。1994年4月以Jacobs Field啟用，名稱來自老闆雅各布斯兄弟；2008年起由總部位於近郊的Progressive保險公司冠名。"
     },
     "architecture": {
-      "en": "Progressive Field is a baseball stadium in the downtown area of Cleveland, Ohio. Modifications over the years resulted in several moderate changes to the capacity, peaking at 45,569 in 2010. As of 2026, the official seating capacity is listed at 33,530 people, making it the smallest MLB stadium by total maximum capacity, though additional fans can be accommodated through standing room areas and temporary seating.",
-      "zh": "印地安人進駐「傑克」(the Jake)的同時， 強大的新生代戰力也終於形成；自此， 印地安人隊成為克里夫蘭最炙手可熱的職業運動球隊。 自1995年到2001年季初， 傑克布斯球場以連續455場滿座刷新大聯盟紀錄；對門票的需求大到連開幕戰都還沒打， 當季81場主場球賽的門票即已在三個不同的售票點銷售一空。 印地安人隊將球衣號碼455號「退休」， 以紀念這項難得的紀錄；「455號 球迷」這幾個字母也和其他退休號碼一起刻在右外野牆上。 進步球場的計分板是全美國最大的獨立式計分板， 它在2004年重新翻修， 引進了全球用於體育賽事最大的顯示螢幕， 由南達科塔州的Daktronics公司製造。 這個螢幕高達36呎， 寬149呎。 同樣在2004年， 中外野觀眾席後方， 原先由次看臺（auxiliary bleacher）所佔用的餐飲區， 也改成了酒吧區， 名為「打者之眼」(Batter's Eye)酒吧。"
+      "en": "Exposed white steel and tall vertical light towers, often likened to toothbrushes, echo the smokestacks and bridges of industrial Cleveland. Left field has a 19-foot wall nicknamed the Little Green Monster, and the bowl is angled toward the downtown skyline. Rebuilding in 2014–15 and again from 2023 to 2025 traded many upper-deck rows for social terraces and bars. Listed capacity here is 34,820.",
+      "zh": "外露的白色鋼構與常被比喻成牙刷的細高燈塔，呼應工業城的煙囪與橋梁。左外野牆高19英尺（約5.8公尺），人稱「小綠怪獸」，看台角度朝向市中心天際線。2014至2015年及2023至2025年兩波改造，把不少上層座位換成社交露台與酒吧。登錄容量34,820人。"
     },
     "moments": {
-      "en": "In the 1997 season, it became one of the few facilities in baseball history to host the MLB All-Star Game and games of the World Series in the same season. The stadium has hosted games of the World Series three times: in 1995, 1997, and 2016.",
-      "zh": "進步球場（Progressive Field）是一個座落於俄亥俄州克里夫蘭市中心的棒球場， 現為美國職棒大聯盟（MLB）克里夫蘭守護者隊的主場。 它和NBA克里夫蘭騎士隊的主場快速貸款球館（Quicken Loan Arena）同為門廊體育娛樂綜合場館（Gateway Sports and Entertainment Complex）一部份， 是為了取代克里夫蘭體育場而興建的。 球場歷史 原本的名稱為傑克布斯球場， 已經在2009年正式更名為進步球場。"
+      "en": "From June 1995 to April 2001 the park sold out 455 straight games. Swarming midges famously rattled Yankees reliever Joba Chamberlain in the 2007 playoffs. On September 14, 2017, Jay Bruce’s walk-off double beat Kansas City for a 22nd consecutive victory, an American League record. The 2016 World Series ended here in a rain-interrupted Game 7, won by the Cubs despite Rajai Davis’s stunning tying homer.",
+      "zh": "1995年6月至2001年4月，這裡連續455場滿座。2007年季後賽，湖邊飛來的大群蠓蟲讓洋基投手張伯倫方寸大亂。2017年9月14日，傑·布魯斯的再見二壘安打擊敗皇家，球隊寫下美聯紀錄22連勝。2016年世界大賽第七戰也在此落幕：戴維斯追平全壘打震撼全場，小熊仍在雨後延長賽勝出。"
     },
     "homeTeam": {
-      "en": "Cleveland Guardians list Progressive Field as a primary home ballpark in the MLB.",
-      "zh": "克里夫蘭守護者以Progressive Field作為MLB的主要主場之一。"
+      "en": "Known as the Indians until becoming the Guardians for 2022, the club takes its new name from the giant stone “Guardians of Traffic” on the Hope Memorial Bridge nearby. Its championships date to 1920 and 1948, the longest wait in the majors today. The 1990s lineup of Kenny Lofton, Jim Thome, Manny Ramírez and Omar Vizquel won pennants in 1995 and 1997, and José Ramírez anchors the modern team.",
+      "zh": "球隊原稱印地安人，2022年球季起改名守護者，靈感來自球場附近Hope紀念橋上的巨型石雕「交通守護者」。冠軍停留在1920與1948年，是目前大聯盟最漫長的等待。1990年代洛夫頓、湯米、拉米瑞茲與維斯奎爾組成的重砲打線在1995、1997年奪下聯盟冠軍；現今的看板球星是何塞·拉米瑞茲。"
     },
     "visiting": {
-      "en": "It is the ballpark of the Cleveland Guardians of Major League Baseball and, together with Rocket Arena, is part of the Gateway Sports and Entertainment Complex. It was ranked as MLB's best ballpark in a 2008 Sports Illustrated fan opinion poll.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達克里夫蘭。"
+      "en": "Take the RTA Rapid to Tower City and follow the indoor walkway and East 4th Street area toward the park, about ten minutes on foot. Order a hot dog with Bertman Ball Park Mustard, the brown mustard locals swear by. April and October nights off Lake Erie are cold. The center-field gate area and corner bar work well on standing tickets. Check the team site for tour dates, and see Heritage Park’s plaques behind center field.",
+      "zh": "搭RTA快速軌道到Tower City站，經室內通道與East 4th Street一帶步行約十分鐘。熱狗一定要擠當地人引以為傲的Bertman球場芥末醬（棕芥末）。4月與10月伊利湖畔夜晚很冷。買站票可利用中外野入口區與轉角酒吧觀賽。導覽日期請查官網，中外野後方的Heritage Park有隊史名人紀念牌。"
     }
   }
 }

@@ -2,29 +2,29 @@
   "stadiumId": "mlb-pnc",
   "sources": [
     "https://en.wikipedia.org/wiki/PNC_Park",
+    "https://www.mlb.com/pirates/ballpark",
     "https://zh.wikipedia.org/wiki/PNC%E7%90%83%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "Opened during the 2001 MLB season, PNC Park sits along the Allegheny River with a view of the Downtown Pittsburgh skyline. Constructed of steel and limestone, it has a natural grass playing surface and can seat 38,747 people for baseball. It was built just to the east of its predecessor, Three Rivers Stadium, which was demolished in 2001. Lawrence Convention Center, the park was built for $216 million in 24 months, faster than most modern stadiums.",
-      "zh": "PNC球場， 是座落在美國賓州匹茲堡的棒球場， 為美國職棒大聯盟匹茲堡海盜隊主場， 於西元2001年啟用， 並由當地起家的PNC金融服務集團取得命名權。"
+      "en": "Three Rivers Stadium was a round, enclosed bowl shared with the Steelers, and in the 1990s the Pirates' future in Pittsburgh was openly in doubt. State and local approval for separate baseball and football venues kept the club in town. Ground was broken in April 1999 just east of the old stadium, and crews finished in only 24 months so that PNC Park could open in April 2001.",
+      "zh": "Three Rivers體育場是與鋼人隊共用的封閉圓形場館，1990年代海盜能否留在匹茲堡一度成疑。州與地方政府通過讓棒球、美式足球分館興建，球隊才得以留下。1999年4月在舊場館東側動土，僅花24個月趕工完成，PNC Park於2001年4月啟用。"
     },
     "architecture": {
-      "en": "Built in the \"retro-classic\" style modeled after past venues such as Pittsburgh's Forbes Field, PNC Park also introduced unique features, such as the use of limestone in the building's facade. Several writers have called PNC Park one of the best baseball stadiums in America, citing its location, views of the Pittsburgh skyline and Allegheny River, timeless design, and clear angles of the field from every seat.",
-      "zh": "特色 PNC球場以其優美的建築特色聞名， 露天的外野看臺， 提供一個觀看匹茲堡市區天際線的最佳視野。 左外野外面有一座螺旋造型圓形看臺， 可以透過電梯或樓梯來往各層， 各層皆為露天， 球迷可以在看臺上同時欣賞球賽跟河景。 球場座落在亞利加尼河（Allegheny River）河畔， 右外野方向的全壘打球有可能會落入河中， 謂為奇景之一。"
+      "en": "HOK Sport borrowed the arches, steel trusses and light towers of Forbes Field and clad the building in Minnesota Kasota limestone instead of the usual brick. With just two decks, the highest seat is only 88 feet above the field. The right-field wall stands 21 feet high for Roberto Clemente's number, and the Allegheny River lies a little over 440 feet from home plate beyond it.",
+      "zh": "HOK Sport借用老Forbes Field的拱窗、鋼桁架與燈塔語彙，並以明尼蘇達的Kasota石灰岩取代常見紅磚。看台只有兩層，最高座位離場地僅約27公尺。右外野牆高21英尺，呼應克萊門特的背號；牆後的阿勒格尼河距本壘只有440多英尺（約135公尺）。"
     },
     "moments": {
-      "en": "Opened during the 2001 MLB season, PNC Park sits along the Allegheny River with a view of the Downtown Pittsburgh skyline. It was built just to the east of its predecessor, Three Rivers Stadium, which was demolished in 2001.",
-      "zh": "PNC球場， 是座落在美國賓州匹茲堡的棒球場， 為美國職棒大聯盟匹茲堡海盜隊主場， 於西元2001年啟用， 並由當地起家的PNC金融服務集團取得命名權。 特色 PNC球場以其優美的建築特色聞名， 露天的外野看臺， 提供一個觀看匹茲堡市區天際線的最佳視野。"
+      "en": "Daryle Ward drove the first home run into the river on the fly in July 2002. The 2006 All-Star Game honored Clemente, and in October 2013 a black-clad crowd rattled Johnny Cueto as the Pirates beat the Reds in the Wild Card Game, their first playoff night in 21 years. Paul Skenes made his much-awaited major-league debut on this mound in May 2024.",
+      "zh": "2002年7月，Daryle Ward打出第一支直接飛進河裡的全壘打。2006年明星賽在此向克萊門特致敬；2013年10月，一片黑衣的球迷聲浪讓紅人投手Johnny Cueto方寸大亂，海盜贏下外卡戰，迎來睽違21年的季後賽之夜。備受期待的Paul Skenes則在2024年5月於這座投手丘完成大聯盟初登板。"
     },
     "homeTeam": {
-      "en": "Pittsburgh Pirates list PNC Park as a primary home ballpark in the MLB.",
-      "zh": "匹茲堡海盜以PNC Park作為MLB的主要主場之一。"
+      "en": "A National League member since 1887, the Pirates have five World Series titles, from 1909 through the “We Are Family” team of 1979, including Bill Mazeroski's Game 7 walk-off in 1960. Statues of Mazeroski, Honus Wagner, Clemente and Willie Stargell ring the park. Recent rebuilding years have been lean, and Skenes, the 2025 Cy Young winner, gave fans a new face to gather around.",
+      "zh": "海盜1887年加入國聯，拿過五座世界大賽冠軍，從1909年一路到1979年以《We Are Family》為隊歌的陣容，其中1960年靠Bill Mazeroski第七戰再見全壘打封王。球場周圍立著他與Honus Wagner、克萊門特、Willie Stargell的雕像。近年重建期戰績低迷，2025年賽揚獎得主Skenes讓球迷重新有了凝聚的焦點。"
     },
     "visiting": {
-      "en": "The park has a riverside concourse, steel truss work, an extensive out-of-town scoreboard, and local eateries.",
-      "zh": "從市中心徒步到球場可選擇經過羅伯託·克萊門特橋， 這座橋樑座落在球場的左外野後側， 只要是球賽開始前， 橋樑會進行交通管制， 只允許行人通行。 因球場的地理位置所致， 甚至有人選擇以划船的方式前往球場。 PNC球場中的美食在大聯盟中也享有盛名， 食物反應出匹茲堡當地的特色。"
+      "en": "The classic approach is on foot across the Roberto Clemente Bridge, closed to cars on game days; the light rail T also rides free from downtown to North Side station. Sit behind home plate or along first base for the best skyline view. Look for Primanti Bros. sandwiches stuffed with fries and slaw, plus pierogies, and cheer the Pierogi Race during the game. Arrive early to stroll the riverside concourse.",
+      "zh": "經典走法是徒步跨越比賽日封閉車輛通行的羅伯托·克萊門特橋；從市中心搭輕軌T到North Side站也免費。想把天際線看個夠，可選本壘後方或一壘側座位。別錯過把薯條和涼拌高麗菜夾進麵包的Primanti Bros.三明治與波蘭餃pierogi，比賽中還有餃子裝吉祥物賽跑。提早到場可沿河岸通道散步。"
     }
   }
 }

@@ -2,29 +2,29 @@
   "stadiumId": "kbo-samsung",
   "sources": [
     "https://en.wikipedia.org/wiki/Daegu_Samsung_Lions_Park",
-    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%82%B1%E4%B8%89%E6%98%9F%E7%8D%85%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%82%B1%E4%B8%89%E6%98%9F%E7%8D%85%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.samsunglions.com/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The Daegu Samsung Lions Park (Korean: 대구삼성라이온즈파크) is a multi-use stadium in Daegu, South Korea. It is used mostly for baseball games and is the home stadium of KBO League club Samsung Lions. The stadium is located adjacent to Suseong Alpha City Station on the Daegu Metro Line 2.",
-      "zh": "重要賽事 韓國職棒首戰：2016年3月22日三星獅隊出戰LG雙子隊（熱身賽）、2016年4月1日三星獅隊出戰斗山熊隊（例行賽）。"
+      "en": "Samsung's dynasty of the early 2010s was won in a cramped civic stadium that had been outgrown for years. Daegu replaced it with Samsung Lions Park in Suseong district, which opened for the 2016 season. The first regular-season game followed on April 1 against Doosan, and the All-Star Game visited in 2017.",
+      "zh": "三星獅 2010 年代初的王朝，是在早已不敷使用的舊市民球場打下的。大邱市在壽城區另建三星獅棒球場，趕在 2016 年球季啟用，4 月 1 日迎斗山熊打首場例行賽，2017 年又主辦明星賽。"
     },
     "architecture": {
-      "en": "The Daegu Samsung Lions Park (Korean: 대구삼성라이온즈파크) is a multi-use stadium in Daegu, South Korea.",
-      "zh": "大邱三星獅棒球場（韓語：대구 삼성 라이온즈 파크）， 是韓國的一座大型棒球場和韓國職棒三星獅的主場， 位於主要都市大邱廣域市的壽城區。"
+      "en": "Korea's first octagonal ballpark borrows ideas from Philadelphia's Citizens Bank Park, with straight wall segments that produce quirky caroms and inviting alleys for hitters. Fans sit close to the foul lines, and a picnic lawn rises above right field next to a very large video board. Listed capacity is 24,000.",
+      "zh": "它是韓國第一座八角形球場，設計參考費城人的市民銀行球場，直線外野牆常帶來意外反彈，左右中外野也有利長打。內野看台貼近邊線，右外野上方有可野餐的草地席，旁邊是大型螢幕。登錄容量 24,000 人。"
     },
     "moments": {
-      "en": "The Daegu Samsung Lions Park (Korean: 대구삼성라이온즈파크) is a multi-use stadium in Daegu, South Korea. It is used mostly for baseball games and is the home stadium of KBO League club Samsung Lions.",
-      "zh": "大邱三星獅棒球場（韓語：대구 삼성 라이온즈 파크）， 是韓國的一座大型棒球場和韓國職棒三星獅的主場， 位於主要都市大邱廣域市的壽城區。 重要賽事 韓國職棒首戰：2016年3月22日三星獅隊出戰LG雙子隊（熱身賽）、2016年4月1日三星獅隊出戰斗山熊隊（例行賽）。"
+      "en": "October 3, 2017 was Lee Seung-yuop's farewell. The \"Lion King\" homered in each of his first two at-bats before a full house, then saw his number 36 retired under fireworks. Samsung won that finale 10-9, and a tribute to him still looks down from the right-field wall.",
+      "zh": "2017 年 10 月 3 日是李承燁的引退戰。這位「國民打者」前兩打席連續開轟，賽後在煙火中永久退休 36 號，球隊也以 10 比 9 贏下例行賽最終戰。右外野上方至今仍留著紀念他的圖像。"
     },
     "homeTeam": {
-      "en": "Samsung Lions list Daegu Samsung Lions Park as a primary home ballpark in the KBO.",
-      "zh": "三星獅以大邱三星獅棒球場作為KBO的主要主場之一。"
+      "en": "The Samsung Lions are founding members of the KBO and won four straight Korean Series from 2011 to 2014. Royal blue dominates a city known for fierce baseball loyalty, and summer crowds brave some of Korea's hottest weather. Power hitting has become the calling card of the new park.",
+      "zh": "三星獅是韓職元年創始球團，2011 至 2014 年完成韓國大賽四連霸。皇家藍是主場底色，大邱人對球隊的忠誠出了名，即使在韓國數一數二的酷暑中照樣坐滿。搬進新家後，長打火力成為招牌。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Daegu on peak weekends.",
-      "zh": "韓國職棒全明星賽：2017年 交通 大邱都市鐵道2號線大公園站5號出口步行50公尺即可抵達 參考資料 外部連結"
+      "en": "Daegu Metro Line 2 stops at Suseong Alpha City Station, formerly Grand Park, just steps from the gates. From Dongdaegu KTX station, transfer at Banwoldang and allow about 45 minutes. Bring a fan and sun protection in July and August, and try Daegu's flat dumplings or grilled tripe (makchang) after the game.",
+      "zh": "搭大邱地鐵 2 號線到「壽城 Alpha City 站」（舊名大公園站），出站幾步就到。從東大邱 KTX 站出發可在半月堂站轉乘，約抓 45 分鐘。七、八月務必帶扇子和防曬用品，賽後可嘗扁煎餃或烤牛腸。"
     }
   }
 }

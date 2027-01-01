@@ -2,29 +2,29 @@
   "stadiumId": "npb-zozo",
   "sources": [
     "https://en.wikipedia.org/wiki/Zozo_Marine_Stadium",
-    "https://zh.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E6%B5%B7%E6%B4%8B%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E6%B5%B7%E6%B4%8B%E7%90%83%E5%A0%B4",
+    "https://www.city.chiba.jp/sogoseisaku/miraitoshi/marinesaiseibi/marine_kihonkeikaku_three_party_agreement.html"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The stadium was built with a multi-purpose circular shape, similar in shape to some (now-defunct) American stadiums, such as Three Rivers Stadium or Busch Memorial Stadium. The inaugural event at the Chiba Marine Stadium was on April 13, 1990, with a sold-out performance of the Blond Ambition World Tour by American singer Madonna; the concert was the first of three sold-out dates (April 13–15, 1990) by Madonna at the stadium.",
-      "zh": "千葉海洋球場（日語：千葉マリンスタジアム／ちばマリンスタジアム， 羅馬化：Chiba Marin Sutajiamu， 英語：Chiba Marine Stadium）是位於日本千葉縣千葉市美濱區的多功能棒球場， 坐落於幕張新都心的幕張海濱公園F區塊， 與幕張展覽館相鄰。 此球場於1990年落成啟用， 目前為日本職棒千葉羅德海洋的主場， 使用人工草坪。 它曾是2010年國民體育大會的主場地， 用於主持該屆大會的開幕式。 自2016年12月1日起， 網路公司ZOZO取得冠名權， 另名為ZOZO海洋球場（ZOZOマリンスタジアム， ZOZO Marine Stadium）。 歷史 1988年1月30日正式動工， 千葉市政府邀請在地企業一共49間公司共同出資成立「千葉海洋球場株式會社」， 最終在1990年2月22日完工， 總共耗資了133億日幣。 1990年3月24日舉行職棒熱身賽， 也是千葉海洋球場自啟用後的首場職棒賽事， 由讀賣巨人隊對戰羅德獵戶座隊。"
+      "en": "The stadium opened in 1990 on reclaimed land in the Makuhari new city, and its first headline act was Madonna, not a pitcher. Lotte moved in for the 1992 season, renaming the team the Marines and tying it to Chiba. Salt air has aged the structure, and the city is planning a replacement nearby with a target of around 2034.",
+      "zh": "球場 1990 年在幕張新都心的填海地啟用，首場大型活動不是球賽，而是瑪丹娜演唱會。1992 年羅德遷入並改名「千葉羅德海洋」，從此扎根千葉。長年受海風鹽分侵蝕，市政府已著手規劃在附近另建新球場，目標約 2034 年完成。"
     },
     "architecture": {
-      "en": "It is primarily used for baseball games, and is the home field of the Chiba Lotte Marines.",
-      "zh": "若不冠上地名， 亦有被以省略的形式通稱為海洋球場（マリンスタジアム）、Mari-Sta（マリスタ）， 或者是千葉海洋（千葉マリン）、Marine（マリン）。 因球場現冠名為「ZOZO海洋球場」（ZOZOマリンスタジアム）而略稱為ZOZO Marine（ゾゾマリン）。"
+      "en": "It is a tall circular bowl with artificial turf, standing a short walk from Tokyo Bay. Gusts swirl over the rim and can bend a breaking ball or push a routine fly in unexpected directions, and the scoreboard wind reading is part of the show. Listed capacity is 29,635.",
+      "zh": "高聳的圓形看台搭配人工草皮，離東京灣只有幾步路。海風翻過看台後在場內打轉，變化球的軌跡和高飛球的落點都可能走樣，大螢幕上的風速數字成了觀戰重點。登錄容量 29,635 人。"
     },
     "moments": {
-      "en": "One of the stadium's most notable baseball events was on April 10, 2022, when Chiba Lotte Marines pitcher Rōki Sasaki threw a perfect game, the 16th perfect game in NPB history.",
-      "zh": "千葉海洋球場（日語：千葉マリンスタジアム／ちばマリンスタジアム， 羅馬化：Chiba Marin Sutajiamu， 英語：Chiba Marine Stadium）是位於日本千葉縣千葉市美濱區的多功能棒球場， 坐落於幕張新都心的幕張海濱公園F區塊， 與幕張展覽館相鄰。 此球場於1990年落成啟用， 目前為日本職棒千葉羅德海洋的主場， 使用人工草坪。 它曾是2010年國民體育大會的主場地， 用於主持該屆大會的開幕式。 自2016年12月1日起， 網路公司ZOZO取得冠名權， 另名為ZOZO海洋球場（ZOZOマリンスタジアム， ZOZO Marine Stadium）。 若不冠上地名， 亦有被以省略的形式通稱為海洋球場（マリンスタジアム）、Mari-Sta（マリスタ）， 或者是千葉海洋（千葉マリン）、Marine（マリン）。 因球場現冠名為「ZOZO海洋球場」（ZOZOマリンスタジアム）而略稱為ZOZO Marine（ゾゾマリン）。"
+      "en": "Game 1 of the 2005 Japan Series was called in the seventh inning when sea fog swallowed the outfield, with the Marines far ahead of Hanshin on their way to a sweep. On April 10, 2022, Roki Sasaki, just 20, threw a perfect game against Orix with 19 strikeouts, including 13 in a row.",
+      "zh": "2005 年日本大賽第 1 戰，濃霧從海上湧入，比賽在第 7 局提前結束，大幅領先的羅德最後橫掃阪神。2022 年 4 月 10 日，20 歲的佐佐木朗希對歐力士投出完全比賽，單場 19 次三振，其中連續 13 人遭到三振。"
     },
     "homeTeam": {
-      "en": "Chiba Lotte Marines list ZOZO Marine Stadium as a primary home ballpark in the NPB.",
-      "zh": "千葉羅德海洋以ZOZO海洋球場作為NPB的主要主場之一。"
+      "en": "Marines supporters are known for one of the most coordinated cheering sections in Japan, jumping and singing from the right-field stands with few noisemakers needed. The black, white and pinstriped look is instantly recognisable. Taiwanese right-hander Chuang Sheng-hsiung starred for the franchise in its earlier Orions era.",
+      "zh": "羅德右外野應援團以整齊劃一聞名日本，全場跟著跳躍、合唱，氣勢像足球看台。黑白配色與直條紋球衣辨識度很高。台灣投手莊勝雄在前身獵戶座時代就是隊上主力，是早期旅日球員的代表之一。"
     },
     "visiting": {
-      "en": "In addition to the April 13 concert being the big opening event for the stadium, it was also the first date of Madonna’s tour itself. The April 13 show was marred by heavy rain, thunder, lightning, and high winds, which led to the production being drastically scaled back; this was documented on the tour documentary film, Madonna: Truth or Dare, where it appears the weather did not prevent her audience’s enjoyment that evening.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達千葉。"
+      "en": "Take the JR Keiyo Line from Tokyo to Kaihin-Makuhari, then walk about fifteen minutes or hop on a stadium bus. The simmered offal stew (motsu-ni) is the concourse favourite. Bring a windbreaker even in warmer months, and check whether fireworks follow the game before racing to the station.",
+      "zh": "從東京站搭 JR 京葉線到「海濱幕張站」，步行約 15 分鐘或轉乘球場巴士。場內名物是燉內臟「もつ煮」。海邊風大，天氣暖也建議帶防風外套；雨天撐傘很吃力，改穿雨衣較方便。贏球後常有活動，回程可錯開人潮再走。"
     }
   }
 }

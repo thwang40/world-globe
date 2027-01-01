@@ -2,29 +2,29 @@
   "stadiumId": "npb-kyocera",
   "sources": [
     "https://en.wikipedia.org/wiki/Kyocera_Dome_Osaka",
-    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B7%A8%E8%9B%8B"
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B7%A8%E8%9B%8B",
+    "https://www.buffaloes.co.jp/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "Opened in 1997, the stadium was the home field of the Osaka Kintetsu Buffaloes.",
-      "zh": "大阪巨蛋（日語：大阪ドーム／おおさかドーム， 羅馬化：Ōsaka Dōmu， 英語：Osaka Dome）， 是日本一座多用途室內體育館， 位於日本大阪府大阪市西區， 於1997年落成啟用， 為日本職棒重要的棒球場之一， 目前為歐力士野牛的主場；但每年夏季甲子園進行時， 阪神虎會借用此場地作為該隊的暫時主場。 除了棒球以外， 也是關西地區舉辦大型音樂會、其他體育賽事及集會的地點之一。"
+      "en": "Osaka Dome opened in 1997 in Nishi Ward, giving the Kintetsu Buffaloes an indoor home after years at Fujiidera. Kyocera bought the naming rights in 2006. Following the 2004-05 merger of Kintetsu and the Orix BlueWave, it became the main base of the combined Orix Buffaloes, while Hanshin borrows it when high-school baseball occupies Koshien.",
+      "zh": "大阪巨蛋 1997 年在西區啟用，讓近鐵猛牛從藤井寺球場搬進室內。2006 年起由京瓷冠名。近鐵與歐力士藍浪合併後，這裡成為歐力士猛牛的主要主場；甲子園舉行高中大賽期間，阪神虎也會借用。"
     },
     "architecture": {
-      "en": "The Kyocera Dome Osaka (京セラドーム大阪, Kyōsera Dōmu Ōsaka), officially the Osaka Dome (大阪ドーム, Ōsaka Dōmu), is a baseball stadium located in Osaka, Osaka Prefecture, Japan. Prior to the Osaka Dome opening, the Buffaloes played their home games at Fujiidera Stadium. The Hanshin Tigers also use the stadium as their \"home field\" for their season openers and their home games in August because their stadium, Koshien Stadium, is used for high school baseball tournaments during those periods.",
-      "zh": "大阪巨蛋亦為日本「五大巨蛋」之一， 其他4者為東京巨蛋、福岡巨蛋、名古屋巨蛋、札幌巨蛋。 歷史 根據售出後的設施命名權， 自2006年7月1日起改稱為「京瓷巨蛋大阪」（日語：京セラドーム大阪／きょうセラドームおおさか， 羅馬化：Kyōsera Dōmu Ōsaka， 英語：Kyocera Dome Osaka）。"
+      "en": "The silver exterior looks like a landed spacecraft, and inside a high ceiling hangs ringed structures that a towering fly can occasionally reach, triggering special ground rules. The floor is artificial turf and can be reconfigured for concerts. Baseball capacity is listed at 36,220, with shops and dining built into the lower levels.",
+      "zh": "銀色外觀像一艘降落的飛碟，室內挑高的天花板懸著環狀構造，極高的飛球偶爾會打到，因此另有場地規則。場地鋪人工草皮，可配合演唱會改裝。棒球容量登錄為 36,220 人，低樓層還有商場與餐廳。"
     },
     "moments": {
-      "en": "Opened in 1997, the stadium was the home field of the Osaka Kintetsu Buffaloes. In 2005, the stadium became one of the homes of the Orix Buffaloes, a result of the merger between the Orix BlueWave and Osaka Kintetsu Buffaloes.",
-      "zh": "大阪巨蛋（日語：大阪ドーム／おおさかドーム， 羅馬化：Ōsaka Dōmu， 英語：Osaka Dome）， 是日本一座多用途室內體育館， 位於日本大阪府大阪市西區， 於1997年落成啟用， 為日本職棒重要的棒球場之一， 目前為歐力士野牛的主場；但每年夏季甲子園進行時， 阪神虎會借用此場地作為該隊的暫時主場。 除了棒球以外， 也是關西地區舉辦大型音樂會、其他體育賽事及集會的地點之一。 大阪巨蛋亦為日本「五大巨蛋」之一， 其他4者為東京巨蛋、福岡巨蛋、名古屋巨蛋、札幌巨蛋。"
+      "en": "On September 26, 2001, Kintetsu pinch-hitter Hirotoshi Kitagawa hit a walk-off grand slam that overturned the game and clinched the pennant. Masataka Yoshida's two-run walk-off won Game 5 of the 2022 Japan Series for Orix. In 2023 Hanshin took Game 7 here, ending a 38-year wait for a championship.",
+      "zh": "2001 年 9 月 26 日，近鐵代打北川博敏敲出再見逆轉滿貫全壘打，當場打下聯盟冠軍。2022 年日本大賽第 5 戰，吉田正尚的兩分再見砲替歐力士扳回氣勢。2023 年阪神虎在此拿下第 7 戰，結束 38 年的日本一等待。"
     },
     "homeTeam": {
-      "en": "Orix Buffaloes list Kyocera Dome Osaka as a primary home ballpark in the NPB.",
-      "zh": "歐力士猛牛以京瓷大阪巨蛋作為NPB的主要主場之一。"
+      "en": "Orix rose from years in the second division to win three straight Pacific League pennants from 2021 to 2023, powered by ace Yoshinobu Yamamoto before he left for Los Angeles. The club carries both the Kintetsu and BlueWave heritage, and sometimes revives those old uniforms on throwback nights in Osaka and Kobe.",
+      "zh": "歐力士走出多年低潮，2021 到 2023 年洋聯三連霸，王牌山本由伸是當時的核心，之後轉戰洛杉磯道奇。球團同時承接近鐵與藍浪兩段歷史，復刻主題日常讓大阪、神戶的老球迷重溫舊球衣。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Osaka on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達大阪。"
+      "en": "Dome-mae Chiyozaki on the Osaka Metro Nagahori Tsurumi-ryokuchi Line and Dome-mae on the Hanshin Namba Line are both right beside the building; JR Taisho is a short walk. Namba is only minutes away, so save room for takoyaki afterwards. Being indoors, it is a safe pick for rainy-season travel.",
+      "zh": "大阪地鐵長堀鶴見綠地線「巨蛋前千代崎站」與阪神難波線「巨蛋前站」出站即到，JR 環狀線「大正站」走路也不遠。離難波很近，賽後可以去吃章魚燒。室內球場不怕下雨，梅雨季排行程最安心。"
     }
   }
 }

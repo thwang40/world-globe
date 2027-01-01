@@ -2,30 +2,29 @@
   "stadiumId": "mlb-wrigley",
   "sources": [
     "https://en.wikipedia.org/wiki/Wrigley_Field",
-    "https://zh.wikipedia.org/wiki/%E7%91%9E%E6%A0%BC%E5%88%A9%E5%A0%B4",
+    "https://www.mlb.com/cubs/ballpark",
     "https://zh.wikipedia.org/wiki/%E7%91%9E%E6%A0%BC%E5%88%A9%E7%90%83%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "It first opened in 1914 as Weeghman Park for Charles Weeghman's Chicago Whales of the Federal League, which folded after the 1915 baseball season.",
-      "zh": "瑞格利球場 1914 年啟用， 小熊自 1916 年起在此比賽。 外野牆爬滿常春藤， 中外野仍保留人工翻牌計分板， 球場就落在芝加哥市區街廓裡。 It first opened in 1914 as Weeghman Park for Charles Weeghman's Chicago Whales of the Federal League, which folded after the 1915 baseball season."
+      "en": "Lunch-counter magnate Charles Weeghman hired architect Zachary Taylor Davis to build a home for his Federal League Chicago Whales, and it opened in 1914 as Weeghman Park. When that league folded, Weeghman’s group bought the Cubs and moved them in for 1916. Chewing-gum maker William Wrigley Jr. took control, and the present name followed in the 1920s. Night baseball waited until 1988; a long privately funded restoration began in 2014, and National Historic Landmark status came in 2020.",
+      "zh": "餐飲業者威格曼請建築師戴維斯替他旗下聯邦聯盟的芝加哥鯨魚隊蓋球場，1914年以Weeghman Park之名啟用。聯邦聯盟解散後，威格曼等人買下小熊，1916年搬進來。口香糖大亨威廉·瑞格利日後掌控球隊，1920年代改用現名。直到1988年才裝燈打夜賽；2014年起展開長達數年的民資整修，2020年獲指定為美國國家歷史名勝。"
     },
     "architecture": {
-      "en": "Wrigley Field () is a ballpark on the North Side of Chicago, Illinois, United States. It was named Cubs Park from 1920 to 1926, before changing its name to Wrigley Field in 1927. The stadium currently seats 41,649 people.",
-      "zh": "Wrigley Field () is a ballpark on the North Side of Chicago, Illinois, United States. It is the home ballpark of Major League Baseball's Chicago Cubs, one of the city's two MLB franchises."
+      "en": "Brick outfield walls wrapped in Boston ivy, first planted in 1937 under Bill Veeck, share the skyline with a center-field scoreboard still turned by hand. The red marquee at Clark and Addison is a city landmark of its own. Apartment rooftops across Waveland and Sheffield act as extra grandstands. Wind off Lake Michigan can turn a deep fly into an out or a street-clearing homer. Listed capacity is 41,649.",
+      "zh": "1937年在比爾·維克主持下種植的爬牆虎覆滿外野磚牆，中外野計分板至今仍靠人工翻牌。Clark與Addison街口的紅色看板本身就是城市地標。Waveland與Sheffield兩條街對面的公寓屋頂成了場外看台。密西根湖吹來的風向，能讓深遠飛球變成接殺，也能送出飛越街道的全壘打。登錄容量41,649人。"
     },
     "moments": {
-      "en": "The Cubs played their first home game at the park on April 20, 1916, defeating the Cincinnati Reds 7–6 in 11 innings.",
-      "zh": "瑞格利球場 1914 年啟用， 小熊自 1916 年起在此比賽。 外野牆爬滿常春藤， 中外野仍保留人工翻牌計分板， 球場就落在芝加哥市區街廓裡。 It first opened in 1914 as Weeghman Park for Charles Weeghman's Chicago Whales of the Federal League, which folded after the 1915 baseball season."
+      "en": "Babe Ruth’s disputed “called shot” came here in the 1932 World Series. Gabby Hartnett’s twilight homer in 1938 swung a pennant race, and 20-year-old Kerry Wood struck out 20 Astros in May 1998. Cubs fans waited longest for October 22, 2016, when a victory over the Dodgers sent the club to its first World Series since 1945; the title followed in Cleveland, ending a drought dating to 1908.",
+      "zh": "1932年世界大賽，貝比·魯斯在此打出爭議至今的「預告全壘打」。1938年哈特奈特在暮色中轟出扭轉封王戰局的一擊；1998年5月，20歲的凱瑞·伍德單場三振太空人20次。球迷等最久的是2016年10月22日：擊敗道奇後，小熊自1945年以來首度挺進世界大賽，隨後在克里夫蘭奪冠，終結自1908年起的冠軍荒。"
     },
     "homeTeam": {
-      "en": "Chicago Cubs list Wrigley Field as a primary home ballpark in the MLB.",
-      "zh": "芝加哥小熊以瑞格利球場作為MLB的主要主場之一。"
+      "en": "The Cubs are one of the National League’s oldest franchises, and generations of near misses made them baseball’s most affectionate hard-luck story. Ernie Banks, “Mr. Cub,” popularized the phrase “Friendly Confines”; Ron Santo, Billy Williams, Ferguson Jenkins and Ryne Sandberg deepened the bond. A white flag with a blue W rises after wins, fans sing “Go, Cubs, Go,” and the park was chosen to host the 2027 All-Star Game, subject to labor talks.",
+      "zh": "小熊是國聯歷史最悠久的球隊之一，數代球迷一次次功虧一簣，讓它成為棒球界最惹人憐愛的苦情代表。「小熊先生」厄尼·班克斯讓「友善的球場」（Friendly Confines）稱號深入人心，桑托、比利·威廉斯、詹金斯與桑柏格更加深羈絆。贏球後升起藍色W白旗、全場合唱《Go, Cubs, Go》；本場並獲選主辦2027年明星賽（仍視勞資協議而定）。"
     },
     "visiting": {
-      "en": "The stadium is situated in a primarily residential neighborhood without parking lots, and spectators have views from the rooftops behind the outfield.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達芝加哥。"
+      "en": "Take the CTA Red Line to Addison; the platform is steps from the park, and walking on to Sheridan can beat the postgame queue. Buses 22 Clark and 152 Addison also stop nearby, while parking is scarce and costly. Order a Chicago-style dog without ketchup, pair it with Old Style, and wear layers for lake wind. Bleachers are first come within the section, so line up early. Tours cover the dugouts, and Gallagher Way offers pregame space.",
+      "zh": "搭CTA芝加哥捷運紅線到Addison站，出站幾步就是球場；散場人潮多時，往北走到Sheridan站常更快。公車22路Clark與152路Addison也可到，停車位稀少又貴。點一份不加番茄醬的芝加哥熱狗配Old Style啤酒；湖風偏涼，帶件外套。外野bleachers區不劃位，想坐前排要早排隊。另有可走進球員休息區的導覽，賽前可在Gallagher Way廣場休息。"
     }
   }
 }

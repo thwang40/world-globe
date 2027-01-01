@@ -1,30 +1,30 @@
 {
   "stadiumId": "cpbl-hualien",
   "sources": [
-    "https://en.wikipedia.org/wiki/Hualien_Baseball_Stadium",
-    "https://zh.wikipedia.org/wiki/%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%AB%8B%E5%BE%B7%E8%88%88%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E8%8A%B1%E8%93%AE%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.weichuan-dragons.com/",
+    "https://www.cpbl.com.tw"
   ],
-  "short": true,
   "sections": {
     "history": {
-      "en": "Hualien Baseball Stadium (Chinese: 花蓮縣立德興棒球場; pinyin: Huālián Xiànlì Déxìng Bàngqiúchǎng) is a baseball stadium located in Hualien City, Hualien County, Taiwan. Although it is relatively new compared to some other stadiums, its capacity and location do not allow frequent professional use, even though many baseball players came from this region. Hualien Stadium is one of the very few stadiums that, instead of the usual outfield grandstand, have a grassed slope around the outfield as the spectators area.",
-      "zh": "鄰近地標：花蓮港天宮、德興運動公園、花蓮縣私立四維高級中學、國福棒壘球場 介紹 花蓮德興球場以前僅是簡陋的一般棒/壘球場；經過花蓮縣政府在2001年為了舉辦全中運而整建德興運動公園後， 遂有新穎的棒球場出現。 在德興運動公園外的美崙溪河畔上， 有幾個供一般球隊與民眾使用的簡易壘球場。 這座球場是臺灣少數有設置圍圈式牛棚的棒球場， 並已改建室內牛棚等設施。 外野看臺區無座位席的設置， 而是由一片草坪座落， 與羅東棒球場同。"
+      "en": "Hualien Baseball Stadium opened in 2001 beside the Pacific coastal plain, giving eastern Taiwan a pro-quality diamond for national tournaments. Wei Chuan Dragons schedule eastern homestands here so fans avoid the cross-island drive to Taipei every month.",
+      "zh": "花蓮棒球場2001年啟用，坐擁東部海岸平原，是東部少數符合職棒規模的場地。味全龍安排東部主場，減少球迷每月翻山到北部。"
     },
     "architecture": {
-      "en": "Hualien Baseball Stadium (Chinese: 花蓮縣立德興棒球場; pinyin: Huālián Xiànlì Déxìng Bàngqiúchǎng) is a baseball stadium located in Hualien City, Hualien County, Taiwan.",
-      "zh": "球場資訊 座落地址：花蓮縣花蓮市達固湖灣大路1號 觀眾席數：5,500席（內野） 左外野：320英尺（98米） 中外野：400英尺（120米） 右外野：320英尺（98米） 擁有各型車輛免費停車場。"
+      "en": "Capacity near 5,500 in a breezy open bowl—Pacific wind can knock down routine fly balls toward left-center. Lighting is adequate for CPBL night standards but fans notice salt air on metal bleachers.",
+      "zh": "容量約5,500席，海風常從左中外野灌入，仰泳飛球可能被吹回場內。照明達職棒夜間需求，金屬看台帶有鹽分黏手感。"
     },
     "moments": {
-      "en": "Hualien Baseball Stadium (Chinese: 花蓮縣立德興棒球場; pinyin: Huālián Xiànlì Déxìng Bàngqiúchǎng) is a baseball stadium located in Hualien City, Hualien County, Taiwan. Although it is relatively new compared to some other stadiums, its capacity and location do not allow frequent professional use, even though many baseball players came from this region.",
-      "zh": "花蓮縣立德興棒球場， 簡稱為花蓮棒球場， 或德興棒球場， 是位於臺灣花蓮縣花蓮市的一座棒球場， 2001年落成啟用至今， 並於2015、2017、2019整修球場設施。 因該球場逐漸用於中華職棒大聯盟賽事， 縣政府向中央爭取1億5000萬元整修， 2026年完工， 截至2026年5月20日止， 中華職棒在花蓮已賽111場。"
+      "en": "U23 and amateur national camps used Hualien’s quiet mornings before Dragons weekend series brought Taipei media trucks over Suhua Highway.",
+      "zh": "國手青訓營常在晨霧中練球；龍隊週末賽則讓媒體車隊跨海隧道後首次在東部夜拍。"
     },
     "homeTeam": {
-      "en": "Wei Chuan Dragons list Hualien Baseball Stadium as a primary home ballpark in the CPBL.",
-      "zh": "味全龍以花蓮棒球場作為CPBL的主要主場之一。"
+      "en": "Wei Chuan markets Hualien as an eastern heritage gate—smaller capacity but emotional for local Little League families who see CPBL stars on home soil.",
+      "zh": "味全把花蓮當東部門戶，容量不大卻讓在地少棒家庭第一次在平日晚間看到職棒主力。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Hualien on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達花蓮。"
+      "en": "TRA Hualien Station plus local buses reach the park; Taroko Highway traffic can delay Friday arrivals. Seafood vendors and mochi shops surround the gates. Outfield line seats cool with ocean breeze; bring a jacket after the ninth on spring nights.",
+      "zh": "臺鐵花蓮站轉市區公車可到，週五蘇花改或玉蘭線車潮可能遲到。攤販海鮮、麻糬居多。外野席受海風，春季九局後要加外套。"
     }
   }
 }

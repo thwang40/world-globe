@@ -24,7 +24,6 @@ def load_story(stadium_id):
         raise SystemExit(f"no sections in {path}")
     return {
         "sources": raw.get("sources") or [],
-        "short": bool(raw.get("short")),
         "sections": sections,
     }
 
@@ -37,11 +36,11 @@ def main():
         return
     payload = json.loads(OUT.read_text(encoding="utf-8"))
     for stadium in payload["stadiums"]:
-        stadium["fullStory"] = load_story(stadium["id"])
+        stadium.pop("fullStory", None)
+        stadium["detail"] = load_story(stadium["id"])
     validate_stadium_stories(payload["stadiums"], sport_label="baseball")
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    short_n = sum(1 for s in payload["stadiums"] if s.get("fullStory", {}).get("short"))
-    print("merged", len(payload["stadiums"]), "stadiums", "short", short_n)
+    print("merged", len(payload["stadiums"]), "stadiums with detail")
 
 
 if __name__ == "__main__":

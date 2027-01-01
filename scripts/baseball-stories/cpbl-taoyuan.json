@@ -1,30 +1,30 @@
 {
   "stadiumId": "cpbl-taoyuan",
   "sources": [
-    "https://en.wikipedia.org/wiki/Rakuten_Taoyuan_Baseball_Stadium",
-    "https://zh.wikipedia.org/wiki/%E6%A8%82%E5%A4%A9%E6%A1%83%E5%9C%92%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E6%A8%82%E5%A4%A9%E6%A1%83%E5%9C%92%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.rakutenmonkeys.com/",
+    "https://www.cpbl.com.tw"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The Rakuten Taoyuan Baseball Stadium (Chinese: 樂天桃園棒球場), originally known as Taoyuan International Baseball Stadium (桃園國際棒球場) until Rakuten acquired the naming rights in 2022, is a multi-use stadium located in Taoyuan City, Taiwan.",
-      "zh": "歷史 2008年12月24日， 此球場正式動工。 2009年12月12日， 球場正式完工， 隔日正式啟用。 12月28日， 舉辦2009年美津濃盃全國成棒年度盟主爭霸賽， 也是該球場的第一場比賽。 10月19日， 職棒總冠軍賽第一次在此進行， 由兄弟象以3比0擊敗興農牛。 2011年1月6日， Lamigo桃猿開始認養此球場。 2012年10月16日， 外野看臺在總冠軍賽正式啟用。 在Lamigo桃猿落實單一主場制、和革新加油應援方式下， 桃園棒球場已經成為全臺灣看球環境優質的棒球場， 不僅看臺環境整潔， 還大手筆改建一、三壘側球員休息室上方的應援舞臺， 更新播音設備， 增建DJ室， 讓球團在2014年球季， 實施全猿主場， 內野下層看臺依照至舞臺的距離分為熱區和非熱區， 並以平日及假日為區別實施差異票價， 另外客隊後援會移至右外野看臺。"
+      "en": "Rakuten Taoyuan Baseball Stadium opened in 2009 when the Lamigo/Monkeys franchise committed to a custom home in Taoyuan County. The park replaced leased municipal fields as the club’s brand center, later painted in Rakuten red and hosting Japan Series–style cheer under new ownership. Dome discussions occasionally swirl, but the open bowl still defines Monkeys home identity.",
+      "zh": "樂天桃園棒球場2009年啟用，猿人／桃猿隊決定在桃園縣自置主場，告別租用市立場地時代。後來換上樂天紅視覺與日式應援元素。雖曾討論巨蛋化，迄今仍是一座開放式主場，是中職桃園品牌核心。"
     },
     "architecture": {
-      "en": "The Rakuten Taoyuan Baseball Stadium (Chinese: 樂天桃園棒球場), originally known as Taoyuan International Baseball Stadium (桃園國際棒球場) until Rakuten acquired the naming rights in 2022, is a multi-use stadium located in Taoyuan City, Taiwan.",
-      "zh": "2022年由樂天集團冠名為「樂天桃園棒球場」， 並於本壘後方設置「尊猿席」， 將座椅改建為日本樂天生命球場同款座椅並於一壘上方看臺設置「團猿席」。 2023年於左外野看臺設置「大樂放鬆區」， 設有草坪區及野餐區。 2023年底斥資1. 2億進行「場地排水及噴灌系統改善」、「夜間照明系統優化」及「外野看臺地坪及座椅更新」等三大工程， 外野看臺座椅全面更新採用樂天桃猿代表色樂天紅。 國外樂團/團體 槍與玫瑰 Not in This Lifetime Tour（2018年11月17日） BTS防彈少年團「愛自己世界巡迴演唱會」（2018年12月8日・12月9日） 跨年晚會 2026桃園跨年晚會（2025年12月31日） 男歌手 林俊傑「JJ20世界巡迴演唱會」（2022年12月3日、2022年12月4日） 女歌手 杜娃·黎波 Radical Optimism Tour （2024年11月20日） 非運動賽事特殊紀錄 第一個紀錄 第一組在此開唱的獨立樂團：滅火器樂團（2016年11月5日， 《2016 「ON FIRE DAY：繼續向前行」萬人棒球場演唱會 》） 第一組在此開唱的流行樂團：五月天（2017年12月23日─2018年1月7日， 《人生無限公司世界巡迴演唱會 MAYDAY LIFE TOUR》桃園場次， 夏普冠名贊助） 第一組在此開唱的國外樂團：槍與玫瑰（2018年11月17日， 《NOT IN THIS LIFETIME演唱會 》） 第一組在此開唱的韓國團體：BTS防彈少年團（2018年12月8、9日， 《BTS WORLD TOUR LOVE YOURSELF in TAOYUAN)》） 爭議 方位設計錯誤 桃園國際棒球場在規劃時出現球場外野朝向偏西邊的設計錯誤， 外野應朝向東北或東南， 避免朝向西邊是棒球場設計的基本常識。 桃園縣政府教育處表示， 因怕全壘打造成球落在領航北路而影響行車安全， 決議將球場方位採「坐南南東朝北北西」方向設計。 但此方位設計並不符合《中華民國棒球規則》1. 04中「自本壘經由投手板至二壘， 此一直線應以朝東北東方向為宜」；最終球場仍設計為朝北北西方向， 而非棒球規則中朝東北東方向。"
+      "en": "Listed capacity is 18,000 with a party deck beyond left field that became the model for CPBL picnic seating. Outfield is roomy; night lights attract moths on humid June starts. The main video board sits above third base, synchronized with oendan brass-and-drum tunnels.",
+      "zh": "容量約18,000席，左外野派對看台開創中職野餐式觀賽風潮。外野寬敞，梅雨季夜場燈光常引来蛾類。三壘上方大螢幕與樂天応援團銅管鼓陣連動，成主場儀式感來源。"
     },
     "moments": {
-      "en": "國外樂團/團體 槍與玫瑰 Not in This Lifetime Tour（2018年11月17日） BTS防彈少年團「愛自己世界巡迴演唱會」（2018年12月8日・12月9日） 跨年晚會 2026桃園跨年晚會（2025年12月31日） 男歌手 林俊傑「JJ20世界巡迴演唱會」（2022年12月3日、2022年12月4日） 女歌手 杜娃·黎波 Radical Optimism Tour （2024年11月20日） 非運動賽事特殊紀錄 第一個紀錄 第一組在此開唱的獨立樂團：滅火器樂團（2016年11月5日， 《2016 「ON FIRE DAY：繼續向前行」萬人棒球場演唱會 》） 第一組在此開唱的流行樂團：五月天（2017年12月23日─2018年1月7日， 《人生無限公司世界巡迴演唱會 MAYDAY LIFE TOUR》桃園場次， 夏普冠名贊助） 第一組在此開唱的國外樂團：槍與玫瑰（2018年11月17日， 《NOT IN THIS LIFETIME演唱會 》） 第一組在此開唱的韓國團體：BTS防彈少年團（2018年12月8、9日， 《BTS WORLD TOUR LOVE YOURSELF in TAOYUAN)》） 爭議 方位設計錯誤 桃園國際棒球場在規劃時出現球場外野朝向偏西邊的設計錯誤， 外野應朝向東北或東南， 避免朝向西邊是棒球場設計的基本常識。",
-      "zh": "國外樂團/團體 槍與玫瑰 Not in This Lifetime Tour（2018年11月17日） BTS防彈少年團「愛自己世界巡迴演唱會」（2018年12月8日・12月9日） 跨年晚會 2026桃園跨年晚會（2025年12月31日） 男歌手 林俊傑「JJ20世界巡迴演唱會」（2022年12月3日、2022年12月4日） 女歌手 杜娃·黎波 Radical Optimism Tour （2024年11月20日） 非運動賽事特殊紀錄 第一個紀錄 第一組在此開唱的獨立樂團：滅火器樂團（2016年11月5日， 《2016 「ON FIRE DAY：繼續向前行」萬人棒球場演唱會 》） 第一組在此開唱的流行樂團：五月天（2017年12月23日─2018年1月7日， 《人生無限公司世界巡迴演唱會 MAYDAY LIFE TOUR》桃園場次， 夏普冠名贊助） 第一組在此開唱的國外樂團：槍與玫瑰（2018年11月17日， 《NOT IN THIS LIFETIME演唱會 》） 第一組在此開唱的韓國團體：BTS防彈少年團（2018年12月8、9日， 《BTS WORLD TOUR LOVE YOURSELF in TAOYUAN)》） 爭議 方位設計錯誤 桃園國際棒球場在規劃時出現球場外野朝向偏西邊的設計錯誤， 外野應朝向東北或東南， 避免朝向西邊是棒球場設計的基本常識。"
+      "en": "Monkeys three-peats and Taiwan Series sweeps turned Qingpu into a red ocean. Ayumu Ishikawa-era starts and 2020s Rakuten post-season comebacks rank among the loudest Asian winter nights in an open-air CPBL park.",
+      "zh": "桃猿三連霸與總冠軍掃冠賽，讓青埔變成紅色應援海。石川歩、樂天接手後的季後賽逆轉，都是開放式中職場館難忘夜。"
     },
     "homeTeam": {
-      "en": "Rakuten Monkeys list Rakuten Taoyuan Baseball Stadium as a primary home ballpark in the CPBL.",
-      "zh": "樂天桃猿以樂天桃園棒球場作為CPBL的主要主場之一。"
+      "en": "The Rakuten Monkeys schedule most home games here, importing Japanese cheering culture while keeping Taoyuan school-night promotions. Capacity 18,000 scales with inflatable tunnels, princess nights, and mascot races between innings.",
+      "zh": "樂天桃猿主場賽事多在這裡，引進日本式應援與桃園在地的學童夜。18,000席搭配鯨魚炮、主題夜與跑壘，節奏由球隊主導。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Taoyuan on peak weekends.",
-      "zh": "停車位嚴重不足 兼任桃園棒球委員會主任委員的縣議員徐景文說， 桃園國際棒球場興建之初， 最讓人詬病的就是沒有進行交通影響評估， 可容納一萬二千人的球場， 竟只有一百多個停車格， 以致民眾只能把車子停在球場周邊道路。 立委黃仁杼抨擊朱立倫花了10億蓋青埔棒球場， 卻不公佈工程細項讓議員監督， 「工作人員停車都不夠了， 看球賽的車要停到哪裡？ 」 球場紀錄 首位紀錄 其他 第一場滿場比賽：中華職棒21年第2場例行賽， 觀場人數為1. 2萬人。"
+      "en": "Taoyuan Metro Airport Line Qingpu Station is the usual rail stop, with buses across Qingpu and Bade toward the stadium. High-Speed Rail Taoyuan Station offers occasional event shuttles on marquee weekends. Local fried food and takoyaki stands cluster at outfield gates; arrive early if you want left-field lawn spots.",
+      "zh": "機場捷運青埔站下車，再搭公車橫跨青埔、八德方向；重大賽事高鐵桃園站偶有接駁。外野門口油炸小吃與章魚燒攤多，想坐左外野草皮區要提早進場卡位。"
     }
   }
 }

@@ -2,29 +2,29 @@
   "stadiumId": "npb-rakuten",
   "sources": [
     "https://en.wikipedia.org/wiki/Rakuten_Mobile_Saikyo_Park_Miyagi",
-    "https://zh.wikipedia.org/wiki/%E5%AE%AE%E5%9F%8E%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E5%AE%AE%E5%9F%8E%E7%90%83%E5%A0%B4",
+    "https://www.rakuteneagles.jp/stadium/access/bus/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "It was built in 1950 to host amateur baseball and countryside NPB games. After the 2004 NPB realignment, Rakuten created a new NPB team to be based in Sendai and renovated Miyagi Stadium in several phases. In the outfield, two full-LED video boards were erected and the amusement park was built.",
-      "zh": "宮城球場位於日本宮城縣仙台市， 目前是日本職棒東北樂天金鷲的主球場， 於1950年開幕。 It was built in 1950 to host amateur baseball and countryside NPB games."
+      "en": "Miyagi Stadium opened in 1950 as a prefectural ground for amateurs and the occasional pro road show. Lotte borrowed it part-time from 1973 to 1977, after which it went quiet again. The arrival of the Rakuten Eagles in 2005 triggered years of phased renovation that turned a worn municipal park into one of Japan's liveliest.",
+      "zh": "宮城球場於 1950 年啟用，原本是縣營的業餘賽場，偶爾承接職棒地方賽。羅德獵戶座在 1973 到 1977 年把它當作半個主場，之後又沉寂多年。2005 年樂天金鷲加盟，球場分階段大改造，老舊的公營場地才搖身變成熱鬧的棒球樂園。"
     },
     "architecture": {
-      "en": "The 30,508-seat park is owned by the prefecture and operated by Rakuten, which has used it as the home field for the Tohoku Rakuten Golden Eagles of Nippon Professional Baseball (NPB) since 2005. Its symmetrical playing surface is the only all natural grass field in the Pacific League (PL). An amusement park, Smile Glico Park, is integrated into the stadium's left field seating and features a Ferris wheel and merry-go-round.",
-      "zh": "交通 JR東日本仙石線的宮城野原站位於宮城球場附近。"
+      "en": "The park is open to the sky with a symmetrical field of natural grass, unusual in the Pacific League. Behind left field stands a small amusement park with a 36-metre Ferris wheel and a merry-go-round, so children can ride while parents keep score. Listed capacity is 31,220, and the 2026 season brought the current name, Rakuten Mobile Saikyo Park Miyagi.",
+      "zh": "露天球場配上左右對稱的天然草皮，在洋聯相當少見。左外野後方是一座小型遊樂園，36 公尺高的摩天輪和旋轉木馬就在看台旁，大人記分、小孩搭設施兩不耽誤。官方容量 31,220 人，2026 年起名稱改為「樂天行動最強公園宮城」。"
     },
     "moments": {
-      "en": "In 1974, the Orions brought the stadium its first postseason games, however Japan Series games were not held in the stadium due to its relatively low seating capacity. The stadium hosted its first Climax Series and Japan Series in 2013, when the Eagles went on to win the championship.",
-      "zh": "The 30,508-seat park is owned by the prefecture and operated by Rakuten, which has used it as the home field for the Tohoku Rakuten Golden Eagles of Nippon Professional Baseball (NPB) since 2005."
+      "en": "The 1992 season brought the park its first All-Star Game. In November 2013 Masahiro Tanaka, who had gone 24-0 in the regular season, came out of the bullpen one day after a complete-game loss to close out Game 7 against the Giants. That gave the Eagles their first Japan Series title, celebrated in a region still recovering from the 2011 earthquake and tsunami.",
+      "zh": "1992 年這裡首度舉辦明星賽。2013 年 11 月日本大賽第 7 戰，例行賽 24 勝 0 敗的田中將大在前一天完投敗戰後，仍從牛棚登板守住勝利，擊敗巨人。金鷲拿下隊史第一座日本一，對仍在 311 震災重建中的東北意義非凡。"
     },
     "homeTeam": {
-      "en": "Tohoku Rakuten Golden Eagles list Rakuten Mobile Park Miyagi as a primary home ballpark in the NPB.",
-      "zh": "東北樂天金鷲以樂天行動最強公園宮城作為NPB的主要主場之一。"
+      "en": "The Eagles were created in the 2004 league shake-up and became a rallying point for the whole Tohoku region. Crimson is everywhere on game days, and jet balloons and fireworks mark good nights. Taiwanese reliever Sung Chia-hao spent many seasons in their bullpen, giving fans from Taiwan a familiar name to cheer.",
+      "zh": "金鷲誕生於 2004 年球界重整之後，是整個東北地區共同的球隊。比賽日放眼望去一片酒紅色，贏球夜常有煙火助興。台灣投手宋家豪在隊上牛棚效力多年，是不少台灣球迷關注樂天金鷲的理由。"
     },
     "visiting": {
-      "en": "With Major League Baseball stadiums as inspiration, the field was enlarged, the stadium's concourses were expanded, seating was updated, and its capacity was increased.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達仙台。"
+      "en": "Miyaginohara Station on the JR Senseki Line is about five minutes' walk, and a cheap game-day shuttle leaves from the east exit of Sendai Station. That makes a Shinkansen day trip from Tokyo realistic. Try grilled beef tongue and zunda (sweet edamame paste) desserts, and bring a warm layer because spring and autumn nights turn cold quickly.",
+      "zh": "搭 JR 仙石線到「宮城野原站」，出站走約 5 分鐘；比賽日也可從仙台站東口搭平價接駁巴士。東京搭新幹線當天來回很可行。球場美食推薦牛舌和毛豆泥甜點，春秋夜間降溫快，記得帶件外套。摩天輪需另付樂園入園費，人多時先去排隊。"
     }
   }
 }

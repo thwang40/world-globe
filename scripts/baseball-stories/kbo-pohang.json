@@ -2,29 +2,29 @@
   "stadiumId": "kbo-pohang",
   "sources": [
     "https://en.wikipedia.org/wiki/Pohang_Baseball_Stadium",
-    "https://zh.wikipedia.org/wiki/%E6%B5%A6%E9%A0%85%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E6%B5%A6%E9%A0%85%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://namu.wiki/w/%ED%8F%AC%ED%95%AD%20%EC%95%BC%EA%B5%AC%EC%9E%A5"
   ],
-  "short": true,
   "sections": {
     "history": {
-      "en": "Pohang Baseball Stadium is a baseball stadium in Pohang, South Korea. The stadium is currently being used as a second home of the KBO League team Samsung Lions.",
-      "zh": "浦項棒球場 2012 年啟用， 韓職將它列為三星獅的第二主場。 這裡的容量小於大邱三星獅棒球場。 浦項棒球場（韓語：포항야구장）， 是韓國的一座棒球場， 位於慶尚北道浦項市南區， 於2014年3月落成啟用， 為韓國職棒三星獅第二主場與二軍使用場地。"
+      "en": "The steel city on the east coast gained a full-size ballpark when Pohang Stadium opened in 2012. Samsung adopted it as a second home, bringing top-flight games to fans in North Gyeongsang who would otherwise travel to Daegu. Reserves and amateur tournaments fill much of the rest of the calendar.",
+      "zh": "東海岸的鋼鐵城市浦項在 2012 年啟用這座正規球場，三星獅把它定為第二主場，讓慶尚北道球迷不必跑大邱也看得到一軍比賽。其餘時間多供二軍與業餘賽事使用。"
     },
     "architecture": {
-      "en": "Pohang Baseball Stadium is a baseball stadium in Pohang, South Korea.",
-      "zh": "外部連結 浦項棒球場在臺灣棒球維基館上的頁面（繁體中文） Pohang Baseball Stadium is a baseball stadium in Pohang, South Korea."
+      "en": "This is a small, simple park with artificial turf, 99 metres to the corners and 122 to centre. Its charm is the outfield: a sloping lawn without numbered chairs, where families spread mats and chase home-run balls. Listed capacity is 12,000, so a Lions series feels packed quickly.",
+      "zh": "球場小而簡單，鋪人工草皮，兩翼 99 公尺、中外野 122 公尺。最大特色是沒有固定座位的外野草坡，一家人鋪野餐墊、追全壘打球的畫面很有味道。登錄容量 12,000 人，三星一來很容易坐滿。"
     },
     "moments": {
-      "en": "Pohang Baseball Stadium is a baseball stadium in Pohang, South Korea. The stadium is currently being used as a second home of the KBO League team Samsung Lions.",
-      "zh": "浦項棒球場 2012 年啟用， 韓職將它列為三星獅的第二主場。 這裡的容量小於大邱三星獅棒球場。"
+      "en": "On June 3, 2015, Lee Seung-yuop drove a pitch into the right-field lawn for the 400th home run of his KBO career, the first player to get there, and a scramble for the ball followed. Samsung won so often in Pohang around those years that fans dubbed it the \"promised land\".",
+      "zh": "2015 年 6 月 3 日，李承燁把球送進右外野草坡，成為韓職史上第一位生涯 400 轟的打者，觀眾一擁而上搶球。那幾年三星在浦項勝率奇高，球迷因此稱這裡是「應許之地」。"
     },
     "homeTeam": {
-      "en": "Samsung Lions list Pohang Baseball Stadium as a primary home ballpark in the KBO.",
-      "zh": "三星獅以浦項棒球場作為KBO的主要主場之一。"
+      "en": "When Samsung comes to town the Lions bring blue jerseys, cheerleaders and player songs to a much more intimate setting than Daegu. Only a few series are staged each year, sometimes none in a given stretch, so confirm the venue on the official schedule. The home dugout is on the first-base side.",
+      "zh": "三星獅移師浦項時，藍色球衣、啦啦隊和球員應援曲全部搬來，距離比大邱主場更親近。每年只排少數系列賽，行程也可能調整，請以官方賽程為準。主隊休息區在一壘側。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Pohang on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達浦項。"
+      "en": "KTX runs to Pohang Station; from there city bus 305 reaches the stadium stop beside Nam-gu Office in about 35 minutes, or take a taxi. From the express bus terminal the same route is much shorter. Visit Jukdo Market for raw fish soup (mulhoe), and check return trains before a night game.",
+      "zh": "搭 KTX 到「浦項站」後轉 305 號公車，在「南區廳（棒球場）」下車約 35 分鐘，趕時間可搭計程車；從高速巴士客運站搭同路線近得多。竹島市場的水拌生魚片很值得嘗，夜賽前先查好回程列車末班時間。"
     }
   }
 }

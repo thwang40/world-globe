@@ -1,30 +1,30 @@
 {
   "stadiumId": "cpbl-chiayi",
   "sources": [
-    "https://en.wikipedia.org/wiki/Chiayi_City_Municipal_Baseball_Stadium",
-    "https://zh.wikipedia.org/wiki/%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.unilions.com.tw/",
+    "https://www.cpbl.com.tw"
   ],
-  "short": true,
   "sections": {
     "history": {
-      "en": "The stadium was originally built in 1918 during the Taiwan under Japanese rule era and has been repeatedly refurbished.",
-      "zh": "嘉義市立棒球場是位於臺灣嘉義市東區山仔頂的一座公有棒球場， 嘉義市棒球場的前身為嘉義公園野球場， 戰後改稱嘉義中山公園棒球場， 啓用於日治時期1918年， 當時號稱為臺灣最好的公園棒球場， 也是中華職棒現今使用中歷史最悠久的比賽場地；近期改建工程則於1998年完成。 嘉義市棒球場旁就有嘉義BRT嘉義公園站與嘉義市公車行經， 且停車場可容納100輛遊覽車、588輛小客車及1050輛機車。 2020年嘉義市政府向教育部體育署爭取前瞻經費8500萬元， 加上市府自籌經費， 共投入1億2150萬元， 針對球場看臺與座椅的更新、天然草皮鋪設、場地排水改善及計分板更新等， 辦理嘉義市立棒球場軟硬體設備改善工程， 工程於4月底開工， 於同年12月完工。 滿場賽事 1998年9月18日， 改建後首度職棒比賽， 由兄弟象 V. S 和信鯨， 內野滿場（當時無外野觀眾席）。"
+      "en": "Chiayi City Municipal Baseball Stadium traces roots to Japanese-era grounds but lists 1918 for its modern municipal identity—one of Taiwan’s oldest continuously used baseball addresses. Uni-President Lions still schedule heritage homestands here for fans who remember the downtown bandstand atmosphere before ASPAC’s wetlands move.",
+      "zh": "嘉義市立棒球場源自日治時期場地，市府資料以1918年標示現行市立球場沿革，是臺灣最古老的棒球地址之一。統一獅在亞太主場時代仍保留嘉義懷舊主場檔，服務老球迷記憶中的市中心應援。"
     },
     "architecture": {
-      "en": "It is currently used for baseball games and was the home field for the Chinatrust Whales from 1998 to 2003.",
-      "zh": "2001年世界盃棒球賽使用嘉義市棒球場為比賽場地之一， 是此球場第一次舉辦國際賽事。 在2005年上半季加賽則是本球場擴建外野後第一次滿場。 2005年7月21日， 2005年上半季加賽， 由興農牛 V. S 誠泰COBRAS進行中華職棒16年上半季加賽， 當天進場觀眾人數11,000名（外野擴建後首次滿場） 2013年5月14日， 由義大犀牛 V. S 統一7-ELEVEn獅進行中華職棒24年一軍例行賽第72場次， 當天進場觀眾人數10,000名， 為嘉義市棒球場第三次滿場。"
+      "en": "Only about 10,000 seats fit in the tight city block; foul poles feel reachable for MLB-track sluggers. No roof—summer 3 p.m. starts are brutal, so CPBL favors 6 p.m. lights. Outfield alleys are short relative to straightaway center, rewarding Taiwanese-style gap shots.",
+      "zh": "容量約10,000席，夾在市區街廓，界外線距離短。無遮陽棚，下午場悶熱，職棒多排18:00夜場。中外野不算淺，但二三壘通道對中華職棒打球風格友善。"
     },
     "moments": {
-      "en": "It is currently used for baseball games and was the home field for the Chinatrust Whales from 1998 to 2003. The stadium was originally built in 1918 during the Taiwan under Japanese rule era and has been repeatedly refurbished.",
-      "zh": "嘉義市立棒球場是位於臺灣嘉義市東區山仔頂的一座公有棒球場， 嘉義市棒球場的前身為嘉義公園野球場， 戰後改稱嘉義中山公園棒球場， 啓用於日治時期1918年， 當時號稱為臺灣最好的公園棒球場， 也是中華職棒現今使用中歷史最悠久的比賽場地；近期改建工程則於1998年完成。 嘉義市棒球場旁就有嘉義BRT嘉義公園站與嘉義市公車行經， 且停車場可容納100輛遊覽車、588輛小客車及1050輛機車。 2020年嘉義市政府向教育部體育署爭取前瞻經費8500萬元， 加上市府自籌經費， 共投入1億2150萬元， 針對球場看臺與座椅的更新、天然草皮鋪設、場地排水改善及計分板更新等， 辦理嘉義市立棒球場軟硬體設備改善工程， 工程於4月底開工， 於同年12月完工。 使用 嘉義市立棒球場過去為中華職棒中信鯨隊的主場， 臺灣大聯盟的嘉南勇士隊亦偶爾利用此球場作為主場。"
+      "en": "Lions dynasty years packed Chiayi with orange towels louder than the nearby train horn. City-cup amateur finals still borrow the field between Uni-President weekends, scuffing the mound for the next pro starter.",
+      "zh": "獅隊王朝時期橘色毛巾與火車汽笛共鳴是嘉義印象。市長盃業餘賽與職棒週錯身，投手丘常被連續使用者磨平。"
     },
     "homeTeam": {
-      "en": "CTBC Brothers and Uni-President 7-Eleven Lions and TSG Hawks list Chiayi City Municipal Baseball Stadium as a primary home ballpark in the CPBL.",
-      "zh": "中信兄弟、統一7-ELEVEn獅、臺鋼雄鷹以嘉義市立棒球場作為CPBL的主要主場之一。"
+      "en": "Uni-President rotates a modest homestand count through Chiayi even after ASPAC opened, treating the park as a heritage outpost for central-south loyalists.",
+      "zh": "統一即使南遷亞太，仍每年排少量嘉義主場，當作中南部老粉絲的根據地。"
     },
     "visiting": {
-      "en": "Chiayi Municipal Baseball Stadium (Chinese: 嘉義市立棒球場; pinyin: Jiāyì Shìlì Bàngqiúchǎng) is a multi-use stadium in Chiayi City, Taiwan.",
-      "zh": "2015年5月9日， 由中信兄弟 V. S 統一7-ELEVEn獅進行中華職棒26年一軍例行賽第67場次， 當天進場觀眾人數10,500名， 為嘉義市棒球場第四次滿場 球場資訊 座落地址：嘉義市東區山仔頂249-1號 觀眾席數：10,000席 左外野：350英尺（110米） 中外野：400英尺（120米） 右外野：350英尺（110米） 附近景點 嘉義公園 嘉義市史蹟資料館 射日塔 嘉義市二二八紀念公園 國立嘉義高級中學 國立嘉義高級商業職業學校 國立華南高級商業職業學校 嘉義縣公共汽車管理處 交通資訊 嘉義BRT 嘉義公園站 嘉義市公車 搭乘66路往蘭潭風景區方向之公車於嘉義公園站下車， 再往停車場方向步行約3分鐘。 臺鐵 公車：於臺鐵嘉義車站下車之後， 可選擇至後站搭乘嘉義公車捷運、嘉義市公車66路或於前站搭乘往大雅站之公車前往。"
+      "en": "Chiayi TRA Station sits within walking distance for many fans; city buses loop along Zhongshan and Jianguo roads on game nights. Night-market snacks border the exits—turkey rice before first pitch is tradition. Infield lower rows hear every oendan cue; parking is street-scarce, so scooters dominate.",
+      "zh": "臺鐵嘉義站步行可達，賽日公車繞中山、建國路。退場直衝火雞肉飯是在地儀式。內野下排聽得清應援口令；汽車停車位少，機車族為主。"
     }
   }
 }

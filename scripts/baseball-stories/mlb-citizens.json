@@ -2,29 +2,30 @@
   "stadiumId": "mlb-citizens",
   "sources": [
     "https://en.wikipedia.org/wiki/Citizens_Bank_Park",
-    "https://zh.wikipedia.org/wiki/%E5%B8%82%E6%B0%91%E9%8A%80%E8%A1%8C%E7%90%83%E5%A0%B4"
+    "https://www.mlb.com/phillies/ballpark",
+    "https://zh.wikipedia.org/wiki/%E5%B8%82%E6%B0%91%E9%8A%80%E8%A1%8C%E7%90%83%E5%A0%B4",
+    "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_All-Star_Game"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "Home to Major League Baseball's Philadelphia Phillies, the stadium opened April 3, 2004. The 42,901-seat ballpark was built to replace the 33-year-old Veterans Stadium, a multipurpose football and baseball facility that was demolished in 2004.",
-      "zh": "市民銀行球場（英語：Citizens Bank Park）， 是位於美國賓夕法尼亞州費城的一座棒球場， 2004年啟用， 現為美國職棒大聯盟的費城費城人隊的主場。 其名來自美國東部的大型銀行——公民金融集團（Citizens Financial Group, Inc. ）， 該銀行以9500萬美元取得25年冠名權。 歷史 2004年， 費城人隊搬到市民銀行球場， 也成為他們新的主場。"
+      "en": "For 33 years the Phillies shared the concrete ring of Veterans Stadium with football. A downtown site in Chinatown was announced but met strong neighborhood opposition, so the team stayed in South Philadelphia and built on an old food-warehouse lot in the sports complex. Citizens Bank Park opened in April 2004, and the Vet was demolished that spring.",
+      "zh": "費城人曾與美式足球隊共用環形水泥建築Veterans Stadium長達33年。球團一度宣布在市中心旁的唐人街選址，因居民強烈反對而作罷，最後留在南費城體育園區，利用舊食品倉庫用地興建。公民銀行球場2004年4月啟用，老球場也在同年春天拆除。"
     },
     "architecture": {
-      "en": "Citizens Bank Park features a natural grass-and-dirt playing field and Philadelphia-style food stands that serve cheesesteak sandwiches, hoagies, Tastykakes, soft pretzels, Yards and Yuengling beer, and other regional specialties. It sits on the northeast corner of the South Philadelphia Sports Complex, which includes Lincoln Financial Field, Xfinity Mobile Arena, and Stateside Live! , a dining and entertainment venue which often serves as a media hub for various live broadcasts.",
-      "zh": "中外野看臺後方的31公尺高的鐵塔上， 有一座高16公尺、寬11公尺， 仿照自由鐘輪廓所設計的大鐘。 這座鐘在費城人隊的球員打出全壘打的時候以及球隊贏球之後會鳴響， 並且會左右擺動、發出彩色的閃光。"
+      "en": "Red brick and exposed steel frame an open, angular outfield with views toward the Center City towers. Behind center, Ashburn Alley is a walk of food stands, team history and a statue of Richie Ashburn. A 52-foot mechanical Liberty Bell swings and lights up above right-center after Phillies homers. The compact dimensions favor hitters, even after the left-field wall was moved back following the 2005 season.",
+      "zh": "紅磚與外露鋼構圍出開放、多折角的外野，遠方可望見市中心高樓。中外野後方的Ashburn Alley集合小吃攤、隊史展示與名將Richie Ashburn雕像。右中外野上空高約16公尺的機械自由鐘，會在費城人開轟後擺動發光。球場尺寸偏小、利於打者，即使2005年球季後把左外野牆往後移，這個名聲依舊。"
     },
     "moments": {
-      "en": "Home to Major League Baseball's Philadelphia Phillies, the stadium opened April 3, 2004. The 42,901-seat ballpark was built to replace the 33-year-old Veterans Stadium, a multipurpose football and baseball facility that was demolished in 2004.",
-      "zh": "市民銀行球場（英語：Citizens Bank Park）， 是位於美國賓夕法尼亞州費城的一座棒球場， 2004年啟用， 現為美國職棒大聯盟的費城費城人隊的主場。 其名來自美國東部的大型銀行——公民金融集團（Citizens Financial Group, Inc. ）， 該銀行以9500萬美元取得25年冠名權。 歷史 2004年， 費城人隊搬到市民銀行球場， 也成為他們新的主場。"
+      "en": "The Phillies won the 2008 World Series here when Game 5, suspended by rain, resumed two nights later. Roy Halladay no-hit the Reds in his first postseason start in October 2010. Bryce Harper's go-ahead homer in Game 5 of the 2022 NLCS sent the club back to the World Series, Kyle Schwarber hit four home runs in one game in August 2025, and the All-Star Game visited in July 2026 for America's 250th year.",
+      "zh": "2008年世界大賽第五戰因雨中止，兩天後續賽，費城人就在這裡封王。2010年10月，Roy Halladay生涯首場季後賽先發就對紅人投出無安打比賽。2022年國聯冠軍賽第五戰，Bryce Harper的超前全壘打把球隊送回世界大賽；2025年8月Kyle Schwarber單場四轟，2026年7月明星賽則為美國建國250週年在此舉行。"
     },
     "homeTeam": {
-      "en": "Philadelphia Phillies list Citizens Bank Park as a primary home ballpark in the MLB.",
-      "zh": "費城費城人以公民銀行球場作為MLB的主要主場之一。"
+      "en": "Playing under one city and one nickname since the 1880s, the Phillies became in 2007 the first professional franchise to reach 10,000 losses, yet won titles in 1980 and 2008. Mike Schmidt, Steve Carlton and Robin Roberts have statues at the gates. The green Phillie Phanatic and announcer Dan Baker, introducing hitters since 1972, shape the sound and comedy of a famously demanding crowd.",
+      "zh": "費城人自1880年代起就以同一座城市、同一個隊名征戰，2007年成為美國職業運動首支累積萬敗的球隊，但也在1980與2008年兩度封王。Mike Schmidt、Steve Carlton與Robin Roberts的雕像守在各入口。綠色吉祥物Phillie Phanatic，以及自1972年起唱名的播音員Dan Baker，為這群以嚴苛聞名的球迷增添聲響與笑料。"
     },
     "visiting": {
-      "en": "Citizens Bank Park is a baseball stadium in Philadelphia, Pennsylvania, United States.",
-      "zh": "特色 本球場為八邊形， 韓國的大邱三星獅棒球場也仿照了此球場的設計。"
+      "en": "Ride SEPTA's Broad Street Line south from City Hall to its terminus, NRG Station, and walk a few minutes; express trains help clear the crowd after night games. Order a cheesesteak, a roast pork sandwich or Chickie's & Pete's Crabfries, and walk Ashburn Alley during batting practice. Tours start at the team store. Stateside Live! next door is a handy place to meet friends before the gates open.",
+      "zh": "從市政廳搭SEPTA的Broad Street地鐵線南下到終點NRG站，步行幾分鐘即到；夜賽後有快車協助疏運。可以點費城起司牛肉堡、烤豬肉三明治或Chickie's & Pete's的蟹味薯條，打擊練習時段先逛Ashburn Alley。導覽行程從球隊商店出發，隔壁的Stateside Live!餐飲區則適合開場前和朋友會合。"
     }
   }
 }

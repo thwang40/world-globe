@@ -2,29 +2,29 @@
   "stadiumId": "npb-koshien",
   "sources": [
     "https://en.wikipedia.org/wiki/Koshien_Stadium",
-    "https://zh.wikipedia.org/wiki/%E9%98%AA%E7%A5%9E%E7%94%B2%E5%AD%90%E5%9C%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E9%98%AA%E7%A5%9E%E7%94%B2%E5%AD%90%E5%9C%92%E7%90%83%E5%A0%B4",
+    "https://hanshintigers.jp/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The stadium was built to host the national high school baseball tournaments, and opened on 1 August 1924 – the name Kōshien (甲子園) comes from said year rendered as the first pairing in the sexagenary cycle system i. e.",
-      "zh": "阪神甲子園球場的擁有者為阪神電氣鐵道， 該公司營運的阪神本線在球場旁設有甲子園站。 甲子園球場與東京的明治神宮棒球場分別為日本高校與大學野球聖地。 （高校野球の聖地） 概要 阪神甲子園球場是日本職棒阪神虎隊的主場， 也是日本每年春、夏兩季舉辦全國高中棒球聯賽時的指定球場， 因此廣為人知。 尤其是長期受到全國高中棒球聯賽宣傳的影響， “甲子園”三個字幾乎已成為日本高中棒球的代名詞， 所以在日本若提到“甲子園”， 一般就是指選拔高等學校野球大會（即春季甲子園大賽）或全國高等學校野球選手權大會（即夏季甲子園大賽）。"
+      "en": "Hanshin Electric Railway opened Koshien in August 1924 to stage the fast-growing national high-school tournament, naming it after the auspicious first year of the sixty-year calendar cycle. The Tigers made it home in 1936. It survived wartime requisition and the 1995 earthquake, and a phased renovation finished in 2010 modernised it without erasing its face.",
+      "zh": "阪神電鐵為了容納日益熱門的全國高中棒球大賽，在 1924 年 8 月啟用甲子園，因當年正逢干支之首「甲子年」而得名。阪神虎前身 1936 年起以此為主場。球場熬過戰時徵用與 1995 年阪神大地震，2010 年完成分期整修，更新設施仍保住老面貌。"
     },
     "architecture": {
-      "en": "Hanshin Koshien Stadium (阪神甲子園球場, Hanshin Kōshien Kyūjō), commonly referred to as simply Koshien Stadium, is a baseball stadium located near Kobe in Nishinomiya, Hyōgo Prefecture, Japan. kōshi (甲子) or Wood Rat.",
-      "zh": "整建工程 由於阪神甲子園球場歷史悠久， 相關設施多已老舊， 再加上1995年阪神大地震也對球場造成了較小程度的破壞， 自2007年起， 在不影響高中棒球聯賽及日本職棒球季的情況下， 於非比賽期間展開三階段整建工程， 於2010年完工， 完工後變身成為一座具現代感與歷史傳承意義並存的棒球場， 由於整建的關係， 為提升看球時的舒適度及場內動線變更， 觀眾席的配置及座位總容量將有所改變。"
+      "en": "Ivy climbs the outer walls, the infield is dark, carefully blended soil, and the outfield is natural grass. A great silver roof arcs over the infield stands while the Alpine seats rise along the lines. Sea wind from the right often holds up left-handed power, and listed capacity is 47,359.",
+      "zh": "外牆爬滿常春藤，內野是精心調配的黑土，外野鋪天然草皮。內野看台上方的大銀傘與兩側「阿爾卑斯席」是代表景觀。右外野方向吹來的海風常把左打者的長打壓下來，登錄容量 47,359 人。"
     },
     "moments": {
-      "en": "The stadium was built to host the national high school baseball tournaments, and opened on 1 August 1924 – the name Kōshien (甲子園) comes from said year rendered as the first pairing in the sexagenary cycle system i. e. In 1936 it became the home stadium for the Osaka Tigers (current Hanshin Tigers), now with the Central League.",
-      "zh": "日本高等學校女子硬式野球選手權大會第25（2021）、26（2022）屆決賽， 亦於本球場舉行。"
+      "en": "In 1931, Taiwan's Kagi Agriculture and Forestry school (KANO) reached the summer final, a story later told on film. Babe Ruth played here in 1934. Daisuke Matsuzaka threw a no-hitter in the 1998 summer final. The Tigers clinched the Central League on this dirt in 2023 and again, earlier than any team before, on September 7, 2025.",
+      "zh": "1931 年台灣嘉義農林（KANO）一路打進夏季大賽決賽奪得準優勝，故事後來拍成電影。1934 年貝比魯斯曾在此出賽；1998 年松坂大輔在夏季決賽投出無安打比賽。阪神虎於 2023 年與 2025 年 9 月 7 日在此封聯盟王，後者刷新最快紀錄。"
     },
     "homeTeam": {
-      "en": "Hanshin Tigers list Hanshin Koshien Stadium as a primary home ballpark in the NPB.",
-      "zh": "阪神虎以阪神甲子園球場作為NPB的主要主場之一。"
+      "en": "Hanshin Tigers devotion is a way of life in Kansai: yellow stripes, trumpet-led player songs and thousands of jet balloons before the late innings. Because high-school tournaments take priority each spring and August, the team goes on long road trips. Taiwanese pitcher Kuo Lee Chien-fu wore the stripes in the 1990s.",
+      "zh": "阪神虎球迷的熱情在關西近乎生活方式，黃黑直條紋、小號伴奏的球員應援曲，第七局前滿場飛起氣球。每年春、夏高中大賽期間球隊必須讓出主場遠征。台灣投手郭李建夫在 1990 年代曾穿上虎紋球衣。"
     },
     "visiting": {
-      "en": "In addition to the annual National High School Baseball Championship, played in August, the stadium hosts the annual National High School Baseball Invitational Tournament in March, a smaller, invitational tournament. Both tournaments are generally known simply as Kōshien.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達西宮。"
+      "en": "Take the Hanshin Main Line to Koshien Station, about fifteen minutes by express from Osaka-Umeda, and the gates are a three-minute walk. Order Koshien curry, visit the Koshien History Museum, and bring a rain poncho since much of the park is uncovered. Tigers tickets go quickly, so plan purchases well ahead.",
+      "zh": "搭阪神本線到「甲子園站」，從大阪梅田坐特急約 15 分鐘，出站走 3 分鐘即到。必嘗甲子園咖哩，棒球迷可預約甲子園歷史館行程。大部分座位淋得到雨，請帶雨衣；虎戰門票熱門，務必提早搶購。"
     }
   }
 }

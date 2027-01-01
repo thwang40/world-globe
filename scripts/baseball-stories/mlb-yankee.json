@@ -2,29 +2,29 @@
   "stadiumId": "mlb-yankee",
   "sources": [
     "https://en.wikipedia.org/wiki/Yankee_Stadium",
+    "https://www.mlb.com/yankees/ballpark",
     "https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%9F%BA%E9%AB%94%E8%82%B2%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The $2. 3 billion stadium was built with $1. 2 billion in public subsidies and is one of the most expensive stadiums ever built. Yankee Stadium hosted the 2009 and 2024 World Series.",
-      "zh": "洋基體育場（英語：Yankee Stadium）是一座位於美國紐約州紐約市布朗克斯的棒球場， 為美國職棒大聯盟紐約洋基隊的主場。 它取代1923年啟用的舊洋基體育場。 新舊球場之間僅相隔一條街， 地點位於麥康柏斯丹公園（Macombs Dam Park）舊址。 新的洋基體育場在2009年4月4日啟用， 同年4月16日舉行的開幕戰由洋基隊對戰克里夫蘭印地安人隊。 動工 新球場的動土典禮在2006年8月16日舉行， 當天正是貝比·魯斯逝世58週年紀念日， 典禮由球隊老闆、紐約州長保陶基、紐約市長彭博， 以及重要的紐約球員共同參與。 除了棒球比賽外， 改建後的洋基球場可改作使用美式足球及英式足球使用。 可供大學美式足球球隊使用。 在2012年7月22日， 舉行首場英式足球比賽， 英格蘭球隊切爾西與法國球隊巴黎聖日耳曼舉行友誼賽， 雙方以1-1平手。"
+      "en": "George Steinbrenner spent more than two decades pressing for a new home, at times waving a move to New Jersey, before ground was broken on 16 August 2006, the anniversary of Babe Ruth's death. The park rose on former parkland in Macombs Dam Park across 161st Street from the House that Ruth Built, at a cost of about $2.3 billion and amid protests over public subsidies. It opened in April 2009, and the Yankees won the World Series that same autumn.",
+      "zh": "老闆George Steinbrenner爭取新球場長達二十多年，期間不時以遷往紐澤西施壓；2006年8月16日，也就是貝比·魯斯忌日當天，工程正式動土。新家蓋在161街對面的Macombs Dam公園舊地，與「魯斯所建之屋」隔街相望，造價約23億美元，公帑補貼與公園用地都引發抗議。球場2009年4月啟用，同年秋天洋基就奪下世界大賽冠軍。"
     },
     "architecture": {
-      "en": "It is the home field of the New York Yankees of Major League Baseball. It has the fifth-largest seating capacity among the 30 stadiums of Major League Baseball. Yankee Stadium became the home field of MLS expansion team New York City FC in 2015, which is owned by City Football Group and the Yankees.",
-      "zh": "其他 此外， 新球場將有60間豪華包廂， 位於第二層和上層看臺之間。 舊的球場僅有16間豪華包廂， 位於媒體包廂的兩側、本壘的正後方。"
+      "en": "The Indiana limestone facade revives the look of the 1923 original, and the white frieze again crowns the upper deck. Inside Gate 6 the tall Great Hall hangs banners of club legends. Monument Park sits beyond center field. The short right-field porch, only 314 feet (96 m) down the line, rewards left-handed pull hitters, while a larger share of the 46,537 seats sits in the lower bowl than at the old park.",
+      "zh": "印第安納石灰岩立面重現1923年老球場的樣貌，白色拱形簷飾再度環繞上層看台。主要入口內是挑高的Great Hall，懸掛歷代名將布條；紀念公園位於中外野後方。右外野邊線僅314英尺（約96公尺），短右外野牆特別討好左打拉打者；全場46,537席中，下層看台所占比例遠高於舊球場。"
     },
     "moments": {
-      "en": "Yankee Stadium hosted the 2009 and 2024 World Series.",
-      "zh": "洋基體育場（英語：Yankee Stadium）是一座位於美國紐約州紐約市布朗克斯的棒球場， 為美國職棒大聯盟紐約洋基隊的主場。 它取代1923年啟用的舊洋基體育場。 新舊球場之間僅相隔一條街， 地點位於麥康柏斯丹公園（Macombs Dam Park）舊址。 新的洋基體育場在2009年4月4日啟用， 同年4月16日舉行的開幕戰由洋基隊對戰克里夫蘭印地安人隊。"
+      "en": "Hideki Matsui drove in six runs as the Yankees clinched their 27th title here on 4 November 2009. Derek Jeter reached 3,000 hits with a home run in July 2011 and ended his final home game with a walk-off single in September 2014. Mariano Rivera passed Trevor Hoffman with career save number 602 in 2011, and Aaron Judge hit his 60th homer here during his 2022 record chase.",
+      "zh": "2009年11月4日松井秀喜單場打進6分，洋基在此拿下隊史第27冠。基特2011年7月以全壘打完成生涯3000安，2014年9月的主場告別戰再以再見安打收尾。李維拉2011年拿下生涯第602次救援成功，超越Trevor Hoffman；賈吉2022年挑戰紀錄途中的第60轟也出現在這裡。"
     },
     "homeTeam": {
-      "en": "New York Yankees list Yankee Stadium as a primary home ballpark in the MLB.",
-      "zh": "紐約洋基以洋基球場作為MLB的主要主場之一。"
+      "en": "No franchise has won more championships than the Yankees, with 27. Ruth and Lou Gehrig, Joe DiMaggio, Yogi Berra and Mickey Mantle, then Jeter, Rivera and Judge form a lineage that explains the pinstripes' global reach. The club's habits are famously formal, from the ban on beards that was relaxed only in 2025 to Frank Sinatra's “New York, New York” after the final out.",
+      "zh": "洋基以27座世界大賽冠軍高居各隊之首。從魯斯、蓋瑞格、迪馬喬、Yogi Berra、曼托，到基特、李維拉與賈吉，一脈相承的球星讓條紋球衣紅遍全球。球隊作風向來講究，行之多年的禁蓄鬍規定直到2025年才放寬；比賽結束後，場內照例響起Frank Sinatra的《New York, New York》。"
     },
     "visiting": {
-      "en": "Yankee Stadium (also referred to as New Yankee Stadium to distinguish it from the original) is a baseball stadium located in the Bronx, New York City.",
-      "zh": "設計 新的體育場由「HOK Sport」公司設計， 由兩個分開的建築結構組成。"
+      "en": "Ride the 4, B or D subway to 161st Street–Yankee Stadium, or Metro-North to Yankees–East 153rd Street, which gets extra service from Grand Central on game days. Arrive when gates open, because Monument Park closes before first pitch. Bleacher fans in Section 203 start a roll call of the fielders in the first inning. Check the bag rules before leaving your hotel, and book a stadium tour if you want a closer look.",
+      "zh": "搭地鐵4、B或D線到161街–Yankee Stadium站，或乘Metro-North到Yankees–East 153rd Street站，比賽日另有從中央車站加開的班次。紀念公園在開打前就會關閉，想參觀請趁剛開放入場時前往。外野203區的死忠球迷會在一局上逐一點名守備球員。出發前先確認隨身包規定；想看得更深入，可預約球場導覽。"
     }
   }
 }

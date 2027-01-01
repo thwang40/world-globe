@@ -2,29 +2,29 @@
   "stadiumId": "mlb-globe",
   "sources": [
     "https://en.wikipedia.org/wiki/Globe_Life_Field",
+    "https://www.mlb.com/rangers/ballpark",
     "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E7%90%83%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "Globe Life Field is a retractable roof stadium in Arlington, Texas, United States. It is the home ballpark of Major League Baseball's Texas Rangers. It is located just south of the Rangers' former home ballpark, Globe Life Park (originally known as \"The Ballpark in Arlington\" and renamed \"Choctaw Stadium\" after the Rangers' departure and subsequent reconfiguration).",
-      "zh": "全球人壽球場（英語：Globe Life Field）位於美國德克薩斯州阿靈頓， 是一座供棒球比賽使用的球場。 目前是美國職棒大聯盟德州遊騎兵的主場。 此球場落成於2020年， 造價為11億美元， 採用屋頂可開闔式設計， 場內為人工草皮。 這座球場與遊騎兵的前主場阿靈頓棒球場僅僅相隔往南走一條街的距離而已， 全球人壽與保險公司則擁有該球場的命名權， 期限到2048年為止。 開幕 全球人壽球場原訂於2020年3月23日於大聯盟開幕戰正式啟用， 不過因為COVID-19疫情而延後推遲。 5月29日， 該球場因應高中畢典而首次開放使用。 7月21日， 遊騎兵首次在裡面進行表演賽。 7月24日， 遊騎兵在延後的開幕戰正式啟用全球人壽球場。 2020年球季 由於疫情關係， 大聯盟宣佈該年球季的季後賽將採用第三方球場的方案。 而全球人壽球場和美粒果球場則被選為國聯分區賽和冠軍賽的場地， 其中全球人壽球場更是成為世界大賽的舉辦地。"
+      "en": "The Rangers' previous park was barely two decades old, but Texas heat and storms kept crowds away and the club wanted a roof. Arlington voters approved public financing in November 2016, and HKS designed a successor just across the street. A pandemic wiped out the planned March 2020 debut, so the first event was a high-school graduation and the first regular-season game, a 1–0 win over Colorado, came on 24 July.",
+      "zh": "遊騎兵前一座球場啟用僅二十多年，但德州酷熱與雷雨影響票房，球團渴望一片屋頂。2016年11月阿靈頓選民通過公共籌資，由HKS在對街設計接班球場。疫情打亂原訂2020年3月的開幕計畫，首場活動成了高中畢業典禮，首場例行賽延到7月24日，以1比0擊敗落磯。"
     },
     "architecture": {
-      "en": "Globe Life Field is a retractable roof stadium in Arlington, Texas, United States.",
-      "zh": "2018年初， 日本職棒的北海道日本火腿鬥士球團與德州遊騎兵球團簽署了合作協議， 遊騎兵為日本火腿提供了新球場設計的建議， 兩球團也都由美國建築事務所HKS公司操刀球場設計， 因此日本火腿新球場ES CON FIELD HOKKAIDO的結構及屋頂開闔方式與全球人壽球場相近。 場地大小 全球人壽球場的場內各地距離其實都有玄機， 這些數字都是特別紀念遊騎兵隊史的退休背號與特別的球季。"
+      "en": "A single-panel-style roof rolls off to one side on tracks, and transparent sections keep daylight in when it is shut, though the playing surface is synthetic. Brick and arched openings outside draw on older Texas architecture, and the marked outfield distances were chosen to honor retired numbers and notable seasons in team history. The smaller, 40,300-capacity design brings upper decks closer than before.",
+      "zh": "大型屋頂沿軌道滑向一側，關閉時透光區仍能引進天光，場地則鋪設人工草皮。外觀的紅磚與拱形開口取法德州傳統建築，外野牆上的距離標示則特意呼應隊史退休背號與重要球季。容量40,300人的緊湊設計，讓上層看台比舊球場更靠近場內。"
     },
     "moments": {
-      "en": "Globe Life Field is a retractable roof stadium in Arlington, Texas, United States. It is the home ballpark of Major League Baseball's Texas Rangers.",
-      "zh": "全球人壽球場（英語：Globe Life Field）位於美國德克薩斯州阿靈頓， 是一座供棒球比賽使用的球場。 目前是美國職棒大聯盟德州遊騎兵的主場。 此球場落成於2020年， 造價為11億美元， 採用屋頂可開闔式設計， 場內為人工草皮。 這座球場與遊騎兵的前主場阿靈頓棒球場僅僅相隔往南走一條街的距離而已， 全球人壽與保險公司則擁有該球場的命名權， 期限到2048年為止。 2018年初， 日本職棒的北海道日本火腿鬥士球團與德州遊騎兵球團簽署了合作協議， 遊騎兵為日本火腿提供了新球場設計的建議， 兩球團也都由美國建築事務所HKS公司操刀球場設計， 因此日本火腿新球場ES CON FIELD HOKKAIDO的結構及屋頂開闔方式與全球人壽球場相近。"
+      "en": "All six games of the neutral-site 2020 World Series were played here, including the Dodgers' title clincher over Tampa Bay. Joe Musgrove threw the first no-hitter in Padres history in April 2021, Aaron Judge hit his American League record 62nd homer in October 2022, and Adolis García's 11th-inning walk-off won Game 1 of the 2023 World Series. The All-Star Game followed in 2024.",
+      "zh": "2020年中立場地世界大賽六場全在這裡舉行，道奇擊敗光芒封王。2021年4月Joe Musgrove投出教士隊史首場無安打比賽；2022年10月賈吉敲出第62轟，改寫美聯單季紀錄；2023年世界大賽首戰，Adolis García以第11局再見全壘打結束比賽。2024年明星賽也在此登場。"
     },
     "homeTeam": {
-      "en": "Texas Rangers list Globe Life Field as a primary home ballpark in the MLB.",
-      "zh": "德州遊騎兵以Globe Life Field作為MLB的主要主場之一。"
+      "en": "The franchise left Washington as the second Senators and became the Texas Rangers in 1972. Nolan Ryan, Iván Rodríguez, Michael Young and Adrián Beltré gave it stars, and consecutive pennants in 2010 and 2011 ended in heartbreak. In 2023, behind Corey Seager and manager Bruce Bochy, the Rangers finally beat Arizona for their first World Series championship.",
+      "zh": "球隊前身是第二代華盛頓參議員，1972年移居德州改名遊騎兵。Nolan Ryan、Iván Rodríguez、Michael Young與Adrián Beltré先後擔綱，2010、2011年連兩年打進世界大賽卻都心碎收場。2023年在Corey Seager與總教練Bruce Bochy帶領下擊敗響尾蛇，終於奪得隊史首冠。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Arlington on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達阿靈頓。"
+      "en": "Arlington has no fixed-route transit or rail at the park, so plan on driving or a rideshare, perhaps after taking the Trinity Railway Express partway from Dallas or Fort Worth. Lots are shared with an entertainment district that includes Texas Live! and AT&T Stadium, so check for same-day events. The two-foot Boomstick hot dog is meant for sharing. Ballpark tours are offered, and indoor air conditioning can feel chilly after the heat outside.",
+      "zh": "阿靈頓沒有固定路線大眾運輸，球場旁也沒有鐵路站，通常得開車或叫車；從達拉斯或沃斯堡可先搭Trinity Railway Express通勤列車再轉乘。周邊停車場與Texas Live!、AT&T體育場同屬娛樂園區，出發前留意當天是否撞期。兩英尺長的Boomstick熱狗適合分著吃。球場提供導覽，從室外高溫走進冷氣房可能會覺得涼。"
     }
   }
 }

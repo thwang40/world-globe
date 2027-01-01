@@ -2,29 +2,29 @@
   "stadiumId": "kbo-kt",
   "sources": [
     "https://en.wikipedia.org/wiki/Suwon_KT_Wiz_Park",
-    "https://zh.wikipedia.org/wiki/%E6%B0%B4%E5%8E%9F%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E6%B0%B4%E5%8E%9F%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.ktwiz.co.kr/wizpark/location"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The stadium was the home of the Hyundai Unicorns from 1989 to 2007. In 2013, the stadium was renovated and expanded.",
-      "zh": "水原KT巫師球場於1989年起用， 見證水原的棒球發展。"
+      "en": "Suwon's municipal ballpark opened in 1989 within the city sports complex. The Hyundai Unicorns made it home from 2000 until the franchise folded after 2007, leaving the stands quiet. Renovation and expansion for the new KT Wiz brought it back, and top-flight games returned in 2015 under the Wiz Park name.",
+      "zh": "水原市立棒球場於 1989 年啟用，位在市綜合運動場區內。2000 到 2007 年是現代獨角獸的主場，球隊解散後一度冷清。為迎接新軍 KT 巫師，球場整修擴建，2015 年以 KT 巫師球場之名重迎一軍賽事。"
     },
     "architecture": {
-      "en": "The stadium has a capacity of 20,000, and is part of the Suwon Sports Complex.",
-      "zh": "The stadium has a capacity of 20,000, and is part of the Suwon Sports Complex."
+      "en": "A renovated older bowl, it feels tight and friendly, with table seats near the infield, a grassy picnic slope in the outfield and restaurants tucked behind the stands. The surface is natural grass. Listed capacity is 20,000, and sightlines from the lower rows are very close to the field.",
+      "zh": "老球場翻新後格局緊湊親切，內野有桌席，外野有草地野餐坡，看台後方藏著不少餐飲攤位。場地鋪天然草皮，登錄容量 20,000 人，低層座位離球場非常近。"
     },
     "moments": {
-      "en": "Since 2015, it has been the home of KBO club KT Wiz. The stadium was the home of the Hyundai Unicorns from 1989 to 2007.",
-      "zh": "水原KT巫師球場於1989年起用， 見證水原的棒球發展。"
+      "en": "In November 2023 KT lost the first two playoff games at home to NC, then won three straight and finished the reverse sweep in Game 5 here. On October 1, 2024, in the league's first tiebreaker for fifth place, Mel Rojas Jr. hit an eighth-inning three-run homer off SSG star Kim Kwang-hyun to win 4-3.",
+      "zh": "2023 年 11 月季後挑戰賽，KT 主場先吞兩敗後連贏三場，第 5 戰在此完成「讓二追三」。2024 年 10 月 1 日韓職首次第五名決定戰，Rojas 8 局下從 SSG 王牌金廣鉉手中轟出逆轉三分砲，4 比 3 搶下季後賽門票。"
     },
     "homeTeam": {
-      "en": "KT Wiz list Suwon KT Wiz Park as a primary home ballpark in the KBO.",
-      "zh": "KT巫師以水原KT巫師球場作為KBO的主要主場之一。"
+      "en": "The KT Wiz were the KBO's tenth club and climbed from last place to Korean Series champions in 2021, their seventh top-flight season. The magician theme runs through mascots and cheer routines. Backed by the telecom company KT, the side is known for solid starting pitching.",
+      "zh": "KT 巫師是韓職第十支球團，從墊底起步，一軍第七季的 2021 年就拿下韓國大賽冠軍。魔法師主題貫穿吉祥物與應援橋段，母企業為電信公司 KT，球隊以穩定的先發投手群見長。"
     },
     "visiting": {
-      "en": "The Suwon KT Wiz Park (Korean: 수원 케이티 위즈 파크), also known as the Suwon Baseball Stadium (Korean: 수원야구장), is a baseball stadium in Suwon, South Korea.",
-      "zh": "水原綜合運動場棒球場位在京畿道水原市長安區， 距離市中心可轉乘公車或計程車進場；季賽建議參考KT巫師官網公佈之交通與座位資訊。"
+      "en": "From Seoul, take Line 1 or the Suin-Bundang Line to Suwon Station, then bus 310 or 900 (about 15 minutes) or a ten-minute taxi. Bus 7770 also runs from Sadang. Suwon is a fried-chicken town, so pick some up near Hwaseong Fortress, and walk the old walls before a night game.",
+      "zh": "從首爾搭 1 號線或水仁盆唐線到「水原站」，轉 310、900 號公車約 15 分鐘，或搭計程車約 10 分鐘；舍堂站也有 7770 號公車直達。水原以炸雞聞名，看球前先逛世界遺產華城，再到通雞街外帶。"
     }
   }
 }

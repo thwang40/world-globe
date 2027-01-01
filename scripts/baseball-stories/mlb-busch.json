@@ -2,29 +2,29 @@
   "stadiumId": "mlb-busch",
   "sources": [
     "https://en.wikipedia.org/wiki/Busch_Stadium",
+    "https://www.mlb.com/cardinals/ballpark",
     "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%B8%8C%E9%AB%94%E8%82%B2%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "A commercial area dubbed Ballpark Village was built adjacent to the stadium over the remainder of the former stadium's footprint. The stadium opened on April 4, 2006, with an exhibition between the minor league Memphis Redbirds and Springfield Cardinals (both affiliates of the St. The first major league game occurred on April 10, 2006, as the Cardinals defeated the Milwaukee Brewers 6–4 behind an Albert Pujols home run and winning pitcher Mark Mulder.",
-      "zh": "重大賽事 棒球季後賽 2006年：聖路易紅雀以4勝1負擊敗底特律老虎獲得2006年世界大賽冠軍。"
+      "en": "Sportsman's Park took the Busch name in 1953, and a round multipurpose Busch Memorial Stadium followed in 1966. The Cardinals began lobbying for a baseball-only replacement in the mid-1990s, and after stalled public bills they financed it largely with team money, private bonds and a county loan. The third Busch Stadium opened in April 2006 partly on its predecessor's footprint, with Ballpark Village later filling the rest.",
+      "zh": "1953年老Sportsman's Park改名為Busch Stadium，1966年換成圓形多功能的第二代球場。紅雀自1990年代中期爭取棒球專用新家，公費法案屢屢受阻後，主要靠球團資金、民間債券與郡政府貸款完成。第三代布希球場2006年4月啟用，部分壓在前代場館舊址上，其餘土地後來成為Ballpark Village商圈。"
     },
     "architecture": {
-      "en": "It has a seating capacity of 44,383, with 3,706 club seats and 61 luxury suites. Louis Cardinals), which Springfield won 5–3 with right-hander Mike Parisi recording the first win.",
-      "zh": "布希體育場（Busch Stadium）， 位於美國密蘇裏州聖路易斯， 目前是美國職棒大聯盟聖路易紅雀隊的主場。 該球場的冠名是根據美國最大的啤酒釀造公司安海斯-布希而得， 因爲安海斯-布希的發源地和總部都在聖路易斯。 2011年：聖路易紅雀以4勝3負擊敗德州遊騎兵獲得2011年世界大賽冠軍。"
+      "en": "Red brick, dark green steel and an outfield cut low toward downtown place the Gateway Arch and the Old Courthouse in the picture. At the west entrance an arched span recalls the historic Eads Bridge over the Mississippi. Stan Musial's statue is the favorite meeting point, and the park holds 44,383 with a natural grass field. The Budweiser Terrace later turned part of right field's upper deck into a standing social space.",
+      "zh": "紅磚與深綠鋼構搭配朝市區壓低的外野，讓大拱門和舊法院一起入鏡。西側入口的拱形橋架致敬橫跨密西西比河的Eads橋。Stan Musial銅像是球迷最愛的集合點，天然草球場可容納44,383人；後來右外野上層部分座位改建成可站立交誼的Budweiser Terrace。"
     },
     "moments": {
-      "en": "The first major league game occurred on April 10, 2006, as the Cardinals defeated the Milwaukee Brewers 6–4 behind an Albert Pujols home run and winning pitcher Mark Mulder.",
-      "zh": "布希體育場（Busch Stadium）， 位於美國密蘇里州聖路易斯， 目前是美國職棒大聯盟聖路易紅雀隊的主場。 該球場的冠名是根據美國最大的啤酒釀造公司安海斯-布希而得， 因爲安海斯-布希的發源地和總部都在聖路易斯。 重大賽事 棒球季後賽 2006年：聖路易紅雀以4勝1負擊敗底特律老虎獲得2006年世界大賽冠軍。"
+      "en": "In its very first season the park saw the Cardinals clinch the 2006 World Series against Detroit. The 2009 All-Star Game drew President Obama for the first pitch. In Game 6 of the 2011 World Series David Freese tripled to tie Texas while down to the last strike, then homered in the 11th; St. Louis won Game 7 the next night. A Game 6 rout of the Dodgers sealed the 2013 pennant.",
+      "zh": "啟用首季，紅雀就在這裡擊敗老虎贏得2006年世界大賽。2009年明星賽由歐巴馬總統開球。2011年世界大賽第六戰，David Freese在只剩最後一個好球時敲出追平三壘打，11局再轟再見全壘打，隔晚紅雀拿下第七戰。2013年國聯冠軍賽第六戰大勝道奇，封聯盟王也在此。"
     },
     "homeTeam": {
-      "en": "St. Louis Cardinals list Busch Stadium as a primary home ballpark in the MLB.",
-      "zh": "聖路易紅雀以布希球場作為MLB的主要主場之一。"
+      "en": "With 11 World Series titles, the Cardinals trail only the Yankees and lead the National League. Rogers Hornsby, Musial, Bob Gibson, Lou Brock, Ozzie Smith, Albert Pujols and Yadier Molina span a century of stars. Radio carried the club across the Midwest and South, which is why a sea of red arrives from far beyond Missouri. Budweiser's Clydesdales parade on Opening Day.",
+      "zh": "紅雀11座世界大賽冠軍僅次於洋基，在國聯居首。從Rogers Hornsby、Musial、Bob Gibson、Lou Brock、Ozzie Smith，到Albert Pujols與Yadier Molina，球星橫跨百年。早年廣播訊號把紅雀送進中西部與南方，所以滿場紅色人海常來自密蘇里州外。開幕日還有百威啤酒的克萊茲代爾馬隊繞場。"
     },
     "visiting": {
-      "en": "Busch Stadium (also referred to informally as \"New Busch Stadium\" or \"Busch Stadium III\") is a baseball stadium located in St. Louis, Missouri, United States.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達聖路易。"
+      "en": "MetroLink's Stadium station is beside the park, with direct trains from Lambert Airport. Try toasted ravioli or a pork steak sandwich, two St. Louis habits; soft-sided coolers and outside snacks are generally permitted within posted rules. Visit the Cardinals Hall of Fame at Ballpark Village, and walk to Gateway Arch National Park before a night game. Summer afternoons are humid, so pick shaded seats.",
+      "zh": "MetroLink輕軌Stadium站就在球場旁，從Lambert機場可直達。一定要試聖路易特有的炸義大利餃與豬排三明治；符合公告規定的軟式保冷袋和外食一般可以帶進場。Ballpark Village內的紅雀名人堂值得一逛，夜賽前也能步行到大拱門國家公園。夏日午後濕熱，座位盡量挑遮蔭處。"
     }
   }
 }

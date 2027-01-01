@@ -1,30 +1,30 @@
 {
   "stadiumId": "cpbl-chengching",
   "sources": [
-    "https://en.wikipedia.org/wiki/Chengcing_Lake_Baseball_Stadium",
-    "https://zh.wikipedia.org/wiki/%E6%BE%84%E6%B8%85%E6%B9%96%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E6%BE%84%E6%B8%85%E6%B9%96%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.ctbctitans.com/",
+    "https://www.cpbl.com.tw"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The stadium opened in 1999 and has been the home of Kaohsiung-Pingtung Fala (1999–2002), First Financial Holdings Agan (2003), La New Bears (2004-2010), and EDA Rhinos (2013–2016).",
-      "zh": "高雄市立澄清湖棒球場是位於臺灣高雄市鳥松區的一座棒球場， 於1999年啟用。 2024年起作為中華職棒第六隊臺鋼雄鷹的主場。 由於球場已使用多年， 多項設施已陳舊， 自2015年起展開整修， 2016年3月開始啟用全綵LED計分板， 並將原本的大螢幕修復與更新。 2023年4月， 因場地使用頻繁導致草皮狀況不佳， 被臺北市職業棒球員工會認定為對球員有安全疑慮不適合進行比賽， 高雄市政府宣佈暫停使用並重整場地， 經重整後於同年5月30日恢復使用。 隨著臺鋼雄鷹將於2024年投入中華職棒一軍比賽， 2023年7月起封館進行大幅整修， 將增設內野環型LED、Track Man系統、隱形護網及其他更新改建。 沿革 該球場從1994年起即著手規劃， 為此奔走最力的高雄縣縣長餘政憲， 宣稱將蓋一座「有人性的棒球場」。 然而高達新臺幣十五、六億的興建經費卻是不小的負擔， 期間餘縣長親至省府與中央爭取補助， 終於在1996年7月動土興建， 歷經三年竣工， 在1999年世界青棒錦標賽啟用。"
+      "en": "Chengcing Lake Baseball Stadium opened in 1999 on the hillside above Kaohsiung’s Chengcing Lake recreation area. It became the TSG Hawks’ CPBL base when the expansion franchise chose southern Taiwan, continuing a lineage of national-team camps at the same complex. The park’s scenic backdrop differentiates it from urban bowls in Taipei or Taichung.",
+      "zh": "澄清湖棒球場1999年啟用，位在高雄澄清湖風景區山坡，視野面水。台鋼雄鷹成軍後以此為南台主場，延續園區長年國訓與業餘賽傳統。與北部都會型球場相比，湖光與丘陵是最大辨識。"
     },
     "architecture": {
-      "en": "The Chengcing Lake Baseball Stadium (traditional Chinese: 澄清湖棒球場; simplified Chinese: 澄清湖棒球场; pinyin: Chéngqīng Hú Bàngqiú Chǎng) is a baseball stadium located in Niaosong District, Kaohsiung, Taiwan, on the side of Chengcing Lake. The stadium is currently the home of TSG Hawks.",
-      "zh": "The Chengcing Lake Baseball Stadium (traditional Chinese: 澄清湖棒球場; simplified Chinese: 澄清湖棒球場; pinyin: Chéngqīng Hú Bàngqiú Chǎng) is a baseball stadium located in Niaosong District, Kaohsiung, Taiwan, on the side of Chengcing Lake. The stadium is currently the home of TSG Hawks."
+      "en": "Capacity is listed near 19,907 in an open bowl with a shallow outfield toward the lake breeze. Foul territory is average; humidity from the reservoir can soften fly balls on still July nights. Lighting upgrades improved batter tracking versus early metal-halide shadows.",
+      "zh": "登錄容量約19,907席，開放碗型，外野面向湖面，偶爾有涼風。界外區中等；七月靜風夜濕度會讓飛球飄。照明換裝後，打者追球比早期金鹵燈清楚。"
     },
     "moments": {
-      "en": "重要日期 中華職棒首戰：1999年8月17日， （統一獅2：4和信鯨） 第三十四屆世界盃棒球錦標賽 (2001年) 季後賽：2008年 明星賽：2005年、2011年 總冠軍賽：2003年、2004年、2006年、2007年、2008年、2009年、2012年、2013年 、2021年 2010 MLB臺灣賽 (2010年) 2011 MLB全明星臺灣大賽 (2011年) 歷史進駐球隊 高屏雷公（以那魯灣公司名義認養） La New熊 義大犀牛 臺鋼雄鷹 交通資訊 免費接駁車 高雄市公車 公共自行車 高雄市公共自行車租賃系統： 高雄市立澄清湖棒球場：大埤路32號 高雄市立澄清湖棒球場（公園路側）：公園路/山明街（西南側） 備註 參考資料 外部連結 澄清湖棒球場在臺灣棒球維基館上的頁面（繁體中文） 中華職棒大聯盟全球資訊網-高雄市澄清湖棒球場 （頁面存檔備份， 存於互聯網檔案館）",
-      "zh": "重要日期 中華職棒首戰：1999年8月17日， （統一獅2：4和信鯨） 第三十四屆世界盃棒球錦標賽 (2001年) 季後賽：2008年 明星賽：2005年、2011年 總冠軍賽：2003年、2004年、2006年、2007年、2008年、2009年、2012年、2013年 、2021年 2010 MLB臺灣賽 (2010年) 2011 MLB全明星臺灣大賽 (2011年) 歷史進駐球隊 高屏雷公（以那魯灣公司名義認養） La New熊 義大犀牛 臺鋼雄鷹 交通資訊 免費接駁車 高雄市公車 公共自行車 高雄市公共自行車租賃系統： 高雄市立澄清湖棒球場：大埤路32號 高雄市立澄清湖棒球場（公園路側）：公園路/山明街（西南側） 備註 參考資料 外部連結 澄清湖棒球場在臺灣棒球維基館上的頁面（繁體中文） 中華職棒大聯盟全球資訊網-高雄市澄清湖棒球場 （頁面存檔備份， 存於互聯網檔案館）"
+      "en": "Hawks inaugural-season crowds tested southern appetite for a second CPBL anchor beside Uni-President history. Amateur national tournaments still book the diamond, occasionally overlapping pro weeks with chalked temporary logos.",
+      "zh": "雄鷹成軍首季票房，測試南臺第二支職棒支撐度。全國業餘決賽仍會包檔，與職棒週短暫共用同一草地。"
     },
     "homeTeam": {
-      "en": "TSG Hawks list Chengcing Lake Baseball Stadium as a primary home ballpark in the CPBL.",
-      "zh": "臺鋼雄鷹以澄清湖棒球場作為CPBL的主要主場之一。"
+      "en": "The TSG Hawks brand their nightly show in navy and silver here, scheduling most Kaohsiung/Pingtung home dates at Chengcing while using Kaohsiung National Stadium for special events.",
+      "zh": "台鋼雄鷹以藍銀主視覺在這裡打造夜間秀，多半南部主場排澄清湖，特殊大場才移師高雄國家體育場。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Kaohsiung on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達高雄。"
+      "en": "From Kaohsiung MRT Red Line, use World Games / Zuoying cluster then city buses or taxis up Niaosong hills toward Chengcing Lake gates—confirm match-day routes because hillside roads narrow. Lakeside parking exists but fills on Saturday fireworks. Third-base concourse catches lake sunset; bring insect repellent in summer dusk.",
+      "zh": "高雄捷運紅線可至世運／左營一帶，再轉公車或計程車上鳥松山坡往澄清湖入口；賽前先查球隊疏運，山路較窄。湖邊停車周六煙火賽易滿。三壘走廊可看湖面夕陽；夏季傍晚建議防蚊。"
     }
   }
 }

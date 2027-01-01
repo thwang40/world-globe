@@ -2,29 +2,29 @@
   "stadiumId": "mlb-camden",
   "sources": [
     "https://en.wikipedia.org/wiki/Oriole_Park_at_Camden_Yards",
+    "https://www.mlb.com/orioles/ballpark",
     "https://zh.wikipedia.org/wiki/%E9%87%91%E9%B6%AF%E5%85%AC%E5%9C%92"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "It is the home of Major League Baseball's (MLB) Baltimore Orioles, and the first of the \"retro\" major league ballparks constructed during the 1990s and early 2000s. It was completed in 1992 to replace Memorial Stadium.",
-      "zh": "金鶯球場（英語：Oriole Park）是一座位於美國馬裏蘭州巴爾的摩的棒球場， 1992年4月6日正式成為美國職棒大聯盟巴爾的摩金鶯（Baltimore Orioles）的主場。"
+      "en": "After the Colts slipped away to Indianapolis in 1984, Maryland leaders moved quickly to keep the Orioles, then tenants of Memorial Stadium. Team president Larry Lucchino rejected a generic design and had planner Janet Marie Smith push for an old-fashioned downtown park on the Baltimore and Ohio rail yards. The compromise name joined the owner’s choice and the governor’s. It opened on April 6, 1992, with a Rick Sutcliffe shutout of Cleveland.",
+      "zh": "1984年美式足球小馬隊連夜遷往印第安納波利斯，馬里蘭州為留住金鶯，趕緊規劃取代紀念球場的新家。球團總裁盧奇諾否決制式方案，由規劃師珍妮特·瑪麗·史密斯推動在巴爾的摩與俄亥俄鐵路舊站場蓋一座復古市區球場。球團老闆與州長各有屬意的名稱，最後兩者合併。1992年4月6日啟用戰，薩特克里夫完封克里夫蘭。"
     },
     "architecture": {
-      "en": "Oriole Park at Camden Yards, commonly known as Camden Yards, is a ballpark in Baltimore, Maryland, United States.",
-      "zh": "設計與特色 坎登園區的金鶯球場所在地原為巴爾的摩與俄亥俄鐵路的坎登車站站場， 從球場內看去， 右外野方向就是以前巴爾的摩與俄亥俄鐵路的站房。 場內很多座位可以欣賞巴爾的摩鬧市區的天際線。 設計牛棚時曾公開徵求大眾意見， 後所採行的主隊牛棚與客隊牛棚以中外野上下層安排的設計， 是大聯盟球場首見。 牛棚後方有野餐區， 野餐桌上有橘色大陽傘提供遮蔭。 球場的座位都是綠色的， 只有兩處例外。 其一在左外野， 紀念小卡爾·瑞普肯（Cal Ripken, Jr. ）在1993年7月15日達成生涯第278支全壘打（打破厄尼·班克斯（Ernie Banks）所保持的遊擊手最多全壘打紀錄）；另一在右外野， 紀念艾迪·莫瑞（Eddie Murray）生涯第五百支全壘打。"
+      "en": "The long brick B&O Warehouse behind right field was saved and turned into the park’s signature wall, with Eutaw Street running between them as a game-day promenade. Asymmetric straight-line fences, steel trusses, green seats and a sunken field launched the retro era copied across the majors. The left-field wall was pushed back in 2022 and partly brought in again for 2025. Listed capacity is 42,455.",
+      "zh": "右外野後方狹長的紅磚B&O倉庫沒有被拆除，反而成為球場最醒目的背景，兩者之間的Eutaw Street在比賽日化身徒步大街。不對稱的直線外野牆、鋼構桁架、墨綠座椅與下挖式球場，開啟各地爭相仿效的復古球場時代。左外野牆2022年大幅後移，2025年球季前又部分拉回。登錄容量42,455人。"
     },
     "moments": {
-      "en": "座位數 48,041（1992–1996） 48,079（1997–2000） 48,190（2001–2004） 48,290（2005–2010） 45,971（2011–目前） 其他 左外野全壘打牆 2022年1月， 金鶯總管Mike Elias宣佈將改建左外野的全壘打牆， 藉以因應這個場地偏向打者的特性。 牆的高度從原先的7英尺（2. 1公尺）增建為13英尺（4公尺）， 位置亦後移了26尺半。 左外野的席位數因此削減了10排， 大聯盟官方核可了這項變動， 也使得場內的左外野邊角、以及中左外野（球場牛棚附近）的面積相對增加了。 改造之前， 金鶯公園的左外野標竿距離（333尺）是平均程度， 但中左外野的距離相當短， 改造之後的左外野面積則是冠於美聯所有球場。",
-      "zh": "座位數 48,041（1992–1996） 48,079（1997–2000） 48,190（2001–2004） 48,290（2005–2010） 45,971（2011–目前） 其他 左外野全壘打牆 2022年1月， 金鶯總管Mike Elias宣佈將改建左外野的全壘打牆， 藉以因應這個場地偏向打者的特性。 牆的高度從原先的7英尺（2. 1公尺）增建為13英尺（4公尺）， 位置亦後移了26尺半。 左外野的席位數因此削減了10排， 大聯盟官方核可了這項變動， 也使得場內的左外野邊角、以及中左外野（球場牛棚附近）的面積相對增加了。 改造之前， 金鶯公園的左外野標竿距離（333尺）是平均程度， 但中左外野的距離相當短， 改造之後的左外野面積則是冠於美聯所有球場。"
+      "en": "September 6, 1995 is the defining date: Cal Ripken Jr. played his 2,131st consecutive game, passed Lou Gehrig, homered and took a long lap around the field. Ken Griffey Jr. struck the warehouse on the fly during the 1993 Home Run Derby. Hideo Nomo threw the park’s first no-hitter in 2001, and in April 2015 civic unrest forced a game to be played with no public admitted, a first in major-league history.",
+      "zh": "最具代表性的日子是1995年9月6日：小瑞普肯完成連續第2,131場出賽，超越蓋瑞格，當天還開轟，並繞場向全場致意。1993年全壘打大賽，小葛瑞菲一棒直擊倉庫外牆。2001年野茂英雄投出本場首場無安打比賽；2015年4月因市區暴動，一場比賽閉門舉行，是大聯盟史上首次。"
     },
     "homeTeam": {
-      "en": "Baltimore Orioles list Oriole Park at Camden Yards as a primary home ballpark in the MLB.",
-      "zh": "巴爾的摩金鶯以金鶯公園作為MLB的主要主場之一。"
+      "en": "The Orioles arrived from St. Louis in 1954 and built an identity on pitching and defense, winning World Series in 1966, 1970 and 1983 behind Frank Robinson, Brooks Robinson, Jim Palmer and Eddie Murray. Ripken, a Maryland native, linked that era to this park. After lean rebuilding years, Adley Rutschman and Gunnar Henderson led the 2023 club to 101 wins and a division title.",
+      "zh": "金鶯1954年從聖路易遷來，以投手與守備立隊，靠法蘭克·羅賓森、布魯克斯·羅賓森、帕爾默與莫瑞等人在1966、1970、1983年三奪世界冠軍。馬里蘭子弟瑞普肯把那段榮光帶進新球場。歷經漫長重建後，拉奇曼與韓德森領軍的2023年球隊拿下101勝與美聯東區冠軍。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Baltimore on peak weekends.",
-      "zh": "金鶯球場（英語：Oriole Park）是一座位於美國馬裏蘭州巴爾的摩的棒球場， 1992年4月6日正式成為美國職棒大聯盟巴爾的摩金鶯（Baltimore Orioles）的主場。"
+      "en": "Light RailLink stops at Camden Yards and Convention Center, and MARC’s Camden Line runs right from Washington on weekdays; check return times before a night game. Enter early and walk Eutaw Street to find the bronze discs marking long home runs. Boog’s BBQ pit beef and Maryland crab cakes are the local orders. Upper-deck seats behind third give a good warehouse view. Tours run most days, and Babe Ruth’s birthplace museum is a short walk away.",
+      "zh": "搭Light RailLink輕軌在Camden Yards或Convention Center站下車；平日也可從華盛頓搭MARC通勤鐵路Camden線直達，夜場務必先查回程班次。早點進場沿Eutaw Street尋找標記超大號全壘打落點的銅牌。必吃Boog’s炭烤牛肉三明治與馬里蘭蟹肉餅。三壘側上層可完整看到倉庫。多數日期有導覽，貝比·魯斯出生地博物館步行可達。"
     }
   }
 }

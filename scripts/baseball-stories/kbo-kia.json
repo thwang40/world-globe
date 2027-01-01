@@ -2,29 +2,29 @@
   "stadiumId": "kbo-kia",
   "sources": [
     "https://en.wikipedia.org/wiki/Gwangju-Kia_Champions_Field",
-    "https://zh.wikipedia.org/wiki/%E5%85%89%E5%B7%9E%E8%B5%B7%E4%BA%9E%E5%86%A0%E8%BB%8D%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E5%85%89%E5%B7%9E%E8%B5%B7%E4%BA%9E%E5%86%A0%E8%BB%8D%E7%90%83%E5%A0%B4",
+    "https://tigers.co.kr/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "It has been the home of KBO club Kia Tigers since 2014, replacing Gwangju Mudeung Baseball Stadium.",
-      "zh": "光州起亞冠軍球場（韓語：광주 기아 챔피언스 필드）， 是韓國一座棒球場， 位於光州廣域市北區， 座落在光州無等綜合競技場棒球場旁邊。 此棒球場原本是光州無等綜合競技場棒球場的田徑場， 於2011年11月24日拆除田徑場、開工建設棒球場， 2014年3月落成啟用。 本球場是韓國職棒起亞虎的主場， 所有權為光州廣域市政府， 起亞虎自球場落成起擁有此球場的使用權至2039年， 並分擔球場建設總經費994億韓元中的300億。"
+      "en": "The Tigers' early glory came at worn-out Mudeung Stadium. Rather than patch it again, Gwangju tore up the athletics ground next door in late 2011 and opened Champions Field there in 2014. The city owns the park, while Kia paid a substantial share of the cost in return for long-term operating rights.",
+      "zh": "老虎隊早年的輝煌多在老舊的無等球場寫下。光州市決定不再修修補補，2011 年底拆掉旁邊的田徑場動工，2014 年啟用冠軍球場。球場產權屬市政府，起亞分擔可觀建設費，換取長期經營使用權。"
     },
     "architecture": {
-      "en": "The Gwangju-Kia Champions Field (Korean: 광주 KIA 챔피언스 필드) is a baseball stadium in Gwangju, South Korea.",
-      "zh": "外部連結 光州起亞冠軍球場在臺灣棒球維基館上的頁面（繁體中文）"
+      "en": "The field sits below street level, so fans walk in at concourse height and can keep watching while circling the park. Seats face the mound comfortably, with table boxes, family zones and a grassy outfield section, all over natural turf. Listed capacity is 20,500.",
+      "zh": "球場地面低於周邊道路，觀眾從環場走道高度進場，繞一圈都看得到比賽。座椅角度朝向投手丘，另有桌席包廂、親子區與外野草地席，場地為天然草皮。登錄容量 20,500 人。"
     },
     "moments": {
-      "en": "It has been the home of KBO club Kia Tigers since 2014, replacing Gwangju Mudeung Baseball Stadium.",
-      "zh": "光州起亞冠軍球場（韓語：광주 기아 챔피언스 필드）， 是韓國一座棒球場， 位於光州廣域市北區， 座落在光州無等綜合競技場棒球場旁邊。 此棒球場原本是光州無等綜合競技場棒球場的田徑場， 於2011年11月24日拆除田徑場、開工建設棒球場， 2014年3月落成啟用。 本球場是韓國職棒起亞虎的主場， 所有權為光州廣域市政府， 起亞虎自球場落成起擁有此球場的使用權至2039年， 並分擔球場建設總經費994億韓元中的300億。 外部連結 光州起亞冠軍球場在臺灣棒球維基館上的頁面（繁體中文）"
+      "en": "On October 28, 2024, Kia beat Samsung 7-5 in Game 5 to win the Korean Series, its twelfth title and the first clinched in Gwangju since 1987. That same season 20-year-old Kim Do-young, the league MVP, electrified this crowd on the way to becoming the youngest 30-homer, 30-steal player in KBO history.",
+      "zh": "2024 年 10 月 28 日起亞第 5 戰以 7 比 5 擊敗三星，拿下隊史第 12 冠，也是 1987 年以來首次在光州封王。同一季 20 歲的金倒永帶著年度 MVP 級的表現點燃主場，成為韓職最年輕的 30 轟 30 盜打者。"
     },
     "homeTeam": {
-      "en": "KIA Tigers list Gwangju-Kia Champions Field as a primary home ballpark in the KBO.",
-      "zh": "起亞虎以光州起亞冠軍球場作為KBO的主要主場之一。"
+      "en": "Descended from the Haitai Tigers, the KIA Tigers are the most decorated club in Korea and have never lost a Korean Series they reached through 2024. In Honam, support carries regional pride. Red uniforms, drumming and the popular \"pickoff dance\" of their cheerleaders have travelled far on social media.",
+      "zh": "起亞虎承襲海陀虎血脈，是韓國奪冠最多的球團，截至 2024 年打進韓國大賽 12 次全部封王。對湖南地區而言，支持老虎是鄉土認同。紅色球衣、震天鼓聲與啦啦隊的招牌舞步在網路上紅到海外。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Gwangju on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達光州。"
+      "en": "Gwangju's subway does not pass the park, so take a city bus or taxi from Gwangju-Songjeong KTX station or the U-Square bus terminal, about 20 to 30 minutes. The city is famous for its food: try tteok-galbi beef patties near Songjeong or a hearty duck soup. Big games can sell out return trains, so book early.",
+      "zh": "光州地鐵沒有經過球場，請從「光州松汀」KTX 站或 U-Square 客運總站搭公車或計程車，約 20 到 30 分鐘。光州以美食聞名，松汀的牛肉餅排、暖胃的鴨肉湯都值得排進行程。焦點戰回程車票搶手，提早訂位。"
     }
   }
 }

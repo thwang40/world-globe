@@ -1,30 +1,30 @@
 {
   "stadiumId": "cpbl-taipei-dome",
   "sources": [
-    "https://en.wikipedia.org/wiki/Taipei_Dome",
-    "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%A4%A7%E5%B7%A8%E8%9B%8B"
+    "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%A4%A7%E5%B7%A8%E8%9B%8B",
+    "https://www.farglory-dome.com/",
+    "https://www.cpbl.com.tw"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "'Taipei big egg'), also known officially as Farglory Dome (遠雄巨蛋), is a multi-purpose domed stadium located in Xinyi, Taipei, Taiwan, that opened in October 2023.",
-      "zh": "臺北大巨蛋（英語：Taipei Dome， 簡稱大巨蛋、臺北巨蛋）位於臺灣臺北市信義區， 為臺灣唯一的巨蛋級多功能室內場館， 於2023年12月2日啟用， 經營單位為遠雄巨蛋事業股份有限公司。 為了與早已啓用的「臺北小巨蛋」區別， 故以「大巨蛋」稱之。 亦為臺北文化體育園區中的體育園區範圍。 臺北大巨蛋的構想早在1991年就提出， 但後來歷經多次停擺與暫停， 直到2006年遠雄集團旗下的「遠雄巨蛋事業股份有限公司」才與臺北市政府簽約， 並於2012年4月動工。 2014年柯文哲市府上任後， 認為臺北大巨蛋存有對遠雄集團讓利、並有包含安全疏散、行道樹移植、週遭建築衝擊在內的多項弊端， 後來於2015年5月勒令停工；停工期間， 市府及遠雄雙方引發多項訴訟或解約相關行動。 2020年， 臺北市政府宣佈臺北大巨蛋正式復工， 並於2023年12月2日正式啟用。 臺北大巨蛋為臺北文化體育園區主要的建築之一（另有松菸古蹟與臺北文創大樓）， 位處松山菸廠原址的南半部（北半部後來成為松山文創園區）， 坐落於光復南路、忠孝東路與市民大道之間， 並相隔忠孝東路與國父紀念館對望， 以臺北捷運國父紀念館站為主要交通疏運設施。 整個園區由臺北市政府以BOT模式交由遠雄集團旗下的遠雄巨蛋公司興建及營運到2062年， 區內設置的項目除大巨蛋外， 另有遠東Garden City、秀泰影城、臺北洲際酒店、巨蛋國際中心辦公大樓等附屬商業設施， 於2026年12月11日全園區啟用。 臺北大巨蛋除了棒球比賽， 亦舉行非體育賽事活動。 2023年12月正式啟用， 亞洲棒球錦標賽成為首場正式賽事， 隔年2024年10月10日的中華民國國慶晚會是首個非體育賽事活動， 而2024年12月的周杰倫嘉年華演唱會則是首場正式售票演唱會。"
+      "en": "Taipei Dome—officially the Farglory Dome—finally opened on 2 December 2023 after decades of political stops and starts dating to the 1990s “big egg” plan. Construction by Farglory on the Taipei Culture & Sports Park site beside Sun Yat-sen Memorial Hall paused under disputes over height, neighborhood impacts, and fire safety before resuming toward a fixed-roof indoor bowl. The dome became Taiwan’s first full-scale indoor baseball-and-events bowl and a shared CPBL venue for several clubs that previously lacked a year-round capital home.",
+      "zh": "臺北大巨蛋（官方名稱遠雄巨蛋）在1990年代「巨蛋」構想歷經多年停工與法規爭議後，於2023年12月2日正式啟用。遠雄在國父紀念館旁的臺北文化體育園區興建固定式屋頂室內球場，曾為量體高度、交通與疏散、消防安全與周邊住宅拉扯多年。啟用後成為臺灣首座巨蛋級室內棒壘與展演場，並作為多支中職球隊共用、可全年排程的臺北主場選項。"
     },
     "architecture": {
-      "en": "Taipei Dome (Chinese: 臺北大巨蛋; pinyin: Táiběi dà jùdàn; Wade–Giles: T'ai²pei³ ta⁴ chü⁴tan⁴; lit.",
-      "zh": "2017年11月， 臺北大巨蛋屋頂封頂。 2020年8月7日， 臺北市政府都市發展局正式同意復工。 2023年10月20日完工， 12月2日啟用。 場地 大巨蛋室內棒球場中外野400英尺（121. 92米）， 左右外野335英尺（102. 11米）， 本壘後方60英尺（18. 29米）， 全壘打牆高3. 5公尺， 符合WBSC的建議硬體規範， 使用日本美津濃「MS Craft Baseball Turf」棒球專用新式高標準捲草式人工草皮。 棒球場改裝後也可以做為足球場， 球門位在本壘和中外野， 但需另外更換成FIFA認證的足球用人工草皮， 其它運動例如：美式足球、壘球、籃球、網球等亦可使用。 建築結構 由於建築基地東西寬、南北窄的先天條件限制， 因此大巨蛋設計成橢圓形而非正圓形， 蛋體樓地板總面積35,000坪（120,000平方米）， 球場層面積12,950坪（42,800平方米）， 鋼構總重6萬5,000噸， 屋頂總重1萬3,260噸， 為固定式不能開闔， 屋頂和帷幕外牆包覆可以防火隔熱隔音的淡灰色純鈦金屬板， 球場地面至屋頂最高點總高度74. 5公尺（地上64公尺， 地下10. 5公尺）， 球場區共地上6層、地下2層， 球場地面位於地下深度10. 5公尺處的B2層， 採用下沉設計以降低量體壓迫感， 蛋體室內跨距長230公尺寬170公尺， 是全球唯一整個巨蛋都採用圓形鋼管構建， 內部視野壯觀開闊無死角。"
+      "en": "The fixed roof removes rain delays that plagued Taipei open-air fields. Listed seating is about 40,000, making it the largest regular CPBL-capacity bowl. Sight lines rise steeply from bowl to concourse; foul territory is tight compared to outfield dimensions tuned for concerts and multi-sport use. Indoor HVAC and lighting differ sharply from day-night open stadiums—visitors notice echo, glare control, and longer entry security lines on double-headers or concert turnarounds.",
+      "zh": "固定屋頂讓中職少數因雨延賽的臺北場次能在室內進行。登錄容量約40,000席，是中職例行賽最大的室內場館之一。看台坡度陡，界外區相對窄，中外野尺度還要兼顧演唱會與其他活動轉場。空調、照明與回音與戶外球場完全不同；雙賽日或演唱會銜接時，入口安檢與動線通常較久。"
     },
     "moments": {
-      "en": "'Taipei big egg'), also known officially as Farglory Dome (遠雄巨蛋), is a multi-purpose domed stadium located in Xinyi, Taipei, Taiwan, that opened in October 2023.",
-      "zh": "臺北大巨蛋（英語：Taipei Dome， 簡稱大巨蛋、臺北巨蛋）位於臺灣臺北市信義區， 為臺灣唯一的巨蛋級多功能室內場館， 於2023年12月2日啟用， 經營單位為遠雄巨蛋事業股份有限公司。 為了與早已啓用的「臺北小巨蛋」區別， 故以「大巨蛋」稱之。 亦為臺北文化體育園區中的體育園區範圍。 臺北大巨蛋的構想早在1991年就提出， 但後來歷經多次停擺與暫停， 直到2006年遠雄集團旗下的「遠雄巨蛋事業股份有限公司」才與臺北市政府簽約， 並於2012年4月動工。 2014年柯文哲市府上任後， 認為臺北大巨蛋存有對遠雄集團讓利、並有包含安全疏散、行道樹移植、週遭建築衝擊在內的多項弊端， 後來於2015年5月勒令停工；停工期間， 市府及遠雄雙方引發多項訴訟或解約相關行動。 2020年， 臺北市政府宣佈臺北大巨蛋正式復工， 並於2023年12月2日正式啟用。"
+      "en": "Opening-night CPBL games in 2024 brought sellout curiosity to the capital indoors. International friendlies and exhibition baseball have tested the turf between CPBL weekends. Because the building is young, its “classic” list is still forming—but the first indoor regular-season homers and playoff atmospheres already define how Taipei fans hear bat-on-ball under a roof.",
+      "zh": "2024年起中職正式賽把大巨蛋帶進臺北室內圈，開幕檔經常吸引滿場好奇。野是朋友誼賽與表演賽穿插在職棒週末之間，測試草皮與轉場流程。球場仍新，「經典時刻」清單還在累積，但首批室內例行賽全壘打與附加賽氛圍，已讓球迷熟悉屋頂下截然不同的聲響。"
     },
     "homeTeam": {
-      "en": "CTBC Brothers and Uni-President 7-Eleven Lions and Rakuten Monkeys and Fubon Guardians and Wei Chuan Dragons and TSG Hawks list Taipei Dome as a primary home ballpark in the CPBL.",
-      "zh": "中信兄弟、統一7-ELEVEn獅、樂天桃猿、富邦悍將、味全龍、臺鋼雄鷹以臺北大巨蛋作為CPBL的主要主場之一。"
+      "en": "Multiple CPBL clubs schedule home dates at Taipei Dome when Fenway-sized Taipei crowds are available—Wei Chuan, Rakuten Monkeys, Uni-President Lions, and others rotate capital games here alongside their primary parks. The dome does not replace every club’s branded stadium but gives the league a weather-proof Taipei stage.",
+      "zh": "包括味全龍、樂天桃猿、統一獅等在內，多支球隊把部分主場排在大巨蛋，與各自主要場館搭配使用。大巨蛋不是任一本壯的專屬主場，卻提供中職在臺北、可避雨的旗艦級室內檔期。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Taipei on peak weekends.",
-      "zh": "動工準備 2003年12月26日， 臺北市政府上網公告辦理招商， 2004年3月19日前計有3家廠商向市府提出書面疑義， 相關疑義均分別以正式函文回覆各家廠商並公告於工程會網站補充說明， 該案2004年4月15日在工程會公告補充說明， 其中領標人請求釋疑事項均於公告中， 說明「本案開發之總樓地板面積上限為96,000 坪（約 316,800 平方公尺）， 其中大型室內體育館之樓地板容積應不小於35,000坪（約115,500 平方公尺）」， 「『96,000 坪開發總樓地板面積』之定義為法定容積面積」。 ， 截標日期2016年4月30日。 樓地板面積165,195坪包含總開發容積96,000坪（巨蛋35,000坪 + 商業設施61,000坪）、免計容積含梯廳、機電設施、地下停車場共有69,195坪（依照建築技術規則162條， 免計容積即為梯廳、機電設施、地下停車場空間等）實際興建後， 商業設施61,000坪和停車場， 經環評審查後， 已經被郝市府一刀砍了1萬多坪， 樓地板面積變為149,061坪。 2023年12月3日， 大巨蛋迎接首次正式賽事， 2023年亞洲棒球錦標賽， 有16,647名球迷入場。 臺北捷運約25分鐘內將人潮疏散完畢。"
+      "en": "Take MRT Blue Line (Bannan) to Sun Yat-sen Memorial Hall Station; exits walk toward culture-park gates. Event-day traffic stacks on Zhongxiao East and Xinyi corridors—MRT beats taxis. Concessions mix CPBL staples with arena vendors; upper-bowl seats trade foul-ball chances for a full-roof view. Check the club’s gate map because concert load-ins can shift entry doors.",
+      "zh": "捷運板南線國父紀念館站下車，沿臺北文化體育園區指標步行入場。活動日忠孝、信義走廊車潮大，捷運通常優於開車。餐飲有職棒傳統小吃也有巨蛋型賣場；高層看台視野完整但離場較遠。演唱會佈景可能暫時改變入口，出發前看當日球隊公告閘門與座位區。"
     }
   }
 }

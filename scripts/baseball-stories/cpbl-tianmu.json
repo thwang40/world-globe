@@ -1,30 +1,30 @@
 {
   "stadiumId": "cpbl-tianmu",
   "sources": [
-    "https://en.wikipedia.org/wiki/Tianmu_Baseball_Stadium",
-    "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A9%E6%AF%8D%E6%A3%92%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%AF%8D%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.weichuan-dragons.com/",
+    "https://www.cpbl.com.tw"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "It was built in 1999, and mostly hosts baseball games.",
-      "zh": "臺北市立天母棒球場， 簡稱天母棒球場， 是一座位於臺灣臺北市士林區天母的棒球場。 1997年3月25日開始興建， 1999年8月15日落成啟用。 球場主體座落於忠誠路與士東路口東北側， 緊鄰天母運動公園。 左、右外野距離皆為325英尺（99米）， 中外野距離則為400英尺（120米）， 並設有大型螢幕與電子看板；內野有10,000個座位， 但外野因預留巨蛋興建空間， 並無座位；2020年9月21日啟用人工草皮， 為臺灣第一個使用人工草皮的職棒球場。 自從落成以來， 天母棒球場原本長期歸臺北市立體育場管轄。 不過隨著2006年臺北市立體育學院（今臺北市立大學天母校區）搬遷至天母， 臺北市政府教育局無償租借給北體。 2021年味全龍重新加盟中華職棒， 選擇以天母棒球場作為主場使用， 並投入4,500萬元整修球場外觀、VIP室、球員休息室、重訓室等， 安裝環狀LED顯示螢幕， 並首度於外野建設野餐區， 終結天母棒球場自啟用以來沒有外野看臺的窘況。 首場主場開幕戰於2021年3月26日開打。"
+      "en": "Tianmu Baseball Stadium opened in 1999 on Taipei’s northern flank as a city-run diamond for amateur baseball and the Taiwan national-team pipeline. The Wei Chuan Dragons revived CPBL nights here after their return season, blending nostalgic Tianmu amateur memories with modern LED scoreboards. It remains one of the league’s most neighborhood-embedded parks—apartment balconies overlook bullpen warm-ups.",
+      "zh": "天母棒球場1999年啟用，位於臺北北緣市立場地，長年是業餘與國手培育搖籃。味全龍復活後把部分中職主場帶回天母，連結老球迷記憶與新照明螢幕。公寓陽台俯瞰牛棚是此地獨特風景，社區與職棒距離極近。"
     },
     "architecture": {
-      "en": "The Taipei Tianmu Baseball Stadium (Chinese: 臺北市立天母棒球場; pinyin: Táiběi Shìlì Tiānmǔ Bàngqiú Chǎng) is a baseball stadium located in Tianmu Sport Park in Shilin District, Taipei, Taiwan. Originally designed as a community ballpark, Tianmu Stadium is located in a rather high price residential neighborhood of Tianmu, resulting in many sound and light restrictions in regard to the usage of the stadium.",
-      "zh": "2001年11月， 第34屆世界盃棒球賽由臺北市主辦， 天母棒球場因此成為開幕典禮場地， 同時也是比賽場地之一。 2002年5月14、15日， 日本職棒於第二次世界大戰後首次在臺灣舉行海外例行賽， 由福岡大榮鷹（今福岡軟體銀行鷹）隊出戰歐力士藍浪（後與大阪近鐵野牛合併為歐力士野牛）隊。 接著在中華職棒聯盟、馬英九市府與球場周圍居民多次溝通、斡旋後， 2002年5月11日， 中華職棒首次於天母棒球場舉行例行賽， 禁令從此解除。"
+      "en": "Capacity lists at 10,000 in a shallow gradient bowl hugging foul territory. Open air and tall light towers define night games; wind from Yangmingshan foothills can drift fly balls toward third base. The park is compact enough that relief pitchers hear crowd counts during warm-up tosses.",
+      "zh": "容量登錄約10,000席，看台坡度平緩、界外區不大。高桿照明主導夜賽，陽明山麓來風偶爾把外野飛球吹向三壘側。牛棚距離看台近，後援投手熱身常聽得到球迷報數。"
     },
     "moments": {
-      "en": "It was built in 1999, and mostly hosts baseball games.",
-      "zh": "臺北市立天母棒球場， 簡稱天母棒球場， 是一座位於臺灣臺北市士林區天母的棒球場。 1997年3月25日開始興建， 1999年8月15日落成啟用。 球場主體座落於忠誠路與士東路口東北側， 緊鄰天母運動公園。 左、右外野距離皆為325英尺（99米）， 中外野距離則為400英尺（120米）， 並設有大型螢幕與電子看板；內野有10,000個座位， 但外野因預留巨蛋興建空間， 並無座位；2020年9月21日啟用人工草皮， 為臺灣第一個使用人工草皮的職棒球場。 2001年11月， 第34屆世界盃棒球賽由臺北市主辦， 天母棒球場因此成為開幕典禮場地， 同時也是比賽場地之一。 2002年5月14、15日， 日本職棒於第二次世界大戰後首次在臺灣舉行海外例行賽， 由福岡大榮鷹（今福岡軟體銀行鷹）隊出戰歐力士藍浪（後與大阪近鐵野牛合併為歐力士野牛）隊。 接著在中華職棒聯盟、馬英九市府與球場周圍居民多次溝通、斡旋後， 2002年5月11日， 中華職棒首次於天母棒球場舉行例行賽， 禁令從此解除。"
+      "en": "Dragons revival-year walk-offs became instant social-media loops from Tianmu’s close cameras. Historic amateur finals and CPBL double-headers share the same chalk lines Wei Chuan now brands in green and gold.",
+      "zh": "龍隊重返後的天母再見安打，因視角近而成社群熱傳。昔日青少與業餘決賽與今日味全綠金主場共用同一套界線，歷史層次疊加。"
     },
     "homeTeam": {
-      "en": "Wei Chuan Dragons list Tianmu Baseball Stadium as a primary home ballpark in the CPBL.",
-      "zh": "味全龍以天母棒球場作為CPBL的主要主場之一。"
+      "en": "The Wei Chuan Dragons split northern home dates between Tianmu and Taipei Dome, but Tianmu carries the amateur-royalty story and weekday school-night atmosphere the franchise markets to families.",
+      "zh": "味全龍在天母與大巨蛋分擔主場；天母承載業餘王者敘事與平日晚間家庭客群。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Taipei on peak weekends.",
-      "zh": "基本資料 重要日期 中華職棒首戰：2002年5月11日（兄弟象1：2中信鯨） 明星賽：2002年、2010年、2018年 季後賽：2005年、2008年、2022年 總冠軍賽：2002年、2003年、2023年 味全龍主場首戰：2021年3月26日（富邦悍將0：3味全龍） 圖片集 交通資訊 公車 天母棒球場站：203、268、279、602、606、616、645、645副、646、685、敦化幹線、市民小巴11、市民小巴16， 下車後即可見到球場。 入 接駁車 臺北捷運淡水信義線芝山站直達天母棒球場。"
+      "en": "MRT Tamsui–Xinyi Line (Zhishan or Mingde stations) plus short bus hops reach Zhongshan North sections near the park. Street parking is scarce—MRT is safer on Dragons fireworks nights. Concessions favor Taiwan ballpark classics; third-base grandstand gets afternoon shade first.",
+      "zh": "捷運淡水信義線芝山或明德站轉公車，沿中山北路可達。路邊停車位少，煙火賽建議搭捷運。小吃以台灣球場經典為主；三壘看台較早遮到下午日照。"
     }
   }
 }

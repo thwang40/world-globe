@@ -2,29 +2,29 @@
   "stadiumId": "npb-yokohama",
   "sources": [
     "https://en.wikipedia.org/wiki/Yokohama_Stadium",
-    "https://zh.wikipedia.org/wiki/%E6%A9%AB%E6%BF%B1%E7%90%83%E5%A0%B4"
+    "https://zh.wikipedia.org/wiki/%E6%A9%AB%E6%BF%B1%E7%90%83%E5%A0%B4",
+    "https://www.baystars.co.jp/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "Yokohama Stadium (横浜スタジアム, Yokohama Sutajiamu) is a baseball stadium in Naka-ku, Yokohama, Japan. It is primarily used for baseball and is the home field of the Yokohama DeNA BayStars and has the nickname of \"Hamastar\" (ハマスタ) a mix of the words yokoHAMA, STAdium and baySTARs.",
-      "zh": "橫濱球場（日語：橫浜スタジアム／よこはまスタジアム， 羅馬化：Yokohama Sutajiamu， Yokohama Stadium）是位於日本橫濱市橫濱公園內的棒球場， 於1978年落成啟用， 為日本職棒橫濱DeNA海灣之星隊的主場， 2020年夏季奧林匹克運動會棒球比賽亦在此舉行。 營運機構為DeNA、橫濱銀行與橫濱市政府合資的第三部門企業「株式會社橫濱球場」（株式會社橫浜スタジアム）。 球場的主要贊助商為以橫濱為總部所在的日產汽車， 啟用以來1998年至2017年之間則由豐田汽車贊助， 因此場內可見日產汽車相關的大型廣告看板。"
+      "en": "Yokohama Stadium opened in 1978 inside Yokohama Park, a green space with roots in the foreign settlement of the port's early days, where an older ground once stood. The Taiyo Whales moved across from Kawasaki that year. After DeNA bought the club, a major expansion ahead of the Tokyo Olympics added seats and rebuilt the fan experience.",
+      "zh": "橫濱球場 1978 年在橫濱公園內啟用，這座公園源自開港時代的外國人居留地，原址早有舊球場。大洋鯨同年從川崎遷入。DeNA 接手球團後，趕在東京奧運前進行大規模擴建，增加座位並重整觀賽體驗。"
     },
     "architecture": {
-      "en": "The stadium features dirt around the bases and pitcher's mound, but with dirt colored turf infield and base paths. The entire green portion of the field is also turfed.",
-      "zh": "特色 橫濱球場為日本第一座多用途體育場， 經過2017年至2020年的擴建及整修工程後， 座位最高容量達3萬5千席。"
+      "en": "The compact open-air bowl sits in the middle of downtown, with artificial turf dyed to mimic dirt around the infield paths. The newer wing decks rise high above both foul lines and hang close to the action. Listed capacity is 35,250, and locals call the place Hamasuta.",
+      "zh": "球場緊湊地嵌在市中心，人工草皮在內野跑壘區染成紅土色。擴建後兩側高聳的「翼席」懸在邊線上方，視野又高又近。登錄容量 35,250 人，當地人習慣暱稱它「Hamasuta」。"
     },
     "moments": {
-      "en": "As of 2026, the stadium had become a cashless stadium, being the 4th stadium in the NPB to adopt it.",
-      "zh": "橫濱球場（日語：橫浜スタジアム／よこはまスタジアム， 羅馬化：Yokohama Sutajiamu， Yokohama Stadium）是位於日本橫濱市橫濱公園內的棒球場， 於1978年落成啟用， 為日本職棒橫濱DeNA海灣之星隊的主場， 2020年夏季奧林匹克運動會棒球比賽亦在此舉行。 營運機構為DeNA、橫濱銀行與橫濱市政府合資的第三部門企業「株式會社橫濱球場」（株式會社橫浜スタジアム）。 特色 橫濱球場為日本第一座多用途體育場， 經過2017年至2020年的擴建及整修工程後， 座位最高容量達3萬5千席。"
+      "en": "In 1998 closer Kazuhiro Sasaki and the \"machine-gun\" lineup sealed a Japan Series title on home turf, the franchise's first in 38 years. The Olympic baseball final of 2021 was played here, with Japan beating the United States. In November 2024 DeNA crushed SoftBank in Game 6 to take another championship before its own fans.",
+      "zh": "1998 年「大魔神」佐佐木主浩與機關槍打線在主場封王，是球隊睽違 38 年的日本一。2021 年東京奧運棒球金牌戰在此舉行，日本擊敗美國。2024 年 11 月 DeNA 在第 6 戰大勝軟銀，再次於自家球迷面前奪冠。"
     },
     "homeTeam": {
-      "en": "Yokohama DeNA BayStars list Yokohama Stadium as a primary home ballpark in the NPB.",
-      "zh": "橫濱DeNA海灣之星以橫濱球場作為NPB的主要主場之一。"
+      "en": "The DeNA BayStars turned a struggling franchise into a sell-out draw with clever design, their own craft beer and a strong sense of neighbourhood. Blue jerseys spill into the surrounding streets on game days. Mascot DB.Starman and his companions add to the family appeal.",
+      "zh": "橫濱 DeNA 靠設計感行銷、自家精釀啤酒和社區經營，把曾經的弱隊變成場場爆滿的人氣球團。比賽日周邊街道盡是藍色球衣。吉祥物 DB.Starman 和夥伴們穿梭場邊，很受親子歡迎。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Yokohama on peak weekends.",
-      "zh": "除了棒球、美式足球等體育賽事之外， 亦可供舉辦演唱會等藝文及娛樂展演；例如女子團體日向坂46每年4月初舉行的出道紀念公演「日向誕祭」， 自2023年起固定在此舉辦。"
+      "en": "It is about three minutes from Kannai Station (JR Negishi Line and city subway) or Nihon-odori on the Minatomirai Line. Yokohama Chinatown is an easy walk for dinner, and shumai dumplings are sold inside. The park has gone cashless, so load a transit IC card or bring a credit card.",
+      "zh": "JR 根岸線或市營地鐵「關內站」、港未來線「日本大通站」出站走約 3 分鐘。橫濱中華街步行可達，場內也吃得到橫濱名物燒賣。球場已採無現金支付，記得替 Suica 等交通卡儲值或帶信用卡。"
     }
   }
 }

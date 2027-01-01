@@ -2,29 +2,29 @@
   "stadiumId": "mlb-loandepot",
   "sources": [
     "https://en.wikipedia.org/wiki/LoanDepot_Park",
+    "https://www.mlb.com/marlins/ballpark",
     "https://zh.wikipedia.org/wiki/%E9%BE%8D%E5%B8%9D%E9%9C%B8%E5%85%AC%E5%9C%92%E7%90%83%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "Construction was completed in March 2012 for that year's season. LoanDepot Park was LEED certified as the greenest MLB park in 2012.",
-      "zh": "龍帝霸公園球場（英語：LoanDepot Park， 或譯作貸得寶公園）是位於美國佛羅裏達州邁阿密的球場， 並於2012年3月5日正式開幕啟用， 於同年4月4日開幕戰由同時更名後的邁阿密馬林魚對戰聖路易紅雀。"
+      "en": "The Marlins began in 1993 as tenants of a football stadium in Miami Gardens, where summer heat and downpours kept crowds thin despite titles in 1997 and 2003. After years of stalled plans, the departure of University of Miami football freed the Orange Bowl site in Little Havana. Public financing approved in 2009 remained deeply controversial. The park opened as Marlins Park in 2012 and was renamed for loanDepot in 2021.",
+      "zh": "馬林魚1993年成軍後長期借用邁阿密花園市的美式足球場，酷熱與午後暴雨讓觀眾稀少，即使1997與2003年奪冠也難改善。新球場延宕多年，直到邁阿密大學美式足球隊撤出，小哈瓦那的Orange Bowl舊址才空出。2009年通過的公帑融資爭議極大。球場2012年以Marlins Park啟用，2021年改由loanDepot冠名。"
     },
     "architecture": {
-      "en": "LoanDepot Park (officially stylized as loanDepot park, and named Marlins Park until 2021) is a stadium with a retractable roof located in Miami, Florida, United States. The building is the sixth MLB stadium to have a retractable roof.",
-      "zh": "馬林魚球場目前是美國職業棒球大聯盟邁阿密馬林魚隊的主場地。 2021年， 貸得寶公司（LoanDepot）購得馬林魚球場的冠名權， 因此該球場更名為貸得寶公園球場。"
+      "en": "Owner and art dealer Jeffrey Loria ruled out brick nostalgia, so Populous delivered white stucco, glass and curves inspired by contemporary Miami. A retractable roof covers the field, and glass panels beyond left field open to the downtown skyline. Artificial turf replaced struggling grass in 2020. Red Grooms’s animated home-run sculpture was later moved outside, and the original aquarium backstops are gone. Listed capacity is 36,742.",
+      "zh": "身兼藝術品商人的老闆羅利亞拒絕紅磚懷舊風，Populous於是以白色灰泥、玻璃與曲線呈現當代邁阿密。屋頂可開合，左外野後方的玻璃牆能打開迎向市中心天際線。天然草長不好，2020年改鋪人工草皮。葛魯姆斯的全壘打機關雕塑後來移到場外，本壘後方的水族箱也已拆除。容量36,742人。"
     },
     "moments": {
-      "en": "The facility hosted a second-round pool of the 2013 World Baseball Classic, a first-round pool of the 2017 World Baseball Classic, the 2017 Major League Baseball All-Star Game, and the championship game of the 2023 World Baseball Classic, as well as the host of the semifinal and championship games of the 2026 World Baseball Classic.",
-      "zh": "龍帝霸公園球場（英語：LoanDepot Park， 或譯作貸得寶公園）是位於美國佛羅裏達州邁阿密的球場， 並於2012年3月5日正式開幕啟用， 於同年4月4日開幕戰由同時更名後的邁阿密馬林魚對戰聖路易紅雀。 馬林魚球場目前是美國職業棒球大聯盟邁阿密馬林魚隊的主場地。 2021年， 貸得寶公司（LoanDepot）購得馬林魚球場的冠名權， 因此該球場更名為貸得寶公園球場。"
+      "en": "Henderson Álvarez finished a 2013 no-hitter in the strangest way: it became official only when a wild pitch in the bottom of the ninth gave his team a walk-off win. The park hosted the 2017 All-Star Game. Shohei Ohtani struck out Mike Trout to give Japan the 2023 World Baseball Classic, and on September 19, 2024 he went 6-for-6 with three homers, ten RBI and two steals to found the 50–50 club.",
+      "zh": "2013年阿瓦瑞茲的無安打比賽結局最離奇：九局下球隊靠暴投得到再見分，他的紀錄才算成立。2017年明星賽在此舉行。2023年世界棒球經典賽冠軍戰，大谷翔平三振楚奧特助日本奪冠；2024年9月19日他又在此6打數6安打、3轟、10打點、2盜，開創50轟50盜紀錄。"
     },
     "homeTeam": {
-      "en": "Miami Marlins list loanDepot park as a primary home ballpark in the MLB.",
-      "zh": "邁阿密馬林魚以loanDepot park作為MLB的主要主場之一。"
+      "en": "The franchise has an odd résumé: two World Series championships, both as a wild card, and repeated sell-offs that tested local loyalty. Bruce Sherman’s group, which included Derek Jeter for several years, bought the team in 2017. Sandy Alcántara’s 2022 Cy Young and the memory of José Fernández, who died in 2016, run deep among fans in a city where Latin American players feel at home.",
+      "zh": "馬林魚履歷很特別：兩座世界冠軍都是外卡出線奪得，卻屢次清倉考驗球迷忠誠。2017年薛曼集團（基特曾參與經營數年）接手。阿爾坎塔拉2022年的賽揚獎，以及2016年意外過世的費南德茲，都深植球迷心中；在這座拉丁文化濃厚的城市，拉美球員格外有歸屬感。"
     },
     "visiting": {
-      "en": "It is the ballpark of Major League Baseball's Miami Marlins. It is located on 17 acres (6. 9 ha) on the site of the former Miami Orange Bowl in Little Havana about 2 miles (3 km) west of Downtown Miami.",
-      "zh": "歷史 參考資料 外部連結 Miami Marlins Official Homepage Archive-It的存檔， 存檔日期2011-11-12 Live Webcams of Marlins' new ballpark construction （頁面存檔備份， 存於互聯網檔案館） Moss & Associates, construction manager of the Marlins Ballpark （頁面存檔備份， 存於互聯網檔案館） Hunt/Moss Joint Venture for Marlins Ballpark Construction 龍帝霸公園球場的X（前Twitter）賬號"
+      "en": "Metrorail does not stop at the gates: ride to Civic Center or Culmer and finish by taxi or rideshare, or drive to the color-coded garages and reserve ahead. Eat in Little Havana first, with a Cuban sandwich, croquetas and a cafecito around Calle Ocho. Inside, the roof and air-conditioning make rain irrelevant. Seats along first base look toward the skyline panels. Check the club site for tours, and expect very loud crowds during international tournaments.",
+      "zh": "邁阿密捷運Metrorail沒有直達球場門口：可搭到Civic Center或Culmer站再轉計程車或叫車；自駕請預訂依顏色分區的停車塔。賽前到小哈瓦那Calle Ocho一帶吃古巴三明治、炸可樂餅（croquetas）配濃縮咖啡。場內有屋頂和冷氣，不怕下雨。一壘側座位可望向天際線玻璃牆。導覽請查官網；遇國際賽時現場加油聲浪驚人。"
     }
   }
 }

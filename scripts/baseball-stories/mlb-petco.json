@@ -2,29 +2,29 @@
   "stadiumId": "mlb-petco",
   "sources": [
     "https://en.wikipedia.org/wiki/Petco_Park",
+    "https://www.mlb.com/padres/ballpark",
     "https://zh.wikipedia.org/wiki/%E6%B2%9B%E5%8F%AF%E7%90%83%E5%A0%B4"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "On April 8, 2004, the Padres played their first game at the ballpark, defeating the San Francisco Giants 4–3 in ten innings.",
-      "zh": "沛可球場（英語：Petco Park）是一座位於美國加利福尼亞州聖地牙哥的棒球場， 也是美國職業棒球大聯盟聖地牙哥教士的主場， 2004年4月8日完工啟用。 2006年世界棒球經典賽的決賽在此舉行。"
+      "en": "The Padres spent 1969 through 2003 in a multipurpose stadium out in Mission Valley. Voters backed a downtown ballpark as the anchor for reviving the East Village, but lawsuits, a repeat ballot and preservation talks stalled construction and pushed back a planned 2002 debut. Petco Park opened in April 2004, and apartments, hotels and restaurants soon filled in around it.",
+      "zh": "教士從1969到2003年都在Mission Valley的多功能體育場出賽。市民投票支持在市中心蓋球場，作為振興East Village的引擎，但訴訟、重新公投與古蹟保存協商讓工程停擺，完工時程比原訂的2002年整整晚了兩年。Petco Park 2004年4月啟用，周邊很快長出公寓、旅館與餐廳。"
     },
     "architecture": {
-      "en": "building, a historic warehouse incorporated into the ballpark; its southeast corner serves as the left field foul pole. Gallagher Square, located beyond the outfield wall, includes a community park and viewing terrace, among other features open to the public during stadium off-hours.",
-      "zh": "總公司位於聖地牙哥的Petco寵物用品公司於球場興建計畫時取得至2026年為止冠名權。 外部連結 Stadium site on padres. com （頁面存檔備份， 存於互聯網檔案館）"
+      "en": "Instead of retro brick, Antoine Predock and HOK used sand-toned Indian sandstone, stucco, white steel and dark blue seats to suggest cliffs, sails and the Pacific. Offices and amenities sit in separate buildings, leaving concourses open to the city. The century-old Western Metal Supply Co. warehouse was preserved, its corner serving as the left-field foul pole, and the grassy Gallagher Square doubles as a public park on off days.",
+      "zh": "建築師Antoine Predock與HOK捨棄復古紅磚，改用沙色印度砂岩、灰泥、白色鋼構與深藍座椅，象徵海岸崖壁、白帆與太平洋。辦公室和服務設施拆成獨立樓棟，讓走道向城市敞開。百年磚造倉庫Western Metal Supply Co.獲得保留，轉角直接充當左外野標竿；草坡Gallagher Square在非比賽日就是市民公園。"
     },
     "moments": {
-      "en": "On October 9, 2024, Petco Park achieved an attendance record for baseball during a game against the Los Angeles Dodgers, with 47,773 people in attendance.",
-      "zh": "沛可球場（英語：Petco Park）是一座位於美國加利福尼亞州聖地牙哥的棒球場， 也是美國職業棒球大聯盟聖地牙哥教士的主場， 2004年4月8日完工啟用。 2006年世界棒球經典賽的決賽在此舉行。 總公司位於聖地牙哥的Petco寵物用品公司於球場興建計畫時取得至2026年為止冠名權。"
+      "en": "Japan beat Cuba here in March 2006 to win the first World Baseball Classic. In 2007 Trevor Hoffman became the first pitcher to reach 500 saves, and that August Barry Bonds tied Hank Aaron with home run 755. The All-Star Game came in 2016, and a seventh-inning rally in Game 4 of the 2022 Division Series knocked out the rival Dodgers before a delirious crowd.",
+      "zh": "2006年3月，日本在此擊敗古巴，拿下首屆世界棒球經典賽冠軍。2007年Trevor Hoffman成為史上第一位累積500次救援成功的投手，同年8月邦茲敲出第755轟，追平漢克·阿倫。2016年舉辦明星賽；2022年分區賽第四戰，教士靠第七局反攻淘汰宿敵道奇，全場陷入瘋狂。"
     },
     "homeTeam": {
-      "en": "San Diego Padres list Petco Park as a primary home ballpark in the MLB.",
-      "zh": "聖地牙哥教士以Petco Park作為MLB的主要主場之一。"
+      "en": "San Diego joined the National League as an expansion club in 1969 and won pennants in 1984 and 1998, though a championship is still missing. Tony Gwynn, an eight-time batting champion who spent his whole career here, is the soul of the franchise; the street address is 19 Tony Gwynn Way. Hoffman's “Hells Bells” entrance and the Manny Machado–Fernando Tatís Jr. era keep the brown and gold loud.",
+      "zh": "教士1969年以擴編球隊身分加入國聯，1984與1998年兩度贏得聯盟冠軍，世界大賽金盃至今仍缺。生涯只為本隊效力、八度打擊王的Tony Gwynn是球隊靈魂，球場門牌就是Tony Gwynn Way 19號。當年Hoffman伴著《Hells Bells》登板，如今Manny Machado與Fernando Tatís Jr.讓棕金色看台依然喧騰。"
     },
     "visiting": {
-      "en": "Petco Park is a ballpark in San Diego, California, United States. It is the home of the San Diego Padres of Major League Baseball (MLB).",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達聖地牙哥。"
+      "en": "The San Diego Trolley stops close by at Gaslamp Quarter and 12th & Imperial, and Santa Fe Depot, served by Coaster and Amtrak trains, is about a mile away. Fish tacos and local craft beer suit the setting, and Gaslamp restaurants are steps from the gates. Inexpensive lawn admission to Gallagher Square works well for families. Evenings by the bay cool off quickly, so carry a light jacket.",
+      "zh": "聖地牙哥輕軌在附近設有Gaslamp Quarter站與12th & Imperial轉運站，Coaster通勤列車和Amtrak停靠的Santa Fe Depot約在1.6公里外。魚肉塔可配在地精釀啤酒最對味，Gaslamp街區的餐廳就在場外幾步路。帶小孩可考慮價格親民的Gallagher Square草地票。海灣邊入夜降溫快，記得帶件薄外套。"
     }
   }
 }

@@ -148,7 +148,7 @@ function sentenceHtml(text, idPrefix = "stadium") {
 }
 
 function storyHtml(stadium) {
-  const story = stadium?.fullStory;
+  const story = stadium?.detail;
   if (!story?.sections) return "";
   const parts = STORY_SECTIONS.map(({ id, labelKey }) => {
     const block = story.sections[id];
@@ -179,9 +179,9 @@ function speechPartsForStadium(stadium, includeStory) {
     section: "stadium",
     text,
   }));
-  if (!includeStory || !stadium.fullStory?.sections) return parts;
+  if (!includeStory || !stadium.detail?.sections) return parts;
   for (const { id } of STORY_SECTIONS) {
-    const block = stadium.fullStory.sections[id];
+    const block = stadium.detail.sections[id];
     if (!block) continue;
     const body = zh() ? block.zh : block.en;
     splitSentences(body).forEach((text, index) => {

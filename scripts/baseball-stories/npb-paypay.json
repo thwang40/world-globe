@@ -2,29 +2,29 @@
   "stadiumId": "npb-paypay",
   "sources": [
     "https://en.wikipedia.org/wiki/Mizuho_PayPay_Dome_Fukuoka",
-    "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B7%A8%E8%9B%8B"
+    "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B7%A8%E8%9B%8B",
+    "https://www.softbankhawks.co.jp/"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "Home to the Fukuoka SoftBank Hawks, the 40,000 seat stadium was built in 1993 and was originally named Fukuoka Dome.",
-      "zh": "福岡巨蛋（日語：福岡ドーム／ふくおかドーム， 羅馬化：Fukuoka Dōmu）， 是位於日本福岡縣福岡市海濱百道開發區的多功能室內體育館（巨蛋）， 為日本職棒主要球場之一， 於1993年落成啟用， 目前為福岡軟銀鷹的主場。 其屋頂可部分開啟。"
+      "en": "Fukuoka Dome opened in 1993 on the Momochi waterfront, built when the Daiei group owned the Hawks and wanted a landmark for Kyushu. SoftBank took over the club in 2005, and the building has since carried Yahoo, Yafuoku and PayPay names. Mizuho joined the title in 2024.",
+      "zh": "福岡巨蛋 1993 年在百道濱海區啟用，當時大榮集團持有鷹隊，想替九州打造新地標。2005 年軟銀接手球團，球場名稱先後掛上 Yahoo、Yahuoku 與 PayPay，2024 年起再加入瑞穗。台灣早年也稱它「福岡 Y 拍巨蛋」。"
     },
     "architecture": {
-      "en": "The Mizuho PayPay Dome Fukuoka (みずほPayPayドーム福岡, Mizuho Peipei Dōmu Fukuoka), officially the Fukuoka Dome (福岡ドーム, Fukuoka Dōmu), is a domed baseball field located in Chūō-ku, Fukuoka, Japan.",
-      "zh": "2005年1月， 在大榮鷹隊被軟銀收購成為軟銀鷹隊之際， 福岡巨蛋導入冠名權， 由軟銀子公司雅虎日本取得， 於隔月25日更名為福岡雅虎日本巨蛋（日語：福岡Yahoo! Japanドーム；Fukuoka Yahoo!"
+      "en": "It was Japan's first ballpark with a retractable roof, huge metal panels that fan open over one side. The turf is artificial and the outfield wall famously tall, softened in 2015 by home-run terrace seats in front of it. Listed capacity is 40,122, the largest regular home in the Pacific League.",
+      "zh": "它是日本第一座屋頂可開闔的球場，巨大的金屬屋頂可像扇子般展開一側。場地為人工草皮，外野牆出了名的高，2015 年在牆前增設全壘打露台席後，長打明顯變多。登錄容量 40,122 人，是洋聯最大的常用主場。"
     },
     "moments": {
-      "en": "Home to the Fukuoka SoftBank Hawks, the 40,000 seat stadium was built in 1993 and was originally named Fukuoka Dome.",
-      "zh": "福岡巨蛋（日語：福岡ドーム／ふくおかドーム， 羅馬化：Fukuoka Dōmu）， 是位於日本福岡縣福岡市海濱百道開發區的多功能室內體育館（巨蛋）， 為日本職棒主要球場之一， 於1993年落成啟用， 目前為福岡軟銀鷹的主場。 其屋頂可部分開啟。 2005年1月， 在大榮鷹隊被軟銀收購成為軟銀鷹隊之際， 福岡巨蛋導入冠名權， 由軟銀子公司雅虎日本取得， 於隔月25日更名為福岡雅虎日本巨蛋（日語：福岡Yahoo!"
+      "en": "Hiromi Makihara of the visiting Giants threw a perfect game here against Hiroshima in 1994. The Hawks won Game 7 of the 2011 Japan Series in this building, and in 2017 Keizo Kawashima's extra-inning walk-off single ended Game 6 against DeNA. A four-game sweep of the Giants was completed here in 2020.",
+      "zh": "1994 年巨人投手槙原寬己在此對廣島投出完全比賽。2011 年鷹隊於第 7 戰擊退中日奪冠；2017 年日本大賽第 6 戰，川島慶三在延長賽敲出再見安打打倒 DeNA；2020 年又在這裡完成對巨人的四連勝橫掃。"
     },
     "homeTeam": {
-      "en": "Fukuoka SoftBank Hawks list Mizuho PayPay Dome Fukuoka as a primary home ballpark in the NPB.",
-      "zh": "福岡軟銀鷹以瑞穗PayPay福岡巨蛋作為NPB的主要主場之一。"
+      "en": "The Hawks are a modern powerhouse with deep farm teams and big budgets. Sadaharu Oh, whom many in Taiwan revere, managed the club for over a decade and later became its chairman. Yellow jet balloons in the seventh inning and a roaring post-win celebration define a home night in Fukuoka.",
+      "zh": "軟銀鷹是近代日職霸主，二三軍體系完整、投資大方。台灣球迷敬重的王貞治在此執教十餘年，之後出任球團會長。第七局的黃色氣球、贏球後的慶祝演出，加上偶爾開頂放煙火，是福岡主場的招牌。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Fukuoka on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達福岡。"
+      "en": "From Hakata or Tenjin, take a Nishitetsu bus toward the dome, or ride the Kuko subway line to Tojinmachi and walk about fifteen minutes. The airport is close enough for a weekend trip. Pair the game with Hakata tonkotsu ramen, mentaiko or a late stop at the riverside food stalls.",
+      "zh": "從博多或天神搭西鐵巴士直達巨蛋周邊，或搭地鐵空港線到「唐人町站」步行約 15 分鐘。福岡機場離市區很近，台灣直飛週末快閃很順。賽前賽後可安排豚骨拉麵、明太子，或到中洲屋台吃宵夜。"
     }
   }
 }

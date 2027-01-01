@@ -1,29 +1,30 @@
 {
   "stadiumId": "abl-adelaide-diamond",
   "sources": [
-    "https://en.wikipedia.org/wiki/Diamond_Sports_Stadium"
+    "https://en.wikipedia.org/wiki/Diamond_Sports_Stadium",
+    "https://theabl.com.au/",
+    "https://www.adelaidegiants.com.au/"
   ],
-  "short": true,
   "sections": {
     "history": {
-      "en": "Diamond Sports Stadium (also known as Bennett Field at Adelaide Shores) is a 5,000 capacity baseball stadium located in West Beach, South Australia. The stadium is the venue of the Adelaide Giants who play in the Australian Baseball League. The stadium is located at Barratt Reserve on West Beach Road adjacent to the Adelaide International Airport.",
-      "zh": "Dicolor Australia Stadium 是阿德雷德 West Beach 巴拉特保留區 Diamond Sports Stadium 的冠名名稱。 2016 年動用 400 萬澳元大幅整修後， 這座球場成為澳洲職棒阿德雷德巨人的主場。 維基百科記載容量 5,000 人、天然草皮與偏小的外野尺寸；鄰近阿德雷德機場， 看球時常能看到飛機掠過。"
+      "en": "Baseball at Barratt Reserve in West Beach long predated the ABL: the wider Diamond Sports complex trained state softball and baseball before the Adelaide franchise needed a new home. Norwood Oval renovations in 2016 pushed the club—then the Bite, now the Giants—sixteen kilometres west to shores land beside Adelaide Airport. A four-million-dollar South Australian government grant that same year rebuilt seating, lighting, and clubhouse space to league standard, and the park opened the 2016–17 ABL schedule as a purpose-refreshed summer diamond.",
+      "zh": "西濱 Barratt 保留區的棒球活動早於澳洲職棒；園區長期承載南澳業餘棒壘訓練。2016 年 Norwood Oval 整修迫使阿德雷德隊（當時為 Bite，現為 Giants）遷至機場旁海岸用地。同年度四百萬澳元州政府補助把看台、照明與會所拉到聯盟水準，2016–17 球季即以翻新主場迎接職棒。"
     },
     "architecture": {
-      "en": "Diamond Sports Stadium (also known as Bennett Field at Adelaide Shores) is a 5,000 capacity baseball stadium located in West Beach, South Australia.",
-      "zh": "Diamond Sports Stadium (also known as Bennett Field at Adelaide Shores) is a 5,000 capacity baseball stadium located in West Beach, South Australia."
+      "en": "The listed capacity is 5,000 on natural grass with a deliberately cozy outfield—corners sit around ninety metres and straightaway centre roughly one hundred twenty metres, so power alleys reward pull hitters on calm evenings. The main bowl shares Barratt Reserve with two national-standard softball diamonds and a nine-hundred-square-metre indoor training hall. Full fencing, bullpens, and upgraded lights let summer twilight games run after beach traffic thins on West Beach Road.",
+      "zh": "登錄容量 5,000 席，天然草皮，外野刻意緊湊：角外約九十公尺、中堅約一百二十公尺，無風夜敲左中右牆並不罕見。主場與兩面國家級壘球場及九百平方公尺室內訓練館共用園區。完整圍網、牛棚與升級照明讓西濱路車潮退去後仍能開打黃昏賽。"
     },
     "moments": {
-      "en": "Diamond Sports Stadium (also known as Bennett Field at Adelaide Shores) is a 5,000 capacity baseball stadium located in West Beach, South Australia. The stadium is the venue of the Adelaide Giants who play in the Australian Baseball League.",
-      "zh": "Dicolor Australia Stadium 是阿德雷德 West Beach 巴拉特保留區 Diamond Sports Stadium 的冠名名稱。 2016 年動用 400 萬澳元大幅整修後， 這座球場成為澳洲職棒阿德雷德巨人的主場。 維基百科記載容量 5,000 人、天然草皮與偏小的外野尺寸；鄰近阿德雷德機場， 看球時常能看到飛機掠過。"
+      "en": "The 2016–17 season christened Diamond Sports Stadium as an ABL address after the franchise’s Norwood exit. The venue has since anchored Adelaide’s return to hosting top-tier Australian summer baseball while state teams still share the turf on off nights. Fly-in crowds occasionally time home runs with jets climbing from Adelaide Airport—a quirk locals treat as part of the soundtrack.",
+      "zh": "2016–17 球季在隊伍離開 Norwood 後，正式把 Diamond Sports 定為職棒主場。此後多年阿德雷德夏季一級賽事多半在此落地，州代表隊仍於空檔夜使用同一草皮。觀眾有時把全壘打與機場起飛疊在同一瞬間，機翼聲已成在地看球記憶。"
     },
     "homeTeam": {
-      "en": "Adelaide Giants list Dicolor Australia Stadium as a primary home ballpark in the ABL.",
-      "zh": "阿德雷德巨人以Dicolor Australia Stadium作為ABL的主要主場之一。"
+      "en": "The Adelaide Giants brand the ground Dicolor Australia Stadium for sponsorship, but the Giants’ identity is tied to South Australian development pathways: the park doubles as Baseball SA’s showpiece when the league is dark. Night markets, family promotions, and import-heavy rosters are marketed to west-suburbs families who rarely drove to inner-east Norwood.",
+      "zh": "阿德雷德巨人以 Dicolor Australia Stadium 冠元年，然而球隊敘事仍綁定南澳培育體系：職棒休季時這裡也是 Baseball SA 的門面場地。行銷主打西區家庭客群——夜間活動、親子方案與外援陣容，和昔日內城 Norwood 客群地理大不相同。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Adelaide on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達阿德雷德。"
+      "en": "Drive west on West Beach Road into Barratt Reserve; match-day parking fills early on double-headers. Adelaide Metro bus routes serving West Beach and the airport precinct connect from the CBD with a short walk—there is no train at the gate. Bring sun protection for afternoon starts; behind-home concessions lean toward classic stadium snacks and local craft beer. Arrive early if you want a seat along the first-base line when holiday tourists pack the airport corridor.",
+      "zh": "沿 West Beach Road 西行至 Barratt 保留區，雙賽日停車位很快額滿。市區可乘阿德雷德 Metro 公車至西濱或機場廊帶，步行進場——球場旁無鐵路。午場務必防曬；本後方小吃以球場經典與在地精釀為主。機場假期人潮湧入時，想坐一坐壘側應提早到。"
     }
   }
 }

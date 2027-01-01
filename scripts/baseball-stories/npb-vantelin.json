@@ -2,29 +2,29 @@
   "stadiumId": "npb-vantelin",
   "sources": [
     "https://en.wikipedia.org/wiki/Vantelin_Dome_Nagoya",
-    "https://zh.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B7%A8%E8%9B%8B"
+    "https://zh.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B7%A8%E8%9B%8B",
+    "https://www.nagoya-dome.co.jp/newstopics/etc/2026/02/24-2055.php"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The Nagoya Dome (ナゴヤドーム), known as Vantelin Dome Nagoya (バンテリンドーム ナゴヤ) for sponsorship reasons, is a domed baseball stadium, constructed in 1997, located in the city of Nagoya, Japan.",
-      "zh": "名古屋巨蛋（日語：ナゴヤドーム， 英語：Nagoya Dome）， 為日本一座多用途室內體育館， 位於愛知縣名古屋市東區， 於1997年落成啟用至今。 此巨蛋為日本職棒重要的棒球場之一， 目前為中日龍的主場， 除了棒球， 亦為其他運動賽事與演唱會的舉辦地點。 毗鄰名古屋大學大幸校區、名古屋巨蛋前矢田車站。"
+      "en": "Nagoya Dome opened in 1997 in Higashi Ward, moving the Dragons indoors from the old open-air Nagoya Stadium. Pharmaceutical maker Kowa attached its Vantelin pain-relief brand in 2021. The club's 90th anniversary in 2026 brought the biggest refit yet, pulling parts of the outfield fence inward.",
+      "zh": "名古屋巨蛋 1997 年在東區啟用，中日龍從露天的名古屋球場搬進室內。2021 年藥廠興和以旗下痠痛貼布品牌「萬特力」冠名。2026 年配合球團創立 90 週年進行大改裝，把部分外野牆往內移。"
     },
     "architecture": {
-      "en": "The dome has the capacity of 36,778 for sports and 49,000 for concerts. It is an example of a geodesic dome. The official theme song for the Nagoya Dome, \"Here for You\", was written by local FM radio disc jockey James Havens and released on CD by Victor Entertainment.",
-      "zh": "名古屋巨蛋亦為日本「五大巨蛋」之一， 其他4者為東京巨蛋、福岡巨蛋、札幌巨蛋、大阪巨蛋， 其餘日本巨蛋亦有西武巨蛋的大型體育演唱會場地。"
+      "en": "A geodesic-style dome covers a large artificial-turf field long feared by sluggers. New \"home run wing\" terraces cut the gaps from 116 to 110 metres and lowered the wall from 4.8 to 3.6 metres, while the corners stayed at 100 and centre at 122. Listed capacity is 36,778.",
+      "zh": "網格式圓頂下是寬大的人工草皮球場，長年讓長打者頭痛。新設的「全壘打翼」觀眾席把左右中外野從 116 公尺縮到 110 公尺，牆高由 4.8 降為 3.6 公尺，兩翼 100、中外野 122 公尺維持不變。登錄容量 36,778 人。"
     },
     "moments": {
-      "en": "The Nagoya Dome (ナゴヤドーム), known as Vantelin Dome Nagoya (バンテリンドーム ナゴヤ) for sponsorship reasons, is a domed baseball stadium, constructed in 1997, located in the city of Nagoya, Japan. It has also served the Orix BlueWave and Kintetsu Buffaloes, and hosted a single group stage game of the 2024 WBSC Premier12.",
-      "zh": "名古屋巨蛋（日語：ナゴヤドーム， 英語：Nagoya Dome）， 為日本一座多用途室內體育館， 位於愛知縣名古屋市東區， 於1997年落成啟用至今。 此巨蛋為日本職棒重要的棒球場之一， 目前為中日龍的主場， 除了棒球， 亦為其他運動賽事與演唱會的舉辦地點。 毗鄰名古屋大學大幸校區、名古屋巨蛋前矢田車站。 2021年， 日本藥廠興和公司取得命名權， 以旗下消炎止痛藥品牌萬特力將巨蛋命名為萬特力巨蛋 名古屋（バンテリンドーム ナゴヤ）。"
+      "en": "In September 2006, 41-year-old Masa Yamamoto became the oldest pitcher in Japan to throw a no-hitter. On November 1, 2007, Daisuke Yamai and closer Hitoki Iwase combined for a perfect game in Game 5 to win the Japan Series, the first for the Dragons in 53 years. Yudai Ono added another no-hitter in 2019.",
+      "zh": "2006 年 9 月，41 歲的山本昌投出無安打比賽，寫下日職最年長紀錄。2007 年 11 月 1 日日本大賽第 5 戰，山井大介與岩瀨仁紀聯手完全比賽，中日睽違 53 年再度日本一。2019 年大野雄大也在此投出無安打比賽。"
     },
     "homeTeam": {
-      "en": "Chunichi Dragons list Vantelin Dome Nagoya as a primary home ballpark in the NPB.",
-      "zh": "中日龍以Vantelin Dome 名古屋作為NPB的主要主場之一。"
+      "en": "The Chunichi Dragons are Nagoya's newspaper-owned institution, historically built on pitching and defence. The franchise is dear to Taiwan: Kuo Yuan-chih starred as a Dragons closer and starter for many years, and slugger Taiho Yasuaki hit cleanup. Blue-clad regulars and the koala mascot Doala give home games their character.",
+      "zh": "中日龍由中日新聞社經營，是名古屋人的球隊，傳統上靠投手與守備取勝。它與台灣緣分很深：郭源治多年身兼球隊王牌先發與守護神重任，大豐泰昭也扛過中心打線。吉祥物無尾熊「Doala」的搞怪演出是一大看點。"
     },
     "visiting": {
-      "en": "Check the ballclub's gameday guide for recommended gates and seating; arrive early in Nagoya on peak weekends.",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達名古屋。"
+      "en": "Take the Meijo subway line to Nagoya Dome-mae Yada and follow the covered walkway for about five minutes; JR and Meitetsu users can walk from Ozone in about fifteen. Nagoya food is a highlight: miso katsu, chicken wings, and the spicy noodles called Taiwan mazesoba, a local invention despite the name.",
+      "zh": "搭地鐵名城線到「名古屋巨蛋前矢田站」，走連通道約 5 分鐘；搭 JR 或名鐵可從「大曾根站」步行約 15 分鐘。名古屋味噌豬排、手羽先別錯過，「台灣拌麵」雖掛台灣名號，其實是名古屋在地發明，很適合台灣旅人嘗鮮比較。"
     }
   }
 }

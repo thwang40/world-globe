@@ -2,29 +2,30 @@
   "stadiumId": "mlb-tropicana",
   "sources": [
     "https://en.wikipedia.org/wiki/Tropicana_Field",
-    "https://zh.wikipedia.org/wiki/%E7%B4%94%E5%93%81%E5%BA%B7%E7%B4%8D%E7%90%83%E5%A0%B4"
+    "https://www.mlb.com/rays/ballpark",
+    "https://zh.wikipedia.org/wiki/%E7%B4%94%E5%93%81%E5%BA%B7%E7%B4%8D%E7%90%83%E5%A0%B4",
+    "https://en.wikipedia.org/wiki/2026_World_Series"
   ],
-  "short": false,
   "sections": {
     "history": {
-      "en": "The stadium opened in 1990 as the Florida Suncoast Dome.",
-      "zh": "2023年1月30日， 球團正式宣佈在純品康納球場附近， 結合天然氣廠區重建專案、新建球場；該區曾是聖彼德堡黑人佔多數的社區， 而在275號州際公路等主要高速公路的建設過程中拆遷， 市政府也藉由新球場帶動一系列開發案， 實現延宕多年對拆遷居民的承諾。 歷史 1990年， 為了吸引大聯盟球隊進駐， 而在聖彼得堡興建了佛州日岸巨蛋。 但在1993年美國職棒大聯盟宣佈新增的兩支球隊卻是科羅拉多落磯、佛羅裏達馬林魚。 聖彼得堡市在2016年跟HKS建築師事務所簽約， 制定天然氣廠區（Gas Plant District）重建概念總體規劃， 於2020年7月公開徵求廠商意見書。 2021年初， 發布七家重新設計球場及周遭的提案， 有兩家進入決選， 雖有初步結果， 但受新冠疫情衝擊經濟影響被迫中止。 2022年底， 球團攜手私人地產公司漢斯（Hines）提出天然氣廠區重建案參與競標。 2023年1月， 在四家競標中由聖彼得堡商會選擇球團方案脫穎而出， 9月19日與市府簽約， 但須經市議會批准。 此後一路順風到2024年初市議會通過定案， 發包建於現球場旁停車場， 並預定在2028年球季開幕日使用， 至於純品康納球場屆時功成身退會予以拆除。 新球場耗資13億美元、仍採室內人工草皮設計， 可容納3萬名觀眾。 原有兩家公司競標球場設計， 在米斯建築師事務所（MEIS architects）退出後， 由長期跟球團合作規劃的博普樂思得標。"
+      "en": "St. Petersburg built the Florida Suncoast Dome on speculation, on land where the historically Black Gas Plant neighborhood had stood, and it opened in 1990 without a ball club. Hockey and arena football filled it until the Devil Rays arrived for 1998 and the Tropicana name was attached. Hurricane Milton shredded the roof in October 2024; after a 2025 season in Tampa, the Rays came home on 6 April 2026.",
+      "zh": "聖彼德斯堡在原本以非裔居民為主的Gas Plant社區土地上，先蓋了Florida Suncoast Dome來爭取球隊，1990年啟用時並沒有棒球隊進駐。冰球與室內美式足球填補空檔，直到魔鬼魚1998年加入大聯盟，場館也改掛Tropicana之名。2024年10月颶風密爾頓撕毀屋頂，光芒借用坦帕場地打完2025年，2026年4月6日重返主場。"
     },
     "architecture": {
-      "en": "Tropicana Field, nicknamed \"The Trop\", is a multi-purpose indoor stadium in the southeastern United States, located in St. The venue is the only nonretractable domed stadium in MLB and is a notable local attraction in the Tampa Bay area. The Tampa Bay Lightning moved to the facility in 1993 and renamed it the ThunderDome.",
-      "zh": "這座球場右外野的魟魚池是著名景點之一， 儘管2007球隊改名為Tampa Bay Rays， 更換以黃色星形光芒為主的隊徽後， 已與過去的Devil Rays（魟魚）無關， 但這些在水族箱裡優遊自在的小魟魚們， 依舊是球迷的最愛， 開放時間還沒到就大排長龍。 純品康納則是大聯盟目前7座室內球場中， 唯一的封閉式棒球場（屋頂不能打開）。 2024年10月9日， 颶風米爾頓（Hurricane Milton）侵襲佛州， 純品康納球場的玻璃纖維帆布屋頂嚴重受損， 當時僅少數工作人員在球場內， 未造成傷亡， 但需數週評估災情。 因球場毀損嚴重， 光芒隊於2025年球季借用洋基春訓基地George M Steinbrenner Field做為臨時主場。 。"
+      "en": "The lopsided dome slopes toward the outfield, which cuts the volume to be air-conditioned and helps it withstand storms. Four catwalk rings hang from the cable-supported roof and are governed by their own ground rules, so a towering fly can strike steel and change a game. Inside are artificial turf with a full dirt infield, a rotunda inspired by Ebbets Field and a tank of live rays beyond right-center.",
+      "zh": "穹頂往外野方向傾斜，既減少需要空調的空間，也有助抵抗風暴。索結構屋頂垂掛四圈貓道，各有專屬場地規則，高飛球撞上鋼架就可能改變戰局。場內是人工草皮配全紅土內野，圓形入口大廳仿自艾比茲球場，右中外野後方還有養著活魟魚的水族池。"
     },
     "moments": {
-      "en": "The stadium opened in 1990 as the Florida Suncoast Dome. The Tampa Bay Lightning moved to the facility in 1993 and renamed it the ThunderDome.",
-      "zh": "純品康納球場（英語：Tropicana Field）是位於美國佛羅裏達州聖彼得堡的一座室內體育館， 為具有多種用途的運動場， 可供棒球、足球和美式足球比賽等使用。 這座球場右外野的魟魚池是著名景點之一， 儘管2007球隊改名為Tampa Bay Rays， 更換以黃色星形光芒為主的隊徽後， 已與過去的Devil Rays（魟魚）無關， 但這些在水族箱裡優遊自在的小魟魚們， 依舊是球迷的最愛， 開放時間還沒到就大排長龍。"
+      "en": "Wade Boggs reached 3,000 hits with a home run here in 1999. The Rays won Game 7 of the 2008 ALCS against Boston for their first pennant, and Evan Longoria's 12th-inning homer on the last night of 2011 seized a playoff spot. In the 2026 World Series Ben Williamson's 12th-inning single won Game 4, before Milwaukee clinched the title on this field the next night.",
+      "zh": "1999年Wade Boggs在此以全壘打完成生涯3000安。2008年美聯冠軍賽第七戰擊敗紅襪，光芒首度封聯盟王；2011年例行賽最後一夜，Evan Longoria的第12局全壘打搶下季後賽門票。2026年世界大賽第四戰，Ben Williamson第12局安打送光芒贏球，但隔晚釀酒人就在這裡捧走金盃。"
     },
     "homeTeam": {
-      "en": "Tampa Bay Rays list Tropicana Field as a primary home ballpark in the MLB.",
-      "zh": "坦帕灣光芒以純品康納球場作為MLB的主要主場之一。"
+      "en": "Tampa Bay's franchise struggled badly as the Devil Rays, dropped the “Devil” after 2007 and immediately won the 2008 American League pennant. With modest payrolls and inventive roster building it returned to the World Series in 2020 and 2026 but has yet to win it. The club has long sought a new ballpark, most recently pursuing a proposal across the bay in Tampa.",
+      "zh": "球隊以「魔鬼魚」之名長年墊底，2007年球季後拿掉「魔鬼」改稱光芒，隔年立刻奪下美聯冠軍。靠著精省預算與靈活的陣容操作，2020與2026年再闖世界大賽，但首冠仍未到手。球團多年尋求新球場，最近推動的方案位在海灣對岸的坦帕。"
     },
     "visiting": {
-      "en": "Petersburg, Florida. It is the home of the Tampa Bay Rays of Major League Baseball (MLB).",
-      "zh": "賽日可參考球隊官網的進場與座位建議， 熱門時段建議提早抵達聖彼德斯堡。"
+      "en": "PSTA's SunRunner bus rapid transit stops on the stadium's north side and links downtown St. Petersburg with the Gulf beaches; surface lots surround the dome for drivers. Enter through the Rotunda at Gate 1, visit the ray tank early because it closes to the public during the game, and look up to learn the catwalk letters. A Cuban sandwich is the regional classic, and air conditioning makes a light layer useful.",
+      "zh": "PSTA的SunRunner快捷公車在球場北側設站，往返聖彼德斯堡市中心與墨西哥灣海灘；自行開車則有環繞場館的停車場。可從1號門的圓廳進場，魟魚池開打後一段時間就關閉，請早點參觀，抬頭順便認認各圈貓道。古巴三明治是坦帕灣經典小吃，室內冷氣夠強，帶件薄衫較舒服。"
     }
   }
 }
