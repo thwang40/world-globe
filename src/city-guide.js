@@ -263,6 +263,22 @@ function scrollGuideSection(root, sectionId) {
   target.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
+function renderVideo(guide) {
+  const v = guide.video;
+  if (!v || !v.src) return "";
+  const title = zh() ? v.titleZh || v.titleEn : v.titleEn || v.titleZh;
+  const credits = zh() ? v.creditsZh || v.creditsEn : v.creditsEn || v.creditsZh;
+  const poster = v.poster ? ` poster="${escapeHtml(asset(v.poster))}"` : "";
+  return `
+    <figure class="city-guide-video" id="guide-video">
+      <figcaption class="city-guide-video-title">${escapeHtml(title || "")}</figcaption>
+      <video controls playsinline preload="none"${poster} aria-label="${escapeHtml(title || "")}">
+        <source src="${escapeHtml(asset(v.src))}" type="video/mp4" />
+      </video>
+      ${credits ? `<p class="city-guide-video-credits">${escapeHtml(credits)}</p>` : ""}
+    </figure>`;
+}
+
 function renderGuide(guide) {
   const name = zh() ? guide.nameZh : guide.name;
   const sections = (guide.sections || []).map((s) => renderSection(s, guide)).join("");
@@ -282,7 +298,7 @@ function renderGuide(guide) {
           <h2>${escapeHtml(name)}</h2>
         </header>
         <nav class="city-guide-chips" aria-label="${escapeHtml(t("Sections", "章節"))}">${chips}</nav>
-        <div class="city-guide-scroll">${sections}</div>
+        <div class="city-guide-scroll">${renderVideo(guide)}${sections}</div>
         <img class="city-guide-zoom" hidden data-zoom-overlay alt="" />
       </aside>
       <div class="panel-split" data-panel-split-handle role="separator" aria-orientation="vertical" tabindex="0"></div>

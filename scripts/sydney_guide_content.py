@@ -20,6 +20,15 @@ GUIDE = {
     "nameZh": "雪梨",
     "lat": -33.8688,
     "lng": 151.2093,
+    "video": {
+        "src": "video/cities/sydney-intro.mp4",
+        "poster": "video/cities/sydney-intro.jpg",
+        "titleZh": "3 分鐘看懂雪梨",
+        "titleEn": "Sydney in 3 minutes",
+        "durationSec": 192,
+        "creditsZh": "旁白：繁體中文語音合成。照片來自 Wikimedia Commons：雪梨歌劇院與港灣大橋 Benh LIEU SONG（CC BY-SA 4.0）、雪梨機場第一航廈與邦迪海灘 Maksym Kozlenko（CC BY-SA 4.0／CC BY-SA 3.0）、岩石區 Franklin Heijnen（CC BY-SA 2.0）、Manly 渡輪 Diliff（CC BY-SA 3.0）、藍山三姐妹岩 Cqui（CC BY-SA 3.0）、萊明頓蛋糕 jules（CC BY 2.0）。截圖來源：各官方網站。",
+        "creditsEn": "Narration: Traditional Chinese text-to-speech. Photos from Wikimedia Commons: Sydney Opera House and Harbour Bridge by Benh LIEU SONG (CC BY-SA 4.0), Sydney Airport T1 and Bondi Beach by Maksym Kozlenko (CC BY-SA 4.0 / CC BY-SA 3.0), The Rocks by Franklin Heijnen (CC BY-SA 2.0), Manly ferry by Diliff (CC BY-SA 3.0), Three Sisters by Cqui (CC BY-SA 3.0), lamingtons by jules (CC BY 2.0). Screenshots: official websites.",
+    },
     "sections": [
         {
             "id": "from-taiwan",

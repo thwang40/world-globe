@@ -60,6 +60,23 @@ def validate_guide_payload(payload: dict, root: Path) -> None:
             assert_no_edge_parens(text, path, errors)
         assert_no_banned_phrases(text, path, errors)
 
+    video = payload.get("video")
+    if video is not None:
+        if not isinstance(video, dict):
+            errors.append("video must be an object")
+        else:
+            for field in ("src", "poster"):
+                rel = video.get(field) or ""
+                if not rel.startswith("video/cities/"):
+                    errors.append(f"video.{field} must be under video/cities/: {rel}")
+                elif not (root / "public" / rel).is_file():
+                    errors.append(f"missing video file: public/{rel}")
+            if not str(video.get("src", "")).endswith(".mp4"):
+                errors.append("video.src must be an .mp4")
+            for field in ("titleZh", "titleEn", "creditsZh", "creditsEn"):
+                if not video.get(field):
+                    errors.append(f"video.{field} missing")
+
     sections = payload.get("sections") or []
     if len(sections) < 6:
         errors.append(f"expected >= 6 sections, got {len(sections)}")
