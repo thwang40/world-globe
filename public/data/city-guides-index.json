@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "id": "sydney",
+      "countryId": "AU",
+      "name": "Sydney",
+      "nameZh": "雪梨",
+      "dataPath": "data/cities/sydney.json",
+      "route": "#/cities/sydney"
+    }
+  ]
+}

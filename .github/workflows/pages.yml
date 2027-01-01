@@ -58,6 +58,7 @@ jobs:
           python3 scripts/build-horseracing-data.py --validate-only
           python3 scripts/build-sumo-data.py --validate-only
           python3 scripts/build-badminton-data.py --validate-only
+          python3 scripts/build-city-guide-data.py --validate-only
           python3 scripts/build-motogp-data.py --validate-only
           python3 scripts/merge-motogp-stories.py --validate-only
           python3 scripts/build-hosts-data.py --validate-only
@@ -70,6 +71,7 @@ jobs:
           python3 scripts/merge-basketball-stories.py --validate-only
           python3 scripts/reconcile_football_stadium_name_zh.py
           python3 scripts/merge-football-stories.py --validate-only
+          python3 scripts/validate-sports-en-source-meta.py
           python3 scripts/validate-venue-videos.py
       - name: Build
         run: npm run build
