@@ -1,0 +1,1643 @@
+{
+  "season": "2026–27",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_National_Hockey_League_arenas"
+  ],
+  "teams": [
+    {
+      "id": "nhl-boston-bruins",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Boston Bruins",
+      "nameZh": "棕熊",
+      "stadiumId": "nhl-std-td-garden"
+    },
+    {
+      "id": "nhl-buffalo-sabres",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Buffalo Sabres",
+      "nameZh": "軍刀",
+      "stadiumId": "nhl-std-keybank-center"
+    },
+    {
+      "id": "nhl-detroit-red-wings",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Detroit Red Wings",
+      "nameZh": "紅翼",
+      "stadiumId": "nhl-std-little-caesars-arena"
+    },
+    {
+      "id": "nhl-florida-panthers",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Florida Panthers",
+      "nameZh": "美洲豹",
+      "stadiumId": "nhl-std-amerant-bank-arena"
+    },
+    {
+      "id": "nhl-montreal-canadiens",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Montreal Canadiens",
+      "nameZh": "加拿大人",
+      "stadiumId": "nhl-std-bell-centre"
+    },
+    {
+      "id": "nhl-ottawa-senators",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Ottawa Senators",
+      "nameZh": "參議員",
+      "stadiumId": "nhl-std-canadian-tire-centre"
+    },
+    {
+      "id": "nhl-tampa-bay-lightning",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Tampa Bay Lightning",
+      "nameZh": "坦帕灣雷電",
+      "stadiumId": "nhl-std-amalie-arena"
+    },
+    {
+      "id": "nhl-toronto-maple-leafs",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Toronto Maple Leafs",
+      "nameZh": "楓葉",
+      "stadiumId": "nhl-std-scotiabank-arena"
+    },
+    {
+      "id": "nhl-carolina-hurricanes",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Carolina Hurricanes",
+      "nameZh": "風暴",
+      "stadiumId": "nhl-std-lenovo-center"
+    },
+    {
+      "id": "nhl-columbus-blue-jackets",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Columbus Blue Jackets",
+      "nameZh": "藍衣",
+      "stadiumId": "nhl-std-nationwide-arena"
+    },
+    {
+      "id": "nhl-new-jersey-devils",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "New Jersey Devils",
+      "nameZh": "魔鬼",
+      "stadiumId": "nhl-std-prudential-center"
+    },
+    {
+      "id": "nhl-new-york-islanders",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "New York Islanders",
+      "nameZh": "島人",
+      "stadiumId": "nhl-std-ubs-arena"
+    },
+    {
+      "id": "nhl-new-york-rangers",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "New York Rangers",
+      "nameZh": "遊騎兵",
+      "stadiumId": "nhl-std-madison-square-garden"
+    },
+    {
+      "id": "nhl-philadelphia-flyers",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Philadelphia Flyers",
+      "nameZh": "飛人",
+      "stadiumId": "nhl-std-wells-fargo-center"
+    },
+    {
+      "id": "nhl-pittsburgh-penguins",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Pittsburgh Penguins",
+      "nameZh": "企鵝",
+      "stadiumId": "nhl-std-ppg-paints-arena"
+    },
+    {
+      "id": "nhl-washington-capitals",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Washington Capitals",
+      "nameZh": "首都人",
+      "stadiumId": "nhl-std-capital-one-arena"
+    },
+    {
+      "id": "nhl-chicago-blackhawks",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Chicago Blackhawks",
+      "nameZh": "黑鷹",
+      "stadiumId": "nhl-std-united-center"
+    },
+    {
+      "id": "nhl-colorado-avalanche",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Colorado Avalanche",
+      "nameZh": "雪崩",
+      "stadiumId": "nhl-std-ball-arena"
+    },
+    {
+      "id": "nhl-dallas-stars",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Dallas Stars",
+      "nameZh": "星隊",
+      "stadiumId": "nhl-std-american-airlines-center"
+    },
+    {
+      "id": "nhl-minnesota-wild",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Minnesota Wild",
+      "nameZh": "荒野",
+      "stadiumId": "nhl-std-xcel-energy-center"
+    },
+    {
+      "id": "nhl-nashville-predators",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Nashville Predators",
+      "nameZh": "掠奪者",
+      "stadiumId": "nhl-std-bridgestone-arena"
+    },
+    {
+      "id": "nhl-st-louis-blues",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "St. Louis Blues",
+      "nameZh": "藍調",
+      "stadiumId": "nhl-std-enterprise-center"
+    },
+    {
+      "id": "nhl-utah-mammoth",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Utah Mammoth",
+      "nameZh": "猶他猛獁",
+      "stadiumId": "nhl-std-delta-center"
+    },
+    {
+      "id": "nhl-winnipeg-jets",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Winnipeg Jets",
+      "nameZh": "溫尼伯噴射機",
+      "stadiumId": "nhl-std-canada-life-centre"
+    },
+    {
+      "id": "nhl-anaheim-ducks",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Anaheim Ducks",
+      "nameZh": "鴨",
+      "stadiumId": "nhl-std-honda-center"
+    },
+    {
+      "id": "nhl-calgary-flames",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Calgary Flames",
+      "nameZh": "火焰",
+      "stadiumId": "nhl-std-scotiabank-saddledome"
+    },
+    {
+      "id": "nhl-edmonton-oilers",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Edmonton Oilers",
+      "nameZh": "油人",
+      "stadiumId": "nhl-std-rogers-place"
+    },
+    {
+      "id": "nhl-los-angeles-kings",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Los Angeles Kings",
+      "nameZh": "國王",
+      "stadiumId": "nhl-std-crypto-com-arena"
+    },
+    {
+      "id": "nhl-san-jose-sharks",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "San Jose Sharks",
+      "nameZh": "鯊魚",
+      "stadiumId": "nhl-std-sap-center"
+    },
+    {
+      "id": "nhl-seattle-kraken",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Seattle Kraken",
+      "nameZh": "海怪",
+      "stadiumId": "nhl-std-climate-pledge-arena"
+    },
+    {
+      "id": "nhl-vancouver-canucks",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Vancouver Canucks",
+      "nameZh": "加人",
+      "stadiumId": "nhl-std-rogers-arena"
+    },
+    {
+      "id": "nhl-vegas-golden-knights",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Vegas Golden Knights",
+      "nameZh": "黃金騎士",
+      "stadiumId": "nhl-std-t-mobile-arena"
+    }
+  ],
+  "stadiums": [
+    {
+      "id": "nhl-std-amerant-bank-arena",
+      "league": "NHL",
+      "name": "Amerant Bank Arena",
+      "nameZh": "Amerant Bank體育館",
+      "city": "Sunrise",
+      "cityZh": "日出市",
+      "country": "US",
+      "lat": 26.1584,
+      "lng": -80.3256,
+      "opened": 1998,
+      "capacity": 19250,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Amerant Bank Arena sits in Sunrise west of Fort Lauderdale with steep bowl seating that keeps Florida Panthers crowds loud. The arena opened in 1998 as the National Car Rental Center.",
+      "introZh": "Amerant Bank體育館坐落勞德代爾堡西側日出市，陡峭碗型看台讓美洲豹主場氣勢逼人。1998 年以 National Car Rental Center 之名啟用。",
+      "wiki": "Amerant Bank Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerant_Bank_Arena",
+      "teamIds": [
+        "nhl-florida-panthers"
+      ],
+      "detail": {
+        "historyEn": "The Panthers spent their first seasons sharing Miami Arena with the NBA's Heat before Broward County financed most of this $185 million building in Sunrise. Céline Dion played the opening concert. It has had six names, and Amerant Bank took over in 2023.",
+        "historyZh": "美洲豹創隊初期與NBA熱火共用邁阿密體育館，後由布勞沃德郡出資大半，在日出市興建這座造價1.85億美元的新館。1998年10月3日以席琳狄翁演唱會揭幕，此後多次易名，2023年改為現名。",
+        "architectureEn": "Ellerbe Becket had only 26 months to design and deliver the arena. It holds 19,250 for hockey, with 70 suites and 2,623 club seats.",
+        "architectureZh": "Ellerbe Becket事務所僅有26個月完成設計與興建。冰球賽可容納19,250人，設有70間包廂與2,623個俱樂部席。",
+        "momentsEn": "On 24 June 2024 Florida beat Edmonton 2–1 in Game 7 for its first Stanley Cup, after losing three straight from a 3–0 series lead. On 17 June 2025 the Panthers repeated here with a 5–1 win in Game 6, Sam Reinhart scoring four goals.",
+        "momentsZh": "2024年6月24日總決賽第七戰，美洲豹在3勝0敗後連輸三場的壓力下，以2比1擊敗艾德蒙頓油人，奪下隊史首座史丹利盃。2025年6月17日第六戰再以5比1擊退油人，Sam Reinhart單場攻進4球，球隊在主場完成二連霸。",
+        "teamEn": "Fans throw plastic rats onto the ice, a habit dating from 1995, when Scott Mellanby killed a rat in the dressing room and then scored twice. The Panthers reached three straight Finals from 2023 to 2025.",
+        "teamZh": "球迷愛往冰面丟塑膠老鼠，典故來自1995年Scott Mellanby在更衣室打死一隻老鼠，當晚攻進兩球。2023至2025年球隊連續三季打進總決賽。",
+        "visitEn": "No rail line reaches the arena. Most fans drive via the Sawgrass Expressway or I-595; Fort Lauderdale airport (FLL) is about 20 km away, and Sawgrass Mills outlet mall is across the road.",
+        "visitZh": "當地沒有軌道運輸直達，多數球迷經Sawgrass Expressway或I-595開車前往。距勞德代爾堡機場（FLL）約20公里，對面就是Sawgrass Mills暢貨中心，可順道購物用餐。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Amerant_Bank_Arena",
+          "https://www.amerantbankarena.com/",
+          "https://www.nhl.com/panthers"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-amalie-arena",
+      "league": "NHL",
+      "name": "Benchmark International Arena",
+      "nameZh": "Benchmark International體育館",
+      "city": "Tampa",
+      "cityZh": "坦帕",
+      "country": "US",
+      "lat": 27.9425,
+      "lng": -82.4519,
+      "opened": 1996,
+      "capacity": 19092,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Benchmark International Arena anchors Tampa's Channelside district for the Lightning. The building opened in 1996 as the Ice Palace and was long known as Amalie Arena.",
+      "introZh": "Benchmark International體育館位於坦帕 Channelside 區，為坦帕灣雷電主場。1996 年以 Ice Palace 啟用，曾長期冠名 Amalie。",
+      "wiki": "Benchmark International Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://www.nhl.com/lightning/news/vinik-sports-group-benchmark-international-announce-multi-year-naming-rights-partnership",
+      "teamIds": [
+        "nhl-tampa-bay-lightning"
+      ],
+      "detail": {
+        "historyEn": "Tampa and the Lightning split the cost of a waterfront arena first called the Ice Palace, ending the team's years in a baseball dome in St. Petersburg. It was Amalie Arena from 2014 until August 2025, when it became Benchmark International Arena.",
+        "historyZh": "坦帕市與雷電隊共同出資，在水岸興建這座初名「冰宮」（Ice Palace）的球館，1996年啟用，球隊自此告別聖彼德堡的棒球巨蛋。2014年起稱Amalie體育館，2025年8月冠名再改為Benchmark International Arena。",
+        "architectureEn": "Tesla coils in the rafters fire real lightning bolts when the home team scores. The 2012 renovation added a terrace facing the downtown skyline and a large digital theatre organ.",
+        "architectureZh": "館頂裝有特斯拉線圈，主隊進球時會放出真正的電弧閃電。2012年前後的翻修增設面向市區天際線的戶外露台，以及一座大型數位劇院管風琴。",
+        "momentsEn": "On 7 June 2004 Ruslan Fedotenko scored both goals in a 2–1 Game 7 win over Calgary for the club's first Cup. On 7 July 2021 Ross Colton's goal beat Montreal 1–0 in Game 5, clinching a second straight title on home ice.",
+        "momentsZh": "2004年6月7日總決賽第七戰，Ruslan Fedotenko包辦兩球，雷電2比1擊敗卡加利火焰，奪下隊史首冠。2021年7月7日第五戰，Ross Colton的進球讓球隊以1比0擊敗蒙特婁加拿大人，在主場完成二連霸。",
+        "teamEn": "The Lightning have won three Stanley Cups, in 2004, 2020, and 2021. They reached the Final again in 2022 but lost to Colorado in six games.",
+        "teamZh": "坦帕灣雷電擁有2004、2020與2021年三座史丹利盃。2022年連續第三年打進總決賽，但以2比4敗給科羅拉多雪崩。",
+        "visitEn": "The TECO Line streetcar connects Ybor City and downtown with stops near the arena, and the Riverwalk passes close by. Tampa International Airport (TPA) is about 9 km to the west.",
+        "visitZh": "TECO路面電車往返Ybor City與市中心，在球館附近設站；沿著坦帕河濱步道也能走到。坦帕國際機場（TPA）在西側約9公里，叫車方便。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Amalie_Arena",
+          "https://www.nhl.com/lightning",
+          "https://en.wikipedia.org/wiki/Tampa_Bay_Lightning"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-american-airlines-center",
+      "league": "NHL",
+      "name": "American Airlines Center",
+      "nameZh": "美國航空中心",
+      "city": "Dallas",
+      "cityZh": "達拉斯",
+      "country": "US",
+      "lat": 32.7905,
+      "lng": -96.8103,
+      "opened": 2001,
+      "capacity": 18532,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "American Airlines Center pairs the Stars with the NBA Mavericks in Dallas's Victory Park arena district. The building opened in 2001 as a downtown replacement for older suburban rinks.",
+      "introZh": "美國航空中心讓星隊與 NBA 獨行俠共用達拉斯 Victory Park 館區。2001 年啟用，取代市郊舊冰場成為市中心主場。",
+      "wiki": "American Airlines Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Airlines_Center",
+      "teamIds": [
+        "nhl-dallas-stars"
+      ],
+      "detail": {
+        "historyEn": "The Stars and Mavericks wanted out of ageing Reunion Arena, and Dallas voters approved hotel and rental-car taxes to help fund a $420 million replacement. American Airlines signed a $195 million naming deal before it was finished.",
+        "historyZh": "星隊與獨行俠想離開老舊的Reunion Arena，達拉斯選民同意以旅館稅與租車稅分擔經費，造價4.2億美元的新館於2001年7月啟用。美國航空早在完工前就以1.95億美元買下冠名權。",
+        "architectureEn": "New Classical architect David M Schwarz used brick, arches, and a curved roof that fans compare to an aircraft hangar. The arena seats 18,532 for hockey and anchors the Victory Park district.",
+        "architectureZh": "新古典主義建築師David M Schwarz以紅磚、拱窗與弧形屋頂打造外觀，球迷笑稱像飛機棚，暱稱「The Hangar」。冰球座位18,532席，是Victory Park開發區的核心。",
+        "momentsEn": "On 4 May 2008 Brenden Morrow scored in the fourth overtime to eliminate San Jose 2–1 in Game 6, one of the longest games in NHL history. The arena also hosted the 2007 NHL All-Star Game.",
+        "momentsZh": "2008年5月4日西區準決賽第六戰打到四度延長，隊長Brenden Morrow進球，星隊2比1淘汰聖荷西鯊魚，是NHL史上最長的比賽之一。2007年NHL全明星賽也在此舉行。",
+        "teamEn": "The Stars moved from Minnesota in 1993 and won the 1999 Stanley Cup while still at Reunion Arena. Crowds shout \"Stars\" during the anthem, and Mike Modano's number 9 is retired.",
+        "teamZh": "星隊1993年由明尼蘇達南遷，1999年奪下隊史唯一史丹利盃，當時仍在Reunion Arena出賽。唱國歌時全場會在歌詞「stars」處齊聲大喊；Mike Modano的9號已退休。",
+        "visitEn": "DART's Green and Orange lines and the Trinity Railway Express stop at Victory Station beside the arena. The Orange Line also runs to DFW Airport.",
+        "visitZh": "搭DART輕軌綠線、橘線或TRE通勤鐵路至Victory站，出站就是球館。橘線可直通DFW機場，從市中心West End步行約15分鐘也能到。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/American_Airlines_Center",
+          "https://www.americanairlinescenter.com/",
+          "https://www.nhl.com/stars"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-ball-arena",
+      "league": "NHL",
+      "name": "Ball Arena",
+      "nameZh": "Ball體育館",
+      "city": "Denver",
+      "cityZh": "丹佛",
+      "country": "US",
+      "lat": 39.7487,
+      "lng": -105.0077,
+      "opened": 1999,
+      "capacity": 18075,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Ball Arena crowns Denver's Pepsi Center site with Rocky Mountain views from upper tiers and a steep lower bowl for Avalanche games. The venue opened in 1999 as Pepsi Center.",
+      "introZh": "Ball體育館聳立丹佛，上層看台可望洛磯山脈，下層碗型看台讓雪崩主場視野緊湊。1999 年以 Pepsi Center 之名啟用。",
+      "wiki": "Ball Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ball_Arena",
+      "teamIds": [
+        "nhl-colorado-avalanche"
+      ],
+      "detail": {
+        "historyEn": "Pepsi Center replaced McNichols Sports Arena as home of the Avalanche and the NBA's Nuggets. Ball Corporation, a Colorado can maker, bought the naming rights in October 2020.",
+        "historyZh": "1999年10月以Pepsi Center之名啟用，取代McNichols體育館，成為雪崩與NBA金塊的共同主場。2020年10月由科羅拉多的鋁罐製造商Ball公司取得冠名權。",
+        "architectureEn": "The arena seats 18,075 for hockey at roughly 1,600 m above sea level, and its glass atrium faces downtown Denver.",
+        "architectureZh": "球館位於海拔約1,600公尺，冰球座位18,075席，玻璃中庭面向丹佛市中心。",
+        "momentsEn": "On 9 June 2001 Colorado beat New Jersey 3–1 in Game 7, and captain Joe Sakic handed the Cup straight to Ray Bourque, who had waited 22 seasons for it. In Game 2 of the 2022 Final the Avalanche crushed Tampa Bay 7–0 here.",
+        "momentsZh": "2001年6月9日總決賽第七戰，雪崩3比1擊敗紐澤西魔鬼，隊長Joe Sakic接過史丹利盃後立刻交給苦等22季的Ray Bourque先舉。2022年總決賽第二戰，球隊又在此以7比0大勝坦帕灣雷電。",
+        "teamEn": "The Quebec Nordiques became the Avalanche in 1995 and won the Cup in their first season in Denver. Further titles followed in 2001 and 2022.",
+        "teamZh": "球隊前身是魁北克北方人，1995年遷到丹佛，第一季就奪下史丹利盃。此後在2001與2022年再度封王，Sakic的19號與Patrick Roy的33號都已退休。",
+        "visitEn": "RTD light rail's E and W lines stop at Ball Arena/Elitch Gardens station beside the complex. From the airport, take the A Line to Union Station and change; drink extra water at this altitude.",
+        "visitZh": "搭RTD輕軌E線或W線至Ball Arena/Elitch Gardens站，就在館旁。從丹佛機場可搭A線到聯合車站轉乘；高海拔容易疲倦，記得多喝水。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ball_Arena",
+          "https://www.ballarena.com/",
+          "https://www.nhl.com/avalanche"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-bell-centre",
+      "league": "NHL",
+      "name": "Bell Centre",
+      "nameZh": "貝爾中心",
+      "city": "Montreal",
+      "cityZh": "蒙特婁",
+      "country": "CA",
+      "lat": 45.4961,
+      "lng": -73.5694,
+      "opened": 1996,
+      "capacity": 21302,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Bell Centre is the NHL's largest-capacity rink, ringing downtown Montreal with Canadiens banners and bilingual crowds. It opened in 1996 as the Molson Centre.",
+      "introZh": "貝爾中心是聯盟容量最大的冰場，環繞蒙特婁市中心，加拿大人隊旗幟與雙語球迷聲勢浩大。1996 年以 Molson Centre 之名啟用。",
+      "wiki": "Bell Centre",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bell_Centre",
+      "teamIds": [
+        "nhl-montreal-canadiens"
+      ],
+      "detail": {
+        "historyEn": "Ground was broken on 22 June 1993, two weeks after the Canadiens won their 24th Stanley Cup at the Montreal Forum. The new downtown arena replaced the Forum on 16 March three years later as the Molson Centre, with Montreal beating the Rangers 4–2 on opening night. Bell Canada bought the naming rights in 2002.",
+        "historyZh": "1993年6月22日動工，距加拿大人在蒙特婁論壇球場（Montreal Forum）奪下隊史第24座史丹利盃僅約兩週。新館於1996年3月16日啟用，接替論壇球場，初名莫森中心（Molson Centre），首戰以4比2擊敗紐約遊騎兵。2002年由加拿大貝爾取得冠名權，改稱貝爾中心。",
+        "architectureEn": "A local consortium designed the three-tier bowl with steep sight lines: red seats in the 100-level, a club level between suite rings, and an upper 300 deck.",
+        "architectureZh": "由蒙特婁在地團隊設計三層碗形看台，坡度陡、視線佳：下層100區為紅色座椅，中層俱樂部席夾在包廂之間，上層為300區。",
+        "momentsEn": "On 26 April 2010 Jaroslav Halák stopped 53 shots in a 4–1 Game 6 win over top-seeded Washington, and Montreal took the series two nights later. On 24 June 2021, Saint-Jean-Baptiste Day, Artturi Lehkonen's overtime goal eliminated Vegas and sent the Canadiens to their first Final since 1993. Josh Anderson won Game 4 of that Final in overtime here on 5 July, the only game Montreal took from Tampa Bay.",
+        "momentsZh": "2010年4月26日首輪第六戰，門將Jaroslav Halák擋下53次射門，4比1力退東區第一種子華盛頓首都人，兩天後完成逆轉晉級。2021年6月24日魁北克省慶日，Artturi Lehkonen延長賽進球淘汰維加斯黃金騎士，球隊睽違28年重返總決賽。同年7月5日總決賽第四戰，Josh Anderson在此延長賽致勝，是該系列對坦帕灣雷電唯一一勝。",
+        "teamEn": "Founded in 1909, the Canadiens are older than the NHL itself and hold a record 24 Stanley Cups, the latest from 1993. Fifteen retired numbers hang from the rafters, including Maurice Richard's 9 and Jean Béliveau's 4. When Béliveau died in December 2014, his seat was left empty for the next home game.",
+        "teamZh": "加拿大人創立於1909年，比NHL更早成立，24座史丹利盃為聯盟最多，最近一座在1993年。館頂懸掛15個退休背號，包括「火箭」Maurice Richard的9號與Jean Béliveau的4號。2014年12月Béliveau辭世後的首場主場賽事，球團特地為他留下一個空位。",
+        "visitEn": "Take the Metro Orange Line to Lucien-L'Allier or Bonaventure; both link indoors to the arena, and exo commuter trains end at Lucien-L'Allier next door. From Trudeau Airport, the 747 bus runs downtown around the clock. Winter visitors can stay inside by using the underground pedestrian network from Central Station.",
+        "visitZh": "搭地鐵橘線至Lucien-L'Allier站或Bonaventure站，兩站皆有室內通道連往球館；exo通勤鐵路終點Lucien-L'Allier車站就在隔壁。從特魯多機場可搭24小時行駛的747路巴士進市區。冬天可由中央車站走地下步道網前往，不必頂著風雪。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bell_Centre",
+          "https://www.centrebell.ca/",
+          "https://www.nhl.com/canadiens"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-bridgestone-arena",
+      "league": "NHL",
+      "name": "Bridgestone Arena",
+      "nameZh": "Bridgestone體育館",
+      "city": "Nashville",
+      "cityZh": "納什維爾",
+      "country": "US",
+      "lat": 36.1592,
+      "lng": -86.7785,
+      "opened": 1996,
+      "capacity": 17113,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Bridgestone Arena sits on Broadway in downtown Nashville, where Predators fans turn hockey nights into live-music block parties. It opened in 1996 as the Nashville Arena.",
+      "introZh": "Bridgestone體育館位於納什維爾市中心百老匯，掠奪者球迷把冰球夜變成音樂派對。1996 年以 Nashville Arena 之名啟用。",
+      "wiki": "Bridgestone Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bridgestone_Arena",
+      "teamIds": [
+        "nhl-nashville-predators"
+      ],
+      "detail": {
+        "historyEn": "Nashville built the arena before it had a team, hoping to attract one; the Predators began play in 1998. After three other names and a lawsuit against a fraudulent sponsor, Bridgestone signed on in 2010.",
+        "historyZh": "納什維爾在還沒有球隊時就先蓋館招商，1996年啟用，直到1998年掠奪者才成軍進駐。館名數度更換，還曾與涉及詐欺的冠名商Sommet對簿公堂，2010年才由普利司通（Bridgestone）接手。",
+        "architectureEn": "HOK set the building at an angle on Broadway and Fifth Avenue as a nod to the nearby Ryman Auditorium. Two round roof columns stand at the south end, where the upper seats sit unusually close to the ice.",
+        "architectureZh": "HOK把建築斜放在百老匯大道與第五大道口，向附近的鄉村音樂殿堂Ryman Auditorium致敬。南端立著兩根粗大圓柱支撐屋頂，少了中層看台，上層座位離冰面格外近。",
+        "momentsEn": "In June 2017 the Predators won Games 3 and 4 of their first Final here, 5–1 and 4–1, before Pittsburgh clinched with a 2–0 win in Game 6. At the 2016 All-Star Game, enforcer John Scott was voted in as a joke and left as MVP.",
+        "momentsZh": "2017年6月隊史首次總決賽，掠奪者在主場以5比1、4比1連勝第三、四戰，第六戰則以0比2落敗，匹茲堡企鵝在此捧盃。2016年全明星賽，因網友惡搞入選的鐵血球員John Scott攻進兩球，意外拿下MVP。",
+        "teamEn": "Fans throw catfish on the ice and sing along to live country music at intermission. Goaltender Pekka Rinne, whose number 35 is retired, has a statue outside.",
+        "teamZh": "球迷會往冰面丟鯰魚，節間休息還有現場樂團演出。門將Pekka Rinne的35號是隊史首個退休背號，館外也立有他的雕像。",
+        "visitEn": "The doors open onto Lower Broadway's honky-tonk bars, so walking is easiest. The WeGo Star commuter train ends at Riverfront station a few blocks east, and the airport (BNA) is about 10 km away.",
+        "visitZh": "出館就是下百老匯的現場音樂酒吧街，住市中心步行最方便。WeGo Star通勤列車終點Riverfront站在東側幾個街口外，納什維爾機場（BNA）距此約10公里。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bridgestone_Arena",
+          "https://www.bridgestonearena.com/",
+          "https://www.nhl.com/predators"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-canada-life-centre",
+      "league": "NHL",
+      "name": "Canada Life Centre",
+      "nameZh": "Canada Life中心",
+      "city": "Winnipeg",
+      "cityZh": "溫尼伯",
+      "country": "CA",
+      "lat": 49.8928,
+      "lng": -97.1436,
+      "opened": 2004,
+      "capacity": 15294,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Canada Life Centre returned the Jets to Winnipeg with a compact downtown bowl steps from the Forks. The arena opened in 2004 as the MTS Centre.",
+      "introZh": "Canada Life中心以緊湊的市中心碗型館讓噴射機回到溫尼伯，距 Forks 市場僅幾步。2004 年以 MTS Centre 之名啟用。",
+      "wiki": "Canada Life Centre",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Canada_Life_Centre",
+      "teamIds": [
+        "nhl-winnipeg-jets"
+      ],
+      "detail": {
+        "historyEn": "The arena rose on the site of Eaton's, a department store demolished in 2002 despite a human-chain \"group hug\" protest. It replaced the old Winnipeg Arena as the MTS Centre, and Canada Life took the naming rights in 2021.",
+        "historyZh": "館址原是伊頓百貨，2002年拆除前曾有約180名市民手牽手「擁抱」老建築抗議。2004年11月16日以MTS Centre之名啟用，取代老溫尼伯體育館，2021年改由加拿大人壽（Canada Life）冠名。",
+        "architectureEn": "With about 15,000 seats it is one of the smallest rinks in the NHL, and the compact bowl makes it one of the loudest. Press boxes, flexible glass, and a stronger ice plant were added for the league's return.",
+        "architectureZh": "約1.5萬席，是NHL座位最少的球館之一，緊湊看台讓聲浪特別集中。為迎接NHL重返，館方增設媒體席、彈性防護玻璃，並升級製冰系統。",
+        "momentsEn": "On 9 October 2011 the NHL returned to Winnipeg after 15 years, a 5–1 loss to Montreal that fans cheered anyway. On 4 May 2025 the Jets tied St Louis in the last seconds of Game 7 and won 4–3 on Adam Lowry's goal in double overtime.",
+        "momentsZh": "2011年10月9日NHL睽違15年重返溫尼伯，噴射機雖以1比5不敵蒙特婁加拿大人，全場仍起立歡呼。2025年5月4日首輪第七戰，球隊在終場前最後幾秒追平聖路易藍調，二度延長由Adam Lowry進球，4比3晉級。",
+        "teamEn": "The original Jets left for Phoenix in 1996; today's club is the former Atlanta Thrashers, moved in 2011. In the playoffs everyone wears white for the \"Whiteout\", a tradition begun in 1987.",
+        "teamZh": "老噴射機1996年遷往鳳凰城，現在的球隊是2011年由亞特蘭大鶇鳥遷來。季後賽全場穿白衣的「白色風暴」（Whiteout）始於1987年，沿用至今。",
+        "visitEn": "The arena is on Portage Avenue, a main Winnipeg Transit corridor, and the indoor skywalk links it to downtown hotels. The airport (YWG) is about 7 km west; January nights can drop below −25 °C.",
+        "visitZh": "位於公車幹道Portage大道，室內空橋與市中心多家飯店相連。機場（YWG）在西側約7公里；1月夜間氣溫可能低於−25°C，務必備妥保暖衣物。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Canada_Life_Centre",
+          "https://www.canadalifecentre.ca/",
+          "https://www.nhl.com/jets"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-canadian-tire-centre",
+      "league": "NHL",
+      "name": "Canadian Tire Centre",
+      "nameZh": "Canadian Tire中心",
+      "city": "Ottawa",
+      "cityZh": "渥太華",
+      "country": "CA",
+      "lat": 45.2969,
+      "lng": -75.9272,
+      "opened": 1996,
+      "capacity": 18652,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Canadian Tire Centre spans Kanata west of Ottawa with wide concourses built for Senators playoff runs. It opened in 1996 as the Palladium.",
+      "introZh": "Canadian Tire中心位於渥太華西側卡納塔，寬敞環廊為參議員季後賽人潮而建。1996 年以 Palladium 之名啟用。",
+      "wiki": "Canadian Tire Centre",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Canadian_Tire_Centre",
+      "teamIds": [
+        "nhl-ottawa-senators"
+      ],
+      "detail": {
+        "historyEn": "Ottawa's returning NHL team needed a full-size rink, and it rose on farmland in suburban Kanata as the Palladium. Bryan Adams played the first concert; two days later Montreal won the first NHL game 3–0. It was later the Corel Centre and Scotiabank Place before the 2013 renaming.",
+        "historyZh": "NHL重返渥太華後需要正規主場，新館選在西郊卡納塔，1996年1月15日以Palladium之名啟用，由Bryan Adams開唱；兩天後的首場NHL賽事，參議員以0比3不敵蒙特婁加拿大人。其後曾稱Corel Centre與Scotiabank Place，2013年改為現名。",
+        "architectureEn": "Detroit's Rossetti Architects modelled the bowl on their Palace of Auburn Hills. Approval came with conditions: fewer seats, and the developer had to pay for the Highway 417 interchange.",
+        "architectureZh": "底特律的Rossetti事務所以自家作品奧本山宮殿球場為藍本設計看台。當年的建築許可附帶條件，除縮減座位數，業主還得自費興建417號公路交流道。",
+        "momentsEn": "The Senators took their only win of the 2007 Final here, 5–3 over Anaheim in Game 3. On 23 May 2017 a 2–1 win over Pittsburgh forced Game 7 of the conference final.",
+        "momentsZh": "2007年總決賽第三戰，參議員5比3擊敗安那罕鴨，是該系列唯一一勝。2017年5月23日東區決賽第六戰，球隊2比1力克匹茲堡企鵝，把系列賽逼進第七戰。",
+        "teamEn": "The modern Senators began play in 1992, reviving the name of a club that won multiple Stanley Cups before folding in the 1930s. Daniel Alfredsson, captain for 13 seasons, has his number 11 retired.",
+        "teamZh": "現代參議員1992年加入聯盟，沿用1930年代解散、曾多次奪冠的老渥太華參議員隊名。長年擔任隊長的Daniel Alfredsson，背號11號已退休。",
+        "visitEn": "The arena is about 25 km west of downtown, off Highway 417 at Palladium Drive. OC Transpo runs event buses on game nights; leave early, because traffic backs up before the puck drops.",
+        "visitZh": "球館位於市中心以西約25公里，由417號公路Palladium Drive出口下。賽事日可搭OC Transpo加班公車；開車請提早出發，開賽前交流道常回堵。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Canadian_Tire_Centre",
+          "https://www.canadiantirecentre.com/",
+          "https://www.nhl.com/senators"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-capital-one-arena",
+      "league": "NHL",
+      "name": "Capital One Arena",
+      "nameZh": "Capital One體育館",
+      "city": "Washington",
+      "cityZh": "華盛頓",
+      "country": "US",
+      "lat": 38.8981,
+      "lng": -77.0209,
+      "opened": 1997,
+      "capacity": 18573,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Capital One Arena anchors Washington's Gallery Place with the Capitals and Wizards sharing a Chinatown rink. The venue opened in 1997 as the MCI Center.",
+      "introZh": "Capital One體育館是華盛頓 Gallery Place 核心，首都人與巫師共用中國城冰球館。1997 年以 MCI Center 之名啟用。",
+      "wiki": "Capital One Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Capital_One_Arena",
+      "teamIds": [
+        "nhl-washington-capitals"
+      ],
+      "detail": {
+        "historyEn": "Owner Abe Pollin privately funded the $200 million building to bring his teams back from suburban Landover to downtown Washington. First the MCI Center, it became the Verizon Center in 2006 and took its present name in 2017.",
+        "historyZh": "老闆Abe Pollin自籌約2億美元，把旗下球隊從馬里蘭郊區蘭多弗帶回華盛頓市中心，1997年12月2日以MCI Center之名啟用。2006年改稱Verizon Center，2017年換成現名。",
+        "architectureEn": "The arena sits directly on top of a Metro station at the edge of Chinatown. A $1 billion rebuild of its exterior and concourses is under way in phases and is due to finish for the 2027–28 season.",
+        "architectureZh": "球館直接蓋在地鐵站上方，緊鄰中國城牌樓。目前正分期進行約10億美元的大改造，外觀與環廊都將更新，預計2027–28球季完工。",
+        "momentsEn": "In the 2018 Final the Capitals won Games 3 and 4 here, then clinched in Las Vegas while fans packed the surrounding streets. On 4 April 2025 Alex Ovechkin scored twice against Chicago to tie Wayne Gretzky's record of 894 goals.",
+        "momentsZh": "2018年總決賽，首都人在此連下第三、四戰，隨後於拉斯維加斯封王，球迷擠滿館外街道觀看轉播。2025年4月4日歐維奇金（Alex Ovechkin）對芝加哥黑鷹獨進兩球，以生涯894球追平葛瑞茨基的NHL紀錄。",
+        "teamEn": "The Capitals entered the league in 1974 and won their first Stanley Cup in 2018. Red-clad crowds call it \"Rock the Red\"; the Wizards and Georgetown basketball also play here.",
+        "teamZh": "首都人1974年加入聯盟，2018年奪下隊史首座史丹利盃。主場球迷一身紅衣，口號是「Rock the Red」；NBA巫師與喬治城大學男籃也以此為主場。",
+        "visitEn": "Take the Metro Red, Green, or Yellow Line to Gallery Place–Chinatown, which exits beside the arena. The National Mall museums are about ten minutes away on foot; check for entrance changes during construction.",
+        "visitZh": "搭地鐵紅線、綠線或黃線至Gallery Place–Chinatown站，出站即達。步行約10分鐘可到國家廣場的博物館群；改造工程期間入口可能調整，行前宜先查公告。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Capital_One_Arena",
+          "https://www.capitalonearena.com/",
+          "https://www.nhl.com/capitals"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-climate-pledge-arena",
+      "league": "NHL",
+      "name": "Climate Pledge Arena",
+      "nameZh": "氣候宣言體育館",
+      "city": "Seattle",
+      "cityZh": "西雅圖",
+      "country": "US",
+      "lat": 47.622,
+      "lng": -122.354,
+      "opened": 2021,
+      "capacity": 17100,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Climate Pledge Arena preserves the Seattle Center Coliseum roof while rebuilding the bowl beneath for the Kraken's NHL debut. The arena opened in 2021 after a sweeping renovation.",
+      "introZh": "氣候宣言體育館保留西雅圖中心 Coliseum 屋頂，在下方重建看台迎接海怪入盟。2021 年經大翻新後啟用。",
+      "wiki": "Climate Pledge Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Climate_Pledge_Arena",
+      "teamIds": [
+        "nhl-seattle-kraken"
+      ],
+      "detail": {
+        "historyEn": "The site began as a pavilion for the 1962 World's Fair and became the Coliseum, then KeyArena, home of the NBA's SuperSonics until 2008. A privately funded $1.15 billion rebuild created the current arena, and Amazon named it after its climate pledge.",
+        "historyZh": "前身是1962年世界博覽會展館，後來改為體育館與KeyArena，NBA超音速在此打到2008年。經11.5億美元民間資金重建，2021年10月以新面貌啟用，冠名的亞馬遜以「氣候宣言」為館名。",
+        "architectureEn": "Engineers propped up the landmark 1962 roof by Paul Thiry, dug deep beneath it, and built a new bowl below street level. Rainwater collected from the roof is used to make the ice.",
+        "architectureZh": "工程團隊撐起Paul Thiry設計、列為地標的1962年屋頂，往下深挖後在地面下重建整座看台。冰面使用屋頂收集的雨水製成，館方標榜淨零碳排。",
+        "momentsEn": "On 24 April 2023 Jordan Eberle's overtime goal beat Colorado 3–2 for the Kraken's first home playoff win, and they went on to eliminate the defending champions. They then beat Dallas 6–3 here to force a seventh game in round two.",
+        "momentsZh": "2023年4月24日，Jordan Eberle延長賽進球，海怪3比2擊敗衛冕軍科羅拉多雪崩，拿下隊史首場主場季後賽勝利，最終爆冷晉級。次輪第六戰又在此以6比3擊退達拉斯星隊，逼進第七戰。",
+        "teamEn": "The Kraken are the NHL's 32nd team and retired number 32 for their fans. Seattle's hockey history is older: the Metropolitans won the Stanley Cup in 1917, the first American team to do so.",
+        "teamZh": "海怪是NHL第32支球隊，並將32號退休獻給球迷。西雅圖的冰球淵源更早，1917年大都會隊（Metropolitans）就成為第一支奪下史丹利盃的美國球隊。",
+        "visitEn": "Take Link light rail to Westlake, then the Seattle Center Monorail, which adds trains on event nights. The Space Needle and Chihuly glass museum are a few minutes away on foot.",
+        "visitZh": "搭Link輕軌至Westlake站，轉乘西雅圖中心單軌電車，約兩分鐘可達，賽事日會加開班次。太空針塔與奇胡利玻璃藝術館都在步行幾分鐘內。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Climate_Pledge_Arena",
+          "https://climatepledgearena.com/",
+          "https://www.nhl.com/kraken"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-crypto-com-arena",
+      "league": "NHL",
+      "name": "Crypto.com Arena",
+      "nameZh": "Crypto.com體育館",
+      "city": "Los Angeles",
+      "cityZh": "洛杉磯",
+      "country": "US",
+      "lat": 34.043,
+      "lng": -118.2673,
+      "opened": 1999,
+      "capacity": 18230,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Crypto.com Arena packs LA Live with Kings banners beside Lakers and Clippers basketball in downtown Los Angeles. It opened in 1999 as Staples Center.",
+      "introZh": "Crypto.com體育館位於洛杉磯市中心 LA Live，國王旗幟與湖人、快艇籃球共館。1999 年以 Staples Center 之名啟用。",
+      "wiki": "Crypto.com Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Crypto.com_Arena",
+      "teamIds": [
+        "nhl-los-angeles-kings"
+      ],
+      "detail": {
+        "historyEn": "AEG privately financed the $375 million Staples Center beside the convention centre, and Bruce Springsteen played the first show. A 20-year naming deal reported at $700 million brought the present name at the end of 2021.",
+        "historyZh": "由AEG集團出資3.75億美元，建於洛杉磯會議中心旁，1999年10月17日以Staples Center之名啟用，首場活動是史普林斯汀演唱會。2021年底改為現名，20年冠名合約據報高達7億美元。",
+        "architectureEn": "The arena seats 18,230 for hockey and switches between ice and basketball, sometimes on the same day. The Clippers moved to their own arena in 2024, leaving the Kings, Lakers, and WNBA's Sparks.",
+        "architectureZh": "冰球座位18,230席，冰面與籃球地板有時一天內就要轉換。快艇2024年搬往新館後，目前由國王、湖人與WNBA火花共用，館外廣場連接LA Live娛樂區。",
+        "momentsEn": "On 11 June 2012 the Kings beat New Jersey 6–1 in Game 6 for their first Stanley Cup. On 13 June 2014 Alec Martinez scored in double overtime of Game 5 to beat the Rangers and win a second.",
+        "momentsZh": "2012年6月11日總決賽第六戰，國王6比1大勝紐澤西魔鬼，奪下隊史首座史丹利盃。2014年6月13日第五戰，Alec Martinez在二度延長進球擊敗紐約遊騎兵，三年內二度在主場封王。",
+        "teamEn": "The Kings joined in 1967, and Wayne Gretzky's arrival in 1988 made hockey fashionable in Southern California. His statue stands outside; the 2012 champions had entered the playoffs as the eighth seed.",
+        "teamZh": "國王1967年加入聯盟，1988年葛瑞茨基（Wayne Gretzky）轉隊加盟，帶動南加州冰球熱潮，館外立有他的銅像。2012年球隊以西區第八種子一路奪冠，寫下黑馬傳奇。",
+        "visitEn": "Metro's A and E lines stop at Pico, a five-minute walk; the B and D lines reach 7th Street/Metro Center, about 15 minutes away. Parking is expensive when two events fall on one day.",
+        "visitZh": "搭Metro A線或E線至Pico站，步行約5分鐘；B、D線可到7th Street/Metro Center站，步行約15分鐘。周邊停車費偏高，活動撞期時更貴，建議搭車前往。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crypto.com_Arena",
+          "https://www.cryptoarena.com/",
+          "https://www.nhl.com/kings"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-delta-center",
+      "league": "NHL",
+      "name": "Delta Center",
+      "nameZh": "Delta中心",
+      "city": "Salt Lake City",
+      "cityZh": "鹽湖城",
+      "country": "US",
+      "lat": 40.7683,
+      "lng": -111.9011,
+      "opened": 1991,
+      "capacity": 16400,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Delta Center is a downtown Salt Lake City arena renovated for NHL-sized ice after years as an NBA-only home. NHL hockey arrived here in 2024 when Utah's club relocated from Arizona.",
+      "introZh": "Delta中心是鹽湖城市中心體育館，在多年僅辦 NBA 後改裝成 NHL 冰面。2024 年猶他球隊自亞利桑那遷入後開始承辦冰球。",
+      "wiki": "Delta Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Delta_Center",
+      "teamIds": [
+        "nhl-utah-mammoth"
+      ],
+      "eventHereSince": 2024,
+      "detail": {
+        "historyEn": "Jazz owner Larry H Miller built the arena in about 16 months for $93 million, and its first game was actually minor-league hockey. It carried two other names before Delta returned in 2023, and the NHL arrived in 2024.",
+        "historyZh": "爵士老闆Larry H Miller斥資9,300萬美元，約16個月就蓋好，1991年10月啟用，首場比賽其實是小聯盟冰球。其後兩度易名，2023年重新由達美航空冠名，2024年NHL進駐。",
+        "architectureEn": "Designed for basketball, the bowl left many hockey seats with a blocked view of one goal. A rebuild that began in April 2025 raises the floor by 60 cm and lengthens the lower bowl at both ends, with completion due in October 2027.",
+        "architectureZh": "原為籃球設計，改打冰球時不少座位看不到一側球門。2025年4月起分階段改建，地面墊高約60公分，下層看台兩端各延伸約3.7公尺，預計2027年10月完工。",
+        "momentsEn": "Michael Jordan hit his title-winning shot for Chicago here on 14 June 1998. At the 2002 Winter Olympics it hosted figure skating and short track, where Australia's Steven Bradbury won gold after all his rivals fell. Utah won its first NHL game 5–2 over Chicago on 8 October 2024.",
+        "momentsZh": "1998年6月14日NBA總決賽第六戰，麥可喬丹在此投進奪冠致勝球。2002年冬奧花式滑冰與短道競速也在此舉行，澳洲選手Steven Bradbury因對手全數摔倒意外摘金。2024年10月8日猶他隊史首戰，以5比2擊敗芝加哥黑鷹。",
+        "teamEn": "The club took over the Arizona Coyotes' roster in 2024 and played one season as the Utah Hockey Club before fans voted the permanent name Utah Mammoth in May 2025.",
+        "teamZh": "球隊2024年承接亞利桑那土狼陣容，首季暫稱猶他冰球俱樂部；2025年5月經球迷票選定名猶他猛獁（Utah Mammoth）。",
+        "visitEn": "TRAX light rail stops at the door, and the Green Line runs direct from the airport in about 20 minutes. Temple Square is a five-minute walk; check which entrances are open during construction.",
+        "visitZh": "TRAX輕軌在館前設站，綠線從鹽湖城機場直達約20分鐘。步行約5分鐘可到聖殿廣場；改建期間入口可能變動，入場前請先確認。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Delta_Center",
+          "https://www.nhl.com/utah",
+          "https://en.wikipedia.org/wiki/Utah_Mammoth"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-enterprise-center",
+      "league": "NHL",
+      "name": "Enterprise Center",
+      "nameZh": "Enterprise中心",
+      "city": "St. Louis",
+      "cityZh": "聖路易",
+      "country": "US",
+      "lat": 38.6268,
+      "lng": -90.2026,
+      "opened": 1994,
+      "capacity": 18096,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Enterprise Center overlooks downtown St. Louis with a steep lower bowl that amplifies Blues goal horns. It opened in 1994 as the Kiel Center.",
+      "introZh": "Enterprise中心俯瞰聖路易市中心，陡峭下層看台讓藍調進球喇叭格外震耳。1994 年以 Kiel Center 之名啟用。",
+      "wiki": "Enterprise Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Enterprise_Center",
+      "teamIds": [
+        "nhl-st-louis-blues"
+      ],
+      "detail": {
+        "historyEn": "The Blues moved downtown from the old St Louis Arena into the Kiel Center, built on the site of Kiel Auditorium. It was later the Savvis Center and Scottrade Center; the car-rental firm Enterprise, based in the city, took over in 2018.",
+        "historyZh": "1994年10月啟用，初名Kiel Center，建於舊Kiel Auditorium原址，藍調自此由老聖路易體育館搬進市中心。後來改稱Savvis Center與Scottrade Center，2018年由總部在當地的租車公司Enterprise冠名。",
+        "architectureEn": "The arena seats 18,096. A three-stage renovation completed in 2019 replaced the seats, ice plant, and scoreboard, and opened a beer garden on 14th Street; the restored 1934 Stifel Theatre adjoins it.",
+        "architectureZh": "可容納18,096人，2017至2019年分三期翻修，更換座椅、製冰設備與計分板，並在14街側增設啤酒花園。隔壁是修復後重新開放的1934年老劇院Stifel Theatre。",
+        "momentsEn": "On 7 May 2019 St Louis native Pat Maroon beat Dallas in double overtime of Game 7. On 3 June the Blues defeated Boston 4–2 for their first home win ever in a Final, and they lifted the Cup in Boston nine days later.",
+        "momentsZh": "2019年5月7日次輪第七戰，聖路易子弟Pat Maroon在二度延長進球淘汰達拉斯星隊。6月3日總決賽第四戰，藍調4比2擊敗波士頓棕熊，拿下隊史首場總決賽主場勝利，九天後在波士頓捧盃。",
+        "teamEn": "An expansion team of 1967, the Blues waited 52 years for a Cup and were last in the NHL in early January of the season they won it. Laura Branigan's \"Gloria\" became that team's victory song.",
+        "teamZh": "藍調是1967年擴編球隊，苦等52年，2019年終於首度奪冠，該季1月初戰績還是全聯盟墊底。當季勝利歌曲〈Gloria〉至今仍能讓全場大合唱。",
+        "visitEn": "MetroLink's Civic Center station is next to the arena, and the Red Line runs direct from Lambert Airport. Union Station is a few minutes' walk west, and the Gateway Arch is about 2 km east.",
+        "visitZh": "搭MetroLink至Civic Center站，出站即達，紅線可直通蘭伯特機場。往西步行幾分鐘是聯合車站，大拱門在東側約2公里，可安排半日遊。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Enterprise_Center",
+          "https://www.enterprisecenter.com/",
+          "https://www.nhl.com/blues"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-honda-center",
+      "league": "NHL",
+      "name": "Honda Center",
+      "nameZh": "Honda中心",
+      "city": "Anaheim",
+      "cityZh": "安那罕",
+      "country": "US",
+      "lat": 33.8078,
+      "lng": -117.8765,
+      "opened": 1993,
+      "capacity": 17174,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Honda Center anchors Orange County with the Ducks' nesting-duck logo on the exterior and a compact NHL bowl. The arena opened in 1993 as the Arrowhead Pond.",
+      "introZh": "Honda中心是橙縣地標，外牆鴨巢標誌與緊湊冰球看台辨識度高。1993 年以 Arrowhead Pond 之名啟用。",
+      "wiki": "Honda Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honda_Center",
+      "teamIds": [
+        "nhl-anaheim-ducks"
+      ],
+      "detail": {
+        "historyEn": "Anaheim started building before it had a tenant; Disney then won an NHL franchise and named it after a hit film. Long known as the Arrowhead Pond, the arena became Honda Center in October 2006.",
+        "historyZh": "安那罕在沒有球隊承租時就先動工，後來迪士尼取得NHL球權，以賣座電影《野鴨變鳳凰》為球隊命名。球館1993年6月啟用，長年稱為Arrowhead Pond，2006年10月改由本田冠名。",
+        "architectureEn": "HOK designed the $123 million arena, which seats 17,174 for hockey. A privately funded $1 billion renovation will add a southern entrance and club spaces as part of the surrounding OCVIBE district.",
+        "architectureZh": "HOK設計，造價1.23億美元，冰球座位17,174席。目前正進行10億美元改造，將新增南側入口與俱樂部空間，並與周邊OCVIBE娛樂區整合。",
+        "momentsEn": "On 6 June 2007 the Ducks beat Ottawa 6–2 in Game 5 to win the Stanley Cup, the first for a California team. In Game 6 of the 2003 Final, Paul Kariya was knocked out by a Scott Stevens hit, came back, and scored in a 5–2 win.",
+        "momentsZh": "2007年6月6日總決賽第五戰，鴨隊6比2擊敗渥太華參議員，成為加州第一支奪下史丹利盃的球隊。2003年總決賽第六戰，Paul Kariya遭Scott Stevens重撞倒地，返場後隨即破門，率隊5比2獲勝。",
+        "teamEn": "The Mighty Ducks of Anaheim dropped \"Mighty\" in 2006 after Disney sold the club, and won the Cup the next spring. Teemu Selänne's number 8 and Kariya's 9 are retired.",
+        "teamZh": "迪士尼出售球隊後，「安那罕巨鴨」2006年更名為安那罕鴨，隔年就奪冠。Teemu Selänne的8號與Kariya的9號都已退休。",
+        "visitEn": "ARTIC station across the road is served by Amtrak's Pacific Surfliner and Metrolink's Orange County Line. Angel Stadium is next door and Disneyland about 4 km west; check late trains before the game.",
+        "visitZh": "對街的ARTIC車站有美鐵Pacific Surfliner與Metrolink橙縣線停靠，可從洛杉磯聯合車站搭來。天使球場就在附近，迪士尼樂園在西側約4公里；賽後班次較少，請先查末班車。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Honda_Center",
+          "https://www.hondacenter.com/",
+          "https://www.nhl.com/ducks"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-keybank-center",
+      "league": "NHL",
+      "name": "KeyBank Center",
+      "nameZh": "KeyBank中心",
+      "city": "Buffalo",
+      "cityZh": "水牛城",
+      "country": "US",
+      "lat": 42.875,
+      "lng": -78.8764,
+      "opened": 1996,
+      "capacity": 19070,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "KeyBank Center fills Buffalo's waterfront district with passionate Sabres crowds in a loud lakeside bowl. The venue opened in 1996 as Marine Midland Arena.",
+      "introZh": "KeyBank中心坐落水牛城水濱，軍刀球迷的聲浪在湖畔碗型館迴盪。1996 年以 Marine Midland Arena 之名啟用。",
+      "wiki": "KeyBank Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/KeyBank_Center",
+      "teamIds": [
+        "nhl-buffalo-sabres"
+      ],
+      "detail": {
+        "historyEn": "The Sabres left Buffalo Memorial Auditorium, \"the Aud\", for this $127.5 million waterfront arena. It opened as Marine Midland Arena and was later HSBC Arena and First Niagara Center.",
+        "historyZh": "軍刀告別使用26年的水牛城紀念體育館（The Aud），1996年9月遷入這座造價1.275億美元的水岸新館。初名Marine Midland Arena，後來歷經HSBC Arena與First Niagara Center，2016年改為現名。",
+        "architectureEn": "With 19,070 seats it is the largest indoor arena in Western New York. A walkway links it to LECOM Harborcenter, which has two more rinks and a hotel, and the main scoreboard and roof were replaced in 2024.",
+        "architectureZh": "19,070席讓它成為紐約州西部最大的室內球館。空橋連接LECOM Harborcenter，內有兩座冰場與飯店；2024年更換了中央計分板與屋頂。",
+        "momentsEn": "Game 6 of the 1999 Final ended here in triple overtime on 20 June, when Brett Hull scored with his skate in the crease to give Dallas the Cup; Buffalo still calls it \"No Goal\". On 4 May 2007 Chris Drury tied the Rangers with 7.7 seconds left, and the Sabres won in overtime.",
+        "momentsZh": "1999年6月20日總決賽第六戰打到三度延長，達拉斯星隊Brett Hull腳踩門前禁區進球奪冠，水牛城球迷至今仍稱之為「No Goal」。2007年5月4日對紐約遊騎兵，Chris Drury在終場前7.7秒追平，軍刀延長賽獲勝。",
+        "teamEn": "The Sabres joined the NHL in 1970 and are still chasing a first Stanley Cup after losing the 1975 and 1999 Finals. A statue outside honours the French Connection line of Perreault, Martin, and Robert.",
+        "teamZh": "軍刀1970年加入聯盟，1975與1999年兩度在總決賽失利，仍在追尋首座史丹利盃。館外立有「法國連線」Perreault、Martin與Robert三人的銅像。",
+        "visitEn": "NFTA Metro Rail runs down Main Street to the Canalside district, a short walk from the doors. Drivers use I-190; Niagara Falls is about 30 minutes north by car.",
+        "visitZh": "搭NFTA輕軌沿Main Street至水岸的Canalside一帶，下車步行即達；開車走I-190。往北車程約30分鐘可到尼加拉瀑布，適合排進同一趟行程。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/KeyBank_Center",
+          "https://www.keybankcenter.com/",
+          "https://www.nhl.com/sabres"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-lenovo-center",
+      "league": "NHL",
+      "name": "Lenovo Center",
+      "nameZh": "Lenovo中心",
+      "city": "Raleigh",
+      "cityZh": "羅里",
+      "country": "US",
+      "lat": 35.8033,
+      "lng": -78.7222,
+      "opened": 1999,
+      "capacity": 18680,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Lenovo Center brings Hurricanes crowds into Research Triangle Park with a loud north-end student section. It opened in 1999 as Raleigh Entertainment and Sports Arena.",
+      "introZh": "Lenovo中心位於研究三角園區，北端學生看台讓風暴主場聲浪驚人。1999 年以 Raleigh Entertainment and Sports Arena 之名啟用。",
+      "wiki": "Lenovo Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lenovo_Center",
+      "teamIds": [
+        "nhl-carolina-hurricanes"
+      ],
+      "detail": {
+        "historyEn": "Planned first for NC State basketball, the $158 million project grew into an NHL arena when the Hartford Whalers moved to North Carolina. After two seasons in Greensboro, the Hurricanes opened it against New Jersey on 29 October. Lenovo replaced PNC on the marquee in 2024.",
+        "historyZh": "原本是為北卡州立大學籃球隊規劃，哈特福捕鯨人南遷後擴大為NHL球館，造價1.58億美元。風暴先在格林斯伯勒打了兩季，1999年10月29日在此迎來首戰，對手是紐澤西魔鬼。2024年冠名由PNC改為聯想（Lenovo）。",
+        "architectureEn": "The arena seats 18,680 for hockey and stands beside Carter–Finley football stadium. Its wide car parks make it one of the few NHL venues with a real tailgating culture.",
+        "architectureZh": "冰球座位18,680席，隔壁就是北卡州大的Carter–Finley美式足球場。館外停車場寬廣，賽前烤肉聚會盛行，在NHL相當少見。",
+        "momentsEn": "On 19 June 2006 the Hurricanes beat Edmonton 3–1 in Game 7 for the first Stanley Cup in team history and North Carolina's first major professional title.",
+        "momentsZh": "2006年6月19日總決賽第七戰，風暴3比1擊敗艾德蒙頓油人，奪下隊史首冠，也是北卡羅來納州第一座大聯盟職業冠軍。",
+        "teamEn": "The franchise moved from Hartford in 1997. Since 2018–19 the players have celebrated home wins with the Storm Surge, a choreographed routine that one television critic mocked and fans embraced.",
+        "teamZh": "球隊1997年由哈特福遷來。2018–19球季起，球員贏球後會在冰上表演「風暴慶祝」（Storm Surge），曾被評論員批評，反而讓球迷更加捧場。",
+        "visitEn": "There is no rail service, so most visitors drive via I-40 or Wade Avenue and pay to park. Raleigh–Durham airport (RDU) is about 10 km to the northwest, and ride-hailing has its own pick-up area.",
+        "visitZh": "當地沒有軌道運輸，多數人經I-40或Wade Avenue開車前往，停車需付費。羅里－達拉姆機場（RDU）在西北方約10公里，也可直接叫車。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lenovo_Center",
+          "https://www.lenovocenter.com/",
+          "https://www.nhl.com/hurricanes"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-little-caesars-arena",
+      "league": "NHL",
+      "name": "Little Caesars Arena",
+      "nameZh": "Little Caesars體育館",
+      "city": "Detroit",
+      "cityZh": "底特律",
+      "country": "US",
+      "lat": 42.3411,
+      "lng": -83.0553,
+      "opened": 2017,
+      "capacity": 19515,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Little Caesars Arena pairs the Red Wings with the Pistons in Detroit's redeveloped Midtown arena district. The building opened in 2017, ending decades at the previous downtown rink.",
+      "introZh": "Little Caesars體育館讓紅翼與活塞共用底特律中城新館區。2017 年啟用，結束在前一座市中心冰場的長年主場歲月。",
+      "wiki": "Little Caesars Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Little_Caesars_Arena",
+      "teamIds": [
+        "nhl-detroit-red-wings"
+      ],
+      "detail": {
+        "historyEn": "The $863 million arena replaced two buildings at once: the Red Wings' Joe Louis Arena and the Pistons' Palace of Auburn Hills. It was the first time since the 1970s that both teams played in the city of Detroit.",
+        "historyZh": "造價約8.63億美元，2017年9月啟用，一口氣取代紅翼的喬路易斯體育館與活塞的奧本山宮殿球場。底特律的冰球與籃球隊自1970年代以來，首次重新同在市區出賽。",
+        "architectureEn": "HOK pulled the arena apart: shops, restaurants, and offices stand as separate buildings around the bowl, joined by a translucent roof that turns the concourse into an indoor street. The ice lies below street level.",
+        "architectureZh": "HOK採「拆解式」設計，把商店、餐廳與辦公室蓋成環繞看台的獨立建築，再以透光屋頂相連，環廊就像一條室內街道。冰面低於街道高度，外觀量體因此不顯龐大。",
+        "momentsEn": "The Red Wings won their first game here 4–2 over Minnesota on 5 October, with Anthony Mantha scoring the first goal. Statues of Gordie Howe, Ted Lindsay, and Alex Delvecchio moved here from Joe Louis Arena.",
+        "momentsZh": "啟用當年10月5日，紅翼首戰以4比2擊敗明尼蘇達荒野，Anthony Mantha攻進全館首顆NHL進球。館內環廊陳列從喬路易斯體育館移來的Gordie Howe、Ted Lindsay與Alex Delvecchio銅像。",
+        "teamEn": "The Red Wings' 11 Stanley Cups are the most of any American club, the latest in 2008. Fans have thrown octopuses on the ice since 1952, when the eight legs stood for the eight wins needed to take the Cup.",
+        "teamZh": "紅翼擁有11座史丹利盃，為美國球隊之最，最近一座在2008年。球迷自1952年起有往冰面丟章魚的傳統，八隻腳代表當年奪冠所需的八勝。",
+        "visitEn": "The QLine streetcar on Woodward Avenue stops beside the arena and connects to downtown. Comerica Park and Ford Field are within a ten-minute walk, so a baseball or football game can share the trip.",
+        "visitZh": "搭Woodward大道上的QLine路面電車，在球館旁下車，往南可達市中心。步行約10分鐘就是老虎的Comerica Park與雄獅的Ford Field，可安排同日觀賽。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Little_Caesars_Arena",
+          "https://www.littlecaesarsarena.com/",
+          "https://www.nhl.com/redwings"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-madison-square-garden",
+      "league": "NHL",
+      "name": "Madison Square Garden",
+      "nameZh": "麥迪遜廣場花園",
+      "city": "New York",
+      "cityZh": "紐約",
+      "country": "US",
+      "lat": 40.7505,
+      "lng": -73.9934,
+      "opened": 1968,
+      "capacity": 18006,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Madison Square Garden sits above Penn Station in Midtown Manhattan, the Rangers' cathedral with championship banners circling the ice. The current arena opened in 1968 as the fourth Garden on the site.",
+      "introZh": "麥迪遜廣場花園位於曼哈頓中城賓州車站上方，遊騎兵冠軍旗幟環繞冰面如大教堂。現址第四座花園於 1968 年啟用。",
+      "wiki": "Madison Square Garden",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+      "teamIds": [
+        "nhl-new-york-rangers"
+      ],
+      "detail": {
+        "historyEn": "This is the fourth arena to carry the name; the first two stood beside Madison Square and the third on Eighth Avenue at 50th Street. It was built over Penn Station's tracks after the station's 1910 Beaux-Arts building was torn down, a loss that led New York to create its Landmarks Preservation Commission.",
+        "historyZh": "這是第四座以此為名的場館，前兩座位於麥迪遜廣場旁，第三座在第八大道與50街口。現館於1968年2月11日啟用，蓋在賓州車站月台上方；原本的布雜風格站體為此拆除，輿論譁然，促使紐約市成立地標保護委員會。",
+        "architectureEn": "Charles Luckman's round drum hangs its concave ceiling from steel cables, so no columns block the view, and the ice sits several storeys above street level. The $1 billion renovation of 2011–2013 was done over three summers so the Rangers and Knicks could stay. It widened the concourses and added two Chase Bridges, walkways hung from the roof that look straight down on the ice.",
+        "architectureZh": "Charles Luckman設計的圓筒形建築以鋼索懸吊內凹天花板，場內沒有柱子擋視線，冰面則高於街面數層樓。2011至2013年斥資約10億美元翻修，工程集中在三個夏天，遊騎兵與尼克不必搬家。完工後環廊加寬，並增設兩座懸吊於屋頂下的空中走道，可直接俯瞰冰面。",
+        "momentsEn": "On 14 June 1994 the Rangers beat Vancouver 3–2 in Game 7 of the Final; captain Mark Messier scored the winner and ended a 54-year Cup drought. Joe Frazier outpointed Muhammad Ali here in the \"Fight of the Century\" on 8 March 1971. The Final returned in 2014, when the Rangers won Game 4 at home but lost to Los Angeles in five.",
+        "momentsZh": "1994年6月14日史丹利盃總決賽第七戰，遊騎兵3比2擊敗溫哥華加人，隊長Mark Messier攻入致勝球，終結54年冠軍荒。1971年3月8日拳王阿里與弗雷澤的「世紀之戰」也在此開打，弗雷澤以點數獲勝。2014年總決賽重返花園，遊騎兵在主場拿下第四戰，最終仍以1比4不敵洛杉磯國王。",
+        "teamEn": "The Rangers joined the NHL in 1926 and count as one of the Original Six, with Cups in 1928, 1933, 1940, and 1994. Messier's 11, Brian Leetch's 2, Mike Richter's 35, and Henrik Lundqvist's 30 hang in the rafters. They share the building with the NBA's Knicks.",
+        "teamZh": "遊騎兵1926年加入NHL，是「創始六隊」之一，曾在1928、1933、1940與1994年奪冠。館頂掛著Messier的11號、Brian Leetch的2號、Mike Richter的35號與Henrik Lundqvist的30號。球隊與NBA紐約尼克共用場館，冰面與籃球地板經常在一天內完成轉換。",
+        "visitEn": "The arena stands directly above Penn Station, served by LIRR, NJ Transit, and Amtrak. Subway A/C/E trains stop on the Eighth Avenue side and 1/2/3 trains on the Seventh Avenue side, both at 34th St–Penn Station. There is no arena car park, so take the train; the Empire State Building is about ten minutes away on foot.",
+        "visitZh": "球館正下方就是賓州車站，長島鐵路（LIRR）、新澤西通勤鐵路（NJ Transit）與美鐵（Amtrak）皆停靠。地鐵A、C、E線停第八大道側，1、2、3線停第七大道側，站名都是34街－賓州車站。館方沒有專屬停車場，建議搭車前往；步行約10分鐘可到帝國大廈。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+          "https://www.msg.com/madison-square-garden",
+          "https://www.nhl.com/rangers"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-nationwide-arena",
+      "league": "NHL",
+      "name": "Nationwide Arena",
+      "nameZh": "Nationwide體育館",
+      "city": "Columbus",
+      "cityZh": "哥倫布",
+      "country": "US",
+      "lat": 39.9692,
+      "lng": -83.0061,
+      "opened": 2000,
+      "capacity": 18144,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Nationwide Arena anchors Columbus's Arena District with the Blue Jackets and concert traffic spilling onto brick streets. It opened in 2000 as the club's first permanent home.",
+      "introZh": "Nationwide體育館是哥倫布 Arena 區核心，藍衣主場與演唱會人潮湧上街磚路。2000 年啟用作為球隊首座永久主場。",
+      "wiki": "Nationwide Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nationwide_Arena",
+      "teamIds": [
+        "nhl-columbus-blue-jackets"
+      ],
+      "detail": {
+        "historyEn": "Columbus voters had rejected a publicly funded arena, so Nationwide Insurance paid for this one beside the former Ohio Penitentiary. The Blue Jackets arrived as an expansion team the same autumn.",
+        "historyZh": "哥倫布選民否決公費建館後，改由Nationwide保險公司出資，在舊俄亥俄州立監獄旁興建，2000年9月啟用。藍衣同年秋天以擴編球隊身分加入NHL。",
+        "architectureEn": "The brick-and-glass arena seats 18,144 and was the first in the NHL with a practice rink under the same roof. A replica 1857 cannon fires after every Blue Jackets goal.",
+        "architectureZh": "磚造與玻璃外觀融入周邊街區，可容納18,144人，是NHL第一座館內附設練習冰場的球館。看台上有一門1857年式仿古加農砲，藍衣每進一球就鳴砲一響。",
+        "momentsEn": "On 16 April 2019 Columbus beat Tampa Bay 7–3 to finish a four-game sweep of a team that had tied the league record with 62 wins. It was the first playoff series the Blue Jackets ever won.",
+        "momentsZh": "2019年4月16日首輪第四戰，藍衣以7比3擊敗坦帕灣雷電，直落四淘汰例行賽62勝、追平聯盟紀錄的頭號種子，也是隊史首次贏得季後賽系列。2015年NHL全明星賽同樣在此舉行。",
+        "teamEn": "The team name honours Ohio's role in the Union Army during the Civil War, and the cannon follows the same theme. Rick Nash's number 61 was the first the club retired.",
+        "teamZh": "隊名取自南北戰爭時俄亥俄州對北軍的貢獻，進球鳴砲也源於此。前隊長Rick Nash的61號，是隊史第一個退休背號。",
+        "visitEn": "Columbus has no passenger rail, but COTA buses stop nearby and the airport (CMH) is about 10 km east. North Market's food stalls and the Short North galleries are within walking distance.",
+        "visitZh": "哥倫布沒有客運鐵路，可搭COTA公車至Arena District；機場（CMH）在東側約10公里。賽前可步行到North Market美食市場或Short North藝廊街區。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nationwide_Arena",
+          "https://www.nationwidearena.com/",
+          "https://www.nhl.com/bluejackets"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-ppg-paints-arena",
+      "league": "NHL",
+      "name": "PPG Paints Arena",
+      "nameZh": "PPG Paints體育館",
+      "city": "Pittsburgh",
+      "cityZh": "匹茲堡",
+      "country": "US",
+      "lat": 40.4395,
+      "lng": -79.9892,
+      "opened": 2010,
+      "capacity": 18387,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "PPG Paints Arena replaced the Igloo on Pittsburgh's Golden Triangle with a glass facade reflecting the three rivers. It opened in 2010 as the Penguins' new downtown home.",
+      "introZh": "PPG Paints體育館以玻璃外牆倒映匹茲堡三河，接替圓頂球場成為企鵝新址。2010 年啟用。",
+      "wiki": "PPG Paints Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/PPG_Paints_Arena",
+      "teamIds": [
+        "nhl-pittsburgh-penguins"
+      ],
+      "detail": {
+        "historyEn": "Mario Lemieux's ownership group spent years seeking a replacement for the domed Civic Arena, \"the Igloo\", while relocation rumours swirled. The $321 million building opened across the street as Consol Energy Center and was renamed in 2016.",
+        "historyZh": "Mario Lemieux的經營團隊多年尋求取代圓頂的市民體育館（暱稱「冰屋」），期間一度傳出遷隊。2010年8月，造價3.21億美元的新館在對街啟用，初名Consol Energy Center，2016年改為現名。",
+        "architectureEn": "Populous designed a glass atrium that looks toward the downtown skyline. It was the first NHL arena to earn LEED Gold certification, and it seats 18,387 for hockey.",
+        "architectureZh": "Populous設計的玻璃中庭面向匹茲堡市區天際線，冰球座位18,387席。它是NHL第一座取得LEED金級認證的綠建築球館。",
+        "momentsEn": "On 25 May 2017 Chris Kunitz scored in double overtime to beat Ottawa in Game 7 of the conference final. Two weeks later the Penguins routed Nashville 6–0 here in Game 5 of the Final and clinched the Cup on the road three days after that.",
+        "momentsZh": "2017年5月25日東區決賽第七戰，Chris Kunitz在二度延長進球，企鵝3比2淘汰渥太華參議員。6月8日總決賽第五戰，球隊又在此以6比0痛擊納什維爾掠奪者，三天後於客場完成二連霸。",
+        "teamEn": "The Penguins have five Stanley Cups: 1991, 1992, 2009, 2016, and 2017. Sidney Crosby has led the last three as captain, and a statue of Lemieux splitting two defenders stands outside.",
+        "teamZh": "企鵝擁有1991、1992、2009、2016與2017年五座史丹利盃，後三座都由隊長克羅斯比（Sidney Crosby）領軍。館外立有Lemieux突破兩名防守者的銅像。",
+        "visitEn": "Steel Plaza station on the city's light rail, \"the T\", is three blocks west. From the airport, the 28X bus reaches downtown.",
+        "visitZh": "搭輕軌「The T」至Steel Plaza站，往東步行三個街口即達。從匹茲堡機場可搭28X公車進市區，賽後再到Strip District用餐。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/PPG_Paints_Arena",
+          "https://www.ppgpaintsarena.com/",
+          "https://www.nhl.com/penguins"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-prudential-center",
+      "league": "NHL",
+      "name": "Prudential Center",
+      "nameZh": "Prudential中心",
+      "city": "Newark",
+      "cityZh": "紐瓦克",
+      "country": "US",
+      "lat": 40.7336,
+      "lng": -74.1711,
+      "opened": 2007,
+      "capacity": 16514,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Prudential Center brought the Devils back to Newark with a rock-themed exterior and a rail-linked downtown site. The arena opened in 2007 after the club left the Meadowlands.",
+      "introZh": "Prudential中心以搖滾外觀把魔鬼帶回紐瓦克市中心，緊鄰鐵路交通。2007 年啟用，球隊告別 Meadowlands。",
+      "wiki": "Prudential Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Prudential_Center",
+      "teamIds": [
+        "nhl-new-jersey-devils"
+      ],
+      "detail": {
+        "historyEn": "After years of relocation talk at the Meadowlands, the Devils put $100 million into a new downtown Newark arena. Bon Jovi opened it with ten concerts, and Ottawa won the first NHL game.",
+        "historyZh": "魔鬼在梅多蘭茲打球時長年傳出遷隊，最後承諾投入1億美元，與紐瓦克市合建新館。2007年10月25日由紐澤西樂團邦喬飛連唱十場揭幕，首場NHL賽事則由渥太華參議員獲勝。",
+        "architectureEn": "HOK Sport designed the bowl, and Morris Adjmi's red-brick and grey-metal exterior recalls Newark's masonry and railway past. Fans call it \"The Rock\", after Prudential's logo; a practice rink is attached.",
+        "architectureZh": "HOK Sport設計主體，外觀由Morris Adjmi操刀，以紅磚與灰色金屬呼應紐瓦克的磚造與鐵道歷史。暱稱「The Rock」，來自冠名商保德信的直布羅陀巨石商標；館內另附練習冰場。",
+        "momentsEn": "On 17 March 2009 Martin Brodeur beat Chicago for his 552nd win, passing Patrick Roy for the NHL record. On 25 May 2012 Adam Henrique's overtime goal eliminated the Rangers and sent New Jersey to the Final.",
+        "momentsZh": "2009年3月17日門將Martin Brodeur擊敗芝加哥黑鷹，以生涯第552勝超越Patrick Roy，成為NHL勝場王。2012年5月25日東區決賽第六戰，Adam Henrique延長賽進球淘汰宿敵紐約遊騎兵，把魔鬼送進總決賽。",
+        "teamEn": "The Devils won Stanley Cups in 1995, 2000, and 2003, all before moving here. Brodeur's number 30 hangs in the rafters, and his statue, \"The Salute\", stands outside.",
+        "teamZh": "魔鬼在1995、2000與2003年三度奪下史丹利盃，都是遷入本館之前的事。Brodeur的30號已退休，館外立有他舉手致意的銅像。",
+        "visitEn": "Newark Penn Station is two blocks away, served by NJ Transit, PATH, Amtrak, and Newark Light Rail. NJ Transit from New York Penn Station takes about 20 minutes, and the Ironbound's Portuguese restaurants are close by.",
+        "visitZh": "距紐瓦克賓州車站兩個街口，NJ Transit、PATH、美鐵與紐瓦克輕軌皆可到。從紐約賓州車站搭NJ Transit約20分鐘；賽前可到車站另一側的Ironbound區吃葡萄牙菜。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Prudential_Center",
+          "https://www.prucenter.com/",
+          "https://www.nhl.com/devils"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-rogers-arena",
+      "league": "NHL",
+      "name": "Rogers Arena",
+      "nameZh": "Rogers體育館",
+      "city": "Vancouver",
+      "cityZh": "溫哥華",
+      "country": "CA",
+      "lat": 49.2778,
+      "lng": -123.1089,
+      "opened": 1995,
+      "capacity": 18910,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Rogers Arena crowns False Creek with retractable seating and Canucks crowds spilling to the seawall. It opened in 1995 as General Motors Place.",
+      "introZh": "Rogers體育館俯瞰福溪，可動看台與加人球迷人潮直達海堤。1995 年以 General Motors Place 之名啟用。",
+      "wiki": "Rogers Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rogers_Arena",
+      "teamIds": [
+        "nhl-vancouver-canucks"
+      ],
+      "detail": {
+        "historyEn": "Built with CA$160 million of private money, General Motors Place replaced the Pacific Coliseum for the Canucks and housed the NBA's Grizzlies until they left for Memphis in 2001. Rogers took the naming rights in July 2010.",
+        "historyZh": "以1.6億加幣民間資金興建，1995年9月以General Motors Place之名啟用，接替太平洋體育館成為加人主場。NBA灰熊也曾在此，2001年遷往曼非斯；2010年7月改由羅傑斯通訊冠名。",
+        "architectureEn": "The arena is wedged between two viaducts downtown and seats 18,910 for hockey. Recent upgrades brought a new dressing room in 2022 and a new centre-hung video board in 2023.",
+        "architectureZh": "球館夾在市區兩條高架道路之間，冰球座位18,910席。近年分期翻修，2022年更新球員更衣室，2023年換上新的中央懸吊螢幕。",
+        "momentsEn": "On 28 February 2010 Sidney Crosby's overtime goal beat the United States 3–2 for Olympic gold. On 26 April 2011 Alex Burrows eliminated Chicago in overtime of Game 7, but on 15 June Boston won the Cup here with a 4–0 victory in Game 7.",
+        "momentsZh": "2010年2月28日冬奧男子冰球金牌戰，克羅斯比（Sidney Crosby）延長賽進球，加拿大3比2擊敗美國。2011年4月26日Alex Burrows在第七戰延長賽淘汰芝加哥黑鷹；同年6月15日總決賽第七戰，加人卻以0比4敗給波士頓棕熊。",
+        "teamEn": "The Canucks joined in 1970 and have lost all three of their Finals, in 1982, 1994, and 2011. Fans wave white towels in the playoffs, copying coach Roger Neilson's mock surrender in 1982; his statue stands outside.",
+        "teamZh": "加人1970年加入聯盟，1982、1994與2011年三度打進總決賽都落敗。季後賽全場揮舞白毛巾，源自1982年教練Roger Neilson諷刺裁判的「投降」動作，館外立有他的雕像。",
+        "visitEn": "SkyTrain's Expo Line stops at Stadium–Chinatown, a few minutes' walk away. From the airport take the Canada Line downtown; Gastown and Chinatown are close enough for dinner.",
+        "visitZh": "搭SkyTrain博覽線至Stadium–Chinatown站，步行幾分鐘即達；從機場可先搭加拿大線進市區。賽前可到蓋士鎮或唐人街用餐，隔壁是BC Place體育場。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rogers_Arena",
+          "https://www.rogersarena.com/",
+          "https://www.nhl.com/canucks"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-rogers-place",
+      "league": "NHL",
+      "name": "Rogers Place",
+      "nameZh": "Rogers Place體育館",
+      "city": "Edmonton",
+      "cityZh": "艾德蒙頓",
+      "country": "CA",
+      "lat": 53.5469,
+      "lng": -113.4964,
+      "opened": 2016,
+      "capacity": 18347,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Rogers Place anchors Edmonton's Ice District with a metallic canopy and the Oilers' orange wave inside. It opened in 2016 downtown, replacing the Oilers' former north-side arena.",
+      "introZh": "Rogers Place 以金屬天棚聳立艾德蒙頓 Ice District，館內橘色人浪為油人標誌。2016 年在市中心啟用，取代城北舊館。",
+      "wiki": "Rogers Place",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rogers_Place",
+      "teamIds": [
+        "nhl-edmonton-oilers"
+      ],
+      "detail": {
+        "historyEn": "After years of haggling between the city and owner Daryl Katz, the Oilers left the 1974 Northlands Coliseum for this downtown arena. Patrick Maroon scored its first NHL goal in a 7–4 win over Calgary.",
+        "historyZh": "市府與老闆Daryl Katz談判多年後，油人終於告別1974年啟用的北地體育館，2016年9月8日遷入市中心新館。首場NHL賽事7比4擊敗宿敵卡加利火焰，Patrick Maroon攻進館內首球。",
+        "architectureEn": "HOK wrapped the building in curving metal panels, with the glazed Ford Hall reaching across 104 Avenue as a public lobby. It seats 18,347 for hockey and includes a community rink.",
+        "architectureZh": "HOK以流線金屬板包覆外牆，玻璃大廳Ford Hall橫跨104 Avenue，兼作公共通道。冰球座位18,347席，旁邊還有一座社區冰場。",
+        "momentsEn": "On 21 June 2024 the Oilers beat Florida 5–1 to force Game 7 after trailing the Final three games to none. Leon Draisaitl won Game 1 of the 2025 Final here in overtime. In 2020 the arena served as a pandemic bubble, and Tampa Bay lifted the Cup in an empty building.",
+        "momentsZh": "2024年6月21日總決賽第六戰，油人5比1擊敗佛羅里達美洲豹，從0勝3敗追到第七戰。2025年總決賽首戰，Leon Draisaitl延長賽致勝。2020年疫情期間這裡是「泡泡」賽區，坦帕灣雷電在空蕩的館內捧盃。",
+        "teamEn": "The Oilers won five Stanley Cups between 1984 and 1990, the first four with Wayne Gretzky, whose statue moved here from the old arena. Connor McDavid now leads the chase for a sixth.",
+        "teamZh": "油人在1984至1990年間奪下五座史丹利盃，前四座由葛瑞茨基（Wayne Gretzky）領軍，他的銅像也從舊館遷來。如今由麥克戴維（Connor McDavid）帶隊追逐第六冠。",
+        "visitEn": "The LRT Metro Line's MacEwan station is beside the arena, and heated pedways link it to downtown. The Ice District plaza outside shows playoff games on a big screen; winter nights can fall below −20 °C.",
+        "visitZh": "搭LRT Metro線至MacEwan站，就在館旁；室內空橋可通往市中心。館外Ice District廣場在季後賽會架設大螢幕，冬季夜間可能低於−20°C，請注意保暖。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rogers_Place",
+          "https://www.rogersplace.com/",
+          "https://www.nhl.com/oilers"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-sap-center",
+      "league": "NHL",
+      "name": "SAP Center",
+      "nameZh": "SAP中心",
+      "city": "San Jose",
+      "cityZh": "聖荷西",
+      "country": "US",
+      "lat": 37.3326,
+      "lng": -121.901,
+      "opened": 1993,
+      "capacity": 17562,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "SAP Center is nicknamed the Shark Tank for its steep bowl and San Jose Sharks crowd noise south of the Bay. It opened in 1993 as San Jose Arena.",
+      "introZh": "SAP中心因陡峭看台與鯊魚球迷噪音被暱稱鯊魚缸，位於南灣聖荷西。1993 年以 San Jose Arena 之名啟用。",
+      "wiki": "SAP Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SAP_Center",
+      "teamIds": [
+        "nhl-san-jose-sharks"
+      ],
+      "detail": {
+        "historyEn": "San Jose was already planning an arena when the NHL awarded it a team, and the Sharks had suites and a press box added to reach league standard. After spells as Compaq Center and HP Pavilion, it took SAP's name in 2013.",
+        "historyZh": "聖荷西原已規劃建館，鯊魚成軍後要求加入包廂與媒體席以符合NHL標準，1993年9月以San Jose Arena之名啟用。其後改稱Compaq Center與HP Pavilion，2013年由SAP冠名。",
+        "architectureEn": "Charles Sink designed the steep, compact bowl, which seats 17,562 and is known as the Shark Tank. Before each game the players skate out through a giant shark head lowered from the roof.",
+        "architectureZh": "由Charles Sink設計，看台陡峭緊湊，17,562席，暱稱「鯊魚缸」（Shark Tank）。開賽前館頂會降下巨大鯊魚頭，球員從鯊魚嘴裡滑進場，是必看的開場秀。",
+        "momentsEn": "On 23 April 2019 the Sharks trailed Vegas 3–0 in Game 7, scored four times on one five-minute power play, and won 5–4 on Barclay Goodrow's overtime goal. In 2016 the arena hosted its first Final, which Pittsburgh clinched here in Game 6.",
+        "momentsZh": "2019年4月23日首輪第七戰，鯊魚0比3落後維加斯黃金騎士，卻在一次五分鐘以多打少連進四球，再由Barclay Goodrow延長賽致勝，5比4逆轉。2016年隊史首次總決賽，匹茲堡企鵝第六戰在此捧盃。",
+        "teamEn": "The Sharks began in 1991 and played two seasons at the Cow Palace near San Francisco. Patrick Marleau's number 12 was the first they retired, and the club has agreed to stay until 2051.",
+        "teamZh": "鯊魚1991年成軍，前兩季在舊金山近郊的Cow Palace出賽。Patrick Marleau的12號是隊史首個退休背號；2025年球隊同意續留聖荷西至2051年，球館也將投入4.25億美元升級。",
+        "visitEn": "Diridon Station is across the street, with Caltrain from San Francisco, Amtrak's Capitol Corridor, ACE, and VTA light rail. San José airport (SJC) is about 5 km north.",
+        "visitZh": "對街就是Diridon車站，可搭Caltrain從舊金山直達，另有美鐵Capitol Corridor、ACE與VTA輕軌。聖荷西機場（SJC）在北側約5公里，賽後請留意末班車。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/SAP_Center",
+          "https://www.sapcenter.com/",
+          "https://www.nhl.com/sharks"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-scotiabank-arena",
+      "league": "NHL",
+      "name": "Scotiabank Arena",
+      "nameZh": "豐業銀行體育館",
+      "city": "Toronto",
+      "cityZh": "多倫多",
+      "country": "CA",
+      "lat": 43.6435,
+      "lng": -79.3791,
+      "opened": 1999,
+      "capacity": 18819,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Scotiabank Arena sits beside Union Station with Maple Leafs and Raptors banners over Lake Ontario breezes. It opened in 1999 as the Air Canada Centre.",
+      "introZh": "豐業銀行體育館緊鄰聯合車站，楓葉與暴龍旗幟在安大略湖風中飄揚。1999 年以 Air Canada Centre 之名啟用。",
+      "wiki": "Scotiabank Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Scotiabank_Arena",
+      "teamIds": [
+        "nhl-toronto-maple-leafs"
+      ],
+      "detail": {
+        "historyEn": "The Raptors began building on the site of a 1941 postal depot, and the Maple Leafs' owners bought the basketball team and the project in 1998. The Leafs left Maple Leaf Gardens and beat Montreal 3–2 in overtime in their first game here on 20 February. Air Canada's name gave way to Scotiabank's in 2018.",
+        "historyZh": "暴龍率先在1941年落成的郵政大樓原址動工，楓葉母公司於1998年買下籃球隊與工程，兩隊自此同館。1999年2月20日楓葉告別楓葉花園球場，新館首戰延長賽3比2擊敗蒙特婁加拿大人。原名加拿大航空中心，2018年改由豐業銀行冠名。",
+        "architectureEn": "The Art Deco walls of the postal building survive on two sides, with carved reliefs showing the history of communication from smoke signals to aircraft. The bowl seats 18,819 for hockey.",
+        "architectureZh": "東側與南側保留郵政大樓的裝飾藝術外牆，石刻浮雕描繪從狼煙到飛機的通訊史。館內冰球座位18,819席，是加拿大最忙碌的場館之一。",
+        "momentsEn": "On 29 September 2016 Canada scored twice in the last three minutes to beat Team Europe 2–1 and win the World Cup of Hockey. On 12 May 2019 Kawhi Leonard's buzzer-beater bounced four times on the rim and sent the Raptors past Philadelphia.",
+        "momentsZh": "2016年9月29日冰球世界盃決賽，加拿大隊在最後三分鐘內連進兩球，2比1逆轉歐洲聯隊奪冠。2019年5月12日NBA季後賽，雷納德（Kawhi Leonard）的壓哨球在籃框彈了四下才進，暴龍淘汰費城七六人。",
+        "teamEn": "The Maple Leafs own 13 Stanley Cups, second only to Montreal, but none since 1967. Legends Row outside sets bronze statues of Leafs greats along a players' bench.",
+        "teamZh": "楓葉擁有13座史丹利盃，僅次於蒙特婁，但上次奪冠已是1967年。館外「傳奇之列」（Legends Row）以球員席為造型，陳列多位隊史名將銅像。",
+        "visitEn": "Union Station is connected indoors: TTC Line 1, GO Transit, VIA Rail, and the UP Express, which takes about 25 minutes from Pearson Airport. The PATH network links downtown hotels, and the CN Tower is a ten-minute walk.",
+        "visitZh": "與聯合車站室內相通，可搭TTC地鐵1號線、GO Transit、VIA Rail，或由皮爾遜機場搭UP Express約25分鐘抵達。地下街PATH連接市區多家飯店，步行約10分鐘可到西恩塔。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scotiabank_Arena",
+          "https://www.scotiabankarena.com/",
+          "https://www.nhl.com/mapleleafs"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-scotiabank-saddledome",
+      "league": "NHL",
+      "name": "Scotiabank Saddledome",
+      "nameZh": "豐業銀行鞍形館",
+      "city": "Calgary",
+      "cityZh": "卡加利",
+      "country": "CA",
+      "lat": 51.0374,
+      "lng": -114.0519,
+      "opened": 1983,
+      "capacity": 19289,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Scotiabank Saddledome's saddle-shaped roof defines Calgary's Stampede grounds beside the Bow River. The arena opened in 1983 for the Flames and Olympic hockey.",
+      "introZh": "豐業銀行鞍形館的鞍型屋頂是卡加利 Stampede 園區地標，鄰 Bow 河。1983 年為火焰與奧運冰球啟用。",
+      "wiki": "Scotiabank Saddledome",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome",
+      "teamIds": [
+        "nhl-calgary-flames"
+      ],
+      "detail": {
+        "historyEn": "Calgary built the arena to replace the Stampede Corral and to back its bid for the 1988 Winter Olympics; the Flames lost the opener 4–3 to Edmonton. The June 2013 floods swamped the lower bowl, yet it reopened in time for the next season. Its successor, Scotia Place, is due for 2027–28.",
+        "historyZh": "卡加利為取代老舊的Stampede Corral並爭取1988年冬季奧運而興建，1983年10月15日啟用，火焰首戰以3比4不敵艾德蒙頓油人。2013年6月洪水灌入下層看台，仍趕在新球季前修復重開。接替它的新館Scotia Place預計2027–28球季啟用。",
+        "architectureEn": "Graham McCourt Architects gave it a concrete roof in the shape of a reverse hyperbolic paraboloid, which everyone immediately called a saddle. The form removes interior columns, cuts the volume to be heated by about a third, and flexes with Calgary's sharp temperature swings. It is the third-oldest arena in the NHL.",
+        "architectureZh": "Graham McCourt建築事務所設計的混凝土屋頂呈雙曲拋物面，發表時就被說像馬鞍，公開徵名的1,270件投稿有過半含「Saddle」一字。這個造型讓場內沒有柱子，室內體積比傳統球館少約三分之一，節省暖氣，屋頂還能隨卡加利劇烈溫差微幅伸縮。它是目前NHL第三老的球館。",
+        "momentsEn": "The 1988 Olympics brought hockey and figure skating here, including Katarina Witt's second straight gold. On 15 April 1989 Joel Otto's overtime goal beat Vancouver in Game 7 and kept the Flames' Cup run alive. In Game 6 of the 2004 Final, Calgary was one goal from the title before Tampa Bay won 3–2 in double overtime.",
+        "momentsZh": "1988年冬奧的冰球與花式滑冰在此舉行，東德選手維特（Katarina Witt）完成女單二連霸。1989年4月15日首輪第七戰，Joel Otto延長賽進球淘汰溫哥華加人，保住火焰的奪冠之路。2004年總決賽第六戰，火焰只差一球就能封王，卻在二度延長以2比3敗給坦帕灣雷電。",
+        "teamEn": "The Flames moved from Atlanta in 1980 and won their only Stanley Cup in 1989, clinching it at the Montreal Forum. Fans dress in red for the playoffs, the \"C of Red\", and flames shoot from the rafters after home goals. Jarome Iginla, the club's all-time leading scorer, has his number 12 retired here.",
+        "teamZh": "火焰1980年由亞特蘭大遷來，1989年在蒙特婁論壇球場封王，是隊史唯一一座史丹利盃。季後賽時全場穿紅衣，形成著名的「紅海」（C of Red），主隊進球後館頂還會噴出火焰。隊史得分王Jarome Iginla的12號已在此退休。",
+        "visitEn": "Ride the CTrain Red Line to Victoria Park/Stampede station and walk east through Stampede Park. Drivers enter from the north on 5th Street East or Olympic Way. The Calgary Stampede fills the grounds for ten days each July, so book rooms early; 17th Avenue nearby has the pre-game bars.",
+        "visitZh": "搭CTrain輕軌紅線至Victoria Park/Stampede站，向東穿過牛仔節園區即可步行抵達。開車由北側5th Street East或Olympic Way進入。每年7月園區舉辦為期10天的卡加利牛仔節，住宿宜提早訂；賽前用餐可到附近的17th Avenue。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scotiabank_Saddledome",
+          "https://www.scotiabanksaddledome.com/",
+          "https://www.nhl.com/flames"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-td-garden",
+      "league": "NHL",
+      "name": "TD Garden",
+      "nameZh": "TD花園",
+      "city": "Boston",
+      "cityZh": "波士頓",
+      "country": "US",
+      "lat": 42.3662,
+      "lng": -71.0621,
+      "opened": 1995,
+      "capacity": 17565,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "TD Garden spans the railroad tracks above Boston's North End with Bruins banners and Celtics parquet sharing the arena. It opened in 1995, replacing the Boston Garden nearby.",
+      "introZh": "TD花園橫跨波士頓北端鐵軌上方，棕熊與塞爾提克共用館內。1995 年啟用，接替附近的 Boston Garden。",
+      "wiki": "TD Garden",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/TD_Garden",
+      "teamIds": [
+        "nhl-boston-bruins"
+      ],
+      "detail": {
+        "historyEn": "Boston Garden had been the Bruins' home since 1928; its $160 million replacement went up inches behind it and opened as the FleetCenter. The Bruins tied the Islanders 4–4 in the first game, and TD's name arrived in 2005.",
+        "historyZh": "波士頓花園自1928年起就是棕熊主場，造價1.6億美元的新館緊貼其後方興建，1995年9月以FleetCenter之名啟用。棕熊首戰與紐約島人4比4戰平，2005年改由TD銀行冠名。",
+        "architectureEn": "The arena stands on top of North Station and seats 17,565 for hockey. The old Garden's siren still marks the end of each period, and crews swap the ice for the Celtics' parquet floor within hours.",
+        "architectureZh": "球館直接蓋在北站上方，冰球座位17,565席。每節結束仍響起老花園留下的警笛；工作人員數小時內就能把冰面換成塞爾提克的拼花地板。",
+        "momentsEn": "On 13 May 2013 the Bruins trailed Toronto 4–1 in the third period of Game 7, scored twice in the last 90 seconds, and won 5–4 on Patrice Bergeron's overtime goal. On 20 February 2025 Connor McDavid's overtime goal beat the United States 3–2 in the 4 Nations Face-Off final.",
+        "momentsZh": "2013年5月13日首輪第七戰，棕熊第三節一度以1比4落後多倫多楓葉，最後90秒內連追兩球，再由Patrice Bergeron延長賽致勝，5比4逆轉。2025年2月20日四國對抗賽決賽，麥克戴維（Connor McDavid）延長賽進球，加拿大3比2擊敗美國。",
+        "teamEn": "Founded in 1924, the Bruins were the first American team in the NHL and have six Stanley Cups, the latest in 2011. A statue of Bobby Orr flying through the air after his 1970 winner stands outside.",
+        "teamZh": "棕熊1924年成立，是NHL第一支美國球隊，擁有六座史丹利盃，最近一座在2011年。館外立有Bobby Orr在1970年總決賽致勝後凌空飛躍的銅像。",
+        "visitEn": "Take the MBTA Green or Orange Line to North Station, directly below; commuter rail and Amtrak's Downeaster from Maine end there too. The North End's Italian restaurants are about ten minutes on foot.",
+        "visitZh": "搭MBTA綠線或橘線至North Station，出站上樓就是球館；通勤鐵路與緬因州來的美鐵Downeaster也停靠此站。步行約10分鐘可到北端義大利區用餐。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/TD_Garden",
+          "https://www.tdgarden.com/",
+          "https://www.nhl.com/bruins"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-t-mobile-arena",
+      "league": "NHL",
+      "name": "T-Mobile Arena",
+      "nameZh": "T-Mobile體育館",
+      "city": "Las Vegas",
+      "cityZh": "拉斯維加斯",
+      "country": "US",
+      "lat": 36.1028,
+      "lng": -115.1783,
+      "opened": 2016,
+      "capacity": 17500,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "T-Mobile Arena brought NHL hockey to the Las Vegas Strip with gold-knight theming and a loud expansion crowd. It opened in 2016 as the Golden Knights' founding home.",
+      "introZh": "T-Mobile體育館把 NHL 帶上拉斯維加斯大道，黃金騎士主題與擴軍球迷聲勢驚人。2016 年啟用，成為黃金騎士創隊主場。",
+      "wiki": "T-Mobile Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/T-Mobile_Arena",
+      "teamIds": [
+        "nhl-vegas-golden-knights"
+      ],
+      "detail": {
+        "historyEn": "MGM Resorts and AEG built the arena behind the New York-New York casino before Las Vegas had a major-league team. The NHL awarded the city an expansion franchise two months after opening.",
+        "historyZh": "由美高梅集團與AEG合資，2016年4月6日在紐約紐約賭場飯店後方啟用，當時拉斯維加斯還沒有大聯盟球隊。兩個月後NHL同意擴編，黃金騎士於次年開打。",
+        "architectureEn": "Populous designed a curved metal-and-glass front with balconies facing The Park, a landscaped walk to the Strip. It holds about 17,500 for hockey and is nicknamed \"The Fortress\".",
+        "architectureZh": "Populous以弧形金屬與玻璃立面搭配戶外陽台，面向通往賭城大道的The Park步道。冰球約17,500席，球迷稱它為「堡壘」（The Fortress），賽前還有騎士鬥劍的開場秀。",
+        "momentsEn": "The first home game on 10 October 2017 honoured victims of the shooting nine days earlier, and Vegas beat Arizona 5–2. On 13 June 2023 Mark Stone's hat-trick led a 9–3 win over Florida that clinched the Cup.",
+        "momentsZh": "2017年10月10日隊史主場首戰，球隊先悼念九天前槍擊案的罹難者，再以5比2擊敗亞利桑那土狼。2023年6月13日總決賽第五戰，隊長Mark Stone上演帽子戲法，9比3大勝佛羅里達美洲豹，在主場捧盃。",
+        "teamEn": "The Golden Knights reached the Final in their first season and won the Stanley Cup in their sixth. They retired number 58 for the 58 victims counted at the time of the 2017 shooting.",
+        "teamZh": "黃金騎士創隊首季就打進總決賽，第六季奪下史丹利盃。球隊將58號退休，紀念2017年槍擊案當時統計的58名罹難者。",
+        "visitEn": "The arena is a five-minute walk from the Strip. The Las Vegas Monorail stops across the boulevard at MGM Grand, and Harry Reid airport (LAS) is about 3 km away; parking is costly on event nights.",
+        "visitZh": "從賭城大道步行約5分鐘，單軌電車可搭到對街的MGM Grand站。哈利瑞德機場（LAS）約3公里，賽事日停車費高，住大道飯店的人走路最省事。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/T-Mobile_Arena",
+          "https://www.t-mobilearena.com/",
+          "https://www.nhl.com/goldenknights"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-ubs-arena",
+      "league": "NHL",
+      "name": "UBS Arena",
+      "nameZh": "UBS體育館",
+      "city": "Elmont",
+      "cityZh": "埃爾蒙特",
+      "country": "US",
+      "lat": 40.7115,
+      "lng": -73.726,
+      "opened": 2021,
+      "capacity": 17113,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "UBS Arena gave the Islanders a Belmont Park home with a rail link to New York City and a dedicated hockey bowl. It opened in 2021 as the club's long-term Long Island home.",
+      "introZh": "UBS體育館讓島人在 Belmont Park 擁有鐵路直達紐約的冰球專館。2021 年啟用，成為球隊長期主場。",
+      "wiki": "UBS Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/UBS_Arena",
+      "teamIds": [
+        "nhl-new-york-islanders"
+      ],
+      "detail": {
+        "historyEn": "After leaving Nassau Coliseum, the Islanders spent uneasy seasons at Brooklyn's Barclays Center, where seats had blocked views and players criticised the ice. This $1.5 billion project at Belmont Park gave them a home built for hockey.",
+        "historyZh": "島人離開拿索體育館後，曾在布魯克林巴克萊中心度過不太順利的幾季，部分座位視線受阻，冰面品質也遭球員批評。2021年11月，這座位於貝爾蒙特公園、總開發費15億美元的冰球專用主場啟用。",
+        "architectureEn": "The bowl seats about 17,000 under a low roof designed to hold noise. Because it stands beside the Belmont racecourse, fans nicknamed it \"The Stable\".",
+        "architectureZh": "看台約1.7萬席，屋頂刻意壓低以留住聲浪，重現老拿索體育館的吵鬧氣氛。由於緊鄰貝爾蒙特賽馬場，球迷暱稱它為「馬廄」（The Stable）。",
+        "momentsEn": "On 6 April 2025 Washington's Alex Ovechkin scored his 895th goal here, breaking Wayne Gretzky's career record; the game stopped for a ceremony. The first playoff game, on 21 April 2023, was a 5–1 Islanders win over Carolina.",
+        "momentsZh": "2025年4月6日，華盛頓首都人歐維奇金（Alex Ovechkin）在此攻進生涯第895球，打破葛瑞茨基的NHL進球紀錄，比賽暫停舉行儀式。2023年4月21日館內首場季後賽，島人以5比1擊敗卡羅來納風暴。",
+        "teamEn": "The Islanders joined in 1972 and won four straight Stanley Cups from 1980 to 1983, taking 19 consecutive playoff series along the way. No team in North American major sports has matched that streak since.",
+        "teamZh": "島人1972年加入聯盟，1980至1983年完成史丹利盃四連霸，期間連贏19個季後賽系列，至今無人能破。當年名將Mike Bossy與Bryan Trottier的背號都已退休。",
+        "visitEn": "LIRR trains from Penn Station or Grand Central stop at Elmont–UBS Arena, with a shuttle or walk to the doors. Check the timetable for the return trip; JFK Airport is about 10 km south.",
+        "visitZh": "由紐約賓州車站或中央車站搭長島鐵路（LIRR）至Elmont–UBS Arena站，再步行或轉接駁車。回程班次請先查好時刻；甘迺迪機場（JFK）在南側約10公里。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/UBS_Arena",
+          "https://www.ubsarena.com/",
+          "https://www.nhl.com/islanders"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-united-center",
+      "league": "NHL",
+      "name": "United Center",
+      "nameZh": "United Center",
+      "city": "Chicago",
+      "cityZh": "芝加哥",
+      "country": "US",
+      "lat": 41.8807,
+      "lng": -87.6742,
+      "opened": 1994,
+      "capacity": 19717,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "United Center's exterior statue overlooks a joint NHL and NBA bowl on Chicago's Near West Side. It opened in 1994 as home to the Blackhawks and Bulls.",
+      "introZh": "United Center 外側雕像俯瞰芝加哥西區，黑鷹與公牛共用碗型館。1994 年啟用作為兩隊主場。",
+      "wiki": "United Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/United_Center",
+      "teamIds": [
+        "nhl-chicago-blackhawks"
+      ],
+      "detail": {
+        "historyEn": "The Blackhawks' and Bulls' owners jointly built the $175 million arena across Madison Street from Chicago Stadium, the \"Madhouse on Madison\" that had stood since 1929. WWF SummerSlam was the first event.",
+        "historyZh": "黑鷹與公牛的老闆合資1.75億美元，在1929年落成、人稱「麥迪遜瘋人院」的芝加哥體育館對街興建新館。1994年8月啟用，首場活動是職業摔角SummerSlam。",
+        "architectureEn": "Its acoustics were designed to echo the roar of the old stadium, and it seats 19,717 for hockey. An atrium added in 2017 now shelters the Michael Jordan statue that used to stand outside.",
+        "architectureZh": "音響刻意設計成能放大聲浪，重現老館的轟鳴，冰球座位19,717席。2017年增建玻璃中庭，原本在戶外的麥可喬丹飛身灌籃銅像也移入室內。",
+        "momentsEn": "On 15 June 2015 Chicago beat Tampa Bay 2–0 in Game 6, the first time the Blackhawks had clinched the Cup at home since 1938. It was their third title in six seasons.",
+        "momentsZh": "2015年6月15日總決賽第六戰，黑鷹2比0擊敗坦帕灣雷電，是球隊自1938年以來首次在主場捧起史丹利盃，也是六季內第三冠。1996至1998年，公牛二度三連霸也以此為主場。",
+        "teamEn": "The Blackhawks date from 1926, belong to the Original Six, and have six Stanley Cups. Fans cheer right through the national anthem, a custom that began at the old stadium in 1985.",
+        "teamZh": "黑鷹1926年成立，是「創始六隊」之一，擁有六座史丹利盃。唱國歌時球迷會從頭歡呼到尾，這項傳統1985年始於老館；館外有Bobby Hull與Stan Mikita的銅像。",
+        "visitEn": "CTA's number 19 express bus runs from the Loop on game days, and the number 20 Madison bus runs daily. The Green Line's Damen station, opened in 2024, is roughly a ten-minute walk north.",
+        "visitZh": "賽事日可搭CTA 19路快速公車由市中心直達，平日則有20路Madison公車。L線綠線Damen站2024年啟用，往南步行約10分鐘可到；夜間建議與人潮同行。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/United_Center",
+          "https://www.unitedcenter.com/",
+          "https://www.nhl.com/blackhawks"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-wells-fargo-center",
+      "league": "NHL",
+      "name": "Xfinity Mobile Arena",
+      "nameZh": "Xfinity Mobile體育館",
+      "city": "Philadelphia",
+      "cityZh": "費城",
+      "country": "US",
+      "lat": 39.9012,
+      "lng": -75.172,
+      "opened": 1996,
+      "capacity": 19537,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Xfinity Mobile Arena packs the South Philadelphia sports complex with Flyers and 76ers crowds. It opened in 1996 as the CoreStates Center and was long known as Wells Fargo Center.",
+      "introZh": "Xfinity Mobile體育館位於南費城體育園區，費城飛人與七六人共用。1996 年以 CoreStates Center 啟用，曾名富國銀行中心。",
+      "wiki": "Xfinity Mobile Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://comcastspectacor.com/news/2025/05/xfinity-mobile-arena-new-name",
+      "teamIds": [
+        "nhl-philadelphia-flyers"
+      ],
+      "detail": {
+        "historyEn": "Built on the site of John F Kennedy Stadium for $210 million, the arena replaced the Spectrum next door. Bank mergers took it from CoreStates to First Union, Wachovia, and Wells Fargo, and since September 2025 it has been Xfinity Mobile Arena.",
+        "historyZh": "1996年啟用，建於甘迺迪體育場舊址，造價2.1億美元，接替隔壁的光譜球館（The Spectrum）。因銀行接連合併，館名由CoreStates、First Union、Wachovia一路換到富國銀行，2025年9月起改稱Xfinity Mobile Arena。",
+        "architectureEn": "The arena seats 19,537 for hockey and recently finished a $265 million interior overhaul with a new scoreboard and an open standing terrace. Its owners plan a replacement in the same sports complex by about 2030.",
+        "architectureZh": "冰球座位19,537席，近年完成2.65億美元內部翻修，換上新計分板，並增設平價票也能使用的站位露台區。業主計畫2030年前後在同一園區興建新館取代它。",
+        "momentsEn": "On 9 June 2010 a record 20,327 watched Patrick Kane's overtime goal win the Cup for Chicago in Game 6. The Flyers had won Games 3 and 4 here, the first of them on Claude Giroux's overtime goal.",
+        "momentsZh": "2010年總決賽，飛人在此連下第三、四戰，其中第三戰由Claude Giroux延長賽致勝。6月9日第六戰湧入20,327名觀眾，卻目睹Patrick Kane延長賽進球，芝加哥黑鷹在費城捧盃。",
+        "teamEn": "The Flyers joined in 1967 and won Cups in 1974 and 1975 as the brawling Broad Street Bullies. Their orange mascot Gritty became an internet star on his debut in 2018.",
+        "teamZh": "飛人1967年加入聯盟，1974與1975年以強悍球風奪下兩座史丹利盃，人稱「寬街惡霸」。2018年亮相的橘色吉祥物Gritty，一登場就在網路爆紅。",
+        "visitEn": "Ride SEPTA's Broad Street Line to its southern terminus and walk about five minutes. Citizens Bank Park and Lincoln Financial Field share the car parks, so check for same-day games; the airport (PHL) is about 7 km away.",
+        "visitZh": "搭SEPTA寬街線至南端終點站，步行約5分鐘即達。費城人與老鷹的主場共用周邊停車場，開車前請留意同日賽程；費城機場（PHL）距此約7公里。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wells_Fargo_Center",
+          "https://www.nhl.com/flyers",
+          "https://en.wikipedia.org/wiki/Philadelphia_Flyers"
+        ]
+      }
+    },
+    {
+      "id": "nhl-std-xcel-energy-center",
+      "league": "NHL",
+      "name": "Grand Casino Arena",
+      "nameZh": "Grand Casino體育館",
+      "city": "Saint Paul",
+      "cityZh": "聖保羅",
+      "country": "US",
+      "lat": 44.9448,
+      "lng": -93.1011,
+      "opened": 2000,
+      "capacity": 17954,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Grand Casino Arena anchors downtown Saint Paul across the river from Minneapolis for the Wild. It opened in 2000 and was long known as Xcel Energy Center.",
+      "introZh": "Grand Casino體育館聳立聖保羅市中心，為明尼蘇達荒野主場。2000 年啟用，曾長年稱 Xcel Energy中心。",
+      "wiki": "Grand Casino Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Casino_Arena",
+      "teamIds": [
+        "nhl-minnesota-wild"
+      ],
+      "detail": {
+        "historyEn": "Saint Paul lured the NHL back to Minnesota by replacing its old civic center with a $130 million arena, helped by a state loan. Fans called it \"The X\" for 25 years; in September 2025 it was renamed Grand Casino Arena.",
+        "historyZh": "聖保羅拆除舊市民中心，在州政府貸款協助下以1.3億美元興建新館，2000年9月29日啟用，讓NHL重返明尼蘇達。球迷暱稱「The X」長達25年，2025年9月冠名改為Grand Casino Arena。",
+        "architectureEn": "The glass-fronted bowl seats 17,954 on four levels and connects indoors to the RiverCentre convention complex. High-school hockey jerseys from across Minnesota hang along the concourse.",
+        "architectureZh": "玻璃帷幕外觀，四層共17,954席，室內與RiverCentre會議中心相通。環廊掛滿明尼蘇達各高中冰球隊的球衣，是這個「冰球之州」的特色。",
+        "momentsEn": "On 21 April 2003 Richard Park's overtime goal beat Colorado 3–2 in Game 6, and the third-year Wild went on to win the series. The annual state high-school tournament has drawn crowds of more than 19,000.",
+        "momentsZh": "2003年4月21日首輪第六戰，Richard Park延長賽進球，荒野3比2擊敗科羅拉多雪崩，成軍第三季就完成逆轉晉級。每年3月的州高中冰球錦標賽也在此舉行，單場曾湧入逾1.9萬人。",
+        "teamEn": "The Wild filled the gap left when the North Stars moved to Dallas in 1993. Number 1 was retired for the fans before the first game, and Mikko Koivu's 9 followed in 2022.",
+        "teamZh": "北極星1993年遷往達拉斯後，荒野填補了當地七年沒有NHL的空白。球隊成軍時就把1號退休獻給球迷，長年隊長Mikko Koivu的9號則在2022年退休。",
+        "visitEn": "Metro Transit's Green Line links Minneapolis and downtown Saint Paul; Central Station is about ten minutes on foot, partly through heated skyways. The airport (MSP) is about 12 km southwest.",
+        "visitZh": "搭Metro Transit輕軌綠線至市中心Central站，步行約10分鐘，冬天可走有暖氣的空橋。明尼阿波利斯－聖保羅機場（MSP）在西南方約12公里，賽前可到West 7th街用餐。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Xcel_Energy_Center",
+          "https://www.nhl.com/wild",
+          "https://en.wikipedia.org/wiki/Minnesota_Wild"
+        ]
+      }
+    }
+  ]
+}
