@@ -21,8 +21,8 @@ from sports_build_common import (  # noqa: E402
 from sports_story_common import assert_detail_uses_stadium_name_zh  # noqa: E402
 from sports_venue_detail import assert_all_venue_details, merge_detail_into_stadium  # noqa: E402
 
-EXPECTED_EVENTS = 26
-EXPECTED_VENUES = 24
+EXPECTED_EVENTS = 24
+EXPECTED_VENUES = 22
 
 
 def wiki_url(title):
@@ -125,7 +125,7 @@ def assert_counts(payload):
         raise SystemExit(f"FourHills count {by_league.get('FourHills')}")
     if by_league.get("Olympic2026") != 9:
         raise SystemExit(f"Olympic2026 count {by_league.get('Olympic2026')}")
-    if by_league.get("Olympic2030") != 6:
+    if by_league.get("Olympic2030") != 4:
         raise SystemExit(f"Olympic2030 count {by_league.get('Olympic2030')}")
 
 

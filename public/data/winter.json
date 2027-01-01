@@ -43,8 +43,8 @@
       "name": "Val d'Isère World Cup",
       "nameZh": "瓦勒迪澤爾世界盃",
       "stadiumId": "winter-ven-val-disere",
-      "eventStart": "2027-12-12",
-      "eventEnd": "2027-12-13"
+      "eventStart": "2026-12-12",
+      "eventEnd": "2026-12-13"
     },
     {
       "id": "winter-evt-adelboden",
@@ -52,10 +52,10 @@
       "filterTags": [
         "AlpineWC"
       ],
-      "name": "Adelboden Giant Slalom",
-      "nameZh": "阿德勒博登大迴轉",
+      "name": "Adelboden World Cup",
+      "nameZh": "阿德勒博登世界盃",
       "stadiumId": "winter-ven-adelboden",
-      "eventStart": "2027-01-10",
+      "eventStart": "2027-01-09",
       "eventEnd": "2027-01-10"
     },
     {
@@ -67,8 +67,8 @@
       "name": "Kandahar Weekend",
       "nameZh": "坎達哈週末",
       "stadiumId": "winter-ven-garmisch-kandahar",
-      "eventStart": "2027-02-06",
-      "eventEnd": "2027-02-07"
+      "eventStart": "2027-02-20",
+      "eventEnd": "2027-02-28"
     },
     {
       "id": "winter-evt-vitranc",
@@ -79,8 +79,8 @@
       "name": "Vitranc Cup",
       "nameZh": "維特蘭盃",
       "stadiumId": "winter-ven-kranjska-gora",
-      "eventStart": "2027-03-13",
-      "eventEnd": "2027-03-14"
+      "eventStart": "2027-01-02",
+      "eventEnd": "2027-01-03"
     },
     {
       "id": "winter-evt-stelvio-wc",
@@ -91,8 +91,8 @@
       "name": "Stelvio World Cup",
       "nameZh": "斯泰爾維奧世界盃",
       "stadiumId": "winter-ven-bormio-stelvio",
-      "eventStart": "2027-12-28",
-      "eventEnd": "2027-12-29"
+      "eventStart": "2026-12-28",
+      "eventEnd": "2026-12-29"
     },
     {
       "id": "winter-evt-4h-oberstdorf",
@@ -103,8 +103,8 @@
       "name": "Four Hills — Oberstdorf",
       "nameZh": "四山跳台—奧伯斯多夫",
       "stadiumId": "winter-ven-oberstdorf-schattenberg",
-      "eventStart": "2027-12-29",
-      "eventEnd": "2027-12-29"
+      "eventStart": "2026-12-29",
+      "eventEnd": "2026-12-29"
     },
     {
       "id": "winter-evt-4h-garmisch",
@@ -115,8 +115,8 @@
       "name": "Four Hills — Garmisch",
       "nameZh": "四山跳台—加爾米施",
       "stadiumId": "winter-ven-garmisch-olympiaschanze",
-      "eventStart": "2028-01-01",
-      "eventEnd": "2028-01-01"
+      "eventStart": "2027-01-01",
+      "eventEnd": "2027-01-01"
     },
     {
       "id": "winter-evt-4h-innsbruck",
@@ -127,8 +127,8 @@
       "name": "Four Hills — Innsbruck",
       "nameZh": "四山跳台—因斯布魯克",
       "stadiumId": "winter-ven-innsbruck-bergisel",
-      "eventStart": "2028-01-04",
-      "eventEnd": "2028-01-04"
+      "eventStart": "2027-01-03",
+      "eventEnd": "2027-01-03"
     },
     {
       "id": "winter-evt-4h-bischofshofen",
@@ -139,8 +139,8 @@
       "name": "Four Hills — Bischofshofen",
       "nameZh": "四山跳台—比紹夫斯霍芬",
       "stadiumId": "winter-ven-bischofshofen-paul",
-      "eventStart": "2028-01-06",
-      "eventEnd": "2028-01-06"
+      "eventStart": "2027-01-06",
+      "eventEnd": "2027-01-06"
     },
     {
       "id": "winter-evt-2026-opening",
@@ -256,23 +256,11 @@
       "filterTags": [
         "Olympic2030"
       ],
-      "name": "French Alps 2030 Opening",
-      "nameZh": "法國阿爾卑斯2030開幕",
+      "name": "Lyon Ice Cluster",
+      "nameZh": "里昂冰上賽區",
       "stadiumId": "winter-ven-lyon-cluster",
       "eventStart": "2030-02-01",
       "eventEnd": "2030-02-01"
-    },
-    {
-      "id": "winter-evt-2030-chamonix",
-      "league": "Olympic2030",
-      "filterTags": [
-        "Olympic2030"
-      ],
-      "name": "Alpine — Chamonix",
-      "nameZh": "高山滑雪—霞慕尼",
-      "stadiumId": "winter-ven-chamonix",
-      "eventStart": "2030-02-05",
-      "eventEnd": "2030-02-16"
     },
     {
       "id": "winter-evt-2030-courchevel",
@@ -280,23 +268,11 @@
       "filterTags": [
         "Olympic2030"
       ],
-      "name": "Alpine Finals — Courchevel",
-      "nameZh": "高山決賽—庫爾舍韋勒",
+      "name": "Alpine Speed & Ski Jumping — Courchevel",
+      "nameZh": "高山速度項目與跳台滑雪—庫爾舍韋勒",
       "stadiumId": "winter-ven-courchevel",
       "eventStart": "2030-02-08",
       "eventEnd": "2030-02-16"
-    },
-    {
-      "id": "winter-evt-2030-meribel",
-      "league": "Olympic2030",
-      "filterTags": [
-        "Olympic2030"
-      ],
-      "name": "Méribel Hub",
-      "nameZh": "梅里貝爾樞紐",
-      "stadiumId": "winter-ven-meribel",
-      "eventStart": "2030-02-05",
-      "eventEnd": "2030-02-17"
     },
     {
       "id": "winter-evt-2030-briancon",
@@ -304,8 +280,8 @@
       "filterTags": [
         "Olympic2030"
       ],
-      "name": "Snowsport — Serre Chevalier",
-      "nameZh": "雪上項目—塞爾謝瓦利耶",
+      "name": "Freestyle & Snowboard — Serre Chevalier",
+      "nameZh": "自由式與單板—塞爾謝瓦利耶",
       "stadiumId": "winter-ven-briancon",
       "eventStart": "2030-02-05",
       "eventEnd": "2030-02-17"
@@ -316,8 +292,8 @@
       "filterTags": [
         "Olympic2030"
       ],
-      "name": "Alpine — Val d'Isère",
-      "nameZh": "高山滑雪—瓦勒迪澤爾",
+      "name": "Alpine Technical — Val d'Isère",
+      "nameZh": "高山技術項目—瓦勒迪澤爾",
       "stadiumId": "winter-ven-val-disere",
       "eventStart": "2030-02-10",
       "eventEnd": "2030-02-16"
@@ -342,7 +318,7 @@
       "runNameZh": "施特雷夫下坡賽道",
       "surface": "snow",
       "introEn": "The Streif on the Hahnenkamm above Kitzbühel is the marquee downhill of the men's Alpine World Cup. The race weekend in January packs the Tyrolean resort with snow and world-class speed.",
-      "introZh": "基茨比厄爾上方的哈嫩坎姆「施特雷夫」是男子高山世界盃招牌下坡賽道。每年一月的賽周讓這座提洛爾滑雪勝地擠滿雪迷與世界級速度。",
+      "introZh": "基茨比厄爾上方的哈嫩坎姆「施特雷夫」是男子高山世界盃招牌下坡賽道。",
       "wiki": "Hahnenkamm_(ski_race)",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hahnenkamm_(ski_race)",
@@ -351,19 +327,19 @@
       ],
       "verticalDropM": 863,
       "detail": {
-        "historyEn": "Hahnenkamm / Streif is mapped for recurring international winter racing around Kitzbühel. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "哈嫩坎姆／施特雷夫因基茨比厄爾周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Streif downhill above Kitzbühel, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 863 metres.",
-        "architectureZh": "賽區以基茨比厄爾上方的施特雷夫下坡賽道為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約863公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Streif downhill programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢施特雷夫下坡賽道賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Hahnenkamm / Streif before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在哈嫩坎姆／施特雷夫檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Kitzbühel, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入基茨比厄爾，賽事週再搭纜車前往施特雷夫下坡賽道。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Streif on the Hahnenkamm has hosted the Hahnenkamm races since 1937. The first Hahnenkamm races were held from 1931 to 1936 on other slopes.",
+        "historyZh": "哈嫩坎姆／施特雷夫是基茨比厄爾哈嫩坎姆山上的世界盃下坡賽道，自1937年起承辦哈嫩坎姆賽。最初幾屆哈嫩坎姆賽在其他坡道舉行。",
+        "architectureEn": "The downhill is 3,312 m long with a vertical drop of 860 m and a maximum gradient of 85 percent. The course follows natural pasture terrain.",
+        "architectureZh": "施特雷夫下坡全長3,312公尺，垂直落差860公尺，最大坡度達85%。賽道沿著夏季作為牧場的天然地形而下，旁邊是甘斯勒恩曲道賽道。",
+        "momentsEn": "Didier Cuche holds the record with five Streif downhill wins. Franz Klammer won the Streif downhill four times.",
+        "momentsZh": "迪迪埃·庫施以五次勝出施特雷夫下坡保持最多勝紀錄。法蘭茲·克拉默曾四度贏得施特雷夫下坡。",
+        "teamEn": "The Hahnenkamm weekend includes super-G, downhill and slalom races for men.",
+        "teamZh": "哈嫩坎姆賽週末包含男子超級大曲道、下坡與曲道比賽。",
+        "visitEn": "Kitzbühel is in Tyrol, Austria, and the Hahnenkamm rises directly southwest of the town.",
+        "visitZh": "基茨比厄爾位於奧地利提洛邦，哈嫩坎姆山就在城鎮西南方。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Hahnenkamm_(ski_race)",
-          "https://en.wikipedia.org/wiki/FIS_Alpine_Ski_World_Cup"
+          "https://en.wikipedia.org/wiki/Streif",
+          "https://en.wikipedia.org/wiki/Hahnenkamm,_Kitzb%C3%BChel"
         ]
       }
     },
@@ -394,19 +370,19 @@
       ],
       "verticalDropM": 1028,
       "detail": {
-        "historyEn": "Lauberhorn is mapped for recurring international winter racing around Wengen. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "勞勃霍恩因文根周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Lauberhorn downhill above Wengen, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 1028 metres.",
-        "architectureZh": "賽區以文根上方的勞勃霍恩下坡為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約1028公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Lauberhorn downhill programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢勞勃霍恩下坡賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Lauberhorn before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在勞勃霍恩檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Wengen, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入文根，賽事週再搭纜車前往勞勃霍恩下坡。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Lauberhorn races above Wengen are held every January and include downhill, slalom and super-G.",
+        "historyZh": "勞勃霍恩位於文根與格林德瓦之間的伯恩阿爾卑斯山區，勞勃霍恩賽每年一月中在文根上方舉行，比賽項目包括下坡、曲道與超級大曲道。",
+        "architectureEn": "The Lauberhorn downhill is 4.48 km long, the longest downhill on the World Cup circuit, and takes about two and a half minutes.",
+        "architectureZh": "勞勃霍恩下坡全長4.48公里，是世界盃最長的下坡賽道，選手滑完全程約需兩分半鐘。曲道賽則在男人峯賽道舉行。",
+        "momentsEn": "The Lauberhorn races draw around 30,000 spectators each year.",
+        "momentsZh": "勞勃霍恩賽每年吸引約三萬名觀眾。2027年賽事在1月15日至17日舉行，15日超級大曲道、16日下坡、17日曲道。",
+        "teamEn": "Wengen is a car-free village reached by the Wengernalp railway.",
+        "teamZh": "文根是禁止一般汽車通行的山村。",
+        "visitEn": "The 2027 races run 15–17 January.",
+        "visitZh": "從因特拉肯可搭火車前往文根。勞勃霍恩山海拔2,472公尺，位於小夏戴克北方。",
         "sources": [
           "https://en.wikipedia.org/wiki/Lauberhorn",
-          "https://en.wikipedia.org/wiki/FIS_Alpine_Ski_World_Cup"
+          "https://www.lauberhorn.ch/en/races/"
         ]
       }
     },
@@ -439,19 +415,19 @@
       "verticalDropM": 959,
       "sharedVenue": true,
       "detail": {
-        "historyEn": "Face de Bellevarde is mapped for recurring international winter racing around Val d'Isère. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "貝爾瓦爾德坡面因瓦勒迪澤爾周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Face de Bellevarde above Val d'Isère, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 959 metres.",
-        "architectureZh": "賽區以瓦勒迪澤爾上方的貝爾瓦爾德坡面為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約959公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Face de Bellevarde programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢貝爾瓦爾德坡面賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Face de Bellevarde before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在貝爾瓦爾德坡面檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Val d'Isère, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入瓦勒迪澤爾，賽事週再搭纜車前往貝爾瓦爾德坡面。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "Val d'Isère is a commune in the Tarentaise valley of Savoie, about 5 km from the Italian border, and home of French ski racer Jean-Claude Killy.",
+        "historyZh": "貝爾瓦爾德坡面位於薩瓦省塔朗泰斯河谷的瓦勒迪澤爾，距離義大利邊境約5公里。瓦勒迪澤爾是法國滑雪名將尚-克洛德·基利的故鄉。",
+        "architectureEn": "The Face de Bellevarde hosts men's and women's World Cup races.",
+        "architectureZh": "貝爾瓦爾德坡面是男女高山世界盃的比賽場地。2026年12月12日男子世界盃大曲道在此舉行，是世界盃第200場比賽。",
+        "momentsEn": "Val d'Isère will host the technical alpine events, slalom and giant slalom, at the 2030 Winter Olympics.",
+        "momentsZh": "2030年冬季奧運的高山滑雪技術項目，也就是曲道與大曲道，將在瓦勒迪澤爾舉行。",
+        "teamEn": "The ski areas of Val d'Isère and Tignes together form L'Espace Killy.",
+        "teamZh": "瓦勒迪澤爾與鄰近的蒂涅滑雪區相連，合稱基利滑雪區。",
+        "visitEn": "The resort lies on the edge of the Vanoise National Park.",
+        "visitZh": "瓦勒迪澤爾位於瓦努瓦斯國家公園邊緣。",
         "sources": [
           "https://en.wikipedia.org/wiki/Val_d%27Is%C3%A8re",
-          "https://en.wikipedia.org/wiki/FIS_Alpine_Ski_World_Cup"
+          "https://frenchalps.co/olympics-2030/venues/"
         ]
       }
     },
@@ -473,7 +449,7 @@
       "runNameZh": "丘尼斯貝格爾巨 slalom 山",
       "surface": "snow",
       "introEn": "Adelboden's Chuenisbärgl hosts a January giant slalom that is one of the most festive stops on the men's Alpine World Cup. The village finish arena is built into the Bernese Oberland.",
-      "introZh": "阿德勒博登的丘尼斯貝格爾在每年一月承辦男子高山世界盃大迴轉，是氣氛最熱鬧的站點之一。終點區座落在伯恩高地山谷深處。",
+      "introZh": "阿德勒博登的丘尼斯貝格爾在每年一月承辦男子高山世界盃大迴轉，終點區座落在伯恩高地山谷深處。",
       "wiki": "Adelboden",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Adelboden",
@@ -482,19 +458,19 @@
       ],
       "verticalDropM": 360,
       "detail": {
-        "historyEn": "Chuenisbärgl is mapped for recurring international winter racing around Adelboden. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "丘尼斯貝格爾因阿德勒博登周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Chuenisbärgl slalom hill above Adelboden, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 360 metres.",
-        "architectureZh": "賽區以阿德勒博登上方的丘尼斯貝格爾巨 slalom 山為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約360公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Chuenisbärgl slalom hill programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢丘尼斯貝格爾巨 slalom 山賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Chuenisbärgl before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在丘尼斯貝格爾檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Adelboden, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入阿德勒博登，賽事週再搭纜車前往丘尼斯貝格爾巨 slalom 山。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "Adelboden is a mountain village in the Bernese Oberland of Switzerland.",
+        "historyZh": "丘尼斯貝格爾位於瑞士伯恩高地的阿德勒博登，每年一月在此舉行男子高山世界盃。",
+        "architectureEn": "The Chuenisbärgli hosts giant slalom and slalom.",
+        "architectureZh": "丘尼斯貝格爾賽道舉行大曲道與曲道比賽。",
+        "momentsEn": "In 2027 the giant slalom is on Saturday 9 January and the slalom on Sunday 10 January.",
+        "momentsZh": "2027年阿德勒博登世界盃在1月9日至10日舉行，9日星期六大曲道，10日星期日曲道。",
+        "teamEn": "Adelboden is regarded as one of the most prestigious giant slalom venues, alongside Kranjska Gora and Alta Badia.",
+        "teamZh": "阿德勒博登與克拉尼斯卡戈拉、阿爾塔巴迪亞並列為最具代表性的大曲道場地之一。",
+        "visitEn": "The village is at about 1,350 m.",
+        "visitZh": "阿德勒博登村海拔約1,350公尺，位於伯恩州弗魯蒂根-下錫默河谷行政區，是伯恩高地的山村。週末兩天分別舉行大曲道與曲道，賽道位於丘尼斯貝格爾山坡。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Adelboden",
-          "https://en.wikipedia.org/wiki/FIS_Alpine_Ski_World_Cup"
+          "https://www.swissactivities.com/en-ch/major-events-2027/weltcup-adelboden/",
+          "https://en.wikipedia.org/wiki/Vitranc_Cup"
         ]
       }
     },
@@ -525,18 +501,18 @@
       ],
       "verticalDropM": 940,
       "detail": {
-        "historyEn": "Kandahar downhill is mapped for recurring international winter racing around Garmisch-Partenkirchen. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "坎達哈下坡因加爾米施-帕滕基興周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Kandahar above Garmisch-Partenkirchen, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 940 metres.",
-        "architectureZh": "賽區以加爾米施-帕滕基興上方的坎達哈賽道為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約940公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Kandahar programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢坎達哈賽道賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Kandahar downhill before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在坎達哈下坡檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Garmisch-Partenkirchen, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入加爾米施-帕滕基興，賽事週再搭纜車前往坎達哈賽道。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "Kandahar races have been held in Garmisch-Partenkirchen since 1954 and have been on the World Cup since 1970.",
+        "historyZh": "坎達哈下坡位於加爾米施-帕滕基興。坎達哈賽在此舉行多年，1970年起列入世界盃。",
+        "architectureEn": "The Kandahar is considered one of the toughest downhills on the World Cup.",
+        "architectureZh": "坎達哈被視為世界盃最難的下坡賽道之一。",
+        "momentsEn": "In the 2026–27 season the men's downhill and super-G are on 20–21 February 2027, one week after the World Championships, with the women racing the following weekend.",
+        "momentsZh": "2026–27季男子下坡與超級大曲道在2027年2月20日至21日舉行，也就是克朗蒙塔納世界錦標賽後一週，女子比賽則在下一個週末。",
+        "teamEn": "Garmisch-Partenkirchen hosted the 1936 Winter Olympics.",
+        "teamZh": "加爾米施-帕滕基興曾主辦1936年冬季奧運。",
+        "visitEn": "The town is in Bavaria, Germany.",
+        "visitZh": "加爾米施-帕滕基興位於德國巴伐利亞邦，坎達哈賽道與四山跳台賽的奧林匹亞跳台都在這個鎮上。坎達哈賽道的坡度很大，是速度項目選手重視的一站。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Garmisch-Partenkirchen",
+          "https://particle.news/story/fis-confirms-garmischs-kandahar-for-four-world-cup-races-in-202627",
           "https://en.wikipedia.org/wiki/FIS_Alpine_Ski_World_Cup"
         ]
       }
@@ -568,19 +544,19 @@
       ],
       "verticalDropM": 1084,
       "detail": {
-        "historyEn": "Vitranc Cup slopes is mapped for recurring international winter racing around Kranjska Gora. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "維特蘭盃賽道因克拉尼斯卡戈拉周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Podkoren downhill above Kranjska Gora, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 1084 metres.",
-        "architectureZh": "賽區以克拉尼斯卡戈拉上方的波德科雷恩下坡為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約1084公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Podkoren downhill programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢波德科雷恩下坡賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Vitranc Cup slopes before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在維特蘭盃賽道檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Kranjska Gora, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入克拉尼斯卡戈拉，賽事週再搭纜車前往波德科雷恩下坡。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Vitranc Cup has been held in Kranjska Gora since its first edition on 4–5 March 1961.",
+        "historyZh": "維特蘭盃賽道位於斯洛維尼亞的克拉尼斯卡戈拉，第一屆維特蘭盃在3月4日至5日舉行。",
+        "architectureEn": "The current course, Podkoren 3, opened in 1983.",
+        "architectureZh": "目前使用的波德科倫3號賽道於1983年啟用，比賽項目為曲道與大曲道。",
+        "momentsEn": "In 2027 the Vitranc Cup moved to January: giant slalom on 2 January and slalom on 3 January.",
+        "momentsZh": "2027年維特蘭盃改在一月舉行，1月2日大曲道，1月3日曲道。馬塞爾·希爾舍以六次勝出保持最多勝紀錄。",
+        "teamEn": "Kranjska Gora is considered one of the three most prestigious giant slalom venues, with Adelboden and Alta Badia.",
+        "teamZh": "克拉尼斯卡戈拉與阿德勒博登、阿爾塔巴迪亞並列為最具代表性的大曲道場地之一。",
+        "visitEn": "Kranjska Gora is in Upper Carniola.",
+        "visitZh": "克拉尼斯卡戈拉位於斯洛維尼亞上卡尼奧拉地區，鄰近義大利與奧地利邊境。維特蘭盃的前身是1949年在克拉尼斯卡戈拉首次舉行的布科夫尼克下坡賽。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Kranjska_Gora",
-          "https://en.wikipedia.org/wiki/FIS_Alpine_Ski_World_Cup"
+          "https://en.wikipedia.org/wiki/Vitranc_Cup",
+          "https://kranjska-gora.si/dogodki/pokal-vitranc"
         ]
       }
     },
@@ -602,7 +578,7 @@
       "runNameZh": "沙滕貝格跳台",
       "surface": "snow",
       "introEn": "Oberstdorf opens the Four Hills Tournament on the Schattenbergschanze, with HS137 hill size and a long Oberstdorf tradition in Nordic combined and ski flying weekends.",
-      "introZh": "奧伯斯多夫在沙滕貝格跳台揭開四山跳台賽，跳台規模 HS137，也是北歐混合與飛行跳台週末的悠久據點。",
+      "introZh": "奧伯斯多夫在沙滕貝格跳台揭開四山跳台賽，跳台規模 HS137。",
       "wiki": "Schattenbergschanze",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Schattenbergschanze",
@@ -611,16 +587,16 @@
       ],
       "hillSize": "HS137",
       "detail": {
-        "historyEn": "Schattenbergschanze is mapped for recurring international winter racing around Oberstdorf. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "沙滕貝格跳台因奧伯斯多夫周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Schattenbergschanze above Oberstdorf, with start lists and timing compounds built into the existing ski-area infrastructure. Jump hill size is listed at HS137.",
-        "architectureZh": "賽區以奧伯斯多夫上方的沙滕貝格跳台為核心，起跑名單與計時區嵌進現有雪場設施。跳台規模為HS137。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Schattenbergschanze programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢沙滕貝格跳台賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Schattenbergschanze before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在沙滕貝格跳台檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Oberstdorf, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入奧伯斯多夫，賽事週再搭纜車前往沙滕貝格跳台。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Schattenberg ski jump opened in 1925 and was renovated in 2003. It opens the Four Hills Tournament.",
+        "historyZh": "沙滕貝格跳台位於德國巴伐利亞的奧伯斯多夫，啟用後於2003年整修，是四山跳台賽的第一站。",
+        "architectureEn": "The complex has five hills. The large hill is K-120 with hill size HS137.",
+        "architectureZh": "沙滕貝格跳台共有五座跳台，大跳台為K-120，跳台規模HS137。",
+        "momentsEn": "The official hill record is 143.5 m by Sigurd Pettersen on 29 December 2003. The venue hosted the Nordic World Ski Championships in 1987, 2005 and 2021.",
+        "momentsZh": "正式跳台紀錄是西古爾德·彼得森在2003年12月29日跳出的143.5公尺。這裡曾舉辦1987年、2005年與2021年北歐滑雪世界錦標賽。",
+        "teamEn": "The 2026/27 Four Hills Tournament is the first full edition for women.",
+        "teamZh": "2026/27季的四山跳台賽首次舉辦完整的女子賽事，女子選手同樣在這四座大跳台比賽。",
+        "visitEn": "Oberstdorf is in the Allgäu.",
+        "visitZh": "奧伯斯多夫位於德國阿爾高地區。",
         "sources": [
           "https://en.wikipedia.org/wiki/Schattenbergschanze",
           "https://en.wikipedia.org/wiki/Four_Hills_Tournament"
@@ -637,14 +613,14 @@
       "country": "DE",
       "lat": 47.4785,
       "lng": 11.115,
-      "opened": 1936,
-      "venueOpened": 1936,
-      "eventHereSince": 1936,
+      "opened": 1933,
+      "venueOpened": 1933,
+      "eventHereSince": 1933,
       "capacity": 20000,
       "runName": "Große Olympiaschanze",
       "runNameZh": "大奧林匹亞跳台",
       "surface": "snow",
-      "introEn": "The second Four Hills stop uses the rebuilt Großer Olympiaschanze built for the 1936 Winter Olympics. Garmisch pairs Alpine races on the Kandahar with New Year's ski jumping.",
+      "introEn": "The second Four Hills stop uses the Große Olympiaschanze, which hosted ski jumping at the 1936 Winter Olympics. Garmisch pairs Alpine races on the Kandahar with New Year's ski jumping.",
       "introZh": "四山跳台第二站使用為1936年冬季奧運重建的大奧林匹亞跳台。加爾米施把新年跳台賽與坎達哈高山賽串在同一山谷。",
       "wiki": "Gro%C3%9Fe_Olympiaschanze",
       "wikiHost": "en.wikipedia.org",
@@ -654,16 +630,16 @@
       ],
       "hillSize": "HS142",
       "detail": {
-        "historyEn": "Olympiaschanze is mapped for recurring international winter racing around Garmisch-Partenkirchen. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "奧林匹亞跳台因加爾米施-帕滕基興周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Große Olympiaschanze above Garmisch-Partenkirchen, with start lists and timing compounds built into the existing ski-area infrastructure. Jump hill size is listed at HS142.",
-        "architectureZh": "賽區以加爾米施-帕滕基興上方的大奧林匹亞跳台為核心，起跑名單與計時區嵌進現有雪場設施。跳台規模為HS142。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Große Olympiaschanze programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢大奧林匹亞跳台賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Olympiaschanze before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在奧林匹亞跳台檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Garmisch-Partenkirchen, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入加爾米施-帕滕基興，賽事週再搭纜車前往大奧林匹亞跳台。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Große Olympiaschanze later hosted Olympic ski jumping. It is traditionally the New Year's Day leg of the Four Hills Tournament.",
+        "historyZh": "奧林匹亞跳台位於加爾米施-帕滕基興的古迪貝格，啟用後成為冬季奧運跳台滑雪場地，傳統上是四山跳台賽的元旦站。",
+        "architectureEn": "The hill is K-125 with hill size HS142. It was renovated in 1950, 1978, 1996 and 2007.",
+        "architectureZh": "奧林匹亞跳台為K-125，跳台規模HS142，曾在1950年、1978年、1996年與2007年整修。",
+        "momentsEn": "The hill record is 145.5 m by Stephan Embacher on 31 December 2025.",
+        "momentsZh": "跳台紀錄是斯特凡·恩巴赫在2025年12月31日跳出的145.5公尺。",
+        "teamEn": "The complex also includes K-80, K-43 and K-20 hills.",
+        "teamZh": "跳台園區還有K-80、K-43與K-20跳台。奧林匹亞跳台位於帕滕基興區南方的古迪貝格。",
+        "visitEn": "Garmisch-Partenkirchen is in Bavaria.",
+        "visitZh": "加爾米施-帕滕基興位於德國巴伐利亞邦。",
         "sources": [
           "https://en.wikipedia.org/wiki/Gro%C3%9Fe_Olympiaschanze",
           "https://en.wikipedia.org/wiki/Four_Hills_Tournament"
@@ -680,9 +656,9 @@
       "country": "AT",
       "lat": 47.2514,
       "lng": 11.4048,
-      "opened": 1925,
-      "venueOpened": 1925,
-      "eventHereSince": 1925,
+      "opened": 1930,
+      "venueOpened": 1930,
+      "eventHereSince": 1930,
       "capacity": 26000,
       "runName": "Bergisel",
       "runNameZh": "貝吉瑟爾",
@@ -697,16 +673,16 @@
       ],
       "hillSize": "HS128",
       "detail": {
-        "historyEn": "Bergisel Ski Jump is mapped for recurring international winter racing around Innsbruck. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "貝吉瑟爾跳台因因斯布魯克周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Bergisel above Innsbruck, with start lists and timing compounds built into the existing ski-area infrastructure. Jump hill size is listed at HS128.",
-        "architectureZh": "賽區以因斯布魯克上方的貝吉瑟爾為核心，起跑名單與計時區嵌進現有雪場設施。跳台規模為HS128。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Bergisel programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢貝吉瑟爾賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Bergisel Ski Jump before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在貝吉瑟爾跳台檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Innsbruck, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入因斯布魯克，賽事週再搭纜車前往貝吉瑟爾。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Bergisel Ski Jump is the third leg of the Four Hills Tournament. The large hill was first built in the early twentieth century.",
+        "historyZh": "貝吉瑟爾跳台位於因斯布魯克，是四山跳台賽的第三站。大跳台最早建於1930年代之前。",
+        "architectureEn": "The hill was rebuilt before the 1964 Winter Olympics and again hosted ski jumping at the 1976 Winter Olympics. The current hill, designed by Zaha Hadid, was finished in 2003.",
+        "architectureZh": "跳台在1964年冬季奧運前重建，1976年冬季奧運再度在此比賽。目前的跳台由札哈·哈蒂設計，2003年完工。跳台為K-120，跳台規模HS128，場館容量26,000人。",
+        "momentsEn": "The official hill record is 138.0 m by Michael Hayböck in 2015. The venue hosted the Nordic World Ski Championships in 1933, 1985 and 2019.",
+        "momentsZh": "正式跳台紀錄是麥可·海伯克在2015年跳出的138.0公尺。這裡曾舉辦1933年、1985年與2019年北歐滑雪世界錦標賽。",
+        "teamEn": "In the 2026/27 tournament the men's competition at Innsbruck is on 3 January 2027.",
+        "teamZh": "2026/27季四山跳台賽的因斯布魯克男子比賽在2027年1月3日舉行。",
+        "visitEn": "Bergisel overlooks Innsbruck.",
+        "visitZh": "貝吉瑟爾位於因斯布魯克南側。",
         "sources": [
           "https://en.wikipedia.org/wiki/Bergisel_Ski_Jump",
           "https://en.wikipedia.org/wiki/Four_Hills_Tournament"
@@ -731,7 +707,7 @@
       "runNameZh": "保羅·奧瑟賴特納跳台",
       "surface": "snow",
       "introEn": "Bischofshofen's Paul-Ausserleitner-Schanze closes the Four Hills on Three Kings weekend with HS142 hill size and one of ski jumping's loudest stadium atmospheres.",
-      "introZh": "比紹夫斯霍芬的保羅·奧瑟賴特納跳台在「三王節」週末為四山跳台畫下句點，規模 HS142，以吶喊聲浪聞名。",
+      "introZh": "比紹夫斯霍芬的保羅·奧瑟賴特納跳台在「三王節」週末為四山跳台畫下句點，規模 HS142。",
       "wiki": "Paul-Ausserleitner-Schanze",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Paul-Ausserleitner-Schanze",
@@ -740,16 +716,16 @@
       ],
       "hillSize": "HS142",
       "detail": {
-        "historyEn": "Paul-Ausserleitner-Schanze is mapped for recurring international winter racing around Bischofshofen. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "保羅·奧瑟賴特納跳台因比紹夫斯霍芬周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Paul-Ausserleitner above Bischofshofen, with start lists and timing compounds built into the existing ski-area infrastructure. Jump hill size is listed at HS142.",
-        "architectureZh": "賽區以比紹夫斯霍芬上方的保羅·奧瑟賴特納跳台為核心，起跑名單與計時區嵌進現有雪場設施。跳台規模為HS142。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Paul-Ausserleitner programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢保羅·奧瑟賴特納跳台賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Paul-Ausserleitner-Schanze before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在保羅·奧瑟賴特納跳台檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Bischofshofen, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入比紹夫斯霍芬，賽事週再搭纜車前往保羅·奧瑟賴特納跳台。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Paul-Ausserleitner-Schanze is the fourth and final leg of the Four Hills Tournament. It opened in the 1940s as the Hochkönigschanze and was renamed after Paul Ausserleitner, who died after a fall on the hill in January 1952.",
+        "historyZh": "保羅·奧瑟賴特納跳台位於比紹夫斯霍芬，是四山跳台賽的第四站，也是最後一站。跳台在1940年代以霍赫柯尼希跳台之名啟用，後來改以1952年1月在此墜地身亡的奧地利跳台選手保羅·奧瑟賴特納命名。",
+        "architectureEn": "The hill is K-125 with hill size HS142 and was rebuilt in 2004.",
+        "architectureZh": "跳台為K-125，跳台規模HS142，2004年重建。",
+        "momentsEn": "The hill record is 145.0 m by Dawid Kubacki in 2019. It hosted events at the 1999 Nordic World Ski Championships.",
+        "momentsZh": "跳台紀錄是達維德·庫巴基斯坦在2019年跳出的145.0公尺。1999年北歐滑雪世界錦標賽曾在此舉行。",
+        "teamEn": "The final is traditionally held on 6 January, Epiphany.",
+        "teamZh": "最後一站傳統上在1月6日主顯節舉行。",
+        "visitEn": "Bischofshofen is in Salzburg state.",
+        "visitZh": "比紹夫斯霍芬位於奧地利薩爾茲堡邦。",
         "sources": [
           "https://en.wikipedia.org/wiki/Paul-Ausserleitner-Schanze",
           "https://en.wikipedia.org/wiki/Four_Hills_Tournament"
@@ -782,16 +758,16 @@
         "winter-evt-2026-opening"
       ],
       "detail": {
-        "historyEn": "San Siro Opening Ceremony is mapped for recurring international winter racing around Milan. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "聖西羅開幕典禮因米蘭周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on San Siro pitch above Milan, with start lists and timing compounds built into the existing ski-area infrastructure.",
-        "architectureZh": "賽區以米蘭上方的聖西羅球場為核心，起跑名單與計時區嵌進現有雪場設施。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the San Siro pitch programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢聖西羅球場賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at San Siro Opening Ceremony before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在聖西羅開幕典禮檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Milan, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入米蘭，賽事週再搭纜車前往聖西羅球場。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "San Siro, officially Stadio Giuseppe Meazza, opened on 19 September 1926 and is the home of AC Milan and Inter Milan.",
+        "historyZh": "聖西羅開幕典禮場地即聖西羅球場，正式名稱為朱塞佩·梅阿查球場，於9月19日啟用，是AC米蘭與國際米蘭的主場。",
+        "architectureEn": "The stadium has a maximum capacity of about 80,000.",
+        "architectureZh": "球場最大容量約八萬人。",
+        "momentsEn": "It hosted the opening ceremony of the 2026 Winter Olympics on 6 February 2026.",
+        "momentsZh": "2026年2月6日，米蘭科爾蒂納冬季奧運開幕典禮在聖西羅球場舉行。",
+        "teamEn": "The City of Milan owned the stadium until 2025, when AC Milan and Inter Milan bought it.",
+        "teamZh": "球場原屬米蘭市政府，2025年由AC米蘭與國際米蘭買下。",
+        "visitEn": "San Siro is in the west of Milan.",
+        "visitZh": "聖西羅球場位於米蘭西部，於1925年12月動工，此後歷經多次改建與擴建。AC米蘭與國際米蘭都以此為主場。球場也舉辦義大利國家隊的部分比賽。聖西羅是義大利最具代表性的足球場之一。",
         "sources": [
           "https://en.wikipedia.org/wiki/San_Siro",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
@@ -824,16 +800,16 @@
         "winter-evt-2026-figure"
       ],
       "detail": {
-        "historyEn": "Unipol Forum ice cluster is mapped for recurring international winter racing around Assago. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "優力博論壇冰場群因阿薩戈周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Main ice arena above Assago, with start lists and timing compounds built into the existing ski-area infrastructure.",
-        "architectureZh": "賽區以阿薩戈上方的主冰場館為核心，起跑名單與計時區嵌進現有雪場設施。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Main ice arena programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢主冰場館賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Unipol Forum ice cluster before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在優力博論壇冰場群檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Assago, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入阿薩戈，賽事週再搭纜車前往主冰場館。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Unipol Forum in Assago opened on 26 October 1990. It was previously named Mediolanum Forum from 2009 to 2024.",
+        "historyZh": "優力博論壇冰場群所在的優力博論壇位於米蘭近郊的阿薩戈，於10月26日啟用，2009年至2024年間名為梅迪奧拉努姆論壇。",
+        "architectureEn": "The arena seats 12,800 and holds up to 15,800 with standing. It is the home of Olimpia Milano basketball.",
+        "architectureZh": "場館座位12,800席，含站位最多可容納15,800人，是米蘭奧林匹亞籃球隊的主場。",
+        "momentsEn": "It hosted figure skating and short track speed skating at the 2026 Winter Olympics.",
+        "momentsZh": "2026年冬季奧運的花式滑冰與短道速滑在優力博論壇舉行。",
+        "teamEn": "Assago is about 3 km outside Milan.",
+        "teamZh": "阿薩戈距離米蘭約3公里。",
+        "visitEn": "The arena is used for basketball and concerts.",
+        "visitZh": "場館平時用於籃球賽與演唱會，也曾多次更名，早期稱為阿薩戈論壇，之後又使用過其他冠名。場館可舉辦籃球、冰上曲棍球與演唱會等活動。場館由卡巴西兄弟設計。",
         "sources": [
           "https://en.wikipedia.org/wiki/Unipol_Forum",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
@@ -858,7 +834,7 @@
       "runNameZh": "托法內奧林匹亞雪道",
       "surface": "snow",
       "introEn": "Cortina's Tofane hosted the 1956 Winter Olympics and returns for women's Alpine skiing and speed events at Milano Cortina 2026.",
-      "introZh": "科爾蒂納托法內曾承辦1956年冬季奧運，2026年再擔任女子高山滑雪與速度項目的賽區。",
+      "introZh": "科爾蒂納托法內曾承辦冬季奧運，2026年再擔任女子高山滑雪與速度項目的賽區。",
       "wiki": "Cortina_d%27Ampezzo",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Cortina_d%27Ampezzo",
@@ -867,18 +843,18 @@
       ],
       "verticalDropM": 894,
       "detail": {
-        "historyEn": "Tofane Olympic slopes is mapped for recurring international winter racing around Cortina d'Ampezzo. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "托法內奧運雪道因科爾蒂納丹佩佐周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Olimpia delle Tofane above Cortina d'Ampezzo, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 894 metres.",
-        "architectureZh": "賽區以科爾蒂納丹佩佐上方的托法內奧林匹亞雪道為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約894公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Olimpia delle Tofane programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢托法內奧林匹亞雪道賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Tofane Olympic slopes before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在托法內奧運雪道檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Cortina d'Ampezzo, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入科爾蒂納丹佩佐，賽事週再搭纜車前往托法內奧林匹亞雪道。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Tofane are a mountain group in the Dolomites west of Cortina d'Ampezzo. Cortina has hosted the Winter Olympics before.",
+        "historyZh": "托法內奧運雪道位於科爾蒂納丹佩佐西側的多洛米蒂山脈托法內山群。科爾蒂納也曾主辦冬季奧運。",
+        "architectureEn": "Tofana di Mezzo, at 3,244 m, is the third highest peak in the Dolomites.",
+        "architectureZh": "托法內山群最高峯托法納迪梅佐海拔3,244公尺，是多洛米蒂第三高峯。",
+        "momentsEn": "The Tofane slopes hosted the women's alpine skiing events at the 2026 Winter Olympics.",
+        "momentsZh": "2026年冬季奧運的女子高山滑雪在托法內奧運雪道舉行。",
+        "teamEn": "Cortina d'Ampezzo is in the province of Belluno, Veneto.",
+        "teamZh": "科爾蒂納丹佩佐位於威尼托大區的貝盧諾省。",
+        "visitEn": "Most of the Tofane lie within the Ampezzo Dolomites Natural Park.",
+        "visitZh": "托法內山群大部分位於安佩佐多洛米蒂自然公園內。托法納迪梅佐於1863年8月29日由保羅·格羅曼與法蘭契斯科·拉切德利首次登頂。托法內山群的三座主峯分別是托法納迪梅佐、托法納迪登特羅與托法納迪羅澤斯。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Cortina_d%27Ampezzo",
+          "https://en.wikipedia.org/wiki/Tofane",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
         ]
       }
@@ -909,19 +885,19 @@
         "winter-evt-stelvio-wc",
         "winter-evt-2026-m-downhill"
       ],
-      "verticalDropM": 1802,
+      "verticalDropM": 1023,
       "sharedVenue": true,
       "detail": {
-        "historyEn": "Stelvio downhill is mapped for recurring international winter racing around Bormio. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "斯泰爾維奧下坡因博爾米奧周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Stelvio above Bormio, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 1802 metres.",
-        "architectureZh": "賽區以博爾米奧上方的斯泰爾維奧為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約1802公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Stelvio programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢斯泰爾維奧賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Stelvio downhill before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在斯泰爾維奧下坡檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Bormio, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入博爾米奧，賽事週再搭纜車前往斯泰爾維奧。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Stelvio piste in Bormio was built and opened in 1985, when it debuted at the World Championships.",
+        "historyZh": "斯泰爾維奧下坡位於博爾米奧的瓦萊切塔山，建成當年即在世界錦標賽首次使用。",
+        "architectureEn": "The downhill is 3.442 km long with a vertical drop of 1,023 m.",
+        "architectureZh": "斯泰爾維奧下坡全長3.442公里，垂直落差1,023公尺。",
+        "momentsEn": "It hosted the men's downhill at the 2026 Winter Olympics. The men's World Cup downhill was held here on 28 December 2026.",
+        "momentsZh": "2026年冬季奧運男子下坡在斯泰爾維奧下坡舉行。2026年12月28日男子世界盃下坡也在此比賽。",
+        "teamEn": "Stelvio is widely considered one of the most difficult downhills on the World Cup.",
+        "teamZh": "斯泰爾維奧被視為世界盃最難的下坡賽道之一。",
+        "visitEn": "Bormio is in Lombardy, northern Italy.",
+        "visitZh": "博爾米奧位於義大利北部倫巴底大區，斯泰爾維奧下坡由奧雷斯特·佩切迪設計。超級大曲道賽道長2.414公里，垂直落差714公尺。下坡賽道最大坡度約36度。",
         "sources": [
           "https://en.wikipedia.org/wiki/Stelvio_(ski_course)",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
@@ -955,16 +931,16 @@
       ],
       "capacityUnknown": true,
       "detail": {
-        "historyEn": "Livigno snow park is mapped for recurring international winter racing around Livigno. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "利維尼奧雪上公園因利維尼奧周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Mottolino / Carosello above Livigno, with start lists and timing compounds built into the existing ski-area infrastructure.",
-        "architectureZh": "賽區以利維尼奧上方的莫托利諾／卡羅塞洛為核心，起跑名單與計時區嵌進現有雪場設施。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Mottolino / Carosello programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢莫托利諾／卡羅塞洛賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Livigno snow park before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在利維尼奧雪上公園檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Livigno, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入利維尼奧，賽事週再搭纜車前往莫托利諾／卡羅塞洛。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "Livigno is a town in the province of Sondrio, Lombardy, near the Swiss border, at about 1,816 m.",
+        "historyZh": "利維尼奧雪上公園位於倫巴底大區松德里奧省的利維尼奧，鄰近瑞士邊境，海拔約1,816公尺。",
+        "architectureEn": "Livigno hosted freestyle skiing and snowboarding at the 2026 Winter Olympics.",
+        "architectureZh": "2026年冬季奧運的自由式滑雪與單板滑雪在利維尼奧舉行。",
+        "momentsEn": "The 2026 Games ran from 6 to 22 February 2026.",
+        "momentsZh": "2026年冬季奧運於2月6日至22日舉行。",
+        "teamEn": "Livigno is a duty-free zone.",
+        "teamZh": "利維尼奧是免稅區。",
+        "visitEn": "The town lies in the Italian Alps.",
+        "visitZh": "利維尼奧位於義大利阿爾卑斯山區。2026年冬季奧運的自由式滑雪與單板滑雪項目包括U型場地、坡面障礙與大跳台。利維尼奧鎮人口約六千多人，是義大利的特別行政區，享有免稅地位。利維尼奧位於山谷中，冬季是滑雪勝地。",
         "sources": [
           "https://en.wikipedia.org/wiki/Livigno",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
@@ -997,18 +973,18 @@
         "winter-evt-2026-biathlon"
       ],
       "detail": {
-        "historyEn": "Antersiva biathlon stadium is mapped for recurring international winter racing around Rasen-Antholz. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "安特西瓦冬季兩項場因拉森-安特霍爾茨周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Südtirol Arena above Rasen-Antholz, with start lists and timing compounds built into the existing ski-area infrastructure.",
-        "architectureZh": "賽區以拉森-安特霍爾茨上方的南提羅爾競技場為核心，起跑名單與計時區嵌進現有雪場設施。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Südtirol Arena programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢南提羅爾競技場賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Antersiva biathlon stadium before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在安特西瓦冬季兩項場檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Rasen-Antholz, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入拉森-安特霍爾茨，賽事週再搭纜車前往南提羅爾競技場。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Antholz-Anterselva biathlon arena is in South Tyrol.",
+        "historyZh": "安特西瓦冬季兩項場位於義大利南提洛的拉森-安特霍爾茨。",
+        "architectureEn": "It hosted the biathlon events of the 2026 Winter Olympics.",
+        "architectureZh": "2026年冬季奧運的冬季兩項在安特西瓦冬季兩項場舉行。",
+        "momentsEn": "Antholz has regularly hosted Biathlon World Cup races and World Championships.",
+        "momentsZh": "安特霍爾茨經常舉辦冬季兩項世界盃與世界錦標賽。",
+        "teamEn": "South Tyrol is officially bilingual in German and Italian.",
+        "teamZh": "南提洛官方使用德語與義大利語。",
+        "visitEn": "The arena is in a valley of the Dolomites.",
+        "visitZh": "場地位於多洛米蒂山區的山谷中。安特霍爾茨的義大利語名稱是安特西瓦，場館名稱也因此寫作安特西瓦冬季兩項場。這裡是義大利冬季兩項的主要比賽場地，冬季兩項結合越野滑雪與射擊。安特霍爾茨位於義大利北部的南提洛，鄰近奧地利邊境。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Antholz",
+          "https://en.wikipedia.org/wiki/Antholz-Anterselva",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
         ]
       }
@@ -1040,18 +1016,18 @@
       ],
       "hillSize": "HS107/HS140",
       "detail": {
-        "historyEn": "Trampolino Olimpico is mapped for recurring international winter racing around Predazzo. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "奧林匹克跳台因普雷達佐周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Dal Ben hill above Predazzo, with start lists and timing compounds built into the existing ski-area infrastructure. Jump hill size is listed at HS107/HS140.",
-        "architectureZh": "賽區以普雷達佐上方的達爾本跳台為核心，起跑名單與計時區嵌進現有雪場設施。跳台規模為HS107/HS140。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Dal Ben hill programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢達爾本跳台賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Trampolino Olimpico before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在奧林匹克跳台檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Predazzo, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入普雷達佐，賽事週再搭纜車前往達爾本跳台。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "Predazzo is in the Fiemme valley of Trentino.",
+        "historyZh": "奧林匹克跳台位於特倫蒂諾的普雷達佐，在菲耶梅山谷中。",
+        "architectureEn": "The ski jumping hills at Predazzo hosted ski jumping and nordic combined at the 2026 Winter Olympics.",
+        "architectureZh": "2026年冬季奧運的跳台滑雪與北歐混合式滑雪在普雷達佐的奧林匹克跳台舉行。",
+        "momentsEn": "The Fiemme valley hosted the Nordic World Ski Championships in 1991, 2003 and 2013.",
+        "momentsZh": "菲耶梅山谷曾舉辦1991年、2003年與2013年北歐滑雪世界錦標賽。",
+        "teamEn": "Predazzo is in northern Italy.",
+        "teamZh": "普雷達佐位於義大利北部。",
+        "visitEn": "The valley is known for nordic skiing.",
+        "visitZh": "菲耶梅山谷以北歐式滑雪聞名。普雷達佐的跳台包括標準台與大跳台，北歐混合式滑雪的跳台比賽在此舉行，越野賽段也在同一山谷進行。普雷達佐位於特倫蒂諾-上阿迪傑大區的菲耶梅山谷，是山谷中的主要城鎮之一。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Trampolino_Olimpico",
+          "https://en.wikipedia.org/wiki/Predazzo",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
         ]
       }
@@ -1066,9 +1042,9 @@
       "country": "IT",
       "lat": 46.5305,
       "lng": 12.1455,
-      "opened": 1928,
-      "venueOpened": 1928,
-      "eventHereSince": 1928,
+      "opened": 2025,
+      "venueOpened": 2025,
+      "eventHereSince": 2025,
       "capacity": 8000,
       "runName": "Eugenio Monti track",
       "runNameZh": "歐金尼奧·蒙蒂賽道",
@@ -1082,18 +1058,18 @@
         "winter-evt-2026-sliding"
       ],
       "detail": {
-        "historyEn": "Eugenio Monti sliding centre is mapped for recurring international winter racing around Cortina d'Ampezzo. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "歐金尼奧·蒙蒂滑行中心因科爾蒂納丹佩佐周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Eugenio Monti track above Cortina d'Ampezzo, with start lists and timing compounds built into the existing ski-area infrastructure.",
-        "architectureZh": "賽區以科爾蒂納丹佩佐上方的歐金尼奧·蒙蒂賽道為核心，起跑名單與計時區嵌進現有雪場設施。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Eugenio Monti track programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢歐金尼奧·蒙蒂賽道賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Eugenio Monti sliding centre before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在歐金尼奧·蒙蒂滑行中心檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Cortina d'Ampezzo, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入科爾蒂納丹佩佐，賽事週再搭纜車前往歐金尼奧·蒙蒂賽道。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Cortina Sliding Centre, also called the Eugenio Monti Sliding Centre, was purpose-built for the 2026 Winter Olympics. Construction began in February 2024.",
+        "historyZh": "歐金尼奧·蒙蒂滑行中心又稱科爾蒂納滑行中心，是為2026年冬季奧運興建的場館，2024年2月動工，並於2025年11月落成。",
+        "architectureEn": "It is a full reconstruction of the Eugenio Monti Olympic Track, which stood on the same site from 1923 until it closed in 2008. The track has 16 curves.",
+        "architectureZh": "新場館是原址歐金尼奧·蒙蒂奧運滑道的全面重建，舊滑道自1923年使用至2008年關閉。滑道共有16個彎道。",
+        "momentsEn": "It hosted bobsleigh, skeleton and luge at the 2026 Winter Olympics.",
+        "momentsZh": "2026年冬季奧運的雪車、鋼架雪車與雪橇在此舉行。",
+        "teamEn": "Eugenio Monti was an Italian bobsledder.",
+        "teamZh": "歐金尼奧·蒙蒂是義大利雪車選手。",
+        "visitEn": "Cortina d'Ampezzo is in Veneto.",
+        "visitZh": "科爾蒂納丹佩佐位於義大利威尼托大區。新滑道長度與舊滑道相近，彎道數量相同，但路線符合國際雪車與雪橇總會的現代設計與安全標準。工程造價約1.18億歐元，雪車與鋼架雪車賽道長1,750公尺。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Eugenio_Monti_bobsleigh_track",
+          "https://en.wikipedia.org/wiki/Cortina_Sliding_Centre",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
         ]
       }
@@ -1108,12 +1084,12 @@
       "country": "IT",
       "lat": 45.439,
       "lng": 10.994,
-      "capacity": 15000,
+      "capacity": 22000,
       "runName": "Arena di Verona",
       "runNameZh": "維羅納競技場",
       "surface": "snow",
       "introEn": "Milano Cortina 2026 plans a closing celebration at the Roman Verona Arena, linking winter sport to Italy's ancient amphitheatre city.",
-      "introZh": "米蘭科爾蒂納2026預定在羅馬競技場維羅納圓形劇場舉行閉幕活動，把冬季運動與古羅馬圓形劇場城市連在一起。",
+      "introZh": "米蘭科爾蒂納2026冬季奧運閉幕典禮在古羅馬時代的維羅納圓形劇場舉行。",
       "wiki": "Verona_Arena",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Verona_Arena",
@@ -1122,16 +1098,16 @@
       ],
       "openedUnknown": true,
       "detail": {
-        "historyEn": "Verona Arena Closing is mapped for recurring international winter racing around Verona. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "維羅納圓形劇場閉幕因維羅納周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Arena di Verona above Verona, with start lists and timing compounds built into the existing ski-area infrastructure.",
-        "architectureZh": "賽區以維羅納上方的維羅納競技場為核心，起跑名單與計時區嵌進現有雪場設施。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Arena di Verona programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢維羅納競技場賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Verona Arena Closing before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在維羅納圓形劇場閉幕檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Verona, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入維羅納，賽事週再搭纜車前往維羅納競技場。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "The Verona Arena is a Roman amphitheatre in the historic centre of Verona, completed around AD 30.",
+        "historyZh": "維羅納圓形劇場閉幕場地即維羅納圓形劇場，是位於維羅納歷史中心的古羅馬圓形劇場，約在公元30年建成。",
+        "architectureEn": "It is among the best-preserved ancient amphitheatres. The Arena di Verona opera festival has been held here since 1913.",
+        "architectureZh": "它是保存最完好的古代圓形劇場之一，自1913年起每年夏季在此舉辦維羅納圓形劇場歌劇節。",
+        "momentsEn": "It hosted the closing ceremony of the 2026 Winter Olympics on 22 February 2026 and the opening ceremony of the 2026 Winter Paralympics.",
+        "momentsZh": "2026年2月22日，米蘭科爾蒂納冬季奧運閉幕典禮在維羅納圓形劇場舉行，2026年冬季帕運開幕典禮也在此舉行。",
+        "teamEn": "The arena is also used for concerts.",
+        "teamZh": "圓形劇場平時也作為演唱會場地。",
+        "visitEn": "The arena stands on Piazza Bra.",
+        "visitZh": "圓形劇場位於布拉廣場旁。維羅納圓形劇場的座位容量約22,000人，十六世紀起開始有系統的修復。",
         "sources": [
           "https://en.wikipedia.org/wiki/Verona_Arena",
           "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
@@ -1152,8 +1128,8 @@
       "runName": "Ceremonies & ice cluster",
       "runNameZh": "典禮與冰上項目群",
       "surface": "snow",
-      "introEn": "Lyon anchors the 2030 French Alps Winter Olympics with opening festivities and a dense cluster of venue zones across the Rhône metropolis.",
-      "introZh": "里昂是2030年法國阿爾卑斯冬季奧運的主軸城市，開幕活動與多座冰上場館分佈在羅訥都會區。",
+      "introEn": "Lyon is the ice-sports cluster of the 2030 Winter Olympics, hosting ice hockey, curling, figure skating and short track.",
+      "introZh": "里昂是2030年冬季奧運的冰上項目賽區，冰球、冰壺、花式滑冰與短道速滑在此舉行。",
       "wiki": "Lyon",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lyon",
@@ -1162,62 +1138,19 @@
       ],
       "openedUnknown": true,
       "detail": {
-        "historyEn": "Lyon venues cluster is mapped for recurring international winter racing around Lyon. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "里昂賽區因里昂周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Ceremonies & ice cluster above Lyon, with start lists and timing compounds built into the existing ski-area infrastructure.",
-        "architectureZh": "賽區以里昂上方的典禮與冰上項目群為核心，起跑名單與計時區嵌進現有雪場設施。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Ceremonies & ice cluster programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢典禮與冰上項目群賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Lyon venues cluster before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在里昂賽區檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Lyon, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入里昂，賽事週再搭纜車前往典禮與冰上項目群。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "Lyon is the ice-sports cluster of the 2030 Winter Olympics.",
+        "historyZh": "里昂賽區是2030年冬季奧運的冰上項目賽區。尼斯原本規劃為冰上項目中心，2026年5月因尼斯市長不同意改建足球場而改到里昂。",
+        "architectureEn": "Ice hockey will be held at the Arena de Lyon in Décines-Charpieu and at Halle Tony Garnier. Curling, figure skating and short track will be at Eurexpo in Chassieu.",
+        "architectureZh": "冰球將在德西訥-沙爾皮約的里昂體育館與東尼·加尼葉廳舉行，冰壺、花式滑冰與短道速滑則在沙西約的Eurexpo展覽中心舉行。",
+        "momentsEn": "The venues were confirmed in September 2026. The Games run from 1 to 17 February 2030.",
+        "momentsZh": "賽事場館於2026年9月確認。2030年冬季奧運於2月1日至17日舉行。長道競速滑冰將在荷蘭海倫芬的蒂亞夫冰館舉行。",
+        "teamEn": "Parc Olympique Lyonnais is listed among the Lyon sites.",
+        "teamZh": "里昂奧林匹克公園也列在里昂的比賽場地之中。",
+        "visitEn": "Lyon is in eastern France.",
+        "visitZh": "里昂位於法國東部。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Lyon",
-          "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
-        ]
-      }
-    },
-    {
-      "id": "winter-ven-chamonix",
-      "league": "Olympic2030",
-      "name": "Chamonix Mont Blanc",
-      "nameZh": "霞慕尼白朗峯",
-      "city": "Chamonix-Mont-Blanc",
-      "cityZh": "霞慕尼",
-      "country": "FR",
-      "lat": 45.9237,
-      "lng": 6.8694,
-      "opened": 1924,
-      "venueOpened": 1924,
-      "eventHereSince": 1924,
-      "capacity": 20000,
-      "runName": "Brévent / Grands Montets area",
-      "runNameZh": "布勒旺／大峯區",
-      "surface": "snow",
-      "introEn": "Chamonix under Mont Blanc staged the first Winter Olympics in 1924 and remains a flagship 2030 French Alps venue for Alpine skiing.",
-      "introZh": "白朗峯下的霞慕尼曾主辦1924年首屆冬季奧運，也是2030年法國阿爾卑斯高山滑雪的重要賽區。",
-      "wiki": "Chamonix",
-      "wikiHost": "en.wikipedia.org",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Chamonix",
-      "teamIds": [
-        "winter-evt-2030-chamonix"
-      ],
-      "verticalDropM": 2700,
-      "detail": {
-        "historyEn": "Chamonix Mont Blanc is mapped for recurring international winter racing around Chamonix-Mont-Blanc. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "霞慕尼白朗峯因霞慕尼周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Brévent / Grands Montets area above Chamonix-Mont-Blanc, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 2700 metres.",
-        "architectureZh": "賽區以霞慕尼上方的布勒旺／大峯區為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約2700公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Brévent / Grands Montets area programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢布勒旺／大峯區賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Chamonix Mont Blanc before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在霞慕尼白朗峯檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Chamonix-Mont-Blanc, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入霞慕尼，賽事週再搭纜車前往布勒旺／大峯區。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
-        "sources": [
-          "https://en.wikipedia.org/wiki/Chamonix",
-          "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+          "https://frenchalps.co/olympics-2030/venues/",
+          "https://www.bbc.com/sport/articles/c317jz22nrr0o"
         ]
       }
     },
@@ -1238,8 +1171,8 @@
       "runName": "Jardin Alpin / Émilie",
       "runNameZh": "高山花園賽區",
       "surface": "snow",
-      "introEn": "Courchevel in the Three Valleys hosts 2030 Olympic Alpine finals on long pistes above Méribel's linked ski domain.",
-      "introZh": "三山谷的庫爾舍韋勒在與梅里貝爾相連的雪域上方承辦2030年奧運高山決賽賽道。",
+      "introEn": "Courchevel in the Three Valleys hosts the 2030 Olympic alpine speed events and ski jumping.",
+      "introZh": "三山谷的庫爾舍韋勒承辦2030年冬季奧運高山滑雪速度項目與跳台滑雪。",
       "wiki": "Courchevel",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Courchevel",
@@ -1248,62 +1181,19 @@
       ],
       "verticalDropM": 1500,
       "detail": {
-        "historyEn": "Courchevel ski finals is mapped for recurring international winter racing around Courchevel. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "庫爾舍韋勒高山決賽區因庫爾舍韋勒周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Jardin Alpin / Émilie above Courchevel, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 1500 metres.",
-        "architectureZh": "賽區以庫爾舍韋勒上方的高山花園賽區為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約1500公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Jardin Alpin / Émilie programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢高山花園賽區賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Courchevel ski finals before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在庫爾舍韋勒高山決賽區檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Courchevel, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入庫爾舍韋勒，賽事週再搭纜車前往高山花園賽區。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "Courchevel is part of Les 3 Vallées.",
+        "historyZh": "庫爾舍韋勒高山決賽區位於薩瓦省的庫爾舍韋勒，屬於三山谷滑雪區。",
+        "architectureEn": "Courchevel will host the alpine speed events, downhill and super-G, including team events, and ski jumping at the 2030 Winter Olympics.",
+        "architectureZh": "2030年冬季奧運的高山滑雪速度項目，也就是下坡與超級大曲道，以及團體項目，將在庫爾舍韋勒舉行，跳台滑雪也安排在此。",
+        "momentsEn": "The ski jumps at Praz de Courchevel are planned for renovation for the Games.",
+        "momentsZh": "普拉茲庫爾舍韋勒的跳台計畫為2030年奧運進行整修。",
+        "teamEn": "Courchevel hosted alpine events at the 2023 World Ski Championships.",
+        "teamZh": "庫爾舍韋勒曾舉辦2023年世界滑雪錦標賽的高山滑雪項目。",
+        "visitEn": "Courchevel is in Savoie.",
+        "visitZh": "庫爾舍韋勒位於法國薩瓦省。庫爾舍韋勒與梅里貝爾、瓦勒托朗斯等滑雪場組成三山谷滑雪區，是全球最大的相連滑雪區之一，三山谷位於法國阿爾卑斯山區。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Courchevel",
-          "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
-        ]
-      }
-    },
-    {
-      "id": "winter-ven-meribel",
-      "league": "Olympic2030",
-      "name": "Méribel Olympic hub",
-      "nameZh": "梅里貝爾奧運樞紐",
-      "city": "Méribel",
-      "cityZh": "梅里貝爾",
-      "country": "FR",
-      "lat": 45.401,
-      "lng": 6.565,
-      "opened": 1992,
-      "venueOpened": 1992,
-      "eventHereSince": 1992,
-      "capacity": null,
-      "runName": "Altiport cluster",
-      "runNameZh": "高原機場賽區",
-      "surface": "snow",
-      "introEn": "Méribel's altiport zone was used during Albertville 1992 and returns as a 2030 hub linking Courchevel and the Trois Vallées.",
-      "introZh": "梅里貝爾的高原機場賽區曾在1992年阿爾貝維爾冬奧使用，2030年再度成為連接庫爾舍韋勒與三山谷的樞紐。",
-      "wiki": "M%C3%A9ribel",
-      "wikiHost": "en.wikipedia.org",
-      "sourceUrl": "https://en.wikipedia.org/wiki/M%C3%A9ribel",
-      "teamIds": [
-        "winter-evt-2030-meribel"
-      ],
-      "capacityUnknown": true,
-      "detail": {
-        "historyEn": "Méribel Olympic hub is mapped for recurring international winter racing around Méribel. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "梅里貝爾奧運樞紐因梅里貝爾周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Altiport cluster above Méribel, with start lists and timing compounds built into the existing ski-area infrastructure.",
-        "architectureZh": "賽區以梅里貝爾上方的高原機場賽區為核心，起跑名單與計時區嵌進現有雪場設施。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Altiport cluster programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢高原機場賽區賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Méribel Olympic hub before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在梅里貝爾奧運樞紐檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Méribel, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入梅里貝爾，賽事週再搭纜車前往高原機場賽區。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
-        "sources": [
-          "https://en.wikipedia.org/wiki/M%C3%A9ribel",
-          "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+          "https://frenchalps.co/olympics-2030/venues/",
+          "https://www.bbc.com/sport/articles/c317jz22nrr0o"
         ]
       }
     },
@@ -1325,7 +1215,7 @@
       "runNameZh": "鷹岩賽道",
       "surface": "snow",
       "introEn": "Briançon and Serre Chevalier in the Hautes-Alpes stage 2030 Olympic snowsport courses in France's highest fortress town.",
-      "introZh": "上阿爾卑斯的布里昂松與塞爾謝瓦利耶將在法國最高要塞城鎮一帶承辦2030年奧運雪上項目賽道。",
+      "introZh": "上阿爾卑斯的塞爾謝瓦利耶將承辦2030年冬季奧運自由式滑雪與單板滑雪。",
       "wiki": "Brian%C3%A7on",
       "wikiHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/Brian%C3%A7on",
@@ -1334,19 +1224,19 @@
       ],
       "verticalDropM": 1200,
       "detail": {
-        "historyEn": "Serre Chevalier valley is mapped for recurring international winter racing around Briançon. Organizers return to the same valley corridors because snowmaking, broadcast compounds and spectator berms are already in place.",
-        "historyZh": "塞爾謝瓦利耶山谷因布里昂松周邊的國際冬季賽事列入這張地圖。主辦單位常年回到同一條山谷，因為造雪、轉播中心和觀眾看台早已熟成。",
-        "architectureEn": "The race sector centers on Rocher de l'Aigle above Briançon, with start lists and timing compounds built into the existing ski-area infrastructure. Vertical drop on the racing line is about 1200 metres.",
-        "architectureZh": "賽區以布里昂松上方的鷹岩賽道為核心，起跑名單與計時區嵌進現有雪場設施。賽道垂直落差約1200公尺。",
-        "momentsEn": "Finish-corral crowds and broadcast helicopters return each season when the Rocher de l'Aigle programme is on the calendar. National-anthem moments and dusk lamp-lit runs are part of the resort's winter identity.",
-        "momentsZh": "每逢鷹岩賽道賽程上檔，終點區人潮與轉播直升機都會重返這裡。國旗儀式與燈照夜滑已成這座滑雪勝地冬日身分的一部分。",
-        "teamEn": "Athletes and course crews inspect snow, jumps and netting at Serre Chevalier valley before major starts. Coaches study side-slip video from training runs that are rostered in the FIS or Olympic schedule.",
-        "teamZh": "選手與賽道組在大賽前都會在塞爾謝瓦利耶山谷檢查雪況、坡面台與防護網。教練團隊也依照世界盃或奧運時程，分析訓練滑行影片。",
-        "visitEn": "Use winter trains or resort shuttles into Briançon, then lift networks toward the race slope during event weeks. Book accommodation early because valley roads narrow when fans arrive for downhill or jumping finals.",
-        "visitZh": "冬季可乘火車或度假村接駁車進入布里昂松，賽事週再搭纜車前往鷹岩賽道。下坡或跳台決賽周旅客眾多，建議提早訂房並留意山谷道路管制。",
+        "historyEn": "Serre Chevalier is in the Briançonnais of the Hautes-Alpes. Briançon is France's highest town.",
+        "historyZh": "塞爾謝瓦利耶山谷位於上阿爾卑斯省的布里昂松地區，布里昂松是法國海拔最高的城鎮。",
+        "architectureEn": "Serre Chevalier will host freestyle skiing and snowboard at the 2030 Winter Olympics, and Montgenèvre will also host freestyle, snowboard, ski mountaineering and freeride.",
+        "architectureZh": "2030年冬季奧運的自由式滑雪與單板滑雪將在塞爾謝瓦利耶舉行，蒙傑內夫爾也將舉辦自由式滑雪、單板滑雪、滑雪登山與自由滑。",
+        "momentsEn": "Athletes competing in the Briançon area will stay in the Olympic Village in Briançon.",
+        "momentsZh": "在布里昂松地區比賽的選手將住在布里昂松的奧運選手村。",
+        "teamEn": "Briançon is a UNESCO World Heritage Site for its Vauban fortifications.",
+        "teamZh": "布里昂松的沃邦防禦工事是聯合國教科文組織世界遺產。",
+        "visitEn": "The area is in southeastern France.",
+        "visitZh": "布里昂松地區位於法國東南部。塞爾謝瓦利耶是布里昂松附近的滑雪區，由多個村落組成，冬季以滑雪為主要活動。",
         "sources": [
-          "https://en.wikipedia.org/wiki/Brian%C3%A7on",
-          "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+          "https://frenchalps.co/olympics-2030/venues/",
+          "https://snowbrains.com/venue-plan-for-2030-winter-games-in-france-announced/"
         ]
       }
     }
