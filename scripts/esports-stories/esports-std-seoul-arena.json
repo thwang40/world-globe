@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-seoul-arena",
+  "sources": [
+    "https://english.seoul.go.kr/worlds-top-lol-teams-to-compete-at-seoul-arena-as-city-hosts-2027-lol-world-championship-finals/",
+    "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+  ],
+  "claims": [
+    {
+      "text": "Worlds Final: Seoul Arena, Seoul, South Korea",
+      "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+    },
+    {
+      "text": "Seoul will host the 2027 final at Seoul Arena in Changdong, Dobong-gu",
+      "url": "https://english.seoul.go.kr/worlds-top-lol-teams-to-compete-at-seoul-arena-as-city-hosts-2027-lol-world-championship-finals/"
+    },
+    {
+      "text": "Seoul hosted the 2014 final at Sangam World Cup Stadium and the 2023 final at Gocheok Sky Dome",
+      "url": "https://english.seoul.go.kr/worlds-top-lol-teams-to-compete-at-seoul-arena-as-city-hosts-2027-lol-world-championship-finals/"
+    },
+    {
+      "text": "The final is planned for November 13, 2027",
+      "url": "https://news.seoul.go.kr/economy/archives/575236"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Seoul Arena is under construction in Changdong, Dobong-gu. The Seoul Metropolitan Government announced in November 2026 that Riot chose it for the Worlds 2027 final.",
+      "zh": "首爾競技場在道峯區昌洞興建，定位大型表演文化設施。首爾市二〇二六年十一月宣布 RIOT 選定此地舉辦二〇二七年世界賽決賽，延續韓國作為《英雄聯盟》世界賽核心主辦地的角色。"
+    },
+    "architecture": {
+      "en": "The project aims to give northeastern Seoul a modern indoor arena sized for global tours.",
+      "zh": "工程目標是為首爾東北部打造可容納國際巡演的室內巨蛋，並讓世界賽決賽週的製播設備與動線一次到位，取代過去在棒球巨蛋臨時搭台的作法。"
+    },
+    "moments": {
+      "en": "Seoul previously hosted Worlds finals in 2014 at Sangam World Cup Stadium and in 2023 at Gocheok Sky Dome.",
+      "zh": "首爾曾於二〇一四年在上巖世界盃球場、二〇二三年在高尺天空巨蛋舉辦決賽，韓國觀眾對世界賽決賽週的應援文化已相當成熟。"
+    },
+    "homeTeam": {
+      "en": "Seoul cited transit, hotels, and prior international esports experience when bidding.",
+      "zh": "首爾申辦時強調地鐵網、旅館量能與過往世界賽經驗，並與水原淘汰賽場形成一北一南的韓國承辦帶。"
+    },
+    "visiting": {
+      "en": "Seoul plans fan festivities around the November 13 final window once construction timelines align.",
+      "zh": "在施工與 RIOT 營運時程對齊後，首爾打算在十一月十三日決賽週前後舉辦粉絲活動與城市行銷，詳細封街與票務仍待雙方簽約後公佈。"
+    }
+  }
+}

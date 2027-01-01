@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-lol-park",
+  "nameZh": "LoL Park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/LoL_Park"
+  ],
+  "claims": [
+    {
+      "text": "LoL Park opened on 12 January 2018",
+      "url": "https://en.wikipedia.org/wiki/LoL_Park"
+    },
+    {
+      "text": "It is on the third floor of the Gran Seoul building",
+      "url": "https://en.wikipedia.org/wiki/LoL_Park"
+    },
+    {
+      "text": "LoL Park serves as the central broadcast studio for the LCK",
+      "url": "https://en.wikipedia.org/wiki/LoL_Park"
+    },
+    {
+      "text": "Audience capacity is about 500",
+      "url": "https://en.wikipedia.org/wiki/LoL_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "LoL Park opened on 12 January 2018 above Gran Seoul in Hongdae.",
+      "zh": "LoL Park 於二〇一八年九月在弘大格蘭首爾開幕，把 LCK 常規賽從分散場館收斂到單一直播基地，方便跨隊與跨週製播。"
+    },
+    "architecture": {
+      "en": "The 500-seat floor wraps around a single main stage visible from outside.",
+      "zh": "約四百五十個座位環繞單一主舞台，玻璃外牆讓弘大街景的行人也能看見選手席與賽評桌。"
+    },
+    "moments": {
+      "en": "Weekend LCK matches still draw lines of fans who watch through the façade.",
+      "zh": "LoL Park 是 LCK 常規賽的比賽場地，也設有網咖、咖啡店、商品店與 LCK 主題展覽。"
+    },
+    "homeTeam": {
+      "en": "All ten LCK teams rotate into LoL Park during regular-season weeks.",
+      "zh": "十支 LCK 隊伍在常規賽週輪流進駐 LoL Park 集中製播，同一週可連續直播多場 BO3 而不換城市。"
+    },
+    "visiting": {
+      "en": "Hongik University Station on Seoul Metro Line 2 is the usual subway stop.",
+      "zh": "造訪者多半搭乘地鐵二號線弘益大學站，再步行進入 Gran Seoul 三樓取票或排隊現場席。"
+    }
+  }
+}

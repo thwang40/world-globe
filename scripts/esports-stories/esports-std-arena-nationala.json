@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-arena-nationala",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_International_2021",
+    "https://en.wikipedia.org/wiki/The_International_(esports)"
+  ],
+  "claims": [
+    {
+      "text": "The International 2021 main event used Arena Națională",
+      "url": "https://en.wikipedia.org/wiki/The_International_2021"
+    },
+    {
+      "text": "Team Spirit won The International 2021",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "Valve produces The International as Dota 2's annual championship",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "The event was held in Bucharest",
+      "url": "https://en.wikipedia.org/wiki/The_International_2021"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The International 2021 brought top Dota 2 teams to Arena Națională in Bucharest. Valve ran the TI 2021 main-event bracket on a double-elimination stage.",
+      "zh": "國際邀請賽2021年將頂尖《DOTA2》隊伍帶到國家競技場。VALVE 以雙敗淘汰主賽制進行。"
+    },
+    "architecture": {
+      "en": "Arena Națională provided the broadcast floor, analyst desks, and crowd seating for TI 2021.",
+      "zh": "國家競技場為該屆賽事提供主舞台轉播區、賽評席與觀眾席。"
+    },
+    "moments": {
+      "en": "Team Spirit lifted the Aegis of Champions after the 2021 grand final.",
+      "zh": "Team Spirit在2021年總決賽後舉起不朽盾。"
+    },
+    "homeTeam": {
+      "en": "The International 2021 direct invites combined DPC points with regional qualifier results that summer.",
+      "zh": "國家競技場是羅馬尼亞國家足球隊的主場，二〇一一年啟用，可容納約五萬五千人。"
+    },
+    "visiting": {
+      "en": "Spectators bought The International 2021 tickets through Valve’s event site when the lottery opened.",
+      "zh": "國家競技場位於布加勒斯特東部，可搭乘地鐵前往。"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-mercedes-benz-shanghai",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_International_2019",
+    "https://en.wikipedia.org/wiki/The_International_(esports)"
+  ],
+  "claims": [
+    {
+      "text": "The International 2019 main event used Mercedes-Benz Arena Shanghai",
+      "url": "https://en.wikipedia.org/wiki/The_International_2019"
+    },
+    {
+      "text": "OG won The International 2019",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "Valve produces The International as Dota 2's annual championship",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "The event was held in Shanghai",
+      "url": "https://en.wikipedia.org/wiki/The_International_2019"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The International 2019 brought top Dota 2 teams to Mercedes-Benz Arena Shanghai in Shanghai. Valve ran the TI 2019 main-event bracket on a double-elimination stage.",
+      "zh": "國際邀請賽2019年將頂尖《DOTA2》隊伍帶到上海梅賽德斯賓士競技場。VALVE 以雙敗淘汰主賽制進行。"
+    },
+    "architecture": {
+      "en": "Mercedes-Benz Arena Shanghai provided the broadcast floor, analyst desks, and crowd seating for TI 2019.",
+      "zh": "上海梅賽德斯賓士競技場為該屆賽事提供主舞台轉播區、賽評席與觀眾席。"
+    },
+    "moments": {
+      "en": "OG lifted the Aegis of Champions after the 2019 grand final.",
+      "zh": "OG在2019年總決賽後舉起不朽盾。"
+    },
+    "homeTeam": {
+      "en": "The International 2019 direct invites combined DPC points with regional qualifier results that summer.",
+      "zh": "上海梅賽德斯賓士文化中心位於浦東世博園區一帶，二〇一〇年上海世博會期間啟用。"
+    },
+    "visiting": {
+      "en": "Spectators bought The International 2019 tickets through Valve’s event site when the lottery opened.",
+      "zh": "場館鄰近上海地鐵八號線中華藝術宮站。"
+    }
+  }
+}

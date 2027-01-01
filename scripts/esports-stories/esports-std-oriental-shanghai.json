@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-oriental-shanghai",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_International_2026",
+    "https://en.wikipedia.org/wiki/The_International_(esports)"
+  ],
+  "claims": [
+    {
+      "text": "The International 2026 main event used Oriental Sports Center",
+      "url": "https://en.wikipedia.org/wiki/The_International_2026"
+    },
+    {
+      "text": "Team Spirit won The International 2026",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "Valve produces The International as Dota 2's annual championship",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "The event was held in Shanghai",
+      "url": "https://en.wikipedia.org/wiki/The_International_2026"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The International 2026 brought top Dota 2 teams to Oriental Sports Center in Shanghai. Valve ran the TI 2026 main-event bracket on a double-elimination stage.",
+      "zh": "國際邀請賽2026年將頂尖《DOTA2》隊伍帶到東方體育中心。VALVE 以雙敗淘汰主賽制進行。"
+    },
+    "architecture": {
+      "en": "Oriental Sports Center provided the broadcast floor, analyst desks, and crowd seating for TI 2026.",
+      "zh": "東方體育中心為該屆賽事提供主舞台轉播區、賽評席與觀眾席。"
+    },
+    "moments": {
+      "en": "Team Spirit lifted the Aegis of Champions after the 2026 grand final.",
+      "zh": "Team Spirit在2026年總決賽後舉起不朽盾。"
+    },
+    "homeTeam": {
+      "en": "The International 2026 direct invites combined DPC points with regional qualifier results that summer.",
+      "zh": "東方體育中心位於上海浦東，二〇一〇年為上海世博會後的賽事興建，設有綜合體育館與游泳館。"
+    },
+    "visiting": {
+      "en": "Spectators bought The International 2026 tickets through Valve’s event site when the lottery opened.",
+      "zh": "東方體育中心鄰近上海地鐵八號線與十一號線東方體育中心站。"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-climate-pledge",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_International_2023",
+    "https://en.wikipedia.org/wiki/The_International_(esports)"
+  ],
+  "claims": [
+    {
+      "text": "The International 2023 main event used Climate Pledge Arena",
+      "url": "https://en.wikipedia.org/wiki/The_International_2023"
+    },
+    {
+      "text": "Team Spirit won The International 2023",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "Valve produces The International as Dota 2's annual championship",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "The event was held in Seattle",
+      "url": "https://en.wikipedia.org/wiki/The_International_2023"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "KeyArena hosted TI from 2014 through 2017 before renovation. Climate Pledge Arena reopened on the same Seattle Center block and hosted The International 2023.",
+      "zh": "KeyArena 於二〇一四至二〇一七年承辦多屆 TI，二〇一八年因翻修改至溫哥華。氣候宣言競技場在原址重生後，於二〇二三年把國際邀請賽帶回西雅圖中心同一街區。"
+    },
+    "architecture": {
+      "en": "Climate Pledge Arena provided the broadcast floor, analyst desks, and crowd seating for TI 2023.",
+      "zh": "新館保留歷史外牆意象，內部則為不透鋼屋頂與現代轉播動線，可同時容納冰球、演唱會與《DOTA2》主舞台。"
+    },
+    "moments": {
+      "en": "Team Spirit lifted the Aegis of Champions after the 2023 grand final.",
+      "zh": "Team Spirit 於二〇二三年在此以三比零奪冠，讓西雅圖再次見證 TI 冠軍舉盾瞬間。"
+    },
+    "homeTeam": {
+      "en": "The International 2023 direct invites combined DPC points with regional qualifier results that summer.",
+      "zh": "氣候宣言競技場是 NHL 西雅圖海怪與 WNBA 西雅圖風暴的主場。"
+    },
+    "visiting": {
+      "en": "Spectators bought The International 2023 tickets through Valve’s event site when the lottery opened.",
+      "zh": "氣候宣言競技場位於西雅圖中心，可搭乘西雅圖單軌電車前往。"
+    }
+  }
+}

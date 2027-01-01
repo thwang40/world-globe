@@ -1,0 +1,48 @@
+{
+  "stadiumId": "esports-std-spodek",
+  "nameZh": "Spodek",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spodek",
+    "https://en.wikipedia.org/wiki/Intel_Extreme_Masters"
+  ],
+  "claims": [
+    {
+      "text": "Spodek opened in 1971",
+      "url": "https://en.wikipedia.org/wiki/Spodek"
+    },
+    {
+      "text": "IEM Katowice has used Spodek for major finals",
+      "url": "https://en.wikipedia.org/wiki/Intel_Extreme_Masters"
+    },
+    {
+      "text": "Capacity is about 11,332 for concerts",
+      "url": "https://en.wikipedia.org/wiki/Spodek"
+    },
+    {
+      "text": "Katowice is in Silesia, Poland",
+      "url": "https://en.wikipedia.org/wiki/Spodek"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Spodek opened in 1971 as a symbol of Katowice. Intel Extreme Masters made the city an annual Counter-Strike pilgrimage.",
+      "zh": "Spodek 一九七一年開幕，飛碟造型成為上西里西亞地標。IEM 卡托維治每年冬季在此舉行。"
+    },
+    "architecture": {
+      "en": "The arena hangs from steel cables with a 35-meter internal height.",
+      "zh": "Spodek 的屋頂由鋼索懸掛，內部淨高約三十五公尺，可吊掛大型燈架與轉播平台。館名在波蘭語中是「碟子」的意思，外形像一座飛碟。"
+    },
+    "moments": {
+      "en": "Sold-out IEM Katowice crowds regularly pack Spodek for Sunday CS finals.",
+      "zh": "IEM 卡托維治的決賽在 Spodek 舉行。"
+    },
+    "homeTeam": {
+      "en": "ESL runs IEM Katowice each winter around the Spodek plaza.",
+      "zh": "Spodek 也舉辦演唱會與其他室內體育賽事，是卡托維治最具代表性的場館之一。"
+    },
+    "visiting": {
+      "en": "Katowice Główny railway station is a short tram ride from Spodek.",
+      "zh": "從卡托維治火車站可搭電車前往 Spodek。場館位於卡托維治市中心附近，周邊有廣場與其他體育設施。"
+    }
+  }
+}

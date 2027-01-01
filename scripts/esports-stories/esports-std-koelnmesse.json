@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-koelnmesse",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_International_2011",
+    "https://en.wikipedia.org/wiki/The_International_(esports)"
+  ],
+  "claims": [
+    {
+      "text": "The International 2011 main event used Koelnmesse",
+      "url": "https://en.wikipedia.org/wiki/The_International_2011"
+    },
+    {
+      "text": "Natus Vincere won The International 2011",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "Valve produces The International as Dota 2's annual championship",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "The event was held in Cologne",
+      "url": "https://en.wikipedia.org/wiki/The_International_2011"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The International 2011 brought top Dota 2 teams to Koelnmesse in Cologne. Valve ran the TI 2011 main-event bracket on a double-elimination stage.",
+      "zh": "國際邀請賽2011年將頂尖《DOTA2》隊伍帶到科隆展覽中心。VALVE 以雙敗淘汰主賽制進行。"
+    },
+    "architecture": {
+      "en": "Koelnmesse provided the broadcast floor, analyst desks, and crowd seating for TI 2011.",
+      "zh": "科隆展覽中心為該屆賽事提供主舞台轉播區、賽評席與觀眾席。"
+    },
+    "moments": {
+      "en": "Natus Vincere lifted the Aegis of Champions after the 2011 grand final.",
+      "zh": "Na`Vi在2011年總決賽後舉起不朽盾。"
+    },
+    "homeTeam": {
+      "en": "The International 2011 direct invites combined DPC points with regional qualifier results that summer.",
+      "zh": "科隆展覽中心位於科隆道依茨區，鄰近朗盛競技場，是德國大型展覽場地之一。"
+    },
+    "visiting": {
+      "en": "Spectators bought The International 2011 tickets through Valve’s event site when the lottery opened.",
+      "zh": "科隆展覽中心可搭乘科隆城市鐵路或電車前往。"
+    }
+  }
+}

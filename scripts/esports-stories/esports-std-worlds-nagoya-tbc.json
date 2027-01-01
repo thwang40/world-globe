@@ -1,0 +1,48 @@
+{
+  "stadiumId": "esports-std-worlds-nagoya-tbc",
+  "nameZh": "2027 世界賽瑞士輪賽場待公佈",
+  "sources": [
+    "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond",
+    "https://prtimes.com/main/html/rd/p/000000766.000024470.html"
+  ],
+  "claims": [
+    {
+      "text": "Nagoya will host the Swiss Stage, marking a historic first for the World Championship",
+      "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+    },
+    {
+      "text": "Worlds will be held in Japan and South Korea in 2027",
+      "url": "https://prtimes.com/main/html/rd/p/000000766.000024470.html"
+    },
+    {
+      "text": "Swiss Stage: Nagoya, Japan (venue to be announced later)",
+      "url": "https://prtimes.com/main/html/rd/p/000000766.000024470.html"
+    },
+    {
+      "text": "Worlds 2027 is planned for the second half of 2027",
+      "url": "https://prtimes.com/main/html/rd/p/000000766.000024470.html"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Riot Games expanded the 2027 League of Legends World Championship into Japan and South Korea. Nagoya was named for the Swiss Stage in November 2026, giving Japanese fans their first on-site Worlds matches.",
+      "zh": "RIOT 於二〇二六年十一月公佈，二〇二七年英雄聯盟世界賽由韓國與日本共同主辦，瑞士輪在名古屋舉行，這是世界賽首度在日本比賽。"
+    },
+    "architecture": {
+      "en": "Riot Games Japan lists the Nagoya arena as to be announced later. Until a building is confirmed, the map keeps a city-level pin in Nagoya rather than a specific hall.",
+      "zh": "名古屋的瑞士輪賽場尚未公布，目前只確定主辦城市。此項以「2027 世界賽瑞士輪賽場待公佈」標示，代表名古屋。"
+    },
+    "moments": {
+      "en": "Japan hosted League of Legends as an Asian Games demonstration title in 2023. A full Worlds Swiss Stage in Nagoya would be the country’s first World Championship stage outside online viewing parties.",
+      "zh": "《英雄聯盟》曾是二〇二三年杭州亞運的比賽項目。"
+    },
+    "homeTeam": {
+      "en": "Worlds 2027 Swiss Stage matches will decide which teams reach the Knockout Stage in South Korea. Riot has not finalized whether the Play-In path will use Demacia Cup instead of a traditional Play-In stage.",
+      "zh": "瑞士輪之後，八強、四強與決賽都在韓國舉行。"
+    },
+    "visiting": {
+      "en": "Fans should wait for Riot ticket news once Nagoya’s venue and dates are announced. Chubu Centrair International Airport serves Nagoya with rail links into the city center.",
+      "zh": "中部國際機場有鐵路連接名古屋市中心。"
+    }
+  }
+}

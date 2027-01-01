@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-benaroya",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_International_2012",
+    "https://en.wikipedia.org/wiki/The_International_(esports)"
+  ],
+  "claims": [
+    {
+      "text": "The International 2012 main event used Benaroya Hall",
+      "url": "https://en.wikipedia.org/wiki/The_International_2012"
+    },
+    {
+      "text": "Invictus Gaming won The International 2012",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "Valve produces The International as Dota 2's annual championship",
+      "url": "https://en.wikipedia.org/wiki/The_International_(esports)"
+    },
+    {
+      "text": "The event was held in Seattle",
+      "url": "https://en.wikipedia.org/wiki/The_International_2012"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The International 2012 brought top Dota 2 teams to Benaroya Hall in Seattle. Valve ran the TI 2012 main-event bracket on a double-elimination stage.",
+      "zh": "國際邀請賽2012年將頂尖《DOTA2》隊伍帶到班納羅亞音樂廳。VALVE 以雙敗淘汰主賽制進行。"
+    },
+    "architecture": {
+      "en": "Benaroya Hall provided the broadcast floor, analyst desks, and crowd seating for TI 2012.",
+      "zh": "班納羅亞音樂廳為該屆賽事提供主舞台轉播區、賽評席與觀眾席。"
+    },
+    "moments": {
+      "en": "Invictus Gaming lifted the Aegis of Champions after the 2012 grand final. Invictus Gaming also won TI3 there in 2013.",
+      "zh": "IG在2012年總決賽後舉起不朽盾。 二〇一三年的 TI3 也在同館舉行，由 Alliance 奪冠。"
+    },
+    "homeTeam": {
+      "en": "The International 2012 direct invites combined DPC points with regional qualifier results that summer.",
+      "zh": "班納羅亞音樂廳是西雅圖交響樂團的主場，一九九八年啟用，主廳約有二千五百個座位。"
+    },
+    "visiting": {
+      "en": "Spectators bought The International 2012 tickets through Valve’s event site when the lottery opened.",
+      "zh": "班納羅亞音樂廳位於西雅圖市中心，鄰近西雅圖交響樂團與西雅圖歌劇院的表演場地。"
+    }
+  }
+}

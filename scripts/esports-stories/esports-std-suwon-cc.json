@@ -1,0 +1,47 @@
+{
+  "stadiumId": "esports-std-suwon-cc",
+  "sources": [
+    "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond",
+    "https://en.wikipedia.org/wiki/Suwon_Convention_Center"
+  ],
+  "claims": [
+    {
+      "text": "Quarterfinals and Semifinals: Suwon Convention Center, Suwon, South Korea",
+      "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+    },
+    {
+      "text": "Suwon Convention Center opened in 2010",
+      "url": "https://en.wikipedia.org/wiki/Suwon_Convention_Center"
+    },
+    {
+      "text": "The building is in Iui-dong, Yeongtong-gu",
+      "url": "https://en.wikipedia.org/wiki/Suwon_Convention_Center"
+    },
+    {
+      "text": "Worlds will head to South Korea for the entire Knockout Stage",
+      "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Suwon Convention Center opened in 2010 in Yeongtong-gu. Riot picked the hall for Worlds 2027 quarterfinals and semifinals when it announced the Japan–Korea plan.",
+      "zh": "水原會議中心於二〇一〇年在靈通區開幕。RIOT 公佈日韓共同主辦時，指定此地承辦二〇二七年世界賽八強與四強。"
+    },
+    "architecture": {
+      "en": "Exhibition halls can be partitioned for multiple stages or a single main arena.",
+      "zh": "展覽廳可分隔成多舞台或單一主舞台，方便電競製作團隊調度。"
+    },
+    "moments": {
+      "en": "Suwon sits between Seoul and Incheon in Gyeonggi-do, making it a practical knockout hub after the Swiss Stage leaves Nagoya.",
+      "zh": "水原位於京畿道，介於首爾與仁川之間，瑞士輪在名古屋結束後是承辦淘汰賽的合理中繼點。"
+    },
+    "homeTeam": {
+      "en": "LCK fans can reach Suwon on Seoul Metro Line 1 to Suwon Station.",
+      "zh": "LCK 球迷可乘首爾地鐵一號線至水原站，再轉公車前往靈通區會場。"
+    },
+    "visiting": {
+      "en": "Ticket details for Worlds 2027 in Suwon will publish on LoL Esports channels once Riot confirms November match dates.",
+      "zh": "RIOT 確認十一月賽程後，水原場次售票資訊將在 LoL Esports 官方渠道公佈。"
+    }
+  }
+}
