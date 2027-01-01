@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-stade-de-la-meinau",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+  ],
+  "claims": [
+    {
+      "text": "La Meinau was rebuilt from the ground up for the European Championship, at a cost of just over 120 million francs.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    },
+    {
+      "text": "Strasbourg later declined to fund the works needed to host games at the 1998 World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    },
+    {
+      "text": "The football stadium has also served concerts and a Mass celebrated by John Paul II in 1988, showing its role as the city’s main gathering place.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    },
+    {
+      "text": "At the 1938 World Cup, Brazil beat Poland 6–5 here after extra time, with a Leônidas hat-trick.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    },
+    {
+      "text": "The ground also staged two Euro 1984 matches and the 1988 Cup Winners’ Cup final.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    },
+    {
+      "text": "RC Strasbourg play their home matches at the ground fans simply call La Meinau.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    },
+    {
+      "text": "The stadium is in Strasbourg, close to the German border.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    },
+    {
+      "text": "Visitors coming across the Rhine should check cross-border transport times.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "La Meinau was rebuilt from the ground up for the European Championship, at a cost of just over 120 million francs. Strasbourg later declined to fund the works needed to host games at the 1998 World Cup.",
+      "zh": "為迎接歐洲國家盃，梅瑙球場耗資逾1.2億法郎全面重建。其後史特拉斯堡市政府不願負擔擴建費用，球場因而缺席1998年世界盃。"
+    },
+    "architecture": {
+      "en": "The football stadium has also served concerts and a Mass celebrated by John Paul II in 1988, showing its role as the city’s main gathering place.",
+      "zh": "除足球外，這裡也舉辦演唱會，1988年教宗若望保祿二世更在此主持彌撒，可見它是城市重要的集會場所。"
+    },
+    "moments": {
+      "en": "At the 1938 World Cup, Brazil beat Poland 6–5 here after extra time, with a Leônidas hat-trick. The ground also staged two Euro 1984 matches and the 1988 Cup Winners’ Cup final.",
+      "zh": "1938年世界盃，巴西在此經延長賽6比5擊敗波蘭，萊昂尼達斯上演帽子戲法。球場另舉辦過1984年歐洲盃兩場賽事與1988年盃賽冠軍盃決賽。"
+    },
+    "homeTeam": {
+      "en": "RC Strasbourg play their home matches at the ground fans simply call La Meinau.",
+      "zh": "斯特拉斯堡競賽會以此為主場，球迷習慣暱稱它為「梅瑙」，是阿爾薩斯足球的精神象徵。"
+    },
+    "visiting": {
+      "en": "The stadium is in Strasbourg, close to the German border. Visitors coming across the Rhine should check cross-border transport times.",
+      "zh": "球場位於鄰近德國邊界的史特拉斯堡，若從萊茵河對岸前來，請先查詢跨境交通班次。"
+    }
+  }
+}

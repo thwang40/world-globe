@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-stadio-olimpico-grande-torino",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino"
+  ],
+  "claims": [
+    {
+      "text": "Built for the 1933 Littoriali Games and World Student Games, the stadium was originally named for Mussolini.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino"
+    },
+    {
+      "text": "After renovation for the 2006 Winter Olympics it became the Stadio Olimpico, and it now honours the Grande Torino side.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino"
+    },
+    {
+      "text": "The city split construction among three firms to speed the work, with the stadium structure entrusted to Saverio Parisi of Rome.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino"
+    },
+    {
+      "text": "Later works added a new main building with a commercial area.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino"
+    },
+    {
+      "text": "Torino endured sixteen years without Serie A football at the ground before the Olympic renovation gave it a second life.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino"
+    },
+    {
+      "text": "Torino FC are the home side, and the name links every match to the great team of the 1940s.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino"
+    },
+    {
+      "text": "The stadium is in Piazzale Grande Torino, in the Santa Rita district in south-central Turin, separate from Juventus’s ground.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built for the 1933 Littoriali Games and World Student Games, the stadium was originally named for Mussolini. After renovation for the 2006 Winter Olympics it became the Stadio Olimpico, and it now honours the Grande Torino side.",
+      "zh": "球場為1933年法西斯青年運動會與世界大學生運動會興建，原以墨索里尼命名；2006年冬奧前翻修後稱奧林匹克球場，現名紀念「偉大都靈」球隊。"
+    },
+    "architecture": {
+      "en": "The city split construction among three firms to speed the work, with the stadium structure entrusted to Saverio Parisi of Rome. Later works added a new main building with a commercial area.",
+      "zh": "市政府為趕工把工程分給三家公司，球場主體由羅馬的 Saverio Parisi 承建。後來的現代化工程增建含商業空間的主樓。"
+    },
+    "moments": {
+      "en": "Torino endured sixteen years without Serie A football at the ground before the Olympic renovation gave it a second life.",
+      "zh": "球場曾有長達十六年沒有意甲賽事，直到為冬奧翻修後才重獲新生，重回頂級聯賽舞臺。"
+    },
+    "homeTeam": {
+      "en": "Torino FC are the home side, and the name links every match to the great team of the 1940s.",
+      "zh": "都靈足球俱樂部以此為主場；球場名稱讓每場比賽都與1940年代的偉大球隊相連。"
+    },
+    "visiting": {
+      "en": "The stadium is in Piazzale Grande Torino, in the Santa Rita district in south-central Turin, separate from Juventus’s ground.",
+      "zh": "球場位於都靈中南部 Santa Rita 區的 Grande Torino 廣場，與尤文圖斯主場是不同地點。"
+    }
+  }
+}

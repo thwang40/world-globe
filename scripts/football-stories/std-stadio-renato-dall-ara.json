@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-stadio-renato-dall-ara",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Renato_Dall'Ara"
+  ],
+  "claims": [
+    {
+      "text": "Inaugurated in 1927 as the Stadio Littoriale, the ground replaced the Stadio Sterlino.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Renato_Dall'Ara"
+    },
+    {
+      "text": "It is now named after Renato Dall’Ara, Bologna’s president for thirty years.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Renato_Dall'Ara"
+    },
+    {
+      "text": "Giulio Ulisse Arata’s design was among the first to build the stands into the architecture, a model later copied widely.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Renato_Dall'Ara"
+    },
+    {
+      "text": "The 1990 World Cup brought expansion and a new cantilevered roof.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Renato_Dall'Ara"
+    },
+    {
+      "text": "The stadium hosted matches at both the 1934 and 1990 World Cups, linking two very different eras of the tournament.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Renato_Dall'Ara"
+    },
+    {
+      "text": "Bologna FC play their home matches here, in a stadium that has been theirs through generations of Italian football.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Renato_Dall'Ara"
+    },
+    {
+      "text": "The ground is in the Saragozza district, about 3.5 kilometres from the centre of Bologna, reachable by a manageable trip from the old town.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Renato_Dall'Ara"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Inaugurated in 1927 as the Stadio Littoriale, the ground replaced the Stadio Sterlino. It is now named after Renato Dall’Ara, Bologna’s president for thirty years.",
+      "zh": "球場於1927年以 Stadio Littoriale 之名啟用，取代 Sterlino 球場；現名紀念擔任波隆那主席三十年的雷納託·達爾阿拉。"
+    },
+    "architecture": {
+      "en": "Giulio Ulisse Arata’s design was among the first to build the stands into the architecture, a model later copied widely. The 1990 World Cup brought expansion and a new cantilevered roof.",
+      "zh": "建築師 Arata 率先把看臺融入建築整體，日後成為各地效法的範本。1990年世界盃前擴建翻新，換上更堅固的懸臂屋頂。"
+    },
+    "moments": {
+      "en": "The stadium hosted matches at both the 1934 and 1990 World Cups, linking two very different eras of the tournament.",
+      "zh": "球場先後承辦1934年與1990年兩屆世界盃賽事，橫跨世界盃兩個截然不同的時代，歷史分量十足。"
+    },
+    "homeTeam": {
+      "en": "Bologna FC play their home matches here, in a stadium that has been theirs through generations of Italian football.",
+      "zh": "博洛尼亞足球俱樂部以此為主場，球場陪伴球隊走過數個世代的義大利足球歲月。"
+    },
+    "visiting": {
+      "en": "The ground is in the Saragozza district, about 3.5 kilometres from the centre of Bologna, reachable by a manageable trip from the old town.",
+      "zh": "球場位於 Saragozza 區，距博洛尼亞市中心約3.5公里，從老城區出發路程不算遠。"
+    }
+  }
+}

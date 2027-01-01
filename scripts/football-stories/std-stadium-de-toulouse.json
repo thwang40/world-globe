@@ -1,0 +1,54 @@
+{
+  "stadiumId": "std-stadium-de-toulouse",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadium_de_Toulouse"
+  ],
+  "claims": [
+    {
+      "text": "The ground was created for the 1938 World Cup but was still unfinished, so the matches moved to another stadium 4 kilometres north.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_de_Toulouse"
+    },
+    {
+      "text": "It underwent extensive renovations in 1949 and 1997.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_de_Toulouse"
+    },
+    {
+      "text": "Formerly the Stadium Municipal, or Estadi in Occitan, it is the city’s largest multi-purpose stadium and stands on the island of Ramier near the centre.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_de_Toulouse"
+    },
+    {
+      "text": "Beyond football, it has hosted Stade Toulousain’s big rugby fixtures and in August 2022 staged an international one-wall handball open.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_de_Toulouse"
+    },
+    {
+      "text": "Toulouse FC are the main tenants, with Stade Toulousain using it for Champions Cup and selected Top 14 rugby games.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_de_Toulouse"
+    },
+    {
+      "text": "Tisséo buses including lines L4, L5, 34 and 152 stop at the West and East stops beside the ground on the Ramier island.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_de_Toulouse"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The ground was created for the 1938 World Cup but was still unfinished, so the matches moved to another stadium 4 kilometres north. It underwent extensive renovations in 1949 and 1997.",
+      "zh": "球場原為1938年世界盃籌建，因未能及時完工，比賽改在北邊4公里的另一座球場舉行。1949年與1997年分別進行大規模整修。"
+    },
+    "architecture": {
+      "en": "Formerly the Stadium Municipal, or Estadi in Occitan, it is the city’s largest multi-purpose stadium and stands on the island of Ramier near the centre.",
+      "zh": "舊名市立球場（奧克語稱 Estadi），是土魯斯最大的多功能體育場，坐落市中心附近的 Ramier 河中島上。"
+    },
+    "moments": {
+      "en": "Beyond football, it has hosted Stade Toulousain’s big rugby fixtures and in August 2022 staged an international one-wall handball open.",
+      "zh": "除足球外，土魯斯橄欖球隊的重要賽事也在此舉行；2022年8月還舉辦國際單牆手球公開賽。"
+    },
+    "homeTeam": {
+      "en": "Toulouse FC are the main tenants, with Stade Toulousain using it for Champions Cup and selected Top 14 rugby games.",
+      "zh": "圖盧茲足球俱樂部是主要使用者，橄欖球勁旅 Stade Toulousain 也在此進行歐洲冠軍盃與部分聯賽。"
+    },
+    "visiting": {
+      "en": "Tisséo buses including lines L4, L5, 34 and 152 stop at the West and East stops beside the ground on the Ramier island.",
+      "zh": "可搭 Tisséo 公車 L4、L5、34、152 等路線，在球場旁東、西兩個站牌下車。"
+    }
+  }
+}

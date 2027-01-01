@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-etihad-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Etihad_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was first proposed as an athletics arena for Manchester’s bid for the 2000 Olympics and was built for the 2002 Commonwealth Games.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    },
+    {
+      "text": "It was then converted into a football ground for Manchester City.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    },
+    {
+      "text": "Arup designed and engineered a cable-stayed roof held entirely by twelve exterior masts and cables, and Laing Construction built the original arena.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    },
+    {
+      "text": "The North Stand has since been renamed in honour of Pep Guardiola.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    },
+    {
+      "text": "It hosted the 2008 UEFA Cup final, England football internationals and a 2015 Rugby World Cup match.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    },
+    {
+      "text": "Rugby league and a world title boxing bout have also been staged here.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    },
+    {
+      "text": "Manchester City play their Premier League home games here, in a stadium formerly called the City of Manchester Stadium before sponsorship renamed it.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    },
+    {
+      "text": "The ground is in Manchester, at the sportcity site developed around the 2002 Games.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    },
+    {
+      "text": "With stands enlarged over time, allow extra time to reach your particular tier.",
+      "url": "https://en.wikipedia.org/wiki/Etihad_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium was first proposed as an athletics arena for Manchester’s bid for the 2000 Olympics and was built for the 2002 Commonwealth Games. It was then converted into a football ground for Manchester City.",
+      "zh": "球場最早是曼徹斯特申辦2000年奧運時提出的田徑場構想，後為2002年大英國協運動會興建，賽後改建為曼城的足球專用球場。"
+    },
+    "architecture": {
+      "en": "Arup designed and engineered a cable-stayed roof held entirely by twelve exterior masts and cables, and Laing Construction built the original arena. The North Stand has since been renamed in honour of Pep Guardiola.",
+      "zh": "Arup 設計的斜張式屋頂完全由外圍十二根桅杆與鋼索支撐，原始場館由 Laing Construction 承建。北看臺後來改以瓜迪奧拉命名，向這位總教練致敬。"
+    },
+    "moments": {
+      "en": "It hosted the 2008 UEFA Cup final, England football internationals and a 2015 Rugby World Cup match. Rugby league and a world title boxing bout have also been staged here.",
+      "zh": "球場舉辦過2008年歐洲聯盟盃決賽、英格蘭足球代表隊賽事與2015年橄欖球世界盃小組賽，聯盟式橄欖球和拳擊世界冠軍戰也曾在此進行。"
+    },
+    "homeTeam": {
+      "en": "Manchester City play their Premier League home games here, in a stadium formerly called the City of Manchester Stadium before sponsorship renamed it.",
+      "zh": "曼城在此出戰英超主場比賽。球場原名 City of Manchester Stadium，其後因贊助冠名改稱阿提哈德球場。"
+    },
+    "visiting": {
+      "en": "The ground is in Manchester, at the sportcity site developed around the 2002 Games. With stands enlarged over time, allow extra time to reach your particular tier.",
+      "zh": "球場位於曼徹斯特、為2002年賽事開發的運動園區內。看臺歷經擴建，請預留時間前往門票所指定的樓層與區域。"
+    }
+  }
+}

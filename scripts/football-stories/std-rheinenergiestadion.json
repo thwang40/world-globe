@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-rheinenergiestadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+  ],
+  "claims": [
+    {
+      "text": "The stadium stands on the site of two earlier Müngersdorf grounds and was long known as the Müngersdorfer Stadion.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    },
+    {
+      "text": "Local energy company RheinEnergie now holds the naming rights.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    },
+    {
+      "text": "Two major renovations took place, from 1972 to 1975 and from 2002 to 2004.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    },
+    {
+      "text": "The International Olympic Committee awarded the ground a bronze medal for sports and leisure facilities in July 2004.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    },
+    {
+      "text": "It hosted Euro 1988, the 2006 World Cup, Euro 2024 and the 2020 Europa League final, which was moved from Gdańsk and played behind closed doors.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    },
+    {
+      "text": "1.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    },
+    {
+      "text": "FC Köln call the stadium home, and its long succession of predecessors keeps Müngersdorf at the centre of Cologne football.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    },
+    {
+      "text": "The ground is in the Müngersdorf district of Cologne.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    },
+    {
+      "text": "Because naming rules differ at international tournaments, you may also see it signposted as Stadion Köln.",
+      "url": "https://en.wikipedia.org/wiki/RheinEnergieStadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium stands on the site of two earlier Müngersdorf grounds and was long known as the Müngersdorfer Stadion. Local energy company RheinEnergie now holds the naming rights.",
+      "zh": "球場建在兩座舊 Müngersdorf 球場的原址上，長年稱為 Müngersdorfer Stadion；目前由當地能源公司 RheinEnergie 取得冠名權。"
+    },
+    "architecture": {
+      "en": "Two major renovations took place, from 1972 to 1975 and from 2002 to 2004. The International Olympic Committee awarded the ground a bronze medal for sports and leisure facilities in July 2004.",
+      "zh": "球場經歷過兩次大規模整建，分別在1972至1975年及2002至2004年。2004年7月，國際奧會頒予運動休閒設施銅牌獎。"
+    },
+    "moments": {
+      "en": "It hosted Euro 1988, the 2006 World Cup, Euro 2024 and the 2020 Europa League final, which was moved from Gdańsk and played behind closed doors.",
+      "zh": "這裡舉辦過1988年歐洲國家盃、2006年世界盃與2024年歐洲國家盃；2020年歐洲聯賽決賽也從格但斯克移至此處閉門舉行。"
+    },
+    "homeTeam": {
+      "en": "1. FC Köln call the stadium home, and its long succession of predecessors keeps Müngersdorf at the centre of Cologne football.",
+      "zh": "科隆第一足球俱樂部以此為家；從舊場到現在的球場，Müngersdorf 一直是科隆足球的心臟地帶。"
+    },
+    "visiting": {
+      "en": "The ground is in the Müngersdorf district of Cologne. Because naming rules differ at international tournaments, you may also see it signposted as Stadion Köln.",
+      "zh": "球場位於科隆的 Müngersdorf 區。國際大賽受冠名規定限制，標示上也可能以「Stadion Köln」稱呼。"
+    }
+  }
+}

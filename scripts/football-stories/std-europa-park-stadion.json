@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-europa-park-stadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "SC Freiburg’s new stadium replaced the Dreisamstadion in 2021 as the club’s main home.",
+      "url": "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+    },
+    {
+      "text": "It is also called the Mooswald-Stadion and, in UEFA competitions, the Stadion am Wolfswinkel.",
+      "url": "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+    },
+    {
+      "text": "Düsseldorf practice HPP Architekten planned continuous upper and lower tiers, with the home supporters’ stand behind the south goal.",
+      "url": "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+    },
+    {
+      "text": "Opening up the site involved new foot and cycle paths, a boulevard to the ground, a bus station and the main access road Suwonallee, named after Freiburg’s South Korean twin city of Suwon.",
+      "url": "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+    },
+    {
+      "text": "SC Freiburg play their home matches here.",
+      "url": "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+    },
+    {
+      "text": "European qualification would allow evening games, which are treated as rare events under different local conditions.",
+      "url": "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+    },
+    {
+      "text": "The ground is in the Brühl district, just west of Freiburg airfield.",
+      "url": "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+    },
+    {
+      "text": "Cycling is well catered for, with dedicated parking for bikes at the stadium.",
+      "url": "https://en.wikipedia.org/wiki/Europa-Park_Stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "SC Freiburg’s new stadium replaced the Dreisamstadion in 2021 as the club’s main home. It is also called the Mooswald-Stadion and, in UEFA competitions, the Stadion am Wolfswinkel.",
+      "zh": "弗賴堡的新球場於2021年啟用，取代原本的德賴薩姆球場。它又稱 Mooswald-Stadion，在歐足總賽事中則稱 Stadion am Wolfswinkel。"
+    },
+    "architecture": {
+      "en": "Düsseldorf practice HPP Architekten planned continuous upper and lower tiers, with the home supporters’ stand behind the south goal.",
+      "zh": "由杜塞道夫的 HPP Architekten 設計，上下兩層看臺連續環繞全場，主隊球迷看臺設於南側球門後方。"
+    },
+    "moments": {
+      "en": "Opening up the site involved new foot and cycle paths, a boulevard to the ground, a bus station and the main access road Suwonallee, named after Freiburg’s South Korean twin city of Suwon.",
+      "zh": "配合啟用，周邊新建步道與自行車道、通往球場的林蔭大道及公車轉運站；主要聯外道路 Suwonallee 以弗賴堡的韓國姊妹市水原命名。"
+    },
+    "homeTeam": {
+      "en": "SC Freiburg play their home matches here. European qualification would allow evening games, which are treated as rare events under different local conditions.",
+      "zh": "弗賴堡在此出賽。若打進歐戰，夜間比賽被視為「罕見活動」，可依不同的在地規範舉行。"
+    },
+    "visiting": {
+      "en": "The ground is in the Brühl district, just west of Freiburg airfield. Cycling is well catered for, with dedicated parking for bikes at the stadium.",
+      "zh": "球場位於弗賴堡的 Brühl 區、機場西側。球場設有專門的自行車停放區，騎單車觀賽相當便利。"
+    }
+  }
+}

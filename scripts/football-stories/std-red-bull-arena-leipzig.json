@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-red-bull-arena-leipzig",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+  ],
+  "claims": [
+    {
+      "text": "The Leipzig ground descends from the Zentralstadion, and the present football arena dates from 2004.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    },
+    {
+      "text": "FC Sachsen Leipzig used it at first, and RB Leipzig are now the resident club.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    },
+    {
+      "text": "It is the largest football stadium in eastern Germany and is also used for concerts.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    },
+    {
+      "text": "UEFA sponsorship rules mean it is called RB Arena or Leipzig Arena in European matches.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    },
+    {
+      "text": "As the Zentralstadion it was the only venue in the former East Germany at the 2006 World Cup, and it staged the German League Cup final from 2005 to 2007.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    },
+    {
+      "text": "RB Leipzig play their Bundesliga home games here.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    },
+    {
+      "text": "Hallescher FC also borrowed it for a handful of matches in 2010–11 while their own ground was renovated.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    },
+    {
+      "text": "The arena is in the Zentrum-Nordwest district of Leipzig, close to the city centre.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    },
+    {
+      "text": "Walking or local transport is a sensible way to arrive.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Leipzig ground descends from the Zentralstadion, and the present football arena dates from 2004. FC Sachsen Leipzig used it at first, and RB Leipzig are now the resident club.",
+      "zh": "萊比錫這座球場源自舊「中央體育場」（Zentralstadion），現今的足球場館自2004年投入使用。起初由 FC Sachsen Leipzig 使用，如今是 RB 萊比錫的主場。"
+    },
+    "architecture": {
+      "en": "It is the largest football stadium in eastern Germany and is also used for concerts. UEFA sponsorship rules mean it is called RB Arena or Leipzig Arena in European matches.",
+      "zh": "這是德國東部最大的足球場，也舉辦演唱會。依歐足總贊助規範，歐戰期間稱為 RB Arena 或 Leipzig Arena。"
+    },
+    "moments": {
+      "en": "As the Zentralstadion it was the only venue in the former East Germany at the 2006 World Cup, and it staged the German League Cup final from 2005 to 2007.",
+      "zh": "以中央體育場之名，它是2006年世界盃中唯一位於前東德地區的場館；2005至2007年也舉辦德國聯賽盃決賽。"
+    },
+    "homeTeam": {
+      "en": "RB Leipzig play their Bundesliga home games here. Hallescher FC also borrowed it for a handful of matches in 2010–11 while their own ground was renovated.",
+      "zh": "RB 萊比錫在此進行德甲主場賽事。2010–11賽季，哈勒隊因主場整修也曾借用本場踢了幾場比賽。"
+    },
+    "visiting": {
+      "en": "The arena is in the Zentrum-Nordwest district of Leipzig, close to the city centre. Walking or local transport is a sensible way to arrive.",
+      "zh": "球場位於萊比錫的 Zentrum-Nordwest 區，鄰近市中心，步行或搭乘市內大眾運輸前往都很合適。"
+    }
+  }
+}

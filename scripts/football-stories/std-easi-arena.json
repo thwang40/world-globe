@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-easi-arena",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Easi_Arena",
+    "https://en.wikipedia.org/wiki/Easi_Arena"
+  ],
+  "claims": [
+    {
+      "text": "RAAL La Louvière launched the new stadium project in May 2021 after the city invited proposals for the sports site around the old Tivoli ground.",
+      "url": "https://nl.wikipedia.org/wiki/Easi_Arena"
+    },
+    {
+      "text": "Unlike the Tivoli, the 8,050-capacity ground has no running track, keeping stands close to the artificial pitch.",
+      "url": "https://nl.wikipedia.org/wiki/Easi_Arena"
+    },
+    {
+      "text": "Completed in 2025, it was Belgium’s first new football stadium since Ghent’s arena of 2013.",
+      "url": "https://nl.wikipedia.org/wiki/Easi_Arena"
+    },
+    {
+      "text": "RAAL La Louvière play here, only a few dozen metres from their former home.",
+      "url": "https://en.wikipedia.org/wiki/Easi_Arena"
+    },
+    {
+      "text": "Entrances to three stands face the Tivoli hospital near Rue Max Buset, while the business stand is reached from Avenue Saint-Maur-des-Fossés.",
+      "url": "https://nl.wikipedia.org/wiki/Easi_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "RAAL La Louvière launched the new stadium project in May 2021 after the city invited proposals for the sports site around the old Tivoli ground.",
+      "zh": "2021年5月，拉路維爾響應市政府對舊 Tivoli 運動區的開發徵求，啟動新球場計畫。"
+    },
+    "architecture": {
+      "en": "Unlike the Tivoli, the 8,050-capacity ground has no running track, keeping stands close to the artificial pitch.",
+      "zh": "與舊場不同，新球場沒有田徑跑道，8,050人容量的看臺緊貼人工草皮，觀賽距離很近。"
+    },
+    "moments": {
+      "en": "Completed in 2025, it was Belgium’s first new football stadium since Ghent’s arena of 2013.",
+      "zh": "球場於2025年完工，是自2013年根特新球場以來比利時首座全新足球場。"
+    },
+    "homeTeam": {
+      "en": "RAAL La Louvière play here, only a few dozen metres from their former home.",
+      "zh": "RAAL拉路維爾以此為主場，距離舊家僅數十公尺，球迷的足跡幾乎不必改變。"
+    },
+    "visiting": {
+      "en": "Entrances to three stands face the Tivoli hospital near Rue Max Buset, while the business stand is reached from Avenue Saint-Maur-des-Fossés.",
+      "zh": "三座看臺入口面向 Tivoli 醫院、近 Max Buset 街口；商務看臺則由 Saint-Maur-des-Fossés 大道進場。"
+    }
+  }
+}

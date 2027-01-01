@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-st-mirren-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/St_Mirren_Park"
+  ],
+  "claims": [
+    {
+      "text": "Opened in 2009, the stadium replaced Love Street and is the club’s sixth home.",
+      "url": "https://en.wikipedia.org/wiki/St_Mirren_Park"
+    },
+    {
+      "text": "Talks with retailers about redeveloping the old site began in January 2003.",
+      "url": "https://en.wikipedia.org/wiki/St_Mirren_Park"
+    },
+    {
+      "text": "It has carried sponsor names including the Paisley 2021 Stadium, marking the year the club became majority fan-owned, and the Marbill Coaches Stadium.",
+      "url": "https://en.wikipedia.org/wiki/St_Mirren_Park"
+    },
+    {
+      "text": "The opening match set a record of 7,542, beaten only in May 2019 when 7,732 watched a play-off against Dundee United.",
+      "url": "https://en.wikipedia.org/wiki/St_Mirren_Park"
+    },
+    {
+      "text": "St Mirren play their home matches here, a club whose supporters now hold a central role in its ownership.",
+      "url": "https://en.wikipedia.org/wiki/St_Mirren_Park"
+    },
+    {
+      "text": "The stadium is in Paisley, just west of Glasgow.",
+      "url": "https://en.wikipedia.org/wiki/St_Mirren_Park"
+    },
+    {
+      "text": "It is a compact, easy ground to visit.",
+      "url": "https://en.wikipedia.org/wiki/St_Mirren_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Opened in 2009, the stadium replaced Love Street and is the club’s sixth home. Talks with retailers about redeveloping the old site began in January 2003.",
+      "zh": "球場2009年啟用，接替 Love Street，是球會第六個主場；2003年1月起與零售商商討開發舊址。"
+    },
+    "architecture": {
+      "en": "It has carried sponsor names including the Paisley 2021 Stadium, marking the year the club became majority fan-owned, and the Marbill Coaches Stadium.",
+      "zh": "冠名包括紀念2021年球迷取得多數股權的 Paisley 2021，以及現行的 Marbill Coaches Stadium。"
+    },
+    "moments": {
+      "en": "The opening match set a record of 7,542, beaten only in May 2019 when 7,732 watched a play-off against Dundee United.",
+      "zh": "啟用賽創下7,542人紀錄，直到2019年5月對鄧迪聯的附加賽以7,732人才刷新。"
+    },
+    "homeTeam": {
+      "en": "St Mirren play their home matches here, a club whose supporters now hold a central role in its ownership.",
+      "zh": "聖美倫以此為主場，球迷持股讓這支球隊與社區的連結格外緊密。"
+    },
+    "visiting": {
+      "en": "The stadium is in Paisley, just west of Glasgow. It is a compact, easy ground to visit.",
+      "zh": "球場位於格拉斯哥西側的佩斯利鎮，規模緊湊，從格拉斯哥前往很方便。"
+    }
+  }
+}

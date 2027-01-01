@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-elland-road",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Elland_Road"
+  ],
+  "claims": [
+    {
+      "text": "The site beside the road to Elland was owned by Bentley’s Brewery and known as the Old Peacock Ground after a pub opposite, which is where the Peacocks nickname comes from.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "Leeds United have played here since their formation in 1919.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "Four stands surround the pitch: the Don Revie (North), Jack Charlton (East), Norman Hunter (South) and John Charles (West).",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "The North Stand is also known as the Kop.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "Elland Road was one of eight venues for Euro 96 and has hosted England internationals and FA Cup semi-finals.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "Rugby league has also staged internationals and cup finals here.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "Leeds United have never had another home.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "Rugby league clubs Holbeck and Hunslet also used the ground at different periods.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "The stadium is in Beeston, south of Leeds city centre, at the foot of Beeston Hill beside the A643.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    },
+    {
+      "text": "The road link makes it easy to find, but matchday traffic builds quickly.",
+      "url": "https://en.wikipedia.org/wiki/Elland_Road"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The site beside the road to Elland was owned by Bentley’s Brewery and known as the Old Peacock Ground after a pub opposite, which is where the Peacocks nickname comes from. Leeds United have played here since their formation in 1919.",
+      "zh": "這塊通往埃蘭道路旁的土地原屬 Bentley 啤酒廠，因對面酒館而稱為「老孔雀球場」，球隊「孔雀」綽號由此而來。利茲聯自1919年成立起即在此比賽。"
+    },
+    "architecture": {
+      "en": "Four stands surround the pitch: the Don Revie (North), Jack Charlton (East), Norman Hunter (South) and John Charles (West). The North Stand is also known as the Kop.",
+      "zh": "四面看臺分別以球會名人命名：北看臺 Don Revie、東看臺 Jack Charlton、南看臺 Norman Hunter 與西看臺 John Charles，其中北看臺又稱 Kop。"
+    },
+    "moments": {
+      "en": "Elland Road was one of eight venues for Euro 96 and has hosted England internationals and FA Cup semi-finals. Rugby league has also staged internationals and cup finals here.",
+      "zh": "艾蘭路是1996年歐洲國家盃八座比賽場地之一，舉辦過英格蘭代表隊賽事與足總盃準決賽；聯盟式橄欖球的國際賽與盃賽決賽也曾在此上演。"
+    },
+    "homeTeam": {
+      "en": "Leeds United have never had another home. Rugby league clubs Holbeck and Hunslet also used the ground at different periods.",
+      "zh": "利茲聯建隊以來從未換過主場。聯盟式橄欖球隊 Holbeck 與 Hunslet 也曾在不同時期借用這座球場。"
+    },
+    "visiting": {
+      "en": "The stadium is in Beeston, south of Leeds city centre, at the foot of Beeston Hill beside the A643. The road link makes it easy to find, but matchday traffic builds quickly.",
+      "zh": "球場位於利茲市中心以南的 Beeston 區，坐落 Beeston Hill 山腳、A643公路旁。路線好認，但比賽日車流增加很快，宜提早出發。"
+    }
+  }
+}

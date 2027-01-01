@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-stadio-olimpico",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+  ],
+  "claims": [
+    {
+      "text": "Construction in the Foro Italico began in 1928 under Enrico Del Debbio, with an expansion by Luigi Moretti in 1937.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "The completed stadium was inaugurated on 17 May 1953 with Italy against Hungary.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "Once able to hold over 100,000 and nicknamed the Stadium of the Hundred Thousand, it is now Rome’s largest sports venue and second in Italy only to San Siro.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "Sport e Salute owns it and CONI operates it.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "It took the Olimpico name in 1955 when Rome was awarded the 1960 Olympics.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "It has staged the Golden Gala athletics meeting since 1980 and Italy’s Six Nations rugby since 2012.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "Lazio and Roma both play here, sharing the ground that hosts the Derby della Capitale between the capital’s two clubs.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "The stadium is in north-western Rome within the Foro Italico sports complex.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "Derby and rugby days bring heavy traffic, so leave plenty of time.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Construction in the Foro Italico began in 1928 under Enrico Del Debbio, with an expansion by Luigi Moretti in 1937. The completed stadium was inaugurated on 17 May 1953 with Italy against Hungary.",
+      "zh": "球場位於 Foro Italico，1928年由 Del Debbio 主持動工，1937年由 Moretti 擴建；1953年5月17日以義大利對匈牙利之戰正式啟用。"
+    },
+    "architecture": {
+      "en": "Once able to hold over 100,000 and nicknamed the Stadium of the Hundred Thousand, it is now Rome’s largest sports venue and second in Italy only to San Siro. Sport e Salute owns it and CONI operates it.",
+      "zh": "昔日可容納逾10萬人，有「十萬人球場」之稱；如今是羅馬最大的體育場，在義大利僅次於聖西羅，產權屬 Sport e Salute、由義大利奧會營運。"
+    },
+    "moments": {
+      "en": "It took the Olimpico name in 1955 when Rome was awarded the 1960 Olympics. It has staged the Golden Gala athletics meeting since 1980 and Italy’s Six Nations rugby since 2012.",
+      "zh": "1955年羅馬取得1960年奧運主辦權後改名奧林匹克球場；1980年起舉辦 Golden Gala 田徑賽，2012年起成為義大利橄欖球六國賽主場。"
+    },
+    "homeTeam": {
+      "en": "Lazio and Roma both play here, sharing the ground that hosts the Derby della Capitale between the capital’s two clubs.",
+      "zh": "拉齊奧與羅馬兩隊共用本場，首都德比就在這裡上演，是義大利足壇最火熱的同城對決之一。"
+    },
+    "visiting": {
+      "en": "The stadium is in north-western Rome within the Foro Italico sports complex. Derby and rugby days bring heavy traffic, so leave plenty of time.",
+      "zh": "球場位於羅馬西北部的 Foro Italico 體育園區。德比或橄欖球比賽日交通擁擠，請提早出發。"
+    }
+  }
+}

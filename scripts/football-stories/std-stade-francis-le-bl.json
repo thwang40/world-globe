@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-stade-francis-le-bl",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Stade_Francis-Le_Bl%C3%A9",
+    "https://en.wikipedia.org/wiki/Stade_Francis-Le_Blé"
+  ],
+  "claims": [
+    {
+      "text": "The Catholic youth society l’Armoricaine built the ground on the road to Quimper, and it was inaugurated on 9 February 1923 with a match against Stade Français.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Francis-Le_Bl%C3%A9"
+    },
+    {
+      "text": "Stade Brestois became tenants after its 1950 founding.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Francis-Le_Bl%C3%A9"
+    },
+    {
+      "text": "It is the largest stadium in Finistère.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Francis-Le_Bl%C3%A9"
+    },
+    {
+      "text": "Its UEFA category 2 rating means the club cannot play Champions League matches there.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Francis-Le_Bl%C3%A9"
+    },
+    {
+      "text": "The stadium is named for Francis Le Blé, a former mayor of Brest who died in 1982.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Francis-Le_Blé"
+    },
+    {
+      "text": "The club has planned a new ground near Brest Guipavas called Arkéa Park.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Francis-Le_Blé"
+    },
+    {
+      "text": "Stade Brestois 29 play here, keeping an intimate neighbourhood ground at the centre of their identity.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Francis-Le_Blé"
+    },
+    {
+      "text": "The ground is in Brest at the western tip of Brittany, on the route de Quimper.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Francis-Le_Bl%C3%A9"
+    },
+    {
+      "text": "Expect Atlantic weather and dress accordingly.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Francis-Le_Bl%C3%A9"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Catholic youth society l’Armoricaine built the ground on the road to Quimper, and it was inaugurated on 9 February 1923 with a match against Stade Français. Stade Brestois became tenants after its 1950 founding.",
+      "zh": "布雷斯特天主教青年團體 Armoricaine 在通往坎佩爾的路旁建場，1923年2月9日以對 Stade Français 的比賽啟用；1950年成立的布雷斯特體育會隨後進駐。"
+    },
+    "architecture": {
+      "en": "It is the largest stadium in Finistère. Its UEFA category 2 rating means the club cannot play Champions League matches there.",
+      "zh": "這是菲尼斯泰爾省最大的球場。由於僅屬歐足總第二級場館，球隊無法在此舉行歐冠賽事。"
+    },
+    "moments": {
+      "en": "The stadium is named for Francis Le Blé, a former mayor of Brest who died in 1982. The club has planned a new ground near Brest Guipavas called Arkéa Park.",
+      "zh": "球場以1982年辭世的前市長 Francis Le Blé 命名。球會曾規劃在 Guipavas 興建新球場 Arkéa Park。"
+    },
+    "homeTeam": {
+      "en": "Stade Brestois 29 play here, keeping an intimate neighbourhood ground at the centre of their identity.",
+      "zh": "布雷斯特29在此主場作賽，貼近社區的老球場是球隊身分認同的重要部分。"
+    },
+    "visiting": {
+      "en": "The ground is in Brest at the western tip of Brittany, on the route de Quimper. Expect Atlantic weather and dress accordingly.",
+      "zh": "球場位於布列塔尼西端的布雷斯特、坎佩爾公路旁，海洋氣候多變，請備妥衣物。"
+    }
+  }
+}

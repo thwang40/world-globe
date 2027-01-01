@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-juventus-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Juventus_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Juventus left the unpopular Stadio delle Alpi after the 2006 Winter Olympics and built a more intimate ground on its site.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    },
+    {
+      "text": "The first match, on 8 September 2011, was a friendly with Notts County, the oldest professional club in the world.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    },
+    {
+      "text": "The all-seater was the first modern football ground in Italy owned by its club and was billed as the first in the country without architectural barriers.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    },
+    {
+      "text": "Since July 2017 sponsorship has named it Allianz Stadium, and the Juventus Museum stands nearby.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    },
+    {
+      "text": "The stadium hosted the 2014 Europa League final and matches at the 2021 UEFA Nations League Finals, bringing major continental occasions to the Vallette district.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    },
+    {
+      "text": "Juventus play their home games here.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    },
+    {
+      "text": "Owning the arena gives the club control of the matchday experience in a way its previous shared and municipal grounds did not.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    },
+    {
+      "text": "The stadium is in the Vallette borough of Turin, away from the historic centre.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    },
+    {
+      "text": "Allow time for the journey out, and combine the visit with the club museum if you can.",
+      "url": "https://en.wikipedia.org/wiki/Juventus_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Juventus left the unpopular Stadio delle Alpi after the 2006 Winter Olympics and built a more intimate ground on its site. The first match, on 8 September 2011, was a friendly with Notts County, the oldest professional club in the world.",
+      "zh": "尤文圖斯在2006年都靈冬奧後告別不受球迷歡迎的阿爾卑球場，並在原址興建更貼近球場的新主場。2011年9月8日的啟用首戰，邀請全球歷史最悠久的職業球會諾茨郡同場競技。"
+    },
+    "architecture": {
+      "en": "The all-seater was the first modern football ground in Italy owned by its club and was billed as the first in the country without architectural barriers. Since July 2017 sponsorship has named it Allianz Stadium, and the Juventus Museum stands nearby.",
+      "zh": "這座全座位球場是義大利首座由球會自行擁有的現代足球場，也是國內首座無障礙設計的球場。2017年7月起冠名 Allianz Stadium，尤文圖斯博物館就設在旁邊。"
+    },
+    "moments": {
+      "en": "The stadium hosted the 2014 Europa League final and matches at the 2021 UEFA Nations League Finals, bringing major continental occasions to the Vallette district.",
+      "zh": "球場舉辦過2014年歐洲聯賽決賽與2021年歐國聯決賽圈賽事，把歐洲大型賽事帶進 Vallette 街區。"
+    },
+    "homeTeam": {
+      "en": "Juventus play their home games here. Owning the arena gives the club control of the matchday experience in a way its previous shared and municipal grounds did not.",
+      "zh": "尤文圖斯以此為主場。擁有球場讓球會能自主經營比賽日體驗，這與過去使用市政府球場的時期大不相同，也成為其他義大利球會參考的範例。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Vallette borough of Turin, away from the historic centre. Allow time for the journey out, and combine the visit with the club museum if you can.",
+      "zh": "球場位於都靈西北部的 Vallette 區，距歷史中心有一段距離。請預留交通時間，行有餘力可順道參觀球會博物館。"
+    }
+  }
+}

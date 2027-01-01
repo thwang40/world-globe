@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-est-dio-municipal-de-braga",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+  ],
+  "claims": [
+    {
+      "text": "Built in 2003 as a venue for Euro 2004, the municipally owned stadium is home to Sporting Braga.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+    },
+    {
+      "text": "A 2007 naming deal with insurer AXA added a sponsor name for a period.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+    },
+    {
+      "text": "Architect Eduardo Souto de Moura carved the south end into a hillside, earning the nickname “The Quarry”.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+    },
+    {
+      "text": "The design contributed to his Pritzker Prize.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+    },
+    {
+      "text": "It won a Chicago Athenaeum International Architecture Award in 2006 and was the most expensive of Portugal’s ten Euro 2004 stadiums.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+    },
+    {
+      "text": "SC Braga play their home matches in one of football’s most unusual settings, with rock rising behind one end.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+    },
+    {
+      "text": "The stadium is in Braga, cut into a hill on the edge of town.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+    },
+    {
+      "text": "Expect slopes on the walk in and allow time.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Municipal_de_Braga"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built in 2003 as a venue for Euro 2004, the municipally owned stadium is home to Sporting Braga. A 2007 naming deal with insurer AXA added a sponsor name for a period.",
+      "zh": "市立球場2003年為2004年歐洲盃興建，是布拉加體育會主場；2007年與保險公司 AXA 簽約後一度加上冠名。"
+    },
+    "architecture": {
+      "en": "Architect Eduardo Souto de Moura carved the south end into a hillside, earning the nickname “The Quarry”. The design contributed to his Pritzker Prize.",
+      "zh": "建築師索托·德·莫拉把南端嵌入山壁開鑿而成，因而得名「採石場」（A Pedreira）；此作也助他榮獲普立茲克建築獎。"
+    },
+    "moments": {
+      "en": "It won a Chicago Athenaeum International Architecture Award in 2006 and was the most expensive of Portugal’s ten Euro 2004 stadiums.",
+      "zh": "2006年獲芝加哥雅典娜博物館國際建築獎；它也是葡萄牙為2004年歐洲盃興建的十座球場中造價最高者。"
+    },
+    "homeTeam": {
+      "en": "SC Braga play their home matches in one of football’s most unusual settings, with rock rising behind one end.",
+      "zh": "布拉加在此主場作賽，一端看臺後方即是裸露岩壁，是足壇極為罕見的比賽場景。"
+    },
+    "visiting": {
+      "en": "The stadium is in Braga, cut into a hill on the edge of town. Expect slopes on the walk in and allow time.",
+      "zh": "球場位於布拉加市郊的山坡上，步行前往會有上下坡，建議提早出發。"
+    }
+  }
+}

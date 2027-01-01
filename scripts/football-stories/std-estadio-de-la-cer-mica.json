@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-estadio-de-la-cer-mica",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+  ],
+  "claims": [
+    {
+      "text": "The ground opened in 1923 as the Campo del Villarreal and two years later was renamed for the farmland it stood on, becoming widely known as El Madrigal.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    },
+    {
+      "text": "It now carries the Cerámica name.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    },
+    {
+      "text": "Before the 1952–53 season the pitch was enlarged to 104 by 65 metres, matching the Helsinki Olympic Stadium.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    },
+    {
+      "text": "A small covered stand came in the 1960s, followed by the southern stands in 1971–72.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    },
+    {
+      "text": "The stadium’s capacity equals roughly half the population of Vila-real, an unusual ratio for a top-flight ground.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    },
+    {
+      "text": "Since 2023 it has also hosted the reserve side, Villarreal B.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    },
+    {
+      "text": "Villarreal CF have built their rise from a small town around this ground, which has grown with them over a century.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    },
+    {
+      "text": "The stadium is in Villarreal, a town in the Valencian Community separate from the city of Valencia.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    },
+    {
+      "text": "Plan transport to the town itself.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_la_Cerámica"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The ground opened in 1923 as the Campo del Villarreal and two years later was renamed for the farmland it stood on, becoming widely known as El Madrigal. It now carries the Cerámica name.",
+      "zh": "球場於1923年以 Campo del Villarreal 之名啟用，兩年後依所在田地改稱，從此以「牧歌球場」（El Madrigal）聞名；如今名為陶瓷球場。"
+    },
+    "architecture": {
+      "en": "Before the 1952–53 season the pitch was enlarged to 104 by 65 metres, matching the Helsinki Olympic Stadium. A small covered stand came in the 1960s, followed by the southern stands in 1971–72.",
+      "zh": "1952–53賽季前，球場把場地擴大為104×65公尺，比照赫爾辛基奧運場館。1960年代增建小型有頂看臺，南側看臺則在1971–72賽季就位。"
+    },
+    "moments": {
+      "en": "The stadium’s capacity equals roughly half the population of Vila-real, an unusual ratio for a top-flight ground. Since 2023 it has also hosted the reserve side, Villarreal B.",
+      "zh": "球場容量約相當於比利亞雷亞爾全市人口的一半，在頂級聯賽中相當罕見。2023年起，預備隊比利亞雷亞爾 B 隊也在此出賽。"
+    },
+    "homeTeam": {
+      "en": "Villarreal CF have built their rise from a small town around this ground, which has grown with them over a century.",
+      "zh": "比利亞雷亞爾以這座球場為根基，從小鎮球隊一路壯大；球場也在百年間與球會一同成長。"
+    },
+    "visiting": {
+      "en": "The stadium is in Villarreal, a town in the Valencian Community separate from the city of Valencia. Plan transport to the town itself.",
+      "zh": "球場位於瓦倫西亞自治區的比利亞雷亞爾鎮，與瓦倫西亞市是不同地方。交通安排請以該鎮為目的地。"
+    }
+  }
+}

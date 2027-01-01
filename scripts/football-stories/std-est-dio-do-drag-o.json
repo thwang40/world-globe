@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-est-dio-do-drag-o",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_do_Dragão"
+  ],
+  "claims": [
+    {
+      "text": "Porto moved from the Estádio das Antas to the new stadium in 2003, ahead of its role as a Euro 2004 venue.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Dragão"
+    },
+    {
+      "text": "It cost €125 million, with part of the money from the state.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Dragão"
+    },
+    {
+      "text": "Architect Manuel Salgado designed the all-seater, and Somague built it.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Dragão"
+    },
+    {
+      "text": "To help pay, each stand originally carried sponsor names.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Dragão"
+    },
+    {
+      "text": "The UEFA category four venue staged the 2019 Nations League final and the 2021 Champions League final.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Dragão"
+    },
+    {
+      "text": "FC Porto have played here since 2003, in a ground that quickly became the setting for the club’s European nights.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Dragão"
+    },
+    {
+      "text": "The stadium has its own metro station, the main way to arrive, with lines across the city and a direct link to Francisco Sá Carneiro Airport.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Dragão"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Porto moved from the Estádio das Antas to the new stadium in 2003, ahead of its role as a Euro 2004 venue. It cost €125 million, with part of the money from the state.",
+      "zh": "波圖於2003年自舊 Antas 球場遷入，新場同時是2004年歐洲盃場地；造價1.25億歐元，部分由國家補助。"
+    },
+    "architecture": {
+      "en": "Architect Manuel Salgado designed the all-seater, and Somague built it. To help pay, each stand originally carried sponsor names.",
+      "zh": "全座位球場由建築師 Manuel Salgado 設計、Somague 公司承建；為籌措經費，各看臺最初都掛上贊助商名稱。"
+    },
+    "moments": {
+      "en": "The UEFA category four venue staged the 2019 Nations League final and the 2021 Champions League final.",
+      "zh": "這座歐足總第四級球場舉辦過2019年歐國聯決賽，以及2021年歐冠決賽。"
+    },
+    "homeTeam": {
+      "en": "FC Porto have played here since 2003, in a ground that quickly became the setting for the club’s European nights.",
+      "zh": "波圖自2003年起以「火龍球場」為家，這裡很快成為球隊歐戰之夜的舞臺。"
+    },
+    "visiting": {
+      "en": "The stadium has its own metro station, the main way to arrive, with lines across the city and a direct link to Francisco Sá Carneiro Airport.",
+      "zh": "球場有專屬地鐵站，是最主要的抵達方式，可串聯市區各線並直達 Sá Carneiro 機場。"
+    }
+  }
+}

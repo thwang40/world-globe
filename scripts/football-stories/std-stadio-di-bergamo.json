@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-stadio-di-bergamo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+  ],
+  "claims": [
+    {
+      "text": "The Bergamo ground was first named after a Fascist, Mario Brumana, a common practice in that era.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    },
+    {
+      "text": "Atalanta bought the stadium from the city in 2017.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    },
+    {
+      "text": "The original Brumana ground had two side stands holding 12,000 spectators and a running track.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    },
+    {
+      "text": "Today it carries the New Balance sponsorship, with a 120 by 70 metre field area.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    },
+    {
+      "text": "Atalanta’s first match of the 1984–85 Serie A season, a 1–1 draw with Inter, drew over 43,000, a record for the old municipal ground.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    },
+    {
+      "text": "Atalanta are the owners and resident club, with under-23 and youth sides using it at times.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    },
+    {
+      "text": "AlbinoLeffe also played here from 2003 to 2019.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    },
+    {
+      "text": "The stadium is in Bergamo in Lombardy.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    },
+    {
+      "text": "In UEFA competitions it is listed simply as the Stadio di Bergamo, so check which name appears on your ticket.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Bergamo ground was first named after a Fascist, Mario Brumana, a common practice in that era. Atalanta bought the stadium from the city in 2017.",
+      "zh": "貝加莫球場最初依當時慣例，以法西斯人士 Mario Brumana 命名。2017年亞特蘭大向市政府購下球場產權。"
+    },
+    "architecture": {
+      "en": "The original Brumana ground had two side stands holding 12,000 spectators and a running track. Today it carries the New Balance sponsorship, with a 120 by 70 metre field area.",
+      "zh": "原始 Brumana 球場設有兩座側看臺、可坐1.2萬人，並有田徑跑道。如今以 New Balance 冠名，場地面積為120×70公尺。"
+    },
+    "moments": {
+      "en": "Atalanta’s first match of the 1984–85 Serie A season, a 1–1 draw with Inter, drew over 43,000, a record for the old municipal ground.",
+      "zh": "1984–85賽季亞特蘭大首場意甲比賽1比1戰平國際米蘭，湧入逾4.3萬人，創下舊市立球場的觀眾紀錄。"
+    },
+    "homeTeam": {
+      "en": "Atalanta are the owners and resident club, with under-23 and youth sides using it at times. AlbinoLeffe also played here from 2003 to 2019.",
+      "zh": "亞特蘭大既是球場主人也是使用者，U23與青年隊偶爾在此比賽；AlbinoLeffe 於2003至2019年間也曾借用。"
+    },
+    "visiting": {
+      "en": "The stadium is in Bergamo in Lombardy. In UEFA competitions it is listed simply as the Stadio di Bergamo, so check which name appears on your ticket.",
+      "zh": "球場位於倫巴底大區的貝加莫。歐足總賽事中使用「貝加莫體育場」之名，購票時可能看到不同名稱。"
+    }
+  }
+}

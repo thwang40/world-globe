@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-est-dio-do-mar-timo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+  ],
+  "claims": [
+    {
+      "text": "The Barreiros site has had a football ground since 1927.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    },
+    {
+      "text": "A multi-purpose municipal stadium was inaugurated in 1957, and it was reconstructed for football only between 2009 and 2016.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    },
+    {
+      "text": "Local architect Couto Martins drew the plan for the 1957 arena with an athletics track.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    },
+    {
+      "text": "Floodlights came a decade later, first used on 28 May 1967.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    },
+    {
+      "text": "In 1969 the regional government renamed it Estádio do Professor Marcelo Caetano.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    },
+    {
+      "text": "Crowds once overflowed onto the running track and changing-room roof to watch.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    },
+    {
+      "text": "Club Sport Marítimo own the ground, which supporters still commonly call by its old name, the Barreiros.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    },
+    {
+      "text": "The stadium is in Funchal on the island of Madeira.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    },
+    {
+      "text": "Visitors from the mainland should plan flights as well as local transport.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Marítimo"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Barreiros site has had a football ground since 1927. A multi-purpose municipal stadium was inaugurated in 1957, and it was reconstructed for football only between 2009 and 2016.",
+      "zh": "自1927年起 Barreiros 這塊地就有球場；1957年啟用多功能市立球場，2009至2016年間大幅重建為足球專用場。"
+    },
+    "architecture": {
+      "en": "Local architect Couto Martins drew the plan for the 1957 arena with an athletics track. Floodlights came a decade later, first used on 28 May 1967.",
+      "zh": "1957年的舊場由本地建築師 Couto Martins 規劃、設有田徑跑道；十年後裝設照明，1967年5月28日首度啟用夜賽。"
+    },
+    "moments": {
+      "en": "In 1969 the regional government renamed it Estádio do Professor Marcelo Caetano. Crowds once overflowed onto the running track and changing-room roof to watch.",
+      "zh": "1969年地區政府一度改名為 Marcelo Caetano 教授球場。昔日爆滿時，觀眾甚至坐上跑道與更衣室屋頂看球。"
+    },
+    "homeTeam": {
+      "en": "Club Sport Marítimo own the ground, which supporters still commonly call by its old name, the Barreiros.",
+      "zh": "馬里迪莫擁有這座球場，球迷至今仍慣稱它的舊名「Barreiros」。"
+    },
+    "visiting": {
+      "en": "The stadium is in Funchal on the island of Madeira. Visitors from the mainland should plan flights as well as local transport.",
+      "zh": "球場位於馬德拉島首府豐沙爾，來自葡萄牙本土的球迷除市內交通外還需安排航班。"
+    }
+  }
+}

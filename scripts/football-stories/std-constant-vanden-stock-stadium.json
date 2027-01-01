@@ -1,0 +1,54 @@
+{
+  "stadiumId": "std-constant-vanden-stock-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Anderlecht put up a ground with a single wooden stand beside what became Astrid Park, and in 1918 it was named the Émile Versé Stadium after the club’s first president.",
+      "url": "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium"
+    },
+    {
+      "text": "The rebuilt stadium was inaugurated with a gala against Barcelona, and in 1992 the club won an International Olympic Committee award for sports architecture.",
+      "url": "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium"
+    },
+    {
+      "text": "The ground hosted the Euro 1972 semi-final between Hungary and the Soviet Union and several Belgian national team matches.",
+      "url": "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium"
+    },
+    {
+      "text": "RSC Anderlecht play their home games here, now under the commercial name Lotto Park, on the edge of Astrid Park.",
+      "url": "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium"
+    },
+    {
+      "text": "The stadium is at 2 avenue Théo Verbeeck in Anderlecht, Brussels.",
+      "url": "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium"
+    },
+    {
+      "text": "Visiting fans face station restrictions on Champions League nights.",
+      "url": "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Anderlecht put up a ground with a single wooden stand beside what became Astrid Park, and in 1918 it was named the Émile Versé Stadium after the club’s first president.",
+      "zh": "安德萊赫特在今阿斯特裡德公園旁建起僅有一座木看臺的球場，1918年以首任會長 Émile Versé 命名。"
+    },
+    "architecture": {
+      "en": "The rebuilt stadium was inaugurated with a gala against Barcelona, and in 1992 the club won an International Olympic Committee award for sports architecture.",
+      "zh": "改建後的球場以對巴塞隆納的慶典賽揭幕；1992年球會獲得國際奧委會運動建築獎，設計廣受肯定。"
+    },
+    "moments": {
+      "en": "The ground hosted the Euro 1972 semi-final between Hungary and the Soviet Union and several Belgian national team matches.",
+      "zh": "1972年歐洲國家盃準決賽匈牙利對蘇聯在此舉行，比利時國家隊也多次在此出賽。"
+    },
+    "homeTeam": {
+      "en": "RSC Anderlecht play their home games here, now under the commercial name Lotto Park, on the edge of Astrid Park.",
+      "zh": "安德萊赫特以此為主場，現冠名 Lotto Park，坐落阿斯特裡德公園邊緣。"
+    },
+    "visiting": {
+      "en": "The stadium is at 2 avenue Théo Verbeeck in Anderlecht, Brussels. Visiting fans face station restrictions on Champions League nights.",
+      "zh": "球場位於布魯塞爾安德萊赫特區 Théo Verbeeck 大道2號，歐冠比賽日客隊球迷有指定車站限制。"
+    }
+  }
+}

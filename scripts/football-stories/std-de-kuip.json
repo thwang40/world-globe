@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-de-kuip",
+  "sources": [
+    "https://en.wikipedia.org/wiki/De_Kuip"
+  ],
+  "claims": [
+    {
+      "text": "Feijenoord’s stadium, nicknamed De Kuip or “the Tub”, takes its name from the Rotterdam district.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    },
+    {
+      "text": "It was expanded to 69,000 in 1949 and converted to all-seating in 1994.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    },
+    {
+      "text": "Restoration and interior work in 1999 prepared it for Euro 2000.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    },
+    {
+      "text": "It was declared a Rotterdam monument on 29 October 1991.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    },
+    {
+      "text": "In 1963 Tottenham beat Atlético Madrid 5–1 here in the Cup Winners’ Cup final, becoming the first British club to win a European trophy.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    },
+    {
+      "text": "Feyenoord are the resident club, and the Dutch national team has also played here.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    },
+    {
+      "text": "Concerts, common since the late 1970s, were stopped by the city after mid-2025.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    },
+    {
+      "text": "The stadium is in the Feijenoord district of Rotterdam, south of the river.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    },
+    {
+      "text": "Plan your crossing from the city centre.",
+      "url": "https://en.wikipedia.org/wiki/De_Kuip"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Feijenoord’s stadium, nicknamed De Kuip or “the Tub”, takes its name from the Rotterdam district. It was expanded to 69,000 in 1949 and converted to all-seating in 1994.",
+      "zh": "費耶諾德球場以鹿特丹的社區命名，暱稱 De Kuip（浴盆）。1949年擴至6.9萬人，1994年改為全座位。"
+    },
+    "architecture": {
+      "en": "Restoration and interior work in 1999 prepared it for Euro 2000. It was declared a Rotterdam monument on 29 October 1991.",
+      "zh": "1999年為迎接2000年歐洲盃進行修復與內部整修；早在1991年10月29日已列為鹿特丹紀念物。"
+    },
+    "moments": {
+      "en": "In 1963 Tottenham beat Atlético Madrid 5–1 here in the Cup Winners’ Cup final, becoming the first British club to win a European trophy.",
+      "zh": "1963年歐洲盃賽冠軍盃決賽，熱刺在此5比1擊敗馬德里競技，成為首支奪得歐洲賽事冠軍的英國球隊。"
+    },
+    "homeTeam": {
+      "en": "Feyenoord are the resident club, and the Dutch national team has also played here. Concerts, common since the late 1970s, were stopped by the city after mid-2025.",
+      "zh": "費耶諾德以此為主場，荷蘭國家隊也常在此比賽。1970年代末起盛行的演唱會，市政府在2025年中後叫停。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Feijenoord district of Rotterdam, south of the river. Plan your crossing from the city centre.",
+      "zh": "球場位於鹿特丹河南岸的 Feijenoord 區，從市中心出發請規劃過河路線。"
+    }
+  }
+}

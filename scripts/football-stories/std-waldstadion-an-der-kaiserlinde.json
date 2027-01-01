@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-waldstadion-an-der-kaiserlinde",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+  ],
+  "claims": [
+    {
+      "text": "The stadium takes its name from a nearly century-old Kaiserlinde tree that was destroyed by Cyclone Niklas in March 2015.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+    },
+    {
+      "text": "Pharmaceutical company Ursapharm acquired the naming rights in November 2014.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+    },
+    {
+      "text": "The home stand was roofed after 2022, temporary steel-tube stands covered the first second-division season, and construction of a permanent new West Stand began in July 2024.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+    },
+    {
+      "text": "Promotion to the Bundesliga in 2026 meant league rules required room for at least 15,000 spectators.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+    },
+    {
+      "text": "The works were scheduled for completion by spring 2027, with a temporary permit covering gradual upgrades.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+    },
+    {
+      "text": "SV Elversberg play their home games here, and the ground’s rapid rebuilding mirrors the small club’s climb through the German divisions.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+    },
+    {
+      "text": "The stadium is in Spiesen-Elversberg, a small municipality rather than a big city.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+    },
+    {
+      "text": "Check works-related entrance changes and travel advice from the club before you go.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium takes its name from a nearly century-old Kaiserlinde tree that was destroyed by Cyclone Niklas in March 2015. Pharmaceutical company Ursapharm acquired the naming rights in November 2014.",
+      "zh": "球場名稱源自一棵近百年樹齡的「帝王椴樹」，可惜該樹在2015年3月被氣旋 Niklas 摧毀。製藥公司 Ursapharm 於2014年11月取得冠名權，球場正式名稱為 Ursapharm-Arena。"
+    },
+    "architecture": {
+      "en": "The home stand was roofed after 2022, temporary steel-tube stands covered the first second-division season, and construction of a permanent new West Stand began in July 2024.",
+      "zh": "2022年後主隊看臺加蓋屋頂；首個德乙球季以臨時鋼管看臺應急，2024年7月起動工興建永久性的新西看臺。"
+    },
+    "moments": {
+      "en": "Promotion to the Bundesliga in 2026 meant league rules required room for at least 15,000 spectators. The works were scheduled for completion by spring 2027, with a temporary permit covering gradual upgrades.",
+      "zh": "2026年升上德甲後，聯盟規定球場至少須容納1.5萬人。擴建工程預定2027年春季完成，期間以臨時許可逐步改善設施。"
+    },
+    "homeTeam": {
+      "en": "SV Elversberg play their home games here, and the ground’s rapid rebuilding mirrors the small club’s climb through the German divisions.",
+      "zh": "埃爾弗斯貝格以此為主場；球場接連改建的步伐，正呼應這支小鎮球隊在德國聯賽體系中的快速攀升。"
+    },
+    "visiting": {
+      "en": "The stadium is in Spiesen-Elversberg, a small municipality rather than a big city. Check works-related entrance changes and travel advice from the club before you go.",
+      "zh": "球場位於施皮森－埃爾弗斯貝格，是規模不大的市鎮而非大城市。工程期間入口可能調整，出發前請查看球會的交通與進場資訊。"
+    }
+  }
+}

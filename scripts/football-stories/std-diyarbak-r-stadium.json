@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-diyarbak-r-stadium",
+  "sources": [
+    "https://tr.wikipedia.org/wiki/Diyarbak%C4%B1r_Stadyumu",
+    "https://en.wikipedia.org/wiki/Diyarbakır_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The project was discussed from around 2008 and construction began in 2014.",
+      "url": "https://tr.wikipedia.org/wiki/Diyarbak%C4%B1r_Stadyumu"
+    },
+    {
+      "text": "It opened in 2018 with the Turkish Cup final.",
+      "url": "https://tr.wikipedia.org/wiki/Diyarbak%C4%B1r_Stadyumu"
+    },
+    {
+      "text": "Built by the housing agency TOKİ for the sports ministry on about 158,000 square metres, it has a heated pitch and parking for over 2,000 cars.",
+      "url": "https://tr.wikipedia.org/wiki/Diyarbak%C4%B1r_Stadyumu"
+    },
+    {
+      "text": "Facilities include VIP lounges, restaurants, press areas and accessible parking and toilets.",
+      "url": "https://tr.wikipedia.org/wiki/Diyarbak%C4%B1r_Stadyumu"
+    },
+    {
+      "text": "Hosting a national cup final at its opening gave the city’s new stadium a high-profile start.",
+      "url": "https://en.wikipedia.org/wiki/Diyarbakır_Stadium"
+    },
+    {
+      "text": "Amed SFK use it as their primary home, bringing top-level football to the city’s Kayapınar district.",
+      "url": "https://en.wikipedia.org/wiki/Diyarbakır_Stadium"
+    },
+    {
+      "text": "The stadium is in the Kayapınar district of Diyarbakır in south-eastern Turkey.",
+      "url": "https://en.wikipedia.org/wiki/Diyarbakır_Stadium"
+    },
+    {
+      "text": "Check transport from the old city.",
+      "url": "https://en.wikipedia.org/wiki/Diyarbakır_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The project was discussed from around 2008 and construction began in 2014. It opened in 2018 with the Turkish Cup final.",
+      "zh": "球場構想約自2008年起醞釀，2014年動工，2018年以土耳其盃決賽揭幕。"
+    },
+    "architecture": {
+      "en": "Built by the housing agency TOKİ for the sports ministry on about 158,000 square metres, it has a heated pitch and parking for over 2,000 cars. Facilities include VIP lounges, restaurants, press areas and accessible parking and toilets.",
+      "zh": "由住房機構 TOKİ 為青年體育部承建，佔地約15.8萬平方公尺，設有加熱草皮與逾2,000個停車位。另有貴賓廳、餐廳、媒體區與無障礙停車位及廁所。"
+    },
+    "moments": {
+      "en": "Hosting a national cup final at its opening gave the city’s new stadium a high-profile start.",
+      "zh": "啟用即承辦全國盃賽決賽，讓迪亞巴克爾的新球場一開始便受到全國矚目。"
+    },
+    "homeTeam": {
+      "en": "Amed SFK use it as their primary home, bringing top-level football to the city’s Kayapınar district.",
+      "zh": "Amed 以此為主要主場，把頂級足球帶到迪亞巴克爾的 Kayapınar 區。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Kayapınar district of Diyarbakır in south-eastern Turkey. Check transport from the old city.",
+      "zh": "球場位於土耳其東南部迪亞巴克爾的 Kayapınar 區，從舊城前往請先查詢交通。"
+    }
+  }
+}

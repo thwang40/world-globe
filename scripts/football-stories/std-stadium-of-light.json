@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-stadium-of-light",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadium_of_Light"
+  ],
+  "claims": [
+    {
+      "text": "Sunderland considered a site beside the Nissan car plant before building on the former Monkwearmouth Colliery.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "Prince Andrew opened the new stadium on 30 July 1997, with live bands performing.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "Chairman Bob Murray chose the name to reflect the region’s coal-mining heritage, and a Davy safety lamp monument stands at the entrance.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "The stadium is all-seated.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "An earlier plan for a new Sunderland ground was shortlisted for Euro 96 but could not have been finished in time.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "The eventual stadium instead became the club’s eighth home.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "Sunderland play their home fixtures here, on ground that once employed local miners.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "The lamp at the gate links supporters to that working past.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "The stadium is in the Monkwearmouth area of Sunderland, on the former colliery site.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    },
+    {
+      "text": "Look for the Davy lamp to get your bearings at the entrance.",
+      "url": "https://en.wikipedia.org/wiki/Stadium_of_Light"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sunderland considered a site beside the Nissan car plant before building on the former Monkwearmouth Colliery. Prince Andrew opened the new stadium on 30 July 1997, with live bands performing.",
+      "zh": "桑德蘭一度考慮在日產汽車廠旁建場，最後選址 Monkwearmouth 煤礦舊址。1997年7月30日由安德魯王子主持啟用，現場並有樂團演出。"
+    },
+    "architecture": {
+      "en": "Chairman Bob Murray chose the name to reflect the region’s coal-mining heritage, and a Davy safety lamp monument stands at the entrance. The stadium is all-seated.",
+      "zh": "主席鮑伯·莫瑞以「光明」命名，呼應東北英格蘭的採煤傳統；入口處矗立一座戴維礦燈紀念碑。全場均為座席。"
+    },
+    "moments": {
+      "en": "An earlier plan for a new Sunderland ground was shortlisted for Euro 96 but could not have been finished in time. The eventual stadium instead became the club’s eighth home.",
+      "zh": "桑德蘭的早期新球場方案曾入圍1996年歐洲國家盃候選場地，但無法趕在賽前完工。後來落成的光明球場是球會史上第八個主場。"
+    },
+    "homeTeam": {
+      "en": "Sunderland play their home fixtures here, on ground that once employed local miners. The lamp at the gate links supporters to that working past.",
+      "zh": "桑德蘭在這片曾養活無數礦工的土地上出賽，門口的礦燈讓球迷在入場時仍能與昔日的勞動記憶相遇。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Monkwearmouth area of Sunderland, on the former colliery site. Look for the Davy lamp to get your bearings at the entrance.",
+      "zh": "球場位於桑德蘭的 Monkwearmouth 一帶、昔日煤礦所在地。抵達時可用入口的大型礦燈紀念碑辨認方位。"
+    }
+  }
+}

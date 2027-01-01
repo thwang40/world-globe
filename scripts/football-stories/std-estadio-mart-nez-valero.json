@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-estadio-mart-nez-valero",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was inaugurated on 8 September 1976, replacing Elche’s old Campo de Altabix of 1923.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    },
+    {
+      "text": "It is named after the club’s late president Manuel Martínez Valero.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    },
+    {
+      "text": "Architect Juan Boix Matarredona designed the ground, which is the largest sports arena in the province of Alicante.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    },
+    {
+      "text": "During the 1982 World Cup it was referred to as the Nuevo Estadio.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    },
+    {
+      "text": "On 15 June 1982 Hungary beat El Salvador 10–1 here, a record winning margin at a World Cup, before 23,000 spectators.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    },
+    {
+      "text": "The ground also staged the 2003 Copa del Rey final.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    },
+    {
+      "text": "Elche have played at the Martínez Valero since 1976, returning top-flight football to a stadium built on an international scale.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    },
+    {
+      "text": "The stadium is in the city of Elche in Alicante province, part of the Valencian Community.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    },
+    {
+      "text": "Its large footprint means it is worth checking your entrance before arrival.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Martínez_Valero"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium was inaugurated on 8 September 1976, replacing Elche’s old Campo de Altabix of 1923. It is named after the club’s late president Manuel Martínez Valero.",
+      "zh": "球場於1976年9月8日啟用，取代埃爾切自1923年起使用的舊 Altabix 球場，並以已故球會主席馬努埃爾·馬丁內斯·巴萊羅命名。"
+    },
+    "architecture": {
+      "en": "Architect Juan Boix Matarredona designed the ground, which is the largest sports arena in the province of Alicante. During the 1982 World Cup it was referred to as the Nuevo Estadio.",
+      "zh": "建築師 Juan Boix Matarredona 負責設計，這是阿利坎特省規模最大的運動場館。1982年世界盃期間，官方稱它為 Nuevo Estadio（新球場）。"
+    },
+    "moments": {
+      "en": "On 15 June 1982 Hungary beat El Salvador 10–1 here, a record winning margin at a World Cup, before 23,000 spectators. The ground also staged the 2003 Copa del Rey final.",
+      "zh": "1982年6月15日，匈牙利在此以10比1大勝薩爾瓦多，寫下世界盃最大分差紀錄之一，現場有2.3萬名觀眾。2003年國王盃決賽也在這裡舉行。"
+    },
+    "homeTeam": {
+      "en": "Elche have played at the Martínez Valero since 1976, returning top-flight football to a stadium built on an international scale.",
+      "zh": "埃爾切自1976年起以此為主場，讓西甲比賽在這座具備世界盃規格的球場上演。"
+    },
+    "visiting": {
+      "en": "The stadium is in the city of Elche in Alicante province, part of the Valencian Community. Its large footprint means it is worth checking your entrance before arrival.",
+      "zh": "球場位於瓦倫西亞自治區阿利坎特省的埃爾切市。場館占地寬廣，抵達前最好先確認入口位置。"
+    }
+  }
+}

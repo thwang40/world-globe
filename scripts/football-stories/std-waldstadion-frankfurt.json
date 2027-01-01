@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-waldstadion-frankfurt",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+  ],
+  "claims": [
+    {
+      "text": "Frankfurt’s Waldstadion opened in 1925 in a sports park laid out on a former military shooting range.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+    },
+    {
+      "text": "It was renamed Commerzbank-Arena in 2005 under a ten-year sponsorship and is currently known as Deutsche Bank Park.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+    },
+    {
+      "text": "Several upgrades culminated in a redevelopment as a football-only ground before the 2005 Confederations Cup and 2006 World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+    },
+    {
+      "text": "It has a retractable roof, and the city-owned complex also has pool, tennis and winter sports facilities.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+    },
+    {
+      "text": "The stadium was one of nine venues at the 2011 FIFA Women’s World Cup and hosted four matches, including the final.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+    },
+    {
+      "text": "It had earlier staged games at the 2006 men’s tournament.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+    },
+    {
+      "text": "Eintracht Frankfurt are the resident club, in a ground that has been part of the city’s sporting life for a century.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+    },
+    {
+      "text": "The arena has its own national rail station, Frankfurt Stadion, which makes travelling by train from the city straightforward.",
+      "url": "https://en.wikipedia.org/wiki/Waldstadion_(Frankfurt)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Frankfurt’s Waldstadion opened in 1925 in a sports park laid out on a former military shooting range. It was renamed Commerzbank-Arena in 2005 under a ten-year sponsorship and is currently known as Deutsche Bank Park.",
+      "zh": "法蘭克福的「森林球場」於1925年啟用，所在運動公園原是軍用靶場。2005年起依十年贊助協議改稱 Commerzbank-Arena，現名德意志銀行公園。"
+    },
+    "architecture": {
+      "en": "Several upgrades culminated in a redevelopment as a football-only ground before the 2005 Confederations Cup and 2006 World Cup. It has a retractable roof, and the city-owned complex also has pool, tennis and winter sports facilities.",
+      "zh": "歷經多次整建後，球場為2005年洲際國家盃與2006年世界盃改建成足球專用場，並配備可開合屋頂。市政府所有的園區另設游泳池、網球場與冬季運動館。"
+    },
+    "moments": {
+      "en": "The stadium was one of nine venues at the 2011 FIFA Women’s World Cup and hosted four matches, including the final. It had earlier staged games at the 2006 men’s tournament.",
+      "zh": "球場是2011年女子世界盃九座比賽場地之一，承辦包括決賽在內的四場比賽；此前也是2006年男子世界盃的舉辦場館。"
+    },
+    "homeTeam": {
+      "en": "Eintracht Frankfurt are the resident club, in a ground that has been part of the city’s sporting life for a century.",
+      "zh": "法蘭克福足球俱樂部以此為主場；這座球場陪伴城市的體育生活已整整一個世紀，是球隊與球迷共同的家。"
+    },
+    "visiting": {
+      "en": "The arena has its own national rail station, Frankfurt Stadion, which makes travelling by train from the city straightforward.",
+      "zh": "球場有專屬的鐵路車站 Frankfurt Stadion，直接銜接全國鐵路網，從市區搭火車前往相當方便。"
+    }
+  }
+}

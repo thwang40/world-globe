@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-stadion-an-der-alten-f-rsterei",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+  ],
+  "claims": [
+    {
+      "text": "Union Berlin’s predecessor, Union Oberschöneweide, began playing here in 1920.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "Expansion was needed in 1966 when Union won promotion to East Germany’s top flight.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "More than 2,300 supporters volunteered their labour for the 2009 redevelopment, which further expansion followed in 2013.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "It is Berlin’s largest dedicated football stadium.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "The ground is known for its annual Christmas carol singing and for the 2014 “World Cup living room”, when fans watched matches on the pitch.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "In 2023 Union moved Champions League games to the Olympiastadion to meet UEFA rules.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "The bond between 1.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "FC Union Berlin and this ground is unusually personal, since its own fans helped to build the modern version.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "The stadium is in Köpenick, in the south-east of Berlin.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    },
+    {
+      "text": "Its name, meaning “by the old forester’s house”, hints at the wooded surroundings.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_An_der_Alten_Försterei"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Union Berlin’s predecessor, Union Oberschöneweide, began playing here in 1920. Expansion was needed in 1966 when Union won promotion to East Germany’s top flight.",
+      "zh": "柏林聯的前身 Union Oberschöneweide 自1920年起在此比賽。1966年球隊升上東德頂級聯賽，球場隨之擴建。"
+    },
+    "architecture": {
+      "en": "More than 2,300 supporters volunteered their labour for the 2009 redevelopment, which further expansion followed in 2013. It is Berlin’s largest dedicated football stadium.",
+      "zh": "超過2,300名球迷義務投入改建勞動，主要工程2009年完成，2013年再度擴建。這裡是柏林規模最大的足球專用球場。"
+    },
+    "moments": {
+      "en": "The ground is known for its annual Christmas carol singing and for the 2014 “World Cup living room”, when fans watched matches on the pitch. In 2023 Union moved Champions League games to the Olympiastadion to meet UEFA rules.",
+      "zh": "球場以每年的聖誕頌歌大合唱聞名；2014年世界盃期間更化身「世界盃客廳」供球迷觀賽。2023年因歐足總規定，球隊的歐冠主場改在柏林奧林匹克球場舉行。"
+    },
+    "homeTeam": {
+      "en": "The bond between 1. FC Union Berlin and this ground is unusually personal, since its own fans helped to build the modern version.",
+      "zh": "柏林聯與球場的情感格外深厚，因為今日的樣貌有一部分正是球迷親手建造的，這在職業足壇極為少見。"
+    },
+    "visiting": {
+      "en": "The stadium is in Köpenick, in the south-east of Berlin. Its name, meaning “by the old forester’s house”, hints at the wooded surroundings.",
+      "zh": "球場位於柏林東南部的克珀尼克。名稱意為「老林務所旁」，也透露出周邊林木環繞的環境。"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "stadiumId": "std-allianz-arena",
+  "sources": [
+    "https://allianz-arena.com/en/arena/facts/general-information",
+    "https://allianz-arena.com/en/arena/facts/history/the-history-of-the-allianz-arena",
+    "https://fcbayern.com/en/club/allianz-arena",
+    "https://en.wikipedia.org/wiki/Allianz_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Foundation stone 21 October 2002; handed over 30 April 2005; original fit-out of 66,000 seats",
+      "url": "https://allianz-arena.com/en/arena/facts/general-information"
+    },
+    {
+      "text": "Official opening matches 30–31 May 2005: 1860 v Nürnberg and Bayern v Germany",
+      "url": "https://allianz-arena.com/en/arena/facts/history/the-history-of-the-allianz-arena"
+    },
+    {
+      "text": "Designed by Herzog & de Meuron; ETFE foil cushions 0.2 mm thick form roof and facade",
+      "url": "https://fcbayern.com/en/club/allianz-arena"
+    },
+    {
+      "text": "Domestic attendance 75,024; 70,000 for international matches",
+      "url": "https://allianz-arena.com/en/arena/facts/general-information"
+    },
+    {
+      "text": "Hosted 2006 World Cup opener, 2012 and 2025 Champions League finals and Euro 2024 matches",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Arena"
+    },
+    {
+      "text": "Bayern previously played at the Olympiastadion; bought 1860's 50% share in 2006",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Arena"
+    },
+    {
+      "text": "1860 Munich's tenancy ended in 2017",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Arena"
+    },
+    {
+      "text": "Fröttmaning station on U-Bahn line U6 is next to the stadium",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Munich voters backed the project in 2001, the foundation stone was laid on 21 October 2002 and the finished arena was handed over on 30 April 2005. TSV 1860 met Nürnberg in the first official match on 30 May, and Bayern played the German national team the next day. The two Munich clubs first owned it together, until Bayern bought out 1860’s half share in 2006.",
+      "zh": "慕尼黑市民公投支持興建後，球場於2002年10月21日奠基，2005年4月30日交付。5月30日慕尼黑1860對紐倫堡是首場正式比賽，翌日拜仁迎戰德國國家隊。球場起初由兩支慕尼黑球會共同持有，2006年拜仁買下1860的一半股份。"
+    },
+    "architecture": {
+      "en": "Swiss architects Herzog & de Meuron wrapped the stadium in diamond-shaped cushions of ETFE foil, each kept inflated and only 0.2 millimetres thick. The facade can be lit in different colours, turning red on Bayern nights and white for the national team. The original fit-out had 66,000 seats, and later changes allow 75,024 spectators for domestic games and 70,000 for international ones.",
+      "zh": "瑞士建築事務所 Herzog & de Meuron 以菱形 ETFE 薄膜氣墊包覆整座球場，薄膜僅厚0.2公厘並持續充氣。外牆可變換燈色，拜仁比賽時亮紅色，德國國家隊出賽時亮白色。最初設置66,000個座位，其後改裝使國內賽事可容納75,024人、國際賽事70,000人。"
+    },
+    "moments": {
+      "en": "The arena staged the opening match of the 2006 World Cup, a 4–2 German win over Costa Rica. Chelsea beat Bayern on penalties in the 2012 Champions League final on Bayern’s own pitch, and Paris Saint-Germain defeated Inter 5–0 in the 2025 final. It was also a Euro 2024 host and in 2022 staged the first regular-season NFL game played in Germany.",
+      "zh": "2006年世界盃開幕戰在此舉行，德國4比2擊敗哥斯大黎加。2012年歐冠決賽，切爾西在拜仁的主場經點球大戰奪冠；2025年決賽則由巴黎聖日耳曼5比0大勝國際米蘭。球場也承辦2024年歐洲國家盃賽事，2022年更舉辦德國首場 NFL 例行賽。"
+    },
+    "homeTeam": {
+      "en": "Bayern Munich have played here since the 2005–06 season after more than three decades at the Olympiastadion. TSV 1860 shared the arena until their lease was terminated in 2017, leaving Bayern as the sole tenant. The club’s museum, FC Bayern Erlebniswelt, has been located at the stadium since 2012.",
+      "zh": "拜仁慕尼黑在奧林匹克球場征戰三十多年後，自2005–06球季起以安聯球場為主場。慕尼黑1860曾共用場地，2017年租約終止後由拜仁獨家使用。球會博物館 FC Bayern Erlebniswelt 自2012年起設於球場內。"
+    },
+    "visiting": {
+      "en": "Take U-Bahn line U6 to Fröttmaning, then follow the gently rising esplanade that leads from the station to the entrances. Drivers can use the large multi-storey car parks beneath that esplanade, but trains avoid the post-match queue on the autobahn. The glowing facade is best seen on the approach after dark.",
+      "zh": "搭地鐵 U6 線到 Fröttmaning 站，沿著緩緩上升的步道廣場即可走到入口。步道下方設有大型立體停車場，但搭地鐵可避開賽後高速公路車潮。天黑後由車站走近，正是欣賞發光外牆的最佳角度。"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-afas-stadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/AFAS_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "AZ moved here in 2006, naming the home-end stand the Alkmaarderhouttribune after their former ground.",
+      "url": "https://en.wikipedia.org/wiki/AFAS_Stadion"
+    },
+    {
+      "text": "The stadium bears the name of a Dutch software company.",
+      "url": "https://en.wikipedia.org/wiki/AFAS_Stadion"
+    },
+    {
+      "text": "Stands include the Victorie main stand and the Ben-Side for the keenest fans.",
+      "url": "https://en.wikipedia.org/wiki/AFAS_Stadion"
+    },
+    {
+      "text": "A second-tier expansion planned for 2010 stalled when sponsor DSB Bank went bankrupt.",
+      "url": "https://en.wikipedia.org/wiki/AFAS_Stadion"
+    },
+    {
+      "text": "On 10 August 2019 part of the stadium roof collapsed, forcing AZ to play elsewhere while repairs and renovation were carried out.",
+      "url": "https://en.wikipedia.org/wiki/AFAS_Stadion"
+    },
+    {
+      "text": "AZ Alkmaar play their home matches here, and the women’s team also uses the ground for selected games.",
+      "url": "https://en.wikipedia.org/wiki/AFAS_Stadion"
+    },
+    {
+      "text": "The stadium is in Alkmaar, north of Amsterdam.",
+      "url": "https://en.wikipedia.org/wiki/AFAS_Stadion"
+    },
+    {
+      "text": "In European competitions it appears as AZ Stadion.",
+      "url": "https://en.wikipedia.org/wiki/AFAS_Stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "AZ moved here in 2006, naming the home-end stand the Alkmaarderhouttribune after their former ground. The stadium bears the name of a Dutch software company.",
+      "zh": "AZ 於2006年遷入新場，球門後一座看臺以舊主場命名為 Alkmaarderhout；球場冠名來自荷蘭軟體公司 AFAS。"
+    },
+    "architecture": {
+      "en": "Stands include the Victorie main stand and the Ben-Side for the keenest fans. A second-tier expansion planned for 2010 stalled when sponsor DSB Bank went bankrupt.",
+      "zh": "設有主看臺 Victorie 與死忠球迷所在的 Ben-Side。原定2010年加建上層的擴建案，因主要贊助商 DSB 銀行倒閉而擱置。"
+    },
+    "moments": {
+      "en": "On 10 August 2019 part of the stadium roof collapsed, forcing AZ to play elsewhere while repairs and renovation were carried out.",
+      "zh": "2019年8月10日球場屋頂部分坍塌，AZ 在修復整建期間被迫借用他場比賽。"
+    },
+    "homeTeam": {
+      "en": "AZ Alkmaar play their home matches here, and the women’s team also uses the ground for selected games.",
+      "zh": "阿爾克馬爾以此為主場，女足也在此舉行部分重要賽事，是球會的共同舞臺。"
+    },
+    "visiting": {
+      "en": "The stadium is in Alkmaar, north of Amsterdam. In European competitions it appears as AZ Stadion.",
+      "zh": "球場位於阿姆斯特丹以北的阿爾克馬爾；歐戰期間以 AZ Stadion 稱呼。"
+    }
+  }
+}

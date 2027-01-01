@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-est-dio-cidade-de-barcelos",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+  ],
+  "claims": [
+    {
+      "text": "Built in 2004, the stadium replaced the Estádio Adelino Ribeiro Novo, Gil Vicente’s home from the 1920s.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+    },
+    {
+      "text": "It was inaugurated on 30 May with a friendly against Nacional of Montevideo.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+    },
+    {
+      "text": "It is a UEFA category 3 ground, which allows European and international matches to be played there.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+    },
+    {
+      "text": "The city staged a second inauguration with a Julio Iglesias concert on 2 July 2004, which drew far fewer people than hoped.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+    },
+    {
+      "text": "Two matches of the 2006 European Under-21 Championship followed.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+    },
+    {
+      "text": "Gil Vicente play their home matches here, moving into a modern ground after decades at their old address.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+    },
+    {
+      "text": "The stadium is in Barcelos, a town in northern Portugal.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+    },
+    {
+      "text": "Give yourself time to get there on match day.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cidade_de_Barcelos"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built in 2004, the stadium replaced the Estádio Adelino Ribeiro Novo, Gil Vicente’s home from the 1920s. It was inaugurated on 30 May with a friendly against Nacional of Montevideo.",
+      "zh": "球場2004年建成，取代吉爾維森特自1920年代起使用的舊場；同年5月30日以對蒙特維多 Nacional 的友誼賽啟用。"
+    },
+    "architecture": {
+      "en": "It is a UEFA category 3 ground, which allows European and international matches to be played there.",
+      "zh": "球場取得歐足總第三級認證，可承辦歐戰與國際賽事，在中小型城市球場中規格不俗。"
+    },
+    "moments": {
+      "en": "The city staged a second inauguration with a Julio Iglesias concert on 2 July 2004, which drew far fewer people than hoped. Two matches of the 2006 European Under-21 Championship followed.",
+      "zh": "市政府在2004年7月2日以胡立歐演唱會舉行「第二次啟用」，人潮卻遠不如預期；其後承辦兩場2006年 U21 歐錦賽。"
+    },
+    "homeTeam": {
+      "en": "Gil Vicente play their home matches here, moving into a modern ground after decades at their old address.",
+      "zh": "吉爾維森特在老家征戰數十年後遷入新場，以此作為葡超主場，展開球會新頁。"
+    },
+    "visiting": {
+      "en": "The stadium is in Barcelos, a town in northern Portugal. Give yourself time to get there on match day.",
+      "zh": "球場位於葡萄牙北部的巴塞盧什，比賽日前往請預留充裕時間。"
+    }
+  }
+}

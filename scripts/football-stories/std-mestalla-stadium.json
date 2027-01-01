@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-mestalla-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Mestalla opened on 20 May 1923 and is named after a historic irrigation channel developed in Moorish times that once ran outside the south stand.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    },
+    {
+      "text": "It has been the oldest stadium in La Liga since January 2020.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    },
+    {
+      "text": "War damage once left little more than the shell, with no terraces and a wrecked grandstand.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    },
+    {
+      "text": "From 1969 it was called Estadio Luis Casanova after a club president, and new club offices followed behind the numbered terraces in 1972.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    },
+    {
+      "text": "Mestalla was one of the venues of the 1982 World Cup in Spain and has staged major internationals from its early years.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    },
+    {
+      "text": "Valencia CF have played here for a century.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    },
+    {
+      "text": "It remains the largest stadium in the Valencian Community.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    },
+    {
+      "text": "The stadium is in the city of Valencia.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    },
+    {
+      "text": "Valencia has another major ground used by Levante, so make sure your route leads to Mestalla.",
+      "url": "https://en.wikipedia.org/wiki/Mestalla_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mestalla opened on 20 May 1923 and is named after a historic irrigation channel developed in Moorish times that once ran outside the south stand. It has been the oldest stadium in La Liga since January 2020.",
+      "zh": "梅斯塔利亞於1923年5月20日啟用，名稱來自摩爾人時代發展、昔日流經南看臺外的灌溉水渠。自2020年1月起，它是西甲現役最古老的球場。"
+    },
+    "architecture": {
+      "en": "War damage once left little more than the shell, with no terraces and a wrecked grandstand. From 1969 it was called Estadio Luis Casanova after a club president, and new club offices followed behind the numbered terraces in 1972.",
+      "zh": "戰爭一度使球場只剩骨架，看臺盡失、主看臺受損。1969年起以球會主席之名改稱 Luis Casanova 球場，1972年又在編號看臺後方啟用球會辦公室。"
+    },
+    "moments": {
+      "en": "Mestalla was one of the venues of the 1982 World Cup in Spain and has staged major internationals from its early years.",
+      "zh": "梅斯塔利亞是1982年西班牙世界盃的比賽場地之一，早年起就承辦重要的國際賽事，在西班牙足球史上分量十足。"
+    },
+    "homeTeam": {
+      "en": "Valencia CF have played here for a century. It remains the largest stadium in the Valencian Community.",
+      "zh": "瓦倫西亞隊在此征戰已逾百年。這座球場至今仍是瓦倫西亞自治區容量最大的足球場。"
+    },
+    "visiting": {
+      "en": "The stadium is in the city of Valencia. Valencia has another major ground used by Levante, so make sure your route leads to Mestalla.",
+      "zh": "球場位於瓦倫西亞市區。市內另有萊萬特使用的足球場，出發前請確認路線通往梅斯塔利亞。"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-est-dio-jos-alvalade",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_José_Alvalade"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was built beside the site of the old José Alvalade, which had opened on 10 June 1956.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_José_Alvalade"
+    },
+    {
+      "text": "It is named after Sporting’s founder and first member, José Alvalade.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_José_Alvalade"
+    },
+    {
+      "text": "Tomás Taveira designed it as the centrepiece of the Alvalade XXI complex, which includes a shopping centre with cinemas, the club museum, a sports hall and a clinic.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_José_Alvalade"
+    },
+    {
+      "text": "The decision to build predated Portugal’s Euro 2004 award.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_José_Alvalade"
+    },
+    {
+      "text": "Music events ended after 2009, with AC/DC the last act, to protect the pitch.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_José_Alvalade"
+    },
+    {
+      "text": "Sporting CP play their home matches here, on the same patch of Lisbon that has long been associated with the club.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_José_Alvalade"
+    },
+    {
+      "text": "Campo Grande station on the Lisbon Metro and an adjoining bus terminal serve the stadium, making public transport easy.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_José_Alvalade"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium was built beside the site of the old José Alvalade, which had opened on 10 June 1956. It is named after Sporting’s founder and first member, José Alvalade.",
+      "zh": "現球場緊鄰舊阿爾瓦拉德球場原址興建，舊場可追溯至1956年6月10日。名稱紀念里斯本競技創辦人兼首位會員阿爾瓦拉德。"
+    },
+    "architecture": {
+      "en": "Tomás Taveira designed it as the centrepiece of the Alvalade XXI complex, which includes a shopping centre with cinemas, the club museum, a sports hall and a clinic.",
+      "zh": "建築師 Tomás Taveira 把它設計為 Alvalade XXI 園區核心，園區含影城商場、球會博物館、體育館與診所。"
+    },
+    "moments": {
+      "en": "The decision to build predated Portugal’s Euro 2004 award. Music events ended after 2009, with AC/DC the last act, to protect the pitch.",
+      "zh": "建新場的決定早於葡萄牙取得2004年歐洲盃主辦權。為保護草皮，2009年 AC/DC 演出後不再舉辦演唱會。"
+    },
+    "homeTeam": {
+      "en": "Sporting CP play their home matches here, on the same patch of Lisbon that has long been associated with the club.",
+      "zh": "里斯本競技以此為主場，延續球會在這片里斯本土地上的長年淵源。"
+    },
+    "visiting": {
+      "en": "Campo Grande station on the Lisbon Metro and an adjoining bus terminal serve the stadium, making public transport easy.",
+      "zh": "可搭里斯本地鐵至 Campo Grande 站，旁有公車總站，大眾運輸十分便利。"
+    }
+  }
+}

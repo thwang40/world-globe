@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-fir-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fir_Park"
+  ],
+  "claims": [
+    {
+      "text": "Motherwell, formed in 1886, moved to Fir Park in 1896 from Dalziel Park.",
+      "url": "https://en.wikipedia.org/wiki/Fir_Park"
+    },
+    {
+      "text": "The ground also served as Gretna’s temporary home in 2007–08.",
+      "url": "https://en.wikipedia.org/wiki/Fir_Park"
+    },
+    {
+      "text": "The ground looks unbalanced, with one large stand against three smaller ones.",
+      "url": "https://en.wikipedia.org/wiki/Fir_Park"
+    },
+    {
+      "text": "A main stand was never completed across the full length, leaving part of its frame unused.",
+      "url": "https://en.wikipedia.org/wiki/Fir_Park"
+    },
+    {
+      "text": "A Scottish Cup replay against Rangers in 1951–52 drew the record 35,632, and Motherwell went on to win the competition.",
+      "url": "https://en.wikipedia.org/wiki/Fir_Park"
+    },
+    {
+      "text": "Motherwell play their home matches here, with hospitality suites named the Centenary and Millennium Suites.",
+      "url": "https://en.wikipedia.org/wiki/Fir_Park"
+    },
+    {
+      "text": "The stadium is in Motherwell, North Lanarkshire; Motherwell railway station is about a fifteen-minute walk away.",
+      "url": "https://en.wikipedia.org/wiki/Fir_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Motherwell, formed in 1886, moved to Fir Park in 1896 from Dalziel Park. The ground also served as Gretna’s temporary home in 2007–08.",
+      "zh": "馬瑟韋爾1886年成軍，1896年由 Dalziel Park 遷至 Fir Park；2007–08賽季曾供 Gretna 暫用。"
+    },
+    "architecture": {
+      "en": "The ground looks unbalanced, with one large stand against three smaller ones. A main stand was never completed across the full length, leaving part of its frame unused.",
+      "zh": "球場外觀並不對稱：一座大看臺對三座小看臺；主看臺未能延伸全長，部分鋼架至今閒置。"
+    },
+    "moments": {
+      "en": "A Scottish Cup replay against Rangers in 1951–52 drew the record 35,632, and Motherwell went on to win the competition.",
+      "zh": "1951–52賽季蘇格蘭盃重賽對流浪者吸引35,632人紀錄，馬瑟韋爾最終奪得該屆冠軍。"
+    },
+    "homeTeam": {
+      "en": "Motherwell play their home matches here, with hospitality suites named the Centenary and Millennium Suites.",
+      "zh": "馬瑟韋爾以此為主場，主看臺內設有以「百年」與「千禧」命名的兩間招待廳。"
+    },
+    "visiting": {
+      "en": "The stadium is in Motherwell, North Lanarkshire; Motherwell railway station is about a fifteen-minute walk away.",
+      "zh": "球場位於北拉納克郡的馬瑟韋爾，火車站步行約15分鐘即可抵達。"
+    }
+  }
+}

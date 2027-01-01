@@ -41,6 +41,7 @@ jobs:
           python3 scripts/build-nhl-data.py --validate-only
           python3 scripts/merge-baseball-stories.py --validate-only
           python3 scripts/merge-basketball-stories.py --validate-only
+          python3 scripts/merge-football-stories.py --validate-only
       - name: Build
         run: npm run build
         env:

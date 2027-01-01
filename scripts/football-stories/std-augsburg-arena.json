@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-augsburg-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Augsburg_Arena"
+  ],
+  "claims": [
+    {
+      "text": "FC Augsburg played their first match in the new stadium in 2009.",
+      "url": "https://en.wikipedia.org/wiki/Augsburg_Arena"
+    },
+    {
+      "text": "It opened as the Impuls Arena, became the SGL Arena in 2011 and has been the WWK Arena since July 2015.",
+      "url": "https://en.wikipedia.org/wiki/Augsburg_Arena"
+    },
+    {
+      "text": "The ground combines seats with a large standing area, and a second construction phase could in principle enlarge it to around 49,000.",
+      "url": "https://en.wikipedia.org/wiki/Augsburg_Arena"
+    },
+    {
+      "text": "It hosted matches at the 2010 Under-20 and 2011 Women’s World Cups.",
+      "url": "https://en.wikipedia.org/wiki/Augsburg_Arena"
+    },
+    {
+      "text": "Augsburg’s 2016 Europa League tie with Liverpool earned it the nickname “Anfield of the B17 highway”.",
+      "url": "https://en.wikipedia.org/wiki/Augsburg_Arena"
+    },
+    {
+      "text": "FC Augsburg host their home matches here, and the venue has also welcomed a Germany national team fixture.",
+      "url": "https://en.wikipedia.org/wiki/Augsburg_Arena"
+    },
+    {
+      "text": "The stadium is in Augsburg, Bavaria, near the B17 road referred to in its nickname.",
+      "url": "https://en.wikipedia.org/wiki/Augsburg_Arena"
+    },
+    {
+      "text": "Check public transport and parking arrangements for the match before travelling.",
+      "url": "https://en.wikipedia.org/wiki/Augsburg_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "FC Augsburg played their first match in the new stadium in 2009. It opened as the Impuls Arena, became the SGL Arena in 2011 and has been the WWK Arena since July 2015.",
+      "zh": "奧格斯堡於2009年在新球場踢第一場比賽。啟用時名為 Impuls Arena，2011年改稱 SGL Arena，2015年7月起冠名 WWK Arena。"
+    },
+    "architecture": {
+      "en": "The ground combines seats with a large standing area, and a second construction phase could in principle enlarge it to around 49,000.",
+      "zh": "球場同時設有座席與大片站席；依原規劃，第二期工程未來可望把容量擴增至約4.9萬人。"
+    },
+    "moments": {
+      "en": "It hosted matches at the 2010 Under-20 and 2011 Women’s World Cups. Augsburg’s 2016 Europa League tie with Liverpool earned it the nickname “Anfield of the B17 highway”.",
+      "zh": "球場舉辦過2010年 U20 女子世界盃與2011年女子世界盃賽事。2016年歐洲聯賽對利物浦一役，讓它得到「B17公路旁的安菲爾德」稱號。"
+    },
+    "homeTeam": {
+      "en": "FC Augsburg host their home matches here, and the venue has also welcomed a Germany national team fixture.",
+      "zh": "奧格斯堡在此舉行主場賽事。這座球場也曾迎來一場德國國家隊比賽，是巴伐利亞施瓦本地區的足球重鎮。"
+    },
+    "visiting": {
+      "en": "The stadium is in Augsburg, Bavaria, near the B17 road referred to in its nickname. Check public transport and parking arrangements for the match before travelling.",
+      "zh": "球場位於巴伐利亞的奧格斯堡，鄰近暱稱中提到的 B17公路。前往前請查詢當日的大眾運輸與停車安排。"
+    }
+  }
+}

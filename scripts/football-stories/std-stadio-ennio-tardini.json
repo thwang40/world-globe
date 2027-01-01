@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-stadio-ennio-tardini",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Ennio_Tardini"
+  ],
+  "claims": [
+    {
+      "text": "Built in 1923 as the intended Stadio Municipale, the ground was named for Parma president Ennio Tardini, who died on 16 August that year.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Ennio_Tardini"
+    },
+    {
+      "text": "Expansion in the Parmalat era of the 1990s raised capacity from about 13,500 to 29,050, and in 2000 the ticket office moved into the entrance monuments.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Ennio_Tardini"
+    },
+    {
+      "text": "Italy’s unsuccessful bid for Euro 2016 included plans to enlarge the ground permanently to 31,397, but the tournament went elsewhere.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Ennio_Tardini"
+    },
+    {
+      "text": "Parma Calcio 1913 play here, in a ground that ranks as the second largest in Emilia-Romagna.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Ennio_Tardini"
+    },
+    {
+      "text": "The Tardini is close to the centre of Parma, between the town centre and the old city walls, making it easy to reach on foot.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Ennio_Tardini"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built in 1923 as the intended Stadio Municipale, the ground was named for Parma president Ennio Tardini, who died on 16 August that year.",
+      "zh": "球場於1923年興建，原擬稱為市立球場；帕爾馬主席恩尼奧·塔爾迪尼同年8月16日辭世，球場遂以他命名。"
+    },
+    "architecture": {
+      "en": "Expansion in the Parmalat era of the 1990s raised capacity from about 13,500 to 29,050, and in 2000 the ticket office moved into the entrance monuments.",
+      "zh": "1990年代 Parmalat 入主期間大舉擴建，容量由約1.35萬增至29,050人；2000年售票處遷入入口紀念建築。"
+    },
+    "moments": {
+      "en": "Italy’s unsuccessful bid for Euro 2016 included plans to enlarge the ground permanently to 31,397, but the tournament went elsewhere.",
+      "zh": "義大利申辦2016年歐洲盃時，曾規劃把球場永久擴至31,397人，但最終未能取得主辦權。"
+    },
+    "homeTeam": {
+      "en": "Parma Calcio 1913 play here, in a ground that ranks as the second largest in Emilia-Romagna.",
+      "zh": "帕爾馬1913以此為主場，其規模在艾米利亞－羅馬涅大區中排名第二，是地區足球重鎮。"
+    },
+    "visiting": {
+      "en": "The Tardini is close to the centre of Parma, between the town centre and the old city walls, making it easy to reach on foot.",
+      "zh": "球場緊鄰帕爾馬市中心，位於鬧區與舊城牆之間，步行前往十分方便。"
+    }
+  }
+}

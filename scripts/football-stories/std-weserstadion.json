@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-weserstadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Weserstadion"
+  ],
+  "claims": [
+    {
+      "text": "Werder Bremen’s stadium originally had an athletics track, partly removed in 2002 when the pitch was sunk by 2.1 metres and the side stands extended.",
+      "url": "https://en.wikipedia.org/wiki/Weserstadion"
+    },
+    {
+      "text": "Later work rebuilt both ends and removed the rest of the track.",
+      "url": "https://en.wikipedia.org/wiki/Weserstadion"
+    },
+    {
+      "text": "In 2004 four office towers were added behind the north stand.",
+      "url": "https://en.wikipedia.org/wiki/Weserstadion"
+    },
+    {
+      "text": "The facade was clad with photovoltaic panels and a new roof was fitted on the old supporting structure.",
+      "url": "https://en.wikipedia.org/wiki/Weserstadion"
+    },
+    {
+      "text": "A Euro 2016 qualifier against Gibraltar planned for the stadium in 2014 was moved to Nuremberg amid a dispute between the German federation and the state of Bremen over costs.",
+      "url": "https://en.wikipedia.org/wiki/Weserstadion"
+    },
+    {
+      "text": "The club takes its name from a regional word for a river peninsula, matching the setting of the ground where Werder play.",
+      "url": "https://en.wikipedia.org/wiki/Weserstadion"
+    },
+    {
+      "text": "The Weserstadion lies on the north bank of the Weser among green parks, about 2.5 kilometres from the city centre.",
+      "url": "https://en.wikipedia.org/wiki/Weserstadion"
+    },
+    {
+      "text": "It is close enough to walk from town along the river.",
+      "url": "https://en.wikipedia.org/wiki/Weserstadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Werder Bremen’s stadium originally had an athletics track, partly removed in 2002 when the pitch was sunk by 2.1 metres and the side stands extended. Later work rebuilt both ends and removed the rest of the track.",
+      "zh": "雲達不萊梅主場原設有田徑跑道，2002年下挖草皮2.1公尺並延伸長邊看臺時拆除部分；其後重建東西兩端，跑道痕跡完全消失。"
+    },
+    "architecture": {
+      "en": "In 2004 four office towers were added behind the north stand. The facade was clad with photovoltaic panels and a new roof was fitted on the old supporting structure.",
+      "zh": "2004年北看臺後方增建四座辦公塔樓；外牆鋪設太陽能光電板，並在原有支撐結構上換裝新屋頂。"
+    },
+    "moments": {
+      "en": "A Euro 2016 qualifier against Gibraltar planned for the stadium in 2014 was moved to Nuremberg amid a dispute between the German federation and the state of Bremen over costs.",
+      "zh": "原訂2014年在此舉行的歐洲盃資格賽（對直布羅陀），因德國足協與不來梅邦政府的費用爭議而移師紐倫堡。"
+    },
+    "homeTeam": {
+      "en": "The club takes its name from a regional word for a river peninsula, matching the setting of the ground where Werder play.",
+      "zh": "「Werder」在當地語言意指河中半島，球隊名稱正與主場的地理環境相呼應。"
+    },
+    "visiting": {
+      "en": "The Weserstadion lies on the north bank of the Weser among green parks, about 2.5 kilometres from the city centre. It is close enough to walk from town along the river.",
+      "zh": "球場坐落威悉河北岸、綠地環繞，距市中心約2.5公里，天氣好時可沿河岸步行前往。"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-stamford-bridge-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+  ],
+  "claims": [
+    {
+      "text": "London Athletic Club used Stamford Bridge from 1877 until 1905, when new owner Gus Mears founded Chelsea Football Club to occupy it.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    },
+    {
+      "text": "Chelsea have played their home games here ever since.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    },
+    {
+      "text": "The ground was built near the older Lillie Bridge sports ground, with Counter’s Creek once running where the railway now passes behind the East Stand.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    },
+    {
+      "text": "Major work in the 1990s turned it into a modern all-seater stadium.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    },
+    {
+      "text": "The stadium’s sporting history is unusually broad, taking in cricket, both rugby codes, speedway, greyhound racing, baseball and American football.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    },
+    {
+      "text": "Few English football grounds have seen such variety.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    },
+    {
+      "text": "Chelsea’s identity has been tied to this ground since the club’s foundation in 1905, because the team was created specifically to play here.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    },
+    {
+      "text": "Despite the Chelsea connection, the stadium is in Fulham, in the London Borough of Hammersmith and Fulham.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    },
+    {
+      "text": "A railway line runs behind the East Stand, so plan your approach from the street side shown on your ticket.",
+      "url": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "London Athletic Club used Stamford Bridge from 1877 until 1905, when new owner Gus Mears founded Chelsea Football Club to occupy it. Chelsea have played their home games here ever since.",
+      "zh": "史丹福橋自1877年起由倫敦田徑俱樂部使用，直到1905年新業主格斯·米爾斯創立切爾西足球俱樂部進駐。此後切爾西一直以這裡為主場。"
+    },
+    "architecture": {
+      "en": "The ground was built near the older Lillie Bridge sports ground, with Counter’s Creek once running where the railway now passes behind the East Stand. Major work in the 1990s turned it into a modern all-seater stadium.",
+      "zh": "球場鄰近更早的 Lillie Bridge 運動場興建，東看臺後方如今鐵路通過之處，昔日是 Counter’s Creek 溪流。1990年代的大規模改建使它成為現代化全座位球場。"
+    },
+    "moments": {
+      "en": "The stadium’s sporting history is unusually broad, taking in cricket, both rugby codes, speedway, greyhound racing, baseball and American football. Few English football grounds have seen such variety.",
+      "zh": "史丹福橋的運動史格外多元，板球、兩種橄欖球、摩托車賽道賽、賽狗、棒球與美式足球都曾在此上演，在英格蘭足球場中相當少見。"
+    },
+    "homeTeam": {
+      "en": "Chelsea’s identity has been tied to this ground since the club’s foundation in 1905, because the team was created specifically to play here.",
+      "zh": "切爾西與這座球場的關係始於1905年建隊之初：這支球隊正是為了在史丹福橋踢球而誕生，兩者的命運從此相連。"
+    },
+    "visiting": {
+      "en": "Despite the Chelsea connection, the stadium is in Fulham, in the London Borough of Hammersmith and Fulham. A railway line runs behind the East Stand, so plan your approach from the street side shown on your ticket.",
+      "zh": "雖然名為切爾西的主場，球場實際位於 Hammersmith and Fulham 行政區的富勒姆。東看臺後方緊鄰鐵路，請依門票標示的入口方向前往。"
+    }
+  }
+}

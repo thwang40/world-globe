@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-konya-metropolitan-municipality-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The stadium replaced the ageing Konya Atatürk Stadium, in use since the early 1950s, and forms part of a planned Olympic village of sports venues.",
+      "url": "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium"
+    },
+    {
+      "text": "Its rounded, undulating stands evoke the dance of the whirling dervishes, and the roof is built like a spoked wheel.",
+      "url": "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium"
+    },
+    {
+      "text": "From September 2020 an energy distributor took a three-year title deal, and the ground became known as MEDAŞ Konya Stadium.",
+      "url": "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium"
+    },
+    {
+      "text": "The wider sports park covers about 40 hectares, with a new residential area still developing around it.",
+      "url": "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium"
+    },
+    {
+      "text": "Konyaspor are the main tenants, in a venue set within a sports and recreation zone about 8 kilometres north of the centre.",
+      "url": "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium"
+    },
+    {
+      "text": "The stadium is in the Selçuklu district of Konya, north of the city centre.",
+      "url": "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium"
+    },
+    {
+      "text": "Allow time for the journey.",
+      "url": "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium replaced the ageing Konya Atatürk Stadium, in use since the early 1950s, and forms part of a planned Olympic village of sports venues.",
+      "zh": "球場取代1950年代初起使用的舊 Atatürk 球場，屬於科尼亞奧林匹克村運動園區的一部分。"
+    },
+    "architecture": {
+      "en": "Its rounded, undulating stands evoke the dance of the whirling dervishes, and the roof is built like a spoked wheel.",
+      "zh": "圓形起伏的看臺呼應旋轉舞僧之舞，屋頂採輻條車輪結構，向科尼亞的傳統致敬。"
+    },
+    "moments": {
+      "en": "From September 2020 an energy distributor took a three-year title deal, and the ground became known as MEDAŞ Konya Stadium. The wider sports park covers about 40 hectares, with a new residential area still developing around it.",
+      "zh": "2020年9月起能源公司簽下三年冠名，球場一度稱為 MEDAŞ 科尼亞球場。整個運動公園佔地約40公頃，周邊新住宅區仍在發展。"
+    },
+    "homeTeam": {
+      "en": "Konyaspor are the main tenants, in a venue set within a sports and recreation zone about 8 kilometres north of the centre.",
+      "zh": "科尼亞體育是主要使用者，球場位於市中心以北約8公里的運動休閒區。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Selçuklu district of Konya, north of the city centre. Allow time for the journey.",
+      "zh": "球場位於科尼亞主要城區 Selçuklu，從市中心北上請預留路程。"
+    }
+  }
+}
