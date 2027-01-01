@@ -9,8 +9,8 @@ DETAILS = {
         ),
         "historyZh": (
             "克拉克上校向邱吉爾家族後裔租地，並參考葉森與隆尚設計路易斯維爾賽道。"
-            "肯塔基打吡很快成為美國三冠軍第一關。"
-            "雙塔看台至今仍是肯塔基賽馬文化的象徵地標。"
+            "肯塔基德比很快成為美國三冠王第一關。"
+            ""
         ),
         "architectureEn": (
             "The Twin Spires atop the grandstand date to 1895. "
@@ -19,8 +19,8 @@ DETAILS = {
         ),
         "architectureZh": (
             "1895年建成的雙塔矗立在主看台上方。"
-            "主跑道為一哩泥地，打吡賽程為一又四分之一哩。"
-            "打吡日總入場人數可超過15萬觀眾。"
+            "主跑道為一哩泥地，德比賽程為一又四分之一哩。"
+            "德比日總入場人數可超過15萬觀眾。"
         ),
         "momentsEn": (
             "Secretariat's 1973 Derby record still anchors Triple Crown lore. "
@@ -28,8 +28,8 @@ DETAILS = {
             "The garland of roses tradition began in 1896."
         ),
         "momentsZh": (
-            "Secretariat於1973年締造至今仍被稱道的打吡時間。"
-            "美國法老與公正不阿分別在近代完成三冠偉業，首關皆在邱吉爾唐斯取勝。"
+            "Secretariat於1973年締造至今仍被稱道的德比時間。"
+            "美國法老與 Justify 分別在近代完成三冠王偉業，首關皆在邱吉爾唐斯取勝。"
             "1896年起優勝馬匹會披上玫瑰毯，成為賽事象徵。"
         ),
         "teamEn": (
@@ -37,16 +37,16 @@ DETAILS = {
             "The spring meeting bundles the Oaks and Derby on the first weekend of May."
         ),
         "teamZh": (
-            "邱吉爾唐斯公司營運賽道並主辦打吡週賽期。"
-            "每年5月第一個週末的橡樹大賽與打吡大賽是春季核心賽事。"
+            "邱吉爾唐斯公司營運賽道並主辦德比週賽期。"
+            "每年5月第一個週末的橡樹大賽與德比大賽是春季核心賽事。"
         ),
         "visitEn": (
             "Derby Museum and tours run beside the track on non-racedays. "
             "Public transport and shuttle plans expand sharply for the first Saturday in May."
         ),
         "visitZh": (
-            "非賽日可參觀打吡博物館並參加園內導覽。"
-            "5月第一個週六前後大眾運輸與接駁班次會加密，前往邱吉爾唐斯宜提早規劃。"
+            "非賽日可參觀德比博物館並參加園內導覽。"
+            ""
         ),
         "sources": [
             "https://en.wikipedia.org/wiki/Churchill_Downs",
@@ -61,8 +61,8 @@ DETAILS = {
         ),
         "historyZh": (
             "巴爾的摩西北自十九世紀起承辦必利時中關賽事。"
-            "馬里蘭賽馬會宣佈第152屆必利時定於2027年5月23日週日回到皮姆利科。"
-            "翻新工程讓三冠軍中關持續落戶巴爾的摩。"
+            "第152屆必利時定於2027年5月23日週日回到皮姆利科舉行。"
+            ""
         ),
         "architectureEn": (
             "The compact dirt oval is nicknamed Old Hilltop. "
@@ -71,15 +71,15 @@ DETAILS = {
         ),
         "architectureZh": (
             "泥地環形跑道有老山頂的暱稱。"
-            "官網說明施工期間會增設臨時看台與招待區。"
-            "必利時週末座位規模約6萬5000人。"
+            "2027年比賽當天新會所尚未完工，預計要到2028年才完成。"
+            "2027年必利時的容納人數預計約兩萬人。"
         ),
         "momentsEn": (
             "Secretariat's 1973 Preakness and Affirmed's 1978 sweep cemented the trip from Louisville to Baltimore. "
             "Black-Eyed Susan Stakes headlines the eve card now scheduled on Saturday, 22 May 2027."
         ),
         "momentsZh": (
-            "1973年名駒祕書處與1978年雅敏的必利時勝績深化路易斯維爾至巴爾的摩的三冠敘事。"
+            "祕書處於1973年、Affirmed 於1978年在此贏得必利時錦標。"
             "2027年黑眼蘇珊錦標排在5月22日週六，為必利時前一夜的重頭戲。"
         ),
         "teamEn": (
@@ -95,8 +95,8 @@ DETAILS = {
             "Check preakness.com for 2027 construction access maps before buying seats."
         ),
         "visitZh": (
-            "皮姆利科位於帕克海茨大道一帶，必利時週巴士與共乘疏運會加強。"
-            "購票前請查 preakness.com 公佈的2027施工動線圖。"
+            "皮姆利科馬場位於巴爾的摩西北部的帕克海茨大道一帶。"
+            ""
         ),
         "sources": [
             "https://en.wikipedia.org/wiki/Pimlico_Race_Course",
@@ -113,7 +113,7 @@ DETAILS = {
         "historyZh": (
             "長島埃爾蒙特以泥地一又二分之一哩的耐力終局聞名。"
             "紐約賽馬協會2027賽曆將第159屆貝蒙錦標訂在6月5日於改建後的貝蒙公園舉行。"
-            "三冠軍征途在此見真章。"
+            ""
         ),
         "architectureEn": (
             "The redeveloped park features a new grandstand and expansive backstretch barn area. "
@@ -122,7 +122,7 @@ DETAILS = {
         ),
         "architectureZh": (
             "重建後有新主看台與寬闊的馬房區。"
-            "協會資料顯示貝蒙錦標名片賽事容量約9萬人。"
+            ""
             "園區還將承辦2027年10月的育馬者盃世界錦標賽。"
         ),
         "momentsEn": (
@@ -131,7 +131,7 @@ DETAILS = {
         ),
         "momentsZh": (
             "1973年名駒祕書處以31個馬位優勢奪冠，仍是貝蒙傳奇。"
-            "1978年雅敏在此力拒雅達完成三冠。"
+            "1978年 Affirmed 在此擊敗 Alydar，完成三冠王。"
         ),
         "teamEn": (
             "NYRA operates Belmont with Aqueduct and Saratoga on the circuit. "
@@ -147,7 +147,7 @@ DETAILS = {
         ),
         "visitZh": (
             "長島鐵路貝蒙公園站在賽日服務馬場。"
-            "2027貝蒙節門票可於 belmontstakes.com 經 Ticketmaster 購買。"
+            ""
         ),
         "sources": [
             "https://en.wikipedia.org/wiki/Belmont_Park",
@@ -181,8 +181,8 @@ DETAILS = {
             "Enable and Found thrilled Paris crowds before international raiders continued the trend."
         ),
         "momentsZh": (
-            "翠麗在2013與2014年連奪凱旋門。"
-            "Enable 與 Found 在巴黎寫下經典，之後海外強駒持續來襲。"
+            "卓芙在2013年與2014年連奪凱旋門大賽。"
+            ""
         ),
         "teamEn": (
             "France Galop owns the Paris circuit with Chantilly operations. "
@@ -213,7 +213,7 @@ DETAILS = {
         ),
         "historyZh": (
             "葉森山坡的賽馬紀錄可追溯到17世紀。"
-            "1780年起打吡大賽在一又二分之一哩草地舉行。"
+            "1780年起德比大賽在一又二分之一哩草地舉行。"
             "六月賽日結合經典賽與內場盛會傳統。"
         ),
         "architectureEn": (
@@ -224,7 +224,7 @@ DETAILS = {
         "architectureZh": (
             "塔坦漢彎道在左向跑道末段上坡。"
             "臨時看台與山坡觀賽區讓入場人數突破10萬。"
-            "葉森唐斯火車站在打吡日加班服務倫敦南來客流。"
+            "葉森唐斯火車站在德比日加班服務倫敦南來客流。"
         ),
         "momentsEn": (
             "Shergar's 10-length 1981 Derby and Galileo's 2001 triumph headline modern lore. "
@@ -239,7 +239,7 @@ DETAILS = {
             "Derby and Oaks share the historic downs in early June."
         ),
         "teamZh": (
-            "賽馬會在六月初於葉森馬場舉辦打吡與橡樹兩項經典賽。"
+            "賽馬會在六月初於葉森馬場舉辦德比與橡樹兩項經典賽。"
             "Arena Racing Company 協助現場營運。"
         ),
         "visitEn": (
@@ -248,7 +248,7 @@ DETAILS = {
         ),
         "visitZh": (
             "六月第一個週六南方鐵路會加開往葉森唐斯的列車。"
-            "山坡野餐區門票往往提前售罄，規劃行程宜搶先。"
+            ""
         ),
         "sources": [
             "https://en.wikipedia.org/wiki/Epsom_Downs_Racecourse",
@@ -281,8 +281,8 @@ DETAILS = {
             "Yeats won five Ascot Gold Cups between 2004 and 2009."
         ),
         "momentsZh": (
-            "2012年範高爾於女皇安妮錦標開啟無敗皇家賽期。"
-            "伊士在2004至2009年五奪雅士谷金盃。"
+            "範高爾在2012年皇家雅士谷首日以十一個馬位之差贏得女皇安妮錦標。"
+            "Yeats 在2006年至2009年連續四次奪得雅士谷金盃。"
         ),
         "teamEn": (
             "Ascot Racecourse Ltd operates the venue under Crown lease. "
@@ -298,7 +298,7 @@ DETAILS = {
         ),
         "visitZh": (
             "大西部鐵路停靠雅士谷站，步行即可進場。"
-            "御苑通行證需提早申請，週六大眾門票也經常售完。"
+            "御苑是皇家雅士谷衣著規定最嚴格的區域。"
         ),
         "sources": [
             "https://en.wikipedia.org/wiki/Ascot_Racecourse",
@@ -314,7 +314,7 @@ DETAILS = {
         "historyZh": (
             "馬勒河濱賽道承載澳洲春季賽馬傳統。"
             "維多利亞賽馬俱樂部在11月第一個週二舉行3200公尺墨爾本盃。"
-            "山坡上祭典氣氛與長途賽傳統並存。"
+            ""
         ),
         "architectureEn": (
             "The hill infield hosts picnics while the Straight Six chute handles sprints. "
@@ -323,7 +323,7 @@ DETAILS = {
         ),
         "architectureZh": (
             "內場山坡是野餐派對區，直線六段短途賽道處理快操賽。"
-            "會員看台俯瞰賽事，部分年份盃賽改在傍晚開跑。"
+            "會員看台俯瞰賽道。"
             "四日賀典總入場可超過10萬人。"
         ),
         "momentsEn": (
@@ -331,15 +331,15 @@ DETAILS = {
             "Phar Lap's 1930 Cup and Michelle Payne's 2015 ride broadened the myth."
         ),
         "momentsZh": (
-            "美麗天后在2003至2005年完成墨爾本盃三連霸。"
-            "快搏與2015年佩妮的勝仗延展賽事傳說。"
+            "戴花在2003年至2005年完成墨爾本盃三連霸。"
+            "2015年 Prince of Penzance 由蜜雪兒·佩恩策騎奪冠，她成為首位勝出墨爾本盃的女騎師。"
         ),
         "teamEn": (
             "Victoria Racing Club owns Flemington and stages Derby Day on the Saturday before the Cup. "
             "Spring Carnival cards include the Cox Plate week elsewhere but Cup Tuesday anchors here."
         ),
         "teamZh": (
-            "維多利亞賽馬俱樂部擁有費明頓並在盃賽前的週六舉行打吡日。"
+            "維多利亞賽馬俱樂部擁有費明頓並在盃賽前的週六舉行德比日。"
             "春季嘉年華以墨爾本盃週二為高潮。"
         ),
         "visitEn": (
@@ -348,7 +348,7 @@ DETAILS = {
         ),
         "visitZh": (
             "墨爾本市中心電車在盃賽週加強往費明頓班次。"
-            "場畔舉辦 Field 時裝大賽，賽事與社交同樣熱鬧。"
+            "盃賽日期間場內會舉辦 Field 時裝大賽。"
         ),
         "sources": [
             "https://en.wikipedia.org/wiki/Flemington_Racecourse",
@@ -363,7 +363,7 @@ DETAILS = {
         ),
         "historyZh": (
             "府中是日本中央競馬會在東京近郊的旗艦賽場。"
-            "五月下旬的東京優駿是日本三歲打吡。"
+            "五月下旬的東京優駿是日本三歲德比。"
             "十一月日本盃則迎戰全球中距離強駿。"
         ),
         "architectureEn": (
@@ -373,7 +373,7 @@ DETAILS = {
         ),
         "architectureZh": (
             "2007年富士島看台俯瞰草地跑道。"
-            "資料顯示容量約22萬3000人，屬全球最大馬場看台之一。"
+            "容量約22萬3000人。"
             "京王與JR中央線可達府中。"
         ),
         "momentsEn": (
@@ -381,8 +381,8 @@ DETAILS = {
             "Gentildonna captured back-to-back Japan Cups in 2012 and 2013."
         ),
         "momentsZh": (
-            "2005年深背景贏得東京優駿，旋即在日本盃寫下紀錄。"
-            "2012與2013年 Gentildonna 連霸日本盃。"
+            "大震撼在2005年贏得東京優駿，同年也贏得日本盃。"
+            "貴婦人在2012年與2013年連霸日本盃。"
         ),
         "teamEn": (
             "JRA schedules ten race days or more each May and November at Tokyo. "
@@ -431,8 +431,8 @@ DETAILS = {
             "Arrogate's dash from last to first in 2017 reset global dirt standards."
         ),
         "momentsZh": (
-            "2018與2019年雷雨天連奪杜拜世界盃。"
-            "2017年明辨是非自包尾追勝震撼泥地界。"
+            "雷霆夜雪在2018年與2019年連奪杜拜世界盃，是唯一兩度勝出此賽的馬匹。"
+            "阿羅格特在2017年從最後位置追前，贏得杜拜世界盃。"
         ),
         "teamEn": (
             "Dubai Racing Club under Emirates Racing Authority stages Super Saturday cards. "
@@ -448,7 +448,7 @@ DETAILS = {
         ),
         "visitZh": (
             "杜拜地鐵2020線延伸段在美丹設站，可再轉計程車。"
-            "世界盃夜國際觀光套餐宜提早預訂。"
+            ""
         ),
         "sources": [
             "https://en.wikipedia.org/wiki/Meydan_Racecourse",
@@ -481,8 +481,8 @@ DETAILS = {
             "California Spangle and Romantic Warrior continued international headline wins."
         ),
         "momentsZh": (
-            "2020年金鎗六十在沙田香港盃締造獎金紀錄。"
-            "加州星球與浪漫勇士接連在國際賽週奪冠。"
+            "金鎗六十在2020年香港國際賽事贏得香港一哩錦標。"
+            "浪漫勇士其後連續四年贏得香港盃。"
         ),
         "teamEn": (
             "Hong Kong Jockey Club operates Sha Tin and Happy Valley meetings. "
