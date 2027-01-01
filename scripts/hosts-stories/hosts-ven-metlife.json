@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-ven-metlife",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/MetLife_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "MetLife Stadium hosted the 2026 World Cup final, where Spain beat Argentina 1-0 after extra time.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The East Rutherford stadium was listed with a World Cup capacity of 80,663. FIFA announced it as the final venue on 4 February 2024.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Ferran Torres scored the extra-time winner on 19 July 2026. The United States hosted 78 matches in the tournament.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "East Rutherford staged the final of the first three-nation World Cup.",
+      "url": "https://en.wikipedia.org/wiki/MetLife_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "MetLife Stadium hosted the 2026 World Cup final, where Spain beat Argentina 1-0 after extra time.",
+      "zh": "大都會人壽體育場舉行 2026 年世界盃決賽，西班牙在延長賽以 1 比 0 擊敗阿根廷。"
+    },
+    "architecture": {
+      "en": "The East Rutherford stadium was listed with a World Cup capacity of 80,663. FIFA announced it as the final venue on 4 February 2024.",
+      "zh": "這座位於東盧瑟福的球場世界盃容量紀錄為 80663 人，國際足總在 2024 年 2 月 4 日宣佈它為決賽場館。"
+    },
+    "moments": {
+      "en": "Ferran Torres scored the extra-time winner on 19 July 2026. The United States hosted 78 matches in the tournament.",
+      "zh": "費蘭·托雷斯在 2026 年 7 月 19 日延長賽攻進致勝球。美國在該屆承辦 78 場比賽。"
+    },
+    "homeTeam": {
+      "en": "East Rutherford staged the final of the first three-nation World Cup.",
+      "zh": "東盧瑟福舉行史上第一屆三國共同主辦的世界盃決賽。"
+    },
+    "visiting": {
+      "en": "MetLife Stadium is in the Meadowlands of New Jersey, west of New York City.",
+      "zh": "大都會人壽體育場位於紐約市西方的紐澤西 Meadowlands。"
+    }
+  },
+  "nameZh": "大都會人壽體育場"
+}

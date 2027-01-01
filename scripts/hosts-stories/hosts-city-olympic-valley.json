@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-olympic-valley",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1960_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Squaw Valley, now Olympic Valley, hosted the 1960 Winter Olympics from 18 to 28 February.",
+      "url": "https://en.wikipedia.org/wiki/1960_Winter_Olympics"
+    },
+    {
+      "text": "Organisers built a compact resort with Blyth Arena for ice events. The valley had almost no prior Olympic infrastructure.",
+      "url": "https://en.wikipedia.org/wiki/1960_Winter_Olympics"
+    },
+    {
+      "text": "The 1960 Games were the first Winter Olympics televised in the United States.",
+      "url": "https://en.wikipedia.org/wiki/1960_Winter_Olympics"
+    },
+    {
+      "text": "Olympic Valley is in California's Sierra Nevada.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Squaw Valley, now Olympic Valley, hosted the 1960 Winter Olympics from 18 to 28 February.",
+      "zh": "當時稱為斯闊谷、現名奧林匹克谷的地方，在 1960 年 2 月 18 日至 28 日主辦冬季奧運。"
+    },
+    "architecture": {
+      "en": "Organisers built a compact resort with Blyth Arena for ice events. The valley had almost no prior Olympic infrastructure.",
+      "zh": "主辦單位興建布萊斯冰館等緊湊設施，當時山谷幾乎沒有奧運基礎設施。"
+    },
+    "moments": {
+      "en": "The 1960 Games were the first Winter Olympics televised in the United States.",
+      "zh": "1960 年冬奧是美國首次電視轉播的冬季奧運。"
+    },
+    "homeTeam": {
+      "en": "Olympic Valley is in California's Sierra Nevada.",
+      "zh": "奧林匹克谷位於加州內華達山脈。"
+    },
+    "visiting": {
+      "en": "The valley is west of Lake Tahoe near the California-Nevada line.",
+      "zh": "山谷位於太浩湖西方，靠近加州與內華達州界。"
+    }
+  },
+  "nameZh": "奧林匹克谷"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-antwerp",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1920_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "The 1920 Summer Olympics in Antwerp were the first after the First World War, running from 14 August to 12 September.",
+      "url": "https://en.wikipedia.org/wiki/1920_Summer_Olympics"
+    },
+    {
+      "text": "Olympisch Stadion in Antwerp was built for those Games. Sailing was split between Ostend and Amsterdam.",
+      "url": "https://en.wikipedia.org/wiki/1920_Summer_Olympics"
+    },
+    {
+      "text": "The Olympic flag with five rings flew at an Olympics for the first time in Antwerp in 1920.",
+      "url": "https://en.wikipedia.org/wiki/1920_Summer_Olympics"
+    },
+    {
+      "text": "Antwerp is Belgium's only Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The 1920 Summer Olympics in Antwerp were the first after the First World War, running from 14 August to 12 September.",
+      "zh": "安特衛普的 1920 年夏季奧運是一次大戰後首屆，賽期為 8 月 14 日至 9 月 12 日。"
+    },
+    "architecture": {
+      "en": "Olympisch Stadion in Antwerp was built for those Games. Sailing was split between Ostend and Amsterdam.",
+      "zh": "安特衛普奧林匹克體育場為該屆奧運興建，帆船則分散在奧斯坦德與阿姆斯特丹。"
+    },
+    "moments": {
+      "en": "The Olympic flag with five rings flew at an Olympics for the first time in Antwerp in 1920.",
+      "zh": "五環奧運旗在 1920 年安特衛普奧運首次於奧運會場升起。"
+    },
+    "homeTeam": {
+      "en": "Antwerp is Belgium's only Olympic host city.",
+      "zh": "安特衛普是比利時唯一的奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The 1920 stadium stands in the Kiel district south of central Antwerp.",
+      "zh": "1920 年體育場位於安特衛普市中心南方的 Kiel 區。"
+    }
+  },
+  "nameZh": "安特衛普"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-osvaldo-dibb",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+  ],
+  "claims": [
+    {
+      "text": "Asunción is scheduled to host a 2030 World Cup centenary match at Estadio Osvaldo Domínguez Dibb.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "The Olimpia stadium is Paraguay's listed centenary venue. Paraguay is a first-time World Cup host nation in 2030.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "The 2030 tournament will open with commemorative matches in Uruguay, Argentina and Paraguay.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "Asunción is Paraguay's World Cup host city.",
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Asunción is scheduled to host a 2030 World Cup centenary match at Estadio Osvaldo Domínguez Dibb.",
+      "zh": "亞松森預定在奧斯瓦爾多·多明格斯·迪布球場舉行 2030 年世界盃百年紀念賽。"
+    },
+    "architecture": {
+      "en": "The Olimpia stadium is Paraguay's listed centenary venue. Paraguay is a first-time World Cup host nation in 2030.",
+      "zh": "這座奧林匹亞主場是巴拉圭列名的百年紀念賽場館。巴拉圭在 2030 年首次成為世界盃主辦國。"
+    },
+    "moments": {
+      "en": "The 2030 tournament will open with commemorative matches in Uruguay, Argentina and Paraguay.",
+      "zh": "2030 年賽事將先在烏拉圭、阿根廷與巴拉圭舉行紀念賽。"
+    },
+    "homeTeam": {
+      "en": "Asunción is Paraguay's World Cup host city.",
+      "zh": "亞松森是巴拉圭的世界盃主辦城市。"
+    },
+    "visiting": {
+      "en": "The stadium is in Asunción, the Paraguayan capital.",
+      "zh": "球場位於巴拉圭首都亞松森。"
+    }
+  },
+  "nameZh": "奧斯瓦爾多·多明格斯·迪布球場"
+}

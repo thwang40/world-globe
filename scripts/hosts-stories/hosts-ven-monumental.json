@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-ven-monumental",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Estadio_Monumental",
+    "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Monumental hosted the 1978 World Cup final, where Argentina beat the Netherlands 3-1 after extra time.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The River Plate stadium is Buenos Aires' largest football ground. A 2030 centenary match is also scheduled there.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Mario Kempes scored twice in the 1978 final.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Buenos Aires is Argentina's World Cup host city.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Monumental hosted the 1978 World Cup final, where Argentina beat the Netherlands 3-1 after extra time.",
+      "zh": "紀念碑球場舉行 1978 年世界盃決賽，阿根廷在延長賽以 3 比 1 擊敗荷蘭。"
+    },
+    "architecture": {
+      "en": "The River Plate stadium is Buenos Aires' largest football ground. A 2030 centenary match is also scheduled there.",
+      "zh": "這座河床主場是布宜諾斯艾利斯最大的足球場，2030 年百年紀念賽也預定在此舉行。"
+    },
+    "moments": {
+      "en": "Mario Kempes scored twice in the 1978 final.",
+      "zh": "馬里奧·肯佩斯在 1978 年決賽攻進兩球。"
+    },
+    "homeTeam": {
+      "en": "Buenos Aires is Argentina's World Cup host city.",
+      "zh": "布宜諾斯艾利斯是阿根廷的世界盃主辦城市。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Belgrano neighbourhood of Buenos Aires.",
+      "zh": "球場位於布宜諾斯艾利斯的貝爾格拉諾一帶。"
+    }
+  },
+  "nameZh": "紀念碑球場"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-athens",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
+    "https://en.wikipedia.org/wiki/1896_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/2004_Summer_Olympics"
+  ],
+  "claims": [
+    {
+      "text": "Athens hosted the 1896 Summer Olympics",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "Athens hosted the 2004 Summer Olympics",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "The 1896 Games opened on 6 April 1896",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "The 2004 Games opened on 13 August 2004",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Athens staged the first modern Olympic Games in 1896, reviving the ancient festival in the Greek capital. The city returned as host in 2004, more than a century after that first edition.",
+      "zh": "雅典在 1896 年舉辦首屆現代奧運，讓古代賽會在希臘首都重現。一百多年後，雅典又在 2004 年再度成為主辦城市。"
+    },
+    "architecture": {
+      "en": "The Panathenaic Stadium, a marble horseshoe rebuilt for 1896, remains the civic landmark of those first Games. For 2004 the city added the Athens Olympic Sports Complex at Marousi.",
+      "zh": "1896 年整修的泛雅典體育場以大理石馬蹄形看台聞名，仍是首屆奧運的城市地標。2004 年則在馬魯西興建雅典奧運體育園區。"
+    },
+    "moments": {
+      "en": "Spiridon Louis won the 1896 marathon into the Panathenaic Stadium. In 2004 the Games returned to the city that had started the modern series.",
+      "zh": "斯皮里東·路易斯在 1896 年跑進泛雅典體育場奪得馬拉松金牌。2004 年奧運回到這座開啟現代奧運的城市。"
+    },
+    "homeTeam": {
+      "en": "Athens is listed twice on the Olympic host-city roll, for 1896 and 2004.",
+      "zh": "雅典在奧運主辦城市名冊上出現兩次，分別是 1896 年與 2004 年。"
+    },
+    "visiting": {
+      "en": "The Panathenaic Stadium sits in central Athens, and the 2004 complex is reached by metro toward Marousi.",
+      "zh": "泛雅典體育場位於雅典市中心，2004 年園區可搭地鐵前往馬魯西。"
+    }
+  }
+}

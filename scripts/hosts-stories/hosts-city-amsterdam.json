@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-amsterdam",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1928_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Amsterdam hosted the 1928 Summer Olympics from 28 July to 12 August, the first Games with a dedicated Olympic flame tower.",
+      "url": "https://en.wikipedia.org/wiki/1928_Summer_Olympics"
+    },
+    {
+      "text": "The Olympic Stadium designed by Jan Wils hosted athletics and the ceremonies. Football and other sports used extra city grounds.",
+      "url": "https://en.wikipedia.org/wiki/1928_Summer_Olympics"
+    },
+    {
+      "text": "Women competed in athletics at an Olympics for the first time in Amsterdam in 1928.",
+      "url": "https://en.wikipedia.org/wiki/1928_Summer_Olympics"
+    },
+    {
+      "text": "Amsterdam is the Netherlands' only Summer Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Amsterdam hosted the 1928 Summer Olympics from 28 July to 12 August, the first Games with a dedicated Olympic flame tower.",
+      "zh": "阿姆斯特丹在 1928 年 7 月 28 日至 8 月 12 日主辦夏季奧運，是首屆設置奧運聖火塔的賽會。"
+    },
+    "architecture": {
+      "en": "The Olympic Stadium designed by Jan Wils hosted athletics and the ceremonies. Football and other sports used extra city grounds.",
+      "zh": "揚·威爾斯設計的奧林匹克體育場舉行田徑與典禮，足球等項目則使用其他市區場地。"
+    },
+    "moments": {
+      "en": "Women competed in athletics at an Olympics for the first time in Amsterdam in 1928.",
+      "zh": "女子田徑在 1928 年阿姆斯特丹奧運首次列入奧運項目。"
+    },
+    "homeTeam": {
+      "en": "Amsterdam is the Netherlands' only Summer Olympic host city.",
+      "zh": "阿姆斯特丹是荷蘭唯一的夏季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The Olympic Stadium is in Amsterdam-Zuid, reachable by tram from the city centre.",
+      "zh": "奧林匹克體育場位於阿姆斯特丹南區，可從市中心搭電車前往。"
+    }
+  },
+  "nameZh": "阿姆斯特丹"
+}

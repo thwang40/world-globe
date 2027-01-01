@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-ven-centenario",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Estadio_Centenario",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Centenario hosted the 1930 World Cup final, where Uruguay beat Argentina 4-2.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The stadium was built for the 1930 tournament and named for Uruguay's constitutional centenary. Capacity for the final was listed at 68,346.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The 1930 final was the first World Cup championship match. A 2030 centenary match is scheduled at the same stadium.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Montevideo is Uruguay's World Cup host city.",
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Centenario hosted the 1930 World Cup final, where Uruguay beat Argentina 4-2.",
+      "zh": "百年紀念球場舉行 1930 年世界盃決賽，烏拉圭以 4 比 2 擊敗阿根廷。這座球場因此成為世界盃歷史的起點。"
+    },
+    "architecture": {
+      "en": "The stadium was built for the 1930 tournament and named for Uruguay's constitutional centenary. Capacity for the final was listed at 68,346.",
+      "zh": "球場為 1930 年賽事興建，以烏拉圭憲法百年命名，決賽觀眾人數紀錄為 68346 人。看台環繞球場，形成早期世界盃的經典場景。"
+    },
+    "moments": {
+      "en": "The 1930 final was the first World Cup championship match. A 2030 centenary match is scheduled at the same stadium.",
+      "zh": "1930 年決賽是史上第一場世界盃冠軍戰，2030 年百年紀念賽也預定在同一座球場舉行。烏拉圭也因此成為第一個世界盃冠軍與主辦國。"
+    },
+    "homeTeam": {
+      "en": "Montevideo is Uruguay's World Cup host city.",
+      "zh": "蒙特維多是烏拉圭的世界盃主辦城市。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Parque Batlle area of Montevideo.",
+      "zh": "球場位於蒙特維多的巴特列公園一帶。"
+    }
+  },
+  "nameZh": "百年紀念球場"
+}

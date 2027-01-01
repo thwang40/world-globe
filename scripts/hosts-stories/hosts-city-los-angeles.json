@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-los-angeles",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2028_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Los Angeles hosted the Summer Olympics in 1932 and 1984 and will host again from 14 to 30 July 2028.",
+      "url": "https://en.wikipedia.org/wiki/2028_Summer_Olympics"
+    },
+    {
+      "text": "The Los Angeles Memorial Coliseum was the main stadium in 1932 and 1984 and is planned for 2028 ceremonies with SoFi Stadium.",
+      "url": "https://en.wikipedia.org/wiki/2028_Summer_Olympics"
+    },
+    {
+      "text": "The 1932 Games introduced the Olympic Village. The 1984 Games ran without a Soviet-led boycott matching the 1980 boycott.",
+      "url": "https://en.wikipedia.org/wiki/2028_Summer_Olympics"
+    },
+    {
+      "text": "Los Angeles will become the third city to host the Summer Olympics three times.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Los Angeles hosted the Summer Olympics in 1932 and 1984 and will host again from 14 to 30 July 2028.",
+      "zh": "洛杉磯在 1932 與 1984 年主辦夏季奧運，並將於 2028 年 7 月 14 日至 30 日再度主辦。這座城市也是美國西岸最具代表性的奧運主辦地之一。"
+    },
+    "architecture": {
+      "en": "The Los Angeles Memorial Coliseum was the main stadium in 1932 and 1984 and is planned for 2028 ceremonies with SoFi Stadium.",
+      "zh": "洛杉磯紀念體育場是 1932 與 1984 年的主場館，2028 年典禮預定與 SoFi 體育場共同使用。大洛杉磯地區還會分散承辦多項比賽。"
+    },
+    "moments": {
+      "en": "The 1932 Games introduced the Olympic Village. The 1984 Games ran without a Soviet-led boycott matching the 1980 boycott.",
+      "zh": "1932 年奧運首創選手村。1984 年賽會在蘇聯陣營抵制缺席的情況下舉行。"
+    },
+    "homeTeam": {
+      "en": "Los Angeles will become the third city to host the Summer Olympics three times.",
+      "zh": "洛杉磯將成為第三座三度主辦夏季奧運的城市。"
+    },
+    "visiting": {
+      "en": "The Coliseum is in Exposition Park, south of downtown Los Angeles.",
+      "zh": "紀念體育場位於洛杉磯市中心南方的博覽會公園。"
+    }
+  },
+  "nameZh": "洛杉磯"
+}

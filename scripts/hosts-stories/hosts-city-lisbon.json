@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-lisbon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+  ],
+  "claims": [
+    {
+      "text": "Lisbon is a Portuguese host city for the 2030 World Cup, with Estádio da Luz and Estádio José Alvalade.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "Estádio da Luz is listed at about 80,000 seats after renovation plans. Portugal is co-hosting with Spain and Morocco.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "Portugal will host World Cup matches for the first time in 2030.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "Lisbon is Portugal's capital and a 2030 host city.",
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lisbon is a Portuguese host city for the 2030 World Cup, with Estádio da Luz and Estádio José Alvalade.",
+      "zh": "里斯本是葡萄牙承辦 2030 年世界盃的城市，場館包括盧斯球場與阿爾瓦拉德球場。"
+    },
+    "architecture": {
+      "en": "Estádio da Luz is listed at about 80,000 seats after renovation plans. Portugal is co-hosting with Spain and Morocco.",
+      "zh": "盧斯球場在整修計畫後容量約 80000 席。葡萄牙與西班牙、摩洛哥共同主辦。"
+    },
+    "moments": {
+      "en": "Portugal will host World Cup matches for the first time in 2030.",
+      "zh": "葡萄牙將在 2030 年首次承辦世界盃賽事。"
+    },
+    "homeTeam": {
+      "en": "Lisbon is Portugal's capital and a 2030 host city.",
+      "zh": "里斯本是葡萄牙首都，也是 2030 年主辦城市。"
+    },
+    "visiting": {
+      "en": "The two listed stadiums are in northern Lisbon.",
+      "zh": "兩座列名球場都在里斯本北區。"
+    }
+  },
+  "nameZh": "里斯本"
+}

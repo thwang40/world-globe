@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-innsbruck",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1976_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Innsbruck hosted the Winter Olympics in 1964 and 1976 after Denver withdrew from the 1976 award.",
+      "url": "https://en.wikipedia.org/wiki/1976_Winter_Olympics"
+    },
+    {
+      "text": "Bergisel hosted ski jumping, and the Olympic ice stadium served both editions.",
+      "url": "https://en.wikipedia.org/wiki/1976_Winter_Olympics"
+    },
+    {
+      "text": "The 1976 Games were awarded to Innsbruck after a Denver referendum rejected the Olympics.",
+      "url": "https://en.wikipedia.org/wiki/1976_Winter_Olympics"
+    },
+    {
+      "text": "Innsbruck is a two-time Winter Olympic host.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Innsbruck hosted the Winter Olympics in 1964 and 1976 after Denver withdrew from the 1976 award.",
+      "zh": "因斯布魯克在 1964 與 1976 年主辦冬季奧運，1976 年是在丹佛退出後接手。"
+    },
+    "architecture": {
+      "en": "Bergisel hosted ski jumping, and the Olympic ice stadium served both editions.",
+      "zh": "貝吉塞爾舉行跳台滑雪，奧運冰館則服務兩屆賽會。"
+    },
+    "moments": {
+      "en": "The 1976 Games were awarded to Innsbruck after a Denver referendum rejected the Olympics.",
+      "zh": "丹佛公投否決奧運後，1976 年賽會改由因斯布魯克主辦。"
+    },
+    "homeTeam": {
+      "en": "Innsbruck is a two-time Winter Olympic host.",
+      "zh": "因斯布魯克是兩度主辦冬季奧運的城市。"
+    },
+    "visiting": {
+      "en": "The city is the capital of Tyrol in western Austria.",
+      "zh": "這座城市是奧地利西部蒂羅爾州的首府。"
+    }
+  },
+  "nameZh": "因斯布魯克"
+}

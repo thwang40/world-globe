@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-sapporo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1972_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Sapporo hosted the 1972 Winter Olympics from 3 to 13 February, the first Winter Games in Asia.",
+      "url": "https://en.wikipedia.org/wiki/1972_Winter_Olympics"
+    },
+    {
+      "text": "The Okurayama jump and Makomanai ice venues formed the core of the Hokkaido programme.",
+      "url": "https://en.wikipedia.org/wiki/1972_Winter_Olympics"
+    },
+    {
+      "text": "Sapporo had been awarded 1940 before those Games were cancelled.",
+      "url": "https://en.wikipedia.org/wiki/1972_Winter_Olympics"
+    },
+    {
+      "text": "Sapporo is Japan's only Winter Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sapporo hosted the 1972 Winter Olympics from 3 to 13 February, the first Winter Games in Asia.",
+      "zh": "札幌在 1972 年 2 月 3 日至 13 日主辦冬季奧運，是亞洲首次舉辦冬奧。"
+    },
+    "architecture": {
+      "en": "The Okurayama jump and Makomanai ice venues formed the core of the Hokkaido programme.",
+      "zh": "大倉山跳台與真駒內冰上場館構成北海道賽程核心。"
+    },
+    "moments": {
+      "en": "Sapporo had been awarded 1940 before those Games were cancelled.",
+      "zh": "札幌曾獲 1940 年主辦權，該屆後來取消。"
+    },
+    "homeTeam": {
+      "en": "Sapporo is Japan's only Winter Olympic host city.",
+      "zh": "札幌是日本唯一的冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The city is the capital of Hokkaido, Japan's northern main island.",
+      "zh": "這座城市是日本北方北海道的首府。"
+    }
+  },
+  "nameZh": "札幌"
+}

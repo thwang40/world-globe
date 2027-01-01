@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-bmo-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/BMO_Field"
+  ],
+  "claims": [
+    {
+      "text": "BMO Field in Toronto hosted Canada's opening 2026 World Cup match on 12 June 2026.",
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    },
+    {
+      "text": "The ground was expanded from 30,000 to about 45,500 seats for the tournament. FIFA used the temporary name Toronto Stadium.",
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    },
+    {
+      "text": "Canada drew 1-1 with Bosnia and Herzegovina in its first 2026 match at BMO Field.",
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    },
+    {
+      "text": "Toronto is one of two Canadian host cities, with Vancouver.",
+      "url": "https://en.wikipedia.org/wiki/BMO_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "BMO Field in Toronto hosted Canada's opening 2026 World Cup match on 12 June 2026.",
+      "zh": "多倫多的 BMO球場在 2026 年 6 月 12 日舉行加拿大的世界盃首戰。"
+    },
+    "architecture": {
+      "en": "The ground was expanded from 30,000 to about 45,500 seats for the tournament. FIFA used the temporary name Toronto Stadium.",
+      "zh": "球場為賽事從 30000 席擴建到約 45500 席，國際足總臨時稱為多倫多體育場。"
+    },
+    "moments": {
+      "en": "Canada drew 1-1 with Bosnia and Herzegovina in its first 2026 match at BMO Field.",
+      "zh": "加拿大在 BMO 球場的 2026 年首戰與波士尼亞與赫塞哥維納 1 比 1 戰平。"
+    },
+    "homeTeam": {
+      "en": "Toronto is one of two Canadian host cities, with Vancouver.",
+      "zh": "多倫多與溫哥華是加拿大的兩座世界盃主辦城市。"
+    },
+    "visiting": {
+      "en": "BMO Field is at Exhibition Place on Toronto's waterfront.",
+      "zh": "BMO 球場位於多倫多湖濱的展覽廣場。"
+    }
+  },
+  "nameZh": "BMO球場"
+}

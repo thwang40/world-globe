@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-stockholm",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
+    "https://en.wikipedia.org/wiki/1912_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
+  ],
+  "claims": [
+    {
+      "text": "Stockholm hosted the 1912 Summer Olympics",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "Stockholm hosted equestrian events of the 1956 Games",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "The 1912 Games opened on 6 July 1912",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "1956 equestrian events ran in June because of Australian quarantine",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Stockholm hosted the 1912 Summer Olympics from 6 to 22 July. In 1956 the city separately staged the equestrian events because Australian quarantine rules blocked horses from Melbourne.",
+      "zh": "斯德哥爾摩在 1912 年 7 月 6 日至 22 日主辦夏季奧運。1956 年因澳洲檢疫規定馬匹無法進入墨爾本，馬術改在斯德哥爾摩舉行。"
+    },
+    "architecture": {
+      "en": "Stockholm Olympic Stadium, designed by Torben Grut, opened for the 1912 Games. The 1956 equestrian programme used venues in and around the Swedish capital.",
+      "zh": "托本·格魯特設計的斯德哥爾摩奧林匹克體育場為 1912 年奧運啟用。1956 年馬術則在瑞典首都及周邊場地舉行。"
+    },
+    "moments": {
+      "en": "The 1912 Games introduced electronic timing and the modern pentathlon. The 1956 Stockholm equestrian meeting had its own flame and ceremonies.",
+      "zh": "1912 年奧運引進電子計時與現代五項。1956 年斯德哥爾摩馬術賽有自己的聖火與典禮。"
+    },
+    "homeTeam": {
+      "en": "Stockholm is the only city listed as a co-host of a Summer Olympics solely for equestrian sport.",
+      "zh": "斯德哥爾摩是唯一僅因馬術而被列為夏季奧運共同主辦的城市。"
+    },
+    "visiting": {
+      "en": "Stockholm Olympic Stadium is on the island of Östermalm, a short walk from the city centre.",
+      "zh": "斯德哥爾摩奧林匹克體育場位於厄斯特馬爾姆一帶，從市中心步行可達。"
+    }
+  }
+}

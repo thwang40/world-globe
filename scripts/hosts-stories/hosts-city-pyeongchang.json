@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-pyeongchang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2018_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Pyeongchang hosted the 2018 Winter Olympics from 9 to 25 February.",
+      "url": "https://en.wikipedia.org/wiki/2018_Winter_Olympics"
+    },
+    {
+      "text": "Alpensia hosted sliding and ski jumping, while Gangneung held the ice sports.",
+      "url": "https://en.wikipedia.org/wiki/2018_Winter_Olympics"
+    },
+    {
+      "text": "North and South Korea marched together at the 2018 opening ceremony.",
+      "url": "https://en.wikipedia.org/wiki/2018_Winter_Olympics"
+    },
+    {
+      "text": "Pyeongchang was South Korea's first Winter Olympic host.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Pyeongchang hosted the 2018 Winter Olympics from 9 to 25 February.",
+      "zh": "江原道山郡在 2018 年 2 月 9 日至 25 日舉行冬季奧運。"
+    },
+    "architecture": {
+      "en": "Alpensia hosted sliding and ski jumping, while Gangneung held the ice sports.",
+      "zh": "阿爾卑西亞舉行滑行與跳台，江陵則承辦冰上項目。"
+    },
+    "moments": {
+      "en": "North and South Korea marched together at the 2018 opening ceremony.",
+      "zh": "南北韓在 2018 年開幕典禮共同進場。"
+    },
+    "homeTeam": {
+      "en": "Pyeongchang was South Korea's first Winter Olympic host.",
+      "zh": "平昌是南韓第一座冬季奧運主辦地。"
+    },
+    "visiting": {
+      "en": "The county is in Gangwon Province, east of Seoul.",
+      "zh": "平昌郡位於首爾東方的江原道。"
+    }
+  },
+  "nameZh": "平昌"
+}

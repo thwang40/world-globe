@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-melbourne",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1956_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Melbourne hosted the 1956 Summer Olympics from 22 November to 8 December, the first Games in the southern hemisphere.",
+      "url": "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
+    },
+    {
+      "text": "The Melbourne Cricket Ground was the main stadium. Equestrian events were moved to Stockholm because of quarantine.",
+      "url": "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
+    },
+    {
+      "text": "The closing ceremony introduced athletes marching together rather than by nation.",
+      "url": "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
+    },
+    {
+      "text": "Melbourne was Australia's first Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Melbourne hosted the 1956 Summer Olympics from 22 November to 8 December, the first Games in the southern hemisphere.",
+      "zh": "墨爾本在 1956 年 11 月 22 日至 12 月 8 日主辦夏季奧運，是南半球首次舉辦奧運。"
+    },
+    "architecture": {
+      "en": "The Melbourne Cricket Ground was the main stadium. Equestrian events were moved to Stockholm because of quarantine.",
+      "zh": "墨爾本板球場是主場館，馬術因檢疫規定改到斯德哥爾摩舉行。"
+    },
+    "moments": {
+      "en": "The closing ceremony introduced athletes marching together rather than by nation.",
+      "zh": "閉幕典禮首創選手不分國家一起進場。"
+    },
+    "homeTeam": {
+      "en": "Melbourne was Australia's first Olympic host city.",
+      "zh": "墨爾本是澳洲第一座奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The MCG is in Yarra Park, east of the Melbourne CBD.",
+      "zh": "墨爾本板球場位於市中心東方的亞拉公園。"
+    }
+  },
+  "nameZh": "墨爾本"
+}

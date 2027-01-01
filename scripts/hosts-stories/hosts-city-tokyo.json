@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-tokyo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2020_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Tokyo hosted the 1964 Summer Olympics and the 2020 Games, which were postponed to 23 July–8 August 2021.",
+      "url": "https://en.wikipedia.org/wiki/2020_Summer_Olympics"
+    },
+    {
+      "text": "The National Stadium was rebuilt for 2020 on the site of the 1964 stadium. Bullet trains and new venues reshaped the city for 1964.",
+      "url": "https://en.wikipedia.org/wiki/2020_Summer_Olympics"
+    },
+    {
+      "text": "Yoshinori Sakai lit the 1964 cauldron. The 2020 Games were the first Olympics postponed rather than cancelled.",
+      "url": "https://en.wikipedia.org/wiki/2020_Summer_Olympics"
+    },
+    {
+      "text": "Tokyo is a two-time Summer Olympic host.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Tokyo hosted the 1964 Summer Olympics and the 2020 Games, which were postponed to 23 July–8 August 2021.",
+      "zh": "東京主辦 1964 年夏季奧運，以及延至 2021 年 7 月 23 日至 8 月 8 日舉行的 2020 年奧運。"
+    },
+    "architecture": {
+      "en": "The National Stadium was rebuilt for 2020 on the site of the 1964 stadium. Bullet trains and new venues reshaped the city for 1964.",
+      "zh": "國立競技場在 1964 年舊址為 2020 年奧運重建。1964 年則以新幹線與新場館改變城市面貌。"
+    },
+    "moments": {
+      "en": "Yoshinori Sakai lit the 1964 cauldron. The 2020 Games were the first Olympics postponed rather than cancelled.",
+      "zh": "坂井義則點燃 1964 年聖火。2020 年奧運是史上首次延期而非取消。"
+    },
+    "homeTeam": {
+      "en": "Tokyo is a two-time Summer Olympic host.",
+      "zh": "東京是兩度主辦夏季奧運的城市。"
+    },
+    "visiting": {
+      "en": "Japan National Stadium is in Shinjuku, near Sendagaya and Kokuritsu-Kyogijo stations.",
+      "zh": "國立競技場位於新宿，鄰近千駄谷與國立競技場站。"
+    }
+  },
+  "nameZh": "東京"
+}

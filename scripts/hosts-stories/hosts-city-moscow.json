@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-moscow",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1980_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+  ],
+  "claims": [
+    {
+      "text": "Moscow hosted the 1980 Summer Olympics and the 2018 World Cup final at Luzhniki Stadium.",
+      "url": "https://en.wikipedia.org/wiki/1980_Summer_Olympics"
+    },
+    {
+      "text": "Luzhniki was the 1980 main stadium and was rebuilt for the 2018 World Cup while keeping its historic facade.",
+      "url": "https://en.wikipedia.org/wiki/1980_Summer_Olympics"
+    },
+    {
+      "text": "A United States-led boycott marked the 1980 Games. France beat Croatia 4-2 in the 2018 World Cup final.",
+      "url": "https://en.wikipedia.org/wiki/1980_Summer_Olympics"
+    },
+    {
+      "text": "Moscow appears on both the Olympic and World Cup host maps.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Moscow hosted the 1980 Summer Olympics and the 2018 World Cup final at Luzhniki Stadium.",
+      "zh": "莫斯科主辦 1980 年夏季奧運，並在盧日尼基體育場舉行 2018 年世界盃決賽。"
+    },
+    "architecture": {
+      "en": "Luzhniki was the 1980 main stadium and was rebuilt for the 2018 World Cup while keeping its historic facade.",
+      "zh": "盧日尼基是 1980 年主場館，2018 年世界盃前重建，同時保留歷史立面。"
+    },
+    "moments": {
+      "en": "A United States-led boycott marked the 1980 Games. France beat Croatia 4-2 in the 2018 World Cup final.",
+      "zh": "1980 年奧運受到美國主導的抵制。2018 年世界盃決賽法國以 4 比 2 擊敗克羅埃西亞。"
+    },
+    "homeTeam": {
+      "en": "Moscow appears on both the Olympic and World Cup host maps.",
+      "zh": "莫斯科同時出現在奧運與世界盃主辦地圖上。"
+    },
+    "visiting": {
+      "en": "Luzhniki Stadium is south-west of the Kremlin, near Vorobyovy Gory.",
+      "zh": "盧日尼基體育場位於克里姆林宮西南，鄰近麻雀山。"
+    }
+  },
+  "nameZh": "莫斯科"
+}

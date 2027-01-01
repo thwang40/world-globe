@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-wankdorf",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Wankdorf_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Wankdorf Stadium in Bern hosted the 1954 World Cup final, where West Germany beat Hungary 3-2.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The old Wankdorf ground hosted the Miracle of Bern. A later stadium on the site is now called Stadion Wankdorf.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Hungary had beaten West Germany 8-3 in the group stage before losing the final.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Bern is Switzerland's World Cup final city.",
+      "url": "https://en.wikipedia.org/wiki/Wankdorf_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Wankdorf Stadium in Bern hosted the 1954 World Cup final, where West Germany beat Hungary 3-2.",
+      "zh": "伯恩的萬克多夫球場舉行 1954 年世界盃決賽，西德以 3 比 2 擊敗匈牙利。"
+    },
+    "architecture": {
+      "en": "The old Wankdorf ground hosted the Miracle of Bern. A later stadium on the site is now called Stadion Wankdorf.",
+      "zh": "舊萬克多夫球場見證「伯恩奇蹟」，原址後來重建的球場仍稱萬克多夫。"
+    },
+    "moments": {
+      "en": "Hungary had beaten West Germany 8-3 in the group stage before losing the final.",
+      "zh": "匈牙利在小組賽以 8 比 3 擊敗西德，卻在決賽落敗。"
+    },
+    "homeTeam": {
+      "en": "Bern is Switzerland's World Cup final city.",
+      "zh": "伯恩是瑞士的世界盃決賽城市。"
+    },
+    "visiting": {
+      "en": "The Wankdorf site is in northern Bern.",
+      "zh": "萬克多夫位於伯恩北區。"
+    }
+  },
+  "nameZh": "萬克多夫球場"
+}

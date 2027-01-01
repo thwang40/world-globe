@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-vancouver",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2010_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  ],
+  "claims": [
+    {
+      "text": "Vancouver hosted the 2010 Winter Olympics and staged 2026 World Cup matches at BC Place.",
+      "url": "https://en.wikipedia.org/wiki/2010_Winter_Olympics"
+    },
+    {
+      "text": "BC Place hosted 2010 ceremonies. Whistler hosted alpine skiing, sliding and Nordic events.",
+      "url": "https://en.wikipedia.org/wiki/2010_Winter_Olympics"
+    },
+    {
+      "text": "Canada won Olympic ice hockey gold on home ice in 2010. Canada later played 2026 World Cup matches in Vancouver.",
+      "url": "https://en.wikipedia.org/wiki/2010_Winter_Olympics"
+    },
+    {
+      "text": "British Columbia treats the coastal city as its gateway for visiting fans and national teams.",
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Vancouver hosted the 2010 Winter Olympics and staged 2026 World Cup matches at BC Place.",
+      "zh": "溫哥華主辦 2010 年冬季奧運，並在卑詩體育館舉行 2026 年世界盃賽事。"
+    },
+    "architecture": {
+      "en": "BC Place hosted 2010 ceremonies. Whistler hosted alpine skiing, sliding and Nordic events.",
+      "zh": "卑詩體育館舉行 2010 年典禮，惠斯勒承辦高山滑雪、滑行與北歐項目。"
+    },
+    "moments": {
+      "en": "Canada won Olympic ice hockey gold on home ice in 2010. Canada later played 2026 World Cup matches in Vancouver.",
+      "zh": "加拿大在 2010 年主場奪得奧運冰球金牌，後來又在溫哥華參加 2026 年世界盃。"
+    },
+    "homeTeam": {
+      "en": "British Columbia treats the coastal city as its gateway for visiting fans and national teams.",
+      "zh": "不列顛哥倫比亞把這座海岸城市當作球迷與國家隊進出的門戶。"
+    },
+    "visiting": {
+      "en": "BC Place is in downtown Vancouver, and Whistler is about two hours north.",
+      "zh": "卑詩體育館位於溫哥華市中心，惠斯勒在北方約兩小時車程。"
+    }
+  },
+  "nameZh": "溫哥華"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-sydney",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2000_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Sydney hosted the 2000 Summer Olympics from 15 September to 1 October.",
+      "url": "https://en.wikipedia.org/wiki/2000_Summer_Olympics"
+    },
+    {
+      "text": "Stadium Australia at Sydney Olympic Park was the main venue and later became Accor Stadium.",
+      "url": "https://en.wikipedia.org/wiki/2000_Summer_Olympics"
+    },
+    {
+      "text": "Cathy Freeman lit the cauldron and won the 400 metres. The Games were widely praised for organisation.",
+      "url": "https://en.wikipedia.org/wiki/2000_Summer_Olympics"
+    },
+    {
+      "text": "Sydney was Australia's second Olympic host after Melbourne.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sydney hosted the 2000 Summer Olympics from 15 September to 1 October.",
+      "zh": "雪梨在 2000 年 9 月 15 日至 10 月 1 日主辦夏季奧運。"
+    },
+    "architecture": {
+      "en": "Stadium Australia at Sydney Olympic Park was the main venue and later became Accor Stadium.",
+      "zh": "雪梨奧林匹克公園的澳洲體育場是主場館，後來更名為 Accor 體育場。"
+    },
+    "moments": {
+      "en": "Cathy Freeman lit the cauldron and won the 400 metres. The Games were widely praised for organisation.",
+      "zh": "凱西·弗里曼點燃聖火並奪得 400 公尺金牌，賽會組織廣受好評。"
+    },
+    "homeTeam": {
+      "en": "Sydney was Australia's second Olympic host after Melbourne.",
+      "zh": "雪梨是繼墨爾本之後澳洲第二座奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "Olympic Park is served by Olympic Park railway station west of the CBD.",
+      "zh": "奧林匹克公園可搭乘市中心西方的 Olympic Park 火車站。"
+    }
+  },
+  "nameZh": "雪梨"
+}

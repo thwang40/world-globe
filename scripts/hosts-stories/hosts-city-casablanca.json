@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-casablanca",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+  ],
+  "claims": [
+    {
+      "text": "Casablanca is a Moroccan host city for the 2030 World Cup, with the planned Hassan II Stadium.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "The planned Hassan II Stadium is listed with a future capacity of 115,000. Morocco is co-hosting with Spain and Portugal.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "Morocco will host World Cup matches for the first time in 2030.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    },
+    {
+      "text": "Casablanca is Morocco's largest city and a 2030 host.",
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Casablanca is a Moroccan host city for the 2030 World Cup, with the planned Hassan II Stadium.",
+      "zh": "卡薩布蘭卡是摩洛哥承辦 2030 年世界盃的城市，預定使用哈桑二世體育場。"
+    },
+    "architecture": {
+      "en": "The planned Hassan II Stadium is listed with a future capacity of 115,000. Morocco is co-hosting with Spain and Portugal.",
+      "zh": "規劃中的哈桑二世體育場未來容量列為 115000 人。摩洛哥與西班牙、葡萄牙共同主辦。"
+    },
+    "moments": {
+      "en": "Morocco will host World Cup matches for the first time in 2030.",
+      "zh": "摩洛哥將在 2030 年首次承辦世界盃賽事。"
+    },
+    "homeTeam": {
+      "en": "Casablanca is Morocco's largest city and a 2030 host.",
+      "zh": "卡薩布蘭卡是摩洛哥最大城市，也是 2030 年主辦城市。"
+    },
+    "visiting": {
+      "en": "The city is on Morocco's Atlantic coast.",
+      "zh": "城市位於摩洛哥大西洋岸。"
+    }
+  },
+  "nameZh": "卡薩布蘭卡"
+}

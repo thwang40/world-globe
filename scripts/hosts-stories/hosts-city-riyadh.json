@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-riyadh",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2034_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+  ],
+  "claims": [
+    {
+      "text": "Saudi Arabia was confirmed as the 2034 World Cup host on 11 December 2024, with Riyadh as the capital host city.",
+      "url": "https://en.wikipedia.org/wiki/2034_FIFA_World_Cup"
+    },
+    {
+      "text": "Venue lists for 2034 remain provisional. The tournament is planned as a 48-team event.",
+      "url": "https://en.wikipedia.org/wiki/2034_FIFA_World_Cup"
+    },
+    {
+      "text": "Saudi Arabia will be the third Asian host after Japan-Korea 2002 and Qatar 2022.",
+      "url": "https://en.wikipedia.org/wiki/2034_FIFA_World_Cup"
+    },
+    {
+      "text": "Riyadh represents the Saudi host nation on this map.",
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Saudi Arabia was confirmed as the 2034 World Cup host on 11 December 2024, with Riyadh as the capital host city.",
+      "zh": "沙烏地阿拉伯在 2024 年 12 月 11 日確認主辦 2034 年世界盃，首都利雅德是主要主辦城市。"
+    },
+    "architecture": {
+      "en": "Venue lists for 2034 remain provisional. The tournament is planned as a 48-team event.",
+      "zh": "2034 年場館名單仍屬暫定，賽事規劃為 48 隊。"
+    },
+    "moments": {
+      "en": "Saudi Arabia will be the third Asian host after Japan-Korea 2002 and Qatar 2022.",
+      "zh": "沙烏地阿拉伯將成為繼 2002 年日韓與 2022 年卡達之後第三個亞洲主辦國。"
+    },
+    "homeTeam": {
+      "en": "Riyadh represents the Saudi host nation on this map.",
+      "zh": "利雅德在這張地圖上代表沙烏地主辦國。"
+    },
+    "visiting": {
+      "en": "Riyadh is in the Najd region of central Saudi Arabia.",
+      "zh": "利雅德位於沙烏地阿拉伯中部的納季德地區。"
+    }
+  },
+  "nameZh": "利雅德"
+}

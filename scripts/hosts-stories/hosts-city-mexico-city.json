@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-city-mexico-city",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1968_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  ],
+  "claims": [
+    {
+      "text": "Mexico City hosted the 1968 Summer Olympics and the World Cup finals of 1970 and 1986, then staged the first match of the 2026 World Cup at the Azteca.",
+      "url": "https://en.wikipedia.org/wiki/1968_Summer_Olympics"
+    },
+    {
+      "text": "Estadio Olímpico Universitario hosted 1968 athletics. Estadio Azteca staged both World Cup finals and the 2026 opener.",
+      "url": "https://en.wikipedia.org/wiki/1968_Summer_Olympics"
+    },
+    {
+      "text": "Tommie Smith and John Carlos raised gloved fists on the 1968 podium. Diego Maradona scored twice in the 1986 final against West Germany.",
+      "url": "https://en.wikipedia.org/wiki/1968_Summer_Olympics"
+    },
+    {
+      "text": "Mexico City is the only city to have hosted two World Cup finals and a Summer Olympics.",
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mexico City hosted the 1968 Summer Olympics and the World Cup finals of 1970 and 1986, then staged the first match of the 2026 World Cup at the Azteca.",
+      "zh": "墨西哥城主辦 1968 年夏季奧運，舉行 1970 與 1986 年世界盃決賽，並在阿茲特克球場揭開 2026 年世界盃序幕。"
+    },
+    "architecture": {
+      "en": "Estadio Olímpico Universitario hosted 1968 athletics. Estadio Azteca staged both World Cup finals and the 2026 opener.",
+      "zh": "大學城奧林匹克體育場舉行 1968 年田徑。阿茲特克球場承辦兩屆世界盃決賽與 2026 年揭幕戰。"
+    },
+    "moments": {
+      "en": "Tommie Smith and John Carlos raised gloved fists on the 1968 podium. Diego Maradona scored twice in the 1986 final against West Germany.",
+      "zh": "湯米·史密斯與約翰·卡洛斯在 1968 年頒獎台舉起戴手套的拳頭。馬拉度納在 1986 年決賽對西德攻進兩球。"
+    },
+    "homeTeam": {
+      "en": "Mexico City is the only city to have hosted two World Cup finals and a Summer Olympics.",
+      "zh": "墨西哥城是唯一同時主辦夏季奧運與兩屆世界盃決賽的城市。"
+    },
+    "visiting": {
+      "en": "The Azteca is in the south of Mexico City, and University Olympic Stadium is in Coyoacán.",
+      "zh": "阿茲特克球場位於墨西哥城南方，大學城奧林匹克體育場則在科約阿坎。"
+    }
+  },
+  "nameZh": "墨西哥城"
+}

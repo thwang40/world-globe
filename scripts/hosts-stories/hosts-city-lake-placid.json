@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-lake-placid",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1980_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Lake Placid hosted the Winter Olympics in 1932 and 1980.",
+      "url": "https://en.wikipedia.org/wiki/1980_Winter_Olympics"
+    },
+    {
+      "text": "The village built an Olympic ice arena and used nearby Whiteface and the Mt Van Hoevenberg tracks.",
+      "url": "https://en.wikipedia.org/wiki/1980_Winter_Olympics"
+    },
+    {
+      "text": "The 1980 Miracle on Ice saw the United States beat the Soviet Union in ice hockey.",
+      "url": "https://en.wikipedia.org/wiki/1980_Winter_Olympics"
+    },
+    {
+      "text": "The Adirondack village kept its Olympic venues in use between 1932 and 1980.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lake Placid hosted the Winter Olympics in 1932 and 1980.",
+      "zh": "普萊西德湖在 1932 與 1980 年主辦冬季奧運。"
+    },
+    "architecture": {
+      "en": "The village built an Olympic ice arena and used nearby Whiteface and the Mt Van Hoevenberg tracks.",
+      "zh": "小鎮興建奧運冰館，並使用鄰近的白臉山與範霍文堡賽道。"
+    },
+    "moments": {
+      "en": "The 1980 Miracle on Ice saw the United States beat the Soviet Union in ice hockey.",
+      "zh": "1980 年「冰上奇蹟」中，美國冰球隊擊敗蘇聯。"
+    },
+    "homeTeam": {
+      "en": "The Adirondack village kept its Olympic venues in use between 1932 and 1980.",
+      "zh": "這座阿迪朗達克小鎮在 1932 與 1980 年之間持續使用奧運場館。"
+    },
+    "visiting": {
+      "en": "The village is in the Adirondack Mountains of upstate New York.",
+      "zh": "小鎮位於紐約州北部的阿迪朗達克山區。"
+    }
+  },
+  "nameZh": "普萊西德湖"
+}

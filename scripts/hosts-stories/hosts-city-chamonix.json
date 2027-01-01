@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-chamonix",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1924_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Chamonix hosted the first Winter Olympics from 25 January to 5 February 1924.",
+      "url": "https://en.wikipedia.org/wiki/1924_Winter_Olympics"
+    },
+    {
+      "text": "An outdoor ice rink and nearby ski slopes served the compact Alpine programme.",
+      "url": "https://en.wikipedia.org/wiki/1924_Winter_Olympics"
+    },
+    {
+      "text": "The 1924 week of winter sport was later recognised as the first Winter Olympics.",
+      "url": "https://en.wikipedia.org/wiki/1924_Winter_Olympics"
+    },
+    {
+      "text": "Chamonix is France's first Winter Olympic host.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Chamonix hosted the first Winter Olympics from 25 January to 5 February 1924.",
+      "zh": "夏慕尼在 1924 年 1 月 25 日至 2 月 5 日主辦首屆冬季奧運。"
+    },
+    "architecture": {
+      "en": "An outdoor ice rink and nearby ski slopes served the compact Alpine programme.",
+      "zh": "戶外冰場與鄰近滑雪坡構成緊湊的高山賽程。"
+    },
+    "moments": {
+      "en": "The 1924 week of winter sport was later recognised as the first Winter Olympics.",
+      "zh": "1924 年這週冬季運動後來被追認為首屆冬季奧運。"
+    },
+    "homeTeam": {
+      "en": "Chamonix is France's first Winter Olympic host.",
+      "zh": "夏慕尼是法國第一座冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The town sits in the Mont Blanc valley in Haute-Savoie.",
+      "zh": "小鎮位於上薩瓦省的白朗峯山谷。"
+    }
+  },
+  "nameZh": "夏慕尼"
+}

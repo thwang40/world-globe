@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-barcelona",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1992_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Barcelona hosted the 1992 Summer Olympics from 25 July to 9 August.",
+      "url": "https://en.wikipedia.org/wiki/1992_Summer_Olympics"
+    },
+    {
+      "text": "The Olympic Stadium on Montjuïc was rebuilt for 1992, and the Games opened the city to the seafront.",
+      "url": "https://en.wikipedia.org/wiki/1992_Summer_Olympics"
+    },
+    {
+      "text": "The Dream Team of NBA stars won basketball gold in Barcelona.",
+      "url": "https://en.wikipedia.org/wiki/1992_Summer_Olympics"
+    },
+    {
+      "text": "Barcelona is Spain's only Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Barcelona hosted the 1992 Summer Olympics from 25 July to 9 August.",
+      "zh": "巴塞隆納在 1992 年 7 月 25 日至 8 月 9 日主辦夏季奧運。"
+    },
+    "architecture": {
+      "en": "The Olympic Stadium on Montjuïc was rebuilt for 1992, and the Games opened the city to the seafront.",
+      "zh": "蒙錐克的奧林匹克體育場為 1992 年重建，賽會也讓城市重新面向海岸。"
+    },
+    "moments": {
+      "en": "The Dream Team of NBA stars won basketball gold in Barcelona.",
+      "zh": "由 NBA 球星組成的夢幻隊在巴塞隆納奪得籃球金牌。"
+    },
+    "homeTeam": {
+      "en": "Barcelona is Spain's only Olympic host city.",
+      "zh": "巴塞隆納是西班牙唯一的奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "Montjuïc Olympic Park is reached by metro and the Montjuïc funicular.",
+      "zh": "蒙錐克奧林匹克公園可搭地鐵與蒙錐克纜車前往。"
+    }
+  },
+  "nameZh": "巴塞隆納"
+}

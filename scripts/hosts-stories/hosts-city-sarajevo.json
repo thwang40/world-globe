@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-sarajevo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1984_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Sarajevo hosted the 1984 Winter Olympics from 8 to 19 February, when the city was in Yugoslavia.",
+      "url": "https://en.wikipedia.org/wiki/1984_Winter_Olympics"
+    },
+    {
+      "text": "Zetra Ice Hall and the Trebević bobsleigh track were signature venues. Several sites were damaged in the 1990s war.",
+      "url": "https://en.wikipedia.org/wiki/1984_Winter_Olympics"
+    },
+    {
+      "text": "The 1984 Games were the first Winter Olympics in a socialist country.",
+      "url": "https://en.wikipedia.org/wiki/1984_Winter_Olympics"
+    },
+    {
+      "text": "Sarajevo is Bosnia and Herzegovina's Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sarajevo hosted the 1984 Winter Olympics from 8 to 19 February, when the city was in Yugoslavia.",
+      "zh": "塞拉耶佛在仍屬南斯拉夫時期，於 1984 年 2 月 8 日至 19 日主辦冬季奧運。"
+    },
+    "architecture": {
+      "en": "Zetra Ice Hall and the Trebević bobsleigh track were signature venues. Several sites were damaged in the 1990s war.",
+      "zh": "澤特拉冰館與特雷貝維奇雪車道是代表場館，部分場地在 1990 年代戰爭中受損。"
+    },
+    "moments": {
+      "en": "The 1984 Games were the first Winter Olympics in a socialist country.",
+      "zh": "1984 年冬奧是社會主義國家首次主辦的冬季奧運。"
+    },
+    "homeTeam": {
+      "en": "Sarajevo is Bosnia and Herzegovina's Olympic host city.",
+      "zh": "塞拉耶佛是波士尼亞與赫塞哥維納的奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The city lies in a valley surrounded by Olympic mountains such as Bjelašnica and Jahorina.",
+      "zh": "城市位於山谷中，周圍有比耶拉什尼察與亞霍里納等奧運山場。"
+    }
+  },
+  "nameZh": "塞拉耶佛"
+}

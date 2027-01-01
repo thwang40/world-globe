@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-city-london",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/2012_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/Wembley_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "London hosted Summer Olympics in 1908, 1948 and 2012",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "The 1966 World Cup final was at Wembley Stadium",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "England beat West Germany 4-2 in the 1966 final",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The 2012 Games opened on 27 July 2012",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "London first hosted in 1908 after the Games moved from Rome. The city staged the austerity Games of 1948 and returned for a third Summer Olympics in 2012.",
+      "zh": "倫敦在 1908 年接手原本要在羅馬舉行的奧運。1948 年再辦戰後簡樸奧運，2012 年第三度成為夏季奧運主辦城市。"
+    },
+    "architecture": {
+      "en": "White City Stadium served 1908, Wembley hosted 1948 and the 1966 World Cup final, and the Olympic Stadium in Stratford was built for 2012.",
+      "zh": "1908 年使用白城體育場，1948 年與 1966 年世界盃決賽在溫布利，2012 年則在斯特拉特福興建奧林匹克體育場。"
+    },
+    "moments": {
+      "en": "England won the 1966 World Cup 4-2 after extra time against West Germany at Wembley. The 2012 ceremony took place on 27 July 2012.",
+      "zh": "英格蘭在溫布利以延長賽 4 比 2 擊敗西德，奪得 1966 年世界盃。2012 年奧運於 7 月 27 日揭幕。"
+    },
+    "homeTeam": {
+      "en": "London is one of three cities to have hosted the Summer Olympics three times.",
+      "zh": "倫敦是三座三度主辦夏季奧運的城市之一。"
+    },
+    "visiting": {
+      "en": "The 2012 park is in Stratford, east London, while Wembley Stadium is in the north-west of the city.",
+      "zh": "2012 年奧運公園位於東倫敦斯特拉特福，溫布利球場則在城市西北。"
+    }
+  }
+}

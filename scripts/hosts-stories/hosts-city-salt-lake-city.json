@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-salt-lake-city",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2034_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Salt Lake City hosted the 2002 Winter Olympics and will host the Utah 2034 Games from 10 to 26 February 2034.",
+      "url": "https://en.wikipedia.org/wiki/2034_Winter_Olympics"
+    },
+    {
+      "text": "Rice-Eccles Stadium hosted 2002 ceremonies and is planned again for 2034. Utah Olympic Park keeps the sliding track.",
+      "url": "https://en.wikipedia.org/wiki/2034_Winter_Olympics"
+    },
+    {
+      "text": "The 2002 Games followed the 1990s bid scandal and a security build-up after 11 September 2001.",
+      "url": "https://en.wikipedia.org/wiki/2034_Winter_Olympics"
+    },
+    {
+      "text": "Salt Lake City will become a two-time Winter Olympic host in 2034.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Salt Lake City hosted the 2002 Winter Olympics and will host the Utah 2034 Games from 10 to 26 February 2034.",
+      "zh": "鹽湖城主辦 2002 年冬季奧運，並將於 2034 年 2 月 10 日至 26 日承辦猶他冬奧。"
+    },
+    "architecture": {
+      "en": "Rice-Eccles Stadium hosted 2002 ceremonies and is planned again for 2034. Utah Olympic Park keeps the sliding track.",
+      "zh": "萊斯-埃克爾斯體育場舉行 2002 年典禮，2034 年預定再次使用。猶他奧運公園保留滑行賽道。"
+    },
+    "moments": {
+      "en": "The 2002 Games followed the 1990s bid scandal and a security build-up after 11 September 2001.",
+      "zh": "2002 年賽會發生在 1990 年代申辦醜聞與 2001 年九一一之後的維安升級之後。"
+    },
+    "homeTeam": {
+      "en": "Salt Lake City will become a two-time Winter Olympic host in 2034.",
+      "zh": "鹽湖城將在 2034 年成為兩度主辦冬季奧運的城市。"
+    },
+    "visiting": {
+      "en": "Downtown venues sit in the Salt Lake Valley, with mountain sites in Park City and nearby canyons.",
+      "zh": "市區場館位於鹽湖谷，山地場地則在帕克城與鄰近峽谷。"
+    }
+  },
+  "nameZh": "鹽湖城"
+}
