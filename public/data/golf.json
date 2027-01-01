@@ -466,7 +466,13 @@
       "nameZhAliases": [
         "奧古斯塔國家高爾夫俱樂部",
         "奧古斯塔國家"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/AGNC-11.jpg/960px-AGNC-11.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:AGNC-11.jpg",
+        "author": "Florian Fritsch, assisted by Mark Anderson",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "golf-crs-pga-frisco",
@@ -567,6 +573,12 @@
           "https://www.pebblebeach.com/golf/caddie-services/",
           "https://www.pebblebeach.com/ratesajax/rate_table/pb_links/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Pebble_Beach_Golf_Links%2C_hole_7.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pebble_Beach_Golf_Links%2C_hole_7.jpg",
+        "author": "Metallion",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -620,7 +632,13 @@
       "nameZhAliases": [
         "聖安德魯斯老球場",
         "聖安德魯斯"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/18th_Green_and_Clubhouse.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:18th_Green_and_Clubhouse.jpg",
+        "author": "paul birrell",
+        "license": "CC BY-SA 2.0"
+      }
     },
     {
       "id": "golf-crs-memorial-park",
@@ -672,7 +690,13 @@
       "nameZhAliases": [
         "紀念公園高爾夫球場",
         "紀念公園"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/MemorialParkSignHoustonTX.JPG/960px-MemorialParkSignHoustonTX.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:MemorialParkSignHoustonTX.JPG",
+        "author": "WhisperToMe",
+        "license": "Public domain"
+      }
     },
     {
       "id": "golf-crs-inverness",
@@ -719,6 +743,12 @@
           "https://usgaexperiences.com/blog/experience-inverness-club-access",
           "https://en.wikipedia.org/wiki/1986_PGA_Championship"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Inverness_Club_from_Dorr.jpg/960px-Inverness_Club_from_Dorr.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Inverness_Club_from_Dorr.jpg",
+        "author": "Nyttend",
+        "license": "Public domain"
       }
     },
     {
@@ -771,7 +801,13 @@
       "nameZhAliases": [
         "國會鄉村俱樂部藍球場",
         "國會鄉村俱樂部"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/CongressionalClubhouse.jpg/960px-CongressionalClubhouse.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:CongressionalClubhouse.jpg",
+        "author": "Carl Lindberg",
+        "license": "CC BY 2.5"
+      }
     },
     {
       "id": "golf-crs-evian",
@@ -874,7 +910,13 @@
       "nameZhAliases": [
         "皇家聖喬治高爾夫俱樂部",
         "皇家聖喬治"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Royal_St_George%27s_Golf_Clubhouse._-_geograph.org.uk_-_304182.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Royal_St_George%27s_Golf_Clubhouse._-_geograph.org.uk_-_304182.jpg",
+        "author": "Nick Smith",
+        "license": "CC BY-SA 2.0"
+      }
     },
     {
       "id": "golf-crs-tpc-sawgrass",
@@ -921,6 +963,12 @@
           "https://tpc.com/sawgrass/faq/",
           "https://pgatourmedia.pgatourhq.com/tours/2027/pgatour/theplayerschampionship"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/TournamentPlayersClub_Sawgrass17thHole.jpg/960px-TournamentPlayersClub_Sawgrass17thHole.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:TournamentPlayersClub_Sawgrass17thHole.jpg",
+        "author": "Bkell",
+        "license": "Public domain"
       }
     },
     {
@@ -971,6 +1019,12 @@
           "https://www.adaremanor.com/wp-content/uploads/pdf/The-Golf-Course-at-Adare-Manor-Information-Pack-2026.pdf",
           "https://www.rydercup.com/news-media/europe-win-2025-ryder-cup-bethpage-black"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Adare_Manor.png",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Adare_Manor.png",
+        "author": "WindhamQuin",
+        "license": "CC BY 4.0"
       }
     },
     {
@@ -1019,7 +1073,13 @@
       },
       "nameZhAliases": [
         "托里派恩斯高爾夫球場"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Torrey_Pines_Golf_Course_clubhouse.jpg/960px-Torrey_Pines_Golf_Course_clubhouse.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Torrey_Pines_Golf_Course_clubhouse.jpg",
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "golf-crs-riviera",
@@ -1063,6 +1123,12 @@
           "https://en.wikipedia.org/wiki/Genesis_Invitational",
           "https://en.wikipedia.org/wiki/Riviera_Country_Club"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Riviera_Country_Club%2C_Golf_Course_in_Pacific_Palisades%2C_California_%28168828797%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Riviera_Country_Club%2C_Golf_Course_in_Pacific_Palisades%2C_California_%28168828797%29.jpg",
+        "author": "Dan Perry from Chicago, USA",
+        "license": "CC BY 2.0"
       }
     },
     {
@@ -1154,6 +1220,12 @@
           "https://en.wikipedia.org/wiki/Harbour_Town_Golf_Links",
           "https://en.wikipedia.org/wiki/RBC_Heritage"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Water_hazard_%28golf%29.jpg/960px-Water_hazard_%28golf%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Water_hazard_%28golf%29.jpg",
+        "author": "Dan Perry",
+        "license": "CC BY 2.0"
       }
     },
     {
@@ -1340,6 +1412,12 @@
           "https://en.wikipedia.org/wiki/BMW_Championship_(PGA_Tour)",
           "https://www.pgatour.com/article/news/long-form/2018/08/21/heath-slocum-wins-2009-the-barclays-fedexcup-no-playoff-tiger-woods-ernie-els-steve-stricker"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Liberty_Natl_Golf_clubhouse_jeh.jpg/960px-Liberty_Natl_Golf_clubhouse_jeh.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Liberty_Natl_Golf_clubhouse_jeh.jpg",
+        "author": "Jim.henderson",
+        "license": "CC0"
       }
     },
     {
@@ -1384,6 +1462,12 @@
           "https://en.wikipedia.org/wiki/East_Lake_Golf_Club",
           "https://en.wikipedia.org/wiki/Tour_Championship"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/East_Lake_Golf_Club_2017.jpg/960px-East_Lake_Golf_Club_2017.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:East_Lake_Golf_Club_2017.jpg",
+        "author": "Cem0030",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -1475,7 +1559,13 @@
       },
       "nameZhAliases": [
         "溫特沃思"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Campo_de_golf.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Campo_de_golf.jpg",
+        "author": "A1833",
+        "license": "Public domain"
+      }
     },
     {
       "id": "golf-crs-jumeirah-earth",
@@ -1566,6 +1656,12 @@
           "https://en.wikipedia.org/wiki/Emirates_Golf_Club",
           "https://en.wikipedia.org/wiki/Dubai_Desert_Classic"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/EGC2001.jpg/960px-EGC2001.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:EGC2001.jpg",
+        "author": "PaddyBriggs at English Wikipedia",
+        "license": "Public domain"
       }
     },
     {
@@ -1660,7 +1756,13 @@
       },
       "nameZhAliases": [
         "香港高爾夫球會"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Eden_Course.JPG/960px-Eden_Course.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Eden_Course.JPG",
+        "author": "Soybeans",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "golf-crs-tiburon",
@@ -1705,6 +1807,12 @@
           "https://en.wikipedia.org/wiki/CME_Group_Tour_Championship",
           "https://www.lpga.com/tournaments/cme-group-tour-championship"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tiburon%2C_Naples%2C_Florida_%282575986870%29.jpg/960px-Tiburon%2C_Naples%2C_Florida_%282575986870%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Tiburon%2C_Naples%2C_Florida_%282575986870%29.jpg",
+        "author": "Dan Perry from Atlanta, USA",
+        "license": "CC BY 2.0"
       }
     },
     {
@@ -1753,7 +1861,13 @@
       },
       "nameZhAliases": [
         "帕爾默球場"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/K_Club_clubhouse.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:K_Club_clubhouse.jpg",
+        "author": "Flickr user \"buckeye7\"",
+        "license": "CC BY-SA 2.0"
+      }
     },
     {
       "id": "golf-crs-le-golf-national",

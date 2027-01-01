@@ -137,6 +137,12 @@
           "https://ja.wikipedia.org/wiki/1985%E5%B9%B4%E3%81%AE%E7%9B%B8%E6%92%B2",
           "https://www.o-sumo.site/osaka/honbasyo_2027/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Ryogoku_Great_Sumo_Hall.jpg/960px-Ryogoku_Great_Sumo_Hall.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ryogoku_Great_Sumo_Hall.jpg",
+        "author": "Steve Cadman",
+        "license": "CC BY-SA 2.0"
       }
     },
     {
@@ -177,6 +183,12 @@
           "https://en.wikipedia.org/wiki/EDION_Arena_Osaka",
           "https://www.o-sumo.site/osaka/honbasyo_2027/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Osaka_Prefectural_Gymnasium_20191129.jpg/960px-Osaka_Prefectural_Gymnasium_20191129.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Osaka_Prefectural_Gymnasium_20191129.jpg",
+        "author": "KishujiRapid",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -222,6 +234,12 @@
           "https://en.wikipedia.org/wiki/Aichi_International_Arena",
           "https://www.o-sumo.site/osaka/honbasyo_2027/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/NGO_Kita_Meijokoen_20250712_1446a.jpg/960px-NGO_Kita_Meijokoen_20250712_1446a.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:NGO_Kita_Meijokoen_20250712_1446a.jpg",
+        "author": "円周率３パーセント",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -264,6 +282,12 @@
           "https://en.wikipedia.org/wiki/Fukuoka_Kokusai_Center",
           "https://www.o-sumo.site/osaka/honbasyo_2027/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Fukuoka_International_Congress_Center_20190317.jpg/960px-Fukuoka_International_Congress_Center_20190317.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Fukuoka_International_Congress_Center_20190317.jpg",
+        "author": "そらみみ",
+        "license": "CC BY-SA 4.0"
       }
     }
   ]
