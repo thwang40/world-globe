@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"
   ],
   "claims": [
-    {"text": "The Monte Carlo tournament dates to 1897", "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"},
-    {"text": "Court Rainier III is the main stadium overlooking the Mediterranean", "url": "https://en.wikipedia.org/wiki/Monte_Carlo_Country_Club"},
-    {"text": "The event is the first ATP Masters 1000 clay stop each spring", "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"},
-    {"text": "Rafael Nadal won eleven Monte Carlo singles titles", "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"},
-    {"text": "The club straddles Roquebrune-Cap-Martin beside Monaco", "url": "https://en.wikipedia.org/wiki/Monte_Carlo_Country_Club"}
+    {
+      "text": "The Monte Carlo tournament dates to 1897",
+      "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"
+    },
+    {
+      "text": "Court Rainier III is the main stadium overlooking the Mediterranean",
+      "url": "https://en.wikipedia.org/wiki/Monte_Carlo_Country_Club"
+    },
+    {
+      "text": "The event is the first ATP Masters 1000 clay stop each spring",
+      "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"
+    },
+    {
+      "text": "Rafael Nadal won eleven Monte Carlo singles titles",
+      "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"
+    },
+    {
+      "text": "The club straddles Roquebrune-Cap-Martin beside Monaco",
+      "url": "https://en.wikipedia.org/wiki/Monte_Carlo_Country_Club"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "拉法·納達爾十一冠把懸崖球場變成四月教室。維拉斯與伯格也曾在此慢土稱王。2019年法比奧·福尼尼爆冷奪冠則是大師賽時代最戲劇化的地主故事。"
     },
     "homeTeam": {
-      "en": "The Monte Carlo Country Club members still play when the tour is elsewhere, but tournament week is operated with ATP oversight and Monegasque sponsors who treat yachts in the harbor as luxury suites. No franchise resides here—only invited pros chasing clay confidence before Madrid and Rome.",
-      "zh": "賽程空檔時鄉村俱樂部會員仍可使用球場，賽事週則由ATP與摩納哥贊助商主導，港灣游艇變身款待區。沒有常駐球隊，只有為馬德里與羅馬暖身的邀請選手。"
+      "en": "Monte-Carlo Country Club hosts the ATP Masters 1000 Monte-Carlo Masters.",
+      "zh": "摩納哥蒙特卡洛鄉村俱樂部主辦ATP1000蒙地卡羅大師賽。"
     },
     "visiting": {
-      "en": "Fans typically stay in Monaco or Nice and ride trains to Roquebrune–Cap-Martin, then climb stairs to the gates. Parking is tight on the corniche, so shuttles from Menton help on busy days. Dress is smart casual, mirroring the principality’s polished crowds.",
-      "zh": "觀眾多住摩納哥或尼斯，搭火車至羅克布呂訥—卡普馬丹後爬階梯入場。懸崖公路車位緊，熱門時段可由芒通接駁。穿著宜休閒體面，呼應公國觀眾的講究。"
+      "en": "SNCF trains serve Roquebrune-Cap-Martin station below the club on the French Riviera.",
+      "zh": "法鐵羅克布呂訥—卡普馬丹站服務俱樂部下方的里維埃拉海岸。"
     }
   }
 }

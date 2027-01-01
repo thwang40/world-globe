@@ -6,11 +6,26 @@
     "https://en.wikipedia.org/wiki/Rod_Laver_Arena"
   ],
   "claims": [
-    {"text": "Melbourne Park opened in 1988 when the Australian Open relocated from Kooyong Lawn Tennis Club", "url": "https://en.wikipedia.org/wiki/Melbourne_Park"},
-    {"text": "Rod Laver Arena seats about 14,820 and gained a retractable roof in 1995", "url": "https://en.wikipedia.org/wiki/Rod_Laver_Arena"},
-    {"text": "The Australian Open became the first Grand Slam played on a hard court in 1988 at this site", "url": "https://en.wikipedia.org/wiki/Australian_Open"},
-    {"text": "Margaret Court Arena added a second operable roof in time for the 2015 tournament", "url": "https://en.wikipedia.org/wiki/Melbourne_Park"},
-    {"text": "The precinct sits beside the Yarra River in Melbourne and hosts other events beyond tennis", "url": "https://en.wikipedia.org/wiki/Melbourne_Park"}
+    {
+      "text": "Melbourne Park opened in 1988 when the Australian Open relocated from Kooyong Lawn Tennis Club",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Park"
+    },
+    {
+      "text": "Rod Laver Arena seats about 14,820 and gained a retractable roof in 1995",
+      "url": "https://en.wikipedia.org/wiki/Rod_Laver_Arena"
+    },
+    {
+      "text": "The Australian Open became the first Grand Slam played on a hard court in 1988 at this site",
+      "url": "https://en.wikipedia.org/wiki/Australian_Open"
+    },
+    {
+      "text": "Margaret Court Arena added a second operable roof in time for the 2015 tournament",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Park"
+    },
+    {
+      "text": "The precinct sits beside the Yarra River in Melbourne and hosts other events beyond tennis",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Park"
+    }
   ],
   "sections": {
     "history": {
@@ -26,12 +41,12 @@
       "zh": "辛吉絲與娜拉提洛娃代表不同世代的女王，瑟琳娜·威廉絲則在2000至2010年代多次奪冠。2009年拉法·納達爾對費爾南多·瓦達斯科的五盤硬地決賽成為酷暑下的經典。諾瓦克·喬科維奇此後以十一座澳網男單冠軍，與這片開頂硬地緊密連結。"
     },
     "homeTeam": {
-      "en": "Tennis Australia owns and programs Melbourne Park year-round, but the Australian Open fortnight belongs to elite international draws rather than a resident club side. Local juniors still train on outer courts while ticket holders fill the main stadiums for two January weeks that bankroll grassroots initiatives nationwide.",
-      "zh": "澳洲網球協會全年營運墨爾本公園，但澳網兩週屬於全球頂尖對陣而非固定地主隊。外圍場地仍供青少年訓練，一月的門票收入則支撐全國基層計畫。"
+      "en": "Tennis Australia owns Melbourne Park and stages the Australian Open.",
+      "zh": "澳洲網球協會擁有墨爾本公園並主辦澳洲公開賽。"
     },
     "visiting": {
-      "en": "Fans arrive via Melbourne’s tram network to stops on Swan Street and Olympic Boulevard, then walk into gated precincts with separate entry for each stadium. CityLoop trains to Richmond or Jolimont stations pair with short strolls across the river. Summer heat means sunscreen, refill stations, and covered concourses matter as much as seat assignments.",
-      "zh": "觀眾可乘電車至斯旺街或奧林匹克大道站，步行進入分區檢票的園區，各主球場入口獨立。城環鐵路里奇蒙或喬利蒙站下車後可徒步過河。盛夏紫外線強，防曬、補水站與有頂走道與座位同樣重要。"
+      "en": "Trams stop on Swan Street and Olympic Boulevard; City Loop trains serve Richmond and Jolimont stations near the precinct.",
+      "zh": "電車於斯旺街與奧林匹克大道設站；城環鐵路里奇蒙與喬利蒙站鄰近賽區。"
     }
   }
 }

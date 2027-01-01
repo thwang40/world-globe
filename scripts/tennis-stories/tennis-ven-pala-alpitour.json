@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/ATP_Finals"
   ],
   "claims": [
-    {"text": "Pala Alpitour opened beside Turin's Olympic Park in 2014", "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"},
-    {"text": "The Nitto ATP Finals moved from London's O2 to Turin in 2021", "url": "https://en.wikipedia.org/wiki/ATP_Finals"},
-    {"text": "Center Court seats about 12,572 for indoor hard courts", "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"},
-    {"text": "The top eight singles players compete in round-robin groups before knockouts", "url": "https://en.wikipedia.org/wiki/ATP_Finals"},
-    {"text": "The arena hosted events during the 2006 Winter Olympics nearby", "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"}
+    {
+      "text": "Pala Alpitour opened beside Turin's Olympic Park in 2014",
+      "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"
+    },
+    {
+      "text": "The Nitto ATP Finals moved from London's O2 to Turin in 2021",
+      "url": "https://en.wikipedia.org/wiki/ATP_Finals"
+    },
+    {
+      "text": "Center Court seats about 12,572 for indoor hard courts",
+      "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"
+    },
+    {
+      "text": "The top eight singles players compete in round-robin groups before knockouts",
+      "url": "https://en.wikipedia.org/wiki/ATP_Finals"
+    },
+    {
+      "text": "The arena hosted events during the 2006 Winter Olympics nearby",
+      "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "喬科維奇遷都後續寫年終賽冠軍紀錄，循環賽險境仍能突圍奪冠。埃德伯格年代在紐約或漢諾威的室內經典為此館樹立範本。揚尼克·辛納的家鄉助威讓十一月成為義大利電視盛事。"
     },
     "homeTeam": {
-      "en": "The ATP runs the Nitto Finals while city-owned operator Parcolimpico Srl converts the bowl from ice hockey layouts to indoor hard courts. Regional and automotive sponsors still wrap concourses during November.",
-      "zh": "ATP負責年終總決賽，都靈市政府委託的Parcolimpico營運方負責冰場改硬地。十一月的通道仍佈滿地方與汽車贊助。"
+      "en": "The ATP Finals are held at the Inalpi Arena (Pala Alpitour) in Turin.",
+      "zh": "ATP年終總決賽在都靈的伊納爾皮競技場（原帕拉峰競技場）舉行。"
     },
     "visiting": {
-      "en": "Torino Porta Susa high-speed trains link Milan in under an hour, with trams onward to Santa Rita stops near the arena. November fog can delay flights into Caselle airport, so rail remains reliable. Ticket tiers separate round-robin sessions from knockout semis with color-coded wristbands.",
-      "zh": "都靈波塔蘇薩高鐵一小時內連米蘭，電車可至聖麗塔站近館。十一月霧氣或誤機，鐵路較穩。門票依循環賽與淘汰賽分色手環管理入場。"
+      "en": "Turin Porta Susa station links high-speed rail to the Santa Rita area near the arena.",
+      "zh": "都靈波塔蘇薩站以高鐵連結競技場附近的聖麗塔一帶。"
     }
   }
 }

@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/China_Open_(tennis)"
   ],
   "claims": [
-    {"text": "The National Tennis Center opened in 2004 for Olympic tennis", "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"},
-    {"text": "Lotus Court seats 10,000 under a petal-shaped roof", "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"},
-    {"text": "The China Open is a WTA 1000 and ATP 500 combined event each September", "url": "https://en.wikipedia.org/wiki/China_Open_(tennis)"},
-    {"text": "The complex includes multiple show courts on Olympic Green", "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"},
-    {"text": "The venue sits beside the Bird's Nest stadium in Chaoyang District", "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"}
+    {
+      "text": "The National Tennis Center opened in 2004 for Olympic tennis",
+      "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"
+    },
+    {
+      "text": "Lotus Court seats 10,000 under a petal-shaped roof",
+      "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"
+    },
+    {
+      "text": "The China Open is a WTA 1000 and ATP 500 combined event each September",
+      "url": "https://en.wikipedia.org/wiki/China_Open_(tennis)"
+    },
+    {
+      "text": "The complex includes multiple show courts on Olympic Green",
+      "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"
+    },
+    {
+      "text": "The venue sits beside the Bird's Nest stadium in Chaoyang District",
+      "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "喬科維奇六度在中國公開賽男單稱王。大坂直美與沃茲妮亞奇曾在這裡舉起WTA一千分獎盃。2008年奧運男女金牌賽也由納達爾與德門蒂耶娃在此奪金，此後巡迴賽年年回歸。"
     },
     "homeTeam": {
-      "en": "Beijing municipal authorities and the China Open promoter coordinate security and transport with Olympic legacy operators. Chinese telecom and liquor brands fill signage arches while juniors from national academies watch from practice bleachers.",
-      "zh": "北京市與賽事主辦協調安保與交通，承接奧運遺產營運經驗。電信與酒類品牌佔滿拱門廣告，國家隊青少年在練習看台觀摩。"
+      "en": "The China Open (ATP and WTA) is held at the National Tennis Center in Beijing.",
+      "zh": "中國公開賽（ATP與WTA）在北京國家網球中心舉行。"
     },
     "visiting": {
-      "en": "Subway Line 8 to Olympic Sports Center Station deposits fans at secured perimeters with ID checks. September Golden Week tourism spikes hotel rates near the Fourth Ring Road. Evenings cool quickly, so layered clothing helps on open grandstands.",
-      "zh": "地鐵八號線奧體中心站下車，入口需查證。九月黃金週旅館價格上漲。夜間降溫快，露天看台宜備外套。"
+      "en": "Beijing Subway Line 8 stops at Olympic Sports Center station beside the Olympic Green complex.",
+      "zh": "北京地鐵八號線於奧林匹克運動中心站停靠奧運園區旁。"
     }
   }
 }

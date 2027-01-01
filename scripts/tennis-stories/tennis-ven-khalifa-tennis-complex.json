@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Qatar_TotalEnergies_Open"
   ],
   "claims": [
-    {"text": "The Khalifa complex opened in Doha in 1993", "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"},
-    {"text": "Center Court seats about 7,038 for WTA tour events", "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"},
-    {"text": "The Qatar Ladies Open lineage began in 1993 on outdoor hard courts", "url": "https://en.wikipedia.org/wiki/Qatar_TotalEnergies_Open"},
-    {"text": "The venue also hosts squash championships beside tennis courts", "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"},
-    {"text": "February desert evenings cool hard courts after daytime heat", "url": "https://en.wikipedia.org/wiki/Qatar_TotalEnergies_Open"}
+    {
+      "text": "The Khalifa complex opened in Doha in 1993",
+      "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"
+    },
+    {
+      "text": "Center Court seats about 7,038 for WTA tour events",
+      "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"
+    },
+    {
+      "text": "The Qatar Ladies Open lineage began in 1993 on outdoor hard courts",
+      "url": "https://en.wikipedia.org/wiki/Qatar_TotalEnergies_Open"
+    },
+    {
+      "text": "The venue also hosts squash championships beside tennis courts",
+      "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"
+    },
+    {
+      "text": "February desert evenings cool hard courts after daytime heat",
+      "url": "https://en.wikipedia.org/wiki/Qatar_TotalEnergies_Open"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "伊加·斯維雅特克與阿扎倫卡在多哈週以攻勢硬地奪冠。瑪麗亞·莎拉波娃早期冠軍則為海灣賽季打響名號。佩特拉·科維托娃兩度在三盤夜間決賽勝出。"
     },
     "homeTeam": {
-      "en": "Qatar Tennis Federation schedules WTA weeks while national squash programs share the venue’s back courts. Energy-sector sponsors dominate hospitality chalets though rosters stay international.",
-      "zh": "卡達網球總會安排WTA賽程，國家壁球計畫共用後場。能源贊助商主導款待區，參賽名單仍屬全球巡迴。"
+      "en": "The Qatar Tennis Federation hosts the WTA 500 Qatar Total Open at the Khalifa International Tennis Complex.",
+      "zh": "卡達網球總會在哈利法國際網球綜合館主辦卡達公開賽（WTA500）。"
     },
     "visiting": {
-      "en": "Hamad International Airport lies minutes away by taxi on Al Matar Street. Alcohol-free concessions and prayer facilities reflect local customs inside the gates. Clear-bag policies apply, and rideshare pickup zones sit outside the main pavilion.",
-      "zh": "哈馬德國際機場經阿爾馬塔街計程車數分鐘可達。園區內無酒類並設禱告室，反映當地習俗。採透明包安檢，共乘上下車區在主館外。"
+      "en": "The complex is in Doha near Hamad International Airport.",
+      "zh": "綜合館位於多哈，鄰近哈馬德國際機場。"
     }
   }
 }

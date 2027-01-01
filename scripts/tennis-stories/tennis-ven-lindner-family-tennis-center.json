@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Cincinnati_Open"
   ],
   "claims": [
-    {"text": "The Lindner Family Tennis Center opened in Mason, Ohio in 1979", "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"},
-    {"text": "Center Court seats about 11,400 for the Cincinnati Open", "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"},
-    {"text": "The tournament is a Masters 1000 and WTA 1000 hard-court stop two weeks before the US Open", "url": "https://en.wikipedia.org/wiki/Cincinnati_Open"},
-    {"text": "Seven match courts plus five practice courts spread across suburban campus lawns", "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"},
-    {"text": "The event was founded in 1899 and became an ATP Masters stop in the Open Era", "url": "https://en.wikipedia.org/wiki/Cincinnati_Open"}
+    {
+      "text": "The Lindner Family Tennis Center opened in Mason, Ohio in 1979",
+      "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"
+    },
+    {
+      "text": "Center Court seats about 11,400 for the Cincinnati Open",
+      "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"
+    },
+    {
+      "text": "The tournament is a Masters 1000 and WTA 1000 hard-court stop two weeks before the US Open",
+      "url": "https://en.wikipedia.org/wiki/Cincinnati_Open"
+    },
+    {
+      "text": "Seven match courts plus five practice courts spread across suburban campus lawns",
+      "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"
+    },
+    {
+      "text": "The event was founded in 1899 and became an ATP Masters stop in the Open Era",
+      "url": "https://en.wikipedia.org/wiki/Cincinnati_Open"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "1990年代貝克與桑普拉斯在此決鬥，八月積分攸關美網種子。安迪·羅迪克在辛辛那提兩度奪冠，穆雷也曾於夜間決賽破荒。2019年梅德韋杰夫在此直落二封王。"
     },
     "homeTeam": {
-      "en": "Tennis for Charity and Cincinnati corporate foundations fund junior pathways while Western & Southern insurance branding wraps every grandstand. The venue doubles as a concert bowl when the tours leave town.",
-      "zh": "慈善網球與當地基金會資助青少年通道，西方與南方保險品牌覆蓋看台。賽季結束後場館也舉辦演唱會。"
+      "en": "The Western & Southern Open (ATP and WTA) is played at the Lindner Family Tennis Center in Mason, Ohio.",
+      "zh": "辛辛那提大師賽（ATP與WTA）在俄亥俄州梅森的林德納家族網球中心舉行。"
     },
     "visiting": {
-      "en": "Interstate 71 to Kings Island exits feeds acres of free parking uncommon among Masters stops. Cincinnati streetcar connections stop short of Mason, so driving dominates. Arrive early for outer-court seats because uncovered bleachers bake under midday sun.",
-      "zh": "自71號州際幹道往國王島出口可抵，大面積免費停車在大師賽中少見。辛辛那提電車不到梅森，自駕為主。想坐外場無遮席須提早入園，正午看台曝曬嚴重。"
+      "en": "The Lindner Family Tennis Center is in Mason, northern Greater Cincinnati, reached from Interstate 71.",
+      "zh": "林德納家族網球中心位於大辛辛那提北側的梅森，可由71號州際公路抵達。"
     }
   }
 }

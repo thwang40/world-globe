@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium"
   ],
   "claims": [
-    {"text": "The Dubai Duty Free Tennis Stadium opened within the Aviation Club in 2001", "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"},
-    {"text": "Center Court seats about 5,000 with close baseline sightlines", "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium"},
-    {"text": "The event is a WTA 1000 and ATP 500 combined hard-court week", "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"},
-    {"text": "Night sessions illuminate courts beside Dubai Creek aviation facilities", "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium"},
-    {"text": "Martina Hingis and Novak Djokovic collected multiple singles titles here", "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"}
+    {
+      "text": "The Dubai Duty Free Tennis Stadium opened within the Aviation Club in 2001",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"
+    },
+    {
+      "text": "Center Court seats about 5,000 with close baseline sightlines",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium"
+    },
+    {
+      "text": "The event is a WTA 1000 and ATP 500 combined hard-court week",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"
+    },
+    {
+      "text": "Night sessions illuminate courts beside Dubai Creek aviation facilities",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium"
+    },
+    {
+      "text": "Martina Hingis and Novak Djokovic collected multiple singles titles here",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "賈斯汀·海寧與辛吉絲主宰早期女子場，後來伊蓮娜·斯維托琳娜則為旅居阿聯的烏克蘭球迷奪冠。羅傑·費德勒亦在此以二月冠軍為春季大師賽暖身。"
     },
     "homeTeam": {
-      "en": "Dubai Duty Free retail conglomerate titles the event, weaving airport retail branding into on-court boards. The UAE federation promotes grassroots clinics, but the draw remains a global tour stop without a resident roster.",
-      "zh": "杜拜免税店集團冠名賽事，機場零售品牌登上場邊廣告。阿聯酋網球協會推廣基層活動，簽表仍是國際巡迴站，無常駐隊伍。"
+      "en": "Dubai Duty Free sponsors the WTA 1000 Dubai Tennis Championships at the Aviation Club.",
+      "zh": "杜拜免税店集團冠名WTA1000杜拜網球錦標賽，賽事於航空俱樂部球場舉行。"
     },
     "visiting": {
-      "en": "Taxis from DXB airport reach the Aviation Club in twenty minutes when Sheikh Zayed Road flows freely. Dress codes are relaxed compared with neighboring countries, though modest attire is courteous. Evening matches arrive after winter sunsets that cool the metal seats quickly.",
-      "zh": "杜拜國際機場計程車約二十分鐘可抵，謝赫扎耶德路順暢時更快。著裝較鄰國寬鬆，仍宜端莊。冬日夜賽日落後金屬座椅降溫快，宜帶薄外套。"
+      "en": "The Aviation Club tennis centre is in Al Garhoud, east of Dubai International Airport (DXB).",
+      "zh": "航空俱樂部網球中心位於加胡德，在杜拜國際機場東側。"
     }
   }
 }

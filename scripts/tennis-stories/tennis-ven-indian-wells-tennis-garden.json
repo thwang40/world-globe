@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Indian_Wells_Open"
   ],
   "claims": [
-    {"text": "Indian Wells Tennis Garden opened in 2000 for the combined ATP and WTA event", "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"},
-    {"text": "Stadium 1 seats approximately 16,100 with steep desert sightlines", "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"},
-    {"text": "The tournament is a Masters 1000 on the ATP and WTA 1000 tier", "url": "https://en.wikipedia.org/wiki/Indian_Wells_Open"},
-    {"text": "More than two dozen match courts surround the two main stadiums", "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"},
-    {"text": "The venue sits in Riverside County's Coachella Valley desert climate", "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"}
+    {
+      "text": "Indian Wells Tennis Garden opened in 2000 for the combined ATP and WTA event",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"
+    },
+    {
+      "text": "Stadium 1 seats approximately 16,100 with steep desert sightlines",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"
+    },
+    {
+      "text": "The tournament is a Masters 1000 on the ATP and WTA 1000 tier",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Open"
+    },
+    {
+      "text": "More than two dozen match courts surround the two main stadiums",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"
+    },
+    {
+      "text": "The venue sits in Riverside County's Coachella Valley desert climate",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "費德勒與喬科維奇各五次奪冠，寫下加州春季硬地傳奇。2001年瑟琳娜·威廉絲在噓聲中挺進，日後多次捧杯。2007年少年納達爾對喬科維奇的對決，預告了硬地賽季的長期對抗。"
     },
     "homeTeam": {
-      "en": "Larry Ellison’s ownership group and PM Sports Management operate the BNP Paribas Open for the ATP and WTA, courting Silicon Valley sponsors who populate hospitality chalets between sessions. There is no resident pro team, but California academies use outer courts for camps when stands are empty.",
-      "zh": "艾利森集團與PM Sports Management營運這站ATP、WTA合辦賽，矽谷贊助商在場間填滿款待帳篷。園區無常駐職業隊，賽事空檔時加州學院會租用外圍場訓練。"
+      "en": "The BNP Paribas Open (ATP and WTA) is staged at the Indian Wells Tennis Garden.",
+      "zh": "BNP Paribas Open（ATP與WTA）在印第安威爾斯網球園舉行。"
     },
     "visiting": {
-      "en": "Palm Springs International Airport sits twenty minutes away, with rental cars the default because public transit is thin. On-site parking is extensive but February and March heat still demands hats and hydration between stadium hops. Multi-day grounds passes reward early arrival to grab shaded ground rows at Stadium 2.",
-      "zh": "棕櫚泉機場車程約二十分鐘，大眾運輸稀疏，租車最常見。停車場廣大，但二三月烈日仍須帽子與補水。多日場地證適合提早進園，在二號球場搶有遮陰的地面席位。"
+      "en": "The venue lies in Indian Wells, California, about 30 km southeast of Palm Springs International Airport.",
+      "zh": "場館位於加利福尼亞印第安威爾斯，約在棕櫚泉國際機場東南三十公里。"
     }
   }
 }

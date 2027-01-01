@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
   ],
   "claims": [
-    {"text": "IGA Stadium opened in Montreal's Jarry Park in 1996", "url": "https://en.wikipedia.org/wiki/IGA_Stadium"},
-    {"text": "The stadium seats about 11,215 under a retractable roof added later", "url": "https://en.wikipedia.org/wiki/IGA_Stadium"},
-    {"text": "Montreal hosts the WTA 1000 Canadian Open in alternate years with Toronto", "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"},
-    {"text": "The venue replaced an older clay-focused site at Jarry Park", "url": "https://en.wikipedia.org/wiki/IGA_Stadium"},
-    {"text": "Bianca Andreescu won the 2019 title weeks before her US Open breakthrough", "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"}
+    {
+      "text": "IGA Stadium opened in Montreal's Jarry Park in 1996",
+      "url": "https://en.wikipedia.org/wiki/IGA_Stadium"
+    },
+    {
+      "text": "The stadium seats about 11,215 under a retractable roof added later",
+      "url": "https://en.wikipedia.org/wiki/IGA_Stadium"
+    },
+    {
+      "text": "Montreal hosts the WTA 1000 Canadian Open in alternate years with Toronto",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+    },
+    {
+      "text": "The venue replaced an older clay-focused site at Jarry Park",
+      "url": "https://en.wikipedia.org/wiki/IGA_Stadium"
+    },
+    {
+      "text": "Bianca Andreescu won the 2019 title weeks before her US Open breakthrough",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "2019年安德列斯庫在家鄉夺冠，為隨後美網冠軍鋪路。納達爾在男子輪值年也曾在此苦戰三盤決賽。瑟琳娜·威廉絲也在夏季硬地高峰期多次捧杯。"
     },
     "homeTeam": {
-      "en": "Tennis Canada alternates operations with corporate sponsor IGA branding on every baseline board. Quebec tennis academies parade juniors during kids’ days when the WTA draws global stars.",
-      "zh": "加拿大網球協會輪值承辦，IGA贊助標誌遍布底線廣告。WTA明星到訪時，魁北克學院會在兒童日展示小選手。"
+      "en": "Tennis Canada stages the National Bank Open (WTA) at IGA Stadium in Parc Jarry, Montreal.",
+      "zh": "加拿大網球協會在蒙特婁賈里公園的IGA體育場主辦國家銀行公開賽（WTA）。"
     },
     "visiting": {
-      "en": "STM orange metro lines to Jean-Talon or Jarry stations leave a park stroll to the gates. Bike paths through Parc Jarry fill with locals even on practice days. Bilingual signage eases navigation for anglophone visitors.",
-      "zh": "橙線地鐵至讓—塔隆或賈里站，步行入園。賈里公園自行車道練球日依舊熱鬧。法英雙語標示方便英語訪客。"
+      "en": "Montreal Metro Lines 1 and 5 stop at Jean-Talon and Jarry stations near Parc Jarry.",
+      "zh": "蒙特婁地鐵一號與五號線於讓—塔隆與賈里站停靠賈里公園附近。"
     }
   }
 }

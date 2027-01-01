@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Italian_Open_(tennis)"
   ],
   "claims": [
-    {"text": "Campo Centrale at Foro Italico opened in 1930", "url": "https://en.wikipedia.org/wiki/Foro_Italico"},
-    {"text": "The Italian Open is an ATP Masters 1000 and WTA 1000 clay tournament each May", "url": "https://en.wikipedia.org/wiki/Italian_Open_(tennis)"},
-    {"text": "Marble statues and fascist-era mosaics surround the tennis campus", "url": "https://en.wikipedia.org/wiki/Foro_Italico"},
-    {"text": "Rafael Nadal won ten Rome singles titles on the slow clay", "url": "https://en.wikipedia.org/wiki/Italian_Open_(tennis)"},
-    {"text": "The complex lies north of Vatican City along the Tiber River", "url": "https://en.wikipedia.org/wiki/Foro_Italico"}
+    {
+      "text": "Campo Centrale at Foro Italico opened in 1930",
+      "url": "https://en.wikipedia.org/wiki/Foro_Italico"
+    },
+    {
+      "text": "The Italian Open is an ATP Masters 1000 and WTA 1000 clay tournament each May",
+      "url": "https://en.wikipedia.org/wiki/Italian_Open_(tennis)"
+    },
+    {
+      "text": "Marble statues and fascist-era mosaics surround the tennis campus",
+      "url": "https://en.wikipedia.org/wiki/Foro_Italico"
+    },
+    {
+      "text": "Rafael Nadal won ten Rome singles titles on the slow clay",
+      "url": "https://en.wikipedia.org/wiki/Italian_Open_(tennis)"
+    },
+    {
+      "text": "The complex lies north of Vatican City along the Tiber River",
+      "url": "https://en.wikipedia.org/wiki/Foro_Italico"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "喬科維奇與納達爾曾在羅馬上演三小時決賽，延續紅土三部曲。伊加·斯維雅特克2023年連勝凸顯現代上旋在羅馬塵土上的威力。2019年喬科維奇在這裡封王，延續春季紅土勢頭。"
     },
     "homeTeam": {
-      "en": "The Italian Tennis and Padel Federation programs the venue with Rome tourism boards selling scenic packages around the Vatican skyline. Italian Davis Cup ties occasionally borrow the show courts in other months.",
-      "zh": "義大利網球與板式網球總會排程，觀光單位搭配梵蒂岡天際線套票行銷。戴維斯盃有時在非賽期借用主場。"
+      "en": "The Italian Tennis and Padel Federation stages the Internazionali BNL d'Italia at Foro Italico.",
+      "zh": "義大利網球與板式網球總會在羅馬福羅·伊塔利科主辦義大利公開賽。"
     },
     "visiting": {
-      "en": "Tram Line 2 to Mancini or buses along Lungotevere Maresciallo Cadorna drop fans at tree-lined gates. Limited parking means Romans arrive by scooter or metro-plus-walk combos from Flaminio. Bring a light jacket for night sessions when Tiber breezes cut through marble colonnades.",
-      "zh": "電車2號線至曼奇尼站或公車沿河濱道可達樹蔭入口。停車位少，當地人常騎機車或從弗拉米尼奧地鐵步行。夜賽帶薄外套，台伯河風會穿過大理石廊柱。"
+      "en": "Rome tram Line 2 serves the Mancini stop beside the Foro Italico complex.",
+      "zh": "羅馬電車二號線於曼奇尼站停靠福羅·伊塔利科園區旁。"
     }
   }
 }

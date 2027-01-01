@@ -10,5 +10,6 @@
   "std-shenzhen-sports-center-stadium": { "opened": 2025 },
   "std-shanghai-stadium": { "capacity": 72000 },
   "std-king-khalid-sport-city-stadium": { "capacity": 12000 },
-  "std-estadio-guillermo-laza": { "opened": 1993 }
+  "std-estadio-guillermo-laza": { "opened": 1993 },
+  "std-nemesio-diez-stadium": { "capacity": 30000, "opened": 1954 }
 }

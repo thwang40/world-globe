@@ -6,11 +6,26 @@
     "https://en.wikipedia.org/wiki/Centre_Court_(Wimbledon)"
   ],
   "claims": [
-    {"text": "The Championships began in 1877 at a nearby Worple Road site before moving to Church Road in 1922", "url": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon"},
-    {"text": "Centre Court's retractable roof completed installation in 2009", "url": "https://en.wikipedia.org/wiki/Centre_Court_(Wimbledon)"},
-    {"text": "Wimbledon is the only Grand Slam still played on grass courts", "url": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon"},
-    {"text": "The All England Club is a private members' club hosting the tournament each June and July", "url": "https://en.wikipedia.org/wiki/All_England_Lawn_Tennis_and_Croquet_Club"},
-    {"text": "Court 1 opened in 1997 with steep seating for about 11,500 spectators", "url": "https://en.wikipedia.org/wiki/All_England_Lawn_Tennis_and_Croquet_Club"}
+    {
+      "text": "The Championships began in 1877 at a nearby Worple Road site before moving to Church Road in 1922",
+      "url": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon"
+    },
+    {
+      "text": "Centre Court's retractable roof completed installation in 2009",
+      "url": "https://en.wikipedia.org/wiki/Centre_Court_(Wimbledon)"
+    },
+    {
+      "text": "Wimbledon is the only Grand Slam still played on grass courts",
+      "url": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon"
+    },
+    {
+      "text": "The All England Club is a private members' club hosting the tournament each June and July",
+      "url": "https://en.wikipedia.org/wiki/All_England_Lawn_Tennis_and_Croquet_Club"
+    },
+    {
+      "text": "Court 1 opened in 1997 with steep seating for about 11,500 spectators",
+      "url": "https://en.wikipedia.org/wiki/All_England_Lawn_Tennis_and_Croquet_Club"
+    }
   ],
   "sections": {
     "history": {
@@ -26,12 +41,12 @@
       "zh": "羅德·拉沃在業餘與公開賽時代皆靠溫網冠軍完成年度全滿貫。1980年伯格對麥肯羅的決勝搶七仍是草地戲劇標竿。2013年安迪·莫瑞終結英國男子七十七年冠軍荒；關頂後的五盤馬拉松更常拖到宵禁邊緣。"
     },
     "homeTeam": {
-      "en": "The private club governs the grounds year-round, but the Championships fortnight is an international television property orchestrated with the Lawn Tennis Association’s blessing. British players receive Centre Court scheduling advantages on opening days, yet the scoreboard lists no resident professional team—only invited champions across singles, doubles, and wheelchair draws.",
-      "zh": "私人俱樂部全年管理園區，錦標賽兩週則是國際轉播盛事，並與草地網球協會協作。地主選手在首幾日較易排進中央場，但計分板沒有常駐職業隊，只有各單雙打與輪椅組別的受邀冠軍。"
+      "en": "The All England Lawn Tennis and Croquet Club, a private members' club, hosts The Championships each June and July.",
+      "zh": "全英草地網球與槌球俱樂部為私人會員俱樂部，每年六至七月主辦溫布頓錦標賽。"
     },
     "visiting": {
-      "en": "Southfields and Wimbledon stations on the District line connect to queue culture on Henman Hill for ground passes, while debenture holders enter Centre Court through dedicated gates. Trains can be packed during Centre Court night sessions, so many fans walk the hill from remote parking or rideshare drop-offs. Dress codes inside show courts discourage denim and require discreet sponsors.",
-      "zh": "區域線南菲爾茲或溫布頓站可轉赴亨曼山排隊購買場地證，永久席位持有人則由專用入口進中央球場。夜賽日火車極擠，不少人選擇遠端停車後步行上山。主要球場著裝要求保守，牛仔褲與過度贊助標誌皆不宜。"
+      "en": "Southfields and Wimbledon stations on the District line serve the area; the public queue for ground passes is at Wimbledon Park.",
+      "zh": "區域線南菲爾茲站與溫布頓站通往賽區一帶；場地證公開排隊區位於溫布頓公園。"
     }
   }
 }

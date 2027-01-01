@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
   ],
   "claims": [
-    {"text": "Aviva Centre opened at York University in Toronto in 2004", "url": "https://en.wikipedia.org/wiki/Aviva_Centre"},
-    {"text": "The stadium was renamed Sobeys Stadium under a grocery sponsorship", "url": "https://en.wikipedia.org/wiki/Aviva_Centre"},
-    {"text": "Toronto hosts the ATP Masters 1000 Canadian Open in alternate years", "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"},
-    {"text": "Centre Court seats about 12,345 with a partial roof", "url": "https://en.wikipedia.org/wiki/Aviva_Centre"},
-    {"text": "The complex includes twelve outdoor hard courts on campus", "url": "https://en.wikipedia.org/wiki/Aviva_Centre"}
+    {
+      "text": "Aviva Centre opened at York University in Toronto in 2004",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Centre"
+    },
+    {
+      "text": "The stadium was renamed Sobeys Stadium under a grocery sponsorship",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Centre"
+    },
+    {
+      "text": "Toronto hosts the ATP Masters 1000 Canadian Open in alternate years",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+    },
+    {
+      "text": "Centre Court seats about 12,345 with a partial roof",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Centre"
+    },
+    {
+      "text": "The complex includes twelve outdoor hard courts on campus",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Centre"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "2014年特松加在決賽擊敗費德勒奪冠，多元觀眾沸騰。米洛斯·拉奧尼奇曾背負加拿大厚望深闖簽表。2018年納達爾在此捧盃，顯示校園硬地有利底線火力。"
     },
     "homeTeam": {
-      "en": "Tennis Canada’s Toronto office programs the ATP week with grocer Sobeys branding on every towel. York University students gain internships running media rooms while Maple Leaf Sports partners handle premium seats.",
-      "zh": "加拿大網球協會多倫多辦公室籌辦ATP週，Sobeys標誌印在毛巾上。約克大學學生實習媒體席，楓葉體育合作夥伴負責高端席位。"
+      "en": "Tennis Canada stages the National Bank Open (ATP) at Sobeys Stadium on the York University campus in Toronto.",
+      "zh": "加拿大網球協會在多倫多約克大學校園的Sobeys體育場主辦國家銀行公開賽（ATP）。"
     },
     "visiting": {
-      "en": "York University Station on Line 1 connects via a campus walk with shuttle loops on busy sessions. Driving from Pearson Airport means Highway 401 traffic plus on-campus parking passes sold in advance. Summer humidity pairs with evening winds, so jackets help after sunset.",
-      "zh": "一號線約克大學站步行入校，尖峰時段有接駁車。從 Pearson 機場走401號公路易塞車，校園停車證需預購。夏季濕熱，日落後帶薄外套較舒適。"
+      "en": "Toronto Subway Line 1 stops at York University station on the campus.",
+      "zh": "多倫多地鐵一號線於約克大學站停靠校園內。"
     }
   }
 }

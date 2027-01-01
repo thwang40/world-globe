@@ -5,11 +5,26 @@
     "https://en.wikipedia.org/wiki/Wuhan_Open"
   ],
   "claims": [
-    {"text": "Optics Valley International Tennis Center opened in 2014 with Wuhan Open debut", "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"},
-    {"text": "Center Court seats about 15,000 on outdoor hard courts", "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"},
-    {"text": "The Wuhan Open is a WTA 1000 event each September", "url": "https://en.wikipedia.org/wiki/Wuhan_Open"},
-    {"text": "The venue anchors the Optics Valley development in Hubei", "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"},
-    {"text": "Petra Kvitová won multiple Wuhan titles including the inaugural 2014 edition", "url": "https://en.wikipedia.org/wiki/Wuhan_Open"}
+    {
+      "text": "Optics Valley International Tennis Center opened in 2014 with Wuhan Open debut",
+      "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"
+    },
+    {
+      "text": "Center Court seats about 15,000 on outdoor hard courts",
+      "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"
+    },
+    {
+      "text": "The Wuhan Open is a WTA 1000 event each September",
+      "url": "https://en.wikipedia.org/wiki/Wuhan_Open"
+    },
+    {
+      "text": "The venue anchors the Optics Valley development in Hubei",
+      "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"
+    },
+    {
+      "text": "Petra Kvitová won multiple Wuhan titles including the inaugural 2014 edition",
+      "url": "https://en.wikipedia.org/wiki/Wuhan_Open"
+    }
   ],
   "sections": {
     "history": {
@@ -25,12 +40,12 @@
       "zh": "科維托娃以左手火力的快硬場奪得早期冠軍。2018與2019年薩巴倫卡連續封后，直至疫情暫停賽事。李娜退休後仍是本地轉播的精神象徵，武漢球迷以此為傲。"
     },
     "homeTeam": {
-      "en": "Wuhan sports bureau and WTA promoters co-manage the event, while Optics Valley enterprises buy suites to entertain clients. National-team training occasionally borrows outer courts when the calendar clears.",
-      "zh": "武漢體育局與WTA主辦方共同營運，光電企業購買包廂接待客戶。賽程空檔時國家隊有時征用外圍場訓練。"
+      "en": "The WTA 1000 Wuhan Open is staged at the Optics Valley International Tennis Center.",
+      "zh": "WTA1000武漢公開賽在光谷國際網球中心舉行。"
     },
     "visiting": {
-      "en": "Metro Line 11 to Optics Valley station plus shuttle buses navigate the development’s wide boulevards. September humidity along the Yangtze makes evening sessions more comfortable than afternoon qualifiers. Tickets often pair with technology expo passes during local festival weekends.",
-      "zh": "地鐵11號線光谷站轉接駁巴士可入園。九月長江濕熱，晚場比下午資格賽舒適。門票有時結合科技展通行證，配合當地節慶週末。"
+      "en": "Wuhan Metro Line 11 serves Optics Valley station in the East Lake high-tech zone.",
+      "zh": "武漢地鐵十一號線於光谷站服務東湖高新區。"
     }
   }
 }
