@@ -151,6 +151,8 @@ const TEXT = {
     speechUnavailable: "Voice reading is not available in this browser.",
     exploreCity: "3D & Street View",
     viewDetails: "View details →",
+    cityGuideOpen: "Sydney city guide →",
+    cityGuideBanner: "Taiwanese traveller guide to Sydney (flights, airport, sights, Opal, food).",
     capitalBadge: "Capital",
     overviewHistory: "Overview & history",
     economy: "Economy & key industries",
@@ -331,6 +333,8 @@ const TEXT = {
     speechUnavailable: "這個瀏覽器無法使用語音朗讀。",
     exploreCity: "看 3D 與街景",
     viewDetails: "詳細介紹 →",
+    cityGuideOpen: "雪梨城市指南 →",
+    cityGuideBanner: "給台灣旅客的雪梨指南：航班、機場、景點、Opal 與美食。",
     capitalBadge: "首都",
     overviewHistory: "城市概覽與歷史脈絡",
     economy: "經濟與代表產業",
@@ -906,6 +910,7 @@ function citiesHtml(country) {
               <p class="learn-city-pop">${escapeHtml(tx("aboutPeople", { n: formatNumber(city.population, getLocale()) }))}</p>
               <p>${sentenceHtml(`city-${index}`, zh() ? city.introZh : city.intro)}</p>
               <button type="button" class="learn-detail-link" data-open-detail="${index}">${escapeHtml(tx("viewDetails"))}</button>
+              ${city.name === "Sydney" ? `<a class="learn-city-guide-link" href="#/cities/sydney">${escapeHtml(tx("cityGuideOpen"))}</a>` : ""}
             </article>
           `;
         }).join("")}
@@ -1767,6 +1772,7 @@ function cardHtml(country) {
         <p class="learn-country-name-speech">${sentenceHtml("country-name", countryName(country))}</p>
         ${flavorCardsHtml(country)}
       </section>
+      ${country.id === "AU" ? `<p class="learn-city-guide-banner"><a href="#/cities/sydney">${escapeHtml(tx("cityGuideOpen"))}</a> · ${escapeHtml(tx("cityGuideBanner"))}</p>` : ""}
       <div data-listen-section="capital">${capitalHtml(country)}</div>
       ${citiesHtml(country)}
       <div class="learn-actions">
@@ -2121,6 +2127,7 @@ function renderDetail() {
         </section>
       `}
       ${wikiSearchHtml()}
+      ${place.name === "Sydney" ? `<p class="learn-city-guide-banner"><a href="#/cities/sydney">${escapeHtml(tx("cityGuideOpen"))}</a> · ${escapeHtml(tx("cityGuideBanner"))}</p>` : ""}
       <footer class="learn-detail-foot">
         <button type="button" data-detail-step="-1">${escapeHtml(tx("prevCity"))}</button>
         <button type="button" class="learn-capital-go" data-detail-explore ${canExplore ? "" : "disabled"}>${escapeHtml(tx("exploreHere"))}</button>

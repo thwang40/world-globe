@@ -21,6 +21,7 @@ import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel
 import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
 import { buildHash, parseHash, rememberMode, savedMode } from "./router.js";
 import { hideLearn, loadLearnData, mountLearn, refreshLearn, showLearn } from "./learn.js";
+import { hideCityGuide, mountCityGuide, refreshCityGuide, setCityGuideExplore, showCityGuide } from "./city-guide.js";
 import { hideSports, mountSports, refreshSports, resolveSportId, showSports } from "./sports.js";
 
 const state = {
@@ -92,6 +93,7 @@ function shell() {
     <div id="stage">
       <section id="learn-view" hidden></section>
       <section id="sports-view" hidden></section>
+      <section id="city-guide-view" hidden></section>
       <section id="country-view">
         <div id="country-layout" class="country-layout is-panel-hidden">
           <div class="map-stage ${stageClass}" data-mode="${opening}">
@@ -330,7 +332,14 @@ function shell() {
   }
 
   document.querySelector("#back").addEventListener("click", () => {
+    if (state.route.view === "cityGuide") {
+      commit({ view: "learn", countryId: "AU", cityId: null, pin: null, mode: savedMode() });
+      return;
+    }
     showWorld();
+  });
+  setCityGuideExplore(({ lat, lng, countryId }) => {
+    commit({ view: "country", countryId: countryId || "AU", cityId: null, pin: { lat, lng }, mode: "triple" });
   });
   document.querySelector("#about-btn").addEventListener("click", () => {
     const dialog = document.querySelector("#about");
@@ -585,6 +594,7 @@ function applyRoute() {
   if (next.view === "learn") {
     hideLearn();
     hideSports();
+    hideCityGuide();
     document.querySelector("#country-view").hidden = true;
     pausePhotoreal();
     closeStreetView(document.querySelector("#street"));
@@ -593,8 +603,20 @@ function applyRoute() {
     document.title = getLocale() === "zh-TW" ? "認識國家 · 世界地球儀" : "Learn · World Globe Explorer";
     return;
   }
+  if (next.view === "cityGuide") {
+    hideLearn();
+    hideSports();
+    document.querySelector("#country-view").hidden = true;
+    pausePhotoreal();
+    closeStreetView(document.querySelector("#street"));
+    render();
+    showCityGuide(next.guideId, next.guidePinId);
+    document.title = getLocale() === "zh-TW" ? "雪梨城市指南 · 世界地球儀" : "Sydney guide · World Globe Explorer";
+    return;
+  }
   if (next.view === "sports") {
     hideLearn();
+    hideCityGuide();
     document.querySelector("#country-view").hidden = true;
     pausePhotoreal();
     closeStreetView(document.querySelector("#street"));
@@ -648,6 +670,7 @@ function applyRoute() {
   }
   hideLearn();
   hideSports();
+  hideCityGuide();
   if (next.view === "globe") {
     state.story = null;
     state.cityStory = null;
@@ -884,9 +907,10 @@ function paintChrome() {
   if (search.value !== state.query) search.value = state.query;
   const learning = state.route.view === "learn";
   const sporting = state.route.view === "sports";
-  const quiet = learning || sporting;
+  const guiding = state.route.view === "cityGuide";
+  const quiet = learning || sporting || guiding;
   document.querySelector("#views")?.querySelectorAll("button").forEach((button) => {
-    const current = sporting ? "sports" : learning ? "learn" : "explorer";
+    const current = sporting ? "sports" : learning ? "learn" : guiding ? "explorer" : "explorer";
     button.setAttribute("aria-selected", button.dataset.view === current ? "true" : "false");
     if (button.dataset.view === "learn") button.textContent = getLocale() === "zh-TW" ? "認識國家" : "Learn";
     else if (button.dataset.view === "sports") button.textContent = getLocale() === "zh-TW" ? "運動" : "Sports";
@@ -901,7 +925,7 @@ function paintChrome() {
     if (button.dataset.mode === "split") button.setAttribute("aria-label", t("modeSplitHint"));
     if (button.dataset.mode === "triple") button.setAttribute("aria-label", t("modeTripleHint"));
   });
-  document.querySelector("#back").hidden = state.route.view !== "country";
+  document.querySelector("#back").hidden = state.route.view !== "country" && state.route.view !== "cityGuide";
   const labelToggle = document.querySelector("#label-toggle");
   labelToggle.hidden = !cityTilesWanted();
   labelToggle.setAttribute("aria-pressed", osmLabelsEnabled() ? "true" : "false");
@@ -914,6 +938,8 @@ function paintChrome() {
   document.querySelector("#learn-view").hidden = !learning;
   const sportsView = document.querySelector("#sports-view");
   if (sportsView) sportsView.hidden = !sporting;
+  const guideView = document.querySelector("#city-guide-view");
+  if (guideView) guideView.hidden = !guiding;
   document.querySelector("#country-layout").classList.toggle("is-collapsed", state.sheetCollapsed);
   paintBasemap();
   const pegman = document.querySelector("#pegman-control");
@@ -1542,6 +1568,7 @@ async function boot() {
     render();
     refreshLearn();
     refreshSports();
+    refreshCityGuide();
     resizeCountryMap();
     resizePhotoreal();
   });
