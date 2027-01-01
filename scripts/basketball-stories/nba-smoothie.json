@@ -1,46 +1,66 @@
 {
   "stadiumId": "nba-smoothie",
   "sources": [
-    "https://en.wikipedia.org/wiki/Smoothie_King_Center"
+    "https://en.wikipedia.org/wiki/Smoothie_King_Center",
+    "https://en.wikipedia.org/wiki/2018_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/2014_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/New_Orleans_Pelicans",
+    "https://en.wikipedia.org/wiki/Streetcars_in_New_Orleans"
   ],
   "claims": [
     {
-      "text": "Smoothie King Center (https://en.wikipedia.org/wiki/Smoothie_King_Center)",
+      "text": "Opened 19 October 1999 as New Orleans Arena at $114 million, next to the Superdome; locally called The Blender; renamed in 2014",
       "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
     },
     {
-      "text": "Opened 1999",
+      "text": "Fared far better than the Superdome during Hurricane Katrina and housed medical operations; 2006 return game drew 17,744; 2014 exterior repaint and LED lighting; 17,805 center-stage concerts",
       "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
     },
     {
-      "text": "Capacity 17805",
+      "text": "Hosted 2008, 2014 and 2017 All-Star Games; 2017 moved from Charlotte",
       "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
     },
     {
-      "text": "Home: New Orleans Pelicans",
+      "text": "Pelicans swept Portland in 2018 first round",
+      "url": "https://en.wikipedia.org/wiki/2018_NBA_playoffs"
+    },
+    {
+      "text": "2014 All-Star MVP Kyrie Irving",
+      "url": "https://en.wikipedia.org/wiki/2014_NBA_All-Star_Game"
+    },
+    {
+      "text": "Hornets arrived 2002, first game 30 October 2002 against Utah; 2005-2007 in Oklahoma City",
       "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
+    },
+    {
+      "text": "Zion Williamson plays for the Pelicans; Hornets became Pelicans in 2013",
+      "url": "https://en.wikipedia.org/wiki/New_Orleans_Pelicans"
+    },
+    {
+      "text": "Rampart-Loyola streetcar (46) runs along Loyola Avenue from Union Passenger Terminal to Canal Street",
+      "url": "https://en.wikipedia.org/wiki/Streetcars_in_New_Orleans"
     }
   ],
   "sections": {
     "history": {
-      "en": "Smoothie King Center opened in 1999 in New Orleans.",
-      "zh": "Smoothie King Center1999年在紐奧良啟用，為NBA比賽場地。"
+      "en": "New Orleans built the arena beside the Superdome and opened it in 1999, initially for minor-league hockey while the city lacked an NBA team. The Charlotte Hornets’ move in 2002 brought the league back, two decades after the Jazz left for Utah. A 2014 naming deal turned New Orleans Arena into the Smoothie King Center, known locally as “The Blender.”",
+      "zh": "紐奧良在超級巨蛋旁興建競技場，1999年啟用時城市沒有NBA球隊，首位租戶是小聯盟冰球隊。2002年夏洛特黃蜂遷入，爵士西遷猶他二十多年後NBA重返。2014年冠名協議讓New Orleans Arena變成Smoothie King Center，當地人暱稱「果汁機」。"
     },
     "architecture": {
-      "en": "Smoothie King Center seats about 17,805 for basketball.",
-      "zh": "Smoothie King Center籃球賽事座位約17,805席。"
+      "en": "This is a compact downtown box that seats 17,805 in its center-stage configuration, with fewer for basketball. Wind testing done before construction paid off in 2005, when it survived Hurricane Katrina far better than the dome next door and hosted medical operations. Exterior work in 2014 repainted the shell light gray and added Superdome-style LED lighting.",
+      "zh": "這是一座緊湊的市中心球館，中央舞台配置最多17,805席，籃球賽事席次更少。啟用前做過風洞測試，2005年卡崔娜風災中受損遠輕於隔壁巨蛋，還充當醫療據點。2014年外牆改漆淺灰色，並加裝與超級巨蛋呼應的LED燈光。"
     },
     "moments": {
-      "en": "Smoothie King Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Smoothie King Center依聯盟賽程舉行NBA例行賽。"
+      "en": "On 8 March 2006 a sellout of 17,744 welcomed the Hornets back for their first home game since Katrina. The All-Star Game came in 2008, 2014 with Kyrie Irving as MVP, and 2017 after it was pulled from Charlotte. In 2018 the Pelicans completed a first-round sweep of Portland.",
+      "zh": "2006年3月8日，17,744人塞滿球館迎接風災後黃蜂首場回家比賽。明星賽曾在2008年、2014年（厄文獲MVP）與2017年舉行，最後一次是自夏洛特移師而來。2018年鵜鶘首輪橫掃拓荒者。"
     },
     "homeTeam": {
-      "en": "New Orleans Pelicans list Smoothie King Center as a home venue in the NBA.",
-      "zh": "紐奧良鵜鶘在NBA以此為主場。"
+      "en": "The New Orleans Pelicans took their current name in 2013, dropping the Hornets identity in favor of the Louisiana state bird. The franchise spent two seasons in Oklahoma City after Katrina before coming home. Zion Williamson is the marquee name on the current roster.",
+      "zh": "紐奧良鵜鶘2013年改用現名，以路易斯安那州鳥取代黃蜂身分。卡崔娜風災後球隊曾寄居奧克拉荷馬市兩季才返鄉。錫安·威廉森是目前陣中的招牌球星。"
     },
     "visiting": {
-      "en": "The building is in New Orleans.",
-      "zh": "館址在紐奧良。"
+      "en": "The Rampart–Loyola streetcar runs along Loyola Avenue between the Union Passenger Terminal and Canal Street, an easy way to reach the Superdome complex from the French Quarter side. The arena is in the Central Business District, so many downtown hotels are within walking distance.",
+      "zh": "Rampart–Loyola路面電車沿Loyola Avenue往返聯合客運總站與Canal Street，從法國區方向前往巨蛋園區很方便。球館位於中央商業區，許多市中心旅館步行可達。"
     }
   }
 }

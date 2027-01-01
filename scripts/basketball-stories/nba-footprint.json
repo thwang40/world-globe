@@ -1,46 +1,72 @@
 {
   "stadiumId": "nba-footprint",
   "sources": [
-    "https://en.wikipedia.org/wiki/Footprint_Center"
+    "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center",
+    "https://en.wikipedia.org/wiki/1993_NBA_Finals",
+    "https://en.wikipedia.org/wiki/2021_NBA_Finals",
+    "https://en.wikipedia.org/wiki/1995_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/Devin_Booker",
+    "https://en.wikipedia.org/wiki/Phoenix_Suns",
+    "https://en.wikipedia.org/wiki/3rd_Street%2FJefferson_and_3rd_Street%2FWashington_stations"
   ],
   "claims": [
     {
-      "text": "Footprint Center (https://en.wikipedia.org/wiki/Footprint_Center)",
-      "url": "https://en.wikipedia.org/wiki/Footprint_Center"
+      "text": "Opened 6 June 1992 as America West Arena at $89 million; later US Airways Center, Talking Stick Resort, Footprint Center; Mortgage Matchup Center from 2 October 2025",
+      "url": "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center"
     },
     {
-      "text": "Opened 1992",
-      "url": "https://en.wikipedia.org/wiki/Footprint_Center"
+      "text": "1 million square feet on 11 acres, one block from Chase Field; 2003 glass atrium; basketball capacity originally 19,023, now 17,071",
+      "url": "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center"
     },
     {
-      "text": "Capacity 19023",
-      "url": "https://en.wikipedia.org/wiki/Footprint_Center"
+      "text": "Replaced Arizona Veterans Memorial Coliseum; Barkley debut 7 November 1992, 111-105 over Clippers; 300,000 fans paraded after 1993 Finals; hosts 2027 All-Star Game; Mercury tenants",
+      "url": "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center"
     },
     {
-      "text": "Home: Phoenix Suns",
-      "url": "https://en.wikipedia.org/wiki/Footprint_Center"
+      "text": "1993 Finals: John Paxson's three clinched for Chicago in Game 6, 99-98",
+      "url": "https://en.wikipedia.org/wiki/1993_NBA_Finals"
+    },
+    {
+      "text": "2021 Finals: Suns won Game 1 118-105 and Game 2 118-108",
+      "url": "https://en.wikipedia.org/wiki/2021_NBA_Finals"
+    },
+    {
+      "text": "1995 NBA All-Star Game 12 February 1995; Mitch Richmond MVP",
+      "url": "https://en.wikipedia.org/wiki/1995_NBA_All-Star_Game"
+    },
+    {
+      "text": "Devin Booker plays for the Suns",
+      "url": "https://en.wikipedia.org/wiki/Devin_Booker"
+    },
+    {
+      "text": "Suns reached the NBA Finals in 1976, 1993 and 2021",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Suns"
+    },
+    {
+      "text": "Valley Metro A Line 3rd Street/Washington and 3rd Street/Jefferson stations serve the arena",
+      "url": "https://en.wikipedia.org/wiki/3rd_Street%2FJefferson_and_3rd_Street%2FWashington_stations"
     }
   ],
   "sections": {
     "history": {
-      "en": "Footprint Center opened in 1992 in Phoenix.",
-      "zh": "Mortgage Matchup Center1992年在鳳凰城啟用，為NBA比賽場地。"
+      "en": "Suns owner Jerry Colangelo wanted a downtown successor to Arizona Veterans Memorial Coliseum, and America West Arena opened in June 1992. That autumn Charles Barkley made his Suns debut in a 111–105 win over the Clippers. A string of names followed, including US Airways and Footprint, before it became Mortgage Matchup Center in October 2025.",
+      "zh": "太陽老闆Jerry Colangelo想在市中心接替老舊的紀念體育館，America West Arena於1992年6月啟用。同年秋天巴克利在太陽首秀，球隊以111比105擊敗快艇。館名幾經更替，歷經US Airways、Footprint等，2025年10月改為Mortgage Matchup Center。"
     },
     "architecture": {
-      "en": "Footprint Center seats about 19,023 for basketball.",
-      "zh": "Mortgage Matchup Center籃球賽事座位約19,023席。"
+      "en": "The building covers about a million square feet on an 11-acre site one block from Chase Field. It was sized for 19,023 basketball fans at the start and now seats a little over 17,000 after successive upgrades. A glass atrium was added in 2003, and a 2019–21 renovation refreshed the interior.",
+      "zh": "球館佔地約4.5公頃、總樓地板約9.3萬平方公尺，距Chase Field僅一個街區。啟用時籃球容量19,023人，歷次改造後現約1.7萬出頭。2003年增建玻璃中庭，2019–21年的翻修則全面更新內裝。"
     },
     "moments": {
-      "en": "Footprint Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Mortgage Matchup Center依聯盟賽程舉行NBA例行賽。"
+      "en": "The first season brought the 1993 Finals, where John Paxson’s three gave Chicago a 99–98 clincher on this floor, yet some 300,000 fans still paraded for the Suns. In 2021 Phoenix took Games 1 and 2 of the Finals against Milwaukee. The All-Star Game came in 1995 and 2009 and returns in 2027.",
+      "zh": "啟用首季就迎來1993年總決賽，派克森的三分球讓公牛以99比98在此封王，但仍有約30萬人上街為太陽遊行。2021年太陽在總決賽前兩戰擊敗公鹿。明星賽曾在1995與2009年舉行，2027年將再度到訪。"
     },
     "homeTeam": {
-      "en": "Phoenix Suns list Footprint Center as a home venue in the NBA.",
-      "zh": "鳳凰城太陽在NBA以此為主場。"
+      "en": "The Phoenix Suns have reached three Finals, in 1976, 1993 and 2021, and are still chasing their first title. Devin Booker is the face of the current era. The WNBA’s Mercury, three-time champions by 2014, share the arena once nicknamed the Purple Palace.",
+      "zh": "鳳凰城太陽在1976、1993與2021年三度打進總決賽，仍在追逐隊史首冠。布克是現今時代的門面。到2014年已三度奪冠的WNBA Mercury，同樣在這座曾被暱稱「紫色宮殿」的球館出賽。"
     },
     "visiting": {
-      "en": "The building is in Phoenix.",
-      "zh": "館址在鳳凰城。"
+      "en": "Valley Metro’s A Line light rail stops at the 3rd Street/Washington and 3rd Street/Jefferson pair, right by the arena and the convention center. Its location beside Chase Field means a baseball game on the same evening can thicken downtown traffic.",
+      "zh": "Valley Metro輕軌A線在3rd Street/Washington與3rd Street/Jefferson成對設站，緊鄰球館與會議中心。球館就在大聯盟響尾蛇主場旁，同日有棒球賽時市區交通更擁擠。"
     }
   }
 }

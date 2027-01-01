@@ -1,46 +1,66 @@
 {
   "stadiumId": "nba-kaseya",
   "sources": [
-    "https://en.wikipedia.org/wiki/Kaseya_Center"
+    "https://en.wikipedia.org/wiki/Kaseya_Center",
+    "https://en.wikipedia.org/wiki/2013_NBA_Finals",
+    "https://en.wikipedia.org/wiki/2012_NBA_Finals",
+    "https://en.wikipedia.org/wiki/Miami_Heat",
+    "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
   ],
   "claims": [
     {
-      "text": "Kaseya Center (https://en.wikipedia.org/wiki/Kaseya_Center)",
+      "text": "Opened 31 December 1999 as American Airlines Arena with a Gloria Estefan concert; Heat first played 2 January 2000, beating Orlando 111-103; renamed FTX Arena 2021 and Kaseya Center April 2023",
       "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
     },
     {
-      "text": "Opened 1999",
+      "text": "Designed by Arquitectonica on Biscayne Bay; Christopher Janney anemone-like color-changing scoreboard; court named for Pat Riley in October 2024",
       "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
     },
     {
-      "text": "Capacity 16500",
+      "text": "Heat won the 2012 title at home in Game 5 and won Games 6 and 7 of 2013 here",
       "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
     },
     {
-      "text": "Home: Miami Heat",
+      "text": "Ray Allen's Game 6 three forced overtime in the 2013 Finals",
+      "url": "https://en.wikipedia.org/wiki/2013_NBA_Finals"
+    },
+    {
+      "text": "2012 Finals Game 5: Heat won 121-106",
+      "url": "https://en.wikipedia.org/wiki/2012_NBA_Finals"
+    },
+    {
+      "text": "Heat titles 2006, 2012, 2013",
+      "url": "https://en.wikipedia.org/wiki/Miami_Heat"
+    },
+    {
+      "text": "Antetokounmpo traded to the Heat on 6 July 2026; Bam Adebayo plays for the Heat",
+      "url": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
+    },
+    {
+      "text": "Metromover Omni Loop serves Freedom Tower and Park West stations via Government Center; walking distance from Historic Overtown/Lyric Theatre",
       "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Kaseya Center opened in 1999 in Miami.",
-      "zh": "Kaseya Center1999年在邁阿密啟用，為NBA比賽場地。"
+      "en": "The Heat pushed for a waterfront replacement for the young Miami Arena, threatening to move to Broward County until the county offered the land. American Airlines Arena opened on 31 December 1999 with a Gloria Estefan concert, and the team won its first game there two days later. After a short run as FTX Arena, it became Kaseya Center in April 2023.",
+      "zh": "熱火以遷往Broward郡為籌碼，爭取到濱海土地，取代啟用不久的Miami Arena。American Airlines Arena於1999年12月31日以Gloria Estefan演唱會揭幕，兩天後球隊首戰就贏球。短暫改名FTX Arena後，2023年4月起稱為Kaseya Center。"
     },
     "architecture": {
-      "en": "Kaseya Center seats about 16,500 for basketball.",
-      "zh": "Kaseya Center籃球賽事座位約16,500席。"
+      "en": "Arquitectonica placed the arena right on Biscayne Bay, giving downtown a curving landmark beside the water. Inside, artist Christopher Janney’s anemone-inspired scoreboard shifts color with the mood of the night. The court was named for longtime Heat leader Pat Riley in October 2024, and a separate waterfront theater can be set up within the complex.",
+      "zh": "Arquitectonica把球館安置在比斯坎灣邊，為市中心添上一座臨水的曲線地標。藝術家Christopher Janney設計的海葵造型記分板會隨現場氣氛變色。2024年10月球場命名為Pat Riley Court，園區內還能配置濱水劇場。"
     },
     "moments": {
-      "en": "Kaseya Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Kaseya Center依聯盟賽程舉行NBA例行賽。"
+      "en": "Miami beat Oklahoma City 121–106 in Game 5 of the 2012 Finals to celebrate a title at home. A year later Ray Allen’s corner three in Game 6 forced overtime against San Antonio, and the Heat finished the job in Game 7. Both titles came in the Big Three era of LeBron James, Dwyane Wade and Chris Bosh.",
+      "zh": "2012年總決賽第五戰，熱火以121比106擊敗雷霆，在主場封王。隔年第六戰，雷·艾倫底角三分把馬刺逼進延長賽，第七戰熱火完成衛冕。兩座冠軍都屬於詹姆斯、韋德與波許的三巨頭時代。"
     },
     "homeTeam": {
-      "en": "Miami Heat list Kaseya Center as a home venue in the NBA.",
-      "zh": "邁阿密熱火在NBA以此為主場。"
+      "en": "The Miami Heat have won championships in 2006, 2012 and 2013, the first of them clinched in Dallas. Bam Adebayo, who scored 83 points against Washington in March 2026, is the homegrown star. The July 2026 trade for Giannis Antetokounmpo opened a new chapter on the bayfront.",
+      "zh": "邁阿密熱火在2006、2012、2013年三度奪冠，首冠是在達拉斯封王。2026年3月對巫師狂砍83分的阿德巴約是自家培養的球星。2026年7月交易得到安戴托昆波，讓海灣主場翻開新頁。"
     },
     "visiting": {
-      "en": "The building is in Miami.",
-      "zh": "館址在邁阿密。"
+      "en": "Ride Metrorail to Government Center, then transfer free to the Metromover Omni Loop and get off at Freedom Tower or Park West, both a short walk away. Historic Overtown/Lyric Theatre station is also within walking distance. On-site parking is limited and largely reserved for premium ticket holders on game nights.",
+      "zh": "搭Metrorail到Government Center站，免費轉乘Metromover的Omni環線，在Freedom Tower或Park West站下車步行即達。Historic Overtown/Lyric Theatre站也在步行範圍。館內停車位有限，比賽日大多保留給高級票持有人。"
     }
   }
 }

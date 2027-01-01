@@ -1,46 +1,67 @@
 {
   "stadiumId": "nba-wells",
   "sources": [
-    "https://en.wikipedia.org/wiki/Wells_Fargo_Center_(Philadelphia)"
+    "https://en.wikipedia.org/wiki/Xfinity_Mobile_Arena",
+    "https://en.wikipedia.org/wiki/Joel_Embiid",
+    "https://en.wikipedia.org/wiki/LeBron_James",
+    "https://en.wikipedia.org/wiki/Jaylen_Brown",
+    "https://en.wikipedia.org/wiki/Philadelphia_76ers",
+    "https://en.wikipedia.org/wiki/NRG_station"
   ],
   "claims": [
     {
-      "text": "Wells Fargo Center (https://en.wikipedia.org/wiki/Wells_Fargo_Center_(Philadelphia))",
-      "url": "https://en.wikipedia.org/wiki/Wells_Fargo_Center_(Philadelphia)"
+      "text": "Completed 1996 replacing the Spectrum on the JFK Stadium site at $210 million; CoreStates Center, First Union Center, Wachovia Center, Wells Fargo Center 2010-2025, Xfinity Mobile Arena from August 2025",
+      "url": "https://en.wikipedia.org/wiki/Xfinity_Mobile_Arena"
     },
     {
-      "text": "Opened 1996",
-      "url": "https://en.wikipedia.org/wiki/Wells_Fargo_Center_(Philadelphia)"
+      "text": "Transformation 2020 renovation with kinetic 4K scoreboard and New City Terrace inspired by Independence Hall; replacement arena planned by 2030",
+      "url": "https://en.wikipedia.org/wiki/Xfinity_Mobile_Arena"
     },
     {
-      "text": "Capacity 20328",
-      "url": "https://en.wikipedia.org/wiki/Wells_Fargo_Center_(Philadelphia)"
+      "text": "Lakers clinched the 2001 Finals here; 2002 All-Star Game",
+      "url": "https://en.wikipedia.org/wiki/Xfinity_Mobile_Arena"
     },
     {
-      "text": "Home: Philadelphia 76ers",
-      "url": "https://en.wikipedia.org/wiki/Wells_Fargo_Center_(Philadelphia)"
+      "text": "Joel Embiid scored 70 on 22 January 2024 against San Antonio",
+      "url": "https://en.wikipedia.org/wiki/Joel_Embiid"
+    },
+    {
+      "text": "LeBron James signed with the 76ers in 2026",
+      "url": "https://en.wikipedia.org/wiki/LeBron_James"
+    },
+    {
+      "text": "Jaylen Brown traded to the 76ers on 6 July 2026",
+      "url": "https://en.wikipedia.org/wiki/Jaylen_Brown"
+    },
+    {
+      "text": "76ers won the 1983 title",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_76ers"
+    },
+    {
+      "text": "NRG Station on SEPTA Metro B is a short walk from the arena",
+      "url": "https://en.wikipedia.org/wiki/NRG_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Wells Fargo Center opened in 1996 in Philadelphia.",
-      "zh": "Xfinity Mobile Arena1996年在費城啟用，為NBA比賽場地。"
+      "en": "The arena was planned as “Spectrum II” and built on the old John F. Kennedy Stadium site to replace the Spectrum next door for both the 76ers and Flyers. It opened in 1996, mostly privately financed, as CoreStates Center. Bank mergers renamed it several times before the Wells Fargo years, and it became Xfinity Mobile Arena in August 2025.",
+      "zh": "球館原以「Spectrum II」規劃，蓋在舊甘迺迪體育場原址，接替隔壁Spectrum成為76人與飛人的主場。1996年以CoreStates Center啟用，經費多來自民間。銀行併購讓館名多次更換，長年稱Wells Fargo Center，2025年8月改為Xfinity Mobile Arena。"
     },
     "architecture": {
-      "en": "Wells Fargo Center seats about 20,328 for basketball.",
-      "zh": "Xfinity Mobile Arena籃球賽事座位約20,328席。"
+      "en": "A multi-year “Transformation 2020” renovation hung a kinetic 4K scoreboard whose panels spread and rise, and turned the top deck into a terrace inspired by Independence Hall. Basketball crowds run to about 20,300. Comcast Spectacor and the 76ers’ owners have agreed to replace it with a new arena by 2030.",
+      "zh": "多年期的「Transformation 2020」翻修裝上面板可展開升降的4K動態記分板，並把頂層改造成以獨立廳為靈感的露台空間。籃球賽事約可容納20,300人。Comcast Spectacor與76人老闆已同意在2030年前蓋新館取代。"
     },
     "moments": {
-      "en": "Wells Fargo Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Xfinity Mobile Arena依聯盟賽程舉行NBA例行賽。"
+      "en": "The Lakers clinched the 2001 Finals on this floor against a 76ers team led by Allen Iverson. The All-Star Game followed in 2002. On 22 January 2024 Joel Embiid scored 70 points against San Antonio, breaking Wilt Chamberlain’s franchise record.",
+      "zh": "2001年湖人在此封王，擊敗艾佛森領軍的七六人。2002年明星賽接著在此舉行。2024年1月22日恩比德對馬刺砍下70分，打破張伯倫的隊史紀錄。"
     },
     "homeTeam": {
-      "en": "Philadelphia 76ers list Wells Fargo Center as a home venue in the NBA.",
-      "zh": "費城七六人在NBA以此為主場。"
+      "en": "The Philadelphia 76ers last won a championship in 1983, before this building existed. The 2026 offseason transformed the roster, with LeBron James signing and Jaylen Brown arriving from Boston to join Embiid. Villanova also plays marquee college games here.",
+      "zh": "費城七六人上一座冠軍是1983年，當時這座球館還不存在。2026年休賽季陣容大翻新：詹姆斯簽約加盟，Jaylen Brown從塞爾提克來投，與恩比德並肩。Villanova大學的重要賽事也在此舉行。"
     },
     "visiting": {
-      "en": "The building is in Philadelphia.",
-      "zh": "館址在費城。"
+      "en": "Ride the Broad Street Line (SEPTA Metro B) south to its last stop, NRG Station, and walk a few minutes to the arena. The South Philadelphia Sports Complex also holds Lincoln Financial Field, Citizens Bank Park and Stateside Live!, so shared event nights bring big crowds to the subway.",
+      "zh": "搭SEPTA Metro B（Broad Street Line）往南到終點NRG站，再步行幾分鐘即達。南費城運動園區還有Lincoln Financial Field、Citizens Bank Park與Stateside Live!，多場活動同晚時地鐵相當擁擠。"
     }
   }
 }

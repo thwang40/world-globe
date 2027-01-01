@@ -1,46 +1,70 @@
 {
   "stadiumId": "nba-target",
   "sources": [
-    "https://en.wikipedia.org/wiki/Target_Center"
+    "https://en.wikipedia.org/wiki/Target_Center",
+    "https://en.wikipedia.org/wiki/2003%E2%80%9304_Minnesota_Timberwolves_season",
+    "https://en.wikipedia.org/wiki/Kevin_Love",
+    "https://en.wikipedia.org/wiki/Karl-Anthony_Towns",
+    "https://en.wikipedia.org/wiki/LaMelo_Ball"
   ],
   "claims": [
     {
-      "text": "Target Center (https://en.wikipedia.org/wiki/Target_Center)",
+      "text": "Opened in 1990, built by original Timberwolves owners Marv Wolfenson and Harvey Ratner; city of Minneapolis bought it in 1995; Target has held naming rights since opening",
       "url": "https://en.wikipedia.org/wiki/Target_Center"
     },
     {
-      "text": "Opened 1990",
+      "text": "First arena with a green roof in 2009; $140 million renovation reopened October 2017; parquet floor replaced before 2007-08",
       "url": "https://en.wikipedia.org/wiki/Target_Center"
     },
     {
-      "text": "Capacity 19356",
+      "text": "1994 All-Star Game 13 February 1994; Scottie Pippen MVP",
       "url": "https://en.wikipedia.org/wiki/Target_Center"
     },
     {
-      "text": "Home: Minnesota Timberwolves",
+      "text": "2004 Western semifinals Game 7: Wolves beat Sacramento 83-80 for first conference finals",
+      "url": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Minnesota_Timberwolves_season"
+    },
+    {
+      "text": "Kevin Love 31 points and 31 rebounds on 12 November 2010",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Love"
+    },
+    {
+      "text": "Karl-Anthony Towns franchise-record 62 on 22 January 2024",
+      "url": "https://en.wikipedia.org/wiki/Karl-Anthony_Towns"
+    },
+    {
+      "text": "Lynx share the arena; 2011 first title",
+      "url": "https://en.wikipedia.org/wiki/Target_Center"
+    },
+    {
+      "text": "Anthony Edwards and LaMelo Ball play for Minnesota",
+      "url": "https://en.wikipedia.org/wiki/LaMelo_Ball"
+    },
+    {
+      "text": "Warehouse District/Hennepin Avenue station one block away on Blue and Green lines; Target Field across the street",
       "url": "https://en.wikipedia.org/wiki/Target_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Target Center opened in 1990 in Minneapolis.",
-      "zh": "Target Center1990年在明尼亞波利斯啟用，為NBA比賽場地。"
+      "en": "Original Timberwolves owners Marv Wolfenson and Harvey Ratner paid for the arena themselves and opened it in 1990 as the expansion team settled downtown. The city of Minneapolis bought the building in 1995. Minneapolis-based Target has held the name from the start.",
+      "zh": "灰狼創隊老闆Marv Wolfenson與Harvey Ratner自費興建，1990年啟用，讓擴編球隊落腳市中心。1995年明尼亞波利斯市政府買下球館。明尼亞波利斯本地的Target百貨自啟用起冠名。"
     },
     "architecture": {
-      "en": "Target Center seats about 19,356 for basketball.",
-      "zh": "Target Center籃球賽事座位約19,356席。"
+      "en": "In 2009 Target Center became the first arena with a vegetated green roof. A $140 million renovation that reopened in October 2017 refreshed the exterior, seats, technology and loading areas. Older fans still recall the parquet floor it used until 2007, once shared only with Boston and Orlando.",
+      "zh": "2009年Target Center成為首座鋪設植栽綠屋頂的球館。耗資1.4億美元的改建2017年10月重新開放，更新外觀、座椅、科技與裝卸設施。老球迷仍記得2007年前的拼花地板，當時全聯盟只有波士頓與奧蘭多也使用。"
     },
     "moments": {
-      "en": "Target Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Target Center依聯盟賽程舉行NBA例行賽。"
+      "en": "Scottie Pippen won MVP honors at the 1994 All-Star Game here. On 19 May 2004 Kevin Garnett’s team beat Sacramento 83–80 in Game 7 to reach its first conference finals. Kevin Love grabbed 31 rebounds with 31 points in 2010, and Karl-Anthony Towns scored a franchise-record 62 in January 2024.",
+      "zh": "1994年明星賽皮朋在此獲選MVP。2004年5月19日賈奈特率隊在第七戰以83比80擊敗國王，首度晉級分區決賽。2010年Kevin Love拿下31分31籃板，2024年1月唐斯砍下隊史紀錄62分。"
     },
     "homeTeam": {
-      "en": "Minnesota Timberwolves list Target Center as a home venue in the NBA.",
-      "zh": "明尼蘇達灰狼在NBA以此為主場。"
+      "en": "The Minnesota Timberwolves have played here since the building opened, and Anthony Edwards led them back to the playoffs from his second season. The trade for LaMelo Ball in July 2026 added a flashy playmaker beside him. The WNBA’s Lynx, whose 2011 title was the first by a Target Center team, are the other resident franchise.",
+      "zh": "明尼蘇達灰狼自球館啟用起就在此出賽，愛德華茲從生涯第二季起帶領球隊重返季後賽。2026年7月交易得到拉麥羅·鮑爾，為他增添華麗的組織搭檔。WNBA山貓2011年拿下此館球隊首座冠軍，是另一支常駐勁旅。"
     },
     "visiting": {
-      "en": "The building is in Minneapolis.",
-      "zh": "館址在明尼亞波利斯。"
+      "en": "Warehouse District/Hennepin Avenue station on the Metro Blue and Green lines is just a block away, and two nearby transit ramps serve many bus routes. Target Field sits across the street and the First Avenue music club is also close by.",
+      "zh": "Metro藍線與綠線的Warehouse District/Hennepin Avenue站僅一個街區，附近兩座轉運立體停車場還有多條公車。對街就是Target Field棒球場，知名展演空間First Avenue也在附近。"
     }
   }
 }

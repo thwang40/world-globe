@@ -1,46 +1,67 @@
 {
   "stadiumId": "nba-fedex",
   "sources": [
-    "https://en.wikipedia.org/wiki/FedExForum"
+    "https://en.wikipedia.org/wiki/FedExForum",
+    "https://en.wikipedia.org/wiki/2011_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/Ja_Morant",
+    "https://en.wikipedia.org/wiki/Memphis_Grizzlies",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Memphis_Grizzlies_season",
+    "https://en.wikipedia.org/wiki/MATA_Trolley"
   ],
   "claims": [
     {
-      "text": "FedExForum (https://en.wikipedia.org/wiki/FedExForum)",
+      "text": "Opened September 2004 near Beale Street after a July 2003 derecho nearly toppled construction cranes; $250 million, city owned",
       "url": "https://en.wikipedia.org/wiki/FedExForum"
     },
     {
-      "text": "Opened 2004",
+      "text": "Ellerbe Becket round domed design, floor below ground, 18,119 seats, practice court visible from lobby, music heritage murals, first see-through shot clocks",
       "url": "https://en.wikipedia.org/wiki/FedExForum"
     },
     {
-      "text": "Capacity 18119",
+      "text": "Grizzlies shared the Pyramid before moving; Memphis Tigers men's basketball co-tenant",
       "url": "https://en.wikipedia.org/wiki/FedExForum"
     },
     {
-      "text": "Home: Memphis Grizzlies",
-      "url": "https://en.wikipedia.org/wiki/FedExForum"
+      "text": "Grizzlies beat top-seeded Spurs 99-91 in Game 6 in 2011 for their first playoff series win",
+      "url": "https://en.wikipedia.org/wiki/2011_NBA_playoffs"
+    },
+    {
+      "text": "Ja Morant scored a career-high 52 on 28 February 2022 against San Antonio",
+      "url": "https://en.wikipedia.org/wiki/Ja_Morant"
+    },
+    {
+      "text": "Grizzlies traded Morant to Portland after the 2026 season",
+      "url": "https://en.wikipedia.org/wiki/Memphis_Grizzlies"
+    },
+    {
+      "text": "Memphis drafted Cameron Boozer in 2026",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Memphis_Grizzlies_season"
+    },
+    {
+      "text": "MATA trolley service suspended since August 2024; resumption postponed in December 2026",
+      "url": "https://en.wikipedia.org/wiki/MATA_Trolley"
     }
   ],
   "sections": {
     "history": {
-      "en": "FedExForum opened in 2004 in Memphis.",
-      "zh": "FedExForum2004年在曼菲斯啟用，為NBA比賽場地。"
+      "en": "Memphis built the Pyramid only in 1991, yet it was already deemed unfit for the NBA when the city courted a franchise. The city agreed to a new $250 million building so the relocated Grizzlies would stay, with FedEx buying the naming rights. A derecho in July 2003 nearly brought down the construction cranes, but FedExForum opened near Beale Street in September 2004.",
+      "zh": "曼菲斯1991年才蓋好的金字塔球館，在爭取NBA球隊時已被認定不合標準。市府為留住遷來的灰熊，同意斥資2.5億美元興建新館，冠名權由本地企業FedEx買下。2003年7月一場強烈直線風暴差點吹倒工地吊車，聯邦快遞廣場仍於2004年9月在Beale Street旁啟用。"
     },
     "architecture": {
-      "en": "FedExForum seats about 18,119 for basketball.",
-      "zh": "FedExForum籃球賽事座位約18,119席。"
+      "en": "Ellerbe Becket designed a round, domed arena with its playing floor set below ground level and a seating capacity of 18,119 for basketball. A full practice court is visible from the large lobby, and murals and restaurants celebrate Memphis music, from Elvis Presley and B.B. King to Justin Timberlake. It was also the first arena to install see-through shot clocks so fans behind the baskets could see the action.",
+      "zh": "Ellerbe Becket設計圓形穹頂建築，球場低於地面，籃球賽事可容納18,119人。寬敞大廳可以直接看到一座完整的練球場。壁畫與餐廳主題向曼菲斯音樂致敬，從貓王、B.B. King到賈斯汀·提姆布萊克。這裡也是首座裝設透明進攻計時器的球館，讓籃框後方觀眾不再被擋視線。"
     },
     "moments": {
-      "en": "FedExForum hosts NBA regular-season games per the league schedule.",
-      "zh": "FedExForum依聯盟賽程舉行NBA例行賽。"
+      "en": "In Game 6 of the 2011 first round the eighth-seeded Grizzlies beat top-seeded San Antonio 99–91 for the franchise’s first playoff series win. Ja Morant lit up the same opponent for a career-high 52 points on 28 February 2022. Off the court, the arena held a 2010 memorial for Memphis native Lorenzen Wright, who starred for both the Tigers and Grizzlies.",
+      "zh": "2011年首輪第六戰，第八種子灰熊以99比91擊敗第一種子馬刺，拿下隊史第一個季後賽系列賽勝利。2022年2月28日，摩蘭特同樣面對馬刺砍下生涯新高52分。球館也在2010年為曼菲斯子弟Lorenzen Wright舉行追思會，他曾效力老虎隊與灰熊。"
     },
     "homeTeam": {
-      "en": "Memphis Grizzlies list FedExForum as a home venue in the NBA.",
-      "zh": "曼菲斯灰熊在NBA以此為主場。"
+      "en": "The Grizzlies arrived from Vancouver in 2001 and spent three seasons at the Pyramid before moving here. The franchise turned a page by trading Morant to Portland after the 2026 season and drafting Cameron Boozer. The University of Memphis Tigers men’s team shares the floor each winter.",
+      "zh": "灰熊2001年從溫哥華遷入，先在金字塔待了三季才搬到這裡。2026年球季後，球隊把摩蘭特交易到波特蘭並選進Cameron Boozer，正式翻開新頁。曼菲斯大學老虎隊男籃每年冬天也在同一塊地板出賽。"
     },
     "visiting": {
-      "en": "The building is in Memphis.",
-      "zh": "館址在曼菲斯。"
+      "en": "FedExForum sits beside Beale Street in downtown Memphis, so dinner and live blues are an easy walk before the game. Do not count on the MATA trolley: service was suspended in August 2024 over braking concerns and its return was postponed again in late 2026. An on-site premium garage and other downtown parking handle drivers.",
+      "zh": "聯邦快遞廣場緊鄰市中心的Beale Street，賽前走幾步就能吃飯、聽藍調。別指望MATA復古電車：2024年8月起因煞車問題全面停駛，2026年底復駛時程再度延後。開車可使用球館的付費停車塔或市中心其他停車場。"
     }
   }
 }

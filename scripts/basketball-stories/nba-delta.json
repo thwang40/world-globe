@@ -1,46 +1,76 @@
 {
   "stadiumId": "nba-delta",
   "sources": [
-    "https://en.wikipedia.org/wiki/Delta_Center"
+    "https://en.wikipedia.org/wiki/Delta_Center",
+    "https://en.wikipedia.org/wiki/1993_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/1997_NBA_Finals",
+    "https://en.wikipedia.org/wiki/1998_NBA_Finals",
+    "https://en.wikipedia.org/wiki/Utah_Jazz",
+    "https://en.wikipedia.org/wiki/Lauri_Markkanen",
+    "https://en.wikipedia.org/wiki/Arena_station_(UTA)"
   ],
   "claims": [
     {
-      "text": "Delta Center (https://en.wikipedia.org/wiki/Delta_Center)",
+      "text": "Larry H. Miller privately financed the $93 million arena, completed 4 October 1991 to replace the Salt Palace",
       "url": "https://en.wikipedia.org/wiki/Delta_Center"
     },
     {
-      "text": "Opened 1991",
+      "text": "Renamed EnergySolutions Arena in 2006 and Vivint in 2015; Delta name returned 2023; used as Salt Lake Ice Center at the 2002 Olympics",
       "url": "https://en.wikipedia.org/wiki/Delta_Center"
     },
     {
-      "text": "Capacity 19911",
+      "text": "2025-2027 renovation rebuilds the lower bowl, raises the playing surface two feet and removes partial-view hockey seats; sensors read over 110 decibels during the 1997 Finals",
       "url": "https://en.wikipedia.org/wiki/Delta_Center"
     },
     {
-      "text": "Home: Utah Jazz",
+      "text": "1993 NBA All-Star Game on 21 February 1993: West won 135-132 in overtime; Malone and Stockton shared MVP",
+      "url": "https://en.wikipedia.org/wiki/1993_NBA_All-Star_Game"
+    },
+    {
+      "text": "11 June 1997 Finals Game 5 is known as Jordan's Flu Game",
+      "url": "https://en.wikipedia.org/wiki/1997_NBA_Finals"
+    },
+    {
+      "text": "14 June 1998 Finals Game 6: Jordan's jumper with 5.2 seconds left gave Chicago an 87-86 lead",
+      "url": "https://en.wikipedia.org/wiki/1998_NBA_Finals"
+    },
+    {
+      "text": "Jazz moved from New Orleans in 1979; Stockton and Malone led the 1997 and 1998 Finals teams",
+      "url": "https://en.wikipedia.org/wiki/Utah_Jazz"
+    },
+    {
+      "text": "Lauri Markkanen plays for the Utah Jazz",
+      "url": "https://en.wikipedia.org/wiki/Lauri_Markkanen"
+    },
+    {
+      "text": "Ryan Smith acquired the Jazz and arena in December 2020",
       "url": "https://en.wikipedia.org/wiki/Delta_Center"
+    },
+    {
+      "text": "Arena TRAX station on the Blue and Green lines sits immediately north of the building",
+      "url": "https://en.wikipedia.org/wiki/Arena_station_(UTA)"
     }
   ],
   "sections": {
     "history": {
-      "en": "Delta Center opened in 1991 in Salt Lake City.",
-      "zh": "Delta Center1991年在鹽湖城啟用，為NBA比賽場地。"
+      "en": "Businessman Larry H. Miller financed the Jazz’s new home privately after the team outgrew the 12,616-seat Salt Palace. Ground broke in May 1990 and the $93 million building was finished in October 1991. It carried the EnergySolutions and Vivint names for a stretch before Delta returned as sponsor in 2023, and it served as the Salt Lake Ice Center during the 2002 Winter Olympics.",
+      "zh": "猶他爵士在僅12,616席的Salt Palace撐不下去後，企業家Larry H. Miller自掏腰包興建新館。1990年5月動土，耗資9,300萬美元，1991年10月完工。期間一度改掛EnergySolutions與Vivint名號，2023年達美航空回歸冠名；2002年冬季奧運時則以Salt Lake Ice Center之名舉行滑冰賽事。"
     },
     "architecture": {
-      "en": "Delta Center seats about 19,911 for basketball.",
-      "zh": "Delta Center籃球賽事座位約19,911席。"
+      "en": "The Delta Center has long been known for noise, with a floor-level meter topping 110 decibels during the 1997 Finals. With the NHL’s Mammoth moving in, a phased rebuild that began in 2025 reconstructs the lower bowl, raises the playing surface by two feet and eliminates partial-view hockey seats. New premium areas, suspended sideline gondolas and a connecting slope between the bowls follow before the work wraps up.",
+      "zh": "達美中心素以噪音聞名，1997年總決賽時場邊分貝計曾超過110分貝。為了迎接NHL猶他Mammoth隊，2025年起分期改造：重建下層看台、把比賽場地墊高約60公分，並消除冰球配置下的視線遮蔽座位。後續還有高級席位、兩側懸吊看台，以及連接上下層的斜面看台。"
     },
     "moments": {
-      "en": "Delta Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Delta Center依聯盟賽程舉行NBA例行賽。"
+      "en": "The 1993 All-Star Game went to overtime, a 135–132 West win in which hometown stars Karl Malone and John Stockton shared MVP honors. Michael Jordan delivered his famous “Flu Game” here on 11 June 1997. A year later, on 14 June 1998, his jumper with 5.2 seconds left in Game 6 put Chicago ahead for good and sealed its sixth title.",
+      "zh": "1993年明星賽打到延長賽，西區135比132獲勝，地主雙星馬龍與史塔克頓共享MVP。1997年6月11日，喬丹在這裡打出著名的「流感之戰」。隔年6月14日第六戰，他在剩5.2秒投進超前跳投，公牛就此拿下第六冠。"
     },
     "homeTeam": {
-      "en": "Utah Jazz list Delta Center as a home venue in the NBA.",
-      "zh": "猶他爵士在NBA以此為主場。"
+      "en": "The Utah Jazz moved from New Orleans in 1979 and made consecutive Finals in this building in 1997 and 1998 behind the Stockton–Malone partnership. Ryan Smith bought the team and arena from the Miller family in December 2020. Lauri Markkanen leads the current group, which now splits the calendar with the Mammoth’s hockey.",
+      "zh": "猶他爵士1979年自紐奧良遷來，在史塔克頓與馬龍搭檔帶領下，1997、1998年連兩年把總決賽打進這座球館。Ryan Smith於2020年12月向Miller家族買下球隊與球館。現在由馬卡南扛起陣容，賽程也與Mammoth冰球隊交錯。"
     },
     "visiting": {
-      "en": "TRAX light rail stops at Arena station beside the Delta Center block.",
-      "zh": "鹽湖城輕軌TRAX在球館街區設Arena站方便觀眾换乘。"
+      "en": "UTA’s TRAX stops at Arena station immediately north of the building, on the median of West South Temple. Both the Blue and Green lines serve it, and the Green Line runs in from Salt Lake City International Airport, so travelers can go from plane to tip-off by rail.",
+      "zh": "UTA輕軌TRAX的Arena站就在球館正北側、West South Temple路中央。藍線與綠線都停靠，綠線還直通鹽湖城國際機場，下飛機搭輕軌就能趕上開賽。"
     }
   }
 }

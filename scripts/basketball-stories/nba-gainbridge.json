@@ -1,46 +1,67 @@
 {
   "stadiumId": "nba-gainbridge",
   "sources": [
-    "https://en.wikipedia.org/wiki/Gainbridge_Fieldhouse"
+    "https://en.wikipedia.org/wiki/Gainbridge_Fieldhouse",
+    "https://en.wikipedia.org/wiki/2000_NBA_Finals",
+    "https://en.wikipedia.org/wiki/Reggie_Miller",
+    "https://en.wikipedia.org/wiki/2024_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/2025_NBA_Finals",
+    "https://en.wikipedia.org/wiki/Julia_M._Carson_Transit_Center"
   ],
   "claims": [
     {
-      "text": "Gainbridge Fieldhouse (https://en.wikipedia.org/wiki/Gainbridge_Fieldhouse)",
+      "text": "Opened November 1999 to replace Market Square Arena; named Conseco Fieldhouse, then Bankers Life Fieldhouse, Gainbridge from 2021; first NBA game 6 November 1999 against Boston",
       "url": "https://en.wikipedia.org/wiki/Gainbridge_Fieldhouse"
     },
     {
-      "text": "Opened 1999",
+      "text": "Ellerbe Becket brick and glass facade evokes Indiana high school and college field houses; designed primarily for basketball; $360 million renovation done in late 2022 added an entry plaza",
       "url": "https://en.wikipedia.org/wiki/Gainbridge_Fieldhouse"
     },
     {
-      "text": "Capacity 18165",
+      "text": "Home of the Pacers and Fever; Fever won the 2012 WNBA Finals; hosted 2025 Finals Games 3, 4 and 6",
       "url": "https://en.wikipedia.org/wiki/Gainbridge_Fieldhouse"
     },
     {
-      "text": "Home: Indiana Pacers",
-      "url": "https://en.wikipedia.org/wiki/Gainbridge_Fieldhouse"
+      "text": "2000 Finals Game 5: Pacers beat the Lakers by 33 points",
+      "url": "https://en.wikipedia.org/wiki/2000_NBA_Finals"
+    },
+    {
+      "text": "Reggie Miller's No. 31 retired at halftime on 30 March 2006",
+      "url": "https://en.wikipedia.org/wiki/Reggie_Miller"
+    },
+    {
+      "text": "2024 NBA All-Star Game here; East won 211-186",
+      "url": "https://en.wikipedia.org/wiki/2024_NBA_All-Star_Game"
+    },
+    {
+      "text": "2025 Finals went to Game 7 where Haliburton tore his Achilles",
+      "url": "https://en.wikipedia.org/wiki/2025_NBA_Finals"
+    },
+    {
+      "text": "Julia M. Carson Transit Center at 201 East Washington Street offers transfers to 26 IndyGo routes",
+      "url": "https://en.wikipedia.org/wiki/Julia_M._Carson_Transit_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Gainbridge Fieldhouse opened in 1999 in Indianapolis.",
-      "zh": "Gainbridge Fieldhouse1999年在印第安納波利斯啟用，為NBA比賽場地。"
+      "en": "The Pacers left Market Square Arena for a new downtown home that opened in November 1999 as Conseco Fieldhouse. Their first game here was a 6 November meeting with Boston, and that same season they reached the franchise’s first NBA Finals. The name later changed to Bankers Life Fieldhouse and, in 2021, to Gainbridge Fieldhouse.",
+      "zh": "溜馬告別Market Square Arena，1999年11月搬進市中心的新館，當時名為Conseco Fieldhouse。11月6日首戰對塞爾提克，同一個球季球隊就打進隊史首次總決賽。館名之後改為Bankers Life Fieldhouse，2021年起冠名Gainbridge。"
     },
     "architecture": {
-      "en": "Gainbridge Fieldhouse seats about 18,165 for basketball.",
-      "zh": "Gainbridge Fieldhouse籃球賽事座位約18,165席。"
+      "en": "Ellerbe Becket modeled the brick-and-glass exterior on the classic high school and college field houses that define Indiana basketball culture. Unlike most big-league arenas, it was designed primarily for basketball, so sightlines favor the court over a hockey rink. A $360 million renovation finished in late 2022 added a new outdoor entry plaza and fresh gathering spaces inside.",
+      "zh": "Ellerbe Becket以磚與玻璃外觀致敬印第安納籃球文化中的傳統高中、大學體育館。與多數職業球館不同，它以籃球為首要設計目標，視線圍繞球場而非冰球場。2022年底完成的3.6億美元翻修，新增戶外入口廣場與館內聚會空間。"
     },
     "moments": {
-      "en": "Gainbridge Fieldhouse hosts NBA regular-season games per the league schedule.",
-      "zh": "Gainbridge Fieldhouse依聯盟賽程舉行NBA例行賽。"
+      "en": "In Game 5 of the 2000 Finals the Pacers routed the Lakers by 33 points to keep the series alive. Reggie Miller’s number 31 went to the rafters on 30 March 2006. The 2024 All-Star Game produced a 211–186 East win, and a year later Games 3, 4 and 6 of the Finals against Oklahoma City were played here.",
+      "zh": "2000年總決賽第五戰，溜馬大勝湖人33分延續系列賽生機。2006年3月30日，雷吉·米勒的31號球衣在此退休高掛。2024年明星賽東區以211比186獲勝，隔年對雷霆的總決賽第三、四、六戰也在這裡進行。"
     },
     "homeTeam": {
-      "en": "Indiana Pacers list Gainbridge Fieldhouse as a home venue in the NBA.",
-      "zh": "印第安納溜馬在NBA以此為主場。"
+      "en": "The Indiana Pacers share the fieldhouse with the WNBA’s Indiana Fever, who won the 2012 WNBA championship. Tyrese Haliburton led the 2025 run to a Finals Game 7, tore his Achilles in that deciding game and spent the 2025–26 season recovering.",
+      "zh": "印第安納溜馬與WNBA的Fever共用球館，後者曾在2012年奪得WNBA總冠軍。2025年一路打到總決賽第七戰，哈利伯頓是那趟旅程的領袖，卻在決勝戰阿基里斯腱斷裂，整個2025–26球季都在復健。"
     },
     "visiting": {
-      "en": "The building is in Indianapolis.",
-      "zh": "館址在印第安納波利斯。"
+      "en": "The fieldhouse stands in downtown Indianapolis, within a short walk of IndyGo’s Julia M. Carson Transit Center at 201 East Washington Street, where most city bus routes connect. Beyond the NBA and WNBA, the building has hosted Big Ten tournaments and stages the Indiana high school basketball state finals.",
+      "zh": "球館位於印第安納波利斯市中心，步行不遠就是201 East Washington Street的IndyGo Julia M. Carson轉運中心，多數市公車路線在此轉乘。除了NBA與WNBA，這裡辦過十大聯盟錦標賽，印第安納高中籃球州冠軍賽也在此進行。"
     }
   }
 }

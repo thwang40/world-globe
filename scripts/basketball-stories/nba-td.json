@@ -1,46 +1,63 @@
 {
   "stadiumId": "nba-td",
   "sources": [
-    "https://en.wikipedia.org/wiki/TD_Garden"
+    "https://en.wikipedia.org/wiki/TD_Garden",
+    "https://en.wikipedia.org/wiki/Devin_Booker",
+    "https://en.wikipedia.org/wiki/Jayson_Tatum",
+    "https://en.wikipedia.org/wiki/Jaylen_Brown",
+    "https://en.wikipedia.org/wiki/North_Station",
+    "https://en.wikipedia.org/wiki/Boston_Celtics"
   ],
   "claims": [
     {
-      "text": "TD Garden (https://en.wikipedia.org/wiki/TD_Garden)",
+      "text": "Above MBTA North Station, replaced Boston Garden in 1995 with nine inches between buildings; FleetCenter, TD Banknorth Garden 2005, TD Garden 2009",
       "url": "https://en.wikipedia.org/wiki/TD_Garden"
     },
     {
-      "text": "Opened 1995",
+      "text": "Celtics parquet floor is the only oak floor in the NBA; Bobby Orr statue; 2021 Hub Vision scoreboard",
       "url": "https://en.wikipedia.org/wiki/TD_Garden"
     },
     {
-      "text": "Capacity 18624",
+      "text": "2008 Game 6 131-92 clinched 17th title; 2024 Game 5 106-88 clinched 18th; Bruins share the arena",
       "url": "https://en.wikipedia.org/wiki/TD_Garden"
     },
     {
-      "text": "Home: Boston Celtics",
-      "url": "https://en.wikipedia.org/wiki/TD_Garden"
+      "text": "Devin Booker scored 70 in Boston on 24 March 2017",
+      "url": "https://en.wikipedia.org/wiki/Devin_Booker"
+    },
+    {
+      "text": "Jayson Tatum plays for the Celtics",
+      "url": "https://en.wikipedia.org/wiki/Jayson_Tatum"
+    },
+    {
+      "text": "Jaylen Brown traded to Philadelphia in July 2026",
+      "url": "https://en.wikipedia.org/wiki/Jaylen_Brown"
+    },
+    {
+      "text": "North Station has Green and Orange lines, Fitchburg, Haverhill, Lowell and Newburyport/Rockport commuter lines and the Amtrak Downeaster",
+      "url": "https://en.wikipedia.org/wiki/North_Station"
     }
   ],
   "sections": {
     "history": {
-      "en": "TD Garden opened in 1995 in Boston.",
-      "zh": "TD Garden1995年在波士頓啟用，為NBA比賽場地。"
+      "en": "Delaware North spent years trying to replace the aging Boston Garden before legislators approved a new arena in 1993. It rose just inches from the old building and opened in 1995 as the FleetCenter. After several sponsor changes, it restored the “Garden” name in 2005 and became TD Garden in 2009.",
+      "zh": "Delaware North爭取多年取代老舊的Boston Garden，1993年州議會才通過興建。新館與舊館僅相隔數十公分，1995年以FleetCenter之名啟用。幾經贊助商更替，2005年重新掛回「Garden」之名，2009年定名TD Garden。"
     },
     "architecture": {
-      "en": "TD Garden seats about 18,624 for basketball.",
-      "zh": "TD Garden籃球賽事座位約18,624席。"
+      "en": "The Celtics carried their parquet tradition across from the old Garden and remain the only NBA team playing on oak rather than maple. Eighteen championship banners hang overhead, and a statue of Bruins legend Bobby Orr flies outside. A 2021 upgrade added the oversized “Hub Vision” video board and new audio.",
+      "zh": "塞爾提克把拼花地板傳統從舊館帶來，至今仍是NBA唯一使用橡木而非楓木地板的球隊。屋頂高掛18面冠軍旗，館外立著棕熊傳奇Bobby Orr飛身慶祝的雕像。2021年換裝巨型「Hub Vision」螢幕與新音響。"
     },
     "moments": {
-      "en": "TD Garden hosts NBA regular-season games per the league schedule.",
-      "zh": "TD Garden依聯盟賽程舉行NBA例行賽。"
+      "en": "The Celtics routed the Lakers 131–92 in Game 6 on 17 June 2008 to win their 17th title. Sixteen years to the day later, they closed out Dallas 106–88 for number 18. In 2017 Phoenix’s Devin Booker scored 70 points here, although the Celtics still won the game.",
+      "zh": "2008年6月17日第六戰，塞爾提克以131比92大勝湖人拿下第17冠。整整16年後的同一天，以106比88擊敗獨行俠奪第18冠。2017年太陽的布克在此砍下70分，不過贏球的仍是塞爾提克。"
     },
     "homeTeam": {
-      "en": "Boston Celtics list TD Garden as a home venue in the NBA.",
-      "zh": "波士頓塞爾提克在NBA以此為主場。"
+      "en": "The Boston Celtics hold the NBA record of 18 championships, from the Russell and Bird eras to the 2024 team. Jayson Tatum remains the centerpiece after Jaylen Brown was traded to Philadelphia in July 2026. The NHL’s Bruins split the calendar with them.",
+      "zh": "波士頓塞爾提克以18座總冠軍高居聯盟之首，從羅素、柏德時代一路延續到2024年。2026年7月Jaylen Brown被交易到費城後，塔圖姆仍是核心。NHL棕熊隊與他們分享賽程。"
     },
     "visiting": {
-      "en": "The building is in Boston.",
-      "zh": "館址在波士頓。"
+      "en": "North Station sits directly below the arena, with MBTA Green and Orange Line subways, four commuter rail lines and Amtrak’s Downeaster to Maine. The Hub on Causeway complex, built on the old Garden site, added a new entrance to the station and arena along with shops and dining.",
+      "zh": "North Station就在球館正下方，有MBTA綠線、橘線地鐵、四條通勤鐵路，以及開往緬因州的Amtrak Downeaster。建在舊Garden原址的The Hub on Causeway，增設通往車站與球館的新入口，也有商店與餐飲。"
     }
   }
 }

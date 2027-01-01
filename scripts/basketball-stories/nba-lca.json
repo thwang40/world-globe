@@ -1,46 +1,61 @@
 {
   "stadiumId": "nba-lca",
   "sources": [
-    "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
+    "https://en.wikipedia.org/wiki/Little_Caesars_Arena",
+    "https://en.wikipedia.org/wiki/2026_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/Detroit_Pistons",
+    "https://en.wikipedia.org/wiki/QLine"
   ],
   "claims": [
     {
-      "text": "Little Caesars Arena (https://en.wikipedia.org/wiki/Little_Caesars_Arena)",
+      "text": "Opened 5 September 2017 at a cost of $862.9 million, replacing Joe Louis Arena and the Palace of Auburn Hills; Pistons won first regular-season game 102-90 over Charlotte on 18 October 2017; first time since 1978 Pistons played regularly in the city",
       "url": "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
     },
     {
-      "text": "Opened 2017",
+      "text": "HOK deconstructed layout with glass-roofed street concourse; floor 40 feet below street level; 20,332 basketball seats",
       "url": "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
     },
     {
-      "text": "Capacity 20332",
+      "text": "2026 first round: Game 2 win ended an 11-game home playoff losing streak; Pistons came back from 3-1 to win Game 7",
+      "url": "https://en.wikipedia.org/wiki/2026_NBA_playoffs"
+    },
+    {
+      "text": "Cade Cunningham scored a Pistons playoff record 45 points in Game 5 of 2026 first round",
+      "url": "https://en.wikipedia.org/wiki/2026_NBA_playoffs"
+    },
+    {
+      "text": "Pistons won championships in 1989, 1990 and 2004",
+      "url": "https://en.wikipedia.org/wiki/Detroit_Pistons"
+    },
+    {
+      "text": "Red Wings share the arena; Detroit WNBA team planned from 2029",
       "url": "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
     },
     {
-      "text": "Home: Detroit Pistons",
-      "url": "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
+      "text": "QLine streetcar includes a stop at the arena",
+      "url": "https://en.wikipedia.org/wiki/QLine"
     }
   ],
   "sections": {
     "history": {
-      "en": "Little Caesars Arena opened in 2017 in Detroit.",
-      "zh": "Little Caesars Arena2017年在底特律啟用，為NBA比賽場地。"
+      "en": "The Pistons spent decades in the suburbs, most of them at the Palace of Auburn Hills, while the Red Wings planned a new downtown home. In late 2016 the Pistons agreed to join them, and Little Caesars Arena opened in September 2017. It was the first time since 1978 that the franchise played regularly inside the city of Detroit.",
+      "zh": "活塞數十年在郊區打球，多數時間待在Auburn Hills宮殿球館，同時紅翼隊正籌建市區新館。2016年底活塞決定加入，Little Caesars Arena於2017年9月啟用。這是球隊自1978年以來首次固定回到底特律市區出賽。"
     },
     "architecture": {
-      "en": "Little Caesars Arena seats about 20,332 for basketball.",
-      "zh": "Little Caesars Arena籃球賽事座位約20,332席。"
+      "en": "HOK’s “deconstructed” design wraps the bowl with separate buildings of shops and restaurants under a glass roof, turning the concourse into an indoor street. The eight-story bowl sinks about 40 feet below the sidewalk and holds 20,332 for basketball. A gondola level hangs above the stands, and the original red seats were swapped for black in 2018.",
+      "zh": "HOK的「解構式」設計讓商店餐廳建築環繞主碗，再以玻璃屋頂覆蓋，走道變成一條室內街道。八層看台下挖約12公尺，籃球賽事可容納20,332人。看台上方懸吊一層吊艙座位，原本的紅色座椅2018年全換成黑色。"
     },
     "moments": {
-      "en": "Little Caesars Arena hosts NBA regular-season games per the league schedule.",
-      "zh": "Little Caesars Arena依聯盟賽程舉行NBA例行賽。"
+      "en": "A Game 2 win over Orlando in 2026 ended an 11-game home playoff losing streak that had stretched across many seasons. Cade Cunningham scored a franchise-playoff-record 45 points in Game 5, and Detroit completed a comeback from 3–1 down by winning Game 7 here. The Cavaliers then ended the run with a Game 7 win in the next round.",
+      "zh": "2026年首輪第二戰擊敗魔術，終結長達11場的主場季後賽連敗。坎寧安在第五戰攻下隊史季後賽紀錄45分，活塞從1比3逆轉，並在主場贏下第七戰。次輪同樣打到第七戰，最後由騎士勝出。"
     },
     "homeTeam": {
-      "en": "Detroit Pistons list Little Caesars Arena as a home venue in the NBA.",
-      "zh": "底特律活塞在NBA以此為主場。"
+      "en": "The Detroit Pistons own championships from 1989, 1990 and 2004, the first two from the Bad Boys years. Cunningham’s group finished atop the East at 60–22 in 2025–26. The Red Wings share the building, and a Detroit WNBA team is due to join from 2029.",
+      "zh": "底特律活塞在1989、1990與2004年奪冠，前兩座出自「壞孩子軍團」時代。坎寧安領軍的新一代2025–26球季以60勝22敗高居東區第一。紅翼隊共用球館，底特律WNBA球隊預計2029年起加入。"
     },
     "visiting": {
-      "en": "The building is in Detroit.",
-      "zh": "館址在底特律。"
+      "en": "The QLine streetcar on Woodward Avenue stops at the arena, linking Midtown and downtown. The building sits in the District Detroit near Comerica Park and Ford Field, so check for same-night games there when planning the trip. The glass-roofed concourse is worth a walk before heading to your seat.",
+      "zh": "Woodward大道上的QLine電車在球館設站，串聯Midtown與市中心。球館位於District Detroit，鄰近Comerica Park與Ford Field，出發前不妨留意當晚是否另有賽事。入座前值得先逛逛玻璃屋頂下的走道街。"
     }
   }
 }

@@ -1,46 +1,62 @@
 {
   "stadiumId": "nba-fiserv",
   "sources": [
-    "https://en.wikipedia.org/wiki/Fiserv_Forum"
+    "https://en.wikipedia.org/wiki/Fiserv_Forum",
+    "https://en.wikipedia.org/wiki/2021_NBA_Finals",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Milwaukee_Bucks_season",
+    "https://en.wikipedia.org/wiki/Milwaukee_Intermodal_Station",
+    "https://www.fiservforum.com/plan-your-visit/directions-parking"
   ],
   "claims": [
     {
-      "text": "Fiserv Forum (https://en.wikipedia.org/wiki/Fiserv_Forum)",
+      "text": "Replaced the BMO Harris Bradley Center; owners Lasry and Edens plus Herb Kohl pledged $200 million; NBA required a new arena; opened 26 August 2018 with $250 million public funding",
       "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
     },
     {
-      "text": "Opened 2018",
+      "text": "Populous, HNTB and Eppstein Uhen design with curved roof evoking Lake Michigan and the Milwaukee River; Deer District plaza with beer garden",
       "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
     },
     {
-      "text": "Capacity 17341",
+      "text": "Opened regular season 19 October 2018 with a 118-101 win over Indiana; 20 July 2021 Game 6 clinched title 105-98",
       "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
     },
     {
-      "text": "Home: Milwaukee Bucks",
-      "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
+      "text": "Giannis Antetokounmpo scored 50 points in the 2021 Finals clincher",
+      "url": "https://en.wikipedia.org/wiki/2021_NBA_Finals"
+    },
+    {
+      "text": "Antetokounmpo traded to Miami on 6 July 2026",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Milwaukee_Bucks_season"
+    },
+    {
+      "text": "Milwaukee Intermodal Station has Amtrak Hiawatha service and The Hop streetcar",
+      "url": "https://en.wikipedia.org/wiki/Milwaukee_Intermodal_Station"
+    },
+    {
+      "text": "Arena parking structures at 1215 N. 5th St. and 1030 N. 6th St.",
+      "url": "https://www.fiservforum.com/plan-your-visit/directions-parking"
     }
   ],
   "sections": {
     "history": {
-      "en": "Fiserv Forum opened in 2018 in Milwaukee.",
-      "zh": "Fiserv Forum2018年在密爾瓦基啟用，為NBA比賽場地。"
+      "en": "The Bradley Center had aged out of NBA standards, and in 2014 the league made clear the Bucks needed a new arena or could be moved to another city. New owners Marc Lasry and Wesley Edens, together with former owner Herb Kohl, pledged $200 million, and Wisconsin approved public money in 2015. Fiserv Forum opened on 26 August 2018.",
+      "zh": "舊的Bradley Center已跟不上NBA標準，2014年聯盟明確表示公鹿若沒有新館，球隊可能被迫易主遷城。新老闆Lasry與Edens加上前老闆Herb Kohl承諾出資2億美元，威斯康辛州2015年通過公共資金方案。Fiserv Forum於2018年8月26日啟用。"
     },
     "architecture": {
-      "en": "Fiserv Forum seats about 17,341 for basketball.",
-      "zh": "Fiserv Forum籃球賽事座位約17,341席。"
+      "en": "Populous, HNTB and Milwaukee’s Eppstein Uhen gave the arena a transparent front and a sweeping curved roof meant to evoke Lake Michigan and the Milwaukee River. Outside, the Deer District plaza has restaurants, a beer garden and a large screen where fans gather to watch games year-round. Basketball capacity is 17,341, with more club seating and fewer suites than its predecessor.",
+      "zh": "Populous、HNTB與本地事務所Eppstein Uhen打造通透的正立面與一道大弧形屋頂，意象取自密西根湖與密爾瓦基河的水波。館外Deer District廣場有餐廳、啤酒花園與大型螢幕，全年都有球迷聚在戶外看球。籃球容量17,341席，俱樂部座位比舊館多、包廂較少。"
     },
     "moments": {
-      "en": "Fiserv Forum hosts NBA regular-season games per the league schedule.",
-      "zh": "Fiserv Forum依聯盟賽程舉行NBA例行賽。"
+      "en": "The Bucks won the first regular-season game here 118–101 over Indiana on 19 October 2018. On 20 July 2021 Giannis Antetokounmpo scored 50 points as Milwaukee beat Phoenix 105–98 in Game 6, ending a 50-year championship wait.",
+      "zh": "2018年10月19日公鹿以118比101擊敗溜馬，贏下館內首場例行賽。2021年7月20日第六戰，安戴托昆波狂砍50分，以105比98擊敗太陽，終結長達50年的冠軍荒。"
     },
     "homeTeam": {
-      "en": "Milwaukee Bucks list Fiserv Forum as a home venue in the NBA.",
-      "zh": "密爾瓦基公鹿在NBA以此為主場。"
+      "en": "The Milwaukee Bucks signed a 30-year lease in 2016 and share the building with Marquette University basketball. Antetokounmpo’s era of MVPs and a title ended when he was traded to Miami in July 2026. The franchise is now building its next roster around the arena it opened during that era.",
+      "zh": "密爾瓦基公鹿2016年簽下30年租約，球館也是馬凱特大學男籃的主場。安戴托昆波帶來MVP與總冠軍的年代，在2026年7月他被交易到邁阿密後畫下句點。球隊如今在這座為那個時代而建的球館裡展開重建。"
     },
     "visiting": {
-      "en": "The building is in Milwaukee.",
-      "zh": "館址在密爾瓦基。"
+      "en": "Travelers from Chicago can ride Amtrak’s Hiawatha to Milwaukee Intermodal Station, also the western terminus of The Hop streetcar, and head north through downtown to the arena between 4th and 6th Streets. Drivers can reserve the team’s structures at 1215 North 5th Street or 1030 North 6th Street.",
+      "zh": "從芝加哥可搭Amtrak的Hiawatha列車到密爾瓦基Intermodal車站（也是The Hop電車西端終點），再向北穿過市中心到4街與6街之間的球館。開車者可預訂1215 N. 5th Street或1030 N. 6th Street的停車塔。"
     }
   }
 }

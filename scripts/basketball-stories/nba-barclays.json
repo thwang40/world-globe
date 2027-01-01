@@ -1,46 +1,51 @@
 {
   "stadiumId": "nba-barclays",
   "sources": [
-    "https://en.wikipedia.org/wiki/Barclays_Center"
+    "https://en.wikipedia.org/wiki/Barclays_Center",
+    "https://en.wikipedia.org/wiki/2021_NBA_playoffs"
   ],
   "claims": [
     {
-      "text": "Barclays Center (https://en.wikipedia.org/wiki/Barclays_Center)",
+      "text": "Bruce Ratner bought the New Jersey Nets in 2004 to move them to Brooklyn; lawsuits over eminent domain delayed groundbreaking to March 2010; arena opened September 2012 with a Jay-Z concert on 28 September",
       "url": "https://en.wikipedia.org/wiki/Barclays_Center"
     },
     {
-      "text": "Opened 2012",
+      "text": "SHoP Architects design with 12,000 preweathered steel panels, a 117 by 56 foot oculus and a below-grade floor; Nets court uses a herringbone pattern",
       "url": "https://en.wikipedia.org/wiki/Barclays_Center"
     },
     {
-      "text": "Capacity 17732",
+      "text": "First regular-season game 3 November 2012, Nets beat Raptors 107-100; Liberty won the 2024 WNBA title in Game 5 here",
       "url": "https://en.wikipedia.org/wiki/Barclays_Center"
     },
     {
-      "text": "Home: Brooklyn Nets",
+      "text": "Kevin Durant scored 48 in Game 7 of the 2021 series against Milwaukee, a Game 7 record",
+      "url": "https://en.wikipedia.org/wiki/2021_NBA_playoffs"
+    },
+    {
+      "text": "No dedicated parking lot; 2 3 4 5 B D N Q R W trains at Atlantic Avenue-Barclays Center plus LIRR Atlantic Terminal",
       "url": "https://en.wikipedia.org/wiki/Barclays_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Barclays Center opened in 2012 in Brooklyn.",
-      "zh": "Barclays Center2012年在布魯克林啟用，為NBA比賽場地。"
+      "en": "Developer Bruce Ratner bought the New Jersey Nets in 2004 with a plan to move them into a new arena at the heart of his Atlantic Yards project. Eminent-domain lawsuits, community opposition and the Great Recession held up groundbreaking until March 2010. Barclays Center finally opened in September 2012 with a Jay-Z concert, returning major league team sport to Brooklyn for the first time since the Dodgers left after 1957.",
+      "zh": "開發商Bruce Ratner在2004年買下紐澤西籃網，打算把球隊搬進他主導的Atlantic Yards開發案核心新館。土地徵收訴訟、居民抗爭與金融海嘯讓工程拖到2010年3月才動土。巴克萊中心2012年9月以Jay-Z演唱會揭幕，道奇隊1957年球季後西遷以來，布魯克林終於再有大聯盟級球隊。"
     },
     "architecture": {
-      "en": "Barclays Center seats about 17,732 for basketball.",
-      "zh": "Barclays Center籃球賽事座位約17,732席。"
+      "en": "SHoP Architects wrapped the building in about 12,000 pre-weathered steel panels whose rust tones nod to Brooklyn brownstones. A 117-by-56-foot oculus hovers over the entry plaza, and because the court sits below street level, passers-by can glimpse the scoreboard from outside. Inside, the Nets’ herringbone floor and theater-style lighting make the court glow while the 17,732 seats fall into darkness.",
+      "zh": "SHoP Architects以約12,000片預鏽鋼板包覆外牆，鐵鏽色調呼應布魯克林的褐石建築。入口廣場上方懸挑一圈約36乘17公尺的環形天窗，因為球場低於街面，路人從戶外就能瞥見記分板。館內籃網的人字拼木地板配上劇場式燈光，讓球場發亮、17,732個座位隱入暗處。"
     },
     "moments": {
-      "en": "Barclays Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Barclays Center依聯盟賽程舉行NBA例行賽。"
+      "en": "The Nets won the building’s first regular-season NBA game 107–100 over Toronto on 3 November 2012, days after Hurricane Sandy forced the opener against the Knicks to be called off. In Game 7 of the 2021 second round, Kevin Durant scored 48 points, a Game 7 record, yet Milwaukee survived. In 2024 the New York Liberty clinched their first WNBA title here in Game 5 against Minnesota.",
+      "zh": "2012年11月3日籃網以107比100擊敗暴龍，拿下館內首場NBA例行賽；原訂對尼克的開幕戰因桑迪颶風取消。2021年次輪第七戰，杜蘭特狂砍48分寫下搶七得分紀錄，仍讓公鹿驚險晉級。2024年紐約自由人在此第五戰擊敗明尼蘇達，奪下隊史首座WNBA冠軍。"
     },
     "homeTeam": {
-      "en": "Brooklyn Nets list Barclays Center as a home venue in the NBA.",
-      "zh": "布魯克林籃網在NBA以此為主場。"
+      "en": "The Brooklyn Nets spent two seasons in Newark while the arena rose, then adopted a black-and-white identity tied to the borough. Owner Joe Tsai completed full ownership of the team and building in 2019 and moved the Liberty here in 2020. The two franchises now share the building and its herringbone floor design.",
+      "zh": "布魯克林籃網在新館興建期間暫借紐華克兩個球季，遷入後以黑白視覺建立布魯克林認同。老闆蔡崇信2019年完成球隊與球館的全資收購，2020年再把自由人隊搬進來。兩支球隊如今共用球館，人字拼地板成了共同的識別。"
     },
     "visiting": {
-      "en": "The building is in Brooklyn.",
-      "zh": "館址在布魯克林。"
+      "en": "There is no dedicated parking lot, so transit is the sensible choice. Atlantic Avenue–Barclays Center station carries the 2, 3, 4, 5, B, D, N, Q, R and W subway lines, and the Long Island Rail Road’s Atlantic Terminal sits directly beneath the complex. Several city bus routes, including the B41 and B63, stop nearby.",
+      "zh": "球館沒有專屬停車場，大眾運輸是最實際的選擇。Atlantic Avenue–Barclays Center地鐵站匯集2、3、4、5、B、D、N、Q、R、W線，長島鐵路的Atlantic Terminal就在園區下方。B41、B63等多條公車也在附近停靠。"
     }
   }
 }

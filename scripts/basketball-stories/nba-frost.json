@@ -1,46 +1,76 @@
 {
   "stadiumId": "nba-frost",
   "sources": [
-    "https://en.wikipedia.org/wiki/Frost_Bank_Center"
+    "https://en.wikipedia.org/wiki/Frost_Bank_Center",
+    "https://en.wikipedia.org/wiki/2003_NBA_Finals",
+    "https://en.wikipedia.org/wiki/2005_NBA_Finals",
+    "https://en.wikipedia.org/wiki/2026_NBA_Finals",
+    "https://en.wikipedia.org/wiki/Victor_Wembanyama",
+    "https://en.wikipedia.org/wiki/VIA_Metropolitan_Transit",
+    "https://en.wikipedia.org/wiki/San_Antonio_Spurs"
   ],
   "claims": [
     {
-      "text": "Frost Bank Center (https://en.wikipedia.org/wiki/Frost_Bank_Center)",
+      "text": "Bexar County voters approved hotel and car-rental taxes in November 1999 on the day the Spurs received first title rings; opened 2002 as SBC Center, later AT&T Center, Frost Bank Center from 2023; cost $175 million; replaced the Alamodome for Spurs games",
       "url": "https://en.wikipedia.org/wiki/Frost_Bank_Center"
     },
     {
-      "text": "Opened 2002",
+      "text": "Designed by Ellerbe Becket with Lake Flato's South Texas design; built primarily for basketball next to Freeman Coliseum",
       "url": "https://en.wikipedia.org/wiki/Frost_Bank_Center"
     },
     {
-      "text": "Capacity 18581",
+      "text": "New downtown arena near the Alamodome approved, targeted for 2032; annual Stock Show and Rodeo held at the arena",
       "url": "https://en.wikipedia.org/wiki/Frost_Bank_Center"
     },
     {
-      "text": "Home: San Antonio Spurs",
+      "text": "Hosted Finals 2003, 2005, 2007, 2013, 2014, 2026; Spurs won 2003, 2005, 2014 titles here; Knicks in 2026 first visitors to win title here; Nowitzki's final game 10 April 2019",
       "url": "https://en.wikipedia.org/wiki/Frost_Bank_Center"
+    },
+    {
+      "text": "2003 Game 6: Duncan 21 points, 20 rebounds, 10 assists, 8 blocks",
+      "url": "https://en.wikipedia.org/wiki/2003_NBA_Finals"
+    },
+    {
+      "text": "2005 Game 7 won 81-74",
+      "url": "https://en.wikipedia.org/wiki/2005_NBA_Finals"
+    },
+    {
+      "text": "Brunson scored 45 in Game 5 of the 2026 Finals",
+      "url": "https://en.wikipedia.org/wiki/2026_NBA_Finals"
+    },
+    {
+      "text": "Victor Wembanyama plays for San Antonio",
+      "url": "https://en.wikipedia.org/wiki/Victor_Wembanyama"
+    },
+    {
+      "text": "VIA runs special event Park and Ride service to Spurs games",
+      "url": "https://en.wikipedia.org/wiki/VIA_Metropolitan_Transit"
+    },
+    {
+      "text": "Spurs won titles in 1999, 2003, 2005, 2007 and 2014 with Duncan, Parker, Ginobili and coach Gregg Popovich",
+      "url": "https://en.wikipedia.org/wiki/San_Antonio_Spurs"
     }
   ],
   "sections": {
     "history": {
-      "en": "Frost Bank Center opened in 2002 in San Antonio.",
-      "zh": "Frost Bank Center2002年在聖安東尼奧啟用，為NBA比賽場地。"
+      "en": "The Spurs had outgrown the cavernous Alamodome, where half the floor was curtained off and sightlines were poor. Bexar County voters approved the financing in November 1999, on the same day the team received its first championship rings. The building opened in 2002 as the SBC Center, later became the AT&T Center, and took the Frost Bank name in 2023.",
+      "zh": "馬刺在偌大的Alamodome只能用布幕隔掉半場，視線也不佳，早想搬家。1999年11月Bexar郡選民通過籌資方案，同一天球隊正好領取隊史首枚冠軍戒指。新館2002年以SBC Center之名啟用，後改名AT&T Center，2023年起冠名Frost Bank Center。"
     },
     "architecture": {
-      "en": "Frost Bank Center seats about 18,581 for basketball.",
-      "zh": "Frost Bank Center籃球賽事座位約18,581席。"
+      "en": "Ellerbe Becket, working with local firm Lake Flato, dressed a basketball-first bowl in South Texas design language. The arena stands on the city’s east side beside the Freeman Coliseum, part of the rodeo grounds that still host the San Antonio Stock Show & Rodeo. A major 2015 upgrade brought a new scoreboard, sound system and wider Wi-Fi coverage.",
+      "zh": "Ellerbe Becket與在地事務所Lake Flato合作，為以籃球為優先的看台披上南德州風格外衣。球館位於城市東區，緊鄰Freeman Coliseum，牛仔競技場區每年仍舉辦聖安東尼奧牲畜展暨牛仔競技。2015年大型翻修換上新記分板、音響並擴大Wi-Fi覆蓋。"
     },
     "moments": {
-      "en": "Frost Bank Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Frost Bank Center依聯盟賽程舉行NBA例行賽。"
+      "en": "Tim Duncan came within two blocks of a quadruple-double in the 2003 title clincher here, finishing with 21 points, 20 rebounds, 10 assists and 8 blocks. The Spurs won a Game 7 over Detroit 81–74 in 2005 and blew out Miami to close the 2014 Finals. On 13 June 2026 Jalen Brunson’s 45 points made the Knicks the first visitors to celebrate a championship on this floor.",
+      "zh": "2003年封王戰鄧肯繳出21分20籃板10助攻8阻攻，只差兩次阻攻就是大四喜。馬刺2005年第七戰以81比74擊敗活塞，2014年又在此大勝熱火奪冠。2026年6月13日布朗森攻下45分，尼克成為第一支在這座球館慶祝總冠軍的客隊。"
     },
     "homeTeam": {
-      "en": "San Antonio Spurs list Frost Bank Center as a home venue in the NBA.",
-      "zh": "聖安東尼奧馬刺在NBA以此為主場。"
+      "en": "The San Antonio Spurs won five championships between 1999 and 2014, a run defined by Duncan, Tony Parker, Manu Ginóbili and coach Gregg Popovich. Victor Wembanyama has now carried them back to the Finals in 2026. A new downtown arena near the Alamodome is planned for 2032.",
+      "zh": "聖安東尼奧馬刺1999至2014年間拿下五座冠軍，代表人物是鄧肯、帕克、吉諾比利與總教練波波維奇。文班亞瑪在2026年帶領球隊重返總決賽。市中心Alamodome旁的新球館預計2032年完成。"
     },
     "visiting": {
-      "en": "The building is in San Antonio.",
-      "zh": "館址在聖安東尼奧。"
+      "en": "The arena is on the city’s East Side, away from the River Walk hotels. VIA Metropolitan Transit runs special event buses from its Park & Ride locations on Spurs game nights, an alternative to driving and parking at the arena.",
+      "zh": "球館位於東區，和河濱步道旅館區有段距離。VIA大眾運輸在馬刺比賽日從各Park & Ride停車轉乘點發出專車，不想自行開車停車的人可以多利用。"
     }
   }
 }

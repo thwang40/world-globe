@@ -1,46 +1,77 @@
 {
   "stadiumId": "nba-united",
   "sources": [
-    "https://en.wikipedia.org/wiki/United_Center"
+    "https://en.wikipedia.org/wiki/United_Center",
+    "https://en.wikipedia.org/wiki/1996_NBA_Finals",
+    "https://en.wikipedia.org/wiki/1997_NBA_Finals",
+    "https://en.wikipedia.org/wiki/2020_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/Chicago_Bulls",
+    "https://en.wikipedia.org/wiki/Josh_Giddey",
+    "https://en.wikipedia.org/wiki/Damen_station_(CTA_Green_Line)",
+    "https://en.wikipedia.org/wiki/Ashland_station_(CTA_Green_and_Pink_Lines)"
   ],
   "claims": [
     {
-      "text": "United Center (https://en.wikipedia.org/wiki/United_Center)",
+      "text": "Opened in 1994 replacing Chicago Stadium across Madison Street; owned by Reinsdorf and Wirtz families; $175 million",
       "url": "https://en.wikipedia.org/wiki/United_Center"
     },
     {
-      "text": "Opened 1994",
+      "text": "Angled steel panels recreate Chicago Stadium's roar; 2017 atrium with Michael Jordan statue; holds up to 23,500 for concerts",
       "url": "https://en.wikipedia.org/wiki/United_Center"
     },
     {
-      "text": "Capacity 23500",
+      "text": "1901 Project mixed-use development broke ground June 2026",
       "url": "https://en.wikipedia.org/wiki/United_Center"
     },
     {
-      "text": "Home: Chicago Bulls",
-      "url": "https://en.wikipedia.org/wiki/United_Center"
+      "text": "1996 Finals Game 6 clinched on Father's Day",
+      "url": "https://en.wikipedia.org/wiki/1996_NBA_Finals"
+    },
+    {
+      "text": "1997 Finals Game 1 Jordan buzzer-beater; Game 6 Kerr jumper with 5 seconds left",
+      "url": "https://en.wikipedia.org/wiki/1997_NBA_Finals"
+    },
+    {
+      "text": "2020 NBA All-Star Game; Kawhi Leonard MVP",
+      "url": "https://en.wikipedia.org/wiki/2020_NBA_All-Star_Game"
+    },
+    {
+      "text": "Bulls won six titles 1991-93 and 1996-98",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Bulls"
+    },
+    {
+      "text": "Josh Giddey plays for the Bulls",
+      "url": "https://en.wikipedia.org/wiki/Josh_Giddey"
+    },
+    {
+      "text": "Damen Green Line station opened 5 August 2024 and provides closer access to United Center",
+      "url": "https://en.wikipedia.org/wiki/Damen_station_(CTA_Green_Line)"
+    },
+    {
+      "text": "Ashland station on Green and Pink lines",
+      "url": "https://en.wikipedia.org/wiki/Ashland_station_(CTA_Green_and_Pink_Lines)"
     }
   ],
   "sections": {
     "history": {
-      "en": "United Center opened in 1994 in Chicago.",
-      "zh": "United Center1994年在芝加哥啟用，為NBA比賽場地。"
+      "en": "Bill Wirtz’s Blackhawks and Jerry Reinsdorf’s Bulls had long planned to leave Chicago Stadium, “the madhouse on Madison,” but recession delayed the project. The two families financed a $175 million successor across the street, which opened in 1994. It is still jointly owned by both teams’ families and anchors a new 1901 Project development that broke ground in 2026.",
+      "zh": "黑鷹的Wirtz家族與公牛的Reinsdorf早想離開有「麥迪遜街瘋人院」之稱的Chicago Stadium，經濟衰退一度延宕計畫。兩家合資1.75億美元在對街蓋新館，1994年啟用。至今仍由兩隊家族共同持有，2026年動工的1901 Project大型開發也以它為核心。"
     },
     "architecture": {
-      "en": "United Center seats about 23,500 for basketball.",
-      "zh": "United Center籃球賽事座位約23,500席。"
+      "en": "Designers angled steel panels around the upper level to bounce noise back and recapture the old Stadium’s roar. A 2017 atrium addition brought the Michael Jordan statue indoors. With up to 23,500 for concerts, it is one of the biggest arenas in the league.",
+      "zh": "設計師在上層裝設斜角鋼板反射聲浪，試圖重現舊館的咆哮。2017年增建的中庭把喬丹雕像移入室內，演唱會配置最多可容納23,500人，是聯盟最大的場館之一。"
     },
     "moments": {
-      "en": "United Center hosts NBA regular-season games per the league schedule.",
-      "zh": "United Center依聯盟賽程舉行NBA例行賽。"
+      "en": "Jordan’s buzzer-beater won Game 1 of the 1997 Finals, and Steve Kerr’s jumper with five seconds left clinched that series in Game 6. The year before, the Bulls had closed out Seattle on Father’s Day. The All-Star Game came in 2020, with Kawhi Leonard named MVP.",
+      "zh": "1997年總決賽第一戰喬丹壓哨絕殺，第六戰柯爾剩5秒跳投替公牛封王。前一年父親節，公牛才在此淘汰超音速奪冠。2020年明星賽在此舉行，雷納德獲選MVP。"
     },
     "homeTeam": {
-      "en": "Chicago Bulls list United Center as a home venue in the NBA.",
-      "zh": "芝加哥公牛在NBA以此為主場。"
+      "en": "The Chicago Bulls won six championships between 1991 and 1998, and the last three were celebrated in this building’s early years. Josh Giddey now runs the offense for a team trying to revive that standard. The Bulls still led the league in average attendance in 2023–24.",
+      "zh": "芝加哥公牛1991至1998年拿下六冠，後三冠的榮光正是在這座球館早年寫下。現在由澳洲後衛Giddey主導進攻，試圖重建往日高度。2023–24球季公牛的場均觀眾數仍高居聯盟第一。"
     },
     "visiting": {
-      "en": "The building is in Chicago.",
-      "zh": "館址在芝加哥。"
+      "en": "The CTA Green Line’s Damen station, added in August 2024, is now the closest “L” stop, with Ashland on the Green and Pink lines a little farther east. The arena is on the Near West Side, a few miles west of the Loop.",
+      "zh": "CTA綠線2024年8月新增的Damen站是目前最近的高架鐵路站，綠線與粉紅線共用的Ashland站位於稍東處。球館位於Loop以西的Near West Side。"
     }
   }
 }

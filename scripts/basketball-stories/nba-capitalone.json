@@ -1,46 +1,67 @@
 {
   "stadiumId": "nba-capitalone",
   "sources": [
-    "https://en.wikipedia.org/wiki/Capital_One_Arena"
+    "https://en.wikipedia.org/wiki/Capital_One_Arena",
+    "https://en.wikipedia.org/wiki/Michael_Jordan",
+    "https://en.wikipedia.org/wiki/John_Wall",
+    "https://en.wikipedia.org/wiki/Washington_Wizards",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Washington_Wizards_season",
+    "https://en.wikipedia.org/wiki/Gallery_Place_station"
   ],
   "claims": [
     {
-      "text": "Capital One Arena (https://en.wikipedia.org/wiki/Capital_One_Arena)",
+      "text": "Opened 2 December 1997 as MCI Center with a Wizards game against Seattle attended by President Clinton; Abe Pollin moved his teams from Landover and privately funded construction",
       "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
     },
     {
-      "text": "Opened 1997",
+      "text": "Renamed Verizon Center 2006 and Capital One Arena 2017; multi-year $1 billion renovation targets the 2027-28 season",
       "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
     },
     {
-      "text": "Capacity 20674",
+      "text": "Sits atop Gallery Place Metro station; seats stacked vertically for sightlines",
       "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
     },
     {
-      "text": "Home: Washington Wizards",
-      "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
+      "text": "Michael Jordan played for the Wizards from 2001 to 2003 with every home game sold out",
+      "url": "https://en.wikipedia.org/wiki/Michael_Jordan"
+    },
+    {
+      "text": "John Wall hit a three with 3.5 seconds left in Game 6 against Boston on 12 May 2017 for a 92-91 win",
+      "url": "https://en.wikipedia.org/wiki/John_Wall"
+    },
+    {
+      "text": "Washington's NBA franchise won the 1978 title as the Bullets",
+      "url": "https://en.wikipedia.org/wiki/Washington_Wizards"
+    },
+    {
+      "text": "Wizards selected AJ Dybantsa first in the 2026 draft",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Washington_Wizards_season"
+    },
+    {
+      "text": "Gallery Place station serves Red, Green and Yellow lines beneath the arena",
+      "url": "https://en.wikipedia.org/wiki/Gallery_Place_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Capital One Arena opened in 1997 in Washington, D.C..",
-      "zh": "Capital One Arena1997年在華盛頓啟用，為NBA比賽場地。"
+      "en": "Abe Pollin grew tired of his teams playing at a suburban arena in Landover, Maryland, and agreed to pay for a downtown replacement himself. It opened as MCI Center on 2 December 1997, with President Bill Clinton watching the Wizards face Seattle. The name changed to Verizon Center in 2006 and to Capital One Arena in 2017, and the surrounding Chinatown blocks have since been heavily gentrified, displacing most of the neighborhood’s Chinese residents.",
+      "zh": "老闆Abe Pollin不願讓球隊繼續窩在馬里蘭州郊區Landover的舊館，決定自籌資金在市中心蓋新球場。1997年12月2日以MCI Center之名啟用，柯林頓總統到場觀看巫師對超音速。2006年改名Verizon Center、2017年改為Capital One Arena，此後周邊中國城快速仕紳化，多數華人居民與店家陸續遷離。"
     },
     "architecture": {
-      "en": "Capital One Arena seats about 20,674 for basketball.",
-      "zh": "Capital One Arena籃球賽事座位約20,674席。"
+      "en": "The arena is set directly on top of a Metro transfer station, and its seating rises steeply rather than spreading outward so that upper rows stay close to the floor. A $30 million refresh in 2019–20 replaced every seat and added a ring-shaped video display above the bowl. A far larger renovation of about $1 billion is now reshaping the exterior and interior, with completion targeted for the 2027–28 season.",
+      "zh": "球館直接蓋在地鐵轉乘站上方，看台向上堆疊而非向外攤開，讓高層座位仍貼近場地。2019–20年斥資3,000萬美元更換全部座椅，並在看台上緣加裝環形螢幕。目前進行中的約10億美元大整修將重塑外觀與內裝，目標在2027–28球季前完工。"
     },
     "moments": {
-      "en": "Capital One Arena hosts NBA regular-season games per the league schedule.",
-      "zh": "Capital One Arena依聯盟賽程舉行NBA例行賽。"
+      "en": "Michael Jordan came out of retirement to wear a Wizards jersey from 2001 to 2003, and every one of his home games here sold out. The 2001 NBA All-Star Game was also staged downtown. On 12 May 2017 John Wall buried a three with 3.5 seconds left for a 92–91 Game 6 win over Boston, forcing a Game 7.",
+      "zh": "喬丹2001至2003年復出披上巫師球衣，期間在此的每場主場比賽全部售罄。2001年NBA明星賽也在這裡舉行。2017年5月12日第六戰，約翰·沃爾在剩3.5秒投進致勝三分，以92比91擊退塞爾提克，把系列賽逼進第七戰。"
     },
     "homeTeam": {
-      "en": "Washington Wizards list Capital One Arena as a home venue in the NBA.",
-      "zh": "華盛頓巫師在NBA以此為主場。"
+      "en": "The Washington Wizards, known as the Bullets until 1997, carry the memory of the franchise’s 1978 championship from the suburban years. Ted Leonsis’s Monumental Sports now owns both team and arena, and in 2024 agreed to keep them in the District until at least 2050. The 2026 draft brought No. 1 pick AJ Dybantsa, while Georgetown basketball and the NHL’s Capitals share the schedule.",
+      "zh": "華盛頓巫師1997年以前名為子彈隊，隊史唯一冠軍是郊區時代的1978年。Ted Leonsis旗下Monumental Sports現在擁有球隊與球館，2024年承諾至少留在特區到2050年。2026年選秀狀元AJ Dybantsa帶來新希望，喬治城大學男籃與NHL首都人隊也共用場地。"
     },
     "visiting": {
-      "en": "The building is in Washington, D.C..",
-      "zh": "館址在華盛頓。"
+      "en": "Gallery Place station lies directly underneath, with Red Line trains on one level and Green and Yellow Line trains on another, so most visitors never need a car. Street exits put riders in the Chinatown and Penn Quarter area, with restaurants a short walk from the doors.",
+      "zh": "Gallery Place地鐵站就在球館正下方，紅線與綠線、黃線分層停靠，多數觀眾根本不必開車。出站就是中國城與Penn Quarter一帶，走幾步便有餐廳可選。"
     }
   }
 }

@@ -1,46 +1,66 @@
 {
   "stadiumId": "nba-statefarm",
   "sources": [
-    "https://en.wikipedia.org/wiki/State_Farm_Arena"
+    "https://en.wikipedia.org/wiki/State_Farm_Arena",
+    "https://en.wikipedia.org/wiki/2003_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87",
+    "https://en.wikipedia.org/wiki/Atlanta_Hawks",
+    "https://en.wikipedia.org/wiki/SEC_District_station"
   ],
   "claims": [
     {
-      "text": "State Farm Arena (https://en.wikipedia.org/wiki/State_Farm_Arena)",
+      "text": "Opened in 1999 as Philips Arena at $213.5 million replacing the Omni Coliseum, whose Cor-Ten steel kept rusting; renamed State Farm Arena in 2018",
       "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
     },
     {
-      "text": "Opened 1999",
+      "text": "2017-2018 renovation removed the one-sided suite wall, added 360-degree concourses, a barbershop run by Killer Mike and Topgolf suites; exterior columns spell ATLANTA",
       "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
     },
     {
-      "text": "Capacity 19445",
+      "text": "Announced crowd of 20,425 for 2008 playoff Game 6 against Boston; All-Star Games 2003 and 2021",
       "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
     },
     {
-      "text": "Home: Atlanta Hawks",
+      "text": "2003 All-Star: West won 155-145 in double overtime, Kevin Garnett MVP, Michael Jordan's final All-Star Game",
+      "url": "https://en.wikipedia.org/wiki/2003_NBA_All-Star_Game"
+    },
+    {
+      "text": "Luka Doncic scored 73 against Atlanta in January 2024",
+      "url": "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87"
+    },
+    {
+      "text": "Hawks won the 1958 title in St. Louis and moved to Atlanta in 1968; 2021 Eastern Conference finals",
+      "url": "https://en.wikipedia.org/wiki/Atlanta_Hawks"
+    },
+    {
+      "text": "Dominique Wilkins statue stands near the arena",
       "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
+    },
+    {
+      "text": "SEC District station on MARTA Blue and Green lines serves State Farm Arena",
+      "url": "https://en.wikipedia.org/wiki/SEC_District_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "State Farm Arena opened in 1999 in Atlanta.",
-      "zh": "State Farm Arena1999年在亞特蘭大啟用，為NBA比賽場地。"
+      "en": "The Omni Coliseum’s weathering steel never sealed in Atlanta’s humid climate and kept rusting, so it was demolished in 1997 and replaced on the same site. The new building opened in 1999 as Philips Arena, serving both the Hawks and the expansion Thrashers of the NHL. State Farm bought the naming rights in 2018.",
+      "zh": "舊Omni Coliseum的耐候鋼在亞特蘭大潮濕氣候下始終無法形成保護層，鏽蝕不止，1997年拆除後原址重建。1999年以Philips Arena之名啟用，供老鷹與NHL擴編球隊Thrashers使用。2018年State Farm取得冠名權。"
     },
     "architecture": {
-      "en": "State Farm Arena seats about 19,445 for basketball.",
-      "zh": "State Farm Arena籃球賽事座位約19,445席。"
+      "en": "The original layout stacked almost all suites along one sideline, an oddity later removed by a sweeping 2017–18 rebuild. That project added connected 360-degree concourses, courtside clubs, Topgolf suites and even a barbershop run by rapper Killer Mike. Outside, angled roof columns facing downtown spell out “ATLANTA.”",
+      "zh": "最初設計把包廂幾乎全集中在單側邊線，2017–18年大改造才拆除這道特殊的包廂牆。改造增設環形走道、場邊俱樂部、Topgolf套房，甚至有饒舌歌手Killer Mike經營的理髮店。面向市中心的斜柱立面拼出「ATLANTA」字樣。"
     },
     "moments": {
-      "en": "State Farm Arena hosts NBA regular-season games per the league schedule.",
-      "zh": "State Farm Arena依聯盟賽程舉行NBA例行賽。"
+      "en": "The 2003 All-Star Game went to double overtime, with Kevin Garnett named MVP in Michael Jordan’s final All-Star appearance. A 2008 first-round Game 6 against Boston drew an announced 20,425, a Hawks home record. Luka Dončić torched Atlanta with 73 points here in January 2024.",
+      "zh": "2003年明星賽打到二度延長，賈奈特獲選MVP，也是喬丹最後一次明星賽。2008年首輪第六戰對塞爾提克吸引20,425人，寫下老鷹主場紀錄。2024年1月唐西奇在此對老鷹狂砍73分。"
     },
     "homeTeam": {
-      "en": "Atlanta Hawks list State Farm Arena as a home venue in the NBA.",
-      "zh": "亞特蘭大老鷹在NBA以此為主場。"
+      "en": "The Atlanta Hawks won the 1958 championship while based in St. Louis and moved south in 1968. Dominique Wilkins, honored with a statue near the arena, was the franchise’s signature star of the 1980s. The team returned to the Eastern Conference finals in 2021.",
+      "zh": "亞特蘭大老鷹1958年在聖路易時期奪冠，1968年南遷。館外立有雕像的「人類電影精華」威金斯是1980年代的看板球星。2021年球隊再度殺進東區決賽。"
     },
     "visiting": {
-      "en": "The building is in Atlanta.",
-      "zh": "館址在亞特蘭大。"
+      "en": "MARTA’s SEC District station on the Blue and Green lines sits right by the arena, serving Mercedes-Benz Stadium and Centennial Olympic Park as well. A stadium event on the same evening adds riders to the same station.",
+      "zh": "MARTA藍線與綠線的SEC District站就在球館旁，同時服務Mercedes-Benz體育場與百年奧運公園。若同晚體育場另有賽事，同一站的乘客會明顯增加。"
     }
   }
 }

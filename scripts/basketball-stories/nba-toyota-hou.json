@@ -1,46 +1,68 @@
 {
   "stadiumId": "nba-toyota-hou",
   "sources": [
-    "https://en.wikipedia.org/wiki/Toyota_Center"
+    "https://en.wikipedia.org/wiki/Toyota_Center",
+    "https://en.wikipedia.org/wiki/Tracy_McGrady",
+    "https://en.wikipedia.org/wiki/2013_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/2018_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/Houston_Rockets",
+    "https://en.wikipedia.org/wiki/Kevin_Durant",
+    "https://en.wikipedia.org/wiki/Bell_station_(Houston)"
   ],
   "claims": [
     {
-      "text": "Toyota Center (https://en.wikipedia.org/wiki/Toyota_Center)",
+      "text": "Rockets owner Leslie Alexander sought a new arena from 1995; voters rejected it in 1999 and approved it in 2000; opened October 2003, $235 million; first Rockets game 30 October 2003 against Denver",
       "url": "https://en.wikipedia.org/wiki/Toyota_Center"
     },
     {
-      "text": "Opened 2003",
+      "text": "Built 32 feet below street level so fans need not climb stairs; Morris Architects; large four-panel scoreboard installed 2012; Toyota Tundra garage linked by skybridge",
       "url": "https://en.wikipedia.org/wiki/Toyota_Center"
     },
     {
-      "text": "Capacity 18023",
-      "url": "https://en.wikipedia.org/wiki/Toyota_Center"
+      "text": "McGrady scored 13 points in the final 35 seconds against San Antonio on 9 December 2004",
+      "url": "https://en.wikipedia.org/wiki/Tracy_McGrady"
     },
     {
-      "text": "Home: Houston Rockets",
-      "url": "https://en.wikipedia.org/wiki/Toyota_Center"
+      "text": "Hosted 2006 and 2013 All-Star Games; 2013 MVP Chris Paul",
+      "url": "https://en.wikipedia.org/wiki/2013_NBA_All-Star_Game"
+    },
+    {
+      "text": "Rockets missed 27 straight threes in 2018 West finals Game 7",
+      "url": "https://en.wikipedia.org/wiki/2018_NBA_playoffs"
+    },
+    {
+      "text": "Rockets won titles in 1994 and 1995",
+      "url": "https://en.wikipedia.org/wiki/Houston_Rockets"
+    },
+    {
+      "text": "Kevin Durant plays for the Rockets",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Durant"
+    },
+    {
+      "text": "Bell station on METRORail Red Line is 4 to 5 blocks from Toyota Center",
+      "url": "https://en.wikipedia.org/wiki/Bell_station_(Houston)"
     }
   ],
   "sections": {
     "history": {
-      "en": "Toyota Center opened in 2003 in Houston.",
-      "zh": "Toyota Center2003年在休士頓啟用，為NBA比賽場地。"
+      "en": "Rockets owner Leslie Alexander began pushing to leave The Summit in 1995, saying the building was outdated. Houston voters rejected an arena in 1999 but approved a revised deal in 2000, with the city paying most of the cost. The $235 million Toyota Center opened in October 2003.",
+      "zh": "火箭老闆Leslie Alexander自1995年起主張告別老舊的The Summit。休士頓選民1999年否決新館案，2000年通過修訂版本，主要費用由市府負擔。耗資2.35億美元的豐田中心2003年10月啟用。"
     },
     "architecture": {
-      "en": "Toyota Center seats about 18,023 for basketball.",
-      "zh": "Toyota Center籃球賽事座位約18,023席。"
+      "en": "At Alexander’s request the floor was sunk 32 feet below street level, so most fans walk down to their seats instead of climbing. A skybridge links premium ticket holders to the team garage next door. A large four-panel center-hung board installed in 2012 was one of the biggest in any indoor arena, and basketball capacity is about 18,023.",
+      "zh": "依老闆要求，球場下挖約10公尺，多數觀眾是往下走入座而不是爬樓梯。空橋讓高級票持有人直通隔壁球隊停車塔。2012年裝上的四面大型中央記分板在室內球館中名列前茅，籃球容量約18,023席。"
     },
     "moments": {
-      "en": "Toyota Center hosts NBA regular-season games per the league schedule.",
-      "zh": "Toyota Center依聯盟賽程舉行NBA例行賽。"
+      "en": "Tracy McGrady produced 13 points in the final 35 seconds to beat San Antonio on 9 December 2004. The All-Star Game visited in 2006 and again in 2013, when Chris Paul was MVP. Game 7 of the 2018 West finals is remembered painfully for 27 consecutive missed threes against Golden State.",
+      "zh": "2004年12月9日，麥葛瑞迪最後35秒獨得13分逆轉馬刺。明星賽曾在2006年與2013年到訪，後者由保羅獲選MVP。2018年西區決賽第七戰，球隊對勇士連續27記三分落空，至今令人扼腕。"
     },
     "homeTeam": {
-      "en": "Houston Rockets list Toyota Center as a home venue in the NBA.",
-      "zh": "休士頓火箭在NBA以此為主場。"
+      "en": "The Houston Rockets won back-to-back titles in 1994 and 1995 while still at The Summit, and this arena has carried the Yao Ming and James Harden eras since. Kevin Durant now leads the scoring load. The WNBA’s Comets are due to return as co-tenants in 2027.",
+      "zh": "休士頓火箭1994、1995年連霸時仍在The Summit，新館則見證姚明與哈登時代。杜蘭特如今扛起得分重任。WNBA彗星隊預計2027年重返，成為共同租戶。"
     },
     "visiting": {
-      "en": "The building is in Houston.",
-      "zh": "館址在休士頓。"
+      "en": "METRORail’s Red Line Bell station is about four to five blocks away, a manageable walk from the Main Street corridor. The arena is near the George R. Brown Convention Center on downtown’s east side. Drivers with premium seats can use the team garage and its skybridge.",
+      "zh": "METRORail紅線Bell站距離約四到五個街區，從Main Street走廊步行過來即可。球館位於市中心東側，靠近George R. Brown會議中心。持高級席位票者也可停球隊停車塔，經空橋入場。"
     }
   }
 }
