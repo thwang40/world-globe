@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-saga",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saga_Arena",
+    "https://ja.wikipedia.org/wiki/SAGAアリーナ"
+  ],
+  "sections": {
+    "history": {
+      "en": "SAGA Arena opened in 2023 inside Sunrise Park as Kyushu’s newest large dome for sports and touring shows. Saga Ballooners immediately anchored B1 schedules on the fresh hardwood.",
+      "zh": "SAGA Arena於2023年在Sunrise Park開幕，是九州最新的大型圓頂。佐賀氣球人隨即把B1主場遷入全新木地板。"
+    },
+    "architecture": {
+      "en": "The main hall lists 8,400 basketball seats beneath concentric roof rings built for quick concert resets.",
+      "zh": "主館籃球容量8,400席，同心圓屋頂利於演唱會快速換場。"
+    },
+    "moments": {
+      "en": "Opening day in May 2023 launched hot-air balloon glows outside while Ballooners scrimmaged inside. B.League expansion marketing stops featured the dome on national broadcasts in 2024. Regional high-school championships christened the rims that summer.",
+      "zh": "2023年5月開幕夜，館外熱氣球亮燈、館內氣球人打練習賽。2024年B聯賽推廣列車在全國轉播露出穹頂。同年夏天高中區決賽也為籃框揭幕。"
+    },
+    "homeTeam": {
+      "en": "Saga Ballooners hoist orange balloon mascots with kids’ chalk-art tunnels at halftime.",
+      "zh": "佐賀氣球人 halftime 安排兒童粉筆畫通道，橙色熱氣球吉祥物會升空。"
+    },
+    "visiting": {
+      "en": "JR Nagasaki Line to Balloon Saga Station on event days, or taxis from Saga Station. Sicilian rice burgers near the park entrance suit early arrivals. Mid-lower seats keep balloon launch videos in peripheral view.",
+      "zh": "賽日可搭JR長崎線至Balloon Saga站，或從佐賀站搭計程車。園區入口的西西里飯漢堡適合提早入場。中下層視角可同時看到熱氣球影片與場內戰況。"
+    }
+  }
+}

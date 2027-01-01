@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-mito",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adastria_Mito_Arena",
+    "https://ja.wikipedia.org/wiki/アダストリアみとアリーナ"
+  ],
+  "sections": {
+    "history": {
+      "en": "Adastria Mito Arena debuted in 2019 as Ibaraki Prefecture’s largest hardwood venue inside a retail-anchored complex. Ibaraki Robots moved primary B1 games here from smaller civic gyms.",
+      "zh": "Adastria Mito Arena於2019年啟用，是茨城縣最大的室內籃球場，毗鄰商業設施。茨城機器人自此把多數B1主場從舊市立館遷入此地。"
+    },
+    "architecture": {
+      "en": "The building lists 5,000 seats with open concourses that spill into the Adastria shopping wing.",
+      "zh": "登錄容量5,000席，環廊直接連通Adastria賣場，賽間補給動線很短。"
+    },
+    "moments": {
+      "en": "Opening-night Robots games in 2019 tested the county’s first pro-sized LED center-hung board. B.League Cup pool games have rotated through when typhoon makeups hit the coast. High-school prefectural finals still borrow the floor each March.",
+      "zh": "2019年開幕戰測試了縣內首面職業級中央螢幕。颱風延期時B聯賽盃分組賽也曾改在此進行。每年三月高中縣決賽仍會短暫借用地板。"
+    },
+    "homeTeam": {
+      "en": "Ibaraki Robots use silver robot mascots with LED visor chants in sections 102–104.",
+      "zh": "茨城機器人主場由銀色機器人吉祥物帶領102至104區的LED面罩口號。"
+    },
+    "visiting": {
+      "en": "JR Joban Line to Mito Station, then shuttle buses on gamedays. Mito natto specialties sell in the arena gift kiosks. Upper-center seats balance sightlines with cheaper tickets.",
+      "zh": "搭乘JR常磐線至水戶站，賽日有接駁公車。館內販賣水戶納豆伴手禮。上層中線席視野均衡且票價較友善。"
+    }
+  }
+}

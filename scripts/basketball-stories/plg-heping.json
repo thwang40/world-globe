@@ -1,0 +1,30 @@
+{
+  "stadiumId": "plg-heping",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%92%8C%E5%B9%B3%E7%B1%83%E7%90%83%E9%A4%A8",
+    "https://www.tpehpbasketball.com.tw/zh_TW/trafficStadium",
+    "https://pleagueofficial.com/"
+  ],
+  "sections": {
+    "history": {
+      "en": "The same Taipei Heping Basketball Gymnasium that opened in 2017 for Universiade basketball later became a shared address for P.League+ return games whenever Taipei teams needed a downtown bowl. The city-owned building rotates between school use, rentals, and national-team windows between pro dates.",
+      "zh": "2017年啟用的臺北和平籃球館，後來成為P.League+球隊在臺北市中心補賽與特殊主場的共用館。市立綜合場館兼顧學校課程、全民租借與國家隊訓練，職業賽只能卡檔期進駐。"
+    },
+    "architecture": {
+      "en": "About 5,000 fans fit when every seat is sold for hoops. The indoor HVAC and lighting meet FIBA specs, with retractable sideline seating for concerts. Lower-bowl fans sit close to the sideline out-of-bounds stripe compared with larger domes.",
+      "zh": "本資料登錄容量5,000席。空調照明符合FIBA賽事需求，邊線席可為其他活動收合。底層距離邊線近，喊聲比巨蛋直達替補席。"
+    },
+    "moments": {
+      "en": "P.League+ Finals traffic has appeared when Taipei clubs stage marquee games in Heping. Formosa Taishin Mars nights here carry TPBL branding, while PLG tenants such as the Taipei Fubon Warriors borrow the court for make-up homes. William Jones Cup weeks still refresh the floor paint between leagues.",
+      "zh": "P.League+臺北球隊安排的主場補賽或季後關鍵戰曾在此票房開賣。同一地板在瓊斯盃、TPBL台新戰神與PLG補賽之間輪流換色與廣告。職業五聯合一星期內同館比賽偶有檔期緊繃。"
+    },
+    "homeTeam": {
+      "en": "P.League+ lists the Taipei Fubon Braves with Heping as their home arena in this catalog. Gold-and-navy sections pack the sideline when the Braves host; ticket art should still note if TPBL rents the building the same weekend.",
+      "zh": "本專案將臺北富邦勇士主場連結到和平籃球館。勇士金藍應援席會在邊線一字排開；若同一週末TPBL也承租，票券與入口看板務必看清聯盟標誌。"
+    },
+    "visiting": {
+      "en": "Wenhu Line Technology Building Station plus a ten-minute walk remains the standard route. Night games along Xinyi Road spill into Xinhai Road food stalls. Arrive early because school events and rentals can shift security gates.",
+      "zh": "依舊搭文湖線科技大樓站步行約10分鐘。夜場散場可沿辛亥路、基隆路找小吃。學校活動與租借賽可能調整安檢入口，宜提早到。"
+    }
+  }
+}

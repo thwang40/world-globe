@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-yokohama",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yokohama_International_Swimming_Pool",
+    "https://ja.wikipedia.org/wiki/横浜国際プール"
+  ],
+  "sections": {
+    "history": {
+      "en": "Yokohama International Swimming Pool opened in 1998 as an aquatics center that converts each autumn into a hardwood bowl for Yokohama B-Corsairs home stands.",
+      "zh": "橫濱國際游泳池1998年啟用，每年秋冬鋪設地板面板後，成為橫濱B海盜的B1主場。"
+    },
+    "architecture": {
+      "en": "Basketball mode seats 4,000 with pool gutters hidden under staggered decking that can feel slick near the corners.",
+      "zh": "籃球配置4,000席，泳池槽隱藏在階梯地板下，底角偶有打滑感需小心步伐。"
+    },
+    "moments": {
+      "en": "B-Corsairs playoff berths in 2018 and 2019 sold out the temporary court within minutes. Short-course swim nationals clear the panels every March before Corsairs preseason. B.League opening week in 2016 debuted marine-blue smoke machines here.",
+      "zh": "B海盜2018與2019年季後賽門票常在這裡秒殺。每年三月游泳全錦賽後，工作人員得趕在開季前鋪回籃球場。2016年B聯賽開幕週也曾在此試用海藍色煙霧。"
+    },
+    "homeTeam": {
+      "en": "Yokohama B-Corsairs sail navy-and-gold flags with ship-horn stingers after every three-pointer.",
+      "zh": "橫濱B海盜主場以海軍藍金旗幟搭配進三分球後的船鳴音效。"
+    },
+    "visiting": {
+      "en": "JR Negishi Line to Kozukue or Sakuragicho, then a walk through Kannai’s brick warehouses. Chinatown steamed buns make quick halftime snacks. Choose rubber-soled shoes—pool conversion decks reward grip.",
+      "zh": "JR根岸線至校本或櫻木町，可順道逛磚倉庫街。中華街包子適合中場補給。建議穿防滑鞋底，泳池改裝地面較需要抓地力。"
+    }
+  }
+}

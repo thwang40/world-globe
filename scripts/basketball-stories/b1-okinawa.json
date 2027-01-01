@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-okinawa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Okinawa_Arena",
+    "https://ja.wikipedia.org/wiki/沖縄アリーナ"
+  ],
+  "sections": {
+    "history": {
+      "en": "Okinawa Arena opened in 2021 on the main island as a 10,000-seat national-team-grade building. Ryukyu Golden Kings relocated their B1 operations here from the older Naha civic gym.",
+      "zh": "沖繩Arena於2021年啟用，是可容萬人的國家隊級場館。琉球黃金國王從那霸舊市立館遷入，把B1主場搬到沖繩市。"
+    },
+    "architecture": {
+      "en": "Basketball capacity is 10,000 with deep lower bowls and hurricane-rated roof panels for typhoon season.",
+      "zh": "籃球容量10,000席，下層看台深且屋頂抗颱規格高，夏季颱風季仍照常開打。"
+    },
+    "moments": {
+      "en": "The 2023 FIBA Basketball World Cup group stage brought global media trucks to the plaza. Golden Kings won the B1 championship in 2023 after feeding off this crowd noise. B.League All-Star Weekend rehearsals used the reversible court in 2022.",
+      "zh": "2023年FIBA世界盃小組賽讓廣場塞滿轉播車。黃金國王2023年在此奪下B1冠軍。2022年B聯賽明星賽彩排也測試可翻面地板。"
+    },
+    "homeTeam": {
+      "en": "Ryukyu Golden Kings shine gold-and-crimson with eisa drum lines entering through the south tunnel.",
+      "zh": "琉球黃金國王以金紅配色搭配南隧道入場的沖繩太鼓隊。"
+    },
+    "visiting": {
+      "en": "Yui Rail to Kyozuka or Okinawa City monorail bus hubs, depending on hotel zone. Taco rice stalls in Mihama fill between Friday-Sunday doubleheaders. Upper bowl breeze needs a light jacket despite subtropical humidity.",
+      "zh": "可依飯店位置選ゆいレール至京終或轉沖繩市公車。美浜塔可飯適合連兩天主場的周末。上層看台有海風，濕熱天仍建議帶薄外套。"
+    }
+  }
+}

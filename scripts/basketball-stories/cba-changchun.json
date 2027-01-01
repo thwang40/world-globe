@@ -1,0 +1,29 @@
+{
+  "stadiumId": "cba-changchun",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%98%A5%E5%B8%82%E4%BD%93%E8%82%B2%E9%A6%86",
+    "https://en.wikipedia.org/wiki/Jilin_Northeast_Tigers"
+  ],
+  "sections": {
+    "history": {
+      "en": "Changchun Gymnasium opened in 1957 on Renmin Avenue as one of northeastern China’s early civic arenas and still carries protected-building status in Jilin Province. Jilin Northeast Tigers have kept their CBA identity tied to this modest bowl even as newer domes rose in coastal cities.",
+      "zh": "長春體育館1957年在人民大街落成，是東北早期綜合體育館之一，現列吉林省文物保護單位。吉林東北虎雖面對沿海新巨蛋競爭，仍把職業身分與這座老館綁在一起。"
+    },
+    "architecture": {
+      "en": "Capacity is 4,299, making every CBA seat feel close to the sideline. The east-facing structure predates modern HVAC skyboxes, so winter queues wrap the brick facade and interior sightlines stay steep and loud.",
+      "zh": "容量4,299席，邊線距離近，客隊橋下幾乎聽得到主場替補聊天。建築坐西朝東，欠缺高天花吊厢，寒冬排隊沿著外牆收成一圈，看台坡度陡，聲音直灌場內。"
+    },
+    "moments": {
+      "en": "When the league staged a full regular-season segment in Changchun during the shortened 2021–22 winter window, this gym hosted stacked dates with snow swirling outside. Decades of Tigers lore—including giant-killing playoff pushes—still echo in a building younger fans might underestimate by photos alone.",
+      "zh": "2021–22賽季疫情窗口期，聯盟曾在長春連續舉行常規賽階段，館外飄雪而館內檔期塞滿。東北虎多年季後黑馬故事在這裡累積，光看老照片容易低估現場音量。"
+    },
+    "homeTeam": {
+      "en": "Jilin Northeast Tigers lean on home warmth: orange-and-black scarves, northeastern dialect chants, and a crowd that treats 4,299 seats like a 10,000-voice choir. Visiting stars get no privacy on the narrow bench side of this aging floor.",
+      "zh": "吉林東北虎依靠主場熱度：橘黑圍巾、東北話口號，把4,299席喊成萬人合唱。板凳席狹窄，客隊明星換人時幾乎沒有隱形空間。"
+    },
+    "visiting": {
+      "en": "City buses along Renmin Avenue stop outside the sports bureau campus; taxis from the West Railway Station run straight up the avenue toward the east-facing gate. Grab roasted chestnuts or skewers from street vendors along the boulevard before tip-off, and dress for sub-zero walks in deep winter.",
+      "zh": "人民大街公車在體育局院落前設站，從西客站搭計程車沿大街直抵面向東面的主入口。開賽前可在路邊買糖炒栗子或串串，深冬務必加衣，步行幾分鐘臉頰就會發麻。"
+    }
+  }
+}

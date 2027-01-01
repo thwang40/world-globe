@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-osaka",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima",
+    "https://ja.wikipedia.org/wiki/おおきにアリーナ舞洲"
+  ],
+  "sections": {
+    "history": {
+      "en": "Ookini Arena Maishima opened in 1996 on Osaka’s artificial Maishima island as a 7,000-seat indoor hall. Osaka Evessa have practiced and played here since 2004, giving the club a single island identity.",
+      "zh": "Ookini Arena Maishima於1996年在舞洲人工島啟用。大阪Evessa自2004年起在此練球與比賽，形塑獨特的海島主場文化。"
+    },
+    "architecture": {
+      "en": "Listed basketball capacity is 7,056 with wide concourses sized for concert merch lines on non-game nights.",
+      "zh": "籃球登錄容量7,056席，寬敞環廊在非賽日承接演唱會周邊人潮。"
+    },
+    "moments": {
+      "en": "Evessa won the NBL title in 2004 before the B.League rebrand carried the maishima mojo forward. B1 playoff games in 2019 tested new baseline LED boards. National wheelchair finals shared the floor each December.",
+      "zh": "Evessa在2004年奪下NBL冠軍，B聯賽時代延續舞洲士氣。2019年B1季後賽升級底線LED屏。每年十二月全國輪椅決賽也共用場地。"
+    },
+    "homeTeam": {
+      "en": "Osaka Evessa paint gigantic eel motifs with Osaka-bellow chants rolling from the north tunnel.",
+      "zh": "大阪Evessa以鰻魚圖案覆蓋地板，北隧道傳來大阪式叫賣應援。"
+    },
+    "visiting": {
+      "en": "JR Sakurajima Line to Universal-City, then shuttle buses on game nights. Takoyaki stands in Tempozan pair with Harbor ferris wheel views. Corner seats nearest the band hear taiko hits before tip.",
+      "zh": "JR桜島線至ユニバーサルシティ，賽日有接駁巴士。天保山章魚燒可搭配港灣摩天輪夜景。靠近樂隊的角落席開賽前會先聽太鼓。"
+    }
+  }
+}

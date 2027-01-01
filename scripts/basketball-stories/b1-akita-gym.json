@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-akita-gym",
+  "sources": [
+    "https://en.wikipedia.org/wiki/CNA_Arena_Akita",
+    "https://ja.wikipedia.org/wiki/CNAアリーナ★あきた"
+  ],
+  "sections": {
+    "history": {
+      "en": "Akita’s municipal gym opened in 1994 on the city’s Rinkai waterfront as a silver-clad public hall. Cable Networks Akita bought naming rights in 2015, so Happinets home dates arrive under the CNA Arena banner rather than the old civic name.",
+      "zh": "秋田臨海的市立體育館於1994年啟用，銀色外牆是港區地標。2015年起由秋田有線取得冠名，北部快船主場因此以CNA Arena名義對外售票，與早年公營館名並存於球迷記憶中。"
+    },
+    "architecture": {
+      "en": "Basketball seating is listed at 5,000. Lower bowls sit close to the sideline, so club seats feel louder than the listed capacity suggests on television.",
+      "zh": "籃球場登錄容量5,000席。下層看台貼近邊線，實際吶喊感往往比轉播畫面更滿，季後賽幾乎一席難求。"
+    },
+    "moments": {
+      "en": "Happinets playoff runs since the 2016 B.League launch have sold out this building regularly. Akita hosted national prep tournaments here that fed Happinets draft picks. CNA-branded All-Star activities have used the floor between B1 weekends.",
+      "zh": "B聯賽自2016年開打以來，北部快船多次季後賽在此售罄。全國高中決賽也曾使用這座館，為球隊培養本土戰力。明星活動曾在B1空檔穿插演出，地板養護標準因此相當嚴格。"
+    },
+    "homeTeam": {
+      "en": "Akita Northern Happinets dress the bowl in orange and navy with samba-style percussion in the end zones on rivalry nights.",
+      "zh": "秋田北部快船主場以橘藍為主，對戰日常有鼓阵與口號從死忠區一路傳到板凳席。"
+    },
+    "visiting": {
+      "en": "JR Ou Line to Akita Station, then city buses toward Rinkai. Local rice bowls and namaage fried tofu stalls cluster near the arena concourse on game days. Midcourt rows behind the benches catch player chatter.",
+      "zh": "搭乘JR奧羽本線至秋田站，再轉市營公車往臨海方向。館周湯團與油炸豆腐小吃適合開賽前用餐。想要聽清球員交談可選中線後排座席。"
+    }
+  }
+}

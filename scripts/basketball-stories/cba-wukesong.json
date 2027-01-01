@@ -1,0 +1,29 @@
+{
+  "stadiumId": "cba-wukesong",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wukesong_Arena",
+    "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%A3%B5%E6%9D%BE%E9%AB%94%E8%82%B2%E9%A4%A8"
+  ],
+  "sections": {
+    "history": {
+      "en": "Wukesong Arena opened in 2008 as a flagship venue of the Beijing Summer Olympics basketball tournament, then re-opened after a brief post-Games upgrade to host concerts, ice sports, and year-round CBA basketball. Beijing Ducks moved their home court here in 2010, making the west-side bowl one of the league’s best-known addresses.",
+      "zh": "五棵松體育館於2008年為北京夏季奧運籃球預賽與決賽而建，奧運後短暫整備即轉向演唱會、冰球與常態職業籃球。北京首鋼自2010年起以此為CBA主場，讓這座位在海淀西側的巨館成為聯賽最具辨識度的戶籍之一。"
+    },
+    "architecture": {
+      "en": "Catalog capacity is 18,000 for basketball configurations. The oval shell links to retail and office blocks in the Wukesong culture-and-sports cluster off Fuxing Road, and the floor can swap between hardwood, concert staging, and a removable ice sheet.",
+      "zh": "本資料所列籃球容量為18,000席。橢圓形主館與復興路一帶五棵松文化體育中心商業、辦公群組連動，木地板可配合演唱會或短暫鋪冰，轉場檔期密集時動線要看當日公告。"
+    },
+    "moments": {
+      "en": "Olympic basketball in August 2008 filled the building with global flags. The 2019 FIBA Basketball World Cup championship game was staged here in front of a sellout crowd. NBA China exhibition games and major UFC cards have followed, but CBA playoff nights still feel like the building’s heartbeat.",
+      "zh": "2008年8月奧運籃球在此迎來各國代表隊與轉播車陣。2019年國際籃總世界杯冠軍戰同樣在此封館售票。其後雖有NBA中國賽與格鬥大包廂進駐，季後賽北京主場的呐喊仍是館內最熟悉的節拍。"
+    },
+    "homeTeam": {
+      "en": "Beijing Ducks pack maroon-and-gold energy into Wukesong for CBA regular seasons and deep playoff runs. The club’s title runs in the 2010s turned this west Beijing bowl into a standard road stop every visiting coaching staff scouts.",
+      "zh": "北京首鋼把深紅與金色的助威文化帶進五棵松，常規賽與季後賽底層聲浪驚人。球隊在2010年代多次奪冠，讓其他隊教練團每到客場人都會先研究這裡的邊線與回聲。"
+    },
+    "visiting": {
+      "en": "Take Metro Line 1 to Wukesong Station and walk the signed plaza—this is west Haidian, not Olympic Park. Concessions cluster in the attached malls along Fuxing Road; rideshare pickup works better on the street grid south of the arena than at the Friendship Store end of town.",
+      "zh": "搭地鐵1號線五棵松站，沿標示步行進館；這裡在海淀西側，與奧林匹克公園的國家體育館是兩套交通。復興路附屬商場可覓食，散場叫車宜選南側道路，別誤往北苑路或北土城方向的奧體中心。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbl-sajik",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sajik_Gymnasium",
+    "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%A7%81%EC%B2%B4%EC%9C%A1%EA%B4%80",
+    "https://en.wikipedia.org/wiki/Busan_KCC_Egis"
+  ],
+  "sections": {
+    "history": {
+      "en": "Busan Sajik Gymnasium opened in 1985 inside the Sajik sports complex that already hosted baseball. Busan KCC Egis moved basketball dates here after the franchise’s Jeonju era, turning one of Korea’s largest indoor floors into a coastal playoff fortress.",
+      "zh": "釜山社稷體育館1985年啟用，與旁的社稷棒球場同屬大型體育園區。KCC地久天長後把籃球主場搬來釜山，14,000席級室內場成為沿海季後賽堡壘。"
+    },
+    "architecture": {
+      "en": "Capacity lists at 14,099 for basketball layouts—among the widest lower bowls in the KBL. Upper tiers ring the court in a continuous oval, so Korean Series-level noise from the Giants next door feels familiar to visiting fans.",
+      "zh": "籃球賽事登錄容量14,099席，是KBL少數萬人級下層看台之一。上層環繞橢圓屋面，聲浪悶在館內，與隔壁棒球場的富人嗓應援同樣唬人。"
+    },
+    "moments": {
+      "en": "KCC title runs in 2008–09, 2010–11 (Ha Seung-jin anchoring the paint), 2023–24 (Heo Ung’s MVP run past Suwon KT), and 2025–26 all closed championship series on this floor. The 2023–24 club became the first fifth-seed champion in league history.",
+      "zh": "KCC的2008–09、2010–11（哈罪生鎮坐鎮禁區）、2023–24（許鎮奪決賽MVP擊敗水原KT）與2025–26冠軍賽都在此封王。2023–24又以例行賽第五種子奪冠，寫下KBL首次低順位冠軍紀錄。"
+    },
+    "homeTeam": {
+      "en": "Busan KCC supporters wave blue-and-white shreds and answer horn cues from the student section behind the bench. Heo Ung and Heo Hoon-era crowds treat every paint touch like a coast-league highlight.",
+      "zh": "釜山KCC球迷揮藍白碎紙，跟著場邊喇叭與學生席呼應。許鎮、許勳時代把每次禁區接觸都喊成海岸名校高光。"
+    },
+    "visiting": {
+      "en": "Take Busan Metro Line 3 to Sajik Station, or Line 1 to Yeonsan and transfer to Line 3; from Busan Station budget about forty minutes. After night games, dwaeji-gukbap (pork soup rice) shops in Dongnae reward travelers who rode the subway.",
+      "zh": "搭釜山地鐵3號線社稷站；若從釜山站出發可先搭1號線蓮山站轉3號線，約抓四十分鐘。夜賽後可走東萊巷弄吃豬肉湯飯，地鐵來回最省力。"
+    }
+  }
+}

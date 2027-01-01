@@ -1,0 +1,29 @@
+{
+  "stadiumId": "plg-ncku",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%88%90%E6%AF%85%E5%A4%A7%E5%AD%B8",
+    "https://pleagueofficial.com/"
+  ],
+  "sections": {
+    "history": {
+      "en": "National Cheng Kung University’s Chung Cheng Gym opened in 1973 on the main campus in East Tainan. About 3,000 seats fill the hall where PLG’s TSG GhostHawks stage home dates in 2026–27.",
+      "zh": "國立成功大學中正堂1973年在臺南東區校園啟用。本資料容量3,000席，2026–27季PLG台鋼獵鷹把部分主場排在此。"
+    },
+    "architecture": {
+      "en": "The brick facade and fixed bleachers feel like a classic Asian university arena. Hawk-eye videoboards hang from trusses that also support graduation ceremonies midweek.",
+      "zh": "紅磚外牆加固定看台，是典型亞洲大學體育館。鷹眼影像屏掛在桁架上，週間還要拆裝給畢業典禮使用。"
+    },
+    "moments": {
+      "en": "UBA Mighty Eagles roots echo when alumni pack the bleachers for PLG. National-team training camps borrow the floor in August when students leave.",
+      "zh": "成大校友回館支持PLG時，UBA雄鷹日子的口號會再響起。八月學生放暑假，國家隊有時借館集訓。"
+    },
+    "homeTeam": {
+      "en": "GhostHawks charcoal-and-orange branding covers student sections behind the west basket. Campus clubs sell bento boxes outside Gate 2 before tipoff.",
+      "zh": "獵鷹炭灰橘配色佔據西側籃下學生席。開賽前二號門外社團會賣便當給晚到的球迷。"
+    },
+    "visiting": {
+      "en": "Take TRA or HSR shuttle into Tainan, then Tainan City Bus 1 or 20 to NCKU Gate. Driving uses paid lots on Dasyue Road; scooters park along Banyan Plaza with timed enforcement.",
+      "zh": "搭台鐵或高鐵接駁進臺南，轉市區1路或20路公車到成大校門。汽車可停大學路付費場，機車停榕園周邊需注意限停標誌。"
+    }
+  }
+}

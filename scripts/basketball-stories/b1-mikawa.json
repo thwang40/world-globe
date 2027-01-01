@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-mikawa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wing_Arena_Kariya",
+    "https://ja.wikipedia.org/wiki/Wingアリーナ刈谷"
+  ],
+  "sections": {
+    "history": {
+      "en": "Wing Arena Kariya opened in 2007 inside Kariya City General Athletic Park with a wing-shaped roof signature. SeaHorses Mikawa treat the micro-bowl as a fortress despite its B1-small capacity.",
+      "zh": "Wing Arena Kariya於2007年在刈谷綜合運動公園啟用，翼形屋頂是地標。三河海馬把這座小館打造成B1有名的要塞主場。"
+    },
+    "architecture": {
+      "en": "Only 2,376 seats are listed, placing fans almost on top of the coaching boxes.",
+      "zh": "登錄容量僅2,376席，觀眾幾乎貼在教練席旁，戰術細節一覽無遺。"
+    },
+    "moments": {
+      "en": "SeaHorses won the B1 title in 2022 with pep rallies spilling into the athletic park lawn. B.League Cup finals in 2019 showcased Mikawa’s passing clinic on this floor. Toyota corporate league all-stars scrimmage here each Golden Week.",
+      "zh": "海馬2022年在此奪下B1冠軍，慶祝群眾常湧向公園草坪。2019年B聯賽盃決賽展示三河傳導。黃金週豐田企業明星賽也會借場練習。"
+    },
+    "homeTeam": {
+      "en": "SeaHorses Mikawa clip clothespin rally cards to rails while playing their metronomic pace.",
+      "zh": "三河海馬用晒衣夾應援卡掛在欄杆上，搭配標誌性的慢節奏傳切。"
+    },
+    "visiting": {
+      "en": "JR Tokaido Line to Kariya Station, then a five-minute walk through the athletic park. Anjo miso katsu diners feed automaker employees before tip. Any seat is close—avoid aisle spots if you dislike steward traffic.",
+      "zh": "JR東海道線至刈谷站，穿越運動公園步行五分鐘。安城味噌炸豬排店常服務車廠員工。全館距離近，怕工作人員推車就別坐走道旁。"
+    }
+  }
+}

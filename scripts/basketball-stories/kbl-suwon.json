@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbl-suwon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Suwon_KT_Sonicboom_Arena",
+    "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9B%90_KT_%EC%86%8C%EB%8B%89%EB%B6%80%EC%95%94",
+    "https://en.wikipedia.org/wiki/Suwon_KT_Sonicboom"
+  ],
+  "sections": {
+    "history": {
+      "en": "Suwon KT Sonicboom Arena traces its roofline to 1984 renovations that gave Suwon a dedicated indoor home. KT branding arrived with the Sonicboom nickname, and the court still honors the 2000–01 Samsung Thunders title run that began in this city.",
+      "zh": "水原KT競技場屋頂可追溯至1984年整改建成的室內館。KT音速爆炸進駐後保留水原籃球傳統，場館仍常被拿來回味2000–01三星雷霆在這裡起步的冠軍年。"
+    },
+    "architecture": {
+      "en": "Basketball capacity registers 5,145 seats with an orchestra of horn sections along the west baseline. The floor’s violet paint matches KT telecom branding on the shot-clock stanchions.",
+      "zh": "籃球賽事登錄5,145席，西側底線一字排開銅管應援團。木地板紫色漆與計時柱上的KT企業色同步，遠看像大型電信舞台。"
+    },
+    "moments": {
+      "en": "Suwon Samsung Thunders won the 2000–01 championship over Changwon LG before the franchise later moved to Seoul. KT returned to the 2023–24 finals but lost 4–1 to Busan KCC on this floor—the club’s closest recent crack at a crown.",
+      "zh": "水原三星雷霆2000–01擊敗昌原LG奪冠，日後球隊才北遷首爾。KT在2023–24再以主場打決賽，卻以1比4不敵釜山KCC，成近年最接近金杯的一季。"
+    },
+    "homeTeam": {
+      "en": "Sonicboom nights fire bass-heavy intro tracks and urge “KT” call-and-response from the north student block. Merch tables lean on headphones and lightning-bolt motifs along the concourse.",
+      "zh": "音速爆炸主場以重低音開場，北側學生席齊喊「KT」應答。賣部耳機、閃電圖案周邊擺滿環道，提醒觀眾這是電信系球隊。"
+    },
+    "visiting": {
+      "en": "Seoul Metro Line 1 reaches Suwon Station; exit toward Hwaseong and bus ten minutes to the arena block. Suin–Bundang Line riders can transfer at Suwon City Hall Station. Post-game galbi joints near Ingye-dong stay open late.",
+      "zh": "首爾地鐵1號線水原站下車，往華城方向轉公車約十分鐘抵館區。自京畿南部出發也可搭水仁·盆唐線在水原市廳站轉乘。仁溪洞烤排骨會開到深夜，適合夜賽後補蛋白。"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-kobe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/World_Memorial_Hall",
+    "https://ja.wikipedia.org/wiki/ワールド記念ホール"
+  ],
+  "sections": {
+    "history": {
+      "en": "World Memorial Hall opened on Port Island in Kobe as an 8,000-seat convention arena for large trade shows and sports. Kobe Storks label it home even when road weary from juggling multiple Kansai gyms.",
+      "zh": "神戶世界紀念大廳位於人工島，是大型展覽與賽事共用的大館。神戶鸛雖常在關西各館奔波，仍把這裡視為品牌主場。"
+    },
+    "architecture": {
+      "en": "Basketball capacity is listed at 8,000 with ceiling grids built for exhibition rigging rather than hockey dips.",
+      "zh": "籃球容量登錄8,000席，天花桁架為商展吊掛設計，場心顯得特別開闊。"
+    },
+    "moments": {
+      "en": "Storks promotion playoffs in 2017 filled the island’s bus loops. World Memorial hosted touring NBA preseason clinics before the 2019 Rugby World Cup crowds arrived. Kobe's 1995 recovery expos shared the concourse with junior hoops clinics.",
+      "zh": "鸛隊2017年升級附加賽塞滿人工島巴士迴圈。2019年橄欖球世界盃前，NBA季前訓練營也曾租用場地。1995年重建博覽與青少年訓練班共用同一環廊。"
+    },
+    "homeTeam": {
+      "en": "Kobe Storks highlight heron mascots with jazz organ riffs during free throws.",
+      "zh": "神戶鸛以白鷺吉祥物搭配罰球時的爵士風琴音效。"
+    },
+    "visiting": {
+      "en": "Port Liner to Naka-Futo or Minami-Motomachi, then a short bay walk. Kobe beef counter seats near Sannomiya require reservations on game nights. Balcony midcourt captures Storks transition lobs cleanly.",
+      "zh": "港灣人工島線至中埠或南埠頭，步行穿越海風廣場。三宮神戶牛丼店賽日最好預約。包廂中線席看快速反擊長傳最清楚。"
+    }
+  }
+}

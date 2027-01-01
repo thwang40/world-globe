@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-shinshu",
+  "sources": [
+    "https://en.wikipedia.org/wiki/White_Ring_(arena)",
+    "https://ja.wikipedia.org/wiki/ホワイトリング"
+  ],
+  "sections": {
+    "history": {
+      "en": "White Ring opened in 1996 in Nagano prefecture as the Mashima General Sports Arena built for Olympic ice sports. Shinshu Brave Warriors inherited the oval roof after the 1998 Winter Games ended.",
+      "zh": "White Ring於1996年在長野啟用，本為冬季奧運冰上項目規劃。1998年冬奧落幕後，信州勇士接手這座橢圓屋頂館作B1主場。"
+    },
+    "architecture": {
+      "en": "Basketball capacity is 7,000 under the white ribs that once housed Olympic short-track ice.",
+      "zh": "籃球容量7,000席，白色肋拱下曾是奧運短道冰面，如今鋪上硬木。"
+    },
+    "moments": {
+      "en": "Figure skating medals in 1998 left the plaza plaques Brave Warriors fans photo each winter. B1 promotion playoffs in 2017 brought snowplow crews to the parking lots. National speed-skating trials still book January mornings before the hardwood returns.",
+      "zh": "1998年花式滑冰獎牌選手銘牌仍吸引球迷合影。2017年B1升降級附加賽時停車場還出動除雪車。每年一月短道國選也會在籃球鋪設前占用早晨時段。"
+    },
+    "homeTeam": {
+      "en": "Shinshu Brave Warriors wrap alpine graphics around the court with cider stand pop-ups in the concourse.",
+      "zh": "信州勇士以山岳圖形包覆場地，環廊常有蘋果西打快閃攤。"
+    },
+    "visiting": {
+      "en": "JR Shinonoi Line to Nagano Station, then highway buses toward Chikuma/Mashima. Oyaki dumplings near Zenkoji temple travel well for late bus rides home. Upper oval seats feel distant—choose mid-lower for pick-and-roll reads.",
+      "zh": "JR信越本線至長野站，再轉高速巴士往千曲／真島。善光寺旁的御燒適合搭晚班車前補給。橢圓上層距離較遠，想看擋拆建議選中下層。"
+    }
+  }
+}

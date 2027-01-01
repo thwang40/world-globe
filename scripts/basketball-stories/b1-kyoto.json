@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-kyoto",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium",
+    "https://ja.wikipedia.org/wiki/京都市体育館"
+  ],
+  "sections": {
+    "history": {
+      "en": "Kyoto City Gymnasium opened in 1963 near the ancient capital’s museum district as a red-seat civic arena. Kyoto Hannaryz repainted the B1 experience while keeping the Showa-era exterior bones.",
+      "zh": "京都市體育館1963年啟用，紅色座席與古都博物館區相望。京都漢陽在保留昭和外觀的同時，為B1球迷更新了內裝識別。"
+    },
+    "architecture": {
+      "en": "The venue lists 4,000 basketball seats under a low roof that traps crowd noise for Hannaryz chants.",
+      "zh": "籃球容量4,000席，低矮屋頂把漢陽應援聲鎖在館內。"
+    },
+    "moments": {
+      "en": "Hannaryz won the B2 championship in 2022 before celebrating on this parquet. Emperor’s Cup semifinals in 2018 drew temple tourists into the lower bowl. College All-Japan finals still rotate through each spring break.",
+      "zh": "漢陽2022年奪下B2冠軍後在此慶祝。2018年天皇盃四強吸引不少寺廟觀光客入座。每年春假全日大學決賽也會輪流借用。"
+    },
+    "homeTeam": {
+      "en": "Kyoto Hannaryz dress the court crimson with folding-fan percussion in the east balcony.",
+      "zh": "京都漢陽以深紅地板搭配東側包廂的摺扇節拍。"
+    },
+    "visiting": {
+      "en": "Kyoto Municipal Subway Tozai Line to Higashiyama, then a ten-minute walk past the museum row. Yudofu shops near Nanzenji suit chilly November games. Baseline bleachers rumble when Hannaryz run their pressure trap.",
+      "zh": "京都市營地下鐵東西線至東山，步行經過博物館街約十分鐘。南禪寺湯豆腐適合十一月夜場。底線席在漢陽全場緊逼時會明顯震動。"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-brex",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brex_Arena_Utsunomiya",
+    "https://ja.wikipedia.org/wiki/Brexアリーナ宇都宮"
+  ],
+  "sections": {
+    "history": {
+      "en": "Brex Arena Utsunomiya has housed Link Tochigi Brex since 1979 as a famously tight municipal gym. The club’s Sweets forty-five product line grew from concession experiments inside these beige corridors.",
+      "zh": "Brex Arena宇都宮自1979年啟用，是栃木連結布雷克斯起家的市立巨蛋，座位密度在B聯賽首屈一指。隊商甜品Forty Five也從這裡的賣品實驗發跡。"
+    },
+    "architecture": {
+      "en": "Only 2,900 seats are listed, yet vertical walls make the decibel meter spike every possession.",
+      "zh": "登錄容量僅2,900席，但垂直牆面讓分貝幾乎每回合飆升，常被稱為聯盟最吵主場之一。"
+    },
+    "moments": {
+      "en": "Brex captured the B1 title in 2021 with confetti that stuck to the low ceiling tiles. Multiple Emperor’s Cup runs used this floor before the 2016 league rebrand. All-Japan high-school invitational games still borrow the court in August.",
+      "zh": "布雷克斯2021年在這裡奪下B1冠軍，彩帶卡在低矮天花板上。2016年B聯賽成立前，天皇盃多次在此決戰。八月全國高中邀請賽仍會短暫借場。"
+    },
+    "homeTeam": {
+      "en": "Utsunomiya Brex fans pass strawberry shortcake boxes while chanting in unison across all four sides.",
+      "zh": "宇都宮球迷會邊喊口號邊分享草莓蛋糕盒裝甜點，四面看台幾乎同步搖擺。"
+    },
+    "visiting": {
+      "en": "JR Utsunomiya Station west exit buses stop at Brex Arena signage; taxis queue on gold weekends. Gyoza alleys downtown absorb overtime crowds. Any seat is loud—book early for baseline photo tunnels.",
+      "zh": "JR宇都宮站西口有直達Brex Arena的公車，冠軍周末計程車排班多。市中心餃子街適合延長賽後宵夜。全館音量都大，想拍球員通道得提早卡位底線。"
+    }
+  }
+}

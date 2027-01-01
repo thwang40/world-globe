@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-nagoya",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium",
+    "https://ja.wikipedia.org/wiki/愛知県体育館"
+  ],
+  "sections": {
+    "history": {
+      "en": "Aichi Prefectural Gymnasium opened in 1964 beside Nagoya Castle as the Dolphins’ longtime B1 address. Recent renovations added hospitality decks without moving the castle-side footprint.",
+      "zh": "愛知縣體育館1964年啟用，緊鄰名古屋城，是名古屋鑽石海豚多年的B1主場。近期整修增設接待層，仍維持城堡旁同一基地。"
+    },
+    "architecture": {
+      "en": "Basketball listings show 7,514 seats with sightlines cleared for volleyball nets when the Dolphins travel.",
+      "zh": "籃球容量登錄7,514席，海豚客場週仍保留排球網高度調整空間。"
+    },
+    "moments": {
+      "en": "Dolphins reached the B1 Finals in 2020 before falling in Game 7 on the road. All-Japan corporate league title games used the castle view concourse in 2015. Nagoya hosted B.League Cup knockout cards here in 2019.",
+      "zh": "海豚2020年打進B1總決賽，第七戰客場惜敗。2015年企業聯賽決賽也曾在此利用城堡景觀環廊。2019年B聯賽盃淘汰賽同樣選址這座館。"
+    },
+    "homeTeam": {
+      "en": "Nagoya Diamond Dolphins flash teal diamond graphics with cheerleaders launching mini balls into the lower bowl.",
+      "zh": "名古屋鑽石海豚以青綠鑽石圖形刷屏，啦啦隊會把迷你球拋進下層看台。"
+    },
+    "visiting": {
+      "en": "Meijo Subway Line to Shiyakusho Station, then a five-minute walk along the castle moat. Misokatsu counters near Osu Kannon stay open for late tip-offs. Press-level seats above the benches expose coaching tablet tweaks.",
+      "zh": "名古屋市營地下鐵名城線至市役所站，沿護城河步行五分鐘。大須觀音附近味噌炸豬排店適合晚場。板凳上方記者席可看見教練平板戰術調整。"
+    }
+  }
+}

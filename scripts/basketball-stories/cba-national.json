@@ -1,0 +1,29 @@
+{
+  "stadiumId": "cba-national",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_National_Indoor_Stadium",
+    "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%AE%B6%E4%BD%93%E8%82%B2%E9%A4%A8"
+  ],
+  "sections": {
+    "history": {
+      "en": "The National Indoor Stadium opened in 2008 beside the Olympic Green as the folding-fan shaped arena for gymnastics, trampoline, and Olympic handball, then became a civic stage for concerts and team sports. Beijing Royal Fighters now anchor CBA nights here, giving the capital a second elite basketball address distinct from Wukesong west of town.",
+      "zh": "國家體育館2008年在北京奧林匹克公園啟用，折扇造型屋頂曾承辦體操、蹦床與奧運手球，賽後轉作大型演出與團隊運動。北京紫禁勇士現以這裡為CBA主場，讓北京在城西五棵松之外，多了一處北側奧運軸線上的職籃據點。"
+    },
+    "architecture": {
+      "en": "Listed capacity is 18,000 with optional temporary tiers for certain formats. Sweeping glass and steel ribs echo a Chinese folding fan, and sunken plazas on the west and north separate athlete tunnels from public concourses during game day.",
+      "zh": "登錄容量18,000席，部分賽事可加裝臨時看台。波浪形鋼骨與玻璃幕牆像一把張開的折扇，西、北下沉廣場把選手動線與觀眾集散分層，賽日安檢比共和國日廣場那頭的戶外場地更緊湊。"
+    },
+    "moments": {
+      "en": "Artistic gymnastics medals were decided under this roof during the 2008 Olympics. A Winter Olympics retrofit added competition and practice ice sheets for 2022. CBA crowds now trade Olympic ceremonial calm for drumlines when Royal Fighters host northern rivals on Beijing’s north side.",
+      "zh": "2008年奧運體操金牌在此排定勝負。為2022年北京冬奧增建的冰面讓館內可在冰球與地板賽事間切換。紫禁勇士迎戰北區勁旅時，鼓陣與口號把奧運遺產的莊嚴感換成職籃夜場。"
+    },
+    "homeTeam": {
+      "en": "Beijing Royal Fighters market royal purple game nights at the National Indoor Stadium rather than sharing Wukesong with the Ducks. Their CBA identity is tied to Olympic Park sightlines—Bird’s Nest and Water Cube glow outside on clear autumn tip-offs.",
+      "zh": "北京紫禁勇士刻意把主場放在國家體育館，與北京首鋼的五棵松戶籍區隔。秋夜開賽時，鳥巢與水立方燈光在奧運公園天際線閃爍，紫色應援區沿著扇形看台堆高聲浪。"
+    },
+    "visiting": {
+      "en": "Use Metro Line 8 to Olympic Sports Center Station or Line 15 into Olympic Park, then follow signs along Tianchen East Road—this north-side bowl sits near Beitucheng and Anlilu corridors, not the Line 1 Wukesong stop. Plan extra exit time because Olympic Green concerts can share neighborhood gates.",
+      "zh": "建議地鐵8號線奧林匹克中心站或15號線奧林匹克公園站下車，沿天辰東路等指示步行；此館在奧運公園北緣，靠近北土城、安立路一帶走廊，與1號線五棵松完全不同向。綠地常同時有演唱會，散場請預留多一層安檢出口時間。"
+    }
+  }
+}

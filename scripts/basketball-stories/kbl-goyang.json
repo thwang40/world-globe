@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbl-goyang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Goyang_Gymnasium",
+    "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%96%91%EC%B2%B4%EC%9C%A1%EA%B4%80",
+    "https://en.wikipedia.org/wiki/Goyang_Sono_Skygunners"
+  ],
+  "sections": {
+    "history": {
+      "en": "Goyang Gymnasium opened in 2011 in Gyeonggi’s northwest, replacing older Orion-era floors with a wider concourse for family crowds. Goyang Sono Skygunners inherited the building after the Daylites relocation and still share the city with KBL playoff history.",
+      "zh": "高陽體育館2011年啟用，取代早年的奧利恩舊館，走廊加寬方便親子觀賽。高陽索諾天空槍手接管檔期後，仍延續這座城市的季後賽記憶。"
+    },
+    "architecture": {
+      "en": "Capacity reads 6,216 seats with a modern ring of LED ribbons above the club seats. The roof height allows stacked halftime lights without the low-ceiling echo found in 1970s student gyms.",
+      "zh": "登錄容量6,216席，包廂上方環狀LED彩帶可同步變色。屋頂挑高足夠架設中場燈光秀，不像老學生體育館那樣悶響。"
+    },
+    "moments": {
+      "en": "Goyang Orion Orions captured the 2015–16 championship in this building with Lee Seung-hyun’s wing scoring. The 2025–26 finals returned here as Sono fell 4–1 to Busan KCC, proving the bowl still hosts Korea’s last dance nights.",
+      "zh": "2015–16高陽奧利恩在李承現帶頭下於此奪冠。2025–26索諾再進決賽卻以1比4敗給釜山KCC，顯示這座館仍是韓國總決賽舞台。"
+    },
+    "homeTeam": {
+      "en": "Sono home games lean on camouflage patterns and gunner call signs in the lower west corners. Kids’ zones on the concourse stay open through the third quarter on weekend matinees.",
+      "zh": "索諾主場以西側下層迷彩配色與「射手」口令著稱。週末日場開放兒童遊戲區直到第三節，家長可輪流顧小孩與看比分。"
+    },
+    "visiting": {
+      "en": "Take Seoul Subway Line 3 to Wondang Station or the Gyeongui–Jungang Line to Goyang Station, then a short taxi or bus hop to the gym block. Local bakeries sell injeolmi rice cakes—sweet fuel before north-of-Seoul traffic.",
+      "zh": "可搭首爾3號線原當站，或京義·中央線高陽站，再轉計程車／公車到體育館區。附近糕餅店賣黄豆麵麻糬，適合進首都圈北部前先補糖。"
+    }
+  }
+}

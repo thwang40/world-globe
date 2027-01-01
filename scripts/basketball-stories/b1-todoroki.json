@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-todoroki",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kawasaki_City_Todoroki_Arena",
+    "https://ja.wikipedia.org/wiki/川崎市立等々力体育館"
+  ],
+  "sections": {
+    "history": {
+      "en": "Kawasaki Todoroki Arena opened in 1995 inside Todoroki Park as a twin-gym civic project. Kawasaki Brave Thunders headline B1 dates while Fujitsu Red Wave and NEC Red Rockets share the property on other nights.",
+      "zh": "川崎等力體育館1995年在等力公園開幕，主副館分工。川崎勇者雷霆承辦B1主場，富士通紅浪與NEC紅攻球員在其他檔期使用同一園區。"
+    },
+    "architecture": {
+      "en": "Main-arena basketball seating lists 6,500 with a sub-gym open for public practice underneath the concourse.",
+      "zh": "主館籃球容量6,500席，副館則提供市民練球空間，賽日仍需注意動線分流。"
+    },
+    "moments": {
+      "en": "Brave Thunders B1 playoff runs in 2018 and 2019 packed the park gates. Tokyu Dresser naming refreshed the exterior signage without shrinking the bowl. Kanto derby nights against Alvark or Sun Rockers spike merchandise lines around Todoroki Station.",
+      "zh": "勇者雷霆在2018與2019年季後賽多次塞滿等力公園入口。Tokyu Dresser冠名更新了外牆識別。對上阿爾法克或太陽搖滾者的關東內戰，會讓等力車站周邊店家排隊結帳。"
+    },
+    "homeTeam": {
+      "en": "Brave Thunders stripe the court blue and gold with thunder-clap cues led by bucket drummers courtside.",
+      "zh": "川崎勇者雷霆以藍金條紋地板搭配場邊桶鼓，帶動全館雷聲節拍。"
+    },
+    "visiting": {
+      "en": "Tokyu Den-en-toshi Line to Todoroki Station, then a park walk under cedar trees. Kouenji-style food trucks sometimes park on the south gate road. Mid-lower sideline keeps you inside coach-timeout huddles.",
+      "zh": "東急田園都市線至等力站，穿過公園杉樹步道抵館。南門外偶有餐車。若想聽清暫停戰術，可選中下層邊線席。"
+    }
+  }
+}

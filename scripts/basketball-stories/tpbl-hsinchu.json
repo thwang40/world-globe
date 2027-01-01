@@ -1,0 +1,29 @@
+{
+  "stadiumId": "tpbl-hsinchu",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%AB%94%E8%82%B2%E5%A0%B4",
+    "https://tpbl.basketball/"
+  ],
+  "sections": {
+    "history": {
+      "en": "Hsinchu County Stadium opened in 2005 in Zhubei as a dual indoor-outdoor complex. The indoor gym lists 10,000 seats here and now hosts TPBL’s Hsinchu Toplus Lioneers in the 2026–27 season.",
+      "zh": "新竹縣體育館2005年在竹北開幕，屬縣立綜合園區的室內場館。本資料容量10,000席，2026–27季由TPBL新竹御嵿攻城獅作為主場核心。"
+    },
+    "architecture": {
+      "en": "A wide-span roof leaves few obstructed seats for basketball. The lion mascots roam concourses built for bodybuilding expos and cheer competitions between game nights.",
+      "zh": "大跨距屋頂讓籃球視角較少柱位遮蔽。走廊寬敞，賽間常辦健身展或啦啦隊活動，攻城獅吉祥物就在動線上與球迷合影。"
+    },
+    "moments": {
+      "en": "SBL title weekends and national festivals used the bowl before TPBL. Lioneers home debuts draw lion-drum lines at center court during introductions.",
+      "zh": "職業化前SBL冠軍周末與全國賽都曾使用。攻城獅主場介紹時，獅鼓隊會在中圈齊奏。"
+    },
+    "homeTeam": {
+      "en": "Toplus Lioneers purple-and-gold nights fill the lower sideline when Hsinchu County buses in students on school promotion days.",
+      "zh": "御嵿攻城獅紫金主場夜，縣府促進日會排學生團進場應援。邊線下層常擠滿竹北、湖口來的球迷。"
+    },
+    "visiting": {
+      "en": "THSR Hsinchu Station plus a county bus toward Zhubei Sports Park is the usual route. Local drivers use Guangming Sixth Road garages; leave early when scooter parking crowds the east plaza.",
+      "zh": "高鐵新竹站轉往竹北體育園區的公車最常用。開車可走光明六路停車場；機車若停滿東側廣場，宜提早到。"
+    }
+  }
+}

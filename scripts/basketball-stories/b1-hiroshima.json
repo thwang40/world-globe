@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-hiroshima",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza",
+    "https://ja.wikipedia.org/wiki/広島サンプラザ"
+  ],
+  "sections": {
+    "history": {
+      "en": "Hiroshima Sun Plaza opened in 1985 as a civic multipurpose hall best known for January coming-of-age ceremonies and winter concerts. Hiroshima Dragonflies converted the floor for full-time B1 service after the 2016 league launch.",
+      "zh": "廣島Sun Plaza於1985年啟用，一月成人式與演唱會是傳統檔期。廣島蜻蜓自2016年B聯賽開幕起，將更多冬季週末固定為籃球主場。"
+    },
+    "architecture": {
+      "en": "The arena lists 6,052 seats with a shallow upper ring that keeps dragonfly-green lighting visible from every row.",
+      "zh": "容量登錄6,052席，上層看台坡度平緩，蜻蜓綠燈光在各區都清晰可見。"
+    },
+    "moments": {
+      "en": "Dragonflies clinched a B2 title in 2016 before upgrading their B1 home skirts here. All-Star guard showcases for the West region visited in 2020 with LED wing projections. Peace Memorial relay concerts have shared the loading dock with basketball buses each August.",
+      "zh": "蜻蜓2016年奪下B2冠軍後升級B1主場布置。2020年西部明星後衛展示在此播放LED翅膀投影。每年八月和平紀念音樂會與籃球大巴共用卸貨月台。"
+    },
+    "homeTeam": {
+      "en": "Hiroshima Dragonflies flutter green-and-orange wing animations across the scorer’s table every timeout.",
+      "zh": "廣島蜻蜓在每次暫停把綠橘翅膀動畫打在記分台上。"
+    },
+    "visiting": {
+      "en": "Astram Line to Genbou-Higashi or Hiroshima Bus Center transfers for Sun Plaza stops. Okonomiyaki lanes in Nagarekawa reward patience before tip-off. Side lower seats track Hiroshima’s switching man defense best.",
+      "zh": "廣島新交通1號線至原爆ドーム前，再轉公車。流川區御好燒街適合開賽前排隊。下層側席最能看懂廣島的人盯換防。"
+    }
+  }
+}

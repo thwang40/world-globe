@@ -1,0 +1,29 @@
+{
+  "stadiumId": "b1-ota",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ota_City_General_Gymnasium",
+    "https://ja.wikipedia.org/wiki/大田区総合体育館"
+  ],
+  "sections": {
+    "history": {
+      "en": "Ota City General Gymnasium opened in 2012 in Tokyo’s Ota ward as a compact municipal arena now branded EBARA WAVE Arena under sponsorship. Gunma Crane Thunders treat it as their metropolitan B1 base even though the club name points upcountry.",
+      "zh": "大田區綜合體育館2012年啟用，現以EBARA WAVE Arena冠名。群馬起重機雷電雖以縣名為隊徽，B1主場卻固定落在東京城南這座5,000席市立館。"
+    },
+    "architecture": {
+      "en": "Basketball capacity is 5,000 with lower bowls that steepen quickly toward the corners.",
+      "zh": "籃球容量5,000席，底角看台坡度陡，三分球彈道在此格外清楚。"
+    },
+    "moments": {
+      "en": "World-title boxing cards have shared the calendar since 2012, so the floor crew switches mat colors fast. Crane Thunders B1 playoff tickets here sell out when the club rides a hot spring classic season. B.League regular-season openers in 2016 introduced brass-heavy walkouts on this floor.",
+      "zh": "2012年起職業拳賽與籃球共用檔期，地板團隊在國際賽事前後得快速換裝。雷電季後賽在主場連勝時，門票幾乎秒殺。2016年B聯賽開幕戰也在此測試銅管樂入場式。"
+    },
+    "homeTeam": {
+      "en": "Gunma Crane Thunders bring yellow crane mascots with synchronized clap tracks in the lower sideline.",
+      "zh": "群馬起重機雷電以黃色起重機吉祥物帶動下層整排節拍拍手。"
+    },
+    "visiting": {
+      "en": "Tokyu Ikegami Line to Zoshiki or Tokyu Tamagawa Line to Yukigaya-Otsuka, then a ten-minute walk. Ota shotengai yakitori alleys suit quick pregame meals. Avoid seats directly behind the benches if you dislike photographer lenses.",
+      "zh": "可搭東急池上線至雜色，或東急多摩川線至雪谷大塚後步行約十分鐘。商店街燒鳥巷適合趕開球前用餐。若怕攝影機擋視線，盡量別選板凳正後方。"
+    }
+  }
+}

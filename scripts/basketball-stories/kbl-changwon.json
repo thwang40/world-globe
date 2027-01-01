@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbl-changwon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Changwon_Gymnasium",
+    "https://ko.wikipedia.org/wiki/%EC%B0%BD%EC%9B%90%EC%B2%B4%EC%9C%A1%EA%B4%80",
+    "https://en.wikipedia.org/wiki/Changwon_LG_Sakers"
+  ],
+  "sections": {
+    "history": {
+      "en": "Changwon Gymnasium opened in 1996 as a municipal anchor for Gyeongsangnam-do sports. Changwon LG Sakers have called it home through decades of playoff bridesmaid finishes before the 2024–25 breakthrough.",
+      "zh": "昌原體育館1996年啟用，是慶尚南道市立體育地標。昌原LG塞卡斯長年在此打底，多次季後賽飲恨後，終於在2024–25賽季於家鄉封王。"
+    },
+    "architecture": {
+      "en": "The arena holds 6,000 listed seats in a compact gym where end-zone bleachers rise abruptly. Sideline advertising boards sit flush to the three-point arc, leaving little dead space behind the scorers’ table.",
+      "zh": "館內登錄6,000席，端區看台陡升，製造市立球館特有的壓迫感。邊線廣告板貼近三分線弧頂，紀錄台後方幾乎沒有多餘緩衝區。"
+    },
+    "moments": {
+      "en": "LG lost the 2000–01 finals to Suwon Samsung Thunders and the 2013–14 series to Ulsan Mobis before Heo Il-young powered a 4–3 win over Seoul SK Knights in 2024–25 for the club’s first KBL title.",
+      "zh": "LG曾在2000–01決賽不敵水原三星雷霆，2013–14又敗給蔚山摩比斯。2024–25季後賽赫一泳帶隊七戰四勝擊退首爾SK，奪得隊史首座KBL冠軍。"
+    },
+    "homeTeam": {
+      "en": "Sakers fans dress the sideline in mustard yellow and answer “LG” chants with coordinated horn blasts from the south lower bowl. Playoff games add confetti cannons that linger on the hardwood at halftime.",
+      "zh": "塞卡斯主場以芥末黃為主色，南側下層看台以喇叭齊喊「LG」。季後賽常加彩帶炮，中場休息時地板仍閃著金黃碎屑。"
+    },
+    "visiting": {
+      "en": "KTX and Mugunghwa trains stop at Changwon Central Station; city buses link the station to the gymnasium complex in about fifteen minutes. Nearby eateries specialize in changwon-style dakgalbi (spicy stir-fried chicken) for post-game tables.",
+      "zh": "KTX與無窮花號停靠昌原中央站，轉市區公車約十五分鐘到體育館園區。周邊有多家昌原辣炒雞專賣，適合賽後團聚。"
+    }
+  }
+}
