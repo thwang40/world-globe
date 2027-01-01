@@ -33,7 +33,7 @@
   "sections": {
     "history": {
       "en": "The municipal ground was inaugurated on 12 June 1928, with a symbolic first match on St Martin’s Day that November. It once held around 30,000, mostly standing.",
-      "zh": "市立球場於1928年6月12日啟用，同年11月11日聖馬丁節舉行象徵性首賽。昔日最多可容納約3萬人，多為站席。"
+      "zh": "豐特盧球場——市立球場於1928年6月12日啟用，同年11月11日聖馬丁節舉行象徵性首賽。昔日最多可容納約3萬人，多為站席。"
     },
     "architecture": {
       "en": "Nicknamed the “little Jamor” for its setting, it now offers 6,912 seats and a synthetic athletics track within the Fontelo municipal sports park.",
@@ -51,5 +51,9 @@
       "en": "The ground is inside the Fontelo Municipal Sports Park in Viseu, beside natural and synthetic training pitches.",
       "zh": "球場位於維塞烏的 Fontelo 市立運動公園內，旁邊設有天然草與人工草訓練場。"
     }
-  }
+  },
+  "nameZh": "豐特盧球場",
+  "nameZhAliases": [
+    "豐特盧"
+  ]
 }

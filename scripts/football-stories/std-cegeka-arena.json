@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Genk’s football ground was first known as the Fenix Stadium, then Cristal Arena, Luminus Arena and, since 2021, Cegeka Arena.",
-      "zh": "亨克主場先後稱 Fenix、Cristal Arena、Luminus Arena，2021年起改為 Cegeka Arena。"
+      "zh": "瑟蓋卡競技場——亨克主場先後稱 Fenix、Cristal Arena、Luminus Arena，2021年起改為 Cegeka Arena。"
     },
     "architecture": {
       "en": "The multi-purpose venue combines seated stands with a standing section for several thousand supporters. A ten-year naming deal with an IT company secured its current name.",
@@ -54,5 +54,9 @@
       "en": "The stadium is in Genk, in the province of Limburg near the Dutch border. Plan transport from the city in advance.",
       "zh": "球場位於林堡省亨克市、鄰近荷蘭邊界，建議事先規劃交通。"
     }
-  }
+  },
+  "nameZh": "瑟蓋卡競技場",
+  "nameZhAliases": [
+    "瑟蓋卡"
+  ]
 }

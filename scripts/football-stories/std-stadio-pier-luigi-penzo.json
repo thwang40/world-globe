@@ -58,5 +58,11 @@
       "en": "The stadium is in Venice, where travel on match day differs from most cities. Check water-transport routes and allow extra time.",
       "zh": "球場位於威尼斯市內，交通方式與一般城市大不相同；請先查詢水上交通路線並預留充裕時間。"
     }
-  }
+  },
+  "nameZh": "皮埃爾·路易吉·彭佐球場",
+  "nameZhAliases": [
+    "皮埃爾·路易吉·彭佐",
+    "路易吉",
+    "彭佐"
+  ]
 }

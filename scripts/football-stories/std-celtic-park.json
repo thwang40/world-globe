@@ -48,7 +48,7 @@
   "sections": {
     "history": {
       "en": "Celtic opened their first Parkhead ground in 1888 and moved to the present site in 1892 after a steep rent rise. A journalist likened the move to leaving a graveyard for paradise.",
-      "zh": "塞爾特人1888年在 Parkhead 啟用首座球場，因租金大漲於1892年遷至現址；記者形容如同離開墓園走進天堂。"
+      "zh": "凱爾特公園球場——塞爾特人1888年在 Parkhead 啟用首座球場，因租金大漲於1892年遷至現址；記者形容如同離開墓園走進天堂。"
     },
     "architecture": {
       "en": "The North, Jock Stein and Lisbon Lions stands form a continuous two-tier arc around three sides, facing the Main Stand. The phased rebuild finished in August 1998.",
@@ -66,5 +66,9 @@
       "en": "Celtic Park, nicknamed Paradise, is in Parkhead in the east end of Glasgow. Allow time for the large crowd.",
       "zh": "球場暱稱「天堂」，位於格拉斯哥東區的 Parkhead，觀眾眾多，請提早出發。"
     }
-  }
+  },
+  "nameZh": "凱爾特公園球場",
+  "nameZhAliases": [
+    "凱爾特公園"
+  ]
 }

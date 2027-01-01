@@ -46,5 +46,9 @@
       "en": "The stadium is in Villeneuve-d’Ascq in the Lille metropolis, served by access works that included metro and road links.",
       "zh": "球場位於里爾都會區的阿斯克新城，興建時一併整建地鐵與公路聯外設施。"
     }
-  }
+  },
+  "nameZh": "皮埃爾·莫魯瓦球場",
+  "nameZhAliases": [
+    "皮埃爾·莫魯瓦"
+  ]
 }

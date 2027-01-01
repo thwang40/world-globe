@@ -66,5 +66,9 @@
       "en": "The stadium is in Köpenick, in the south-east of Berlin. Its name, meaning “by the old forester’s house”, hints at the wooded surroundings.",
       "zh": "球場位於柏林東南部的克珀尼克。名稱意為「老林務所旁」，也透露出周邊林木環繞的環境。"
     }
-  }
+  },
+  "nameZh": "老林務所旁體育場",
+  "nameZhAliases": [
+    "老林務所旁"
+  ]
 }

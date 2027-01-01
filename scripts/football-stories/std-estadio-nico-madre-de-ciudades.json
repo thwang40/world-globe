@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-nico-madre-de-ciudades",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Único Madre de Ciudades (https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
+    },
+    {
+      "text": "Opened 2021",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
+    },
+    {
+      "text": "Capacity 30000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
+    },
+    {
+      "text": "Home: Central Córdoba (SdE)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Único Madre de Ciudades opened in 2021 in Santiago del Estero.",
+      "zh": "城市之母球場於2021年在聖地亞哥-德爾埃斯特羅啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,000席。"
+    },
+    "architecture": {
+      "en": "Estadio Único Madre de Ciudades lists about 30,000 seats for football.",
+      "zh": "城市之母球場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Único Madre de Ciudades hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "城市之母球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Central Córdoba (SdE) list Estadio Único Madre de Ciudades as a home venue in the Liga Profesional.",
+      "zh": "Central Córdoba (SdE)在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Santiago del Estero.",
+      "zh": "球場位於聖地亞哥-德爾埃斯特羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "城市之母球場",
+  "nameZhAliases": [
+    "城市之母"
+  ]
+}

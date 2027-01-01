@@ -58,5 +58,9 @@
       "en": "The stadium is in The Hague. European competitions use the name ADO Den Haag Stadium, so signs may differ from the sponsor name.",
       "zh": "球場位於海牙。歐戰期間稱為 ADO Den Haag Stadium，標示可能與冠名不同。"
     }
-  }
+  },
+  "nameZh": "海牙體育場",
+  "nameZhAliases": [
+    "海牙"
+  ]
 }

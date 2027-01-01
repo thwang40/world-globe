@@ -1,0 +1,68 @@
+{
+  "stadiumId": "std-maracan-stadium",
+  "nameZh": "馬拉卡納球場",
+  "nameZhAliases": [
+    "馬拉卡納",
+    "馬拉卡納球場為",
+    "納社區直呼馬拉卡納"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Built for the 1950 FIFA World Cup and opened on 16 June 1950",
+      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    },
+    {
+      "text": "Official name honors journalist Mário Filho; widely called Maracanã after the neighbourhood",
+      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    },
+    {
+      "text": "World Cup final crowd of 199,854 for Brazil v Uruguay on 16 July 1950 is often cited as the stadium's record attendance",
+      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    },
+    {
+      "text": "Hosted the 2014 FIFA World Cup final and opening of the 2016 Summer Olympics",
+      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    },
+    {
+      "text": "Flamengo and Fluminense also play home matches here under the current operating model",
+      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    },
+    {
+      "text": "MetrôRio Line 2 stops at Maracanã station beside the complex",
+      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    },
+    {
+      "text": "Seating capacity for football was reduced in stages after the 1950 tournament for safety",
+      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    },
+    {
+      "text": "The pitch lies in the Maracanã neighbourhood north of central Rio de Janeiro",
+      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Maracanã was built for the 1950 FIFA World Cup and opened on 16 June 1950. Its formal title honours journalist Mário Filho, but Brazilians usually say Maracanã after the Rio neighbourhood around it.",
+      "zh": "馬拉卡納球場為1950年世界盃而建，1950年6月16日啟用；正式名稱紀念記者馬里奧·菲廖，但人們更常依里約的馬拉卡納社區直呼馬拉卡納。"
+    },
+    "architecture": {
+      "en": "The original bowl was among the largest football venues ever built. Capacity shrank in later rebuilds, but it still towers over the surrounding streets and remains a reference point for Brazilian sport architecture.",
+      "zh": "最初的碗型看台曾是世界最大的足球場之一，多次改建後座位數下降，仍是里約天際線上最醒目的運動建築之一。2014年世界盃前的大修更新了屋頂與媒體設施。"
+    },
+    "moments": {
+      "en": "The 1950 World Cup final between Brazil and Uruguay drew about 199,854 spectators, a figure still quoted as the ground's historic peak. It later held the 2014 World Cup final and the 2016 Olympic opening ceremony.",
+      "zh": "1950年世界盃決賽巴西對烏拉圭約199,854人到場，常被引用為馬拉卡納的歷史高峰。2014年世界盃決賽與2016年奧運開幕式亦在馬拉卡納球場舉行。"
+    },
+    "homeTeam": {
+      "en": "Flamengo and Fluminense stage many of their Rio home fixtures at Maracanã under agreements with the stadium operator.",
+      "zh": "弗拉門戈與弗魯米嫩塞在現行營運模式下，多場里約主場賽事都在馬拉卡納球場進行。"
+    },
+    "visiting": {
+      "en": "MetrôRio Line 2 serves Maracanã station next to the arena. The complex sits in the Maracanã district, a short ride north of Rio's centre.",
+      "zh": "里約捷運2號線馬拉卡納站就在場館旁；馬拉卡納球場位於馬拉卡納區，距市中心僅一段捷運路程。"
+    }
+  }
+}

@@ -58,5 +58,9 @@
       "en": "The stadium is in Braga, cut into a hill on the edge of town. Expect slopes on the walk in and allow time.",
       "zh": "球場位於布拉加市郊的山坡上，步行前往會有上下坡，建議提早出發。"
     }
-  }
+  },
+  "nameZh": "布拉加市立球場",
+  "nameZhAliases": [
+    "市立球場"
+  ]
 }

@@ -64,5 +64,9 @@
       "en": "The stadium fills a block in the Chamartín district beside Paseo de la Castellana, with its own Santiago Bernabéu station on Metro Line 10. City buses also stop around the perimeter streets, including Concha Espina. On matchdays allow time for security queues, and follow the gate and tier shown on your ticket.",
       "zh": "球場位於馬德里查馬丁區，緊鄰卡斯提亞納大道，地鐵10號線的 Santiago Bernabéu 站出站即達，周邊的 Concha Espina 等街道也有多線公車停靠。比賽日請預留安檢排隊時間，並依門票標示的閘門與樓層入場。"
     }
-  }
+  },
+  "nameZh": "伯納烏球場",
+  "nameZhAliases": [
+    "伯納烏"
+  ]
 }

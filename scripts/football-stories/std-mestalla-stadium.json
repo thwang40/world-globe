@@ -62,5 +62,9 @@
       "en": "The stadium is in the city of Valencia. Valencia has another major ground used by Levante, so make sure your route leads to Mestalla.",
       "zh": "球場位於瓦倫西亞市區。市內另有萊萬特使用的足球場，出發前請確認路線通往梅斯塔利亞。"
     }
-  }
+  },
+  "nameZh": "梅斯塔利亞球場",
+  "nameZhAliases": [
+    "梅斯塔利亞"
+  ]
 }

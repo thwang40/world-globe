@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Built in 2004, the stadium replaced the Estádio Adelino Ribeiro Novo, Gil Vicente’s home from the 1920s. It was inaugurated on 30 May with a friendly against Nacional of Montevideo.",
-      "zh": "球場2004年建成，取代吉爾維森特自1920年代起使用的舊場；同年5月30日以對蒙特維多 Nacional 的友誼賽啟用。"
+      "zh": "巴塞洛斯市球場2004年建成，取代吉爾維森特自1920年代起使用的舊場；同年5月30日以對蒙特維多 Nacional 的友誼賽啟用。"
     },
     "architecture": {
       "en": "It is a UEFA category 3 ground, which allows European and international matches to be played there.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in Barcelos, a town in northern Portugal. Give yourself time to get there on match day.",
       "zh": "球場位於葡萄牙北部的巴塞盧什，比賽日前往請預留充裕時間。"
     }
-  }
+  },
+  "nameZh": "巴塞洛斯市球場",
+  "nameZhAliases": [
+    "巴塞洛斯市"
+  ]
 }

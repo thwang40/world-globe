@@ -32,7 +32,7 @@
   "sections": {
     "history": {
       "en": "The stadium opened on 18 April 1976, with a tournament among the Azores’ three football associations beforehand and a first official friendly in which Sporting beat Benfica 4–3.",
-      "zh": "球場1976年4月18日啟用，先由亞速群島三個足球協會代表隊舉行賽事；首場正式友誼賽里斯本競技4比3擊敗本菲卡。"
+      "zh": "聖米格爾球場 (蓬塔德爾加達)1976年4月18日啟用，先由亞速群島三個足球協會代表隊舉行賽事；首場正式友誼賽里斯本競技4比3擊敗本菲卡。"
     },
     "architecture": {
       "en": "Work in 2008–09 improved lighting, seating and turf, and further upgrades to the floodlight towers and surroundings were planned for 2013–14.",
@@ -50,5 +50,10 @@
       "en": "The open-air stadium is in Ponta Delgada on São Miguel island. Reaching it from the mainland means flying to the Azores.",
       "zh": "露天球場位於聖米格爾島的蓬塔德爾加達，本土球迷須搭機前往亞速群島。"
     }
-  }
+  },
+  "nameZh": "蓬塔德爾加達聖米格爾球場",
+  "nameZhAliases": [
+    "蓬塔德爾加達",
+    "聖米格爾球場"
+  ]
 }

@@ -66,5 +66,9 @@
       "en": "The stadium is in Beeston, south of Leeds city centre, at the foot of Beeston Hill beside the A643. The road link makes it easy to find, but matchday traffic builds quickly.",
       "zh": "球場位於利茲市中心以南的 Beeston 區，坐落 Beeston Hill 山腳、A643公路旁。路線好認，但比賽日車流增加很快，宜提早出發。"
     }
-  }
+  },
+  "nameZh": "艾蘭路球場",
+  "nameZhAliases": [
+    "艾蘭路"
+  ]
 }

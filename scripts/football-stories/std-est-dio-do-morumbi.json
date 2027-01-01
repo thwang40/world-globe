@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-est-dio-do-morumbi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+  ],
+  "claims": [
+    {
+      "text": "Estádio do Morumbi (https://en.wikipedia.org/wiki/Estádio_do_Morumbi)",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+    },
+    {
+      "text": "Opened 1960",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+    },
+    {
+      "text": "Capacity 71200",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+    },
+    {
+      "text": "Home: São Paulo",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estádio do Morumbi opened in 1960 in São Paulo.",
+      "zh": "莫倫比體育場於1960年在聖保羅啟用，是Série A常用比賽場地。公開資料登錄足球容量約71,200席。"
+    },
+    "architecture": {
+      "en": "Estádio do Morumbi lists about 71,200 seats for football.",
+      "zh": "莫倫比體育場設有足球用草皮與環繞看台，登錄容量約71,200席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estádio do Morumbi hosts Série A fixtures per the league schedule.",
+      "zh": "莫倫比體育場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "São Paulo, Vasco da Gama, Vitória list Estádio do Morumbi as a home venue in the Série A.",
+      "zh": "聖保羅、華斯高達伽馬划艇會、維多利亞在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+    },
+    "visiting": {
+      "en": "The ground is in São Paulo.",
+      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "莫倫比體育場",
+  "nameZhAliases": [
+    "莫倫比"
+  ]
+}

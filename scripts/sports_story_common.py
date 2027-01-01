@@ -106,6 +106,11 @@ BANNED_ZH_PHRASES = re.compile(
 # Wrong CJK for Pauian / PLG Pilots (U+748F 璏); correct sponsor glyph is U+749E 璞.
 BANNED_ZH_WRONG_PUIAN = re.compile(r"\u748f")
 
+# Football card titles: 亀 (U+4E80) often appears as a bad substitute for 亞 in venue names.
+FOOTBALL_NAMEZH_WRONG_KAME = re.compile(r"\u4e80")
+FOOTBALL_NAMEZH_PARENS = re.compile(r"[（(]")
+FOOTBALL_NAMEZH_CJK = re.compile(r"[\u4e00-\u9fff]")
+
 BANNED_META_PHRASES = re.compile(
     r"(本專案|本資料|本資料登錄|依本專案|this project|this dataset|"
     r"in this project|in this dataset|this catalog|listed capacity is [\d,]+ for this dataset|"
@@ -354,6 +359,78 @@ def _normalize_sentence(s):
     return re.sub(r"\s+", " ", s.strip())
 
 
+def stadium_name_zh_variants(rec):
+    """Display name plus optional aliases; story 繁中 must mention at least one."""
+    nz = (rec.get("nameZh") or "").strip()
+    aliases = rec.get("nameZhAliases") or []
+    if isinstance(aliases, str):
+        aliases = [aliases]
+    names = []
+    if nz:
+        names.append(nz)
+    for a in aliases:
+        a = (a or "").strip()
+        if a and a not in names:
+            names.append(a)
+    return names
+
+
+_AMERICAS_LEAGUES = frozenset({"MLS", "Liga MX", "Liga Profesional", "Série A"})
+
+
+def assert_football_stadium_name_zh_catalog(stadiums):
+    """Football card titles: no parentheses or U+4E80 typos globally; Latin-only banned when detail exists or Americas."""
+    errors = []
+    for rec in stadiums:
+        sid = rec.get("id") or ""
+        if not sid.startswith("std-"):
+            continue
+        nz = (rec.get("nameZh") or "").strip()
+        if not nz:
+            errors.append({"id": sid, "issue": "missing nameZh"})
+            continue
+        strict_latin = bool(stadium_detail(rec)) or rec.get("league") in _AMERICAS_LEAGUES
+        if strict_latin and not FOOTBALL_NAMEZH_CJK.search(nz):
+            errors.append({"id": sid, "issue": "latin-only nameZh", "nameZh": nz})
+        if FOOTBALL_NAMEZH_PARENS.search(nz):
+            errors.append({"id": sid, "issue": "parentheses in nameZh", "nameZh": nz})
+        if FOOTBALL_NAMEZH_WRONG_KAME.search(nz):
+            errors.append({"id": sid, "issue": "U+4E80 typo in nameZh", "nameZh": nz})
+        for a in rec.get("nameZhAliases") or []:
+            a = (a or "").strip()
+            if FOOTBALL_NAMEZH_WRONG_KAME.search(a):
+                errors.append({"id": sid, "issue": "U+4E80 typo in alias", "alias": a})
+    if errors:
+        raise SystemExit(
+            "football stadium nameZh catalog errors:\n"
+            + json.dumps(errors[:50], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_detail_uses_stadium_name_zh(stadiums):
+    errors = []
+    for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
+        names = stadium_name_zh_variants(rec)
+        if not names:
+            continue
+        zh = detail_section_text(rec, "zh")
+        if not any(n in zh for n in names):
+            errors.append(
+                {
+                    "id": rec["id"],
+                    "nameZh": rec.get("nameZh"),
+                    "nameZhAliases": rec.get("nameZhAliases"),
+                }
+            )
+    if errors:
+        raise SystemExit(
+            "detail 繁中 must include stadium nameZh or a listed nameZhAliases:\n"
+            + json.dumps(errors[:40], ensure_ascii=False, indent=2)
+        )
+
+
 def assert_no_repeated_detail_sentences(stadiums, min_len=30, min_venues=3):
     counter = Counter()
     for rec in stadiums:
@@ -412,6 +489,7 @@ def validate_stadium_stories(
     assert_section_distinct_within_venue(targets, threshold=section_similarity_threshold)
     assert_detail_opened_years(targets)
     assert_detail_capacity(targets)
+    assert_detail_uses_stadium_name_zh(targets)
     assert_no_repeated_detail_sentences(targets, min_venues=repeated_sentence_min_venues)
 
 

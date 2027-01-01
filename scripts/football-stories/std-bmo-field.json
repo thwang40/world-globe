@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-bmo-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/BMO_Field"
+  ],
+  "claims": [
+    {
+      "text": "BMO Field (https://en.wikipedia.org/wiki/BMO_Field)",
+      "url": "https://en.wikipedia.org/wiki/BMO_Field"
+    },
+    {
+      "text": "Opened 2007",
+      "url": "https://en.wikipedia.org/wiki/BMO_Field"
+    },
+    {
+      "text": "Capacity 21566",
+      "url": "https://en.wikipedia.org/wiki/BMO_Field"
+    },
+    {
+      "text": "Home: Toronto FC",
+      "url": "https://en.wikipedia.org/wiki/BMO_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "BMO Field opened in 2007 in Toronto.",
+      "zh": "BMO球場於2007年在多倫多啟用，是MLS常用比賽場地。公開資料登錄足球容量約21,566席。"
+    },
+    "architecture": {
+      "en": "BMO Field lists about 21,566 seats for football.",
+      "zh": "BMO球場設有足球用草皮與環繞看台，登錄容量約21,566席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "BMO Field hosts MLS fixtures per the league schedule.",
+      "zh": "BMO球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Toronto FC list BMO Field as a home venue in the MLS.",
+      "zh": "多倫多在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Toronto.",
+      "zh": "球場位於多倫多，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "BMO球場",
+  "nameZhAliases": [
+    "BMO"
+  ]
+}

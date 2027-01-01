@@ -54,5 +54,10 @@
       "en": "The stadium is in Reggio Emilia, a different city from Sassuolo itself. Travel to Reggio Emilia for home matches.",
       "zh": "球場位於雷焦艾米利亞市，並不在薩索洛鎮上。觀看主場比賽請前往雷焦艾米利亞。"
     }
-  }
+  },
+  "nameZh": "三色旗球場",
+  "nameZhAliases": [
+    "三色旗",
+    "三色旗之城"
+  ]
 }

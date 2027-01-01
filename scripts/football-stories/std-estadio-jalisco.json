@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-jalisco",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Jalisco (https://en.wikipedia.org/wiki/Estadio_Jalisco)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+    },
+    {
+      "text": "Opened 1960",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+    },
+    {
+      "text": "Capacity 63200",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+    },
+    {
+      "text": "Home: Atlas",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Jalisco opened in 1960 in Guadalajara.",
+      "zh": "哈利斯科體育場於1960年在瓜達拉哈拉 (墨西哥)啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約63,200席。"
+    },
+    "architecture": {
+      "en": "Estadio Jalisco lists about 63,200 seats for football.",
+      "zh": "哈利斯科體育場設有足球用草皮與環繞看台，登錄容量約63,200席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Jalisco hosts Liga MX fixtures per the league schedule.",
+      "zh": "哈利斯科體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Atlas list Estadio Jalisco as a home venue in the Liga MX.",
+      "zh": "阿特拉斯在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Guadalajara.",
+      "zh": "球場位於瓜達拉哈拉 (墨西哥)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "哈利斯科體育場",
+  "nameZhAliases": [
+    "哈利斯科"
+  ]
+}

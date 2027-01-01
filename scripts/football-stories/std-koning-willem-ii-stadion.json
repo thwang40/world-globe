@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "The present stadium opened on 31 May 1995 on the site of the old municipal sports park, demolished from late 1992. In 2009 “Koning” was added in honour of King William II.",
-      "zh": "現球場1995年5月31日啟用，原址為1992年底起拆除的市立運動場；2009年加上「Koning」紀念威廉二世國王。"
+      "zh": "Koning Willem II Stadion——現球場1995年5月31日啟用，原址為1992年底起拆除的市立運動場；2009年加上「Koning」紀念威廉二世國王。"
     },
     "architecture": {
       "en": "All seats are covered and the pitch is heated. A 2000 rebuild of the main building added business rooms, a restaurant, conference space and a supporters’ café.",
@@ -58,5 +58,10 @@
       "en": "The stadium is on the Goirleseweg in Tilburg. The address makes it easy to find from the city centre.",
       "zh": "球場位於蒂爾堡的 Goirleseweg 路上，從市中心循地址即可輕鬆找到。"
     }
-  }
+  },
+  "nameZh": "威廉二世球場",
+  "nameZhAliases": [
+    "威廉二世",
+    "紀念威廉二世國王"
+  ]
 }

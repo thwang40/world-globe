@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-15-de-abril",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+  ],
+  "claims": [
+    {
+      "text": "Estadio 15 de Abril (https://en.wikipedia.org/wiki/Estadio_15_de_Abril)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+    },
+    {
+      "text": "Opened 1929",
+      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+    },
+    {
+      "text": "Capacity 30000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+    },
+    {
+      "text": "Home: Unión",
+      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio 15 de Abril opened in 1929 in Santa Fe.",
+      "zh": "四月十五日體育場於1929年在聖菲啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,000席。"
+    },
+    "architecture": {
+      "en": "Estadio 15 de Abril lists about 30,000 seats for football.",
+      "zh": "四月十五日體育場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio 15 de Abril hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "四月十五日體育場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Unión list Estadio 15 de Abril as a home venue in the Liga Profesional.",
+      "zh": "聖菲聯在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Santa Fe.",
+      "zh": "球場位於聖菲，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "四月十五日體育場",
+  "nameZhAliases": [
+    "四月十五日"
+  ]
+}

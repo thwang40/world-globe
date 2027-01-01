@@ -55,5 +55,9 @@
       "en": "The stadium is in Vila do Conde, on the coast north of Porto. Check which venue a fixture is at before travelling.",
       "zh": "球場位於波圖以北的海濱城鎮孔迪鎮，出發前請先確認賽事實際舉行地點。"
     }
-  }
+  },
+  "nameZh": "里奧阿維球場",
+  "nameZhAliases": [
+    "里奧阿維"
+  ]
 }

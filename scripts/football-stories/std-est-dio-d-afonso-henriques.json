@@ -50,5 +50,9 @@
       "en": "The stadium is in the centre of Guimarães, so supporters can walk from the old town to the turnstiles.",
       "zh": "球場就在吉馬朗伊什市中心，可從古城區步行前往入場。"
     }
-  }
+  },
+  "nameZh": "阿方索·恩里克球場",
+  "nameZhAliases": [
+    "阿方索·恩里克"
+  ]
 }

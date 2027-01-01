@@ -61,7 +61,7 @@
   "sections": {
     "history": {
       "en": "Dortmund’s bid for the 1974 World Cup unlocked the funding for a new football ground next to the old Rote Erde, and the council approved it in October 1971. Built largely from prefabricated parts, the Westfalenstadion opened on 2 April 1974 with a friendly against Schalke 04. Financial trouble led the club to sell it to a property trust in 2002, and Dortmund bought it back in 2006.",
-      "zh": "多特蒙德爭取到1974年世界盃主辦城市資格後，才有經費在舊紅土球場（Rote Erde）旁興建足球專用場，市議會於1971年10月拍板。球場大量採用預製構件，1974年4月2日以對沙爾克04的友誼賽啟用。球會因財務危機於2002年將球場售予不動產信託，2006年再行買回。"
+      "zh": "西格納伊度納公園——多特蒙德爭取到1974年世界盃主辦城市資格後，才有經費在舊紅土球場（Rote Erde）旁興建足球專用場，市議會於1971年10月拍板。球場大量採用預製構件，1974年4月2日以對沙爾克04的友誼賽啟用。球會因財務危機於2002年將球場售予不動產信託，2006年再行買回。"
     },
     "architecture": {
       "en": "The original ground held about 54,000 under four separate roofed stands, most of them on their feet. Second tiers arrived in the 1990s, and the corners were filled for the 2006 World Cup, with yellow exterior pylons replacing the old roof supports. The Südtribüne alone takes 24,454 standing fans, and the whole stadium holds more than 81,000 for league matches, the most in Germany.",
@@ -79,5 +79,9 @@
       "en": "On matchdays, Stadtbahn lines U45 and U46 serve the Stadion stop, and regional trains call at the Signal Iduna Park halt near Westfalenhallen. Many supporters instead get off at Möllerbrücke and walk through the bars and street stalls of the Kreuzviertel. Stadium tours, also offered in English, are an alternative when tickets are scarce.",
       "zh": "比賽日可搭 Stadtbahn 輕軌 U45、U46 線至 Stadion 站，區域列車也停靠 Westfalenhallen 附近的 Signal Iduna Park 站。不少球迷會在 Möllerbrücke 下車，穿過酒吧與攤販林立的 Kreuzviertel 街區步行前往。若買不到球票，也可參加提供英語場次的球場導覽。"
     }
-  }
+  },
+  "nameZh": "西格納伊度納公園",
+  "nameZhAliases": [
+    "西格納伊度納"
+  ]
 }

@@ -62,5 +62,9 @@
       "en": "The stadium is in the Vallette borough of Turin, away from the historic centre. Allow time for the journey out, and combine the visit with the club museum if you can.",
       "zh": "球場位於都靈西北部的 Vallette 區，距歷史中心有一段距離。請預留交通時間，行有餘力可順道參觀球會博物館。"
     }
-  }
+  },
+  "nameZh": "尤文圖斯球場",
+  "nameZhAliases": [
+    "尤文圖斯"
+  ]
 }

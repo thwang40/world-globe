@@ -37,7 +37,7 @@
   "sections": {
     "history": {
       "en": "The ground was built in 2002 after Moreirense won two promotions in a row, to stage their Primeira Liga matches in 2002–03.",
-      "zh": "莫雷拉人連續兩季升級後，於2002年建成本場，迎接2002–03賽季的葡超賽事。"
+      "zh": "若阿金·德阿爾梅達·弗雷塔斯球場——莫雷拉人連續兩季升級後，於2002年建成本場，迎接2002–03賽季的葡超賽事。"
     },
     "architecture": {
       "en": "Engineer Portilha designed the compact ground, which holds 6,150. Early in its life safety concerns and the lighting towers drew criticism until it was cleared for use.",
@@ -55,5 +55,12 @@
       "en": "The stadium is in the town of Moreira de Cónegos in the municipality of Guimarães. It is separate from Vitória’s ground in the city.",
       "zh": "球場位於吉馬朗伊什市轄下的莫雷拉德科尼戈斯鎮，與市區的維多利亞主場並非同一座。"
     }
-  }
+  },
+  "nameZh": "若阿金·德阿爾梅達·弗雷塔斯球場",
+  "nameZhAliases": [
+    "若阿金·德阿爾梅達·弗雷塔斯",
+    "若阿金",
+    "德阿爾梅達",
+    "弗雷塔斯球場"
+  ]
 }

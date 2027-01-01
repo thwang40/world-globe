@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "The stadium is Estoril Praia’s home. Part of the Nascente stand collapsed at its northern edge in March 2011 through ground subsidence near a stream canal.",
-      "zh": "這是埃斯托里爾的主場。2011年3月，球場 Nascente 看臺北緣因溪流渠道附近地層下陷而部分坍塌。"
+      "zh": "安東尼奧·科英布拉·達莫塔球場——這是埃斯托里爾的主場。2011年3月，球場 Nascente 看臺北緣因溪流渠道附近地層下陷而部分坍塌。"
     },
     "architecture": {
       "en": "The upper north stand is closed because of structural defects in its foundations, so usable seating is well below the designed capacity.",
@@ -58,5 +58,12 @@
       "en": "The stadium is in Estoril on the coast west of Lisbon. A day trip from the capital pairs well with the seaside.",
       "zh": "球場位於里斯本以西的海濱城鎮埃斯托里爾，從首都出發看球可順道遊覽海岸。"
     }
-  }
+  },
+  "nameZh": "安東尼奧·科英布拉·達莫塔球場",
+  "nameZhAliases": [
+    "安東尼奧·科英布拉·達莫塔",
+    "安東尼奧",
+    "科英布拉",
+    "達莫塔球場"
+  ]
 }

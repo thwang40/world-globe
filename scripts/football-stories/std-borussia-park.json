@@ -54,5 +54,10 @@
       "en": "The stadium is in Mönchengladbach, North Rhine-Westphalia, away from the old Bökelberg location. Make sure you head to Borussia-Park itself.",
       "zh": "球場位於北萊茵－西發利亞邦的慕遜加柏，與舊 Bökelberg 場址不同，前往時請確認目的地是新球場。"
     }
-  }
+  },
+  "nameZh": "普魯士公園體育場",
+  "nameZhAliases": [
+    "普魯士公園",
+    "育場"
+  ]
 }

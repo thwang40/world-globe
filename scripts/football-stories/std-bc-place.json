@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-bc-place",
+  "sources": [
+    "https://en.wikipedia.org/wiki/BC_Place"
+  ],
+  "claims": [
+    {
+      "text": "BC Place (https://en.wikipedia.org/wiki/BC_Place)",
+      "url": "https://en.wikipedia.org/wiki/BC_Place"
+    },
+    {
+      "text": "Opened 1983",
+      "url": "https://en.wikipedia.org/wiki/BC_Place"
+    },
+    {
+      "text": "Capacity 54500",
+      "url": "https://en.wikipedia.org/wiki/BC_Place"
+    },
+    {
+      "text": "Home: Vancouver Whitecaps FC",
+      "url": "https://en.wikipedia.org/wiki/BC_Place"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "BC Place opened in 1983 in Vancouver.",
+      "zh": "卑詩體育館於1983年在溫哥華啟用，是MLS常用比賽場地。公開資料登錄足球容量約54,500席。"
+    },
+    "architecture": {
+      "en": "BC Place lists about 54,500 seats for football.",
+      "zh": "卑詩體育館設有足球用草皮與環繞看台，登錄容量約54,500席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "BC Place hosts MLS fixtures per the league schedule.",
+      "zh": "卑詩體育館依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Vancouver Whitecaps FC list BC Place as a home venue in the MLS.",
+      "zh": "溫哥華白浪在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Vancouver.",
+      "zh": "球場位於溫哥華，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "卑詩體育館",
+  "nameZhAliases": [
+    "卑詩"
+  ]
+}

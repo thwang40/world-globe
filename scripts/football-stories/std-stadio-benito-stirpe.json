@@ -44,7 +44,7 @@
   "sections": {
     "history": {
       "en": "Designed in the mid-1970s and built in the late 1980s, the Frosinone stadium stood unfinished for about thirty years. Frosinone Calcio drove its completion between 2015 and 2017 under a 90-year lease.",
-      "zh": "這座球場1970年代中期設計、1980年代後半動工，卻停工近三十年。弗羅西諾內俱樂部取得90年租約後，於2015至2017年間推動完工。"
+      "zh": "貝尼託·斯蒂爾佩球場1970年代中期設計、1980年代後半動工，卻停工近三十年。弗羅西諾內俱樂部取得90年租約後，於2015至2017年間推動完工。"
     },
     "architecture": {
       "en": "The all-seater has five named sections: Main, North, East and South stands plus an away end in the south-west corner. It replaced the old municipal ground.",
@@ -62,5 +62,11 @@
       "en": "The stadium is in the city of Frosinone in the Lazio region, south-east of Rome. Plan the journey to Frosinone rather than the capital.",
       "zh": "球場位於羅馬東南方、拉齊奧大區的弗羅西諾內市，安排行程時請以該市為目的地。"
     }
-  }
+  },
+  "nameZh": "貝尼託·斯蒂爾佩球場",
+  "nameZhAliases": [
+    "貝尼託·斯蒂爾佩",
+    "貝尼託",
+    "斯蒂爾佩球場"
+  ]
 }

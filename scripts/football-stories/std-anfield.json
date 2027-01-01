@@ -68,5 +68,9 @@
       "en": "The ground is about two miles from Liverpool Lime Street station. Rail travellers can change at Sandhills on the Merseyrail Northern Line for the Soccerbus shuttle, while Kirkdale is the nearest station at roughly a mile away. There is no supporter parking at the stadium and surrounding streets are restricted to permit holders, so public transport is the sensible choice.",
       "zh": "球場距利物浦 Lime Street 車站約3公里。搭火車的球迷可在 Merseyrail 北線的 Sandhills 站轉乘 Soccerbus 接駁車；最近的車站是約1.6公里外的 Kirkdale。球場不提供球迷停車位，周邊街道僅限持許可證居民停放，建議搭乘大眾運輸。"
     }
-  }
+  },
+  "nameZh": "安菲爾德球場",
+  "nameZhAliases": [
+    "安菲爾德"
+  ]
 }

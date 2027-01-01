@@ -50,5 +50,9 @@
       "en": "Groningen Europapark station is about 200 metres from the ground, with several trains and buses each hour.",
       "zh": "Groningen Europapark 車站距球場約200公尺，每小時有多班火車與公車。"
     }
-  }
+  },
+  "nameZh": "歐羅堡球場",
+  "nameZhAliases": [
+    "歐羅堡"
+  ]
 }

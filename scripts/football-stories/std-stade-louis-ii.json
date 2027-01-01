@@ -58,5 +58,10 @@
       "en": "The stadium is in the Fontvieille district, near the border with the French commune of Cap-d’Ail. It is easy to combine with a walk around the principality.",
       "zh": "球場位於 Fontvieille 區、緊鄰法國 Cap-d'Ail 市鎮邊界，可順道漫步遊覽這個袖珍公國。"
     }
-  }
+  },
+  "nameZh": "路易二世體育場",
+  "nameZhAliases": [
+    "路易二世",
+    "名稱沿用路易二世"
+  ]
 }

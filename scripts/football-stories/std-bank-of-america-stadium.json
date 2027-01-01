@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-bank-of-america-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Bank of America Stadium (https://en.wikipedia.org/wiki/Bank_of_America_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
+    },
+    {
+      "text": "Opened 1996",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
+    },
+    {
+      "text": "Capacity 73778",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
+    },
+    {
+      "text": "Home: Charlotte FC",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Bank of America Stadium opened in 1996 in Charlotte.",
+      "zh": "美國銀行體育場於1996年在夏洛特啟用，是MLS常用比賽場地。公開資料登錄足球容量約73,778席。"
+    },
+    "architecture": {
+      "en": "Bank of America Stadium lists about 73,778 seats for football.",
+      "zh": "美國銀行體育場設有足球用草皮與環繞看台，登錄容量約73,778席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Bank of America Stadium hosts MLS fixtures per the league schedule.",
+      "zh": "美國銀行體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Charlotte FC list Bank of America Stadium as a home venue in the MLS.",
+      "zh": "夏洛特在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Charlotte.",
+      "zh": "球場位於夏洛特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "美國銀行體育場",
+  "nameZhAliases": [
+    "美國銀行"
+  ]
+}

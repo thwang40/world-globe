@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-estadio-ol-mpico-benito-ju-rez",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Olímpico Benito Juárez (https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+    },
+    {
+      "text": "Opened 1981",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+    },
+    {
+      "text": "Capacity 22300",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+    },
+    {
+      "text": "Home: Juárez",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Olímpico Benito Juárez opened in 1981 in Ciudad Juárez.",
+      "zh": "貝尼託華雷斯奧林匹克運動場於1981年在華雷斯城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約22,300席。"
+    },
+    "architecture": {
+      "en": "Estadio Olímpico Benito Juárez lists about 22,300 seats for football.",
+      "zh": "貝尼託華雷斯奧林匹克運動場設有足球用草皮與環繞看台，登錄容量約22,300席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Olímpico Benito Juárez hosts Liga MX fixtures per the league schedule.",
+      "zh": "貝尼託華雷斯奧林匹克運動場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Juárez list Estadio Olímpico Benito Juárez as a home venue in the Liga MX.",
+      "zh": "Juárez在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Ciudad Juárez.",
+      "zh": "球場位於華雷斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "貝尼託華雷斯奧林匹克運動場",
+  "nameZhAliases": [
+    "貝尼託華雷斯奧林匹克",
+    "貝尼託華雷斯奧林匹克運動"
+  ]
+}

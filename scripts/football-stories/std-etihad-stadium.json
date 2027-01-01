@@ -62,5 +62,9 @@
       "en": "The ground is in Manchester, at the sportcity site developed around the 2002 Games. With stands enlarged over time, allow extra time to reach your particular tier.",
       "zh": "球場位於曼徹斯特、為2002年賽事開發的運動園區內。看臺歷經擴建，請預留時間前往門票所指定的樓層與區域。"
     }
-  }
+  },
+  "nameZh": "阿提哈德球場",
+  "nameZhAliases": [
+    "阿提哈德"
+  ]
 }

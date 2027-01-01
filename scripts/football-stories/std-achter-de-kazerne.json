@@ -33,7 +33,7 @@
   "sections": {
     "history": {
       "en": "KV Mechelen have played here since 27 August 1911, after chairman Francis Dessain bought the land. The name means “behind the barracks”, which once stood beside it.",
-      "zh": "梅赫倫自1911年8月27日起在此比賽，土地由會長 Francis Dessain 購入；名稱意為「軍營後方」。"
+      "zh": "AFAS-stadion Achter de Kazerne——梅赫倫自1911年8月27日起在此比賽，土地由會長 Francis Dessain 購入；名稱意為「軍營後方」。"
     },
     "architecture": {
       "en": "A major reconstruction began in 2015 and finished in 2020, transforming a ground that started with a chalet and small wooden stands.",
@@ -51,5 +51,10 @@
       "en": "The stadium is in Mechelen, between Antwerp and Brussels, so it works well as a short rail trip.",
       "zh": "球場位於安特衛普與布魯塞爾之間的梅赫倫，搭火車短程旅行即可抵達。"
     }
-  }
+  },
+  "nameZh": "梅赫倫球場",
+  "nameZhAliases": [
+    "梅赫倫",
+    "梅赫倫自"
+  ]
 }

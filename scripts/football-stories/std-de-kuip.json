@@ -62,5 +62,10 @@
       "en": "The stadium is in the Feijenoord district of Rotterdam, south of the river. Plan your crossing from the city centre.",
       "zh": "球場位於鹿特丹河南岸的 Feijenoord 區，從市中心出發請規劃過河路線。"
     }
-  }
+  },
+  "nameZh": "飛燕諾球場",
+  "nameZhAliases": [
+    "費耶諾德球場",
+    "De Kuip"
+  ]
 }

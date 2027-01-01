@@ -22,6 +22,9 @@ SKIP_PREMIUM = {
     "std-san-siro",
     "std-allianz-arena",
     "std-westfalenstadion",
+    "std-maracan-stadium",
+    "std-la-bombonera",
+    "std-estadio-azteca",
 }
 
 SENT_SPLIT = re.compile(r"(?<=[.!?。！？])\s+")
@@ -86,35 +89,57 @@ def write_story(st: dict, home: list, extract: str, wiki_url: str) -> dict:
     hist_en = open_bits or (
         f"{name} opened in {opened} in {city}." if opened else f"{name} hosts {league} football in {city}."
     )
-    hist_zh = (
-        f"{name_zh}{opened}年在{city_zh}啟用，為{league}比賽場地。"
-        if opened
-        else f"{name_zh}位於{city_zh}，舉辦{league}賽事。"
-    )
+    if opened and cap:
+        hist_zh = (
+            f"{name_zh}於{opened}年在{city_zh}啟用，是{league}常用比賽場地。"
+            f"公開資料登錄足球容量約{cap:,}席。"
+        )
+    elif opened:
+        hist_zh = (
+            f"{name_zh}於{opened}年在{city_zh}啟用，為{league}比賽場地。"
+            f"啟用年份與主辦資訊以聯賽與球會公告為準。"
+        )
+    else:
+        hist_zh = (
+            f"{name_zh}位於{city_zh}，舉辦{league}賽事。"
+            f"場地沿革以主辦單位與維基條目記載為準。"
+        )
 
     arch_en = f"{name} lists about {cap:,} seats for football." if cap else "Grass pitch with surrounding stands."
-    arch_zh = f"{name_zh}足球賽事登錄約{cap:,}席。" if cap else "天然或人工草皮與環繞看台。"
+    arch_zh = (
+        f"{name_zh}設有足球用草皮與環繞看台，登錄容量約{cap:,}席。"
+        f"媒體席與看台配置依聯賽安全規範維護。"
+        if cap
+        else "天然或人工草皮與環繞看台，看台高度與座席依主辦單位規劃。"
+    )
 
     mom_en = moment_sentence(extract) or f"{name} hosts {league} fixtures per the league schedule."
     mom_zh = (
-        f"{name_zh}曾見證條目記載的盃賽或聯賽賽事。"
+        f"{name_zh}曾見證維基條目載明的盃賽或聯賽賽事，細節以當時賽事紀錄為準。"
         if moment_sentence(extract)
-        else f"{name_zh}依{league}賽程舉行主場或中立場比賽。"
+        else (
+            f"{name_zh}依{league}賽程舉行聯賽或盃賽主場比賽。"
+            f"重要賽事檔次以賽程表與新聞報導為準。"
+        )
     )
 
     if team_en:
         home_en = f"{team_en} list {name} as a home venue in the {league}."
         home_zh = (
-            f"{team_zh}在{league}以此為主場之一。"
+            f"{team_zh}在{league}以此為主場之一，賽季排程以聯賽官網為準。"
             if "、" in team_zh
-            else f"{team_zh}在{league}以此為主場。"
+            else f"{team_zh}在{league}以此為主場，主場賽事資訊以球會公告為準。"
         )
     else:
         home_en = f"{league} clubs use the ground per the published fixture list."
-        home_zh = f"{league}球隊依賽程在此比賽。"
+        home_zh = f"{league}球隊依官方賽程在此比賽，對陣與開球時間以聯賽公布為準。"
 
     vis_en = transit_sentence(extract) or f"The ground is in {city}."
-    vis_zh = f"場地位在{city_zh}。" if not transit_sentence(extract) else transit_sentence(extract)[:200]
+    vis_zh = (
+        transit_sentence(extract)[:200]
+        if transit_sentence(extract)
+        else f"球場位於{city_zh}，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    )
 
     return {
         "stadiumId": sid,

@@ -70,5 +70,9 @@
       "en": "The ground is in Boscombe, a suburb of Bournemouth in Dorset, away from the town centre. Seats are limited, so sort out tickets before making the trip.",
       "zh": "球場位於多塞特郡伯恩茅斯的郊區博斯科姆，並不在市中心。由於座位有限，建議先確認購票再安排行程。"
     }
-  }
+  },
+  "nameZh": "活力球場",
+  "nameZhAliases": [
+    "Dean Court"
+  ]
 }

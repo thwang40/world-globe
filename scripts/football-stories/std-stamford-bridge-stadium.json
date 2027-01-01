@@ -62,5 +62,10 @@
       "en": "Despite the Chelsea connection, the stadium is in Fulham, in the London Borough of Hammersmith and Fulham. A railway line runs behind the East Stand, so plan your approach from the street side shown on your ticket.",
       "zh": "雖然名為切爾西的主場，球場實際位於 Hammersmith and Fulham 行政區的富勒姆。東看臺後方緊鄰鐵路，請依門票標示的入口方向前往。"
     }
-  }
+  },
+  "nameZh": "史丹福橋球場",
+  "nameZhAliases": [
+    "史丹福橋",
+    "史丹福橋自"
+  ]
 }

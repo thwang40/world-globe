@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Inaugurated on 11 September 1966 to replace the Stadio Carlo Pranzo, the ground takes its name from the road leading to the sea. It is also dedicated to Ettore Giardiniero, the mayor at its first renovation in 1985.",
-      "zh": "球場於1966年9月11日啟用，取代 Carlo Pranzo 球場，名稱源自通往海邊的道路；全名另紀念1985年首次整修時的市長 Ettore Giardiniero。"
+      "zh": "維亞·德爾·馬雷球場於1966年9月11日啟用，取代 Carlo Pranzo 球場，名稱源自通往海邊的道路；全名另紀念1985年首次整修時的市長 Ettore Giardiniero。"
     },
     "architecture": {
       "en": "Lecce’s first promotion to Serie A in 1985 prompted an almost complete rebuild that raised capacity to 55,000, rebuilding both the north and south curves.",
@@ -58,5 +58,11 @@
       "en": "The stadium is in Lecce in Puglia, on the road towards the coast. Combine it with the baroque old town if you have time.",
       "zh": "球場位於普利亞大區的萊切，在通往海岸的道路旁；若時間充裕，可順遊市區的巴洛克老城。"
     }
-  }
+  },
+  "nameZh": "維亞·德爾·馬雷球場",
+  "nameZhAliases": [
+    "維亞·德爾·馬雷",
+    "維亞",
+    "德爾"
+  ]
 }

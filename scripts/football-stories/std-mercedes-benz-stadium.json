@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-mercedes-benz-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Mercedes-Benz Stadium (https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
+    },
+    {
+      "text": "Opened 2017",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
+    },
+    {
+      "text": "Capacity 71000",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
+    },
+    {
+      "text": "Home: Atlanta United FC",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mercedes-Benz Stadium opened in 2017 in Atlanta.",
+      "zh": "梅賽德斯-賓士體育場於2017年在亞特蘭大啟用，是MLS常用比賽場地。公開資料登錄足球容量約71,000席。"
+    },
+    "architecture": {
+      "en": "Mercedes-Benz Stadium lists about 71,000 seats for football.",
+      "zh": "梅賽德斯-賓士體育場設有足球用草皮與環繞看台，登錄容量約71,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Mercedes-Benz Stadium hosts MLS fixtures per the league schedule.",
+      "zh": "梅賽德斯-賓士體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Atlanta United FC list Mercedes-Benz Stadium as a home venue in the MLS.",
+      "zh": "阿特蘭大聯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Atlanta.",
+      "zh": "球場位於亞特蘭大，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "梅賽德斯-賓士體育場",
+  "nameZhAliases": [
+    "梅賽德斯-賓士",
+    "梅賽德斯"
+  ]
+}

@@ -32,7 +32,7 @@
   "sections": {
     "history": {
       "en": "Formerly the municipal sports stadium, the ground was home to the old KFC Lommel SK until 2002 and now hosts Lommel SK.",
-      "zh": "舊稱市立體育場，2002年以前是舊 Lommel 球會主場，如今由現今的洛默爾足球俱樂部使用。"
+      "zh": "蘇弗倫球場——Soevereinstadion——舊稱市立體育場，2002年以前是舊 Lommel 球會主場，如今由現今的洛默爾足球俱樂部使用。"
     },
     "architecture": {
       "en": "Works in 2015–16 adapted it for the reformed top division, replacing part of the standing terraces with benches, leaving space for 5,000 people sitting and 3,000 standing.",
@@ -50,5 +50,9 @@
       "en": "The stadium is in Lommel in northern Limburg, near the Dutch border. Road travel is the usual approach.",
       "zh": "球場位於林堡省北部、鄰近荷蘭邊界的洛默爾，通常以公路交通前往最方便。"
     }
-  }
+  },
+  "nameZh": "蘇弗倫球場",
+  "nameZhAliases": [
+    "蘇弗倫"
+  ]
 }

@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Dundee moved to Dens from their first ground at Carolina Port in 1899. The club’s promotion to the new Scottish Premier League in 1998 forced a redevelopment.",
-      "zh": "鄧迪1899年由 Carolina Port 遷至 Dens；1998年升入新成立的蘇超後，球場必須改建。"
+      "zh": "丹斯公園球場——鄧迪1899年由 Carolina Port 遷至 Dens；1998年升入新成立的蘇超後，球場必須改建。"
     },
     "architecture": {
       "en": "Two near-identical single-tier stands were named for Bobby Cox, usually the home end, and Bob Shankly, which houses visiting fans.",
@@ -54,5 +54,9 @@
       "en": "Dens Park is only about 200 yards from Dundee United’s Tannadice Park. Check your ticket so you arrive at the right ground.",
       "zh": "球場與鄧迪聯的坦納迪斯公園僅約180公尺之隔，請看清門票免得走錯。"
     }
-  }
+  },
+  "nameZh": "丹斯公園球場",
+  "nameZhAliases": [
+    "丹斯公園"
+  ]
 }

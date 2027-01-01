@@ -54,5 +54,10 @@
       "en": "The stadium is in the Business & Science Park in Enschede, close to the university campus and near the German border.",
       "zh": "球場位於恩斯赫德的商業科學園區、緊鄰大學校區，離德國邊界不遠。"
     }
-  }
+  },
+  "nameZh": "赫羅爾斯城堡球場",
+  "nameZhAliases": [
+    "赫羅爾斯城堡",
+    "改名赫羅爾斯城堡"
+  ]
 }

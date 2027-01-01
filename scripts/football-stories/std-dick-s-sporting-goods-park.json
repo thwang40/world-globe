@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-dick-s-sporting-goods-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+  ],
+  "claims": [
+    {
+      "text": "Dick's Sporting Goods Park (https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park)",
+      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    },
+    {
+      "text": "Opened 2007",
+      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    },
+    {
+      "text": "Capacity 17424",
+      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    },
+    {
+      "text": "Home: Colorado Rapids",
+      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Dick's Sporting Goods Park opened in 2007 in Commerce City.",
+      "zh": "迪克體育用品公園於2007年在科默斯城啟用，是MLS常用比賽場地。公開資料登錄足球容量約17,424席。"
+    },
+    "architecture": {
+      "en": "Dick's Sporting Goods Park lists about 17,424 seats for football.",
+      "zh": "迪克體育用品公園設有足球用草皮與環繞看台，登錄容量約17,424席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Dick's Sporting Goods Park hosts MLS fixtures per the league schedule.",
+      "zh": "迪克體育用品公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Colorado Rapids list Dick's Sporting Goods Park as a home venue in the MLS.",
+      "zh": "科羅拉多急流在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Commerce City.",
+      "zh": "球場位於科默斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "迪克體育用品公園",
+  "nameZhAliases": [
+    "迪克體育用品"
+  ]
+}

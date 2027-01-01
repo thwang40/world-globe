@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Built in 2011 in Alanya, the Oba ground is Alanyaspor’s home. The first match staged here was between Galatasaray and Hannover 96.",
-      "zh": "阿拉尼亞的 Oba 球場2011年建成，是 Alanyaspor 主場；首場比賽由加拉塔沙雷對漢諾威96。"
+      "zh": "阿拉尼亞奧巴球場——Alanya Oba Stadium——阿拉尼亞的 Oba 球場2011年建成，是 Alanyaspor 主場；首場比賽由加拉塔沙雷對漢諾威96。"
     },
     "architecture": {
       "en": "Every stand is covered, and the press box sits in the west stand alongside protocol and VIP seating. It meets UEFA and Turkish federation standards. The other areas are divided into north and south goal stands, an away section and a marathon stand.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in Alanya on Turkey’s Mediterranean coast, so a match can be paired with a seaside holiday.",
       "zh": "球場位於土耳其地中海沿岸的阿拉尼亞，看球可與海濱度假行程結合。"
     }
-  }
+  },
+  "nameZh": "阿拉尼亞奧巴球場",
+  "nameZhAliases": [
+    "阿拉尼亞奧巴"
+  ]
 }

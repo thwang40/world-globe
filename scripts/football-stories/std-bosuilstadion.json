@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Royal Antwerp have played at the Bosuil since it opened in 1923. In May 2025 the club demolished the long-disused east stand as the next step of a phased redevelopment.",
-      "zh": "皇家安特衛普自1923年啟用起就以 Bosuil 為家。2025年5月拆除長期停用的東看臺，推進分期改建。"
+      "zh": "博蘇爾球場——皇家安特衛普自1923年啟用起就以 Bosuil 為家。2025年5月拆除長期停用的東看臺，推進分期改建。"
     },
     "architecture": {
       "en": "The west and south stands have already been rebuilt from scratch, and the club intends to reconstruct the north stand as well.",
@@ -54,5 +54,9 @@
       "en": "The stadium is in the Deurne district of Antwerp, away from the historic centre. Allow for a short journey out.",
       "zh": "球場位於安特衛普市的 Deurne 區，離舊城區有段距離，請預留路程時間。"
     }
-  }
+  },
+  "nameZh": "博蘇爾球場",
+  "nameZhAliases": [
+    "博蘇爾"
+  ]
 }

@@ -59,5 +59,9 @@
       "en": "The stadium is south-east of Angers in the Justices-Madeleine-Saint-Léonard neighbourhood. Check your stand name before arriving.",
       "zh": "球場位於昂熱東南方的 Justices-Madeleine-Saint-Léonard 社區，抵達前請確認座位所屬看臺。"
     }
-  }
+  },
+  "nameZh": "雷蒙·科帕球場",
+  "nameZhAliases": [
+    "雷蒙·科帕"
+  ]
 }

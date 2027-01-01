@@ -62,5 +62,9 @@
       "en": "The stadium is in the city of Elche in Alicante province, part of the Valencian Community. Its large footprint means it is worth checking your entrance before arrival.",
       "zh": "球場位於瓦倫西亞自治區阿利坎特省的埃爾切市。場館占地寬廣，抵達前最好先確認入口位置。"
     }
-  }
+  },
+  "nameZh": "曼努埃爾·馬丁內斯·巴萊羅球場",
+  "nameZhAliases": [
+    "馬丁內斯"
+  ]
 }

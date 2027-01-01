@@ -63,5 +63,9 @@
       "en": "Metro Line 3 serves the area at Palau Reial, Maria Cristina and Les Corts, with Badal on L5 and Collblanc on L5 and L9 also within walking distance. The Trambaix stop at Avinguda de Xile is roughly 680 metres away. Because phased works change capacity and access, check which stands are open and confirm the venue on your ticket before travelling.",
       "zh": "可搭地鐵3號線至 Palau Reial、Maria Cristina 或 Les Corts 站，5號線 Badal 站以及5、9號線 Collblanc 站也在步行範圍內；路面電車 Avinguda de Xile 站距球場約680公尺。由於分階段施工會影響開放看臺與入口，出發前務必確認門票上的比賽場地與閘門。"
     }
-  }
+  },
+  "nameZh": "諾坎普球場",
+  "nameZhAliases": [
+    "諾坎普"
+  ]
 }

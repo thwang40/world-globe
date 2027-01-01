@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Prince Bernhard opened the stadium in the Goffertpark on 8 July 1939. It has been rebuilt into a modern ground with all seats covered and heated.",
-      "zh": "伯恩哈德親王於1939年7月8日為 Goffertpark 內的球場揭幕；其後改建成現代化球場，座位全部有頂且附暖氣。"
+      "zh": "格夫特球場——伯恩哈德親王於1939年7月8日為 Goffertpark 內的球場揭幕；其後改建成現代化球場，座位全部有頂且附暖氣。"
     },
     "architecture": {
       "en": "Modernisation upgraded catering as well as seating, and further plans move the away section into a corner with more space for standing and seated fans.",
@@ -54,5 +54,9 @@
       "en": "The ground is inside the Goffertpark in Nijmegen, which makes for a leafy approach on foot or by bike.",
       "zh": "球場位於奈梅亨的 Goffert 公園內，步行或騎單車穿越綠地前往相當愜意。"
     }
-  }
+  },
+  "nameZh": "格夫特球場",
+  "nameZhAliases": [
+    "格夫特"
+  ]
 }

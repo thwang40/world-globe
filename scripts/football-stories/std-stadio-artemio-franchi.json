@@ -58,5 +58,9 @@
       "en": "The stadium is in Florence. As a historic structure with ongoing interest in its preservation, access and stands can change, so check your ticket.",
       "zh": "球場位於佛羅倫斯。作為歷史建築，看臺開放範圍可能因維護工程而調整，入場前請詳讀門票資訊。"
     }
-  }
+  },
+  "nameZh": "弗蘭基球場",
+  "nameZhAliases": [
+    "弗蘭基"
+  ]
 }

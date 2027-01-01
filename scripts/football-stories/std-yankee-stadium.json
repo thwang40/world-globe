@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-yankee-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yankee_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Yankee Stadium (https://en.wikipedia.org/wiki/Yankee_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
+    },
+    {
+      "text": "Opened 2009",
+      "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
+    },
+    {
+      "text": "Capacity 49642",
+      "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
+    },
+    {
+      "text": "Home: New York City FC",
+      "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Yankee Stadium opened in 2009 in The Bronx.",
+      "zh": "洋基體育場於2009年在布朗克斯啟用，是MLS常用比賽場地。公開資料登錄足球容量約49,642席。"
+    },
+    "architecture": {
+      "en": "Yankee Stadium lists about 49,642 seats for football.",
+      "zh": "洋基體育場設有足球用草皮與環繞看台，登錄容量約49,642席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Yankee Stadium hosts MLS fixtures per the league schedule.",
+      "zh": "洋基體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "New York City FC list Yankee Stadium as a home venue in the MLS.",
+      "zh": "紐約城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in The Bronx.",
+      "zh": "球場位於布朗克斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "洋基球場",
+  "nameZhAliases": [
+    "洋基"
+  ]
+}

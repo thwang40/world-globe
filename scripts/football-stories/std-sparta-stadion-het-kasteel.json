@@ -66,5 +66,9 @@
       "en": "The stadium is in Spangen, in the west of Rotterdam. Look out for the twin towers as you arrive.",
       "zh": "球場位於鹿特丹西部的 Spangen 區，抵達時不妨先欣賞那對醒目的塔樓。"
     }
-  }
+  },
+  "nameZh": "斯巴達城堡運動場",
+  "nameZhAliases": [
+    "城堡"
+  ]
 }

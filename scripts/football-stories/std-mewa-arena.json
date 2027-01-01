@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Mainz 05 moved from the Bruchwegstadion to the new arena, which opened in July 2011 as Coface Arena. It was the Opel Arena from 2016 to 2021 before taking its MEWA name.",
-      "zh": "美因茨05自 Bruchweg 球場遷至新場，2011年7月啟用時名為 Coface Arena；2016至2021年稱 Opel Arena，其後改名 Mewa Arena。"
+      "zh": "美瓦競技場——美因茨05自 Bruchweg 球場遷至新場，2011年7月啟用時名為 Coface Arena；2016至2021年稱 Opel Arena，其後改名 Mewa Arena。"
     },
     "architecture": {
       "en": "The multi-purpose ground was built with both seating and standing areas, giving Mainz a considerably larger home than the one it replaced.",
@@ -58,5 +58,9 @@
       "en": "The arena is in Mainz, the capital of Rhineland-Palatinate. Confirm travel options from the city before kick-off, as the ground is a purpose-built site.",
       "zh": "球場位於萊茵蘭－普法爾茲邦首府美因茨。場館建於專用基地上，開賽前宜先確認從市區前往的交通方式。"
     }
-  }
+  },
+  "nameZh": "美瓦競技場",
+  "nameZhAliases": [
+    "美瓦"
+  ]
 }

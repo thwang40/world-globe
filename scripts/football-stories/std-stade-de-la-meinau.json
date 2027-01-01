@@ -58,5 +58,10 @@
       "en": "The stadium is in Strasbourg, close to the German border. Visitors coming across the Rhine should check cross-border transport times.",
       "zh": "球場位於鄰近德國邊界的史特拉斯堡，若從萊茵河對岸前來，請先查詢跨境交通班次。"
     }
-  }
+  },
+  "nameZh": "梅瑙球場",
+  "nameZhAliases": [
+    "梅瑙",
+    "梅瑙球場耗資逾"
+  ]
 }

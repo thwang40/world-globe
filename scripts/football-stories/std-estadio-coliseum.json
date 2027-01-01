@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Getafe’s previous ground, Las Margaritas, was demolished in 1996, and the club used the Juan de la Cierva stadium until the municipal Coliseum was ready in 1998. The ground honours local-born Spain international Alfonso Pérez.",
-      "zh": "赫塔費舊主場 Las Margaritas 於1996年拆除，球隊暫借 Juan de la Cierva 球場，直到1998年市立 Coliseum 完工。球場冠名紀念本地出身的西班牙國腳阿方索·佩雷斯。"
+      "zh": "體育館球場——赫塔費舊主場 Las Margaritas 於1996年拆除，球隊暫借 Juan de la Cierva 球場，直到1998年市立 Coliseum 完工。球場冠名紀念本地出身的西班牙國腳阿方索·佩雷斯。"
     },
     "architecture": {
       "en": "The stadium has been extended several times since it was first built, and a roof now covers almost all of the west stand to shelter fans from bad weather.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in Getafe, a city in the Community of Madrid rather than the capital itself. Check the route out from Madrid before setting off.",
       "zh": "球場位於馬德里自治區的赫塔費市，並非首都市區內。從馬德里出發前，請先查好前往赫塔費的交通路線。"
     }
-  }
+  },
+  "nameZh": "體育館球場",
+  "nameZhAliases": [
+    "體育館"
+  ]
 }

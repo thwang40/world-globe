@@ -62,5 +62,9 @@
       "en": "Riazor is in A Coruña, Galicia, sharing its name with the city’s well-known beach area. Coastal weather can turn quickly, so bring a layer.",
       "zh": "里亞索位於加利西亞的拉科魯尼亞，球場名稱與市內知名海灘區相同。海濱天氣變化快，建議多帶一件外套。"
     }
-  }
+  },
+  "nameZh": "里亞索球場",
+  "nameZhAliases": [
+    "里亞索"
+  ]
 }

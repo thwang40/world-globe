@@ -66,5 +66,10 @@
       "en": "The stadium is in Marseille and is served by Metro Line 2, with two stations close by. Metro is the simplest choice on a busy match night.",
       "zh": "球場位於馬賽，地鐵二號線在附近設有兩座車站。比賽夜人潮洶湧，搭地鐵最為省事。"
     }
-  }
+  },
+  "nameZh": "韋洛德羅姆球場",
+  "nameZhAliases": [
+    "韋洛德羅姆",
+    "韋洛德羅姆自"
+  ]
 }

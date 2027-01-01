@@ -58,5 +58,9 @@
       "en": "St James’ Park is close to the centre of Newcastle upon Tyne, with St James Metro station just behind the Gallowgate End. The Metro drops you almost at the turnstiles.",
       "zh": "聖佔士公園緊鄰紐卡索市中心，St James 地鐵（Metro）站就在 Gallowgate End 看臺後方，下車幾乎即抵達入口。"
     }
-  }
+  },
+  "nameZh": "聖佔士公園球場",
+  "nameZhAliases": [
+    "聖佔士公園"
+  ]
 }

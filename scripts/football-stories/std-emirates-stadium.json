@@ -70,5 +70,9 @@
       "en": "The ground is in Holloway, north London. Holloway Road, Drayton Park and Finsbury Park stations were earmarked for improvements to handle matchday crowds, and police restrict surrounding streets on match days, so arrive by public transport.",
       "zh": "球場位於倫敦北部的霍洛韋。興建時 Holloway Road、Drayton Park 與 Finsbury Park 三座車站規劃改善以疏運人潮；比賽日周邊街道實施交通管制，建議搭乘大眾運輸前往。"
     }
-  }
+  },
+  "nameZh": "酋長球場",
+  "nameZhAliases": [
+    "酋長"
+  ]
 }

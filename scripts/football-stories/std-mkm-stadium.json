@@ -62,5 +62,9 @@
       "en": "The stadium is in Kingston upon Hull, about 100 metres from the site of the former Circle ground. Confirm whether your fixture is football or rugby when checking matchday details.",
       "zh": "球場位於赫爾河畔京士頓，距舊 Circle 球場原地僅約100公尺。查詢比賽日資訊時，請留意當天是足球還是橄欖球賽事。"
     }
-  }
+  },
+  "nameZh": "MKM球場",
+  "nameZhAliases": [
+    "MKM"
+  ]
 }

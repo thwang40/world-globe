@@ -44,7 +44,7 @@
   "sections": {
     "history": {
       "en": "The stadium stands on the site of two earlier Müngersdorf grounds and was long known as the Müngersdorfer Stadion. Local energy company RheinEnergie now holds the naming rights.",
-      "zh": "球場建在兩座舊 Müngersdorf 球場的原址上，長年稱為 Müngersdorfer Stadion；目前由當地能源公司 RheinEnergie 取得冠名權。"
+      "zh": "萊茵能源體育場建在兩座舊 Müngersdorf 球場的原址上，長年稱為 Müngersdorfer Stadion；目前由當地能源公司 RheinEnergie 取得冠名權。"
     },
     "architecture": {
       "en": "Two major renovations took place, from 1972 to 1975 and from 2002 to 2004. The International Olympic Committee awarded the ground a bronze medal for sports and leisure facilities in July 2004.",
@@ -62,5 +62,9 @@
       "en": "The ground is in the Müngersdorf district of Cologne. Because naming rules differ at international tournaments, you may also see it signposted as Stadion Köln.",
       "zh": "球場位於科隆的 Müngersdorf 區。國際大賽受冠名規定限制，標示上也可能以「Stadion Köln」稱呼。"
     }
-  }
+  },
+  "nameZh": "萊茵能源體育場",
+  "nameZhAliases": [
+    "萊茵能源"
+  ]
 }

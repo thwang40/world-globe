@@ -54,5 +54,10 @@
       "en": "The stadium is in Utrecht, a central city that is quick to reach by rail from Amsterdam.",
       "zh": "球場位於荷蘭中部的烏得勒支，從阿姆斯特丹搭火車很快就能抵達。"
     }
-  }
+  },
+  "nameZh": "高根華德運動場",
+  "nameZhAliases": [
+    "高根華德",
+    "高根華德自"
+  ]
 }

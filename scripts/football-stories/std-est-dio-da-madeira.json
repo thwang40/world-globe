@@ -54,5 +54,9 @@
       "en": "The stadium is high in the hills of the Choupana neighbourhood north of Funchal. Arrange transport up the mountain and bring a layer.",
       "zh": "球場位於豐沙爾北部 Choupana 山區高處，上山需安排交通，山上偏涼請帶外套。"
     }
-  }
+  },
+  "nameZh": "馬德拉球場",
+  "nameZhAliases": [
+    "馬德拉"
+  ]
 }

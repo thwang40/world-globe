@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Known as the Neckarstadion until 1993 after the nearby river, the ground was later dedicated to Gottlieb Daimler after a refurbishment partly financed by Daimler-Benz.",
-      "zh": "球場在1993年前以鄰近的內卡河命名為 Neckarstadion；其後由戴姆勒－賓士部分出資翻修，市議會改以戈特利布·戴姆勒命名。"
+      "zh": "曼合普競技場在1993年前以鄰近的內卡河命名為 Neckarstadion；其後由戴姆勒－賓士部分出資翻修，市議會改以戈特利布·戴姆勒命名。"
     },
     "architecture": {
       "en": "It was redeveloped into a dedicated football stadium in 2009, having previously held athletics events including the 1986 European and 1993 World Championships.",
@@ -54,5 +54,9 @@
       "en": "The arena is in the Bad Cannstatt borough of Stuttgart, beside the Neckar. Aim for Neckarpark and follow the signs to your block.",
       "zh": "球場位於斯圖加特的 Bad Cannstatt 區、內卡河畔。以 Neckarpark 園區為目的地，再依指標前往座位區。"
     }
-  }
+  },
+  "nameZh": "曼合普競技場",
+  "nameZhAliases": [
+    "曼合普"
+  ]
 }

@@ -29,7 +29,7 @@
   "sections": {
     "history": {
       "en": "RAAL La Louvière launched the new stadium project in May 2021 after the city invited proposals for the sports site around the old Tivoli ground.",
-      "zh": "2021年5月，拉路維爾響應市政府對舊 Tivoli 運動區的開發徵求，啟動新球場計畫。"
+      "zh": "依希競技場——Easi Arena——2021年5月，拉路維爾響應市政府對舊 Tivoli 運動區的開發徵求，啟動新球場計畫。"
     },
     "architecture": {
       "en": "Unlike the Tivoli, the 8,050-capacity ground has no running track, keeping stands close to the artificial pitch.",
@@ -47,5 +47,9 @@
       "en": "Entrances to three stands face the Tivoli hospital near Rue Max Buset, while the business stand is reached from Avenue Saint-Maur-des-Fossés.",
       "zh": "三座看臺入口面向 Tivoli 醫院、近 Max Buset 街口；商務看臺則由 Saint-Maur-des-Fossés 大道進場。"
     }
-  }
+  },
+  "nameZh": "依希競技場",
+  "nameZhAliases": [
+    "依希"
+  ]
 }

@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "SC Freiburg’s new stadium replaced the Dreisamstadion in 2021 as the club’s main home. It is also called the Mooswald-Stadion and, in UEFA competitions, the Stadion am Wolfswinkel.",
-      "zh": "弗賴堡的新球場於2021年啟用，取代原本的德賴薩姆球場。它又稱 Mooswald-Stadion，在歐足總賽事中則稱 Stadion am Wolfswinkel。"
+      "zh": "歐洲公園體育場——弗賴堡的新球場於2021年啟用，取代原本的德賴薩姆球場。它又稱 Mooswald-Stadion，在歐足總賽事中則稱 Stadion am Wolfswinkel。"
     },
     "architecture": {
       "en": "Düsseldorf practice HPP Architekten planned continuous upper and lower tiers, with the home supporters’ stand behind the south goal.",
@@ -58,5 +58,9 @@
       "en": "The ground is in the Brühl district, just west of Freiburg airfield. Cycling is well catered for, with dedicated parking for bikes at the stadium.",
       "zh": "球場位於弗賴堡的 Brühl 區、機場西側。球場設有專門的自行車停放區，騎單車觀賽相當便利。"
     }
-  }
+  },
+  "nameZh": "歐洲公園體育場",
+  "nameZhAliases": [
+    "歐洲公園"
+  ]
 }

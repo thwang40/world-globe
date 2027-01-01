@@ -44,7 +44,7 @@
   "sections": {
     "history": {
       "en": "St Johnstone have played here since it opened in 1989. Farmer Bruce McDiarmid donated sixteen acres of his land for the new stadium.",
-      "zh": "聖約翰斯通自1989年啟用起在此作賽；農場主人 Bruce McDiarmid 捐出16英畝土地建場。"
+      "zh": "麥迪亞密公園球場——McDiarmid Park——聖約翰斯通自1989年啟用起在此作賽；農場主人 Bruce McDiarmid 捐出16英畝土地建場。"
     },
     "architecture": {
       "en": "The club was moved from its old site to the western edge of Perth at no cost to itself. The South Stand is named for former manager Willie Ormond.",
@@ -62,5 +62,9 @@
       "en": "The stadium is on the western edge of Perth, in central Scotland. Plan the trip to Perth rather than to Edinburgh or Glasgow.",
       "zh": "球場位於蘇格蘭中部珀斯市西緣，觀賽請以珀斯為目的地安排行程。"
     }
-  }
+  },
+  "nameZh": "麥迪亞密公園球場",
+  "nameZhAliases": [
+    "麥迪亞密公園"
+  ]
 }

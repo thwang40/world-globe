@@ -28,7 +28,7 @@
   "sections": {
     "history": {
       "en": "Part of the Ali Sami Yen Sports Complex named for Galatasaray’s founder, the stadium opened in 2011 in Seyrantepe and is branded Rams Park by sponsors.",
-      "zh": "球場是以球會創辦人命名的 Ali Sami Yen 體育園區一部分，2011年在 Seyrantepe 啟用，冠名 Rams Park。"
+      "zh": "拉姆斯公園是以球會創辦人命名的 Ali Sami Yen 體育園區一部分，2011年在 Seyrantepe 啟用，冠名 Rams Park。"
     },
     "architecture": {
       "en": "The all-seater bowl was the first in Turkey to meet the requirements the country set out in its bid for Euro 2016.",
@@ -46,5 +46,9 @@
       "en": "The stadium is in Seyrantepe in the Sarıyer district on the European side of Istanbul, reachable by metro.",
       "zh": "球場位於伊斯坦堡歐洲側 Sarıyer 區的 Seyrantepe，可搭地鐵前往。"
     }
-  }
+  },
+  "nameZh": "拉姆斯公園",
+  "nameZhAliases": [
+    "拉姆斯"
+  ]
 }

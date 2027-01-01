@@ -33,7 +33,7 @@
   "sections": {
     "history": {
       "en": "Excelsior’s story at Woudestein began with the club’s founding in 1902 on ground by the Woudesteyn estate. The players had to leave in 1907 when the city let the land for horse racing, returning after that venture failed.",
-      "zh": "精英隊1902年建隊時即在 Woudesteyn 莊園旁踢球；1907年市政府把土地租給賽馬業者而被迫遷離，賽馬失敗後才重返。"
+      "zh": "伍德斯廷公園運動場——精英隊1902年建隊時即在 Woudesteyn 莊園旁踢球；1907年市政府把土地租給賽馬業者而被迫遷離，賽馬失敗後才重返。"
     },
     "architecture": {
       "en": "One of the smallest professional grounds in the Netherlands, Woudestein has also carried sponsor names including Van Donge & De Roo Stadion.",
@@ -51,5 +51,9 @@
       "en": "The stadium is in the Kralingen district of Rotterdam, separate from Feyenoord’s De Kuip.",
       "zh": "球場位於鹿特丹的 Kralingen 區，與費耶諾德的 De Kuip 是不同球場。"
     }
-  }
+  },
+  "nameZh": "伍德斯廷公園運動場",
+  "nameZhAliases": [
+    "伍德斯廷公園"
+  ]
 }

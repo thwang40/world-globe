@@ -62,5 +62,9 @@
       "en": "The stadium is in Bergamo in Lombardy. In UEFA competitions it is listed simply as the Stadio di Bergamo, so check which name appears on your ticket.",
       "zh": "球場位於倫巴底大區的貝加莫。歐足總賽事中使用「貝加莫體育場」之名，購票時可能看到不同名稱。"
     }
-  }
+  },
+  "nameZh": "貝加莫體育場",
+  "nameZhAliases": [
+    "貝加莫"
+  ]
 }

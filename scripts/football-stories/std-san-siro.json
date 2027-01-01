@@ -59,5 +59,9 @@
       "en": "Metro Line 5 ends right by the stadium at San Siro Stadio, and tram 16 also terminates in front of it. Lotto station on lines M1 and M5 is about a 15-minute walk. On derby days, check which curva your ticket is for, since the two sets of supporters occupy opposite ends.",
       "zh": "地鐵5號線的 San Siro Stadio 站就在球場前，16號路面電車終點也設於門口；1號與5號線的 Lotto 站步行約15分鐘。德比日請確認門票所屬的看臺方向，兩隊球迷分踞球場兩端。"
     }
-  }
+  },
+  "nameZh": "聖西羅球場",
+  "nameZhAliases": [
+    "聖西羅"
+  ]
 }

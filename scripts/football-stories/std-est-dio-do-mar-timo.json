@@ -44,7 +44,7 @@
   "sections": {
     "history": {
       "en": "The Barreiros site has had a football ground since 1927. A multi-purpose municipal stadium was inaugurated in 1957, and it was reconstructed for football only between 2009 and 2016.",
-      "zh": "自1927年起 Barreiros 這塊地就有球場；1957年啟用多功能市立球場，2009至2016年間大幅重建為足球專用場。"
+      "zh": "海事球場——自1927年起 Barreiros 這塊地就有球場；1957年啟用多功能市立球場，2009至2016年間大幅重建為足球專用場。"
     },
     "architecture": {
       "en": "Local architect Couto Martins drew the plan for the 1957 arena with an athletics track. Floodlights came a decade later, first used on 28 May 1967.",
@@ -62,5 +62,9 @@
       "en": "The stadium is in Funchal on the island of Madeira. Visitors from the mainland should plan flights as well as local transport.",
       "zh": "球場位於馬德拉島首府豐沙爾，來自葡萄牙本土的球迷除市內交通外還需安排航班。"
     }
-  }
+  },
+  "nameZh": "海事球場",
+  "nameZhAliases": [
+    "海事"
+  ]
 }

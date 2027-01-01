@@ -17,6 +17,8 @@ Same claims-first bar as basketball and baseball: **no invented atmosphere**. Sh
 ```json
 {
   "stadiumId": "std-anfield",
+  "nameZh": "安菲爾德球場",
+  "nameZhAliases": ["安菲爾德"],
   "sources": ["https://..."],
   "claims": [
     { "text": "Opened 1884", "url": "https://en.wikipedia.org/wiki/Anfield" }
@@ -35,7 +37,8 @@ Claims are stripped at merge time.
 
 ## Rules
 
-- Match `public/data/football.json` for `opened`, `capacity`, `name`, `nameZh`, home club(s).
+- Match `public/data/football.json` for `opened`, `capacity`, `name`, home club(s).
+- Card title `nameZh` uses Taiwan 繁中 (no HK variants). Story `sections.*.zh` must mention `nameZh` or a listed `nameZhAliases` entry; merge copies both onto the stadium record. Run `scripts/reconcile_football_stadium_name_zh.py` after bulk edits to sync labels and prose.
 - 繁中: 公尺、網際網路、捷運、計程車; no 互聯網/软件/米 for meters.
 - **TFPL:** semi-pro shared municipal/university grounds — cite TFPL/club or government pages; no invented ULTRAS or crowd scenes.
 - **Flagship European/South American grounds:** 2–4 specific sentences per section with dated moments when possible.

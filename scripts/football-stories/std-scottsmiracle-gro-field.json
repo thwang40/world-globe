@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-scottsmiracle-gro-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+  ],
+  "claims": [
+    {
+      "text": "ScottsMiracle-Gro Field (https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field)",
+      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+    },
+    {
+      "text": "Opened 2021",
+      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+    },
+    {
+      "text": "Capacity 20139",
+      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+    },
+    {
+      "text": "Home: Columbus Crew",
+      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "ScottsMiracle-Gro Field opened in 2021 in Columbus.",
+      "zh": "史考茲奇蹟球場於2021年在哥倫布啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,139席。"
+    },
+    "architecture": {
+      "en": "ScottsMiracle-Gro Field lists about 20,139 seats for football.",
+      "zh": "史考茲奇蹟球場設有足球用草皮與環繞看台，登錄容量約20,139席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "ScottsMiracle-Gro Field hosts MLS fixtures per the league schedule.",
+      "zh": "史考茲奇蹟球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Columbus Crew list ScottsMiracle-Gro Field as a home venue in the MLS.",
+      "zh": "哥倫布機員在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Columbus.",
+      "zh": "球場位於哥倫布，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "史考茲奇蹟球場",
+  "nameZhAliases": [
+    "史考茲奇蹟"
+  ]
+}

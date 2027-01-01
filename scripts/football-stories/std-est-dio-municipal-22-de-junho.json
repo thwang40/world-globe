@@ -41,7 +41,7 @@
   "sections": {
     "history": {
       "en": "The municipal ground was inaugurated on 21 September 1952. Its latest remodelling came in 2015, when Famalicão returned to professional football.",
-      "zh": "市立球場1952年9月21日啟用；最近一次改建在2015年，配合法馬利卡奧重返職業聯賽。"
+      "zh": "六月二十二日市立球場於1952年9月21日啟用；最近一次改建在2015年，配合法馬利卡奧重返職業聯賽。"
     },
     "architecture": {
       "en": "It offers 5,186 seats, a grass pitch, floodlights and an adjoining second pitch. A €8 million renovation tender in 2019 fell through when costs were put at €12 million or more.",
@@ -59,5 +59,10 @@
       "en": "The stadium is in Vila Nova de Famalicão in northern Portugal. Small capacity means tickets deserve early attention.",
       "zh": "球場位於葡萄牙北部的法馬利康新鎮，座位不多，購票宜趁早。"
     }
-  }
+  },
+  "nameZh": "六月二十二日市立球場",
+  "nameZhAliases": [
+    "市立球場",
+    "六月二十二日市立"
+  ]
 }

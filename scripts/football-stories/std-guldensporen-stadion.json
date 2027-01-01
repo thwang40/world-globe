@@ -59,5 +59,9 @@
       "en": "The stadium is in Kortrijk in West Flanders, close to the French border. It is a modest, walkable ground.",
       "zh": "球場位於西佛蘭德省科特賴克、鄰近法國邊界，規模適中，觀賽輕鬆。"
     }
-  }
+  },
+  "nameZh": "金馬刺體育場",
+  "nameZhAliases": [
+    "金馬刺"
+  ]
 }

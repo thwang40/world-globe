@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Football has been played here since 1870, when it was Clepington Park. Dundee Hibernian, founded in 1909, took the lease and renamed the ground Tannadice.",
-      "zh": "這塊地自1870年起踢足球，原名 Clepington Park；1909年 Dundee Hibernian 承租後改名 Tannadice。"
+      "zh": "坦納迪斯公園球場——這塊地自1870年起踢足球，原名 Clepington Park；1909年 Dundee Hibernian 承租後改名 Tannadice。"
     },
     "architecture": {
       "en": "The early club built a modest uncovered wooden grandstand. A later enclosure was funded by a UEFA award recognising fans’ sporting behaviour at the 1987 UEFA Cup final.",
@@ -54,5 +54,9 @@
       "en": "The stadium sits about 200 yards from Dens Park, the closest pair of senior football grounds in the United Kingdom.",
       "zh": "球場距 Dens Park 約180公尺，是英國距離最近的兩座職業球場，步行即可互訪。"
     }
-  }
+  },
+  "nameZh": "坦納迪斯公園球場",
+  "nameZhAliases": [
+    "坦納迪斯公園"
+  ]
 }

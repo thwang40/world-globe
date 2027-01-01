@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-gillette-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gillette_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Gillette Stadium (https://en.wikipedia.org/wiki/Gillette_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
+    },
+    {
+      "text": "Opened 2002",
+      "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
+    },
+    {
+      "text": "Capacity 20000",
+      "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
+    },
+    {
+      "text": "Home: New England Revolution",
+      "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Gillette Stadium opened in 2002 in Foxborough.",
+      "zh": "吉列體育場於2002年在福克斯堡啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,000席。"
+    },
+    "architecture": {
+      "en": "Gillette Stadium lists about 20,000 seats for football.",
+      "zh": "吉列體育場設有足球用草皮與環繞看台，登錄容量約20,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Gillette Stadium hosts MLS fixtures per the league schedule.",
+      "zh": "吉列體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "New England Revolution list Gillette Stadium as a home venue in the MLS.",
+      "zh": "新英格蘭革命在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Foxborough.",
+      "zh": "球場位於福克斯堡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "吉列體育場",
+  "nameZhAliases": [
+    "吉列"
+  ]
+}

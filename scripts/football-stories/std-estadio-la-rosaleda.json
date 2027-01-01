@@ -58,5 +58,9 @@
       "en": "The stadium is in the city of Málaga in Andalusia, on Spain’s southern coast. Warm conditions are common, so plan for sun at daytime kick-offs.",
       "zh": "球場位於西班牙南部安達魯西亞的馬拉加市。當地氣候溫暖，若看午場比賽請做好防曬。"
     }
-  }
+  },
+  "nameZh": "玫瑰園球場",
+  "nameZhAliases": [
+    "玫瑰園"
+  ]
 }
