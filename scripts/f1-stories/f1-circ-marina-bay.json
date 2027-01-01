@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-marina-bay",
+  "sources": ["https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"],
+  "claims": [
+    {"text": "First night F1 race September 2008", "url": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"},
+    {"text": "Harbour lighting and humidity challenge brakes", "url": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"},
+    {"text": "Lap record 1:33.808 George Russell 2023", "url": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"},
+    {"text": "Layout revised 2023 with Turns 4-16 changes", "url": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"},
+    {"text": "Five-kilometre anti-clockwise street circuit", "url": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Marina Bay Street Circuit premiered in 2008 as Formula One’s first purpose night race, projecting Singapore’s skyline under temporary lights along the waterfront financial district.",
+      "zh": "濱海灣街道賽道2008年首辦，成為 F1 第一場常規夜賽，金融區海濱臨時燈塔照亮摩天輪天際線。"
+    },
+    "architecture": {
+      "en": "Twenty slow corners and short straights demand aggressive brake cooling in tropical humidity, while 2023 reprofiling widened several apex kerbs for runoff.",
+      "zh": "二十個慢彎與短直道在熱帶潮濕中考驗煞車冷卻；2023年改線拓寬路肩緩衝。"
+    },
+    "moments": {
+      "en": "Fernando Alonso’s 2008 victory remains overshadowed by Crashgate investigations, and Carlos Sainz’s 2023 win showcased sweeter traction on the updated surface.",
+      "zh": "2008年阿隆索冠軍仍與「撞門」調查糾纏；2023年塞恩斯在新路面上以牽引優勢取勝。"
+    },
+    "visiting": {
+      "en": "Changi Airport links to downtown MRT stations with short walks across the Benjamin Sheares Bridge to grandstands.",
+      "zh": "樟宜機場轉地鐵至市中心，步行本傑明·薛里斯橋即可抵看台。"
+    }
+  }
+}

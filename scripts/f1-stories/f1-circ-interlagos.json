@@ -1,0 +1,33 @@
+{
+  "stadiumId": "f1-circ-interlagos",
+  "sources": ["https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace"],
+  "claims": [
+    {"text": "Circuit opened 1940; renamed for Carlos Pace after 1977 death", "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace"},
+    {"text": "Brazilian GP hosted since 1973 on shortened Interlagos layout", "url": "https://en.wikipedia.org/wiki/Brazilian_Grand_Prix"},
+    {"text": "Senna S downhill and Subida dos Boxes elevation changes", "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace"},
+    {"text": "2008 title decided when Massa won but Hamilton took fifth on final lap", "url": "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix"},
+    {"text": "Lap record 1:10.540 Valtteri Bottas 2018", "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Brazil’s world championship round settled at Autódromo José Carlos Pace—still called Interlagos by locals—in 1973 after Jacarepaguá held earlier races, and the lakeside track was shortened and modernised in the early 1990s to keep FIA approval. Municipally owned, it honours Carlos Pace, the home hero who won his only grand prix before dying in a light-aircraft crash.",
+      "zh": "因特拉各斯賽道（正式名何塞·卡洛斯·帕塞賽道）自1973年起固定承辦巴西大獎賽，接替早期的雅卡拉佩瓜。1990年代改短並現代化以符合 FIA 標準，聖保羅市政府持有場地，紀念僅拿過一場大獎賽卻因飛機事故殉職的帕塞。"
+    },
+    "architecture": {
+      "en": "The lap rises through the Senna S esses before plunging on the back straight toward the tight Junção left-hander and stadium section. Anti-clockwise running loads drivers’ necks on the opposite side to most European tracks, while São Paulo’s altitude is modest but weather swings from blazing sun to torrential thunderstorms within an hour. Run-off remains tight along the pit straight, punishing mistakes into Turn 1.",
+      "zh": "賽車在 Senna S 爬升後俯衝至後直道，再進 Junção 左彎與體育場區。逆時針方向使車手頸部受力與歐洲賽道相反；聖保羅天氣可在一小時內由烈日轉暴雨。起跑直道緩衝區仍偏短，一號彎失誤代價高昂。"
+    },
+    "moments": {
+      "en": "Felipe Massa’s 2008 home win was instantly overshadowed when Lewis Hamilton sneaked past Timo Glock on the final corner to seize the title by one point. Ayrton Senna’s first home victory in 1991 remains a cultural touchstone, and late-season races here frequently mix safety cars with strategy gambles on inters-to-slicks crossings.",
+      "zh": "2008年馬薩在主場奪冠，卻在最後彎被漢密爾頓超越記分差一分而失冠，成為史上最戲劇一幕。1991年洗拿首勝主場更是文化符號；季末在此常見安全車與雨胎/光胎賭注。"
+    },
+    "homeTeam": {
+      "en": "Brazil no longer fields a factory team, yet Interlagos behaves like a national cathedral whenever local fans paint the grandstands yellow-green. Stock-car and Porsche Cup support races fill the schedule, linking the venue to domestic touring culture beyond Formula One’s one annual visit.",
+      "zh": "巴西雖無自家車廠隊，黃綠看臺仍讓因特拉各斯賽道像國家級朝聖地。場地還承辦房車與保時捷盃，把 F1 一年一訪與本土賽事文化繫在一起。"
+    },
+    "visiting": {
+      "en": "Guarulhos International Airport sits northeast of the city; on race Sunday the CPTM Line 9-Emerald train to Autódromo station funnels fans within walking distance of the South Tribune. Ride-hailing is restricted inside the perimeter, so many hike up the ridge behind the Senna S for free elevation views.",
+      "zh": "瓜魯柳斯機場位於市區東北；決賽日可搭 CPTM 9 號翡翠線至賽道站，步行至南看台。圍場內叫車受限，不少人意願爬上 Senna S 後坡免費俯瞰彎道。"
+    }
+  }
+}

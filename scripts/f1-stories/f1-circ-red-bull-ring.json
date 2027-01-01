@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-red-bull-ring",
+  "sources": ["https://en.wikipedia.org/wiki/Red_Bull_Ring"],
+  "claims": [
+    {"text": "Original Österreichring opened 1969; F1 1970-1987 then return 1997", "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"},
+    {"text": "Red Bull GmbH purchased and reopened 2011", "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"},
+    {"text": "Short 4.318 km lap with two straights", "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"},
+    {"text": "Lap record 1:05.619 Carlos Sainz 2020", "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"},
+    {"text": "Styrian GP also held here during 2020 twin Austria rounds", "url": "https://en.wikipedia.org/wiki/Styrian_Grand_Prix"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The Red Bull Ring carries the bones of the Österreichring that hosted Austrian Grands Prix from 1970, fell off the calendar, then returned after Dietrich Mateschitz remodelled Spielberg into a compact Red Bull branded venue in 2011.",
+      "zh": "紅牛賽道繼承1969年 Österreichring，1970年起辦奧地利大獎賽。馬特希茨2011年翻新施皮爾堡，讓短圈賽道以紅牛品牌重返 F1。"
+    },
+    "architecture": {
+      "en": "Only ten corners but two long climbs into heavy braking zones mean power unit deployment and battery harvesting dominate strategy.",
+      "zh": "僅十個彎卻有兩段長直爬坡再重煞，動力輸出與電池回收策略比彎中細節更重要。"
+    },
+    "moments": {
+      "en": "Valtteri Bottas triggered a massive Turn 1 pile-up in 2020 while leading, and Max Verstappen’s Red Bull team treats Spielberg like a backyard when fans fill the hillside amphitheatre.",
+      "zh": "2020年博塔斯在一號彎拉手致連環撞車；維斯塔潘與紅牛把此站當後花園，山坡看台每年爆滿。"
+    },
+    "visiting": {
+      "en": "Graz airport and rail links feed shuttle buses into the natural bowl overlooking the start-finish straight.",
+      "zh": "格拉茲機場與鐵路轉巴士進入看台碗狀地形，俯瞰起跑直道。"
+    }
+  }
+}

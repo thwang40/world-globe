@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-mexico-city",
+  "sources": ["https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"],
+  "claims": [
+    {"text": "Original circuit 1962; F1 Mexican GP intermittently since 1963", "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"},
+    {"text": "2,200 m altitude thins air for wings and power", "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"},
+    {"text": "Stadium section loops through Foro Sol baseball park", "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"},
+    {"text": "Lap record 1:17.774 Max Verstappen 2024", "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"},
+    {"text": "Named for Ricardo and Pedro Rodríguez", "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Autódromo Hermanos Rodríguez honours Mexico’s racing brothers and has welcomed world championship cars since 1963 with interruptions, most recently as a vibrant October fixture inside Magdalena Mixhuca park.",
+      "zh": "羅德里奎茲兄弟賽道紀念墨西哥賽車兄弟檔，自1963年起間歇承辦世界冠軍賽，近年固定於十月在馬格達萊納公園登場。"
+    },
+    "architecture": {
+      "en": "Thin air at 2,200 metres cuts downforce and cooling margins, while the Foro Sol stadium esses stack fans vertically above the cars.",
+      "zh": "海拔約2200公尺使下壓與散熱餘裕縮水，Foro Sol 體育場彎讓球迷垂直俯瞰賽車。"
+    },
+    "moments": {
+      "en": "Max Verstappen and Sergio Pérez enjoy strong crowds supporting Mexico’s native driver whenever the stadium section erupts on Sunday.",
+      "zh": "維斯塔潘與佩雷斯等車手每逢體育場區週日沸騰，本土車迷聲援佩雷斯的畫面頻見。"
+    },
+    "visiting": {
+      "en": "Mexico City Metro Line B terminates near the circuit with street vendors selling elote outside the gates.",
+      "zh": "地鐵B線終點近賽道，門口常有賣玉米杯的攤販。"
+    }
+  }
+}

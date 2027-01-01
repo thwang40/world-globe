@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-miami",
+  "sources": ["https://en.wikipedia.org/wiki/Miami_International_Autodrome"],
+  "claims": [
+    {"text": "First Miami GP May 2022 around Hard Rock Stadium", "url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome"},
+    {"text": "Temporary circuit in Miami Gardens with marina straight", "url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome"},
+    {"text": "Turns 10-11-12 loop inside NFL stadium campus", "url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome"},
+    {"text": "Lap record 1:29.708 George Russell 2024", "url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome"},
+    {"text": "Owned by F1 with local promoter South Florida Racing", "url": "https://en.wikipedia.org/wiki/Miami_Grand_Prix"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Miami International Autodrome debuted in May 2022 after years of legal battles over earlier bayfront proposals, settling on Hard Rock Stadium parking lots in Miami Gardens. Formula One Management co-owns the promotion, framing the race as a Latin American and U.S. crossover party.",
+      "zh": "邁阿密國際賽道2022年5月首度辦賽，結束多年濱水訴訟後落腳硬石球場停車場。F1 集團參與推廣，定位拉丁與美國文化交會的嘉年華。"
+    },
+    "architecture": {
+      "en": "The lap dives through a fake marina zone painted teal, circles the stadium bowl, then fires down a long straight beside the lake where DRS passes actually happen.",
+      "zh": "賽道經過漆成藍綠色的「假碼頭」區，繞行體育場，再沿湖邊長直道衝刺，DRS 超車多在此出現。"
+    },
+    "moments": {
+      "en": "Max Verstappen won the inaugural event amid celebrity grid walks, and 2024 delivered a closer fight when Charles Leclerc challenged on race pace.",
+      "zh": "維斯塔潘在巨星網紅圍城的首屆賽事奪冠；2024年勒克萊爾以長距離步調掀起反超。"
+    },
+    "visiting": {
+      "en": "Miami International and Fort Lauderdale airports feed ride-shares into Miami Gardens; heat and humidity dominate even in May evenings.",
+      "zh": "邁阿密或勞德代爾堡機場轉共乘至邁阿密花園市，五月夜晚仍悶熱潮濕。"
+    }
+  }
+}

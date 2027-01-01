@@ -1,0 +1,33 @@
+{
+  "stadiumId": "f1-circ-suzuka",
+  "sources": ["https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"],
+  "claims": [
+    {"text": "Honda-funded course opened 1962; F1 Japan GP from 1987", "url": "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"},
+    {"text": "Only figure-eight F1 layout with bridge crossover", "url": "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"},
+    {"text": "130R and Spoon Curve key high-speed sections", "url": "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"},
+    {"text": "Senna-Prost 1989 and 1990 title collisions occurred here", "url": "https://en.wikipedia.org/wiki/Japanese_Grand_Prix"},
+    {"text": "Lap record 1:30.983 Max Verstappen 2023", "url": "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Honda built the Suzuka International Racing Course inside its manufacturing complex in 1962 to prove road-car technology on track. Formula One arrived for the Japanese Grand Prix in 1987 after Fuji hosted earlier title deciders, and Suzuka quickly became the season’s late drama venue. The Mobilityland company now manages the facility, running everything from Super GT to the motorcycle Grand Prix on the same figure-eight skeleton.",
+      "zh": "本田1962年在製造園區內興建鈴鹿國際賽道，用以驗證道路科技。F1 日本大獎賽自1987年固定於此，接替早先在富士舉辦的冠軍戰。 Mobilityland 現營運整體設施，超級 GT 與摩托 GP 都共用這條 8 字形骨架。"
+    },
+    "architecture": {
+      "en": "Sector one’s esses reward rhythmic steering without lifting, followed by the Degner dip and the crossover bridge that makes Suzuka unique among grade-one circuits. Spoon Curve and 130R ask for commitment at the end of the lap, while the final chicane was tightened to improve runoff after multiple shunts. Direction changes alternate throughout, taxing drivers’ necks more than pure straights.",
+      "zh": "首段 S 彎講求節奏與不鬆油門，接著 Degner 下坡與立體交叉橋，使鈴鹿國際賽道成為罕見的 8 字佈局。終段 Spoon 與 130R 考驗膽量，最後彎因多起事故而收緊以增加緩衝。方向變化密集，對車手頸部負擔大於單純直道賽。"
+    },
+    "moments": {
+      "en": "Ayrton Senna and Alain Prost collided at the chicane in both 1989 and 1990, each time handing a title to McLaren’s rival. Michael Schumacher’s 2000 win clinched Ferrari’s first drivers’ crown in 21 years under Suzuka mist. More recently wet qualifying and typhoon calendar shifts made Japan a weather wildcard even as the track retained old-school kerbs.",
+      "zh": "1989與1990年，洗拿與保時捷在最後彎碰撞，兩度決定世界冠軍歸屬。2000年舒馬克在鈴鹿勝出，替法拉利拿下廿一年來首座車手冠軍。近年常見雨戰排位與颱風改期，但懷舊路肩與懲罰性抓地力依舊保留。"
+    },
+    "homeTeam": {
+      "en": "Honda Mobilityland still ties the circuit to the automaker’s Mie prefecture footprint, even though Formula One’s Japanese entrants now rally around Japanese fans in red-sector camping zones. Toyota and Super Formula stars treat October races as a home showcase when F1 shares the paddock with domestic series.",
+      "zh": "本田 Mobilityland 維持三重縣產業鏈與賽道的連結；雖然 F1 日本車迷分散各隊，紅色看臺營區仍像半個主場。超級方程式與國內賽事常與 F1 同週，十月成為日本賽車展演月。"
+    },
+    "visiting": {
+      "en": "Visitors reach Suzuka via Nagoya’s Chūbu Centrair airport and the Kintetsu or JR lines to Shiroko Station, then shuttle buses into Mobilityland. Infield camping sells out early because fans want the walk to 130R on footbridges above the track. Tokyo is roughly four hours by train, so many extend the trip with Osaka sightseeing.",
+      "zh": "旅客多飛中部機場，轉近鐵或 JR 至白子站，再搭巴士進 Mobilityland。內場營位常秒殺，好走上層步道俯看 130R。東京搭車約四小時，許多人順道安排大阪行程。"
+    }
+  }
+}

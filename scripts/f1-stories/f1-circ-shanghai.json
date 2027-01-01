@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-shanghai",
+  "sources": ["https://en.wikipedia.org/wiki/Shanghai_International_Circuit"],
+  "claims": [
+    {"text": "Opened 2004; designed by Hermann Tilke with back straight and snail esses", "url": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit"},
+    {"text": "First Chinese GP 26 September 2004 won by Rubens Barrichello", "url": "https://en.wikipedia.org/wiki/Chinese_Grand_Prix"},
+    {"text": "Layout shaped like Chinese character shang (上)", "url": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit"},
+    {"text": "Returned to calendar 2023 after COVID hiatus", "url": "https://en.wikipedia.org/wiki/Chinese_Grand_Prix"},
+    {"text": "Lap record 1:32.238 Michael Schumacher 2004", "url": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The Shanghai International Circuit in Jiading opened for the inaugural Chinese Grand Prix in September 2004, giving Formula One a state-backed flagship in East Asia. Long COVID absences paused racing until 2024’s restored spring slot returned fans to the vast grey grandstands.",
+      "zh": "嘉定上海國際賽車場2004年9月承辦首屆中國大獎賽，成為東亞旗艦 F1 場館。疫情停牌多年後，2024年春天重返賽程，巨大灰色看台再現人潮。"
+    },
+    "architecture": {
+      "en": "A 1.2-kilometre back straight feeds into the tight snail esses that look like the character “上” from above, demanding hard braking and traction on exit.",
+      "zh": "俯視路線像「上」字：1.2公里後直道接入蝸牛彎，重煞與出彎牽引決定單圈節奏。"
+    },
+    "moments": {
+      "en": "Michael Schumacher’s 2006 victory sealed his final Ferrari title fight, and Daniel Ricciardo’s 2017 win marked Renault-powered redemption stories.",
+      "zh": "2006年舒馬克勝出助推最後一屆法拉利冠軍爭奪；2017年裏卡多奪冠則寫下雷諾動力翻身篇章。"
+    },
+    "visiting": {
+      "en": "Metro Line 11 serves Shanghai Circuit station with shuttle walks to paddock gates; spring races coincide with Qingming travel peaks.",
+      "zh": "地鐵11號線上海賽車場站轉步行接駁至圍場，春季賽期常遇清明出遊人潮。"
+    }
+  }
+}

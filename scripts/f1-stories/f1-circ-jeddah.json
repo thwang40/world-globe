@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-jeddah",
+  "sources": ["https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"],
+  "claims": [
+    {"text": "Debut Saudi Arabian GP December 2021 on Red Sea corniche", "url": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"},
+    {"text": "About 6.174 km; among longest and fastest street layouts", "url": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"},
+    {"text": "Designed with Tilke; permanent pits with temporary barriers", "url": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"},
+    {"text": "2021 title-fight crashes between Hamilton and Verstappen", "url": "https://en.wikipedia.org/wiki/2021_Saudi_Arabian_Grand_Prix"},
+    {"text": "Night racing under LED lighting along waterfront", "url": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The Jeddah Corniche Circuit joined the calendar in December 2021 as Saudi Arabia’s first Formula One event, mixing a permanent pit and media quarter with kilometres of Red Sea waterfront barriers. Organisers positioned it as Vision 2030 tourism showcase, accepting rapid construction timelines critics called extreme.",
+      "zh": "吉達濱海賽道2021年12月迎來首屆沙烏地大獎賽，永久圍場搭配紅海畔數公里護欄。政府把它定位為2030願景旅遊名片，也引發對趕工工期的討論。"
+    },
+    "architecture": {
+      "en": "Blind high-speed sweeps between concrete walls make this one of the fastest average-speed laps on the calendar despite 27 corners. Few straights are truly straight—most kink continuously—so drivers fight snap oversteer at night under LED glare.",
+      "zh": "混凝土護牆間的盲彎高速彎，使吉達濱海賽道雖有二十七個彎角仍屬平均速度最高街賽之一。直道多半帶弧線，夜間 LED 下車尾容易突然滑移。"
+    },
+    "moments": {
+      "en": "The 2021 Saudi Arabian Grand Prix featured repeated red-flag resets while Hamilton and Verstappen duelled for the title. Subsequent visits refined barrier lines after drivers reported visibility issues into some apexes.",
+      "zh": "2021年沙烏地站多次紅旗重啟，漢密爾頓與維斯塔潘為冠軍激烈碰撞。之後賽會依車手回饋調整護欄與視線。"
+    },
+    "visiting": {
+      "en": "King Abdulaziz International Airport serves Jeddah with highway links to the corniche paddock; hotels along the waterfront fill months ahead for night sessions.",
+      "zh": "阿卜杜勒—阿齊茲國王機場可轉公路至濱海圍場，沿岸飯店常需提前數月預訂夜間賽事房。"
+    }
+  }
+}

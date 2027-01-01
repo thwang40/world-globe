@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-montreal",
+  "sources": ["https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"],
+  "claims": [
+    {"text": "Île Notre-Dame park circuit; Canadian GP since 1978", "url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"},
+    {"text": "Renamed for Gilles Villeneuve after 1982 death", "url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"},
+    {"text": "Wall of Champions at final chicane since 1999", "url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"},
+    {"text": "Lap record 1:13.078 Valtteri Bottas 2019", "url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"},
+    {"text": "Semi-permanent island track beside Casino de Montréal", "url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Circuit Gilles Villeneuve on Île Notre-Dame hosted Canada’s first race here in 1978, replacing Mosport and Mont-Tremblant with an island park layout beside the St Lawrence River. The track was renamed after Ferrari hero Gilles Villeneuve following his fatal 1982 qualifying crash in Belgium.",
+      "zh": "吉勒斯·維倫紐夫賽道1978年在聖母島迎接加拿大大獎賽，接替莫斯波特。1982年維倫紐夫比利時排位事故後，賽道以他名字命名紀念。"
+    },
+    "architecture": {
+      "en": "Long straights stop at the tight hairpin after the casino straight, and the Wall of Champions punishes drivers who cut the final chicane too aggressively.",
+      "zh": "賭場直道後接緊縮髮夾彎，終點減速彎旁冠軍牆專收貪吃路肩的車手。"
+    },
+    "moments": {
+      "en": "Robert Kubica’s 2008 crash memorial scar still reminds fans how narrow the walls are, while Lewis Hamilton and Jenson Button used safety-car chaos in 2011 to surge from the back.",
+      "zh": "2008年庫比卡事故痕跡提醒護牆有多近；2011年漢密爾頓與巴頓靠安全車亂局從隊尾殺到前排。"
+    },
+    "visiting": {
+      "en": "Montreal Metro’s Jean-Drapeau station drops fans on the island with a short walk past the biosphere to grandstands.",
+      "zh": "蒙特婁地鐵讓·德拉坡站上島，步行經環球球體即可到看台。"
+    }
+  }
+}

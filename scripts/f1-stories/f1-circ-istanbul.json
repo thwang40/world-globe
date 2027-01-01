@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-istanbul",
+  "sources": ["https://en.wikipedia.org/wiki/Istanbul_Park"],
+  "claims": [
+    {"text": "Tilke hillside circuit opened 2005; Turkish GP until 2011 and returns 2020+", "url": "https://en.wikipedia.org/wiki/Istanbul_Park"},
+    {"text": "Turn 8 triple-apex left taken flat", "url": "https://en.wikipedia.org/wiki/Istanbul_Park"},
+    {"text": "Lap record 1:24.770 Charles Leclerc 2020", "url": "https://en.wikipedia.org/wiki/Istanbul_Park"},
+    {"text": "Intercontinental location on Asian side of Istanbul", "url": "https://en.wikipedia.org/wiki/Istanbul_Park"},
+    {"text": "2020 wet race produced Hamilton’s seventh title clinch", "url": "https://en.wikipedia.org/wiki/2020_Turkish_Grand_Prix"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Istanbul Park opened in 2005 on forested hills east of the Bosphorus, hosting Turkey’s Formula One bid until political disputes paused the race, then welcoming a comeback during the 2020 calendar expansion.",
+      "zh": "伊斯坦堡賽道2005年在博斯普魯斯東側丘陵揭幕，承辦土耳其大獎賽直至政治因素停辦，2020年疫情加賽程時重返。"
+    },
+    "architecture": {
+      "en": "Turn 8’s long triple-apex left loads front-left tyres longer than anywhere else, while the downhill approach to Turn 1 rewards late braking.",
+      "zh": "第八彎長距離三頂點左彎使左前輪橫向負載超越其他賽道；一號彎下坡則鼓勵深煞車。"
+    },
+    "moments": {
+      "en": "Lewis Hamilton clinched his seventh title in the 2020 Turkish Grand Prix on worn intermediates after a slate-grey spray-dominated afternoon.",
+      "zh": "2020年土耳其站，漢密爾頓在灰濛濛雨戰中以半雨胎守住第七冠。"
+    },
+    "visiting": {
+      "en": "Sabiha Gökçen airport sits closer than the European-side hubs, with motorway shuttles climbing to the wooded paddock.",
+      "zh": "薩比哈·格克琴機場比歐洲側機場更近，高速公路接駁上山進林間圍場。"
+    }
+  }
+}
