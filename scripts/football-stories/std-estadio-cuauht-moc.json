@@ -44,9 +44,11 @@
     },
     "visiting": {
       "en": "It is in the city of Puebla and shares its architect with the Estadio Azteca.",
-      "zh": "夸烏特莫克球場位於普埃布拉市，由墨西哥城出發屬跨城行程。阿茲特克球場與本場出自同一位建築師之手，可作對照參觀。"
+      "zh": "誇烏特莫克球場位於普埃布拉市，由墨西哥城出發屬跨城行程。阿茲特克球場與本場出自同一位建築師之手，可作對照參觀。"
     }
   },
-  "nameZh": "夸烏特莫克球場",
-  "nameZhAliases": []
+  "nameZh": "誇烏特莫克球場",
+  "nameZhAliases": [
+    "誇烏特莫克"
+  ]
 }

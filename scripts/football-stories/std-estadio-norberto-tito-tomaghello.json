@@ -45,9 +45,11 @@
     },
     "visiting": {
       "en": "It is at Avenida Humahuaca and Calle 501 in Gobernador Costa, Florencio Varela, in the southern suburbs of Buenos Aires.",
-      "zh": "諾貝托·蒂托·托馬蓋洛球場位於大布宜諾斯艾利斯南區 Florencio Varela 的 Gobernador Costa，Humahuaca 大道與501街交會處。"
+      "zh": "蒂託·馬蓋洛球場位於大布宜諾斯艾利斯南區 Florencio Varela 的 Gobernador Costa，Humahuaca 大道與501街交會處。"
     }
   },
-  "nameZh": "諾貝托·蒂托·托馬蓋洛球場",
-  "nameZhAliases": []
+  "nameZh": "蒂託·馬蓋洛球場",
+  "nameZhAliases": [
+    "蒂託·馬蓋洛"
+  ]
 }
