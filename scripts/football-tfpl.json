@@ -1,0 +1,117 @@
+[
+  {
+    "teamWiki": "Kaohsiung Attackers",
+    "name": "Kaohsiung Attackers",
+    "nameZh": "高雄先鋒",
+    "stadiumWiki": "Kaohsiung Nanzih Football Stadium",
+    "stadiumName": "Kaohsiung Nanzih Football Stadium",
+    "stadiumNameZh": "高雄市立楠梓足球場",
+    "city": "Kaohsiung City",
+    "cityZh": "高雄市",
+    "capacity": 1200
+  },
+  {
+    "teamWiki": "Hang Yuan FC",
+    "name": "New Taipei Hang Yuan",
+    "nameZh": "新北航源",
+    "stadiumWiki": "National Taiwan Sport University",
+    "stadiumName": "National Taiwan Sport University Athletic Field",
+    "stadiumNameZh": "國立體育大學田徑場",
+    "city": "Taoyuan City",
+    "cityZh": "桃園市",
+    "capacity": 3000
+  },
+  {
+    "teamWiki": "Sunny Bank AC Taipei",
+    "name": "Sunny Bank AC Taipei",
+    "nameZh": "陽信台北競技",
+    "stadiumWiki": "Taipei Municipal Stadium",
+    "stadiumName": "Taipei Municipal Stadium",
+    "stadiumNameZh": "臺北田徑場",
+    "city": "Taipei City",
+    "cityZh": "臺北市",
+    "capacity": 20000,
+    "shared": true
+  },
+  {
+    "teamWiki": "Taichung Futuro F.C.",
+    "name": "Taichung Futuro",
+    "nameZh": "台中Futuro",
+    "stadiumWiki": "Xitun Football Field",
+    "stadiumName": "Xitun Football Field",
+    "stadiumNameZh": "西屯足球場",
+    "city": "Taichung City",
+    "cityZh": "台中市",
+    "capacity": 200
+  },
+  {
+    "teamWiki": "Taichung Rock FC",
+    "name": "Taichung Rock",
+    "nameZh": "台中磐石",
+    "stadiumWiki": "Taiyuan Football Field",
+    "stadiumName": "Taiyuan Football Field",
+    "stadiumNameZh": "太原足球場",
+    "city": "Taichung City",
+    "cityZh": "台中市",
+    "capacity": 600,
+    "shared": true
+  },
+  {
+    "teamWiki": "Tainan City F.C.",
+    "name": "Tainan City TSG",
+    "nameZh": "台南市臺鋼獵鷹",
+    "stadiumWiki": "Tainan Municipal Football Field",
+    "stadiumName": "Tainan Municipal Football Field",
+    "stadiumNameZh": "臺南市立足球場",
+    "city": "Tainan City",
+    "cityZh": "臺南市",
+    "capacity": 2000
+  },
+  {
+    "teamWiki": "Taiwan Power Company F.C.",
+    "name": "Taipower",
+    "nameZh": "台灣電力",
+    "stadiumWiki": "Kaohsiung Nanzih Football Stadium",
+    "stadiumName": "Kaohsiung Nanzih Football Stadium",
+    "stadiumNameZh": "高雄市立楠梓足球場",
+    "city": "Kaohsiung City",
+    "cityZh": "高雄市",
+    "capacity": 1200,
+    "shared": true
+  },
+  {
+    "teamWiki": "Tatung F.C.",
+    "name": "Tatung",
+    "nameZh": "大同臺灣石虎",
+    "stadiumWiki": "Taipei Municipal Stadium",
+    "stadiumName": "Taipei Municipal Stadium",
+    "stadiumNameZh": "臺北田徑場",
+    "city": "Taipei City",
+    "cityZh": "臺北市",
+    "capacity": 20000,
+    "shared": true
+  },
+  {
+    "teamWiki": "Taiwan Steel F.C.",
+    "name": "Taiwan Steel",
+    "nameZh": "台鋼雄鷹",
+    "stadiumWiki": "Fu Jen Catholic University Stadium",
+    "stadiumName": "Fu Jen Catholic University Stadium",
+    "stadiumNameZh": "輔仁大學足球場",
+    "city": "New Taipei City",
+    "cityZh": "新北市",
+    "capacity": 3000,
+    "shared": true
+  },
+  {
+    "teamWiki": "Ming Chuan University F.C.",
+    "name": "Ming Chuan University",
+    "nameZh": "銘傳大學",
+    "stadiumWiki": "Ming Chuan University",
+    "stadiumName": "Ming Chuan University Taoyuan Campus",
+    "stadiumNameZh": "銘傳大學龜山校區",
+    "city": "Taoyuan City",
+    "cityZh": "桃園市",
+    "capacity": 5000
+  }
+]

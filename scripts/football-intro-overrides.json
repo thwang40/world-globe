@@ -1,0 +1,18 @@
+{
+  "std-anfield-suburb": {
+    "introEn": "Anfield has been Liverpool FC's home since 1892. The Spion Kop stand became legendary for its atmosphere; the stadium was expanded across the 2010s while keeping the tight, four-sided layout that defines matchday in Merseyside.",
+    "introZh": "安菲爾德自1892年起為利物浦主場，Kop看台以球迷氣勢聞名；2010年代多次擴建仍維持四面圍繞、距離球場極近的英式足球館印象。"
+  },
+  "std-estadi-ol-mpic-llu-s-companys": {
+    "introEn": "Camp Nou is FC Barcelona's home and Europe's largest club stadium. A major reconstruction project has reshaped the bowl while the club played at Estadi Olímpic Lluís Companys; the venue's history is tied to Johan Cruyff, the 1992 Olympics, and Catalonia's football identity.",
+    "introZh": "諾坎普為巴塞隆納主場，曾是歐洲最大俱樂部球場；重建期間曾改在路易士公司山奧林匹克體育場比賽，見證1992奧運與克魯伊夫時代的加泰隆尼亞足球象徵。"
+  },
+  "std-san-siro": {
+    "introEn": "San Siro (Stadio Giuseppe Meazza) is the shared home of AC Milan and Inter Milan. Its distinctive concrete ring of spiral ramps opened in 1926 and grew across the 20th century; both Milanese clubs list it as their primary Serie A ground.",
+    "introZh": "聖西羅球場（梅阿查球場）為AC米蘭與國際米蘭共用主場，1926年啟用的螺旋坡道外觀极具辨識度；兩隊均以此作為意甲主要主場。"
+  },
+  "std-westfalenstadion": {
+    "introEn": "Signal Iduna Park (Westfalenstadion) is Borussia Dortmund's Westfalenstadion, famed for the Südtribüne Yellow Wall—among the largest safe-standing terraces in European football—and for some of the continent's loudest Champions League nights.",
+    "introZh": "西格納伊杜納公園（魯爾球場）為多特蒙德主場，南看台「南大牆」是歐洲最大的安全站立區之一，歐冠夜聲勢浩大。"
+  }
+}

@@ -51,11 +51,15 @@ function pickMessage() {
 }
 
 function loadingMessage() {
-  return state.sportId === "basketball" ? tx("loadingBasketball") : tx("loadingBaseball");
+  if (state.sportId === "basketball") return tx("loadingBasketball");
+  if (state.sportId === "football") return tx("loadingFootball");
+  return tx("loadingBaseball");
 }
 
 function failMessage() {
-  return state.sportId === "basketball" ? tx("failBasketball") : tx("failBaseball");
+  if (state.sportId === "basketball") return tx("failBasketball");
+  if (state.sportId === "football") return tx("failFootball");
+  return tx("failBaseball");
 }
 
 function stadiumName(stadium) {
@@ -424,6 +428,7 @@ export async function mountSports(options = {}) {
             <div class="sports-switcher" data-sports-switcher>
               <button type="button" data-sport="baseball"></button>
               <button type="button" data-sport="basketball"></button>
+              <button type="button" data-sport="football"></button>
             </div>
             <h2 data-sports-title></h2>
             <p data-sports-later hidden></p>
