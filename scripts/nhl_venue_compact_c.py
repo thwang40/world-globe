@@ -37,8 +37,8 @@ DETAILS = {
             "1999年10月以Pepsi Center之名啟用，取代McNichols體育館，成為雪崩與NBA金塊的共同主場。2020年10月由科羅拉多的鋁罐製造商Ball公司取得冠名權。",
         ),
         (
-            "The arena seats 18,075 for hockey at roughly 1,600 m above sea level, and its glass atrium faces downtown. A $135 million upgrade announced in September 2026 will enlarge the east atrium and concourses by 2028–29.",
-            "球館位於海拔約1,600公尺的「一哩高城」，冰球座位18,075席，玻璃中庭面向市區。2026年9月公開1.35億美元翻修計畫，預計2028–29球季前擴建東側中庭與環廊。",
+            "The arena seats 18,075 for hockey at roughly 1,600 m above sea level, and its glass atrium faces downtown Denver.",
+            "球館位於海拔約1,600公尺，冰球座位18,075席，玻璃中庭面向丹佛市中心。",
         ),
         (
             "On 9 June 2001 Colorado beat New Jersey 3–1 in Game 7, and captain Joe Sakic handed the Cup straight to Ray Bourque, who had waited 22 seasons for it. In Game 2 of the 2022 Final the Avalanche crushed Tampa Bay 7–0 here.",
@@ -180,8 +180,8 @@ DETAILS = {
             "1998年6月14日NBA總決賽第六戰，麥可喬丹在此投進奪冠致勝球。2002年冬奧花式滑冰與短道競速也在此舉行，澳洲選手Steven Bradbury因對手全數摔倒意外摘金。2024年10月8日猶他隊史首戰，以5比2擊敗芝加哥黑鷹。",
         ),
         (
-            "The club took over the Arizona Coyotes' roster in 2024 and played one season as the Utah Hockey Club before fans chose the name Utah Mammoth. The Mammoth won their first home playoff game 4–2 over Vegas on 24 April 2026.",
-            "球隊2024年承接亞利桑那土狼的球員陣容，首季暫稱猶他冰球俱樂部，經球迷票選後，2025年定名猶他猛獁（Utah Mammoth）。2026年4月24日隊史首場主場季後賽，猛獁4比2擊敗維加斯黃金騎士。",
+            "The club took over the Arizona Coyotes' roster in 2024 and played one season as the Utah Hockey Club before fans voted the permanent name Utah Mammoth in May 2025.",
+            "球隊2024年承接亞利桑那土狼陣容，首季暫稱猶他冰球俱樂部；2025年5月經球迷票選定名猶他猛獁（Utah Mammoth）。",
         ),
         (
             "TRAX light rail stops at the door, and the Green Line runs direct from the airport in about 20 minutes. Temple Square is a five-minute walk; check which entrances are open during construction.",

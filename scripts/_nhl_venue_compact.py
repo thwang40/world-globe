@@ -26,8 +26,8 @@ DETAILS = {
             "1993年6月22日動工，距加拿大人在蒙特婁論壇球場（Montreal Forum）奪下隊史第24座史丹利盃僅約兩週。新館於1996年3月16日啟用，接替論壇球場，初名莫森中心（Molson Centre），首戰以4比2擊敗紐約遊騎兵。2002年由加拿大貝爾取得冠名權，改稱貝爾中心。",
         ),
         (
-            "A local consortium designed the three-tier bowl, pitching the stands steeply for better sight lines: red seats in the 100s, a club level between two rings of boxes, and the 300s on top. Periods still end with an old-style siren carried over from the Forum, a feature shared only with Boston's TD Garden. A CA$100 million refurbishment announced in 2015 replaced every seat.",
-            "由蒙特婁在地團隊設計，三層看台坡度陡、視線佳：下層100區為紅色座椅，中層俱樂部席夾在兩圈包廂之間，上層為300區。每節結束響起的不是喇叭，而是從論壇球場沿用的老式警笛，全聯盟只有這裡與波士頓TD花園保留。2015年公開的1億加幣翻修計畫更換了全館座椅。",
+            "A local consortium designed the three-tier bowl with steep sight lines: red seats in the 100-level, a club level between suite rings, and an upper 300 deck.",
+            "由蒙特婁在地團隊設計三層碗形看台，坡度陡、視線佳：下層100區為紅色座椅，中層俱樂部席夾在包廂之間，上層為300區。",
         ),
         (
             "On 26 April 2010 Jaroslav Halák stopped 53 shots in a 4–1 Game 6 win over top-seeded Washington, and Montreal took the series two nights later. On 24 June 2021, Saint-Jean-Baptiste Day, Artturi Lehkonen's overtime goal eliminated Vegas and sent the Canadiens to their first Final since 1993. Josh Anderson won Game 4 of that Final in overtime here on 5 July, the only game Montreal took from Tampa Bay.",

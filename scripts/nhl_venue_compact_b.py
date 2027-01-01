@@ -149,8 +149,8 @@ DETAILS = {
             "冰球座位18,680席，隔壁就是北卡州大的Carter–Finley美式足球場。館外停車場寬廣，賽前烤肉聚會盛行，在NHL相當少見。",
         ),
         (
-            "On 19 June 2006 the Hurricanes beat Edmonton 3–1 in Game 7 for the first Stanley Cup in team history and North Carolina's first major professional title. The Final came back in 2026; Carolina won its second Cup that year, clinching in Las Vegas.",
-            "2006年6月19日總決賽第七戰，風暴3比1擊敗艾德蒙頓油人，奪下隊史首冠，也是北卡羅來納州第一座大聯盟職業冠軍。2026年總決賽再度在此開打，球隊最後於客場拉斯維加斯拿下第二座史丹利盃。",
+            "On 19 June 2006 the Hurricanes beat Edmonton 3–1 in Game 7 for the first Stanley Cup in team history and North Carolina's first major professional title.",
+            "2006年6月19日總決賽第七戰，風暴3比1擊敗艾德蒙頓油人，奪下隊史首冠，也是北卡羅來納州第一座大聯盟職業冠軍。",
         ),
         (
             "The franchise moved from Hartford in 1997. Since 2018–19 the players have celebrated home wins with the Storm Surge, a choreographed routine that one television critic mocked and fans embraced.",
