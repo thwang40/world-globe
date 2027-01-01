@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-melbourne-rectangular-stadium",
+  "nameZh": "墨爾本矩形球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Announced April 2006 to replace Olympic Park; opened May 2010 as Melbourne's first large rectangular stadium",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "Cox Architecture bioframe geodesic dome roof; 30,050 capacity",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "2015 Asian Cup opening ceremony and Australia v Kuwait; 2023 Women's World Cup",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "Home of Melbourne Victory and Melbourne City",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "Known as AAMI Park",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "In the Melbourne Sports and Entertainment Precinct",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "Foundations allow 50,000 but roof does not; training and office facilities",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    },
+    {
+      "text": "5 August 2010: Heart 0-1 Central Coast, 11,050",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Rectangular_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Melbourne had no large purpose-built rectangular ground until this stadium, now branded AAMI Park, opened in 2010 in place of the athletics stadium at Olympic Park.",
+      "zh": "在墨爾本矩形球場2010年啟用前，墨爾本沒有大型的矩形專用球場，英式足球多借用附跑道的奧林匹克公園；新場現以AAMI Park為贊助名稱。"
+    },
+    "architecture": {
+      "en": "Cox Architecture's Bioframe design wraps much of the seating in a geodesic dome roof that still lets light reach the pitch. It holds 30,050. Its foundations would allow growth to 50,000, but the roof would not without major work, and the building also houses club training and office space.",
+      "zh": "Cox Architecture以「Bioframe」概念設計，網格穹頂覆蓋大部分看臺又讓光線照進草皮，可容納30,050人。地基預留擴建至50,000人的可能，但受屋頂設計限制須大幅施工；場館內也設有球隊訓練設施與辦公室。"
+    },
+    "moments": {
+      "en": "It staged the opening ceremony and opening match of the 2015 AFC Asian Cup, Australia against Kuwait, and six matches at the 2023 Women's World Cup. The first A-League match, on 5 August 2010, drew 11,050 as the new Melbourne Heart lost 1-0 to Central Coast.",
+      "zh": "2015年亞足聯亞洲盃開幕式與揭幕戰澳洲對科威特在此舉行，2023年女足世界盃也有六場比賽。2010年8月5日首場澳足甲級聯賽，新軍墨爾本之心在11,050人面前0比1負於中岸水手。"
+    },
+    "homeTeam": {
+      "en": "Melbourne Victory and Melbourne City both play here, as do the Melbourne Storm rugby league side.",
+      "zh": "墨爾本勝利與墨爾本城兩隊在此主場出賽，聯盟式橄欖球墨爾本風暴隊亦同場。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Melbourne Sports and Entertainment Precinct beside the city centre.",
+      "zh": "球場位於市中心旁的墨爾本運動娛樂園區內。"
+    }
+  },
+  "nameZhAliases": [
+    "墨爾本矩形",
+    "在墨爾本矩形球場"
+  ]
+}

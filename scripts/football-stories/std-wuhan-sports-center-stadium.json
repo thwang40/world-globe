@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-wuhan-sports-center-stadium",
+  "nameZh": "武漢體育中心",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wuhan_Sports_Center",
+    "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%BC%A2%E9%AB%94%E8%82%B2%E4%B8%AD%E5%BF%83"
+  ],
+  "claims": [
+    {
+      "text": "Completed 2002 in Zhuankou, all-seated",
+      "url": "https://en.wikipedia.org/wiki/Wuhan_Sports_Center"
+    },
+    {
+      "text": "Main stadium 56,201 seats with underfloor heating and sprinklers; Mondo track",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%BC%A2%E9%AB%94%E8%82%B2%E4%B8%AD%E5%BF%83"
+    },
+    {
+      "text": "2007 Women's World Cup; sole venue of the 2015 EAFF East Asian Cup final round; 2015 Asian Athletics Championships",
+      "url": "https://en.wikipedia.org/wiki/Wuhan_Sports_Center"
+    },
+    {
+      "text": "Served as a makeshift hospital in 2020, treating 1,056 patients",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%BC%A2%E9%AB%94%E8%82%B2%E4%B8%AD%E5%BF%83"
+    },
+    {
+      "text": "Home of Wuhan Three Towns; Wuhan Zall played here",
+      "url": "https://en.wikipedia.org/wiki/Wuhan_Sports_Center"
+    },
+    {
+      "text": "58 Checheng North Road, Zhuankou, Caidian District",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%BC%A2%E9%AB%94%E8%82%B2%E4%B8%AD%E5%BF%83"
+    },
+    {
+      "text": "Complex includes training fields, 13,000-seat arena and swimming hall",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%BC%A2%E9%AB%94%E8%82%B2%E4%B8%AD%E5%BF%83"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Wuhan Sports Center stadium in Zhuankou was completed in 2002. During the COVID-19 outbreak in early 2020 it was turned into a temporary hospital that treated 1,056 patients. The wider complex also includes training pitches, an indoor arena and a swimming hall.",
+      "zh": "武漢體育中心位於沌口，2002年建成；2020年初新冠疫情期間改作方艙醫院，累計收治病患1,056人。整個體育中心另有訓練場、1.3萬座體育館與游泳館，2002年以來舉辦過多場大型賽事與演唱會。"
+    },
+    "architecture": {
+      "en": "The all-seated main stadium has a heated, automatically irrigated natural-grass pitch inside an eight-lane athletics track.",
+      "zh": "主體育場全為座席，天然草皮設有地下供熱與自動噴灌系統，外圍為8道400公尺跑道。"
+    },
+    "moments": {
+      "en": "It was a venue of the 2007 FIFA Women's World Cup, the sole stage for the finals of the 2015 East Asian Cup and the host of the 2015 Asian Athletics Championships.",
+      "zh": "2007年女足世界盃、2015年東亞盃決賽階段與2015年亞洲田徑錦標賽都曾在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Wuhan Three Towns are the current tenants; Wuhan Zall played here before them.",
+      "zh": "武漢三鎮以此為主場，先前武漢卓爾也曾使用。"
+    },
+    "visiting": {
+      "en": "The complex is at 58 Checheng North Road, Zhuankou, in Caidian District.",
+      "zh": "體育中心位於蔡甸區沌口街道車城北路58號。"
+    }
+  },
+  "nameZhAliases": [
+    "武漢體育中心位於沌口"
+  ]
+}

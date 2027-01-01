@@ -1,0 +1,55 @@
+{
+  "stadiumId": "std-newcastle-international-sports-centre",
+  "nameZh": "紐卡索國際體育中心",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+  ],
+  "claims": [
+    {
+      "text": "Work began December 1967; opened by Queen Elizabeth II on 10 April 1970",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "Originally oval; converted to rectangle after the Knights' 1986 lease",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "2018 A-League Grand Final; 2015 Asian Cup semi-final and third place match",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "33,000 capacity, 23,000 seated",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "Home of Newcastle Jets since 2005",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "Nearest station Broadmeadow; matchday shuttle from Queens Wharf",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Newcastle's International Sports Centre stadium in New Lambton was opened by Queen Elizabeth II on 10 April 1970. Its playing field was originally oval and was made rectangular after the Newcastle Knights took a lease in 1986.",
+      "zh": "紐卡索國際體育中心位於New Lambton，1970年4月10日由英女王伊莉莎白二世揭幕；原為橢圓形場地，1986年紐卡索騎士隊承租後改為矩形。"
+    },
+    "architecture": {
+      "en": "Successive upgrades took capacity to about 33,000, of which 23,000 are seated, including the Andrew Johns Stand on the eastern side.",
+      "zh": "歷次擴建後容量約33,000人，其中23,000席為座位；東看臺以傳奇球員Andrew Johns命名。"
+    },
+    "moments": {
+      "en": "It hosted the 2015 Asian Cup semi-final between Australia and the United Arab Emirates and the third-place match, as well as the 2018 A-League Grand Final.",
+      "zh": "2015年亞足聯亞洲盃澳洲對阿拉伯聯合大公國的準決賽與季軍戰在此舉行，2018年澳足甲級聯賽總決賽也在本場。"
+    },
+    "homeTeam": {
+      "en": "Newcastle Jets have played here since the A-League began in 2005; the Knights are the rugby league tenants.",
+      "zh": "紐卡索噴射機自2005年聯賽開打起便以此為主場，紐卡索騎士隊則是聯盟式橄欖球的使用者。"
+    },
+    "visiting": {
+      "en": "Broadmeadow is the nearest railway station, and a shuttle runs from Queens Wharf on match days.",
+      "zh": "最近的火車站為Broadmeadow，比賽日另有自Queens Wharf出發的接駁車。"
+    }
+  }
+}

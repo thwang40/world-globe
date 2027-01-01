@@ -1,0 +1,13 @@
+{
+  "std-fu-jen-catholic-university-stadium": { "opened": null, "surface": "artificial" },
+  "std-taiyuan-football-field": { "surface": "artificial" },
+  "std-ming-chuan-university": { "opened": null },
+  "std-national-taiwan-sport-university": { "opened": 2014 },
+  "std-kaohsiung-nanzih-football-stadium": { "opened": 2022 },
+  "std-edion-peace-wing-hiroshima": { "opened": 2024 },
+  "std-sydney-football-stadium-2022": { "opened": 2022 },
+  "std-qingdao-youth-football-stadium": { "opened": 2023 },
+  "std-shenzhen-sports-center-stadium": { "opened": 2025 },
+  "std-shanghai-stadium": { "capacity": 72000 },
+  "std-king-khalid-sport-city-stadium": { "capacity": 12000 }
+}

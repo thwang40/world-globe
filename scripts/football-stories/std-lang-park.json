@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-lang-park",
+  "nameZh": "布里斯本體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lang_Park"
+  ],
+  "claims": [
+    {
+      "text": "Site of the North Brisbane Cemetery, Brisbane's main cemetery until 1875",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "Established as Lang Park in 1914",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "2003 redevelopment raised capacity to 52,500; rectangular all-seater",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "Nicknamed the Cauldron; hosted the first State of Origin match",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "2011 A-League Grand Final: Brisbane Roar scored twice in the last five minutes against Central Coast before over 50,000",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "Venue for 2015 Asian Cup and 2023 Women's World Cup; set to host the 2032 Olympic football final",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "Home of Brisbane Roar since 2005",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    },
+    {
+      "text": "Walkways to Milton station; bus station under the concourse on matchdays",
+      "url": "https://en.wikipedia.org/wiki/Lang_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lang Park in Milton was laid out on the old North Brisbane Cemetery and named as a recreation ground in 1914. It later became Queensland rugby league's stronghold, nicknamed the Cauldron.",
+      "zh": "布里斯本體育場（Lang Park）位於Milton區，原是北布里斯本公墓用地，1914年闢為休閒運動場；日後成為昆士蘭聯盟式橄欖球重鎮，有「大鍋爐」之稱。"
+    },
+    "architecture": {
+      "en": "A major redevelopment in 2003 turned it into an all-seated rectangular stadium for 52,500, with the stands tight around the pitch.",
+      "zh": "2003年完成的大改建使其成為52,500席的全座位矩形球場，看臺緊貼場邊。"
+    },
+    "moments": {
+      "en": "In the 2011 A-League Grand Final, Brisbane Roar scored twice in the last five minutes to draw level with Central Coast in front of more than 50,000. It also hosted the 2015 Asian Cup and eight matches of the 2023 Women's World Cup, and is due to stage the 2032 Olympic football final.",
+      "zh": "2011年澳足甲級聯賽總決賽，布里斯本獅吼在最後五分鐘連進兩球追平中岸水手，超過5萬人見證。球場也舉辦過2015年亞洲盃與2023年女足世界盃，2032年奧運足球決賽預定在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Brisbane Roar have played here since 2005, sharing the ground with the Broncos, the Dolphins and the Queensland Reds.",
+      "zh": "布里斯本獅吼自2005年起以此為主場，與野馬隊、海豚隊及昆士蘭紅人隊共用。"
+    },
+    "visiting": {
+      "en": "Pedestrian links lead from Milton railway station and the city centre, and shuttle buses use a bus station under the concourse on matchdays.",
+      "zh": "可從Milton火車站或市中心沿人行通道步行前往；比賽日接駁巴士直接駛入看臺下方的巴士站。"
+    }
+  },
+  "nameZhAliases": [
+    "布里斯本"
+  ]
+}

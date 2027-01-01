@@ -1,0 +1,52 @@
+{
+  "stadiumId": "std-anyang-stadium",
+  "nameZh": "安養綜合運動場",
+  "sources": [
+    "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5",
+    "https://en.wikipedia.org/wiki/Anyang_Sports_Complex"
+  ],
+  "claims": [
+    {
+      "text": "Opened 30 June 1986 with 17,143 seats",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Home of Anyang LG Cheetahs until 2004",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "FC Anyang's home since 2013",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Multi-purpose stadium within the Anyang Sports Complex",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Sports_Complex"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Anyang Stadium opened in 1986 and was the home of the Anyang LG Cheetahs until they moved to Seoul in 2004. FC Anyang have played there since their founding in 2013.",
+      "zh": "安養綜合運動場1986年啟用，安養LG獵豹2004年遷往首爾前以此為主場；2013年成立的FC安養接續在此出賽。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "安養綜合",
+    "安養"
+  ]
+}

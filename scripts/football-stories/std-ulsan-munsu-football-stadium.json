@@ -1,0 +1,72 @@
+{
+  "stadiumId": "std-ulsan-munsu-football-stadium",
+  "nameZh": "蔚山文殊足球競技場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium",
+    "https://zh.wikipedia.org/wiki/%E8%94%9A%E5%B1%B1%E6%96%87%E6%AE%8A%E8%B6%B3%E7%90%83%E7%AB%B6%E6%8A%80%E5%A0%B4",
+    "https://ko.wikipedia.org/wiki/%EC%9A%B8%EC%82%B0%EB%AC%B8%EC%88%98%EC%B6%95%EA%B5%AC%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+  ],
+  "claims": [
+    {
+      "text": "Built 18 December 1998 to 28 April 2001 at 151.4 billion won",
+      "url": "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium"
+    },
+    {
+      "text": "Exterior evokes the city's symbolic crane; steelwork recalls the Bangudae whale carvings; floodlights styled on a Silla crown",
+      "url": "https://zh.wikipedia.org/wiki/%E8%94%9A%E5%B1%B1%E6%96%87%E6%AE%8A%E8%B6%B3%E7%90%83%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Named after Munsu mountain",
+      "url": "https://zh.wikipedia.org/wiki/%E8%94%9A%E5%B1%B1%E6%96%87%E6%AE%8A%E8%B6%B3%E7%90%83%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "2002 matches: Uruguay 1-2 Denmark, Brazil 2-1 Turkey, Germany 1-0 USA",
+      "url": "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium"
+    },
+    {
+      "text": "Home of Ulsan HD since 2001",
+      "url": "https://en.wikipedia.org/wiki/Ulsan_Munsu_Football_Stadium"
+    },
+    {
+      "text": "First Korean World Cup venue completed; opened 28 April 2001 v Botafogo",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%B8%EC%82%B0%EB%AC%B8%EC%88%98%EC%B6%95%EA%B5%AC%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Roof covers 87% of seats; nicknamed Big Crown",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%B8%EC%82%B0%EB%AC%B8%EC%88%98%EC%B6%95%EA%B5%AC%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "2001 Confederations Cup and 2002 Asian Games football",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%B8%EC%82%B0%EB%AC%B8%EC%88%98%EC%B6%95%EA%B5%AC%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Within Ulsan Sports Park",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%B8%EC%82%B0%EB%AC%B8%EC%88%98%EC%B6%95%EA%B5%AC%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ulsan Munsu Football Stadium, named after Mount Munsu, was built between December 1998 and April 2001 at a cost of 151.4 billion won for the 2002 World Cup. It was the first of Korea's World Cup grounds to be ready, opening on 28 April 2001 with a match against Brazil's Botafogo. It stands within Ulsan Sports Park.",
+      "zh": "蔚山文殊足球競技場得名於文殊山，1998年12月至2001年4月為2002年世界盃興建，耗資1,514億韓元。它是韓國世界盃球場中最早啟用的一座，2001年4月28日以對巴西博塔弗戈隊的比賽揭幕。球場座落於蔚山體育公園內。"
+    },
+    "architecture": {
+      "en": "The exterior draws on the crane, Ulsan's symbolic bird; the steel frame recalls the whale carvings of the Bangudae petroglyphs, and the floodlight tops evoke a Silla royal crown. The roof covers 87 percent of the seats, and the crown-like columns have earned the ground the nickname Big Crown.",
+      "zh": "外觀以蔚山市鳥鶴為意象，鋼架仿盤龜臺巖刻畫中的鯨魚骨架，夜間照明塔頂端則參考新羅王冠造型。屋頂覆蓋全場87%的座席，王冠般的立柱讓球場有了「Big Crown」的別稱。"
+    },
+    "moments": {
+      "en": "The 2002 World Cup brought Brazil's 2-1 win over Turkey and Germany's 1-0 quarter-final victory over the United States, as well as Denmark's 2-1 defeat of Uruguay. It also hosted matches at the 2001 Confederations Cup and the 2002 Asian Games.",
+      "zh": "2002年世界盃在此上演巴西2比1逆轉土耳其、丹麥2比1勝烏拉圭，以及八強戰德國1比0擊敗美國。2001年洲際國家盃與2002年亞運足球賽事也曾在此進行。"
+    },
+    "homeTeam": {
+      "en": "Ulsan HD have used it as their home since it opened.",
+      "zh": "蔚山HD自球場啟用起便以此為主場。"
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "蔚山文殊足球"
+  ]
+}

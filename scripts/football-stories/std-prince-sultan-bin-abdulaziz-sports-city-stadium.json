@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-prince-sultan-bin-abdulaziz-sports-city-stadium",
+  "nameZh": "蘇丹親王體育城球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Also known as Al-Mahalah Stadium, in Abha",
+      "url": "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+    },
+    {
+      "text": "Named after former Crown Prince Sultan bin Abdulaziz",
+      "url": "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+    },
+    {
+      "text": "Home ground of Abha and Damac",
+      "url": "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+    },
+    {
+      "text": "Has staged International Friendship Tournament editions",
+      "url": "https://en.wikipedia.org/wiki/Prince_Sultan_bin_Abdulaziz_Sports_City_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Prince Sultan bin Abdulaziz Sports City Stadium in Abha, also called Al-Mahalah Stadium, is named after a former crown prince. Abha and Damac share it as their home ground.",
+      "zh": "蘇丹親王體育城球場位於艾卜哈，又稱Al-Mahalah球場，以前王儲蘇丹·本·阿卜杜勒阿齊茲親王命名，艾卜哈與達馬克兩隊在此主場出賽。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "蘇丹親王體育城"
+  ]
+}

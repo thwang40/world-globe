@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-hindmarsh-stadium",
+  "nameZh": "海馬許體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Site was Hindmarsh Oval, home of the Hindmarsh Cricket Club from 1857 and West Torrens football club",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "Became rectangular in 1960; almost exclusively soccer since",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "Near-complete rebuild for 2000 Olympic football; Italy 1-1 Nigeria drew 18,340",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "2008 AFC Champions League final second leg: Adelaide 0-2 Gamba Osaka, 17,000",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "Five matches of the 2023 Women's World Cup",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "Home of Adelaide United since 2003; Coopers naming since 2010",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    },
+    {
+      "text": "In the suburb of Hindmarsh",
+      "url": "https://en.wikipedia.org/wiki/Hindmarsh_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Hindmarsh Stadium stands on the old Hindmarsh Oval, a cricket and Australian rules ground. The Soccer Association leased it, and it became a rectangular soccer ground in 1960.",
+      "zh": "海馬許體育場的前身是板球與澳式足球使用的Hindmarsh Oval，足球協會承租後於1960年改為矩形球場，從此幾乎專供足球使用。"
+    },
+    "architecture": {
+      "en": "It was almost entirely rebuilt for the 2000 Olympics, with a longer pitch, four new light towers and seats replacing the old terraces.",
+      "zh": "為迎接2000年雪梨奧運足球賽事，球場幾乎全面重建：加長場地、換裝四座新燈塔，並以座席取代舊有站席。"
+    },
+    "moments": {
+      "en": "Italy and Nigeria drew 1-1 before 18,340 at the 2000 Olympics. In 2008 it held the second leg of the AFC Champions League final, where Adelaide became the first Australian club to reach that stage before losing to Gamba Osaka, and it staged five matches of the 2023 Women's World Cup.",
+      "zh": "2000年奧運義大利1比1戰平奈及利亞，18,340人進場。2008年亞冠決賽次回合在此舉行，阿德雷德聯成為首支打進決賽的澳洲球隊，最終不敵大阪飛腳；2023年女足世界盃也有五場在此。"
+    },
+    "homeTeam": {
+      "en": "Adelaide United have been based here since their formation in 2003; the brewer Coopers has held naming rights since 2010.",
+      "zh": "阿德雷德聯自2003年成軍起以此為主場，在地釀酒商Coopers自2010年起取得冠名權。"
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "海馬許"
+  ]
+}

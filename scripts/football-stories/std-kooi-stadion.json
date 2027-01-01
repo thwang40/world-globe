@@ -33,7 +33,7 @@
   "sections": {
     "history": {
       "en": "SC Cambuur played at the Cambuurstadion from the club’s founding in 1964. Plans for a new ground behind the WTC Expo were first presented in 2013, and construction began in June 2022.",
-      "zh": "庫伊球場——Kooi Stadion——甘堡爾自1964年建隊起使用舊 Cambuur 球場。2013年首度提出在 WTC 展覽館後方建新場，2022年6月動工。"
+      "zh": "庫伊球場甘堡爾自1964年建隊起使用舊 Cambuur 球場。2013年首度提出在 WTC 展覽館後方建新場，2022年6月動工。"
     },
     "architecture": {
       "en": "The stadium is part of the Elfstedenpark area development and holds 15,000, half as many again as the old ground.",
@@ -45,7 +45,7 @@
     },
     "homeTeam": {
       "en": "SC Cambuur play their home games here, hoping the larger ground will underpin a stable place in the Eredivisie.",
-      "zh": "SC甘堡爾以此為主場，期望更大的舞臺能支撐球隊在荷甲站穩腳步。"
+      "zh": "庫伊球場甘堡爾以此為主場，期望更大的舞臺能支撐球隊在荷甲站穩腳步。"
     },
     "visiting": {
       "en": "The stadium is in Leeuwarden, the capital of Friesland, in the Elfstedenpark development near the WTC Expo.",
@@ -54,6 +54,7 @@
   },
   "nameZh": "庫伊球場",
   "nameZhAliases": [
-    "庫伊"
+    "庫伊",
+    "庫伊球場甘堡爾自"
   ]
 }

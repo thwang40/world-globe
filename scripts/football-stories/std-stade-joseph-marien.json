@@ -32,7 +32,7 @@
   "sections": {
     "history": {
       "en": "Construction in Duden Park began in 1915, during the First World War, and the stadium opened on 14 September 1919. It hosted football at the 1920 Antwerp Olympics.",
-      "zh": "約瑟夫·馬連球場——Joseph Marien Stadium——杜登公園內的球場1915年一戰期間動工，1919年9月14日啟用，1920年安特衛普奧運足球賽事亦在此舉行。"
+      "zh": "約瑟夫·馬連球場杜登公園內的球場1915年一戰期間動工，1919年9月14日啟用，1920年安特衛普奧運足球賽事亦在此舉行。"
     },
     "architecture": {
       "en": "Architect Albert Callewaert’s 1926 renovation gave the ground an Art Deco façade with bas-reliefs by Oscar De Clercq, one of its treasured features.",
@@ -54,7 +54,6 @@
   "nameZh": "約瑟夫·馬連球場",
   "nameZhAliases": [
     "約瑟夫·馬連",
-    "約瑟夫",
-    "馬連球場"
+    "約瑟夫"
   ]
 }

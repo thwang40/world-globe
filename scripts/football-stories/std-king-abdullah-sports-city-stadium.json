@@ -1,0 +1,64 @@
+{
+  "stadiumId": "std-king-abdullah-sports-city-stadium",
+  "nameZh": "阿卜杜拉國王體育城",
+  "sources": [
+    "https://en.wikipedia.org/wiki/King_Abdullah_Sports_City_Stadium",
+    "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9_(%D8%AC%D8%AF%D8%A9)"
+  ],
+  "claims": [
+    {
+      "text": "Opened 1 May 2014 with the King's Cup final: Al-Shabab beat Al-Ahli 3-0 before 62,241",
+      "url": "https://en.wikipedia.org/wiki/King_Abdullah_Sports_City_Stadium"
+    },
+    {
+      "text": "Built by BESIX and Al-Muhaidib Contracting; Arup Associates architects",
+      "url": "https://en.wikipedia.org/wiki/King_Abdullah_Sports_City_Stadium"
+    },
+    {
+      "text": "Pitch is seeded paspalum turf",
+      "url": "https://en.wikipedia.org/wiki/King_Abdullah_Sports_City_Stadium"
+    },
+    {
+      "text": "Hosted 2023 FIFA Club World Cup matches and the 2024-25 AFC Champions League Elite final",
+      "url": "https://en.wikipedia.org/wiki/King_Abdullah_Sports_City_Stadium"
+    },
+    {
+      "text": "Set to host 2027 AFC Asian Cup and 2034 FIFA World Cup matches",
+      "url": "https://en.wikipedia.org/wiki/King_Abdullah_Sports_City_Stadium"
+    },
+    {
+      "text": "Nicknamed the Shining Jewel; located north of King Abdulaziz International Airport",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9_(%D8%AC%D8%AF%D8%A9)"
+    },
+    {
+      "text": "Omar Al Somah scored the ground's first hat-trick on 16 August 2014",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9_(%D8%AC%D8%AF%D8%A9)"
+    },
+    {
+      "text": "About 30 km north of downtown Jeddah",
+      "url": "https://en.wikipedia.org/wiki/King_Abdullah_Sports_City_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "King Abdullah Sports City Stadium, named after King Abdullah, opened on 1 May 2014 with the King's Cup final, in which Al-Shabab upset Jeddah's Al-Ahli 3-0 before 62,241 spectators. The King attended with the future King Salman.",
+      "zh": "阿卜杜拉國王體育城以時任國王阿卜杜拉命名，2014年5月1日以國王盃決賽揭幕，利雅德青年在62,241名觀眾面前以3比0爆冷擊敗地主吉達國民。阿卜杜拉國王與當時的王儲薩勒曼親自出席。"
+    },
+    "architecture": {
+      "en": "Arup Associates designed the stadium and a BESIX and Al-Muhaidib joint venture built it. It is a football-only bowl without a running track, nicknamed the Shining Jewel, with a paspalum grass pitch.",
+      "zh": "球場由Arup Associates設計，比利時BESIX與Al-Muhaidib營造公司合資承建。場內不設田徑跑道，是純足球場格局，暱稱「閃耀寶石」，球場草皮採用海雀稗草種。"
+    },
+    "moments": {
+      "en": "Al-Ahli forward Omar Al Somah scored the ground's first hat-trick in August 2014. The stadium later hosted the 2023 FIFA Club World Cup and the final of the 2024-25 AFC Champions League Elite, and is listed for the 2027 AFC Asian Cup and the 2034 World Cup.",
+      "zh": "2014年8月16日，吉達國民前鋒歐瑪爾·蘇馬（Omar Al Somah）踢出本場首個帽子戲法。此後這裡舉辦過2023年世界冠軍球隊盃與2024–25球季亞冠菁英聯賽決賽，並列入2027年亞足聯亞洲盃及2034年世界盃比賽場地。"
+    },
+    "homeTeam": {
+      "en": "Jeddah rivals Al-Ahli and Al-Ittihad both use the stadium, and the Saudi national team plays selected matches here.",
+      "zh": "吉達兩大勁旅吉達國民與吉達聯合皆以此為主場，沙烏地阿拉伯國家隊也安排部分比賽在此舉行。"
+    },
+    "visiting": {
+      "en": "The sports city lies roughly 30 kilometres north of downtown Jeddah, beyond King Abdulaziz International Airport, so allow extra travel time from the old city.",
+      "zh": "體育城位於吉達市中心以北約30公里、阿卜杜勒阿齊茲國王國際機場以北，從老城區前往需預留較長車程。"
+    }
+  }
+}

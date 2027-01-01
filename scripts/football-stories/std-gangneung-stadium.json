@@ -1,0 +1,52 @@
+{
+  "stadiumId": "std-gangneung-stadium",
+  "nameZh": "江陵HIGH1競技場",
+  "sources": [
+    "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%A6%89%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5",
+    "https://en.wikipedia.org/wiki/Gangneung_HIGH1_ARENA"
+  ],
+  "claims": [
+    {
+      "text": "Multi-purpose stadium inside Gangneung Olympic Park",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%A6%89%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Opened 1984",
+      "url": "https://en.wikipedia.org/wiki/Gangneung_HIGH1_ARENA"
+    },
+    {
+      "text": "Used by Gangwon FC; branded Gangneung HIGH1 Arena since June 2025",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%A6%89%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Renovated for the 2015 National Sports Festival",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%A6%89%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The athletics stadium in Gangneung Olympic Park opened in 1984 and was remodelled for the 2015 National Sports Festival. Gangwon FC use it under the name Gangneung HIGH1 Arena.",
+      "zh": "江陵HIGH1競技場即江陵綜合運動場，位於江陵奧林匹克公園內，1984年啟用、2015年為全國體育大會翻修；江原FC在此出賽。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "江陵HIGH1",
+    "江陵"
+  ]
+}

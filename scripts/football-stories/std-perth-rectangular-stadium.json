@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-perth-rectangular-stadium",
+  "nameZh": "伯斯矩形體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Land sold by William Loton to the City of Perth in 1904 as Loton Park",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Perth Oval, home of East Perth from 1910 to 2003",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Converted to rectangular field in 2004; about 20,500 capacity; HBF naming from 2021",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Standing terrace at the northern end called The Shed",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "2015: Australia 5-0 Bangladesh before 19,495",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "2023 Women's World Cup and 2026 Women's Asian Cup venue",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Perth Glory since 1996",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    },
+    {
+      "text": "Near the central business district; Claisebrook station",
+      "url": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The land was a lake-side paddock sold to the City of Perth in 1904 for public recreation. As Perth Oval it housed East Perth's Australian rules team from 1910 to 2003 before being rebuilt as a rectangular ground in 2004.",
+      "zh": "伯斯矩形體育場用地原是湖畔牧場，1904年售予伯斯市作為公共休憩用地；作為Perth Oval時期，1910至2003年是East Perth澳式足球隊主場，2004年改建為矩形球場，現稱HBF Park。"
+    },
+    "architecture": {
+      "en": "It holds about 20,500 and is unusual among modern Australian grounds for its standing terrace, The Shed, at the northern end. The heritage-listed white gates from the 1930s still stand.",
+      "zh": "容量約20,500人，北端保留名為「The Shed」的站席看臺，在現代澳洲球場中少見；1930年代的白色大門列為文化資產。"
+    },
+    "moments": {
+      "en": "In 2015 the Socceroos returned to Perth after ten years to beat Bangladesh 5-0 before 19,495, and the ground later hosted the 2023 Women's World Cup and the 2026 Women's Asian Cup.",
+      "zh": "2015年澳洲國家隊睽違十年重返伯斯，在19,495人面前以5比0大勝孟加拉；此後舉辦2023年女足世界盃與2026年女足亞洲盃。"
+    },
+    "homeTeam": {
+      "en": "Perth Glory have played here since joining the old National Soccer League in 1996.",
+      "zh": "伯斯光榮自1996年加入舊全國足球聯賽起便以此為主場。"
+    },
+    "visiting": {
+      "en": "The stadium is close to the Perth central business district, with Claisebrook station nearby.",
+      "zh": "球場鄰近伯斯市中心商業區，可由Claisebrook火車站前往。"
+    }
+  },
+  "nameZhAliases": [
+    "伯斯矩形"
+  ]
+}

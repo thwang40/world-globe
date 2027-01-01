@@ -56,7 +56,7 @@
     },
     "homeTeam": {
       "en": "RB Leipzig play their Bundesliga home games here. Hallescher FC also borrowed it for a handful of matches in 2010–11 while their own ground was renovated.",
-      "zh": "RB 萊比錫在此進行德甲主場賽事。2010–11賽季，哈勒隊因主場整修也曾借用本場踢了幾場比賽。"
+      "zh": "萊比錫紅牛競技場萊比錫在此進行德甲主場賽事。2010–11賽季，哈勒隊因主場整修也曾借用本場踢了幾場比賽。"
     },
     "visiting": {
       "en": "The arena is in the Zentrum-Nordwest district of Leipzig, close to the city centre. Walking or local transport is a sensible way to arrive.",
@@ -65,6 +65,7 @@
   },
   "nameZh": "萊比錫紅牛競技場",
   "nameZhAliases": [
+    "萊比錫紅牛",
     "紅牛競技場",
     "萊比錫"
   ]

@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-al-hazem-club-stadium",
+  "nameZh": "哈澤姆球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium",
+    "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
+  ],
+  "claims": [
+    {
+      "text": "Multi-use stadium in Ar Rass used mostly for football",
+      "url": "https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium"
+    },
+    {
+      "text": "Built in 1982 on the order of the General Presidency of Youth Welfare",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
+    },
+    {
+      "text": "Stands expanded in 2018",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
+    },
+    {
+      "text": "Seats installed in 2020",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Al-Hazem Club Stadium in Ar Rass, Qassim, was built in 1982 for the General Presidency of Youth Welfare. Its stands were expanded in 2018 and fitted with seats from 2020.",
+      "zh": "哈澤姆球場位於卡西姆地區的拉斯（Ar Rass），1982年由當時的青年福利總署下令興建；看臺於2018年擴建，2020年起加裝座椅。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "哈澤姆"
+  ]
+}

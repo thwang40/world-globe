@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-king-khalid-sport-city-stadium",
+  "nameZh": "哈立德國王體育城球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/King_Khalid_Sports_City_Stadium",
+    "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9"
+  ],
+  "claims": [
+    {
+      "text": "Football stadium in Tabuk",
+      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sports_City_Stadium"
+    },
+    {
+      "text": "Seating capacity 12,000",
+      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sports_City_Stadium"
+    },
+    {
+      "text": "Part of King Khalid Sport City, with shaded stands and natural grass",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9"
+    },
+    {
+      "text": "Sport city also has a 500-seat theatre and a 25 m pool",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "King Khalid Sport City Stadium in Tabuk seats 12,000, with shaded stands overlooking a natural grass pitch. It is part of a sport city that also includes a theatre and a swimming pool.",
+      "zh": "哈立德國王體育城球場位於塔布克，設有12,000個座位與遮陽看臺，球場鋪設天然草皮；所在體育城另有劇場與游泳池等設施。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "哈立德國王體育城"
+  ]
+}

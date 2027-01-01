@@ -1,0 +1,68 @@
+{
+  "stadiumId": "std-kashima-soccer-stadium",
+  "nameZh": "鹿島足球場",
+  "sources": [
+    "https://ja.wikipedia.org/wiki/%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%AB%8B%E3%82%AB%E3%82%B7%E3%83%9E%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0",
+    "https://en.wikipedia.org/wiki/Kashima_Soccer_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Completed 1993 with about 15,000 seats, every seat roofed: Japan's first full-scale football-only stadium",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%AB%8B%E3%82%AB%E3%82%B7%E3%83%9E%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+    },
+    {
+      "text": "A roofed 15,000-seat ground was the condition for Sumitomo Metals' J. League entry",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%AB%8B%E3%82%AB%E3%82%B7%E3%83%9E%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+    },
+    {
+      "text": "Expanded to a two-tier, 41,800 capacity ground completed May 2001",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%AB%8B%E3%82%AB%E3%82%B7%E3%83%9E%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+    },
+    {
+      "text": "Hosted three 2002 World Cup group matches: Argentina 1-0 Nigeria, Germany 1-1 Ireland, Italy 1-2 Croatia",
+      "url": "https://en.wikipedia.org/wiki/Kashima_Soccer_Stadium"
+    },
+    {
+      "text": "Hosted football at the 2020 Olympics",
+      "url": "https://en.wikipedia.org/wiki/Kashima_Soccer_Stadium"
+    },
+    {
+      "text": "Designed with steep stands close to the pitch",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%AB%8B%E3%82%AB%E3%82%B7%E3%83%9E%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+    },
+    {
+      "text": "Kashima Antlers home; Mercari naming from 2025",
+      "url": "https://en.wikipedia.org/wiki/Kashima_Soccer_Stadium"
+    },
+    {
+      "text": "5 minutes' walk from Kashima Soccer Stadium station; highway buses from Tokyo",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8C%A8%E5%9F%8E%E7%9C%8C%E7%AB%8B%E3%82%AB%E3%82%B7%E3%83%9E%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "A roofed 15,000-seat ground was the condition set for Sumitomo Metals' team to join the new J. League, and Ibaraki Prefecture delivered it in 1993 as Japan's first full-scale football-only stadium. Today it is also called Mercari Stadium.",
+      "zh": "日本職業足球聯賽要求住友金屬球隊須備有1萬5千席、附屋頂的足球場才准加盟，茨城縣因此在1993年建成這座日本首座正式規格的足球專用場。鹿島足球場現以「Mercari Stadium」為贊助名稱。"
+    },
+    "architecture": {
+      "en": "For the 2002 World Cup the prefecture enlarged it into a two-tier ground holding about 41,800, work that finished in May 2001. The steep stands sit close to the pitch.",
+      "zh": "為迎接2002年世界盃，球場增建為雙層看臺、約41,800人的規模，工程於2001年5月完成；看臺坡度較陡、緊鄰場邊，觀賽視野佳。"
+    },
+    "moments": {
+      "en": "It staged three 2002 World Cup group matches: Argentina 1-0 Nigeria, Germany 1-1 Republic of Ireland and Italy 1-2 Croatia. Football at the Tokyo 2020 Olympics was also played here.",
+      "zh": "2002年世界盃三場分組賽在此舉行：阿根廷1比0勝奈及利亞、德國1比1平愛爾蘭、義大利1比2負克羅埃西亞。東京奧運足球賽事也選用本場。"
+    },
+    "homeTeam": {
+      "en": "Kashima Antlers have played here since the J. League began; their owner Mercari took the naming rights in 2025.",
+      "zh": "鹿島鹿角自J聯賽開幕便以此為主場，母公司Mercari於2025年取得冠名權。"
+    },
+    "visiting": {
+      "en": "Kashima Soccer Stadium station on the JR Kashima and Oarai-Kashima lines is a 5-minute walk away, and highway buses run from Tokyo Station.",
+      "zh": "JR鹿島線與鹿島臨海鐵道的鹿島足球場站步行約5分鐘；也有從東京車站出發、經鹿島神宮站的高速巴士直達球場前。"
+    }
+  },
+  "nameZhAliases": [
+    "鹿島足",
+    "鹿島足球場現以"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-fu-jen-catholic-university-stadium",
+  "nameZh": "輔仁大學足球場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
+  ],
+  "claims": [
+    {
+      "text": "Fu Jen University was founded in Beijing in 1925",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
+    },
+    {
+      "text": "Re-established in Taiwan with its campus in Xinzhuang from 1963",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
+    },
+    {
+      "text": "Football field converted from natural grass to FIFA two-star artificial turf",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
+    },
+    {
+      "text": "Hosted the 2017 Summer Universiade football final",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The football field at Fu Jen Catholic University's Xinzhuang campus has FIFA two-star certified artificial turf and hosted the 2017 Universiade football final. The university was founded in Beijing in 1925 and began teaching at Xinzhuang in 1963.",
+      "zh": "輔仁大學足球場位於新莊校區，已由天然草皮改建為國際足總二星認證人工草皮，承辦過2017年臺北世大運足球決賽。輔大1925年創校於北京，在臺復校後於1963年在新莊招收大學部學生。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "輔仁大學足"
+  ]
+}

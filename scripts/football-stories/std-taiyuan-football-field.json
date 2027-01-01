@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-taiyuan-football-field",
+  "nameZh": "臺中太原足球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Taiyuan_Football_Field",
+    "https://zh.wikipedia.org/wiki/%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%8E%9F%E8%B6%B3%E7%90%83%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Built by Taichung City Government in 2017, operated by National Taiwan University of Sport",
+      "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+    },
+    {
+      "text": "At 6-8 Jianjun 1st Street, Beitun District",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%8E%9F%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "FIFA two-star certified artificial turf",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%8E%9F%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "9 November 2019: Blue Whale's first ticketed match sold out with 600",
+      "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Taichung's Taiyuan Football Field in Beitun District was built in 2017 with FIFA two-star artificial turf. The women's side Taichung Blue Whale sold out its first ticketed match there, with 600 tickets, on 9 November 2019.",
+      "zh": "臺中太原足球場位於北屯區，2017年建成，鋪設國際足總二星認證人工草皮；2019年11月9日臺中藍鯨在此舉行隊史首場售票賽，600張票全數售出。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "臺中太原足"
+  ]
+}

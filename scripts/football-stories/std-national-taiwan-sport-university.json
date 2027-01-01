@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-national-taiwan-sport-university",
+  "nameZh": "國立體育大學田徑場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
+  ],
+  "claims": [
+    {
+      "text": "Athletics field construction began March 2011 and opened 13 May 2014",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
+    },
+    {
+      "text": "3,000-seat grandstand",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
+    },
+    {
+      "text": "Class 2 World Athletics certified",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
+    },
+    {
+      "text": "Hosted 2017 Universiade archery",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The National Taiwan Sport University athletics field in Guishan, Taoyuan, opened on 13 May 2014 with a 3,000-seat grandstand. It also hosted archery at the 2017 Universiade.",
+      "zh": "國立體育大學田徑場位於桃園市龜山區，2014年5月13日啟用，看臺可容3,000人；2017年臺北世大運射箭比賽曾在此舉行。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "stadiumId": "std-uvance-todoroki-stadium-by-fujitsu",
+  "nameZh": "等等力陸上競技場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Uvance_Todoroki_Stadium_by_Fujitsu",
+    "https://zh.wikipedia.org/wiki/%E7%AD%89%E7%AD%89%E5%8A%9B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4",
+    "https://ja.wikipedia.org/wiki/%E7%AD%89%E3%80%85%E5%8A%9B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Built 1962 in Todoroki Ryokuchi, Kawasaki",
+      "url": "https://en.wikipedia.org/wiki/Uvance_Todoroki_Stadium_by_Fujitsu"
+    },
+    {
+      "text": "Hosted Verdy Kawasaki, Toshiba and NKK until the early 2000s; 2007 IFAF World Championship",
+      "url": "https://en.wikipedia.org/wiki/Uvance_Todoroki_Stadium_by_Fujitsu"
+    },
+    {
+      "text": "3 December 2005: Gamba Osaka clinched their first J1 title here",
+      "url": "https://zh.wikipedia.org/wiki/%E7%AD%89%E7%AD%89%E5%8A%9B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Home of Kawasaki Frontale; Fujitsu naming from February 2024",
+      "url": "https://en.wikipedia.org/wiki/Uvance_Todoroki_Stadium_by_Fujitsu"
+    },
+    {
+      "text": "Closing October 2027 until about March 2030 to become a ball-sports stadium",
+      "url": "https://en.wikipedia.org/wiki/Uvance_Todoroki_Stadium_by_Fujitsu"
+    },
+    {
+      "text": "1.4 km (15 minutes) from Musashi-Nakahara; 20 minutes from Musashi-Kosugi",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AD%89%E3%80%85%E5%8A%9B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Todoroki Athletics Stadium was built in 1962 in Kawasaki's Todoroki Ryokuchi park and now carries the Fujitsu-sponsored name Uvance Todoroki Stadium. It is due to close in October 2027 to be rebuilt as a ball-sports stadium, reopening around 2030.",
+      "zh": "等等力陸上競技場1962年建於川崎市中原區的等等力綠地，現以富士通冠名的Uvance Todoroki Stadium稱呼。球場預定2027年10月起休館，改建為球技專用場，約2030年3月完工。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "Gamba Osaka clinched their first J1 title here on the final day of 2005, and the stadium staged the 2007 American football World Championship final.",
+      "zh": "2005年12月3日J1最終戰，大阪飛腳在此擊敗川崎前鋒，首度奪得J1冠軍；2007年美式足球世界錦標賽決賽也在本場舉行。"
+    },
+    "homeTeam": {
+      "en": "Kawasaki Frontale are the home side; in earlier decades Verdy Kawasaki, Toshiba and NKK also played here.",
+      "zh": "現在是川崎前鋒的主場，早年讀賣川崎綠茵、東芝與NKK等球隊也曾在此出賽。"
+    },
+    "visiting": {
+      "en": "Musashi-Nakahara on the JR Nambu Line is about 15 minutes on foot; Musashi-Kosugi is about 20 minutes, with buses from its north exit.",
+      "zh": "JR南武線武藏中原站步行約15分鐘；武藏小杉站北口步行約20分鐘，也有巴士可搭。"
+    }
+  },
+  "nameZhAliases": [
+    "等等力陸上"
+  ]
+}

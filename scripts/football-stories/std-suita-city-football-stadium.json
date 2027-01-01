@@ -1,0 +1,60 @@
+{
+  "stadiumId": "std-suita-city-football-stadium",
+  "nameZh": "市立吹田足球場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E8%B6%B3%E7%90%83%E5%9C%BA",
+    "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium",
+    "https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+  ],
+  "claims": [
+    {
+      "text": "Completed September/October 2015; 39,694 capacity",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Takenaka and Yasui architects",
+      "url": "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium"
+    },
+    {
+      "text": "Replaced the Expo '70 Commemorative Stadium as Gamba Osaka's home from 2016",
+      "url": "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium"
+    },
+    {
+      "text": "Panasonic naming rights since 2018",
+      "url": "https://en.wikipedia.org/wiki/Suita_City_Football_Stadium"
+    },
+    {
+      "text": "Site area about 66,355 m2, six storeys, 40.33 m high",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "15 minutes' walk from Bampaku-kinen-koen monorail station or 12 minutes from Koen-higashiguchi",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Suita City Football Stadium, branded Panasonic Stadium Suita since 2018, was completed in 2015 in the Expo '70 park area of Suita. It succeeded the Expo '70 Commemorative Stadium as Gamba Osaka's home from 2016.",
+      "zh": "市立吹田足球場於2015年在吹田市萬博公園一帶建成，2018年起冠名為Panasonic球場吹田；大阪飛腳自2016年起從萬博紀念競技場遷入。"
+    },
+    "architecture": {
+      "en": "The football-only ground holds 39,694 in a six-storey structure about 40 metres high, designed by Takenaka and Yasui architects.",
+      "zh": "足球專用看臺可容納39,694人，建築共6層、高約40公尺，由竹中工務店與安井建築設計事務所設計。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "Gamba Osaka are the resident J1 club; Panasonic, based in neighbouring Kadoma, holds the naming rights.",
+      "zh": "大阪飛腳是這裡的主隊，總部位於鄰近門真市的Panasonic握有冠名權。"
+    },
+    "visiting": {
+      "en": "Walk about 15 minutes from Bampaku-kinen-koen on the Osaka Monorail, or 12 minutes from Koen-higashiguchi, which is the step-free route.",
+      "zh": "大阪單軌電車萬博紀念公園站步行約15分鐘；公園東口站步行約12分鐘，沿途無階梯，適合輪椅使用者。"
+    }
+  },
+  "nameZhAliases": [
+    "市立吹田足"
+  ]
+}
