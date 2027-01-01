@@ -1,39 +1,38 @@
 {
   "stadiumId": "std-estadio-ciudad-de-vicente-l-pez",
+  "nameZh": "維森特·洛佩斯市球場",
+  "nameZhAliases": [
+    "維森特·洛佩斯"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez",
     "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
   ],
   "claims": [
     {
-      "text": "The Estadio Ciudad de Vicente López is a stadium located in the neighborhood of Florida in Vicente López Partido of Greater Buenos Aires.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez"
+      "text": "Estadio Ciudad de Vicente López is in the Florida neighbourhood of Vicente López, Greater Buenos Aires.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     },
     {
-      "text": "Owned and operated by Club Atlético Platense, the stadium was built in 1979, and has a capacity of 28,530 spectators.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez"
+      "text": "Club Atlético Platense owns and operates the stadium built in 1979.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     },
     {
-      "text": "The stadium is mainly used for football matches.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez"
+      "text": "Capacity is 28,530 spectators for football.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     },
     {
-      "text": "Opened 1979",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez"
-    },
-    {
-      "text": "Capacity 28530",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez"
+      "text": "The venue is used mainly for football matches.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     },
     {
       "text": "Home: Platense",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     }
   ],
   "sections": {
     "history": {
-      "en": "The Estadio Ciudad de Vicente López is a stadium located in the neighborhood of Florida in Vicente López Partido of Greater Buenos Aires. Owned and operated by Club Atlético Platense, the stadium was built in 1979, and has a capacity of 28,530 spectators.",
-      "zh": "維森特·洛佩斯市球場位於東佛羅裡達，是阿根廷甲級足球聯賽普拉騰斯足球俱樂部使用的主場。建成年份可追溯到1979年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約28,530席，數字會因座椅用途與賽事等級略為變動。維森特·洛佩斯市球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。維森特·洛佩斯市球場。維森特·洛佩斯市球場在東佛羅裡達的看臺分區與動線，配合1979年落成後的規模調整到約28530席規模，皆載於公開賽事檔案。"
+      "en": "Platense opened Estadio Ciudad de Vicente López in 1979 in the Florida area of Vicente López Partido. The club-owned ground holds 28,530 for football.",
+      "zh": "維森特·洛佩斯市球場1979年在維森特·洛佩斯費羅利達區啟用，由普拉騰斯俱樂部自有經營，足球容量約28,530席。"
     },
     "architecture": {
       "en": "",
@@ -51,10 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "維森特·洛佩斯市球場",
-  "nameZhAliases": [
-    "維森特·洛佩斯市",
-    "維森特"
-  ]
+  }
 }

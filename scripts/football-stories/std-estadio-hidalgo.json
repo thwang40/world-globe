@@ -1,38 +1,38 @@
 {
   "stadiumId": "std-estadio-hidalgo",
+  "nameZh": "伊達爾戈球場",
+  "nameZhAliases": [
+    "伊達爾戈"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
   ],
   "claims": [
     {
-      "text": "The Estadio Hidalgo is a football stadium located in Pachuca, Hidalgo, Mexico.",
+      "text": "Estadio Hidalgo is in Pachuca, Hidalgo, and hosts Pachuca and Pachuca Femenil.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "It is the home stadium of Pachuca in Liga MX and Pachuca Femenil in Liga MX Femenil.",
+      "text": "It opened in 1993 with about 25,922 seats and is nicknamed El Huracán.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "The stadium was inaugurated in 1993 and has a capacity of 25,922 seats.",
+      "text": "The stadium honours independence leader Miguel Hidalgo y Costilla.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "Opened 1993",
+      "text": "Grupo Pachuca reopened a modernized venue on 1 August 2004.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "Capacity 30000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
-    },
-    {
-      "text": "Home: Pachuca",
+      "text": "Nine matches of the 2011 FIFA U-17 World Cup were played here.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     }
   ],
   "sections": {
     "history": {
-      "en": "Nicknamed \"El Huracán\" (The Hurricane), due to the great dominance of CF Pachuca in its golden era playing at home, saying \"the team at home plays devastating like a hurricane\". The stadium was remodeled and modernized under the administration of Grupo Pachuca, for which it was reopened on 1 August 2004.",
-      "zh": "伊達爾戈球場位於帕丘卡，是墨西哥足球超級聯賽帕丘卡足球俱樂部使用的主場。建成年份可追溯到1993年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,000席，數字會因座椅用途與賽事等級略為變動。伊達爾戈球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。伊達爾戈球場。伊達爾戈球場在帕丘卡的看臺分區與動線，配合1993年落成後的規模調整到約30000席規模，皆載於公開賽事檔案。"
+      "en": "Estadio Hidalgo opened in Pachuca in 1993 with about 25,922 seats, nicknamed El Huracán for Pachuca’s home dominance. Grupo Pachuca reopened a remodeled stadium on 1 August 2004, and nine 2011 FIFA U-17 World Cup matches were staged here.",
+      "zh": "伊達爾戈球場1993年在帕丘卡啟用，約25,922席，暱稱「颶風」；名稱紀念伊達爾戈。2004年8月1日帕丘卡集團完成現代化重開，2011年U-17世界盃在此進行九場比賽。"
     },
     "architecture": {
       "en": "",
@@ -50,9 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "伊達爾戈球場",
-  "nameZhAliases": [
-    "伊達爾戈"
-  ]
+  }
 }

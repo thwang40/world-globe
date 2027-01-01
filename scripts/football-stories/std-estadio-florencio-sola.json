@@ -1,38 +1,39 @@
 {
   "stadiumId": "std-estadio-florencio-sola",
+  "nameZh": "弗洛倫西奧·索拉球場",
+  "nameZhAliases": [
+    "弗洛倫西奧·索拉",
+    "弗洛倫西奧"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
   ],
   "claims": [
     {
-      "text": "Florencio Sola Stadium (Spanish: Estadio Florencio Sola) is a stadium in Banfield, Buenos Aires.",
+      "text": "Florencio Sola Stadium is on Arenales Street in Banfield, Buenos Aires.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
     },
     {
-      "text": "It is located on 900 Arenales Street, in the heart of the city of the city and surrounded by a neighborhood characterized by cobblestone streets, chalets with tile roofs and a lush grove that is always highlighted by those who visit the sta",
+      "text": "Banfield inaugurated the ground in 1940 in a friendly against Independiente.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
     },
     {
-      "text": "Owned and operated by Club Atlético Banfield, the stadium was inaugurated in 1940 in a friendly match v Independiente.",
+      "text": "It is named for club president Florencio Lencho Sola.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
     },
     {
-      "text": "Opened 1940",
+      "text": "Banfield went 49 league matches unbeaten at home between 1950 and 1953.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
     },
     {
-      "text": "Capacity 23101",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
-    },
-    {
-      "text": "Home: Banfield",
+      "text": "Capacity is about 34,900 after early cement stands outside the traditional big five.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
     }
   ],
   "sections": {
     "history": {
-      "en": "Owned and operated by Club Atlético Banfield, the stadium was inaugurated in 1940 in a friendly match v Independiente. It is named after Florencio Lencho Sola (1908–?), president of Banfield in two periods (1938–44, 1947–54). Owned and operated by Club Atlético Banfield, the stadium was inaugurated in 1940 in a friendly match v Independiente.",
-      "zh": "弗洛倫西奧·索拉球場位於班菲爾德，是阿根廷甲級足球聯賽班菲爾德足球俱樂部使用的主場。建成年份可追溯到1940年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約23,101席，數字會因座椅用途與賽事等級略為變動。弗洛倫西奧·索拉球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。弗洛倫西奧·索拉球場。弗洛倫西奧·索拉球場在班菲爾德的看臺分區與動線，配合1940年落成後的規模調整到約23101席規模，皆載於公開賽事檔案。"
+      "en": "Banfield’s Florencio Sola Stadium opened in 1940 on Arenales Street and is named for president Florencio Sola. The ground hosted a 49-match unbeaten home run from 1950 to 1953.",
+      "zh": "弗洛倫西奧·索拉球場1940年在班菲爾德阿雷納萊斯街啟用，紀念主席弗洛倫西奧·索拉；1950至1953年間主場曾創49場聯賽不敗。現今容量約34,900席。"
     },
     "architecture": {
       "en": "",
@@ -50,10 +51,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "弗洛倫西奧·索拉球場",
-  "nameZhAliases": [
-    "弗洛倫西奧·索拉",
-    "弗洛倫西奧"
-  ]
+  }
 }

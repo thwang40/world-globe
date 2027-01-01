@@ -1,38 +1,38 @@
 {
   "stadiumId": "std-estadio-caliente",
+  "nameZh": "火熱球場",
+  "nameZhAliases": [
+    "火熱"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Caliente"
   ],
   "claims": [
     {
-      "text": "Estadio Caliente is a multi-purpose stadium in Tijuana, Baja California, Mexico, located across the Tijuana River from the Mexico–United States border.",
+      "text": "Estadio Caliente is in Tijuana, Baja California, across the Tijuana River from the U.S. border.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "It is the home of Club Tijuana of Liga MX.",
+      "text": "Club Tijuana of Liga MX is the primary tenant; the venue also hosted Galgos de Tijuana of the LFA.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "The stadium was also home of Galgos de Tijuana of the Liga de Fútbol Americano Profesional (LFA).",
+      "text": "It opened in November 2007 with about 13,333 seats and has been expanded toward a planned 33,333 capacity.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "Opened 2006",
+      "text": "Architect Héctor Troncoso-Parraga led the design for owner Jorge Hank Rhon.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "Capacity 27333",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
-    },
-    {
-      "text": "Home: Tijuana",
+      "text": "The stadium hosted the 2009 CONCACAF Men’s Under-17 Championship.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Caliente is a multi-purpose stadium in Tijuana, Baja California, Mexico, located across the Tijuana River from the Mexico–United States border. It is the home of Club Tijuana of Liga MX.",
-      "zh": "火熱球場位於提華納，是墨西哥足球超級聯賽迪祖亞拿足球俱樂部使用的主場。建成年份可追溯到2006年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約27,333席，數字會因座椅用途與賽事等級略為變動。火熱球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。火熱球場。火熱球場在提華納的看臺分區與動線，配合2006年落成後的規模調整到約27333席規模，皆載於公開賽事檔案。球迷入場須遵循主辦單位公布的安全分區。"
+      "en": "Estadio Caliente opened in Tijuana in November 2007 beside the U.S. border for owner Jorge Hank Rhon’s Liga MX project. Phased construction raised capacity beyond the original 13,333 seats toward a planned 33,333.",
+      "zh": "火熱球場2007年11月在提華納啟用，隔提華納河即美墨邊界，為漢克·羅恩推動的聯賽主隊而建。分期工程把容量從最初約13,333席逐步擴大，目標約33,333席。"
     },
     "architecture": {
       "en": "",
@@ -50,10 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "火熱球場",
-  "nameZhAliases": [
-    "火熱",
-    "火熱球場位於提華納"
-  ]
+  }
 }

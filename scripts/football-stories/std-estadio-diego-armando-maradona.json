@@ -1,27 +1,27 @@
 {
   "stadiumId": "std-estadio-diego-armando-maradona",
+  "nameZh": "馬拉度納球場",
+  "nameZhAliases": [
+    "迪亞哥·馬拉度納球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
   ],
   "claims": [
     {
-      "text": "The Estadio Diego Armando Maradona is a football stadium located in the district of Villa General Mitre, Buenos Aires, Argentina.",
+      "text": "Estadio Diego Armando Maradona is in Villa General Mitre, Buenos Aires.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
-      "text": "It is the home venue of club Argentinos Juniors, and has a capacity of 25,110 spectators.",
+      "text": "Argentinos Juniors play home matches at the 25,110-seat ground.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
-      "text": "It was given its name in 2004 in honour of former Argentinos player Diego Maradona (1960–2020) who made his professional debut here in 1976, following the refurbishment of the ground, and to celebrate the club's centenary year.",
+      "text": "It was renamed in 2004 for Diego Maradona, who debuted professionally here in 1976.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
-      "text": "Opened 1940",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
-    },
-    {
-      "text": "Capacity 24000",
+      "text": "The renaming coincided with stadium refurbishment and the club’s centenary.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
@@ -31,8 +31,8 @@
   ],
   "sections": {
     "history": {
-      "en": "The Estadio Diego Armando Maradona is a football stadium located in the district of Villa General Mitre, Buenos Aires, Argentina.",
-      "zh": "馬拉度納球場位於布宜諾斯艾利斯，是阿根廷甲級足球聯賽阿根廷青年人足球俱樂部使用的主場。建成年份可追溯到1940年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約24,000席，數字會因座椅用途與賽事等級略為變動。馬拉度納球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。馬拉度納球場。馬拉度納球場在布宜諾斯艾利斯的看臺分區與動線，配合1940年落成後的規模調整到約24000席規模，皆載於公開賽事檔案。"
+      "en": "Argentinos Juniors’ Estadio Diego Armando Maradona sits in Villa General Mitre. The 25,110-seat venue took Maradona’s name in 2004 after his 1976 professional debut there and a centenary-year refurbishment.",
+      "zh": "馬拉度納球場位於布宜諾斯艾利斯米特雷將軍村，為阿根廷青年主場，約25,110席。2004年整修並更名，紀念1976年在此披甲出道的迪亞哥·馬拉度納與俱樂部百年。"
     },
     "architecture": {
       "en": "",
@@ -50,9 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "馬拉度納球場",
-  "nameZhAliases": [
-    "馬拉度納"
-  ]
+  }
 }

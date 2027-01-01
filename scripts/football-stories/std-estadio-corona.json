@@ -1,30 +1,38 @@
 {
   "stadiumId": "std-estadio-corona",
+  "nameZh": "科羅娜球場",
+  "nameZhAliases": [
+    "科羅娜"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Corona"
   ],
   "claims": [
     {
-      "text": "The Estadio Corona is a stadium in Torreón, Coahuila, Mexico, and the home stadium of Santos Laguna of Liga MX.",
+      "text": "Estadio Corona in Torreón is home to Santos Laguna of Liga MX.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     },
     {
-      "text": "Opened 2009",
+      "text": "The current ground opened 11 November 2009, replacing a 1970 stadium on the site.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     },
     {
-      "text": "Capacity 30000",
+      "text": "Standard football capacity is 30,000 within the Territorio Santos Modelo complex.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     },
     {
-      "text": "Home: Santos Laguna",
+      "text": "Opening festivities included a match against Santos FC and a concert by Ricky Martin.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
+    },
+    {
+      "text": "Total construction cost was about US$100 million.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     }
   ],
   "sections": {
     "history": {
-      "en": "The Estadio Corona is a stadium in Torreón, Coahuila, Mexico, and the home stadium of Santos Laguna of Liga MX.",
-      "zh": "科羅娜球場位於託雷翁，是墨西哥足球超級聯賽桑托斯拉古納足球俱樂部使用的主場。建成年份可追溯到2009年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,000席，數字會因座椅用途與賽事等級略為變動。科羅娜球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。科羅娜球場。科羅娜球場在託雷翁的看臺分區與動線，配合2009年落成後的規模調整到約30000席規模，皆載於公開賽事檔案。"
+      "en": "The present Estadio Corona debuted in Torreón on 11 November 2009, costing about US$100 million and seating 30,000 as the hub of Territorio Santos Modelo. It replaced the club’s 1970 ground.",
+      "zh": "科羅娜球場2009年11月11日在託雷翁啟用，造價約1億美元、標準容量30,000席，為桑托斯模範領地核心，取代1970年舊場。"
     },
     "architecture": {
       "en": "",
@@ -42,10 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "科羅娜球場",
-  "nameZhAliases": [
-    "科羅娜",
-    "科羅娜球場位於託雷翁"
-  ]
+  }
 }

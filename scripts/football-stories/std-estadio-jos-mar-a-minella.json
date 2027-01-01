@@ -1,61 +1,54 @@
 {
   "stadiumId": "std-estadio-jos-mar-a-minella",
+  "nameZh": "何塞·瑪利亞·米內利亞球場",
+  "nameZhAliases": [
+    "米內利亞球場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella",
     "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
   ],
   "claims": [
     {
-      "text": "The Estadio José María Minella is a stadium in the city of Mar del Plata, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella"
+      "text": "Estadio José María Minella is in Mar del Plata, Argentina.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Owned by the Municipality of General Pueyrredón, the venue is administered by Minella Stadium S.A.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella"
+      "text": "It opened for the 1978 FIFA World Cup and seats about 50,180.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Inaugurated for the 1978 FIFA World Cup hosted by Argentina, the stadium is currently used by local clubs Alvarado and Aldosivi to play their home matches.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella"
+      "text": "The municipality owns the stadium; Alvarado and Aldosivi play home matches here.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Opened 1978",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella"
+      "text": "It is named for Mar del Plata footballer and manager José María Minella.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Capacity 50180",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella"
-    },
-    {
-      "text": "Home: Aldosivi",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella"
+      "text": "Minella Stadium S.A. has administered the venue since August 2025.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     }
   ],
   "sections": {
     "history": {
-      "en": "Inaugurated for the 1978 FIFA World Cup hosted by Argentina, the stadium is currently used by local clubs Alvarado and Aldosivi to play their home matches. The stadium is named after renowned football player and manager José María Minella, a native of Mar del Plata and regarded as one of the most notable footballers of that city.",
-      "zh": "何塞·瑪利亞·米內利亞球場位於馬德普拉塔，是阿根廷甲級足球聯賽阿爾多希維足球俱樂部使用的主場。建成年份可追溯到1978年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約50,180席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區何塞·瑪利亞·米內利亞球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "Estadio José María Minella was built in Mar del Plata for the 1978 FIFA World Cup and seats about 50,180. The city owns the ground named for local icon José María Minella.",
+      "zh": "何塞·瑪利亞·米內利亞球場為1978年世界盃而建，位於馬德普拉塔，約50,180席，紀念當地名宿米內利亞，市府擁有產權。"
     },
     "architecture": {
-      "en": "The stadium lists about 50,180 seats for football.",
-      "zh": "何塞·瑪利亞·米內利亞球場足球賽事登錄約50,180席。"
+      "en": "The municipally owned bowl holds roughly 50,180 spectators on the Atlantic coast.",
+      "zh": "市立場館坐落大西洋岸，容量約50,180席。"
     },
     "moments": {
-      "en": "Inaugurated for the 1978 FIFA World Cup hosted by Argentina, the stadium is currently used by local clubs Alvarado and Aldosivi to play their home matches.",
-      "zh": "1978年世界盃賽事曾在此進行。"
+      "en": "The stadium debuted as a 1978 World Cup venue and continues to host Liga Profesional matches for Aldosivi and Alvarado.",
+      "zh": "1978年世界盃期間啟用，現由阿爾多西維與阿爾瓦拉多等隊在此出賽。"
     },
     "homeTeam": {
-      "en": "Aldosivi play home matches at Estadio José María Minella in the Liga Profesional.",
-      "zh": "阿爾多希維等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Aldosivi and Alvarado use Estadio José María Minella for home fixtures.",
+      "zh": "阿爾多西維與阿爾瓦拉多在此踢主場。"
     },
     "visiting": {
-      "en": "The Estadio José María Minella is a stadium in the city of Mar del Plata, Argentina.",
-      "zh": "何塞·瑪利亞·米內利亞球場位於馬德普拉塔，比賽日宜提早出發。"
+      "en": "Mar del Plata lies on Argentina’s Atlantic coast in Buenos Aires Province.",
+      "zh": "球場位於布宜諾斯艾利斯省海岸城市馬德普拉塔。"
     }
-  },
-  "nameZh": "何塞·瑪利亞·米內利亞球場",
-  "nameZhAliases": [
-    "何塞·瑪利亞·米內利亞",
-    "瑪利亞",
-    "何塞"
-  ]
+  }
 }

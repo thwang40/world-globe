@@ -1,39 +1,39 @@
 {
   "stadiumId": "std-estadio-jos-dellagiovanna",
+  "nameZh": "何塞·德拉吉奧萬納球場",
+  "nameZhAliases": [
+    "德拉吉奧萬納球場",
+    "維多利亞競技場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna",
     "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
   ],
   "claims": [
     {
-      "text": "Estadio José Dellagiovanna (popularly known as the Coliseo de Victoria) is a stadium in Victoria, Buenos Aires, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna"
+      "text": "Estadio José Dellagiovanna, nicknamed Coliseo de Victoria, is in Victoria, Buenos Aires.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     },
     {
-      "text": "It is the home venue of Club Atlético Tigre and was inaugurated in 1936.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna"
+      "text": "Club Atlético Tigre inaugurated the stadium in 1936.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     },
     {
-      "text": "The stadium has a current capacity of 26,282 people.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna"
+      "text": "Capacity is about 26,282 with four lighting towers of 13 spotlights each.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     },
     {
-      "text": "Opened 1936",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna"
-    },
-    {
-      "text": "Capacity 26282",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna"
+      "text": "The name honours José Dellagiovanna, Tigre’s first president and former player, since 2009.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     },
     {
       "text": "Home: Tigre",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna"
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio José Dellagiovanna (popularly known as the Coliseo de Victoria) is a stadium in Victoria, Buenos Aires, Argentina. It is the home venue of Club Atlético Tigre and was inaugurated in 1936. It is the home venue of Club Atlético Tigre and was inaugurated in 1936.",
-      "zh": "何塞·德拉吉奧萬納球場位於維多利亞，是阿根廷甲級足球聯賽蒂格雷足球俱樂部使用的主場。建成年份可追溯到1936年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約26,282席，數字會因座椅用途與賽事等級略為變動。何塞·德拉吉奧萬納球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。何塞·德拉吉奧萬納球場。何塞·德拉吉奧萬納球場在維多利亞的看臺分區與動線，配合1936年落成後的規模調整到約26282席規模，皆載於公開賽事檔案。"
+      "en": "Tigre’s Estadio José Dellagiovanna opened in Victoria in 1936 and is nicknamed Coliseo de Victoria. The 26,282-seat ground, renamed in 2009 for the club’s first president, uses four 13-spotlight towers.",
+      "zh": "何塞·德拉吉奧萬納球場1936年在維多利亞啟用，暱稱「維多利亞競技場」，老虎隊主場，約26,282席；2009年起紀念首任主席德拉吉奧萬納，四座照明塔各13組2000瓦投光燈。"
     },
     "architecture": {
       "en": "",
@@ -51,10 +51,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "何塞·德拉吉奧萬納球場",
-  "nameZhAliases": [
-    "何塞·德拉吉奧萬納",
-    "何塞"
-  ]
+  }
 }

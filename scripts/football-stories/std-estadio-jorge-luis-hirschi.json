@@ -1,27 +1,27 @@
 {
   "stadiumId": "std-estadio-jorge-luis-hirschi",
+  "nameZh": "豪爾赫·路易斯·希爾奇球場",
+  "nameZhAliases": [
+    "希爾奇球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
   ],
   "claims": [
     {
-      "text": "The Estadio Jorge Luis Hirschi (Spanish pronunciation: [esˈtaðjo ˈxoɾxe lwis ˈiɾʃi]; lit.",
+      "text": "Estadio Jorge Luis Hirschi is in La Plata’s Paseo del Bosque park.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     },
     {
-      "text": "'Jorge Luis Hirschi Stadium', named after Jorge Hirschi) is an association football stadium in La Plata, Argentina.",
+      "text": "Estudiantes de La Plata opened the ground on 25 December 1907.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     },
     {
-      "text": "Located in the Paseo del Bosque park, it is the home of Estudiantes (LP).",
+      "text": "Estudiantes won the 1913 amateur championship and famed 1930s line los profesores played here.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     },
     {
-      "text": "Opened 1907",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
-    },
-    {
-      "text": "Capacity 30018",
+      "text": "The rebuilt venue is noted for sustainability and modern technology in Argentina.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     },
     {
@@ -31,8 +31,8 @@
   ],
   "sections": {
     "history": {
-      "en": "'Jorge Luis Hirschi Stadium', named after Jorge Hirschi) is an association football stadium in La Plata, Argentina. It was formally inaugurated on 25 December 1907. It was formally inaugurated on 25 December 1907.",
-      "zh": "豪爾赫·路易斯·希爾奇球場位於拉普拉塔，是阿根廷甲級足球聯賽學生隊足球俱樂部使用的主場。建成年份可追溯到1907年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,018席，數字會因座椅用途與賽事等級略為變動。豪爾赫·路易斯·希爾奇球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。豪爾赫·路易斯·希爾奇球場。豪爾赫·路易斯·希爾奇球場在拉普拉塔的看臺分區與動線，配合1907年落成後的規模調整到約30018席規模，皆載於公開賽事檔案。"
+      "en": "Estudiantes opened Estadio Jorge Luis Hirschi in Paseo del Bosque on 25 December 1907, site of the 1913 amateur title and the 1930s los profesores attack. A modern rebuild emphasizes sustainability.",
+      "zh": "豪爾赫·路易斯·希爾奇球場1907年12月25日在拉普拉塔森林步道公園啟用，學生隊1913年業餘冠軍與1930年代「教授」鋒線均在此演出；重建後以環保與科技著稱。"
     },
     "architecture": {
       "en": "",
@@ -50,11 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "豪爾赫·路易斯·希爾奇球場",
-  "nameZhAliases": [
-    "豪爾赫·路易斯·希爾奇",
-    "豪爾赫",
-    "路易斯"
-  ]
+  }
 }

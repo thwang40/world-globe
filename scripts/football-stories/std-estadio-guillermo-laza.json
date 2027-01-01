@@ -1,27 +1,27 @@
 {
   "stadiumId": "std-estadio-guillermo-laza",
+  "nameZh": "吉列爾莫·拉薩球場",
+  "nameZhAliases": [
+    "吉列爾莫·拉薩"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
   ],
   "claims": [
     {
-      "text": "Guillermo Laza Stadium is an association football stadium located in the Villa Soldati neighbourhood in Buenos Aires.",
+      "text": "Guillermo Laza Stadium is in the Villa Soldati neighbourhood of Buenos Aires.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
     },
     {
-      "text": "It has a capacity of 3,000 in its three stands, one of which is for seating.",
+      "text": "Deportivo Riestra owns the 3,000-capacity ground with one seated stand.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
     },
     {
-      "text": "Its facilities include press cabins, training field and indoor stadium.",
+      "text": "Facilities include press cabins, a training field and an indoor hall.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
     },
     {
-      "text": "Opened 1944",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
-    },
-    {
-      "text": "Capacity 3000",
+      "text": "Deportivo Riestra inaugurated the venue in 1993.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
     },
     {
@@ -31,8 +31,8 @@
   ],
   "sections": {
     "history": {
-      "en": "Guillermo Laza Stadium is an association football stadium located in the Villa Soldati neighbourhood in Buenos Aires. It has a capacity of 3,000 in its three stands, one of which is for seating. The stadium is owned and operated by Deportivo Riestra, which inaugurated the venue in 1993.",
-      "zh": "吉列爾莫·拉薩球場位於布宜諾斯艾利斯，是阿根廷甲級足球聯賽Deportivo Riestra足球俱樂部使用的主場。建成年份可追溯到1944年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約3,000席，數字會因座椅用途與賽事等級略為變動。吉列爾莫·拉薩球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。吉列爾莫·拉薩球場在布宜諾斯艾利斯的看臺分區與動線，配合1944年落成後的規模調整到約3000席規模，皆載於公開賽事檔案。"
+      "en": "Deportivo Riestra’s Guillermo Laza Stadium in Villa Soldati seats about 3,000 across three stands and opened in its current form in 1993, with press cabins and a training pitch on site.",
+      "zh": "吉列爾莫·拉薩球場位於布宜諾斯艾利斯索拉蒂村，裡埃斯特拉隊自有，三面看台約3,000席（含座席區），1993年啟用現址並附記者席與訓練場。"
     },
     "architecture": {
       "en": "",
@@ -50,10 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "吉列爾莫·拉薩球場",
-  "nameZhAliases": [
-    "吉列爾莫·拉薩",
-    "吉列爾莫"
-  ]
+  }
 }

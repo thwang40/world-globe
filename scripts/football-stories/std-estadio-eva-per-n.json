@@ -1,39 +1,38 @@
 {
   "stadiumId": "std-estadio-eva-per-n",
+  "nameZh": "伊娃·貝隆球場",
+  "nameZhAliases": [
+    "伊娃·貝隆"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Eva_Per%C3%B3n",
     "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
   ],
   "claims": [
     {
-      "text": "Estadio Eva Perón is a stadium in Junín, Buenos Aires Province, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Per%C3%B3n"
+      "text": "Estadio Eva Perón is in Junín, Buenos Aires Province.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
     },
     {
-      "text": "It has a capacity of 22,000 spectators since the most recent renovation works.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Per%C3%B3n"
+      "text": "Club Atlético Sarmiento plays Primera División home matches here.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
     },
     {
-      "text": "It is the home of Club Atlético Sarmiento, which currently plays in Primera División, the first division of the Argentine football league system.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Per%C3%B3n"
+      "text": "The stadium opened in 1951 and is named for Eva Perón.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
     },
     {
-      "text": "Opened 1951",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Per%C3%B3n"
+      "text": "Recent renovations set capacity at about 22,000 spectators.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
     },
     {
-      "text": "Capacity 23000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Per%C3%B3n"
-    },
-    {
-      "text": "Home: Sarmiento (J)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Per%C3%B3n"
+      "text": "Home: Sarmiento (Junín)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium, inaugurated in 1951, was named after Eva Perón, First Lady of Argentina between 1946 and her death in 1952. The stadium, inaugurated in 1951, was named after Eva Perón, First Lady of Argentina between 1946 and her death in 1952.",
-      "zh": "伊娃·貝隆球場位於胡寧，是阿根廷甲級足球聯賽沙米恩圖足球俱樂部使用的主場。建成年份可追溯到1951年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約23,000席，數字會因座椅用途與賽事等級略為變動。伊娃·貝隆球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。伊娃·貝隆球場。伊娃·貝隆球場在胡寧的看臺分區與動線，配合1951年落成後的規模調整到約23000席規模，皆載於公開賽事檔案。"
+      "en": "Sarmiento opened Estadio Eva Perón in Junín in 1951, naming it for Eva Perón. Renovations brought capacity to about 22,000 for Primera División football.",
+      "zh": "伊娃·貝隆球場1951年在胡寧啟用，以伊娃·貝隆命名，服務薩米恩托隊；近年整修後容量約22,000席。"
     },
     "architecture": {
       "en": "",
@@ -51,10 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "伊娃·貝隆球場",
-  "nameZhAliases": [
-    "伊娃·貝隆",
-    "伊娃"
-  ]
+  }
 }

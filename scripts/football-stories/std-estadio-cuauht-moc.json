@@ -1,59 +1,54 @@
 {
   "stadiumId": "std-estadio-cuauht-moc",
+  "nameZh": "誇烏特莫克球場",
+  "nameZhAliases": [
+    "誇烏特莫克"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Cuauht%C3%A9moc",
     "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
   ],
   "claims": [
     {
-      "text": "Estadio Cuauhtémoc is a football stadium in Puebla City, Mexico.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauht%C3%A9moc"
+      "text": "Estadio Cuauhtémoc in Puebla City is home to Club Puebla and seats about 51,726.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     },
     {
-      "text": "It is the home of Club Puebla, which plays in Liga MX.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauht%C3%A9moc"
+      "text": "It is Mexico’s fourth-largest football stadium.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     },
     {
-      "text": "With a capacity of 51,726 seats, Estadio Cuauhtémoc is the fourth-largest football stadium in Mexico.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauht%C3%A9moc"
+      "text": "The stadium hosted 1970 and 1986 FIFA World Cup matches.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     },
     {
-      "text": "Opened 1968",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauht%C3%A9moc"
+      "text": "Massive renovations ran from November 2014 through 2015.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     },
     {
-      "text": "Capacity 47417",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauht%C3%A9moc"
-    },
-    {
-      "text": "Home: Puebla",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauht%C3%A9moc"
+      "text": "It was the first Latin American stadium with an ETFE façade.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Cuauhtémoc is a football stadium in Puebla City, Mexico. It is the home of Club Puebla, which plays in Liga MX.",
-      "zh": "誇烏特莫克球場位於普埃布拉州，是墨西哥足球超級聯賽普埃布拉足球俱樂部使用的主場。建成年份可追溯到1968年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約47,417席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區誇烏特莫克球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
+      "en": "Estadio Cuauhtémoc opened in Puebla and, after 2014–15 renovations, lists about 51,726 seats as Club Puebla’s Liga MX home.",
+      "zh": "誇烏特莫克球場在普埃布拉市服務普埃布拉足球俱樂部，2014至2015年大規模整修後容量約51,726席。"
     },
     "architecture": {
-      "en": "It is the first stadium in Latin America to have a façade covered with ETFE.",
-      "zh": "誇烏特莫克球場足球賽事登錄約47,417席，部分看台設有屋蓋或頂蓋延伸。"
+      "en": "Renovations added Latin America’s first ETFE-wrapped façade to the bowl.",
+      "zh": "整修後外牆以ETFE膜材包覆，為拉丁美洲首座採用此立面材質的足球場。"
     },
     "moments": {
-      "en": "The stadium hosted games in the 1970 FIFA World Cup and the 1986 FIFA World Cup.",
-      "zh": "1970年世界盃賽事曾在此進行，1986年世界盃賽事曾在此進行。"
+      "en": "The ground staged matches at both the 1970 and 1986 FIFA World Cups.",
+      "zh": "1970年與1986年世界盃均在此進行比賽。"
     },
     "homeTeam": {
-      "en": "Puebla play home matches at Estadio Cuauhtémoc in the Liga MX.",
-      "zh": "普埃布拉等球隊在墨西哥足球超級聯賽以此為主場出賽。"
+      "en": "Club Puebla host Liga MX fixtures at Estadio Cuauhtémoc.",
+      "zh": "普埃布拉俱樂部在墨西哥足球超級聯賽以此為主場。"
     },
     "visiting": {
-      "en": "Estadio Cuauhtémoc is a football stadium in Puebla City, Mexico.",
-      "zh": "誇烏特莫克球場位於普埃布拉州，比賽日宜提早出發。"
+      "en": "The stadium stands in Puebla City, capital of the state of Puebla.",
+      "zh": "場館位於普埃布拉州首府普埃布拉市。"
     }
-  },
-  "nameZh": "誇烏特莫克球場",
-  "nameZhAliases": [
-    "誇烏特莫克"
-  ]
+  }
 }

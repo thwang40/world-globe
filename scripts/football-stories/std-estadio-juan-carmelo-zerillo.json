@@ -1,27 +1,28 @@
 {
   "stadiumId": "std-estadio-juan-carmelo-zerillo",
+  "nameZh": "胡安·卡梅洛·澤里略球場",
+  "nameZhAliases": [
+    "澤里略球場",
+    "森林球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
   ],
   "claims": [
     {
-      "text": "The Juan Carmelo Zerillo Stadium, popularly known as del Bosque (Spanish for \"of the Forest\", due to its location in a big city park called Paseo del Bosque), or simply as El Bosque (\"The Forest\"), is a football stadium located in the city ",
+      "text": "Estadio Juan Carmelo Zerillo, nicknamed El Bosque, is in La Plata’s Paseo del Bosque.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
     },
     {
-      "text": "It is located on Calle 118 between Avenida 60 and Avenida Iraola.",
+      "text": "Gimnasia y Esgrima La Plata is the tenant; capacity is about 30,973.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
     },
     {
-      "text": "It is the stadium of the Club de Gimnasia y Esgrima La Plata, and nowadays has the capacity to accommodate approximately 30,973 spectators.",
+      "text": "It sits on Calle 118 between Avenida 60 and Avenida Iraola.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
     },
     {
-      "text": "Opened 1924",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
-    },
-    {
-      "text": "Capacity 30973",
+      "text": "The stadium honors president Juan Carmelo Zerillo, whose tenure brought the 1929 Primera title.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
     },
     {
@@ -31,8 +32,8 @@
   ],
   "sections": {
     "history": {
-      "en": "The Juan Carmelo Zerillo Stadium, popularly known as del Bosque (Spanish for \"of the Forest\", due to its location in a big city park called Paseo del Bosque), or simply as El Bosque (\"The Forest\"), is a football stadium located in the city of La Plata, Argentina. It is located on Calle 118 between Avenida 60 and Avenida Iraola. During his tenure, Gimnasia y Esgrima won its first official title, the 1929 Primera División championship.",
-      "zh": "胡安·卡梅洛·澤里略球場位於拉普拉塔，是阿根廷甲級足球聯賽拉普拉塔體操及劍擊會足球俱樂部使用的主場。建成年份可追溯到1924年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,973席，數字會因座椅用途與賽事等級略為變動。胡安·卡梅洛·澤里略球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。胡安·卡梅洛·澤里略球場在拉普拉塔的看臺分區與動線，配合1924年落成後的規模調整到約30973席規模，皆載於公開賽事檔案。"
+      "en": "Gimnasia’s Estadio Juan Carmelo Zerillo—El Bosque—stands in La Plata’s Paseo del Bosque with about 30,973 seats. It honors president Zerillo, who led the club to its 1929 Primera División title.",
+      "zh": "胡安·卡梅洛·澤里略球場俗稱「森林球場」，位於拉普拉塔森林步道，拉普拉塔體操擊劍主場，約30,973席；命名紀念1929年奪得甲級冠軍的澤里略主席。"
     },
     "architecture": {
       "en": "",
@@ -50,12 +51,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "胡安·卡梅洛·澤里略球場",
-  "nameZhAliases": [
-    "澤里略球場",
-    "胡安·卡梅洛·澤里略",
-    "胡安",
-    "卡梅洛"
-  ]
+  }
 }

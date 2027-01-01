@@ -1,39 +1,38 @@
 {
   "stadiumId": "std-estadio-ciudad-de-r-o-cuarto",
+  "nameZh": "裡奧誇爾託市球場",
+  "nameZhAliases": [
+    "裡奧誇爾託"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_R%C3%ADo_Cuarto",
     "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
   ],
   "claims": [
     {
-      "text": "Estadio Ciudad de Río Cuarto Antonio Candini is a football stadium located in the city of Río Cuarto in Córdoba Province, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_R%C3%ADo_Cuarto"
+      "text": "Estadio Ciudad de Río Cuarto Antonio Candini is in Río Cuarto, Córdoba Province.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
     },
     {
-      "text": "It is owned by local club Estudiantes, which uses it as home venue for its football teams.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_R%C3%ADo_Cuarto"
+      "text": "Estudiantes de Río Cuarto use it as their home venue.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
     },
     {
-      "text": "The stadium, with capacity for 12,000 spectators, was named after Antonio Candini (d.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_R%C3%ADo_Cuarto"
+      "text": "The stadium holds about 12,000 spectators and is named for executive Antonio Candini.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
     },
     {
-      "text": "Opened 1938",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_R%C3%ADo_Cuarto"
+      "text": "It opened on 12 October 1938 with an 8–1 win over Club Argentino of Marcos Juárez.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
     },
     {
-      "text": "Capacity 12000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_R%C3%ADo_Cuarto"
-    },
-    {
-      "text": "Home: Estudiantes (RC)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_R%C3%ADo_Cuarto"
+      "text": "A new south stand opened in 2010 and LED lighting was installed in 2020.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Ciudad de Río Cuarto Antonio Candini is a football stadium located in the city of Río Cuarto in Córdoba Province, Argentina. It is owned by local club Estudiantes, which uses it as home venue for its football teams.",
-      "zh": "裡奧誇爾託市球場位於裡奧誇爾託，是阿根廷甲級足球聯賽Estudiantes (RC)足球俱樂部使用的主場。建成年份可追溯到1938年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約12,000席，數字會因座椅用途與賽事等級略為變動。裡奧誇爾託市球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。裡奧誇爾託市球場在裡奧誇爾託的看臺分區與動線，配合1938年落成後的規模調整到約12000席規模，皆載於公開賽事檔案。"
+      "en": "Estadio Ciudad de Río Cuarto opened on 12 October 1938 when Estudiantes beat Club Argentino 8–1. The 12,000-seat Antonio Candini ground added a south stand in 2010 and LED lights in 2020.",
+      "zh": "裡奧誇爾託市球場1938年10月12日啟用，學生隊8比1勝馬爾科斯華雷斯阿根廷人隊。全場約12,000席，以安東尼奧·坎迪尼命名；2010年增建南看台，2020年裝設LED照明。"
     },
     "architecture": {
       "en": "",
@@ -51,10 +50,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "裡奧誇爾託市球場",
-  "nameZhAliases": [
-    "裡奧誇爾託市",
-    "誇爾託"
-  ]
+  }
 }

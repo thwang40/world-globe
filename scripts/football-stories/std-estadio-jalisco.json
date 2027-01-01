@@ -1,23 +1,27 @@
 {
   "stadiumId": "std-estadio-jalisco",
+  "nameZh": "哈利斯科體育場",
+  "nameZhAliases": [
+    "哈利斯科"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Jalisco"
   ],
   "claims": [
     {
-      "text": "Jalisco Stadium is a football stadium located in Guadalajara, Jalisco.",
+      "text": "Estadio Jalisco is in Guadalajara, Jalisco.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
     },
     {
-      "text": "It is the third-largest Mexican football stadium behind Estadio Azteca and Estadio Olímpico Universitario with a capacity of 53,937 spectators.",
+      "text": "Capacity is about 53,937, Mexico’s third-largest football stadium.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+    },
+    {
+      "text": "Atlas and other clubs have used the stadium for Liga MX football.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
     },
     {
       "text": "Opened 1960",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
-    },
-    {
-      "text": "Capacity 63200",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
     },
     {
@@ -27,28 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Jalisco opened in 1960 in Guadalajara and became a long-standing Liga MX stage for Atlas and other guest tenants.",
-      "zh": "哈利斯科體育場位於瓜達拉哈拉 (墨西哥)，是墨西哥足球超級聯賽阿特拉斯足球俱樂部使用的主場。建成年份可追溯到1960年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約63,200席，數字會因座椅用途與賽事等級略為變動。哈利斯科體育場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
+      "en": "Estadio Jalisco opened in Guadalajara in 1960 and, with about 53,937 seats, ranks behind only Estadio Azteca and Estadio Olímpico Universitario among Mexican football grounds.",
+      "zh": "哈利斯科體育場1960年在瓜達拉哈拉啟用，約53,937席，僅次於阿茲特克球場與大學奧林匹克體育場，為墨西哥第三大足球場。"
     },
     "architecture": {
-      "en": "It is the third-largest Mexican football stadium behind Estadio Azteca and Estadio Olímpico Universitario with a capacity of 63,200 spectators.",
-      "zh": "哈利斯科體育場足球賽事登錄約63,200席。"
+      "en": "The multi-tier bowl lists roughly 53,937 spectators for football.",
+      "zh": "多層看台設計，足球容量約53,937席。"
     },
     "moments": {
-      "en": "It ranked for decades as Mexico's third-largest club football ground after Estadio Azteca and Estadio Olímpico Universitario, and shared international fixtures with the national team.",
-      "zh": "哈利斯科體育場長期是僅次於阿茲特克與大學奧林匹克體育場的墨超大型場館，墨西哥國家隊與盃賽亦曾在此演練。"
+      "en": "For decades the stadium has hosted Liga MX and international fixtures in Guadalajara.",
+      "zh": "數十年來承辦瓜達拉哈拉一帶的墨超與國際足球賽事。"
     },
     "homeTeam": {
-      "en": "Atlas play home matches at Estadio Jalisco in the Liga MX.",
-      "zh": "阿特拉斯等球隊在墨西哥足球超級聯賽以此為主場出賽。"
+      "en": "Atlas list Estadio Jalisco among their Liga MX home venues.",
+      "zh": "阿特拉斯在墨西哥足球超級聯賽以此為主場之一。"
     },
     "visiting": {
-      "en": "Spectators reach Estadio Jalisco in Guadalajara; matchday buses and taxis concentrate on streets around the ground.",
-      "zh": "哈利斯科體育場位於瓜達拉哈拉 (墨西哥)都會區，賽日宜提早出發並留意封街。"
+      "en": "The stadium lies in Guadalajara, capital of Jalisco state.",
+      "zh": "場館位於哈利斯科州首府瓜達拉哈拉。"
     }
-  },
-  "nameZh": "哈利斯科體育場",
-  "nameZhAliases": [
-    "哈利斯科"
-  ]
+  }
 }

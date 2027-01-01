@@ -1,58 +1,54 @@
 {
   "stadiumId": "std-estadio-gigante-de-arroyito",
+  "nameZh": "阿羅約巨人體育場",
+  "nameZhAliases": [
+    "阿羅約巨人"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
   ],
   "claims": [
     {
-      "text": "The Estadio Gigante de Arroyito (Spanish pronunciation: [xiˈɣante ðe aroˈʝito]) is a stadium in the city of Rosario, Argentina.",
+      "text": "Estadio Gigante de Arroyito is in Rosario and is owned by Rosario Central.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     },
     {
-      "text": "It is owned by club Rosario Central, serving as home venue for football matches.",
+      "text": "It opened officially on 14 November 1926 and holds about 46,955 spectators.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     },
     {
-      "text": "The Argentina national football team has played there several times.",
+      "text": "The name references the Arroyito neighbourhood.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     },
     {
-      "text": "Opened 1926",
+      "text": "It was a venue at the 1978 FIFA World Cup and 1987 Copa América in Argentina.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     },
     {
-      "text": "Capacity 46000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
-    },
-    {
-      "text": "Home: Rosario Central",
+      "text": "Argentina’s national team has played several matches at the stadium.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium was named after the Arroyito neighborhood where it is placed.",
-      "zh": "阿羅約巨人體育場位於羅薩裡奧，是阿根廷甲級足球聯賽羅薩里奧中央足球俱樂部使用的主場。建成年份可追溯到1926年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約46,000席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區阿羅約巨人體育場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "Rosario Central’s Gigante de Arroyito opened on 14 November 1926 in the Arroyito district and now seats about 46,955.",
+      "zh": "阿羅約巨人體育場1926年11月14日在羅薩里奧阿羅約區啟用，屬羅薩里奧中央，現容量約46,955席。"
     },
     "architecture": {
-      "en": "The listed football capacity is about 46,000.",
-      "zh": "阿羅約巨人體育場足球賽事登錄約46,000席。"
+      "en": "The bowl is among Argentina’s larger club venues with roughly 46,955 seats around the pitch.",
+      "zh": "環繞球場的看台可容納約46,955名觀眾，為阿根廷大型俱樂部場館之一。"
     },
     "moments": {
-      "en": "Also, Gigante de Arroyito was one of the venues for the 1978 FIFA World Cup and 1987 Copa América, both hosted by Argentina.",
-      "zh": "1978年世界盃賽事曾在此進行。"
+      "en": "The ground hosted 1978 World Cup and 1987 Copa América matches, plus multiple Argentina national team fixtures.",
+      "zh": "1978年世界盃與1987年美洲盃曾在此比賽，阿根廷國家隊亦多次造訪。"
     },
     "homeTeam": {
-      "en": "Rosario Central play home matches at Estadio Gigante de Arroyito in the Liga Profesional.",
-      "zh": "羅薩里奧中央等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Rosario Central play Liga Profesional home games at Gigante de Arroyito.",
+      "zh": "羅薩里奧中央在阿根廷甲級足球聯賽以此為主場。"
     },
     "visiting": {
-      "en": "The Estadio Gigante de Arroyito (Spanish pronunciation: [xiˈɣante ðe aroˈʝito]) is a stadium in the city of Rosario, Argentina.",
-      "zh": "阿羅約巨人體育場位於羅薩裡奧，比賽日宜提早出發。"
+      "en": "The stadium lies in Rosario’s Arroyito neighbourhood in Santa Fe Province.",
+      "zh": "球場位於聖大菲省羅薩里奧的阿羅約區。"
     }
-  },
-  "nameZh": "阿羅約巨人體育場",
-  "nameZhAliases": [
-    "阿羅約巨人"
-  ]
+  }
 }
