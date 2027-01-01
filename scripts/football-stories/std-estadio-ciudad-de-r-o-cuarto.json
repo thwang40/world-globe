@@ -45,9 +45,11 @@
     },
     "visiting": {
       "en": "It is at Avenida España 251 in Río Cuarto, in the south of Córdoba province.",
-      "zh": "裡奧夸爾托市球場位於 Río Cuarto 市的 España 大道251號，屬科爾多巴省第二層級的區域城市，由科爾多巴市前往需跨城移動。"
+      "zh": "裡奧誇爾託市球場位於 Río Cuarto 市的 España 大道251號，屬科爾多巴省第二層級的區域城市，由科爾多巴市前往需跨城移動。"
     }
   },
-  "nameZh": "裡奧夸爾托市球場",
-  "nameZhAliases": []
+  "nameZh": "裡奧誇爾託市球場",
+  "nameZhAliases": [
+    "裡奧誇爾託市"
+  ]
 }

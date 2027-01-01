@@ -45,9 +45,11 @@
     },
     "visiting": {
       "en": "The address is Avenida Amancio Alcorta 2544 in the Parque Patricios neighbourhood.",
-      "zh": "托馬斯·阿道夫·杜科球場位於布宜諾斯艾利斯 Parque Patricios 區的 Amancio Alcorta 大道2544號。"
+      "zh": "湯瑪斯·阿道夫·杜科球場位於布宜諾斯艾利斯 Parque Patricios 區的 Amancio Alcorta 大道2544號。"
     }
   },
-  "nameZh": "托馬斯·阿道夫·杜科球場",
-  "nameZhAliases": []
+  "nameZh": "湯瑪斯·阿道夫·杜科球場",
+  "nameZhAliases": [
+    "湯瑪斯·阿道夫·杜科"
+  ]
 }

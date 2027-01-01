@@ -45,9 +45,11 @@
     },
     "visiting": {
       "en": "The address is Avenida Génova 640 in the Lisandro de la Torre district, by the Paraná.",
-      "zh": "阿羅約托巨人體育場位於羅薩里奧北部 Lisandro de la Torre 區的 Génova 大道640號，臨巴拉那河。"
+      "zh": "阿羅約巨人體育場位於羅薩里奧北部 Lisandro de la Torre 區的 Génova 大道640號，臨巴拉那河。"
     }
   },
-  "nameZh": "阿羅約托巨人體育場",
-  "nameZhAliases": []
+  "nameZh": "阿羅約巨人體育場",
+  "nameZhAliases": [
+    "阿羅約巨人"
+  ]
 }
