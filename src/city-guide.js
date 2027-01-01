@@ -179,7 +179,7 @@ function renderGuide(guide) {
     <div class="city-guide-layout">
       <aside class="city-guide-panel">
         <header class="city-guide-head">
-          <p class="city-guide-kicker">${escapeHtml(t("City guide", "城市指南"))}</p>
+          <p class="city-guide-kicker${zh() ? " is-locale-zh" : ""}">${escapeHtml(t("City guide", "城市導覽"))}</p>
           <h2>${escapeHtml(name)}</h2>
         </header>
         <nav class="city-guide-chips" aria-label="${escapeHtml(t("Sections", "章節"))}">${chips}</nav>
@@ -238,28 +238,37 @@ function bindUi(root, guide) {
   bindPinActions(root, guide);
 }
 
-async function render() {
+function updatePinPanel(root, guide) {
+  const panel = root.querySelector("[data-pin-panel]");
+  if (!panel) return;
+  const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
+  panel.innerHTML = renderPinCard(pin, guide);
+  bindPinActions(root, guide);
+  paintCityGuidePins(guide.pins, state.selectedPinId);
+  if (pin) flyCityGuidePin(pin);
+}
+
+async function render(options = {}) {
   const root = document.querySelector("#city-guide-view");
   if (!root || root.hidden) return;
   try {
     const guide = await loadGuide(state.guideId);
-    const scrollEl = root.querySelector(".city-guide-scroll");
-    const panel = root.querySelector("[data-pin-panel]");
-    if (scrollEl) scrollEl.outerHTML = (guide.sections || []).map((s) => renderSection(s, guide)).join("");
-    else {
-      root.innerHTML = renderGuide(guide);
-      bindUi(root, guide);
-      destroyCityGuideMap();
-      createCityGuideMap(document.querySelector("#city-guide-map"));
+    const layout = root.querySelector(".city-guide-layout");
+    if (layout && options.pinOnly) {
+      updatePinPanel(root, guide);
+      requestAnimationFrame(() => resizeCityGuideMap());
+      return;
     }
-    if (panel) {
-      const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
-      panel.innerHTML = renderPinCard(pin, guide);
-      bindPinActions(root, guide);
-    } else bindUi(root, guide);
+    if (layout) destroyCityGuideMap();
+    root.innerHTML = renderGuide(guide);
+    bindUi(root, guide);
+    createCityGuideMap(document.querySelector("#city-guide-map"));
     paintCityGuidePins(guide.pins, state.selectedPinId);
-    const pin = guide.pins.find((p) => p.id === state.selectedPinId);
-    if (pin) flyCityGuidePin(pin);
+    if (!state.selectedPinId) fitCityGuidePins(guide.pins);
+    else {
+      const pin = guide.pins.find((p) => p.id === state.selectedPinId);
+      if (pin) flyCityGuidePin(pin);
+    }
     requestAnimationFrame(() => resizeCityGuideMap());
   } catch {
     root.innerHTML = `<p class="muted">${escapeHtml(t("Could not load this city guide.", "無法載入這份城市指南。"))}</p>`;
@@ -271,7 +280,7 @@ export async function mountCityGuide(options = {}) {
   if (!root) return;
   setCityGuidePick((id) => {
     state.selectedPinId = id;
-    void render();
+    void render({ pinOnly: true });
   });
   if (options.guideId) state.guideId = options.guideId;
   if (options.pinId !== undefined) state.selectedPinId = options.pinId || "";

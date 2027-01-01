@@ -1831,6 +1831,7 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
 .city-guide-panel { display: flex; flex-direction: column; min-height: 0; border-right: 1px solid #e4d9c8; color: #14202b; }
 .city-guide-head { padding: 14px 16px 8px; border-bottom: 1px solid #e4d9c8; background: #fffdf8; color: #14202b; }
 .city-guide-kicker { margin: 0; color: #0f5c62; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.city-guide-kicker.is-locale-zh { text-transform: none; letter-spacing: 0; }
 .city-guide-head h2 { margin: 4px 0 10px; font-family: Fraunces, serif; font-size: 26px; color: #14202b; }
 .city-guide-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .city-guide-chips button {
@@ -1892,7 +1893,19 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
 .city-guide-pin-panel .muted { color: #6e6256; }
 .city-guide-pin-card h4 { margin: 0 0 6px; color: #14202b; }
 .city-guide-pin-card p { color: #3d4c59; }
-.city-guide-map { flex: 1; min-height: 200px; }
+.city-guide-map { flex: 1; min-height: 200px; position: relative; }
+.city-guide-map .maplibregl-ctrl-bottom-right { bottom: 4px; right: 4px; }
+.city-guide-map .maplibregl-ctrl-attrib.maplibregl-compact {
+  margin: 0;
+  min-height: 24px;
+  background: rgba(255, 253, 248, 0.92);
+  border-radius: 999px;
+  box-shadow: 0 1px 4px rgba(7, 20, 28, 0.18);
+}
+.city-guide-map .maplibregl-ctrl-attrib:not(.maplibregl-compact-show) .maplibregl-ctrl-attrib-button {
+  width: 24px;
+  height: 24px;
+}
 .city-guide-zoom {
   position: fixed;
   inset: 0;
@@ -1991,6 +2004,7 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
     border-bottom: 0;
   }
   .city-guide-head h2 { font-size: 22px; margin-bottom: 0; }
+  .city-guide-panel { padding-inline: 0; }
   .city-guide-chips {
     position: sticky;
     top: 0;
@@ -2000,6 +2014,8 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
     gap: 8px;
     margin: 0;
     padding: 8px 16px 10px;
+    padding-right: max(16px, env(safe-area-inset-right));
+    scroll-padding-inline: 16px;
     background: #fffdf8;
     border-bottom: 1px solid #e4d9c8;
     -webkit-overflow-scrolling: touch;
@@ -2011,41 +2027,66 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
     overflow: visible;
     flex: none;
     padding: 12px 16px calc(24px + env(safe-area-inset-bottom));
+    padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
   }
   .city-guide-section { scroll-margin-top: 48px; }
+  .city-guide-figure,
+  .city-guide-card-grid,
+  .city-guide-p,
+  .city-guide-sources { padding-inline: 0; max-width: 100%; }
   #app:has(#city-guide-view:not([hidden])) .topbar {
     flex-wrap: nowrap;
     gap: 6px;
-    padding: calc(6px + env(safe-area-inset-top)) 10px 6px;
+    padding: calc(6px + env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) 6px max(10px, env(safe-area-inset-left));
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
   }
+  #app:has(#city-guide-view:not([hidden])) .topbar::-webkit-scrollbar { display: none; }
   #app:has(#city-guide-view:not([hidden])) #about-btn { display: none; }
-  #app:has(#city-guide-view:not([hidden])) .brand { flex: 0 1 auto; min-width: 0; }
-  #app:has(#city-guide-view:not([hidden])) .brand strong { font-size: 0.95rem; }
+  #app:has(#city-guide-view:not([hidden])) .brand {
+    flex: 0 0 auto;
+    min-width: 0;
+    text-decoration: none;
+  }
+  #app:has(#city-guide-view:not([hidden])) .brand > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+  }
   #app:has(#city-guide-view:not([hidden])) #back {
-    flex: none;
+    flex: 0 0 auto;
     padding: 6px 10px;
     min-height: 36px;
     font-size: 13px;
+    white-space: nowrap;
   }
   #app:has(#city-guide-view:not([hidden])) .views {
-    flex: 1 1 auto;
+    flex: 0 0 auto;
     flex-wrap: nowrap;
-    justify-content: flex-end;
     min-width: 0;
-    overflow-x: auto;
-    scrollbar-width: none;
   }
-  #app:has(#city-guide-view:not([hidden])) .views::-webkit-scrollbar { display: none; }
   #app:has(#city-guide-view:not([hidden])) .views button {
     flex: 0 0 auto;
     padding: 6px 10px;
     min-height: 36px;
     font-size: 13px;
+    white-space: nowrap;
+  }
+  #app:has(#city-guide-view:not([hidden])) .lang {
+    flex: 0 0 auto;
+    flex-shrink: 0;
   }
   #app:has(#city-guide-view:not([hidden])) .lang button {
     min-height: 36px;
-    padding: 6px 8px;
+    padding: 6px 10px;
     font-size: 13px;
+    white-space: nowrap;
   }
   #sports-view {
     height: 100%;
