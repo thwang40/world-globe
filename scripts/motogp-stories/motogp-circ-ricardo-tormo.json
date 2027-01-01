@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-circ-ricardo-tormo",
+  "nameZh": "裏卡多託爾莫賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_Ricardo_Tormo"
+  ],
+  "claims": [
+    {
+      "text": "Opened 19 September 1999 in Cheste; named after Ricardo Tormo",
+      "url": "https://en.wikipedia.org/wiki/Circuit_Ricardo_Tormo"
+    },
+    {
+      "text": "Layout 4.005 km and 14 turns; capacity 165,000",
+      "url": "https://en.wikipedia.org/wiki/Circuit_Ricardo_Tormo"
+    },
+    {
+      "text": "Valencian Community motorcycle Grand Prix since 1999",
+      "url": "https://en.wikipedia.org/wiki/Circuit_Ricardo_Tormo"
+    },
+    {
+      "text": "2027 Round 22 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    },
+    {
+      "text": "MotoGP best race lap 1:30.145 Brad Binder, 2023",
+      "url": "https://www.motogp.com/en/news/2024/02/11/gran-premio-motul-de-la-comunitat-valenciana/489676"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Circuit Ricardo Tormo opened on 19 September 1999 in Cheste after groundbreaking in 1998. It is named after two-time world champion Ricardo Tormo, who died of leukemia in 1998. The Valencian Community motorcycle Grand Prix has closed almost every season here since 1999, with a 2024 flood cancellation.",
+      "zh": "裏卡多託爾莫賽道於1998年動工、1999年9月19日在切斯特啟用。名稱來自1998年因白血病去世的兩屆世界冠軍裏卡多·託爾莫。瓦倫西亞自治區摩托車大獎賽自1999年起幾乎每年在此收官，2024年因水災取消"
+    },
+    "architecture": {
+      "en": "The Grand Prix layout is 4.005 km with 14 turns and a 0.876 km main straight. Capacity is listed at 165,000, including 125,000 seats. The compact lap rewards traction out of slow corners rather than outright top speed.",
+      "zh": "大獎賽配置全長4.005公里、14個彎道，主直道長0.876公里。容量列為165,000人，其中座位125,000席。緊湊單圈更看重慢彎出彎循跡，而非單純極速。"
+    },
+    "moments": {
+      "en": "Brad Binder won the 2023 Valencian Community Grand Prix at Circuit Ricardo Tormo for Red Bull KTM Factory Racing.",
+      "zh": "布拉德·賓德於2023年為紅牛KTM工廠車隊在裏卡多託爾莫賽道贏得瓦倫西亞自治區大獎賽。"
+    },
+    "homeTeam": {
+      "en": "Valencia is the championship's usual last dance. The 2027 finale stays at Circuit Ricardo Tormo after Adelaide's debut two weeks earlier.",
+      "zh": "瓦倫西亞是錦標賽慣例的最後一舞。阿德萊德首次登場兩週後，2027年最終站仍留在裏卡多託爾莫賽道。"
+    },
+    "visiting": {
+      "en": "Cheste is west of Valencia city. Spectators use Valencia Airport and the A-3 motorway; special buses run from the city during the Grand Prix weekend.",
+      "zh": "切斯特位於瓦倫西亞市西方。觀眾使用瓦倫西亞機場與A-3高速公路；大獎賽週末有從市區開出的專車。"
+    }
+  }
+}

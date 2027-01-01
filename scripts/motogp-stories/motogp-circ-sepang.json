@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-circ-sepang",
+  "nameZh": "雪邦國際賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sepang_International_Circuit"
+  ],
+  "claims": [
+    {
+      "text": "Opened 7 March 1999; Hermann Tilke design",
+      "url": "https://en.wikipedia.org/wiki/Sepang_International_Circuit"
+    },
+    {
+      "text": "Malaysian motorcycle Grand Prix from 1999, gap 2020-2021",
+      "url": "https://en.wikipedia.org/wiki/Sepang_International_Circuit"
+    },
+    {
+      "text": "Layout 5.543 km and 15 turns",
+      "url": "https://en.wikipedia.org/wiki/Sepang_International_Circuit"
+    },
+    {
+      "text": "MotoGP best race lap 1:58.979 Álex Márquez, 2023",
+      "url": "https://www.motogp.com/en/news/2024/02/11/petronas-grand-prix-of-malaysia/489675"
+    },
+    {
+      "text": "2027 Round 19 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Petronas Sepang International Circuit opened on 7 March 1999 to a Hermann Tilke design and hosted Formula One from 1999 to 2017. The Malaysian motorcycle Grand Prix has run here since 1999, with no races in 2020 or 2021. Malaysia's MotoGP deal now covers 2027 to 2031.",
+      "zh": "雪邦國際賽道於1999年3月7日啟用，由赫爾曼·蒂爾克設計，1999至2017年舉辦一級方程式。馬來西亞摩托車大獎賽自1999年起在此舉行，2020與2021年停辦。馬來西亞的MotoGP合約目前涵蓋2027至2031年"
+    },
+    "architecture": {
+      "en": "The Grand Prix layout is 5.543 km with 15 turns and two long straights. Tropical heat and sudden storms make Sepang a tyre and weather lottery late in the season.",
+      "zh": "大獎賽配置全長5.543公里、15個彎道，有兩條長直道。熱帶高溫與驟雨讓雪邦國際賽道在季末成為輪胎與天氣的變數。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "Sepang is Malaysia's national motorsport centre, south of Kuala Lumpur beside the airport of the same name. The 2027 Malaysian round moves earlier than its older late-October slot.",
+      "zh": "雪邦是馬來西亞國家賽車中心，位於吉隆坡南方、同名機場旁。2027年馬來西亞站比舊有的十月下旬檔期提前。"
+    },
+    "visiting": {
+      "en": "Kuala Lumpur International Airport is beside the circuit. KLIA Transit trains stop at the airport, and shuttle buses cover the short hop to Sepang International Circuit.",
+      "zh": "吉隆坡國際機場就在賽道旁。機場快鐵停靠機場站，接駁巴士負責前往雪邦國際賽道的短程接送。"
+    }
+  }
+}

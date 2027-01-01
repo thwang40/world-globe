@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-circ-red-bull-ring",
+  "nameZh": "紅牛環形賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_Bull_Ring"
+  ],
+  "claims": [
+    {
+      "text": "Opened 26 July 1969 as Österreichring; reopened 15 May 2011",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"
+    },
+    {
+      "text": "Motorcycle layout about 4.348 km and 10 corners",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"
+    },
+    {
+      "text": "MotoGP first raced here in 1996 and returned in 2016",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"
+    },
+    {
+      "text": "MotoGP best race lap 1:29.519 Francesco Bagnaia, 2024",
+      "url": "https://www.motogp.com/en/news/2024/02/11/motorrad-grand-prix-von-osterreich/489659"
+    },
+    {
+      "text": "2027 Round 14 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The circuit in Spielberg opened on 26 July 1969 as the Österreichring and hosted Formula One through 1987 and again from 1997 to 2003 as the A1-Ring. After closure in 2004, Red Bull rebuilt the venue and racing resumed on 15 May 2011. MotoGP first visited in 1996 and returned in 2016. Round 14 of 2027 moves to 29 August.",
+      "zh": "斯皮爾貝格賽道於1969年7月26日以奧地利賽道之名啟用，一級方程式使用至1987年，1997至2003年再以A1賽道名義回歸。2004年關閉後，紅牛重建場地，比賽於2011年5月15日恢復。MotoGP於1996年首次造訪，並於2016年回歸"
+    },
+    "architecture": {
+      "en": "The motorcycle layout is about 4.348 km with 10 corners, climbing and dropping through the Styrian hills. Short lap times and steep gradients make the Red Bull Ring a compact, high-commitment circuit.",
+      "zh": "摩托車配置全長約4.348公里、10個彎道，在施蒂利亞丘陵間起伏。單圈時間短、坡度陡，讓紅牛環形賽道成為緊湊且容錯低的場地。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "KTM's home Grand Prix is the Austrian round, even though the factory sits in Munderfing rather than Spielberg. The Red Bull Ring contract keeps MotoGP here through 2030.",
+      "zh": "奧地利站是KTM的主場大獎賽，儘管工廠位於蒙得芬而非斯皮爾貝格。紅牛環形賽道合約讓MotoGP留在此地直到2030年。"
+    },
+    "visiting": {
+      "en": "Spielberg is in Styria, southwest of Vienna. Visitors use Graz or Vienna airports and the S36 road; hillside grandstands look across the whole Red Bull Ring lap.",
+      "zh": "斯皮爾貝格位於維也納西南的施蒂利亞。觀眾使用格拉茨或維也納機場與S36公路；山坡看臺可望見紅牛環形賽道整圈。"
+    }
+  }
+}

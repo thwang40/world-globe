@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-base-gresini",
+  "nameZh": "格雷西尼車隊法恩扎基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gresini_Racing",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Fausto Gresini founded Gresini Racing in 1997",
+      "url": "https://en.wikipedia.org/wiki/Gresini_Racing"
+    },
+    {
+      "text": "Team based in Faenza, Italy",
+      "url": "https://en.wikipedia.org/wiki/Gresini_Racing"
+    },
+    {
+      "text": "2027 name BK8 Gresini Racing MotoGP; Ducati machinery",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "2027 riders Joan Mir and Daniel Holgado",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Fausto Gresini, the 125cc world champion of 1985 and 1987, founded Gresini Racing in 1997. The team is based in Faenza, Romagna. After Gresini's death in 2021 the squad continued under family management and switched to Ducati customer bikes.",
+      "zh": "1985與1987年125c.c.世界冠軍法斯托·格雷西尼於1997年創立格雷西尼車隊。車隊基地在羅馬涅的法恩扎。格雷西尼於2021年去世後，車隊由家族繼續經營，並改用杜卡迪客戶賽車。"
+    },
+    "architecture": {
+      "en": "Faenza is a motorsport town that also hosts other racing workshops. Gresini's MotoGP garage prepares Ducati satellite Desmosedici machines a short drive from the Imola circuit.",
+      "zh": "法恩扎是賽車城鎮，也有其他賽車工場。格雷西尼的MotoGP車庫整備杜卡迪衛星Desmosedici，距伊莫拉賽道車程不遠。"
+    },
+    "moments": {
+      "en": "Enea Bastianini won the 2022 Qatar Grand Prix for Gresini on a year-old Ducati, a landmark satellite result. Marc Márquez rode for Gresini in 2024 before returning to the Ducati factory team.",
+      "zh": "埃內亞·巴斯蒂亞尼尼在2022年卡達大獎賽以一年車齡的杜卡迪為格雷西尼奪冠，是衛星車隊的里程碑。馬克·馬爾克斯在2024年為格雷西尼出賽，其後回到杜卡迪廠隊。"
+    },
+    "homeTeam": {
+      "en": "BK8 Gresini Racing MotoGP is the 2027 team name. Joan Mir and rookie Daniel Holgado form the rider pair on Ducati machinery.",
+      "zh": "BK8格雷西尼車隊是2027年車隊名稱。霍安·米爾與新人丹尼爾·奧爾加多組成杜卡迪機械的車手組合。"
+    },
+    "visiting": {
+      "en": "Faenza is on the Bologna–Ancona railway. Visitors reach the town from Bologna airport in under an hour by train or road.",
+      "zh": "法恩扎位於博洛尼亞至安科納鐵路線上。從博洛尼亞機場搭火車或開車不到一小時可達。"
+    }
+  },
+  "nameZhAliases": [
+    "格雷西尼車隊"
+  ]
+}

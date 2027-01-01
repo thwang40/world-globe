@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-silverstone",
+  "nameZh": "銀石賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Silverstone_Circuit"
+  ],
+  "claims": [
+    {
+      "text": "Opened 2 October 1948 on a former RAF airfield",
+      "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"
+    },
+    {
+      "text": "British motorcycle Grand Prix first here in 1977; regular MotoGP from 2010",
+      "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"
+    },
+    {
+      "text": "Motorcycle layout about 5.900 km and 18 corners",
+      "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"
+    },
+    {
+      "text": "2027 Round 13 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Silverstone Circuit opened on 2 October 1948 on the former RAF Silverstone airfield and is owned by the British Racing Drivers' Club. Formula One's first world championship race ran here on 13 May 1950. The British motorcycle Grand Prix first visited Silverstone in 1977, left for Donington Park and other venues, and returned as a regular MotoGP round in 2010.",
+      "zh": "銀石賽道於1948年10月2日在原皇家空軍銀石機場啟用，由英國賽車手俱樂部擁有。一級方程式首場世界錦標賽於1950年5月13日在此舉行。英國摩托車大獎賽於1977年首次造訪銀石，其後轉往唐寧頓公園等地，並於2010年重返成為MotoGP固定分站"
+    },
+    "architecture": {
+      "en": "MotoGP uses a motorcycle layout of about 5.900 km with 18 corners, sharing Maggotts, Becketts and Chapel with the Formula One lap but using a different pit and Arena configuration. High-speed direction changes make Silverstone a test of chassis stability in British wind.",
+      "zh": "MotoGP使用全長約5.900公里、18個彎道的摩托車配置，與一級方程式共用Maggotts、Becketts與Chapel，但維修區與Arena配置不同。高速方向變換讓銀石賽道成為英國側風下的車架穩定考驗。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "The British Racing Drivers' Club stages the British Grand Prix for both Formula One and MotoGP. Silverstone's MotoGP deal currently runs through 2028.",
+      "zh": "英國賽車手俱樂部同時承辦一級方程式與MotoGP的英國大獎賽。銀石的MotoGP合約目前延至2028年。"
+    },
+    "visiting": {
+      "en": "Silverstone sits on the Northamptonshire–Buckinghamshire border. Race traffic uses the A43 and temporary park-and-ride sites; the nearest railway stations are Milton Keynes and Northampton.",
+      "zh": "銀石位於北安普敦郡與白金漢郡交界。比賽車流走A43公路與臨時停車轉乘點；最近的火車站是米爾頓凱恩斯與北安普敦。"
+    }
+  }
+}

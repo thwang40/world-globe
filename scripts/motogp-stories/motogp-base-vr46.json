@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-base-vr46",
+  "nameZh": "VR46車隊塔武利亞基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/VR46_Racing_Team",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Valentino Rossi founded VR46 Racing Team in 2014",
+      "url": "https://en.wikipedia.org/wiki/VR46_Racing_Team"
+    },
+    {
+      "text": "Team based in Tavullia",
+      "url": "https://en.wikipedia.org/wiki/VR46_Racing_Team"
+    },
+    {
+      "text": "2027 name Pertamina Enduro VR46 Racing Team; Ducati machinery",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "2027 riders Nicolò Bulega and Fermín Aldeguer",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Valentino Rossi founded the VR46 Racing Team in 2014, starting in Moto3 before climbing to Moto2 and then MotoGP. The squad is based in Tavullia, Rossi's home town in the Marche hills above Pesaro. The team entered the premier class in 2022.",
+      "zh": "瓦倫蒂諾·羅西於2014年創立VR46車隊，從Moto3起步，再升上Moto2與MotoGP。車隊基地在羅西家鄉塔武利亞，位於佩薩羅上方的馬爾凱丘陵。車隊於2022年進入頂級組。"
+    },
+    "architecture": {
+      "en": "Tavullia's workshop prepares Ducati satellite bikes. The yellow VR46 branding links the MotoGP garage to Rossi's ranch and fan events in the same village.",
+      "zh": "塔武利亞工場整備杜卡迪衛星賽車。黃色VR46塗裝把MotoGP車庫與同村的羅西牧場及車迷活動連在一起。"
+    },
+    "moments": {
+      "en": "Marco Bezzecchi took VR46's first MotoGP win at the 2023 Argentine Grand Prix. Franco Morbidelli and Fabio Di Giannantonio later scored further premier-class wins for the Tavullia team.",
+      "zh": "馬可·貝澤奇在2023年阿根廷大獎賽拿下VR46首場MotoGP勝利。弗朗哥·莫爾比代利與法比奧·迪詹納託尼奧其後再為塔武利亞車隊贏得頂級組分站。"
+    },
+    "homeTeam": {
+      "en": "Pertamina Enduro VR46 Racing Team is the 2027 name. Nicolò Bulega, the 2026 Superbike champion, and Fermín Aldeguer form the Ducati pair.",
+      "zh": "Pertamina Enduro VR46車隊是2027年名稱。2026年超級摩托車冠軍尼科洛·佈雷加與費爾明·阿爾德格爾組成杜卡迪組合。"
+    },
+    "visiting": {
+      "en": "Tavullia is a short drive inland from Pesaro. The village centre and Rossi landmarks sit beside the VR46 Racing Team workshop.",
+      "zh": "塔武利亞從佩薩羅往內陸車程很短。村莊中心與羅西地標就在VR46車隊工場旁。"
+    }
+  },
+  "nameZhAliases": [
+    "VR46車隊"
+  ]
+}

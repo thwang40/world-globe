@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-jerez",
+  "nameZh": "赫雷斯安赫爾涅託賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuito_de_Jerez"
+  ],
+  "claims": [
+    {
+      "text": "Opened 8 December 1985",
+      "url": "https://en.wikipedia.org/wiki/Circuito_de_Jerez"
+    },
+    {
+      "text": "Motorcycle layout 4.423 km and 13 turns",
+      "url": "https://en.wikipedia.org/wiki/Circuito_de_Jerez"
+    },
+    {
+      "text": "Spanish motorcycle Grand Prix from 1987; Expo 92 title in 1988",
+      "url": "https://en.wikipedia.org/wiki/Circuito_de_Jerez"
+    },
+    {
+      "text": "2027 Round 6 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Circuito de Jerez – Ángel Nieto opened on 8 December 1985 and hosted Formula One from 1986 to 1990 before that series moved to Barcelona. The Spanish motorcycle Grand Prix has been based here since 1987, with the 1988 race titled the Expo 92 Grand Prix and a one-off Andalusian Grand Prix in 2020. The circuit later took the name of 13-time world champion Ángel Nieto. In 2027 the Spanish round is Round 6 on 9 May.",
+      "zh": "赫雷斯安赫爾涅託賽道於1985年12月8日啟用，1986至1990年舉辦一級方程式，之後該系列移往巴塞隆納。西班牙摩托車大獎賽自1987年起在此舉行，1988年以世博會大獎賽名義比賽，2020年另辦安達魯西亞大獎賽。賽道後來以十三屆世界冠軍安赫爾·涅託命名"
+    },
+    "architecture": {
+      "en": "The FIM motorcycle layout is 4.423 km with 13 turns. A longer 4.428 km car configuration with 15 turns also exists. Up to 125,000 spectators can be accommodated, though the remote site limited early Formula One crowds.",
+      "zh": "FIM摩托車配置全長4.423公里、13個彎道。另有全長4.428公里、15個彎道的汽車配置。場地最多可容納125,000名觀眾，但位置偏遠曾限制早期一級方程式人潮。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "Jerez is the first European stop after the flyaway races that start the 2027 season. World Superbike and Spanish national series also use the Andalusian circuit through the year.",
+      "zh": "赫雷斯是2027年揭幕海外站之後的首個歐洲分站。世界超級摩托車錦標賽與西班牙國內系列賽全年也使用這座安達魯西亞賽道。"
+    },
+    "visiting": {
+      "en": "The circuit lies outside Jerez de la Frontera in Cádiz province. Visitors usually fly to Jerez or Seville airport and continue by road to the main grandstand.",
+      "zh": "賽道位於加的斯省赫雷斯-德拉弗龍特拉郊外。觀眾通常飛抵赫雷斯或塞維亞機場，再搭車前往主看臺。"
+    }
+  }
+}

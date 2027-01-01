@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-circ-motorland",
+  "nameZh": "阿拉貢汽車運動園區",
+  "sources": [
+    "https://en.wikipedia.org/wiki/MotorLand_Aragón"
+  ],
+  "claims": [
+    {
+      "text": "Opened 6 September 2009 in Alcañiz",
+      "url": "https://en.wikipedia.org/wiki/MotorLand_Aragón"
+    },
+    {
+      "text": "Joined MotoGP in 2010 after the Hungarian round was postponed",
+      "url": "https://en.wikipedia.org/wiki/MotorLand_Aragón"
+    },
+    {
+      "text": "FIM layout 5.078 km and 16 corners",
+      "url": "https://en.wikipedia.org/wiki/MotorLand_Aragón"
+    },
+    {
+      "text": "MotoGP best race lap 1:47.795 Luca Marini, 2022",
+      "url": "https://www.motogp.com/en/news/2024/02/11/gran-premio-de-aragon/489668"
+    },
+    {
+      "text": "2027 Round 16 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "MotorLand Aragón opened on 6 September 2009 as a motorsport complex outside Alcañiz. MotoGP added the Aragon Grand Prix in 2010 when the planned Hungarian round could not run. The venue has remained a Spanish fixture, and Round 16 is dated 19 September.",
+      "zh": "阿拉貢汽車運動園區於2009年9月6日在阿爾卡尼茲郊外啟用。原訂匈牙利站無法舉行後，MotoGP於2010年加入阿拉貢大獎賽。場地此後成為西班牙固定分站，motogp.com確認2027年續辦"
+    },
+    "architecture": {
+      "en": "The FIM motorcycle layout is 5.078 km with 16 corners, shorter than the FIA Grand Prix configuration used by cars. Wide run-off and a mix of slow hairpins and fast sweeps define the Alcañiz lap.",
+      "zh": "FIM摩托車配置全長5.078公里、16個彎道，短於汽車使用的FIA大獎賽配置。寬闊緩衝區、慢速髮夾彎與高速彎組合定義阿爾卡尼茲單圈。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "MotorLand is Aragon's regional motorsport park, with karting and off-road facilities beside the Grand Prix circuit. The MotoGP weekend is the site's largest annual crowd.",
+      "zh": "阿拉貢汽車運動園區是阿拉貢的區域賽車園區，大獎賽道旁有卡丁與越野設施。MotoGP週末是場地一年中最大的人潮。"
+    },
+    "visiting": {
+      "en": "Alcañiz is in Teruel province. Visitors usually drive from Zaragoza airport, about two hours away, to MotorLand Aragón.",
+      "zh": "阿爾卡尼茲位於特魯埃爾省。觀眾通常從約兩小時車程外的薩拉戈薩機場開車前往阿拉貢汽車運動園區。"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "stadiumId": "motogp-circ-sachsenring",
+  "nameZh": "薩克森靈賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sachsenring"
+  ],
+  "claims": [
+    {
+      "text": "First race 26 May 1927; modern GP circuit reopened 26 May 1996",
+      "url": "https://en.wikipedia.org/wiki/Sachsenring"
+    },
+    {
+      "text": "Current layout 3.671 km and 13 turns",
+      "url": "https://en.wikipedia.org/wiki/Sachsenring"
+    },
+    {
+      "text": "German motorcycle Grand Prix at Sachsenring since 1998",
+      "url": "https://en.wikipedia.org/wiki/Sachsenring"
+    },
+    {
+      "text": "Marc Márquez won thirteen Grands Prix at Sachsenring across 125cc, Moto2 and MotoGP",
+      "url": "https://en.wikipedia.org/wiki/Sachsenring"
+    },
+    {
+      "text": "MotoGP best race lap 1:20.667 Jorge Martín, 2024",
+      "url": "https://www.motogp.com/en/news/2024/02/11/sachsenring/489646"
+    },
+    {
+      "text": "2027 Round 11 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The first Sachsenring race ran on 26 May 1927 over an 8.618 km public-road course through Hohenstein-Ernstthal. The East German motorcycle Grand Prix used that road circuit from 1961 to 1972. Village racing ended in 1990, and a short Grand Prix circuit reopened on 26 May 1996. The German motorcycle Grand Prix moved here from the Nürburgring in 1998.",
+      "zh": "首場薩克森靈賽事於1927年5月26日在穿越霍恩施泰因-恩斯特塔爾的8.618公里公路賽道舉行。東德摩托車大獎賽於1961至1972年使用該公路賽道。村莊賽事於1990年結束，短程大獎賽道於1996年5月26日重新開放。德國摩托車大獎賽於1998年從紐柏林移至此地"
+    },
+    "architecture": {
+      "en": "The current Grand Prix layout is 3.671 km with 13 turns, lengthened from the 3.517 km track of 1996. The lap is among the shortest on the MotoGP calendar, with a stadium section that packs spectators close to the racing line.",
+      "zh": "現行大獎賽配置全長3.671公里、13個彎道，比1996年的3.517公里賽道更長。這是MotoGP賽曆上最短的單圈之一，體育場路段讓觀眾貼近賽車路線。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "motogp.com calls the German Grand Prix the biggest sporting event in Germany. DTM returned to Sachsenring in 2023, sharing the short Saxon lap with the July motorcycle crowd.",
+      "zh": "motogp.com稱德國大獎賽是德國最大的體育賽事。DTM於2023年重返薩克森靈賽道，與七月摩托車人潮共用這條薩克森短圈。"
+    },
+    "visiting": {
+      "en": "Hohenstein-Ernstthal is west of Chemnitz. Spectators use regional trains and the A4 motorway, then walk into the hillside stadium around Sachsenring.",
+      "zh": "霍恩施泰因-恩斯特塔爾位於開姆尼茨以西。觀眾搭區域鐵路與A4高速公路，再步行進入薩克森靈賽道周邊的山坡體育場。"
+    }
+  }
+}

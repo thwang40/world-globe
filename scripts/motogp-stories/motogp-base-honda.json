@@ -1,0 +1,52 @@
+{
+  "stadiumId": "motogp-base-honda",
+  "nameZh": "本田賽車公司朝霞基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Honda_Racing_Corporation",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Honda Racing Corporation formed 1 September 1982",
+      "url": "https://en.wikipedia.org/wiki/Honda_Racing_Corporation"
+    },
+    {
+      "text": "Two-wheel racing centre in Asaka, Saitama",
+      "url": "https://en.wikipedia.org/wiki/Honda_Racing_Corporation"
+    },
+    {
+      "text": "2027 Honda HRC Castrol riders Fabio Quartararo and Diogo Moreira",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "RC214V listed as the 2027 Honda motorcycle",
+      "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Honda Racing Corporation was formed on 1 September 1982 and keeps its two-wheel racing centre in Asaka, Saitama. Honda has been in the premier class since the world championship began in 1949. The 2027 factory entry is Honda HRC Castrol.",
+      "zh": "本田賽車公司於1982年9月1日成立，二輪賽車中心設於埼玉縣朝霞。本田自1949年世界錦標賽創立起就在頂級組。2027年廠隊參賽名稱是本田HRC Castrol。"
+    },
+    "architecture": {
+      "en": "Asaka sits northwest of Tokyo and houses design, engine and chassis work for the RC214V. European race support still travels from Japan for each flyaway, with a smaller paddock crew on site.",
+      "zh": "朝霞位於東京西北，負責RC214V的設計、引擎與車架工作。歐洲比賽支援仍從日本出發參加各海外站，現場另有較小的圍場小組。"
+    },
+    "moments": {
+      "en": "Marc Márquez won six MotoGP titles with Honda between 2013 and 2019. For 2027 the factory pair is Fabio Quartararo, the 2021 champion, and Diogo Moreira, promoted from LCR.",
+      "zh": "馬克·馬爾克斯在2013至2019年間為本田拿下六座MotoGP冠軍。2027年廠隊組合是2021年冠軍法比奧·誇塔拉羅，以及從LCR升上的迪奧戈·莫雷拉。"
+    },
+    "homeTeam": {
+      "en": "Honda HRC Castrol is the factory team. Honda LCR is the satellite Honda squad, based in Monte Carlo for 2027.",
+      "zh": "本田HRC Castrol是廠隊。本田LCR是衛星本田車隊，2027年基地在蒙地卡羅。"
+    },
+    "visiting": {
+      "en": "Asaka is on the Tobu Tojo Line from Ikebukuro. The HRC campus is an industrial site; public visits are limited compared with Honda's Twin Ring Motegi museum.",
+      "zh": "朝霞可從池袋搭東武東上線抵達。HRC園區是工業場地；公開參觀比本田的茂木雙環博物館更受限。"
+    }
+  },
+  "nameZhAliases": [
+    "本田賽車公司",
+    "本田HRC Castrol"
+  ]
+}

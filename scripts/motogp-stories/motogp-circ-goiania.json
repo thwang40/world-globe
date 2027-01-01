@@ -1,0 +1,48 @@
+{
+  "stadiumId": "motogp-circ-goiania",
+  "nameZh": "艾爾頓冼拿國際賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_Ayrton_Senna_(Goiânia)",
+    "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+  ],
+  "claims": [
+    {
+      "text": "Goiânia circuit opened 28 July 1974",
+      "url": "https://en.wikipedia.org/wiki/Autódromo_Internacional_Ayrton_Senna_(Goiânia)"
+    },
+    {
+      "text": "Brazilian motorcycle Grand Prix 1987-1989, returned 2026",
+      "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+    },
+    {
+      "text": "2027 Brazilian Grand Prix is Round 3 on 4 April",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    },
+    {
+      "text": "2027 Round 3 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Autódromo Internacional Ayrton Senna in Goiânia opened on 28 July 1974 and later took the name of Brazil's three-time Formula One champion. Motorcycle Grands Prix ran here in 1987, 1988 and 1989 before the series left. MotoGP returned in 2026.",
+      "zh": "戈亞尼亞艾爾頓冼拿國際賽道於1974年7月28日啟用，後來以巴西三屆一級方程式冠軍命名。摩托車大獎賽曾於1987、1988與1989年在此舉行，之後離開。MotoGP於2026年回歸。"
+    },
+    "architecture": {
+      "en": "The mixed Grand Prix layout used by MotoGP is listed at 3.835 km with 14 corners. The infield and stadium sections keep lap times short compared with longer flyaway tracks such as Lusail.",
+      "zh": "MotoGP使用的混合大獎賽配置列為全長3.835公里、14個彎道。內場與看臺區讓單圈時間短於盧賽爾等較長的海外賽道。"
+    },
+    "moments": {
+      "en": "The 1980s Brazilian rounds were part of the 500cc era before the championship moved elsewhere in South America. MotoGP's modern return began in 2026.",
+      "zh": "1980年代巴西站屬於500c.c.時代，其後錦標賽轉往南美洲其他場地。MotoGP現代化回歸自2026年開始。"
+    },
+    "homeTeam": {
+      "en": "Goiânia is the only Brazilian venue on the 2027 MotoGP calendar. The season launch is planned in Rio de Janeiro, then the grid flies inland to Goiás for the race weekend.",
+      "zh": "戈亞尼亞是2027年MotoGP賽曆上唯一的巴西場地。賽季發表會安排在裏約熱內盧，車隊再飛往戈亞斯州參加比賽週末。"
+    },
+    "visiting": {
+      "en": "The autodrome sits on the western edge of Goiânia. Visitors typically fly into Santa Genoveva airport and continue by road to the circuit gates.",
+      "zh": "賽道位於戈亞尼亞西側。觀眾通常飛抵聖熱諾韋瓦機場，再搭車前往艾爾頓冼拿國際賽道入口。"
+    }
+  }
+}

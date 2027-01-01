@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-brno",
+  "nameZh": "布爾諾賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brno_Circuit"
+  ],
+  "claims": [
+    {
+      "text": "Permanent Brno Circuit opened 18 July 1987",
+      "url": "https://en.wikipedia.org/wiki/Brno_Circuit"
+    },
+    {
+      "text": "Czechoslovak motorcycle Grand Prix in the Brno area from 1965",
+      "url": "https://en.wikipedia.org/wiki/Brno_Circuit"
+    },
+    {
+      "text": "Layout 5.403 km and 14 turns",
+      "url": "https://en.wikipedia.org/wiki/Brno_Circuit"
+    },
+    {
+      "text": "2027 Round 12 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Motorcycle Grands Prix first ran around Brno on the Masaryk road circuit in 1965. The permanent Brno Circuit opened on 18 July 1987 and became the modern home of the Czechoslovak, then Czech, Grand Prix. After a gap, MotoGP returned to Brno in 2025 on a contract through 2029.",
+      "zh": "摩托車大獎賽於1965年首次在布爾諾的馬薩裏克公路賽道舉行。永久布爾諾賽道於1987年7月18日啟用，成為捷克斯洛伐克其後捷克大獎賽的現代主場。經過空窗後，MotoGP於2025年重返布爾諾，合約至2029年"
+    },
+    "architecture": {
+      "en": "The Grand Prix layout is 5.403 km with 14 turns, using the natural bowl of the Moravian hills. The stadium section on the start-finish straight is the usual gathering point for Czech fans.",
+      "zh": "大獎賽配置全長5.403公里、14個彎道，利用摩拉維亞丘陵的天然盆地。起終點直道的體育場路段是捷克車迷的聚集點。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "Brno is the last European round before the 2027 summer break. Automotodrom Brno also hosts national car and bike series between Grand Prix years.",
+      "zh": "布爾諾是2027年暑假前最後一個歐洲分站。布爾諾汽車摩托車賽道在大獎賽年份之間也舉辦國內汽車與機車系列賽。"
+    },
+    "visiting": {
+      "en": "The circuit is northwest of Brno city. Visitors use the D1 motorway or city buses toward the Automotodrom gates.",
+      "zh": "賽道位於布爾諾市區西北。觀眾走D1高速公路或市區巴士前往賽道大門。"
+    }
+  }
+}

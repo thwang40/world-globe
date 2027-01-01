@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-base-ktm",
+  "nameZh": "紅牛KTM廠隊蒙得芬基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_Bull_KTM_Factory_Racing",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "KTM MotoGP factory team based in Munderfing, Austria",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_KTM_Factory_Racing"
+    },
+    {
+      "text": "KTM entered MotoGP in 2017",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_KTM_Factory_Racing"
+    },
+    {
+      "text": "First premier-class win: Brad Binder, Brno 2020",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_KTM_Factory_Racing"
+    },
+    {
+      "text": "2027 riders Álex Márquez and Fabio Di Giannantonio",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Red Bull KTM Factory Racing is based in Munderfing, Upper Austria, beside KTM's Mattighofen motorcycle works. KTM entered MotoGP in 2017 after dominating smaller Grand Prix classes. The 2027 factory riders are Álex Márquez and Fabio Di Giannantonio.",
+      "zh": "紅牛KTM廠隊以奧地利上奧地利州蒙得芬為基地，鄰近KTM的馬蒂希霍芬摩托車工廠。KTM在主宰較小級別後於2017年加入MotoGP。2027年廠隊車手是阿萊克斯·馬爾克斯與法比奧·迪詹納託尼奧。"
+    },
+    "architecture": {
+      "en": "Munderfing houses the MotoGP workshop while Mattighofen remains the production town. Race engines and chassis for the RC16 successor are prepared in this Innviertel cluster.",
+      "zh": "蒙得芬設有MotoGP工場，馬蒂希霍芬仍是生產城鎮。RC16後繼車的比賽引擎與車架在這個因菲爾特爾聚落整備。"
+    },
+    "moments": {
+      "en": "Brad Binder took KTM's first MotoGP win at Brno in 2020. Pedro Acosta later became the factory's lead rider before moving to Ducati for 2027.",
+      "zh": "布拉德·賓德於2020年在布爾諾拿下KTM首場MotoGP勝利。佩德羅·阿科斯塔其後成為廠隊主力，並於2027年轉投杜卡迪。"
+    },
+    "homeTeam": {
+      "en": "Red Bull KTM Factory Racing is the works team. Red Bull KTM Tech3 runs the satellite KTM programme from Bormes-les-Mimosas.",
+      "zh": "紅牛KTM廠隊是廠隊。紅牛KTM Tech3從博爾姆萊米莫薩營運衛星KTM計畫。"
+    },
+    "visiting": {
+      "en": "Munderfing is reached from Salzburg airport via the A1 and Innkreis roads. The Mattighofen KTM Motohall is the public museum for the brand.",
+      "zh": "從薩爾茨堡機場經A1與因河區公路可達蒙得芬。馬蒂希霍芬的KTM Motohall是品牌的公開博物館。"
+    }
+  },
+  "nameZhAliases": [
+    "紅牛KTM廠隊"
+  ]
+}

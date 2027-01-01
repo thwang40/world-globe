@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-motegi",
+  "nameZh": "茂木移動出行度假村",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mobility_Resort_Motegi"
+  ],
+  "claims": [
+    {
+      "text": "Opened 17 August 1997 as Twin Ring Motegi; renamed 1 March 2022",
+      "url": "https://en.wikipedia.org/wiki/Mobility_Resort_Motegi"
+    },
+    {
+      "text": "Road course 4.801 km and 14 turns; Honda-built oval also on site",
+      "url": "https://en.wikipedia.org/wiki/Mobility_Resort_Motegi"
+    },
+    {
+      "text": "Japanese motorcycle Grand Prix first held here in 1999",
+      "url": "https://en.wikipedia.org/wiki/Mobility_Resort_Motegi"
+    },
+    {
+      "text": "2027 Round 18 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Honda opened Twin Ring Motegi on 17 August 1997 with a road course and a 1.5-mile oval. The Japanese motorcycle Grand Prix moved here from Suzuka in 1999, while Formula One stayed at Suzuka until 2009. On 1 March 2022 the venue was renamed Mobility Resort Motegi.",
+      "zh": "本田於1997年8月17日啟用雙環茂木，設有公路賽道與1.5英里橢圓賽道。日本摩托車大獎賽於1999年從鈴鹿移至此地，一級方程式則留在鈴鹿直到2009年。場館於2022年3月1日改名為茂木移動出行度假村，由本田擁有並營運。"
+    },
+    "architecture": {
+      "en": "The road course is 4.801 km with 14 turns. The oval remains in use for Japanese single-seater and stock-car events.",
+      "zh": "公路賽道全長4.801公里、14個彎道。橢圓賽道仍用於日本單座與改裝車賽事。"
+    },
+    "moments": {
+      "en": "The Japanese motorcycle Grand Prix has been held at Motegi every year since 1999, aside from seasons when Japan was absent from the calendar.",
+      "zh": "日本摩托車大獎賽自1999年起在茂木舉行，僅在日本站缺席的賽季除外。"
+    },
+    "homeTeam": {
+      "en": "Honda built Mobility Resort Motegi as a company motorsport campus. The Japanese Grand Prix is the first flyaway after the European summer and opens the final Asian-Oceanian swing.",
+      "zh": "本田把茂木移動出行度假村建成公司賽車園區。日本大獎賽是歐洲夏季後的第一個海外站，並揭開最後的亞洲與大洋洲賽段。"
+    },
+    "visiting": {
+      "en": "Motegi is in Tochigi Prefecture. Spectators use the Tōhoku Shinkansen to Utsunomiya or Oyama, then local trains or buses toward Mobility Resort Motegi.",
+      "zh": "茂木位於栃木縣。觀眾搭東北新幹線至宇都宮或小山，再轉地方鐵路或巴士前往茂木移動出行度假村。"
+    }
+  }
+}

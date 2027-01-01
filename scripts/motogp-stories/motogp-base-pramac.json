@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-base-pramac",
+  "nameZh": "普拉馬克車隊卡索萊德爾薩基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pramac_Racing",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Pramac Racing based in Casole d'Elsa, Tuscany",
+      "url": "https://en.wikipedia.org/wiki/Pramac_Racing"
+    },
+    {
+      "text": "Team entered the premier class in 2002",
+      "url": "https://en.wikipedia.org/wiki/Pramac_Racing"
+    },
+    {
+      "text": "2027 name Prima Pramac Yamaha MotoGP",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "2027 riders Toprak Razgatlıoğlu and Izan Guevara",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Pramac Racing is based in Casole d'Elsa, Tuscany, and entered the premier class in 2002. The team ran Honda, then Ducati customer bikes, and switched to Yamaha for the factory-satellite partnership. The 2027 name is Prima Pramac Yamaha MotoGP.",
+      "zh": "普拉馬克車隊以托斯卡尼卡索萊德爾薩為基地，於2002年進入頂級組。車隊先使用本田、再使用杜卡迪客戶賽車，其後轉為山葉廠隊衛星合作。2027年名稱是Prima Pramac山葉車隊。"
+    },
+    "architecture": {
+      "en": "Casole d'Elsa is a hill town west of Siena. The Pramac workshop prepares Yamaha satellite machines away from the Lesmo factory base used by the works team.",
+      "zh": "卡索萊德爾薩是錫耶納以西的山城。普拉馬克工場整備山葉衛星賽車，與廠隊使用的萊斯莫基地分開。"
+    },
+    "moments": {
+      "en": "Jorge Martín won the 2024 world championship with Pramac Ducati, the first satellite rider to take the premier-class title in the MotoGP era. He left for Aprilia, then Yamaha, after that season.",
+      "zh": "豪爾赫·馬丁在2024年以普拉馬克杜卡迪拿下世界冠軍，是MotoGP時代首位奪得頂級組冠軍的衛星車手。該季之後他先轉往阿普利亞，再轉往山葉。"
+    },
+    "homeTeam": {
+      "en": "Prima Pramac Yamaha MotoGP fields Toprak Razgatlıoğlu, the three-time World Superbike champion, and Moto2 graduate Izan Guevara in 2027.",
+      "zh": "Prima Pramac山葉車隊在2027年派出三屆世界超級摩托車冠軍託普拉克·拉茲加特勒奧盧，以及Moto2畢業生伊桑·格瓦拉。"
+    },
+    "visiting": {
+      "en": "Casole d'Elsa is reached from Siena or Florence by regional road. The workshop sits in the Elsa valley south of the Via Francigena.",
+      "zh": "從錫耶納或佛羅倫斯走區域公路可達卡索萊德爾薩。工場位於法蘭奇傑納大道南方的埃爾薩谷地。"
+    }
+  },
+  "nameZhAliases": [
+    "普拉馬克車隊"
+  ]
+}

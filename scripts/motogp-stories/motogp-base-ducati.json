@@ -1,0 +1,52 @@
+{
+  "stadiumId": "motogp-base-ducati",
+  "nameZh": "杜卡迪科爾塞博爾戈帕尼加萊基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ducati_Corse",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Ducati Corse founded 1999",
+      "url": "https://en.wikipedia.org/wiki/Ducati_Corse"
+    },
+    {
+      "text": "Factory in Borgo Panigale, Bologna",
+      "url": "https://en.wikipedia.org/wiki/Ducati_Corse"
+    },
+    {
+      "text": "2027 Ducati Lenovo Team: Pedro Acosta and Raúl Fernández",
+      "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+    },
+    {
+      "text": "Desmosedici GP27 is the 2027 factory motorcycle",
+      "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ducati Corse was founded in 1999 as Ducati's racing department. The Borgo Panigale factory in Bologna builds the Desmosedici and runs the Ducati Lenovo Team. Ducati returned to the premier class in 2003 and won riders' titles with Casey Stoner, Francesco Bagnaia and Marc Márquez.",
+      "zh": "杜卡迪科爾塞於1999年成立，是杜卡迪的賽車部門。博洛尼亞博爾戈帕尼加萊工廠生產Desmosedici並營運杜卡迪聯想車隊。杜卡迪於2003年重返頂級組，並由凱西·斯通納、弗朗切斯科·巴尼亞與馬克·馬爾克斯拿下車手冠軍。"
+    },
+    "architecture": {
+      "en": "The Bologna plant combines road-bike production with the racing workshop. Engine, chassis and aero work for the GP27 sit inside the same Borgo Panigale campus that visitors know from the Ducati museum.",
+      "zh": "博洛尼亞廠區把公路車生產與賽車工場結合。GP27的引擎、車架與空力工作都在同一座博爾戈帕尼加萊園區，訪客也從杜卡迪博物館認識此地。"
+    },
+    "moments": {
+      "en": "Marc Márquez won the 2025 and 2026 titles with Ducati Lenovo Team before retiring at Valencia. For 2027 the factory pair is Pedro Acosta and Raúl Fernández on the new 850 cc Desmosedici GP27.",
+      "zh": "馬克·馬爾克斯在杜卡迪聯想車隊拿下2025與2026年冠軍，隨後於瓦倫西亞退役。2027年廠隊組合是佩德羅·阿科斯塔與勞爾·費爾南德斯，駕駛新的850c.c. Desmosedici GP27。"
+    },
+    "homeTeam": {
+      "en": "Ducati Lenovo Team is the factory entry. Gresini and VR46 run Ducati satellite bikes from Faenza and Tavullia, so three of the eleven 2027 teams use Bologna machinery.",
+      "zh": "杜卡迪聯想車隊是廠隊。格雷西尼與VR46分別從法恩扎與塔武利亞使用杜卡迪衛星賽車，因此2027年十一支車隊中有三支使用博洛尼亞機械。"
+    },
+    "visiting": {
+      "en": "Borgo Panigale is on Bologna's western edge. The Ducati museum and factory tours are the public face of the campus; race trucks leave from the same industrial district.",
+      "zh": "博爾戈帕尼加萊位於博洛尼亞西側。杜卡迪博物館與工廠導覽是園區的公開面貌；賽車運輸車也從同一工業區出發。"
+    }
+  },
+  "nameZhAliases": [
+    "杜卡迪科爾塞",
+    "杜卡迪聯想車隊"
+  ]
+}

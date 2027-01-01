@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-circ-assen",
+  "nameZh": "阿森TT賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/TT_Circuit_Assen"
+  ],
+  "claims": [
+    {
+      "text": "Dutch TT from 1949; modern circuit opened 16 July 1955",
+      "url": "https://en.wikipedia.org/wiki/TT_Circuit_Assen"
+    },
+    {
+      "text": "Motorcycle circuit 4.542 km and 18 turns; Cathedral of Speed",
+      "url": "https://en.wikipedia.org/wiki/TT_Circuit_Assen"
+    },
+    {
+      "text": "Capacity 110,000 including 60,000 seats",
+      "url": "https://en.wikipedia.org/wiki/TT_Circuit_Assen"
+    },
+    {
+      "text": "MotoGP best race lap 1:31.866 Francesco Bagnaia, 2024",
+      "url": "https://www.motogp.com/en/news/2024/02/11/motul-tt-assen/489677"
+    },
+    {
+      "text": "2027 Round 10 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Dutch TT has been part of the world championship since the first season in 1949, originally on public roads around Assen. A modern permanent circuit opened on 16 July 1955, using about a third of the old street course joined to purpose-built sections. Assen has held a Grand Prix every year except 2020.",
+      "zh": "荷蘭TT自1949年首屆世界錦標賽起列入賽曆，最初使用阿森周邊公共道路。現代永久賽道於1955年7月16日啟用，結合約三分之一舊街道與新建路段。除2020年外，阿森年年舉辦大獎賽"
+    },
+    "architecture": {
+      "en": "The motorcycle circuit used since 2010 is 4.542 km with 18 turns. Fans call TT Circuit Assen the Cathedral of Speed. Capacity is listed at 110,000, including 60,000 seats. Banked corners that once defined the lap have been eased for safety.",
+      "zh": "2010年起使用的摩托車賽道全長4.542公里、18個彎道。車迷稱阿森TT賽道為「速度大教堂」。容量列為110,000人，其中座位60,000席。昔日定義單圈的傾斜彎已為安全而改緩。"
+    },
+    "moments": {
+      "en": "Giacomo Agostini, Mike Hailwood and Valentino Rossi all won multiple premier-class races on earlier and longer Assen layouts before the current circuit configuration.",
+      "zh": "賈科莫·阿戈斯蒂尼、麥克·海伍德與瓦倫蒂諾·羅西都曾在現行配置之前、於更長的阿森賽道上多次贏得頂級組比賽。"
+    },
+    "homeTeam": {
+      "en": "Assen is the championship's longest continuous venue. World Superbike and the Sidecar World Championship also treat the Dutch TT as a core round.",
+      "zh": "阿森是錦標賽連續舉辦最久的場地。世界超級摩托車錦標賽與世界邊車錦標賽也把荷蘭TT視為核心分站。"
+    },
+    "visiting": {
+      "en": "Assen railway station links to Groningen and Zwolle. On Dutch TT weekend the town fills with campers, and shuttle buses run toward TT Circuit Assen.",
+      "zh": "阿森火車站連接格羅寧根與茲沃勒。荷蘭TT週末鎮上擠滿露營車，接駁巴士駛向阿森TT賽道。"
+    }
+  }
+}
