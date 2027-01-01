@@ -12,8 +12,8 @@ _TSG_TICKETS = "https://ticket-tsgskyhawks.tsgsports.tw/info/Tickets"
 DETAILS = {
     "vb-std-ntu": _e(
         (
-            "The university proposed a new comprehensive gym in 1987 to replace its old one and give the campus room for large events. Shen Tsu-Hai's architecture firm won the design competition in 1991, work began in July 1995 and the formal opening ceremony followed in March 2002.",
-            "臺大在1987年提出興建綜合體育館，取代舊體育館並解決校內缺乏大型活動場地的問題；1991年沈祖海聯合建築師事務所贏得競圖，1995年7月開工、2001年4月完工，2002年3月舉行啟用典禮。",
+            "The university proposed a new comprehensive gym in 1987 to replace its old one and give the campus room for large events. Shen Tsu-Hai's architecture firm won the design competition in 1991 and work began in July 1995. A June graduation ceremony was the first event after completion, and the formal opening ceremony followed in March 2002.",
+            "臺大在1987年提出興建綜合體育館，取代舊體育館並解決校內缺乏大型活動場地的問題；1991年沈祖海聯合建築師事務所贏得競圖，1995年7月開工、2001年4月完工。同年6月的臺大畢業典禮是館內首場活動，2002年3月舉行啟用典禮。",
         ),
         (
             "The main arena is on the third floor with a 23-metre ceiling, and its stands rise through the fourth and fifth floors. A first-floor hall can be divided into four volleyball courts, while the basement holds a fitness room and a heated pool.",

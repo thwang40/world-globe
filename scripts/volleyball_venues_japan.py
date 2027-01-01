@@ -236,7 +236,7 @@ DETAILS = {
     ),
     "vb-std-asue-osaka": _e(
         (
-            "Osaka's first central gymnasium stood near Osaka Castle from 1959. It moved to Yahataya Park for the 1997 National Sports Festival, and the new building was completed in April.",
+            "Osaka's first central gymnasium stood near Osaka Castle from 1959. It moved to Yahataya Park for the 1997 National Sports Festival, with the new building completed in April of the previous year.",
             "初代大阪市中央體育館1959年建於大阪城附近；為迎接1997年國民體育大會遷到八幡屋公園，新館於1996年4月竣工。",
         ),
         (
@@ -541,8 +541,8 @@ DETAILS = {
     ),
     "vb-std-bluecats": _e(
         (
-            "Construction began in August 2022 and the arena opened on 1 April as the Toriyasai Miso BLUECATS ARENA under a ten-year naming deal.",
-            "かほく市新體育館2022年8月動工，翌年度的4月1日啟用，冠名「Toriyasai Miso BLUECATS ARENA」，命名權為期10年。",
+            "Construction began in August 2022, and twenty months later, on 1 April, the arena opened as the Toriyasai Miso BLUECATS ARENA under a ten-year naming deal.",
+            "かほく市新體育館2022年8月動工，約20個月後的4月1日啟用，冠名「Toriyasai Miso BLUECATS ARENA」，命名權為期10年。",
         ),
         (
             "The two-storey steel building has about 8,835 square metres, 1,871 seats, three volleyball courts and halls for judo, kendo and archery.",
@@ -597,8 +597,8 @@ DETAILS = {
     ),
     "vb-std-shiga-daihatsu": _e(
         (
-            "Shiga built the arena to replace its ageing prefectural gym, with construction from 2019 and an opening on 1 December.",
-            "滋賀縣為取代老舊的縣立體育館，2019年起整地興建，12月1日開館。",
+            "Shiga built the arena to replace its ageing prefectural gym, with construction from 2019 and an opening about three years later, on 1 December.",
+            "滋賀縣為取代老舊的縣立體育館，2019年起整地興建，歷時約三年後於12月1日開館。",
         ),
         (
             "It stands in Biwako Culture Park City and is run under the Shiga Daihatsu Arena naming from day one.",

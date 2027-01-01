@@ -44,8 +44,8 @@ DETAILS = {
     ),
     "vb-std-arena-puc-minas": _e(
         (
-            "Minas shut its 1952 Juscelino Kubitschek gym in 1998 and opened the new training complex that houses the arena on 9 November. PUC Minas took the naming rights on 24 November 2026, replacing the UniBH name used since March 2022.",
-            "米納斯俱樂部1998年停用1952年的Juscelino Kubitschek舊館，容納現球場的新訓練中心11月9日啟用；2026年11月24日PUC Minas取得冠名權，取代2022年3月起使用的UniBH名稱。",
+            "Minas shut its 1952 Juscelino Kubitschek gym in 1998 and opened the new training complex that houses the arena on 9 November three years later. PUC Minas took the naming rights on 24 November 2026, replacing the UniBH name used since March 2022.",
+            "米納斯俱樂部1998年停用1952年的Juscelino Kubitschek舊館，容納現球場的新訓練中心於三年後的11月9日啟用；2026年11月24日PUC Minas取得冠名權，取代2022年3月起使用的UniBH名稱。",
         ),
         (
             "The indoor arena at Rua da Bahia 2244 in Lourdes seats spectators on three levels with six boxes, inside a complex of 15,600 square metres.",
@@ -211,8 +211,8 @@ DETAILS = {
     ),
     "vb-std-paulo-skaf": _e(
         (
-            "A Bauru arena first announced in 2014 stalled without federal funding and moved to the Sesi Horto school. It opened on 3 December, named for Paulo Skaf, then president of Sesi-SP, and Sesi's teams started hosting there in 2022.",
-            "包魯新館2014年首度宣佈，因聯邦經費未到位改建於Sesi Horto學校；12月3日啟用並以時任Sesi-SP會長Paulo Skaf命名，Sesi球隊2022年起遷入主場。",
+            "A Bauru arena first announced in 2014 stalled without federal funding and moved to the Sesi Horto school. It opened seven years after that announcement, on 3 December, named for Paulo Skaf, then president of Sesi-SP, and Sesi's teams started hosting there in 2022.",
+            "包魯新館2014年首度宣佈，因聯邦經費未到位改建於Sesi Horto學校；七年後的12月3日啟用並以時任Sesi-SP會長Paulo Skaf命名，Sesi球隊2022年起遷入主場。",
         ),
         (
             "The gym covers about 9,000 square metres, holds up to 5,000 and cost about 33 million reais.",
@@ -266,8 +266,8 @@ DETAILS = {
     ),
     "vb-std-arena-suzano": _e(
         (
-            "Work on the hall started in the 1990s and stalled until the city signed a 3.5 million reais state loan in November 2017; it finally opened on 5 July.",
-            "工程1990年代開工後長期停擺，市府2017年11月向州政府機構貸款350萬雷亞爾後復工，終於在7月5日啟用。",
+            "Work on the hall started in the 1990s and stalled until the city signed a 3.5 million reais state loan in November 2017; it finally opened on 5 July the following year.",
+            "工程1990年代開工後長期停擺，市府2017年11月向州政府機構貸款350萬雷亞爾後復工，終於在次年7月5日啟用。",
         ),
         (
             "The 10,000-square-metre arena in Max Feffer park has a floating wooden floor, LED lighting and a prestressed steel roof.",

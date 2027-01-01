@@ -48,8 +48,8 @@ DETAILS = {
     ),
     "vb-std-allianz-cloud": _e(
         (
-            "The Palalido was designed in 1956 by engineers Giovanni Manfredi and Gaetano Ciocca with architect Aldo Paladini, and it opened on 25 October. It reopened as Allianz Cloud in June 2019 after an 18 million euro rebuild.",
-            "老Palalido由工程師Giovanni Manfredi、Gaetano Ciocca與建築師Aldo Paladini於1956年設計，10月25日啟用；耗資1,800萬歐元改建後，2019年6月以Allianz Cloud之名重開。",
+            "The Palalido was designed in 1956 by engineers Giovanni Manfredi and Gaetano Ciocca with architect Aldo Paladini, and it opened on 25 October four years later. It reopened as Allianz Cloud in June 2019 after an 18 million euro rebuild.",
+            "老Palalido由工程師Giovanni Manfredi、Gaetano Ciocca與建築師Aldo Paladini於1956年設計，四年後的10月25日啟用；耗資1,800萬歐元改建後，2019年6月以Allianz Cloud之名重開。",
         ),
         (
             "The original reinforced-concrete building held about 5,500 people on two rings, and today's arena offers about 5,300.",
@@ -132,7 +132,7 @@ DETAILS = {
     ),
     "vb-std-palabanca": _e(
         (
-            "Piacenza built the arena on city land in 2004 so its volleyball club could leave the smaller PalaFranzanti, and it opened in February with a Champions Cup tie against Tours.",
+            "Piacenza built the arena on city land in 2004 so its volleyball club could leave the smaller PalaFranzanti, and it opened the following February with a Champions Cup tie against Tours.",
             "皮亞琴察在市有地上興建新館，讓排球隊告別較小的PalaFranzanti；2005年2月以歐冠盃對Tours之戰揭幕。",
         ),
         (

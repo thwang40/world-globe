@@ -14,8 +14,8 @@ def _ko(title):
 DETAILS = {
     "vb-std-gyeyang": _e(
         (
-            "Ground was broken in June 2011 and the gym opened on 7 October, in time to serve Incheon's Asian Games.",
-            "2011年6月動工，10月7日啟用，並成為仁川亞運的比賽場館。",
+            "Ground was broken in June 2011 and the gym opened on 7 October more than two years later, in time to serve Incheon's Asian Games.",
+            "2011年6月動工，兩年多後的10月7日啟用，並成為仁川亞運的比賽場館。",
         ),
         (
             "The indoor arena stands in Seoun-dong, Gyeyang district, in the north of the city, at Bongo-daero 855.",
@@ -49,8 +49,8 @@ DETAILS = {
             "1999年7月31日動工，趕在全國體育大會前完成，以紀念獨立運動家柳寬順。",
         ),
         (
-            "A 1,997-square-metre main floor sits above an auxiliary gym, with about 6,000 total capacity and lifts for disabled and older fans.",
-            "主球場面積1,997平方公尺，地下另有副球館，總容納約6,000人，並設有無障礙電梯。",
+            "A 1,997-square-metre main floor sits above an auxiliary gym. Besides its 5,482 seats the hall can take up to about 6,000 people, with lifts for disabled and older fans.",
+            "主球場面積1,997平方公尺，地下另有副球館；場內設5,482個座位，最多可容約6,000人，並設有無障礙電梯。",
         ),
         (
             "Tenants have included the KB Kookmin Bank women's basketball team and Heungkuk Life's volleyball side, but Hyundai Capital's men are now the only team here.",
@@ -72,8 +72,8 @@ DETAILS = {
     ),
     "vb-std-jangchung": _e(
         (
-            "It began in June 1955 as a roofless army gym, came under Seoul city management in August 1959 and opened on 1 February as Korea's first indoor arena.",
-            "前身是1955年6月啟用、沒有屋頂的陸軍體育館，1959年8月起由首爾市管理，2月1日以韓國第一座室內體育館開幕。",
+            "It began in June 1955 as a roofless army gym, came under Seoul city management in August 1959 and opened on 1 February, three and a half years later, as Korea's first indoor arena.",
+            "前身是1955年6月啟用、沒有屋頂的陸軍體育館，1959年8月起由首爾市管理並改建，約三年半後的2月1日以韓國第一座室內體育館開幕。",
         ),
         (
             "Kim Jung-soo was the architect and Choi Jong-wan handled the structure of the 80-metre steel truss dome, a feat for Korean engineering at the time.",
@@ -156,8 +156,8 @@ DETAILS = {
     ),
     "vb-std-busan-gangseo": _e(
         (
-            "Ground was broken in May 1999 and the gym was completed in June for the Busan Asian Games, where it staged fencing and badminton.",
-            "1999年5月動工、6月落成，是為釜山亞運的擊劍與羽球賽事而建。",
+            "Ground was broken in May 1999 and the gym was completed three years later, in June, for the Busan Asian Games, where it staged fencing and badminton.",
+            "1999年5月動工、約三年後的6月落成，是為釜山亞運的擊劍與羽球賽事而建。",
         ),
         (
             "The main floor covers 3,424 square metres with two scoreboards and 97 support rooms, inside the Gangseo sports park at Cheyukgongwon-ro 43.",
@@ -188,8 +188,8 @@ DETAILS = {
             "大田忠武體育館2月8日啟用；韓國職籃1997年起步後，大田現代隊在此打主場，直到2001年遷往全州。",
         ),
         (
-            "The round domed hall in Busa-dong can take about 6,000 and stages volleyball, basketball and badminton as well as corporate and cultural events.",
-            "位於中區Busa洞的圓形穹頂球館，約可容6,000人，除排球、籃球、羽球賽事外，也舉辦企業與文化活動。",
+            "The round domed hall in Busa-dong has 4,475 seats, can take about 6,000 people and stages volleyball, basketball and badminton as well as corporate and cultural events.",
+            "位於大田中區的圓形穹頂球館設4,475個座位、最多約可容6,000人，除排球、籃球、羽球賽事外，也舉辦企業與文化活動。",
         ),
         (
             "Samsung Fire has won more V-League championships than any other men's club, and this is its home court.",
@@ -265,8 +265,8 @@ DETAILS = {
     ),
     "vb-std-hwaseong": _e(
         (
-            "When Hwaseong and Osan split in 1993 the sports facilities went to Osan, so ground was broken for a new sports town in 2009; the gym was finished on 10 June and opened on 1 October.",
-            "1993年與烏山分治後體育設施劃歸烏山，華城遂於2009年動工興建綜合競技園區；球館6月10日完工、10月1日啟用。",
+            "When Hwaseong and Osan split in 1993 the sports facilities went to Osan, so ground was broken for a new sports town in 2009; the gym was finished on 10 June two years later and opened on 1 October.",
+            "1993年與烏山分治後體育設施劃歸烏山，華城遂於2009年動工興建綜合競技園區；球館於兩年多後的6月10日完工、10月1日啟用。",
         ),
         (
             "It stands at Hyangnam-ro 470 in Doi-ri, Manse district.",
