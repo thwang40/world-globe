@@ -28,6 +28,47 @@ def explicit_opening_years(sentence):
     return years
 
 STORY_SECTION_IDS = ("history", "architecture", "moments", "homeTeam", "visiting")
+# Flat public JSON keys (NFL/NHL/baseball): historyEn/historyZh … visitEn/visitZh
+FLAT_TO_LEGACY = (
+    ("history", "history"),
+    ("architecture", "architecture"),
+    ("moments", "moments"),
+    ("team", "homeTeam"),
+    ("visit", "visiting"),
+)
+
+
+def flatten_story_sections(nested_detail):
+    """Convert authored {sections:{homeTeam:{en,zh}}} to flat detail for public JSON."""
+    sections = nested_detail.get("sections") or {}
+    flat = {"sources": list(nested_detail.get("sources") or [])}
+    for src_key, dst_key in (
+        ("history", "history"),
+        ("architecture", "architecture"),
+        ("moments", "moments"),
+        ("homeTeam", "team"),
+        ("visiting", "visit"),
+    ):
+        block = sections.get(src_key) or {}
+        flat[f"{dst_key}En"] = (block.get("en") or "").strip()
+        flat[f"{dst_key}Zh"] = (block.get("zh") or "").strip()
+    return flat
+
+
+def normalized_story_sections(detail):
+    """Support flat stadium.detail in JSON or nested sections (authoring)."""
+    if not detail:
+        return {}
+    sections = detail.get("sections")
+    if isinstance(sections, dict) and sections:
+        return sections
+    out = {}
+    for flat_key, leg_key in FLAT_TO_LEGACY:
+        en = (detail.get(f"{flat_key}En") or "").strip()
+        zh = (detail.get(f"{flat_key}Zh") or "").strip()
+        if en or zh:
+            out[leg_key] = {"en": en, "zh": zh}
+    return out
 
 STORY_ZH_MIN_CHARS = 200
 STORY_ZH_ICONIC_MIN_CHARS = 280
@@ -62,8 +103,7 @@ def stadium_detail(stadium):
 
 
 def detail_section_text(stadium, field_suffix):
-    detail = stadium_detail(stadium)
-    sections = detail.get("sections") or {}
+    sections = normalized_story_sections(stadium_detail(stadium))
     chunks = []
     for sid in STORY_SECTION_IDS:
         block = sections.get(sid) or {}
@@ -98,8 +138,8 @@ def assert_detail_shape(stadiums, *, sport_label="stadium"):
         sources = detail.get("sources")
         if not sources or not isinstance(sources, list) or not all(sources):
             errors.append({"id": sid, "issue": "missing sources list"})
-        sections = detail.get("sections")
-        if not isinstance(sections, dict):
+        sections = normalized_story_sections(detail)
+        if not sections:
             errors.append({"id": sid, "issue": "missing sections"})
             continue
         for key in STORY_SECTION_IDS:
@@ -122,8 +162,9 @@ def assert_detail_zh_traditional(stadiums):
     errors = []
     for rec in stadiums:
         detail = stadium_detail(rec)
+        sections = normalized_story_sections(detail)
         for key in STORY_SECTION_IDS:
-            z = (detail.get("sections") or {}).get(key, {}).get("zh") or ""
+            z = (sections.get(key) or {}).get("zh") or ""
             if not z:
                 continue
             z = polish_football_intro_zh(z)
@@ -164,9 +205,10 @@ def assert_detail_opened_years(stadiums):
         if opened is None or rec.get("openedUnknown"):
             continue
         detail = stadium_detail(rec)
+        sections = normalized_story_sections(detail)
         for key in STORY_SECTION_IDS:
             for lang in ("en", "zh"):
-                t = (detail.get("sections") or {}).get(key, {}).get(lang) or ""
+                t = (sections.get(key) or {}).get(lang) or ""
                 for part in re.split(r"(?<=[.!?。！？])\s+", t.strip()):
                     for y in explicit_opening_years(part):
                         if y == opened:
@@ -211,9 +253,10 @@ def assert_no_wiki_artifacts(stadiums):
     errors = []
     for rec in stadiums:
         detail = stadium_detail(rec)
+        sections = normalized_story_sections(detail)
         for key in STORY_SECTION_IDS:
             for lang in ("en", "zh"):
-                t = (detail.get("sections") or {}).get(key, {}).get(lang) or ""
+                t = (sections.get(key) or {}).get(lang) or ""
                 if WIKI_ARTIFACT_RE.search(t):
                     errors.append({"id": rec["id"], "section": key, "lang": lang})
     if errors:
@@ -226,7 +269,7 @@ def assert_section_distinct_within_venue(stadiums, threshold=0.6):
     errors = []
     for rec in stadiums:
         detail = stadium_detail(rec)
-        sections = detail.get("sections") or {}
+        sections = normalized_story_sections(detail)
         for lang in ("en", "zh"):
             texts = {
                 k: ((sections.get(k) or {}).get(lang) or "").strip()

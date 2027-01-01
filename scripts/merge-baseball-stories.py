@@ -9,8 +9,7 @@ STORY_DIR = ROOT / "scripts" / "baseball-stories"
 OUT = ROOT / "public" / "data" / "baseball.json"
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from sports_story_common import validate_stadium_stories  # noqa: E402
-
+from sports_story_common import flatten_story_sections, validate_stadium_stories  # noqa: E402
 
 def load_story(stadium_id):
     path = STORY_DIR / f"{stadium_id}.json"
@@ -22,10 +21,11 @@ def load_story(stadium_id):
     sections = raw.get("sections")
     if not sections:
         raise SystemExit(f"no sections in {path}")
-    return {
+    nested = {
         "sources": raw.get("sources") or [],
         "sections": sections,
     }
+    return flatten_story_sections(nested)
 
 
 def main():

@@ -40,16 +40,18 @@ function tx(key) {
 
 function venueWord() {
   if (state.sportId === "f1") return tx("circuits");
-  return state.sportId === "basketball" ? tx("arenas") : tx("stadiums");
+  return state.sportId === "basketball" || state.sportId === "nhl" ? tx("arenas") : tx("stadiums");
 }
 
 function venueCountWord() {
-  return state.sportId === "basketball" ? tx("venues") : tx("parks");
+  return state.sportId === "basketball" || state.sportId === "nhl" ? tx("venues") : tx("parks");
 }
 
 function pickMessage() {
   if (state.sportId === "f1") return tx("pickCircuit");
   if (state.sportId === "tennis") return tx("pickVenue");
+  if (state.sportId === "nfl") return tx("pickNfl");
+  if (state.sportId === "nhl") return tx("pickNhl");
   return state.sportId === "basketball" ? tx("pickArena") : tx("pickStadium");
 }
 
@@ -58,6 +60,8 @@ function loadingMessage() {
   if (state.sportId === "football") return tx("loadingFootball");
   if (state.sportId === "f1") return tx("loadingF1");
   if (state.sportId === "tennis") return tx("loadingTennis");
+  if (state.sportId === "nfl") return tx("loadingNfl");
+  if (state.sportId === "nhl") return tx("loadingNhl");
   return tx("loadingBaseball");
 }
 
@@ -66,6 +70,8 @@ function failMessage() {
   if (state.sportId === "football") return tx("failFootball");
   if (state.sportId === "f1") return tx("failF1");
   if (state.sportId === "tennis") return tx("failTennis");
+  if (state.sportId === "nfl") return tx("failNfl");
+  if (state.sportId === "nhl") return tx("failNhl");
   return tx("failBaseball");
 }
 
@@ -91,8 +97,27 @@ async function loadData(sportId) {
   return caches[sportId];
 }
 
+const NHL_FILTER_LABELS = {
+  en: {
+    Atlantic: "Atlantic Division",
+    Metropolitan: "Metropolitan Division",
+    Central: "Central Division",
+    Pacific: "Pacific Division",
+  },
+  "zh-TW": {
+    Atlantic: "大西洋區",
+    Metropolitan: "大都會區",
+    Central: "中央區",
+    Pacific: "太平洋區",
+  },
+};
+
 function filterLabel(id) {
   if (!id) return tx("allLeagues");
+  if (state.sportId === "nhl" && NHL_FILTER_LABELS.en[id]) {
+    const lang = zh() ? "zh-TW" : "en";
+    return NHL_FILTER_LABELS[lang][id] || NHL_FILTER_LABELS.en[id];
+  }
   return tx(id) || id;
 }
 
@@ -130,12 +155,12 @@ function stadiumLeagueLabel(stadium) {
   return labels.join(zh() ? "、" : " · ") || stadium.league;
 }
 
-const STORY_SECTIONS = [
-  { id: "history", labelKey: "storyHistory" },
-  { id: "architecture", labelKey: "storyArchitecture" },
-  { id: "moments", labelKey: "storyMoments" },
-  { id: "homeTeam", labelKey: "storyHomeTeam" },
-  { id: "visiting", labelKey: "storyVisiting" },
+const VENUE_DETAIL_SECTIONS = [
+  ["venueHistory", "history"],
+  ["venueArchitecture", "architecture"],
+  ["venueMoments", "moments"],
+  ["venueTeamStory", "team"],
+  ["venueVisitTips", "visit"],
 ];
 
 function sentenceHtml(text, idPrefix = "stadium") {
@@ -147,31 +172,6 @@ function sentenceHtml(text, idPrefix = "stadium") {
     .join(" ");
 }
 
-function storyHtml(stadium) {
-  const story = stadium?.detail;
-  if (!story?.sections) return "";
-  const parts = STORY_SECTIONS.map(({ id, labelKey }) => {
-    const block = story.sections[id];
-    if (!block) return "";
-    const body = zh() ? block.zh : block.en;
-    if (!body) return "";
-    const prefix = `story-${id}`;
-    return `
-      <section class="sports-story-section">
-        <h3>${escapeHtml(tx(labelKey))}</h3>
-        <p>${sentenceHtml(body, prefix)}</p>
-      </section>
-    `;
-  }).join("");
-  if (!parts) return "";
-  return `
-    <details class="sports-story">
-      <summary><span lang="zh-Hant">詳細介紹</span> / Full story</summary>
-      <div class="sports-story-body">${parts}</div>
-    </details>
-  `;
-}
-
 function speechPartsForStadium(stadium, includeStory) {
   const intro = zh() ? stadium.introZh : stadium.introEn;
   const parts = splitSentences(intro).map((text, index) => ({
@@ -179,13 +179,13 @@ function speechPartsForStadium(stadium, includeStory) {
     section: "stadium",
     text,
   }));
-  if (!includeStory || !stadium.detail?.sections) return parts;
-  for (const { id } of STORY_SECTIONS) {
-    const block = stadium.detail.sections[id];
-    if (!block) continue;
-    const body = zh() ? block.zh : block.en;
+  const detail = stadium?.detail;
+  if (!includeStory || !detail) return parts;
+  for (const [, field] of VENUE_DETAIL_SECTIONS) {
+    const body = zh() ? detail[`${field}Zh`] : detail[`${field}En`];
+    if (!body?.trim()) continue;
     splitSentences(body).forEach((text, index) => {
-      parts.push({ id: `story-${id}-${index}`, section: "stadium", text });
+      parts.push({ id: `story-${field}-${index}`, section: "stadium", text });
     });
   }
   return parts;
@@ -295,6 +295,8 @@ function leagueSection(league, leagueTeams) {
     ordered = [...leagueTeams].sort((a, b) => a.name.localeCompare(b.name));
   } else if (state.sportId === "tennis") {
     ordered = [...leagueTeams].sort((a, b) => (a.eventEnd || "").localeCompare(b.eventEnd || ""));
+  } else if ((state.sportId === "nfl" && league === "NFL") || (state.sportId === "nhl" && league === "NHL")) {
+    ordered = [...leagueTeams].sort((a, b) => teamName(a).localeCompare(teamName(b)));
   }
   const conferences = config.conferences[league] || [];
   const body = conferences.length
@@ -404,6 +406,32 @@ function f1FactsHtml(stadium, teams) {
   return rows.join("");
 }
 
+function venueFullStoryHtml(stadium) {
+  const detail = stadium?.detail;
+  if (!detail) return "";
+  const blocks = VENUE_DETAIL_SECTIONS.map(([labelKey, field]) => {
+    const text = zh() ? detail[`${field}Zh`] : detail[`${field}En`];
+    if (!text?.trim()) return "";
+    return `<section class="sports-venue-story-section"><h3>${escapeHtml(tx(labelKey))}</h3><p>${sentenceHtml(text, `story-${field}`)}</p></section>`;
+  }).filter(Boolean);
+  if (!blocks.length) return "";
+  const sources = (detail.sources || []).filter(Boolean);
+  const sourceList = sources.length
+    ? `<p class="sports-venue-story-sources"><strong>${escapeHtml(tx("venueStorySources"))}</strong> ${sources
+        .map((url) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(url.replace(/^https?:\/\//, ""))}</a>`)
+        .join(zh() ? "、" : ", ")}</p>`
+    : "";
+  return `
+    <details class="sports-venue-story">
+      <summary><span lang="zh-Hant">詳細介紹</span> / Full story</summary>
+      <div class="sports-venue-story-body">
+        ${blocks.join("")}
+        ${sourceList}
+      </div>
+    </details>
+  `;
+}
+
 function detailHtml(stadium) {
   if (!stadium) return `<p class="sports-empty">${escapeHtml(pickMessage())}</p>`;
   const homeTeams = teamsFor(stadium);
@@ -469,7 +497,7 @@ function detailHtml(stadium) {
       </dl>
       ${note ? `<p class="sports-note">${escapeHtml(note)}</p>` : ""}
       <p class="sports-intro">${sentenceHtml(intro)}</p>
-      ${storyHtml(stadium)}
+      ${venueFullStoryHtml(stadium)}
       <div class="learn-listen-bar" data-listen-bar hidden>
         <button type="button" data-listen-pause data-pause-label="${escapeHtml(tx("pause"))}" data-resume-label="${escapeHtml(tx("resume"))}">${escapeHtml(tx("pause"))}</button>
         <button type="button" data-listen-stop>${escapeHtml(tx("stop"))}</button>
@@ -599,7 +627,7 @@ function bind(root) {
     const payload = data();
     const stadium = payload.stadiums.find((item) => item.id === state.selectedId);
     if (!stadium) return;
-    const includeStory = Boolean(root.querySelector(".sports-story[open]"));
+    const includeStory = Boolean(root.querySelector(".sports-venue-story[open]"));
     startLearnSpeech(speechPartsForStadium(stadium, includeStory));
   });
   root.querySelector("[data-stadium-explore]")?.addEventListener("click", () => {
@@ -628,6 +656,8 @@ export async function mountSports(options = {}) {
               <button type="button" data-sport="football"></button>
               <button type="button" data-sport="f1"></button>
               <button type="button" data-sport="tennis"></button>
+              <button type="button" data-sport="nfl"></button>
+              <button type="button" data-sport="nhl"></button>
             </div>
             <h2 data-sports-title></h2>
             <p data-sports-later hidden></p>
