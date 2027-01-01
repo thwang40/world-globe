@@ -1909,7 +1909,7 @@
   },
   "std-hindmarsh-stadium": {
     "name": "Hindmarsh Stadium",
-    "nameZh": "軒特馬殊球場",
+    "nameZh": "海馬許體育場",
     "city": "Adelaide",
     "cityZh": "阿德雷德"
   },
@@ -1962,8 +1962,8 @@
     "cityZh": "雪梨"
   },
   "std-wellington-regional-stadium": {
-    "name": "One New Zealand Stadium",
-    "nameZh": "西太平洋銀行體育場",
+    "name": "Hnry Stadium",
+    "nameZh": "威靈頓地區體育場",
     "city": "Wellington",
     "cityZh": "威靈頓"
   },
@@ -1987,7 +1987,7 @@
   },
   "std-national-taiwan-sport-university": {
     "name": "National Taiwan Sport University Athletic Field",
-    "nameZh": "國立體育大學",
+    "nameZh": "國立體育大學田徑場",
     "city": "Taoyuan City",
     "cityZh": "桃園"
   },
@@ -1999,7 +1999,7 @@
   },
   "std-xitun-football-field": {
     "name": "Xitun Football Field",
-    "nameZh": "西屯區",
+    "nameZh": "西屯足球場",
     "city": "Taichung City",
     "cityZh": "臺中"
   },
@@ -2017,13 +2017,13 @@
   },
   "std-fu-jen-catholic-university-stadium": {
     "name": "Fu Jen Catholic University Stadium",
-    "nameZh": "輔仁大學",
+    "nameZh": "輔仁大學足球場",
     "city": "New Taipei City",
     "cityZh": "新北"
   },
   "std-ming-chuan-university": {
     "name": "Ming Chuan University",
-    "nameZh": "銘傳大學",
+    "nameZh": "銘傳大學桃園校區足球場",
     "city": "Taoyuan City",
     "cityZh": "桃園"
   }

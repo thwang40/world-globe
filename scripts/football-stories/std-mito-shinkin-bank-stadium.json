@@ -1,49 +1,62 @@
 {
   "stadiumId": "std-mito-shinkin-bank-stadium",
+  "nameZh": "笠松運動公園陸上競技場",
   "sources": [
+    "https://ja.wikipedia.org/wiki/%E7%AC%A0%E6%9D%BE%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4",
     "https://en.wikipedia.org/wiki/Mito_Shinkin_Bank_Stadium"
   ],
   "claims": [
     {
-      "text": "Mito Shinkin Bank Stadium (https://en.wikipedia.org/wiki/Mito_Shinkin_Bank_Stadium)",
+      "text": "Built for the 1974 National Sports Festival",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E6%9D%BE%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Holds 22,002; formerly Kasamatsu Stadium",
       "url": "https://en.wikipedia.org/wiki/Mito_Shinkin_Bank_Stadium"
     },
     {
-      "text": "Opened 1976",
+      "text": "Mito HollyHock's main home until 2011 and again from 2026-27 to meet the J1 15,000-seat rule",
       "url": "https://en.wikipedia.org/wiki/Mito_Shinkin_Bank_Stadium"
     },
     {
-      "text": "Capacity 22002",
+      "text": "Buses from Mito and Tokai stations; free shuttles on matchdays",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E6%9D%BE%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "In Naka, Ibaraki",
       "url": "https://en.wikipedia.org/wiki/Mito_Shinkin_Bank_Stadium"
     },
     {
-      "text": "Home: Mito HollyHock",
-      "url": "https://en.wikipedia.org/wiki/Mito_Shinkin_Bank_Stadium"
+      "text": "400 m nine-lane track and Tifton turf",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E6%9D%BE%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Main stand roof renovated for the 2019 National Sports Festival",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E6%9D%BE%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
     }
   ],
   "sections": {
     "history": {
-      "en": "Mito Shinkin Bank Stadium opened in 1976 in Naka.",
-      "zh": "笠松運動公園陸上競技場於1976年在那珂市啟用，是J1 League常用比賽場地。公開資料登錄足球容量約22,002席。"
+      "en": "The athletics stadium in Kasamatsu Sports Park, Naka City, was built for the 1974 National Sports Festival and now carries the name Mito Shinkin Bank Stadium. It holds 22,002.",
+      "zh": "笠松運動公園陸上競技場位於茨城縣那珂市，是為1974年國民體育大會而建的田徑兼足球場，現冠名為水戶信用金庫體育場，可容納22,002人。"
     },
     "architecture": {
-      "en": "Mito Shinkin Bank Stadium lists about 22,002 seats for football.",
-      "zh": "笠松運動公園陸上競技場設有足球用草皮與環繞看台，登錄容量約22,002席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The track has nine 400-metre lanes around a Tifton grass pitch, and the main-stand roof was renovated for the 2019 National Sports Festival.",
+      "zh": "場內為400公尺九線道跑道與Tifton草皮球場；2019年茨城國體前翻修了主看臺屋頂與場地。"
     },
     "moments": {
-      "en": "Mito Shinkin Bank Stadium hosts J1 League fixtures per the league schedule.",
-      "zh": "笠松運動公園陸上競技場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Mito HollyHock list Mito Shinkin Bank Stadium as a home venue in the J1 League.",
-      "zh": "水戶蜀葵在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Mito HollyHock played here until 2011 and returned for 2026-27 because J1 rules set a minimum of 15,000.",
+      "zh": "水戶蜀葵到2011年前以此為主要主場；升上J1後須符合至少15,000席的規定，2026–27球季起重返本場。"
     },
     "visiting": {
-      "en": "The ground is in Naka.",
-      "zh": "球場位於那珂市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Ibaraki Kotsu buses from Mito or Tokai stations stop in front of the park, and free shuttles run on HollyHock matchdays.",
+      "zh": "可從水戶站或東海站搭茨城交通巴士至「笠松運動公園前」，主場比賽日另有免費接駁車。"
     }
   },
-  "nameZh": "笠松運動公園陸上競技場",
   "nameZhAliases": [
     "笠松運動公園陸上"
   ]

@@ -1,47 +1,47 @@
 {
   "stadiumId": "std-national-taiwan-sport-university",
+  "nameZh": "國立體育大學田徑場",
   "sources": [
-    "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+    "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
   ],
   "claims": [
     {
-      "text": "National Taiwan Sport University Athletic Field (https://en.wikipedia.org/wiki/National_Taiwan_Sport_University)",
-      "url": "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+      "text": "Athletics field construction began March 2011 and opened 13 May 2014",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
     },
     {
-      "text": "Opened 1987",
-      "url": "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+      "text": "3,000-seat grandstand",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
     },
     {
-      "text": "Capacity 3000",
-      "url": "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+      "text": "Class 2 World Athletics certified",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
     },
     {
-      "text": "Home: New Taipei Hang Yuan",
-      "url": "https://en.wikipedia.org/wiki/National_Taiwan_Sport_University"
+      "text": "Hosted 2017 Universiade archery",
+      "url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A4%A7%E5%AD%B8"
     }
   ],
   "sections": {
     "history": {
-      "en": "National Taiwan Sport University Athletic Field opened in 1987 in Taoyuan City.",
-      "zh": "國立體育大學於1987年在桃園啟用，是TFPL常用比賽場地。公開資料登錄足球容量約3,000席。"
+      "en": "The National Taiwan Sport University athletics field in Guishan, Taoyuan, opened on 13 May 2014 with a 3,000-seat grandstand. It also hosted archery at the 2017 Universiade.",
+      "zh": "國立體育大學田徑場位於桃園市龜山區，2014年5月13日啟用，看臺可容3,000人；2017年臺北世大運射箭比賽曾在此舉行。"
     },
     "architecture": {
-      "en": "National Taiwan Sport University Athletic Field lists about 3,000 seats for football.",
-      "zh": "國立體育大學設有足球用草皮與環繞看台，登錄容量約3,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "National Taiwan Sport University Athletic Field hosts TFPL fixtures per the league schedule.",
-      "zh": "國立體育大學依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "New Taipei Hang Yuan list National Taiwan Sport University Athletic Field as a home venue in the TFPL.",
-      "zh": "航源在TFPL以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Taoyuan City.",
-      "zh": "球場位於桃園，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "國立體育大學"
+  }
 }

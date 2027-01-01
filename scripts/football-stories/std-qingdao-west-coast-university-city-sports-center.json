@@ -1,47 +1,48 @@
 {
   "stadiumId": "std-qingdao-west-coast-university-city-sports-center",
+  "nameZh": "青島西海岸大學城體育中心",
   "sources": [
-    "https://en.wikipedia.org/wiki/Qingdao_West_Coast_University_City_Sports_Center"
+    "https://en.wikipedia.org/wiki/Qingdao_West_Coast_University_City_Sports_Center",
+    "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E8%A5%BF%E6%B5%B7%E5%B2%B8%E5%A4%A7%E5%AD%A6%E5%9F%8E%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
   ],
   "claims": [
     {
-      "text": "Qingdao West Coast University City Sports Center (https://en.wikipedia.org/wiki/Qingdao_West_Coast_University_City_Sports_Center)",
+      "text": "Also called Guzhenkou University City Sports Center, Huangdao District",
       "url": "https://en.wikipedia.org/wiki/Qingdao_West_Coast_University_City_Sports_Center"
     },
     {
-      "text": "Opened 2022",
+      "text": "Construction began 2022 and finished in 2023",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E8%A5%BF%E6%B5%B7%E5%B2%B8%E5%A4%A7%E5%AD%A6%E5%9F%8E%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
+    },
+    {
+      "text": "Home of Qingdao West Coast, formerly also Qingdao Red Lions",
       "url": "https://en.wikipedia.org/wiki/Qingdao_West_Coast_University_City_Sports_Center"
     },
     {
-      "text": "Capacity 27000",
-      "url": "https://en.wikipedia.org/wiki/Qingdao_West_Coast_University_City_Sports_Center"
-    },
-    {
-      "text": "Home: Qingdao West Coast",
-      "url": "https://en.wikipedia.org/wiki/Qingdao_West_Coast_University_City_Sports_Center"
+      "text": "Includes a 400 m athletics track",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E8%A5%BF%E6%B5%B7%E5%B2%B8%E5%A4%A7%E5%AD%A6%E5%9F%8E%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
     }
   ],
   "sections": {
     "history": {
-      "en": "Qingdao West Coast University City Sports Center opened in 2022 in Qingdao.",
-      "zh": "青島西海岸大學城體育中心於2022年在青島啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約27,000席。"
+      "en": "The Qingdao West Coast University City Sports Center in Huangdao, also called the Guzhenkou center, was begun in 2022 and finished in 2023. Qingdao West Coast play at its stadium.",
+      "zh": "青島西海岸大學城體育中心又稱古鎮口大學城體育中心，位於黃島區，2022年動工、2023年完工，是青島西海岸的主場。"
     },
     "architecture": {
-      "en": "Qingdao West Coast University City Sports Center lists about 27,000 seats for football.",
-      "zh": "青島西海岸大學城體育中心設有足球用草皮與環繞看台，登錄容量約27,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Qingdao West Coast University City Sports Center hosts Chinese Super League fixtures per the league schedule.",
-      "zh": "青島西海岸大學城體育中心依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Qingdao West Coast list Qingdao West Coast University City Sports Center as a home venue in the Chinese Super League.",
-      "zh": "青島西海岸在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Qingdao.",
-      "zh": "球場位於青島，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "青島西海岸大學城體育中心"
+  }
 }

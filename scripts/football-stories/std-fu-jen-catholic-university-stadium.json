@@ -1,47 +1,50 @@
 {
   "stadiumId": "std-fu-jen-catholic-university-stadium",
+  "nameZh": "輔仁大學足球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Fu_Jen_Catholic_University_Stadium"
+    "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
   ],
   "claims": [
     {
-      "text": "Fu Jen Catholic University Stadium (https://en.wikipedia.org/wiki/Fu_Jen_Catholic_University_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Fu_Jen_Catholic_University_Stadium"
+      "text": "Fu Jen University was founded in Beijing in 1925",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
     },
     {
-      "text": "Opened 1925",
-      "url": "https://en.wikipedia.org/wiki/Fu_Jen_Catholic_University_Stadium"
+      "text": "Re-established in Taiwan with its campus in Xinzhuang from 1963",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
     },
     {
-      "text": "Capacity 3000",
-      "url": "https://en.wikipedia.org/wiki/Fu_Jen_Catholic_University_Stadium"
+      "text": "Football field converted from natural grass to FIFA two-star artificial turf",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
     },
     {
-      "text": "Home: Taiwan Steel",
-      "url": "https://en.wikipedia.org/wiki/Fu_Jen_Catholic_University_Stadium"
+      "text": "Hosted the 2017 Summer Universiade football final",
+      "url": "https://zh.wikipedia.org/wiki/%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8"
     }
   ],
   "sections": {
     "history": {
-      "en": "Fu Jen Catholic University Stadium opened in 1925 in New Taipei City.",
-      "zh": "輔仁大學足球場於1925年在新北市啟用，校園足球場地長期支援各級賽事；如今也是TFPL常用比賽場地。公開資料登錄足球容量約3,000席。"
+      "en": "The football field at Fu Jen Catholic University's Xinzhuang campus has FIFA two-star certified artificial turf and hosted the 2017 Universiade football final. The university was founded in Beijing in 1925 and began teaching at Xinzhuang in 1963.",
+      "zh": "輔仁大學足球場位於新莊校區，已由天然草皮改建為國際足總二星認證人工草皮，承辦過2017年臺北世大運足球決賽。輔大1925年創校於北京，在臺復校後於1963年在新莊招收大學部學生。"
     },
     "architecture": {
-      "en": "Fu Jen Catholic University Stadium lists about 3,000 seats for football.",
-      "zh": "輔仁大學足球場設有足球用草皮與環繞看台，登錄容量約3,000席。媒體席與看台配置依聯賽安全規範維護，賽日會依主辦單位公告調整動線。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Fu Jen Catholic University Stadium hosts TFPL fixtures per the league schedule.",
-      "zh": "輔仁大學足球場依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Taiwan Steel list Fu Jen Catholic University Stadium as a home venue in the TFPL.",
-      "zh": "台鋼雄鷹在TFPL以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in New Taipei City.",
-      "zh": "球場位於新北，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "輔仁大學"
+  "nameZhAliases": [
+    "輔仁大學足"
+  ]
 }

@@ -1,49 +1,50 @@
 {
   "stadiumId": "std-yuxi-plateau-sports-center-stadium",
+  "nameZh": "玉溪高原體育運動中心體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium"
+    "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium",
+    "https://zh.wikipedia.org/wiki/%E7%8E%89%E6%BA%AA%E9%AB%98%E5%8E%9F%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83%E9%AB%94%E8%82%B2%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Yuxi Plateau Sports Center Stadium (https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium)",
+      "text": "Built for the 16th Yunnan Provincial Games (2022)",
       "url": "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium"
     },
     {
-      "text": "Opened 2023",
-      "url": "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium"
+      "text": "Main venue of the 2022 Yunnan Games",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E6%BA%AA%E9%AB%98%E5%8E%9F%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83%E9%AB%94%E8%82%B2%E5%A0%B4"
     },
     {
-      "text": "Capacity 30300",
-      "url": "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium"
+      "text": "Expanded to 30,300 seats in January 2025",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E6%BA%AA%E9%AB%98%E5%8E%9F%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83%E9%AB%94%E8%82%B2%E5%A0%B4"
     },
     {
-      "text": "Home: Yunnan Yukun",
+      "text": "Home of Yunnan Yukun",
       "url": "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Yuxi Plateau Sports Center Stadium opened in 2023 in Yuxi.",
-      "zh": "玉溪高原體育運動中心體育場於2023年在玉溪市啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約30,300席。"
+      "en": "The Yuxi Plateau Sports Center Stadium was the main venue of Yunnan's 2022 provincial games and was expanded to 30,300 seats in January 2025. Yunnan Yukun play there.",
+      "zh": "玉溪高原體育運動中心體育場是2022年雲南省運動會主場館，2025年1月擴建至30,300席，現為雲南玉昆的主場。"
     },
     "architecture": {
-      "en": "Yuxi Plateau Sports Center Stadium lists about 30,300 seats for football.",
-      "zh": "玉溪高原體育運動中心體育場設有足球用草皮與環繞看台，登錄容量約30,300席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Yuxi Plateau Sports Center Stadium hosts Chinese Super League fixtures per the league schedule.",
-      "zh": "玉溪高原體育運動中心體育場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Yunnan Yukun list Yuxi Plateau Sports Center Stadium as a home venue in the Chinese Super League.",
-      "zh": "雲南玉昆在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Yuxi.",
-      "zh": "球場位於玉溪市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "玉溪高原體育運動中心體育場",
   "nameZhAliases": [
     "玉溪高原體育運動中心",
     "玉溪高原體育運動中心體育"

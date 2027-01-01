@@ -1,49 +1,66 @@
 {
   "stadiumId": "std-prince-mohamed-bin-fahd-stadium",
+  "nameZh": "穆罕默德·本·法赫德王子體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Prince_Mohamed_bin_Fahd_Stadium"
+    "https://en.wikipedia.org/wiki/Prince_Mohamed_bin_Fahd_Stadium",
+    "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%81%D9%87%D8%AF"
   ],
   "claims": [
     {
-      "text": "Prince Mohamed bin Fahd Stadium (https://en.wikipedia.org/wiki/Prince_Mohamed_bin_Fahd_Stadium)",
+      "text": "Built in 1973; first football stadium in the Eastern Province; named after former governor Mohammad bin Fahd",
       "url": "https://en.wikipedia.org/wiki/Prince_Mohamed_bin_Fahd_Stadium"
     },
     {
-      "text": "Opened 1972",
+      "text": "Site covers 105,929.06 square metres",
       "url": "https://en.wikipedia.org/wiki/Prince_Mohamed_bin_Fahd_Stadium"
     },
     {
-      "text": "Capacity 35000",
+      "text": "Has a grass pitch and athletics track, VIP building and mosque",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%81%D9%87%D8%AF"
+    },
+    {
+      "text": "Hosted the final tournament of the 2008 AFC youth championship",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%81%D9%87%D8%AF"
+    },
+    {
+      "text": "Named in the 2027 AFC Asian Cup stadium plans",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%81%D9%87%D8%AF"
+    },
+    {
+      "text": "Al-Ettifaq and Al-Qadsiah moved out; Al-Khaleej uses it for selected matches",
       "url": "https://en.wikipedia.org/wiki/Prince_Mohamed_bin_Fahd_Stadium"
     },
     {
-      "text": "Home: Al-Khaleej",
+      "text": "Sits at the south-eastern entrance to Dammam",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%81%D9%87%D8%AF"
+    },
+    {
+      "text": "Owned and operated by the Ministry of Sport",
       "url": "https://en.wikipedia.org/wiki/Prince_Mohamed_bin_Fahd_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Prince Mohamed bin Fahd Stadium opened in 1972 in Saihat.",
-      "zh": "穆罕默德·本·法赫德王子體育場於1972年在賽哈特啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約35,000席。"
+      "en": "Prince Mohamed bin Fahd Stadium was built in 1973 as the first football stadium in Saudi Arabia's Eastern Province. It is named after Prince Mohammad bin Fahd, a former governor of the province.",
+      "zh": "穆罕默德·本·法赫德王子體育場建於1973年，是沙烏地阿拉伯東部省第一座足球場，以前任東部省省長穆罕默德·本·法赫德親王命名。"
     },
     "architecture": {
-      "en": "Prince Mohamed bin Fahd Stadium lists about 35,000 seats for football.",
-      "zh": "穆罕默德·本·法赫德王子體育場設有足球用草皮與環繞看台，登錄容量約35,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The site covers about 105,929 square metres. It is a multi-purpose ground with a grass pitch inside an athletics track, plus a VIP building and a mosque. It is owned and run by the Ministry of Sport.",
+      "zh": "整個場區面積約105,929平方公尺，屬於綜合性體育場：天然草皮球場外圍設有田徑跑道，另有貴賓樓與清真寺等附屬建築。球場目前由沙烏地阿拉伯體育部持有並營運，除足球賽事外也保有田徑比賽所需的場地條件。"
     },
     "moments": {
-      "en": "Prince Mohamed bin Fahd Stadium hosts Saudi Pro League fixtures per the league schedule.",
-      "zh": "穆罕默德·本·法赫德王子體育場依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The ground staged matches of the 2008 Asian youth championship, and was named in Saudi plans for hosting the 2027 AFC Asian Cup.",
+      "zh": "這裡承辦過2008年亞洲青年足球錦標賽賽事，也被列入沙烏地阿拉伯籌辦2027年亞足聯亞洲盃的球場規劃。"
     },
     "homeTeam": {
-      "en": "Al-Khaleej, Al-Qadsiah, Al-Riyadh, Al-Shabab, Al-Taawoun list Prince Mohamed bin Fahd Stadium as a home venue in the Saudi Pro League.",
-      "zh": "艾卡赫利、艾卡迪沙、利雅得、利雅得青年、塔亞文在Saudi Pro League以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "Al-Ettifaq used it until they moved to their own rebuilt ground, and Al-Qadsiah have since relocated to Aramco Stadium. Al-Khaleej stage selected matches here.",
+      "zh": "伊蒂法克長年以此為主場，直到改建後的自家球場啟用才遷出；艾卡迪沙其後也移往Aramco球場。艾卡赫利仍安排部分賽事在此舉行。"
     },
     "visiting": {
-      "en": "The ground is in Saihat.",
-      "zh": "球場位於賽哈特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium stands at the south-eastern entrance to Dammam.",
+      "zh": "球場座落於達曼東南側的市區入口處。"
     }
   },
-  "nameZh": "穆罕默德·本·法赫德王子體育場",
   "nameZhAliases": [
     "穆罕默德·本·法赫德王子",
     "穆罕默德"

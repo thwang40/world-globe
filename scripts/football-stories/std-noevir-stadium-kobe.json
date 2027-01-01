@@ -1,47 +1,61 @@
 {
   "stadiumId": "std-noevir-stadium-kobe",
+  "nameZh": "御崎公園球技場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Noevir_Stadium_Kobe"
+    "https://en.wikipedia.org/wiki/Noevir_Stadium_Kobe",
+    "https://zh.wikipedia.org/wiki/%E5%BE%A1%E5%B4%8E%E5%85%AC%E5%9C%92%E7%90%83%E6%8A%80%E5%A0%B4",
+    "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B4%8E%E5%85%AC%E5%9C%92%E7%90%83%E6%8A%80%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Noevir Stadium Kobe (https://en.wikipedia.org/wiki/Noevir_Stadium_Kobe)",
+      "text": "Kobe's municipal football ground opened here in 1970 on a former keirin track, Japan's first football stadium able to host night games",
       "url": "https://en.wikipedia.org/wiki/Noevir_Stadium_Kobe"
     },
     {
-      "text": "Opened 2001",
+      "text": "Renovated with removable roof for the 2002 World Cup; opened November 2001 with 42,000 capacity",
       "url": "https://en.wikipedia.org/wiki/Noevir_Stadium_Kobe"
     },
     {
-      "text": "Capacity 30132",
+      "text": "Reopened in 2003 at reduced capacity as Vissel Kobe's home",
       "url": "https://en.wikipedia.org/wiki/Noevir_Stadium_Kobe"
     },
     {
-      "text": "Home: Vissel Kobe",
+      "text": "2002 World Cup matches: Russia 2-0 Tunisia, Sweden 2-1 Nigeria, Brazil 2-0 Belgium",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BE%A1%E5%B4%8E%E5%85%AC%E5%9C%92%E7%90%83%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Hosted 2019 Rugby World Cup group games; Noevir naming from 2013",
       "url": "https://en.wikipedia.org/wiki/Noevir_Stadium_Kobe"
+    },
+    {
+      "text": "Retractable roof in four sections stored two at each end",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B4%8E%E5%85%AC%E5%9C%92%E7%90%83%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "5 minutes' walk from Misaki-koen subway station; 20 from JR Hyogo",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B4%8E%E5%85%AC%E5%9C%92%E7%90%83%E6%8A%80%E5%A0%B4"
     }
   ],
   "sections": {
     "history": {
-      "en": "Noevir Stadium Kobe opened in 2001 in Kobe.",
-      "zh": "御崎公園球技場於2001年在神戶啟用，是J1 League常用比賽場地。公開資料登錄足球容量約30,132席。"
+      "en": "The site in Misaki Park held Kobe's municipal football ground from 1970, Japan's first football stadium equipped for night matches. It was rebuilt for the 2002 World Cup and is now also known as Noevir Stadium Kobe.",
+      "zh": "御崎公園球技場的前身是1970年啟用的神戶市立中央球技場，是日本第一座能舉行夜間比賽的足球場。球場為2002年世界盃重建，現以Noevir Stadium神戶為贊助名稱。"
     },
     "architecture": {
-      "en": "Noevir Stadium Kobe lists about 30,132 seats for football.",
-      "zh": "御崎公園球技場設有足球用草皮與環繞看台，登錄容量約30,132席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "A retractable roof in four sections covers the stands, with two sections stored at each end when open. Temporary seats took capacity to 42,000 in 2002 before it was scaled back.",
+      "zh": "屋頂位於看臺正上方，可開闔部分由四片組成，開啟時兩端各收納兩片。2002年加裝臨時座位時容量達42,000人，賽後縮減。"
     },
     "moments": {
-      "en": "Noevir Stadium Kobe hosts J1 League fixtures per the league schedule.",
-      "zh": "御崎公園球技場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Three 2002 World Cup matches were played here, including Brazil's 2-0 win over Belgium in the round of 16, and the ground later staged 2019 Rugby World Cup group games.",
+      "zh": "2002年世界盃在此舉行三場比賽：俄羅斯2比0勝突尼西亞、瑞典2比1勝奈及利亞，以及16強戰巴西2比0擊敗比利時。2019年世界盃橄欖球分組賽亦在此進行。"
     },
     "homeTeam": {
-      "en": "Vissel Kobe list Noevir Stadium Kobe as a home venue in the J1 League.",
-      "zh": "神戶勝利船在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Vissel Kobe have made it their home since 2003, sharing it with rugby's Kobelco Kobe Steelers.",
+      "zh": "神戶勝利船自2003年起以此為主場，橄欖球隊神戶製鋼Steelers同樣使用本場。"
     },
     "visiting": {
-      "en": "The ground is in Kobe.",
-      "zh": "球場位於神戶，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The closest station is Misaki-koen on the Kaigan subway line, 5 minutes on foot; JR Hyogo station is about 20 minutes away.",
+      "zh": "神戶市營地下鐵海岸線御崎公園站步行約5分鐘，JR兵庫站步行約20分鐘。"
     }
-  },
-  "nameZh": "御崎公園球技場"
+  }
 }

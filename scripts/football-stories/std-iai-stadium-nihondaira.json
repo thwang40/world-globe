@@ -1,50 +1,60 @@
 {
   "stadiumId": "std-iai-stadium-nihondaira",
+  "nameZh": "IAI日本平體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/IAI_Stadium_Nihondaira"
+    "https://en.wikipedia.org/wiki/IAI_Stadium_Nihondaira",
+    "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82%E6%B8%85%E6%B0%B4%E6%97%A5%E6%9C%AC%E5%B9%B3%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E7%90%83%E6%8A%80%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "IAI Stadium Nihondaira (https://en.wikipedia.org/wiki/IAI_Stadium_Nihondaira)",
+      "text": "Opened 1991; S-Pulse home since 1992",
       "url": "https://en.wikipedia.org/wiki/IAI_Stadium_Nihondaira"
     },
     {
-      "text": "Opened 1991",
+      "text": "1994 expansion added two-tier stands behind each goal",
       "url": "https://en.wikipedia.org/wiki/IAI_Stadium_Nihondaira"
     },
     {
-      "text": "Capacity 20339",
+      "text": "Pitch named J. League's best nine times",
       "url": "https://en.wikipedia.org/wiki/IAI_Stadium_Nihondaira"
     },
     {
-      "text": "Home: Shimizu S-Pulse",
+      "text": "Back-stand roof covers only two-thirds of the pitch length because of an access road",
       "url": "https://en.wikipedia.org/wiki/IAI_Stadium_Nihondaira"
+    },
+    {
+      "text": "Record 21,931 v Jubilo Iwata, 27 April 1996",
+      "url": "https://en.wikipedia.org/wiki/IAI_Stadium_Nihondaira"
+    },
+    {
+      "text": "Shuttle buses from Shimizu and Shizuoka stations; bus 224/236 to Nihondaira Sports Park entrance",
+      "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82%E6%B8%85%E6%B0%B4%E6%97%A5%E6%9C%AC%E5%B9%B3%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E7%90%83%E6%8A%80%E5%A0%B4"
     }
   ],
   "sections": {
     "history": {
-      "en": "IAI Stadium Nihondaira opened in 1991 in Shizuoka.",
-      "zh": "IAI日本平體育場日本平體育場日本平體育場日本平體育場日本平體育場於1991年在靜岡啟用，是J1 League常用比賽場地。公開資料登錄足球容量約20,339席。"
+      "en": "IAI Stadium Nihondaira opened in 1991 on the edge of the Nihondaira hills in Shimizu. It began with a main stand and grass banks, and a 1994 expansion added two-tier stands behind both goals.",
+      "zh": "IAI日本平體育場1991年啟用，位於靜岡市清水區日本平丘陵邊緣。最初僅主看臺有座位、其餘為草坡，1994年大幅擴建，兩端球門後加蓋雙層看臺。"
     },
     "architecture": {
-      "en": "IAI Stadium Nihondaira lists about 20,339 seats for football.",
-      "zh": "IAI日本平體育場日本平體育場日本平體育場日本平體育場日本平體育場設有足球用草皮與環繞看台，登錄容量約20,339席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The back-stand roof stops two-thirds of the way along the pitch because an access road behind it blocks the foundations. The turf won the J. League's best-pitch award nine times.",
+      "zh": "後方看臺的屋頂只蓋到球場長度的三分之二，因為後側道路使地基無法施作。這裡的草皮曾九度獲得J聯賽最佳球場獎。"
     },
     "moments": {
-      "en": "IAI Stadium Nihondaira hosts J1 League fixtures per the league schedule.",
-      "zh": "IAI日本平體育場日本平體育場日本平體育場日本平體育場日本平體育場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The record crowd of 21,931 watched the Shizuoka derby against Jubilo Iwata on 27 April 1996.",
+      "zh": "最高入場紀錄是1996年4月27日對磐田喜悅的靜岡德比，共21,931人。"
     },
     "homeTeam": {
-      "en": "Shimizu S-Pulse list IAI Stadium Nihondaira as a home venue in the J1 League.",
-      "zh": "清水心跳在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Shimizu S-Pulse have been based here since 1992, with their supporters gathered in the stand known as the Kop.",
+      "zh": "清水心跳自1992年起以此為主場，主場球迷集中在名為Kop的看臺。"
     },
     "visiting": {
-      "en": "The ground is in Shizuoka.",
-      "zh": "球場位於靜岡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Most fans take shuttle buses from Shimizu or Shizuoka stations; local buses stop at Nihondaira Sports Park entrance, about 10 minutes' walk away.",
+      "zh": "多數球迷搭乘清水站或靜岡站出發的接駁巴士；路線巴士則在「日本平運動公園入口」下車步行約10分鐘。"
     }
   },
-  "nameZh": "IAI日本平體育場",
   "nameZhAliases": [
-    "IAI日本平"
+    "IAI日本平",
+    "日本平體育場"
   ]
 }

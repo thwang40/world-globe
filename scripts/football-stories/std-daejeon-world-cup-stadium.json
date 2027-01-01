@@ -1,50 +1,72 @@
 {
   "stadiumId": "std-daejeon-world-cup-stadium",
+  "nameZh": "大田世界盃競技場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Daejeon_World_Cup_Stadium"
+    "https://en.wikipedia.org/wiki/Daejeon_World_Cup_Stadium",
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
   ],
   "claims": [
     {
-      "text": "Daejeon World Cup Stadium (https://en.wikipedia.org/wiki/Daejeon_World_Cup_Stadium)",
+      "text": "Used at the 2002 World Cup; now home of Daejeon Hana Citizen",
       "url": "https://en.wikipedia.org/wiki/Daejeon_World_Cup_Stadium"
     },
     {
-      "text": "Opened 2001",
+      "text": "Precast concrete construction with little decoration",
       "url": "https://en.wikipedia.org/wiki/Daejeon_World_Cup_Stadium"
     },
     {
-      "text": "Capacity 42176",
+      "text": "2002 matches: South Africa 2-3 Spain, Poland 3-1 USA, South Korea 2-1 Italy after extra time",
       "url": "https://en.wikipedia.org/wiki/Daejeon_World_Cup_Stadium"
     },
     {
-      "text": "Home: Daejeon Hana Citizen",
+      "text": "Replaced Daejeon Sports Complex for the club",
       "url": "https://en.wikipedia.org/wiki/Daejeon_World_Cup_Stadium"
+    },
+    {
+      "text": "World Cup Stadium station on Daejeon Metro; near Yuseong interchange and Noeun market",
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Construction 16 December 1998 to 13 September 2001",
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Korea's first football stadium with a semi-retractable roof",
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "2017 FIFA U-20 World Cup venue",
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Estimated cost 147.8 billion won; World Cup hall and sports centre",
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
     }
   ],
   "sections": {
     "history": {
-      "en": "Daejeon World Cup Stadium opened in 2001 in Noeun-dong.",
-      "zh": "大田世界盃競技場於2001年在盤石洞啟用，是K League 1常用比賽場地。公開資料登錄足球容量約42,176席。"
+      "en": "Daejeon World Cup Stadium was built for the 2002 FIFA World Cup. The plan was for it to become a sports park with leisure and commercial facilities after the tournament. Construction started in December 1998 and the ground opened on 13 September 2001. It cost an estimated 147.8 billion won and also houses a World Cup exhibition hall and a sports centre.",
+      "zh": "大田世界盃競技場為2002年世界盃而建，原規劃賽後轉型為結合體育、商業與文化設施的綜合運動公園。工程於1998年12月16日動工，2001年9月13日完工啟用。總經費約1,478億韓元，場內另設世界盃宣傳館與體育中心。"
     },
     "architecture": {
-      "en": "Daejeon World Cup Stadium lists about 42,176 seats for football.",
-      "zh": "大田世界盃競技場設有足球用草皮與環繞看台，登錄容量約42,176席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Designers stripped out decoration in favour of an expressive structure, using precast concrete for speed and economy. It was South Korea's first football-only stadium with a semi-retractable roof.",
+      "zh": "建築刻意去除裝飾、以結構本身展現動感，並採用預鑄混凝土工法兼顧工期與經費。它是韓國第一座採半開閉式屋頂的足球專用球場。"
     },
     "moments": {
-      "en": "Daejeon World Cup Stadium hosts K League 1 fixtures per the league schedule.",
-      "zh": "大田世界盃競技場依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "On 18 June 2002 South Korea came through a round-of-16 thriller here, beating Italy 2-1 after extra time. Spain's 3-2 win over South Africa and Poland's 3-1 victory over the United States were also staged here. It later staged matches at the 2017 FIFA U-20 World Cup.",
+      "zh": "2002年6月18日的16強戰，南韓在延長賽以2比1淘汰義大利；西班牙3比2勝南非、波蘭3比1勝美國也在此舉行。2017年世界盃U20足球賽也有賽事在此舉行。"
     },
     "homeTeam": {
-      "en": "Daejeon Hana Citizen list Daejeon World Cup Stadium as a home venue in the K League 1.",
-      "zh": "大田韓亞市民在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Daejeon Hana Citizen use it as their home, having moved from Daejeon Sports Complex.",
+      "zh": "大田韓亞市民由大田綜合運動場遷入，以大田世界盃競技場為主場。"
     },
     "visiting": {
-      "en": "The ground is in Noeun-dong.",
-      "zh": "球場位於盤石洞，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "World Cup Stadium station on the Daejeon Metro serves the ground, which is also close to the Yuseong motorway interchange.",
+      "zh": "可搭大田都市鐵道至世界盃競技場站，開車則鄰近儒城交流道。"
     }
   },
-  "nameZh": "大田世界盃競技場",
   "nameZhAliases": [
-    "大田世界盃"
+    "大田世界盃",
+    "大田世界盃競技場為"
   ]
 }

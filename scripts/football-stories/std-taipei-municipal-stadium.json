@@ -1,47 +1,67 @@
 {
   "stadiumId": "std-taipei-municipal-stadium",
+  "nameZh": "臺北田徑場",
   "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E7%94%B0%E5%BE%91%E5%A0%B4",
     "https://en.wikipedia.org/wiki/Taipei_Municipal_Stadium"
   ],
   "claims": [
     {
-      "text": "Taipei Municipal Stadium (https://en.wikipedia.org/wiki/Taipei_Municipal_Stadium)",
+      "text": "Original stadium built 1956 with 16,000 places",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E7%94%B0%E5%BE%91%E5%A0%B4"
+    },
+    {
+      "text": "Demolished and rebuilt 2006-2009 for the 2009 Deaflympics; 20,000 capacity",
       "url": "https://en.wikipedia.org/wiki/Taipei_Municipal_Stadium"
     },
     {
-      "text": "Opened 2009",
+      "text": "Reopened 23 July 2009; certified by World Athletics and FIFA",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E7%94%B0%E5%BE%91%E5%A0%B4"
+    },
+    {
+      "text": "3 July 2011: record football crowd 15,335 v Malaysia in World Cup qualifying",
       "url": "https://en.wikipedia.org/wiki/Taipei_Municipal_Stadium"
     },
     {
-      "text": "Capacity 20000",
+      "text": "Main venue of the 2017 Universiade",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E7%94%B0%E5%BE%91%E5%A0%B4"
+    },
+    {
+      "text": "Home ground of the Chinese Taipei national team",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E7%94%B0%E5%BE%91%E5%A0%B4"
+    },
+    {
+      "text": "Reached from Taipei Arena metro station",
       "url": "https://en.wikipedia.org/wiki/Taipei_Municipal_Stadium"
     },
     {
-      "text": "Home: Sunny Bank AC Taipei",
-      "url": "https://en.wikipedia.org/wiki/Taipei_Municipal_Stadium"
+      "text": "In Songshan District, part of Taipei City Sports Park",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E7%94%B0%E5%BE%91%E5%A0%B4"
     }
   ],
   "sections": {
     "history": {
-      "en": "Taipei Municipal Stadium opened in 2009 in Taipei City.",
-      "zh": "臺北田徑場於2009年在臺北啟用，是TFPL常用比賽場地。公開資料登錄足球容量約20,000席。"
+      "en": "Taipei Municipal Stadium in Songshan District dates from 1956. It was demolished and rebuilt for the 2009 Deaflympics, reopening that July with room for 20,000.",
+      "zh": "臺北田徑場位於松山區，第一代場館1956年完工；為2009年臺北聽障奧運拆除重建，同年7月以2萬人規模重新啟用。"
     },
     "architecture": {
-      "en": "Taipei Municipal Stadium lists about 20,000 seats for football.",
-      "zh": "臺北田徑場設有足球用草皮與環繞看台，登錄容量約20,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The multi-purpose stadium has a 400-metre main track and a 300-metre practice track, and meets both World Athletics and FIFA standards.",
+      "zh": "綜合體育場設有400公尺主跑道與300公尺練習跑道，通過世界田徑總會與國際足總認證。"
     },
     "moments": {
-      "en": "Taipei Municipal Stadium hosts TFPL fixtures per the league schedule.",
-      "zh": "臺北田徑場依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "A record football crowd of 15,335 watched Chinese Taipei play Malaysia in a World Cup qualifier on 3 July 2011, and the ground was a main venue of the 2017 Universiade.",
+      "zh": "2011年7月3日中華隊於世界盃資格賽出戰馬來西亞，15,335人創下足球觀眾紀錄；2017年臺北世大運的開閉幕式與田徑也在此舉行。"
     },
     "homeTeam": {
-      "en": "Sunny Bank AC Taipei, Tatung list Taipei Municipal Stadium as a home venue in the TFPL.",
-      "zh": "陽信台北競技、大同在TFPL以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "It is the Chinese Taipei national team's home ground and has hosted domestic league matches.",
+      "zh": "這裡是中華臺北國家足球隊主場，也舉辦過國內聯賽。"
     },
     "visiting": {
-      "en": "The ground is in Taipei City.",
-      "zh": "球場位於臺北，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Take the Taipei Metro to Taipei Arena station; the stadium sits in the Taipei City Sports Park beside the arena.",
+      "zh": "搭捷運至臺北小巨蛋站即可步行抵達，周邊為臺北市體育園區。"
     }
   },
-  "nameZh": "臺北田徑場"
+  "nameZhAliases": [
+    "臺北田徑場位於松山區"
+  ]
 }

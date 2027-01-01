@@ -1,50 +1,72 @@
 {
   "stadiumId": "std-nissan-stadium-yokohama",
+  "nameZh": "橫濱日產體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
+    "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)",
+    "https://zh.wikipedia.org/wiki/%E6%97%A5%E7%94%A2%E9%AB%94%E8%82%B2%E5%A0%B4_(%E6%A9%AB%E6%BF%B1%E5%B8%82)",
+    "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%9B%BD%E9%9A%9B%E7%B7%8F%E5%90%88%E7%AB%B6%E6%8A%80%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Nissan Stadium (https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama))",
+      "text": "Opened March 1998 as International Stadium Yokohama; 72,327 seats, the most of any stadium in Japan",
       "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
     },
     {
-      "text": "Opened 1998",
+      "text": "Built in Shin-Yokohama Park as part of the Tsurumi River flood retarding basin project",
+      "url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E7%94%A2%E9%AB%94%E8%82%B2%E5%A0%B4_(%E6%A9%AB%E6%BF%B1%E5%B8%82)"
+    },
+    {
+      "text": "Hosted the 2002 World Cup final: Brazil 2-0 Germany on 30 June",
       "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
     },
     {
-      "text": "Capacity 72327",
+      "text": "Hosted the 2019 Rugby World Cup final and 2020 Olympic football",
       "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
     },
     {
-      "text": "Home: Yokohama F. Marinos",
+      "text": "Club World Cup venue including finals",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
+    },
+    {
+      "text": "Yokohama F. Marinos home ground",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
+    },
+    {
+      "text": "7 minutes' walk from Kozukue (JR Yokohama Line); 12-14 minutes from Shin-Yokohama",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%9B%BD%E9%9A%9B%E7%B7%8F%E5%90%88%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Two-tier stands; eaves height 43.86 m",
+      "url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E7%94%A2%E9%AB%94%E8%82%B2%E5%A0%B4_(%E6%A9%AB%E6%BF%B1%E5%B8%82)"
+    },
+    {
+      "text": "9 June 2002: Japan 1-0 Russia, Inamoto scoring",
       "url": "https://en.wikipedia.org/wiki/Nissan_Stadium_(Yokohama)"
     }
   ],
   "sections": {
     "history": {
-      "en": "Nissan Stadium opened in 1998 in Yokohama.",
-      "zh": "日產體育場 (橫濱市)於1998年在橫濱市啟用，是J1 League常用比賽場地。公開資料登錄足球容量約72,327席。"
+      "en": "International Stadium Yokohama, now known as Nissan Stadium, opened in March 1998 in Shin-Yokohama Park as a centrepiece of the Tsurumi River flood-control works. With 72,327 seats it has the largest capacity of any stadium in Japan.",
+      "zh": "橫濱日產體育場原名橫濱國際綜合競技場，1998年3月啟用，是鶴見川遊水地整備事業下新橫濱公園的核心設施；72,327個座位居日本各體育場之冠。"
     },
     "architecture": {
-      "en": "Nissan Stadium lists about 72,327 seats for football.",
-      "zh": "日產體育場 (橫濱市)設有足球用草皮與環繞看台，登錄容量約72,327席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "It is a multi-purpose bowl with two tiers of stands around an athletics track, and its eaves stand about 44 metres high.",
+      "zh": "球場為附設田徑跑道的綜合性場館，兩層看臺環繞全場，屋簷高約43.9公尺。"
     },
     "moments": {
-      "en": "Nissan Stadium hosts J1 League fixtures per the league schedule.",
-      "zh": "日產體育場 (橫濱市)依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "On 30 June 2002 Ronaldo scored twice as Brazil beat Germany 2-0 in the World Cup final here. The ground also staged the 2019 Rugby World Cup final, Olympic football in 2021 and several Club World Cup finals. It also staged group matches at the 2002 tournament, among them Japan's 1-0 win over Russia.",
+      "zh": "2002年6月30日世界盃決賽在此舉行，羅納度梅開二度，巴西2比0擊敗德國奪冠。球場另舉辦過2019年世界盃橄欖球決賽、東京奧運足球賽事與多屆世界冠軍球隊盃決賽。2002年日本隊以1比0擊敗俄羅斯的分組賽，同樣在這裡進行。"
     },
     "homeTeam": {
-      "en": "Yokohama F. Marinos list Nissan Stadium as a home venue in the J1 League.",
-      "zh": "橫濱水手在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Yokohama F. Marinos, whose parent company Nissan holds the naming rights, have their home here.",
+      "zh": "橫濱水手以此為主場，母企業日產汽車自2005年起取得球場冠名權。"
     },
     "visiting": {
-      "en": "The ground is in Yokohama.",
-      "zh": "球場位於橫濱市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Kozukue station on the JR Yokohama Line is about 7 minutes' walk away; from Shin-Yokohama, served by the Tokaido Shinkansen and subway, allow 12 to 14 minutes on a dedicated walkway.",
+      "zh": "JR橫濱線小機站步行約7分鐘；也可從東海道新幹線與地下鐵交會的新橫濱站，沿專用步道步行12至14分鐘抵達。"
     }
   },
-  "nameZh": "橫濱日產體育場",
   "nameZhAliases": [
-    "日產體育場"
+    "橫濱日產"
   ]
 }

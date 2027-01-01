@@ -1,49 +1,50 @@
 {
   "stadiumId": "std-al-hazem-club-stadium",
+  "nameZh": "哈澤姆球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium"
+    "https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium",
+    "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
   ],
   "claims": [
     {
-      "text": "Al-Hazem Club Stadium (https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium)",
+      "text": "Multi-use stadium in Ar Rass used mostly for football",
       "url": "https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium"
     },
     {
-      "text": "Opened 1982",
-      "url": "https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium"
+      "text": "Built in 1982 on the order of the General Presidency of Youth Welfare",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
     },
     {
-      "text": "Capacity 3000",
-      "url": "https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium"
+      "text": "Stands expanded in 2018",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
     },
     {
-      "text": "Home: Al-Hazem",
-      "url": "https://en.wikipedia.org/wiki/Al-Hazem_Club_Stadium"
+      "text": "Seats installed in 2020",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AD%D8%B2%D9%85"
     }
   ],
   "sections": {
     "history": {
-      "en": "Al-Hazem Club Stadium opened in 1982 in Ar Rass.",
-      "zh": "哈澤姆球場於1982年在阿爾拉薩啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約3,000席。"
+      "en": "Al-Hazem Club Stadium in Ar Rass, Qassim, was built in 1982 for the General Presidency of Youth Welfare. Its stands were expanded in 2018 and fitted with seats from 2020.",
+      "zh": "哈澤姆球場位於卡西姆地區的拉斯（Ar Rass），1982年由當時的青年福利總署下令興建；看臺於2018年擴建，2020年起加裝座椅。"
     },
     "architecture": {
-      "en": "Al-Hazem Club Stadium lists about 3,000 seats for football.",
-      "zh": "Al-Hazem Club Stadium設有足球用草皮與環繞看台，登錄容量約3,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Al-Hazem Club Stadium hosts Saudi Pro League fixtures per the league schedule.",
-      "zh": "Al-Hazem Club Stadium依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Al-Hazem, Al-Kholood, Al-Nassr list Al-Hazem Club Stadium as a home venue in the Saudi Pro League.",
-      "zh": "艾哈森、艾科魯特球會、艾納斯在Saudi Pro League以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Ar Rass.",
-      "zh": "球場位於阿爾拉薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "哈澤姆球場",
   "nameZhAliases": [
     "哈澤姆"
   ]

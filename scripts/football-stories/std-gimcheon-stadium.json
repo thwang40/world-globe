@@ -1,51 +1,52 @@
 {
   "stadiumId": "std-gimcheon-stadium",
+  "nameZh": "金泉體育場",
   "sources": [
+    "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5",
     "https://en.wikipedia.org/wiki/Gimcheon_Stadium"
   ],
   "claims": [
     {
-      "text": "Gimcheon Stadium (https://en.wikipedia.org/wiki/Gimcheon_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Gimcheon_Stadium"
+      "text": "Completed April 2000",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     },
     {
-      "text": "Opened 2000",
-      "url": "https://en.wikipedia.org/wiki/Gimcheon_Stadium"
+      "text": "Main stadium of Gimcheon Sports Town",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     },
     {
-      "text": "Capacity 25000",
-      "url": "https://en.wikipedia.org/wiki/Gimcheon_Stadium"
+      "text": "Main venue of the 2006 National Sports Festival",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     },
     {
-      "text": "Home: Gimcheon Sangmu",
+      "text": "Home of Gimcheon Sangmu",
       "url": "https://en.wikipedia.org/wiki/Gimcheon_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Gimcheon Stadium opened in 2000 in Gimcheon.",
-      "zh": "Gimcheon Stadium於2000年在金泉市啟用，是K League 1常用比賽場地。公開資料登錄足球容量約25,000席。"
+      "en": "Gimcheon Stadium, completed in 2000 as the main arena of Gimcheon Sports Town, was the principal venue of the 2006 National Sports Festival. It is the home of Gimcheon Sangmu.",
+      "zh": "金泉體育場2000年完工，是金泉綜合運動園區的主場館，曾任2006年全國體育大會主會場，現為金泉尚武的主場。"
     },
     "architecture": {
-      "en": "Gimcheon Stadium lists about 25,000 seats for football.",
-      "zh": "Gimcheon Stadium設有足球用草皮與環繞看台，登錄容量約25,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Gimcheon Stadium hosts K League 1 fixtures per the league schedule.",
-      "zh": "Gimcheon Stadium依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Gimcheon Sangmu list Gimcheon Stadium as a home venue in the K League 1.",
-      "zh": "金泉尚武在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Gimcheon.",
-      "zh": "球場位於金泉市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "金泉體育場",
   "nameZhAliases": [
     "金泉",
-    "年在金泉市啟用"
+    "現為金泉尚武的主場"
   ]
 }

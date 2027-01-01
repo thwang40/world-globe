@@ -1,49 +1,50 @@
 {
   "stadiumId": "std-gangneung-stadium",
+  "nameZh": "江陵HIGH1競技場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Gangneung_Stadium"
+    "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%A6%89%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5",
+    "https://en.wikipedia.org/wiki/Gangneung_HIGH1_ARENA"
   ],
   "claims": [
     {
-      "text": "Gangneung HIGH1 ARENA (https://en.wikipedia.org/wiki/Gangneung_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Gangneung_Stadium"
+      "text": "Multi-purpose stadium inside Gangneung Olympic Park",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%A6%89%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     },
     {
       "text": "Opened 1984",
-      "url": "https://en.wikipedia.org/wiki/Gangneung_Stadium"
+      "url": "https://en.wikipedia.org/wiki/Gangneung_HIGH1_ARENA"
     },
     {
-      "text": "Capacity 22333",
-      "url": "https://en.wikipedia.org/wiki/Gangneung_Stadium"
+      "text": "Used by Gangwon FC; branded Gangneung HIGH1 Arena since June 2025",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%A6%89%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     },
     {
-      "text": "Home: Gangwon FC",
-      "url": "https://en.wikipedia.org/wiki/Gangneung_Stadium"
+      "text": "Renovated for the 2015 National Sports Festival",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%A6%89%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     }
   ],
   "sections": {
     "history": {
-      "en": "Gangneung HIGH1 ARENA opened in 1984 in Gangneung.",
-      "zh": "江陵HIGH1競技場於1984年在江陵市啟用，是K League 1常用比賽場地。公開資料登錄足球容量約22,333席。"
+      "en": "The athletics stadium in Gangneung Olympic Park opened in 1984 and was remodelled for the 2015 National Sports Festival. Gangwon FC use it under the name Gangneung HIGH1 Arena.",
+      "zh": "江陵HIGH1競技場即江陵綜合運動場，位於江陵奧林匹克公園內，1984年啟用、2015年為全國體育大會翻修；江原FC在此出賽。"
     },
     "architecture": {
-      "en": "Gangneung HIGH1 ARENA lists about 22,333 seats for football.",
-      "zh": "Gangneung HIGH1 ARENA設有足球用草皮與環繞看台，登錄容量約22,333席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Gangneung HIGH1 ARENA hosts K League 1 fixtures per the league schedule.",
-      "zh": "Gangneung HIGH1 ARENA依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Gangwon FC list Gangneung HIGH1 ARENA as a home venue in the K League 1.",
-      "zh": "江原在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Gangneung.",
-      "zh": "球場位於江陵市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "江陵HIGH1競技場",
   "nameZhAliases": [
     "江陵HIGH1",
     "江陵"

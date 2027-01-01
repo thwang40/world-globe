@@ -1,49 +1,66 @@
 {
   "stadiumId": "std-machida-gion-stadium",
+  "nameZh": "町田市立陸上競技場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Machida_GION_Stadium"
+    "https://zh.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4",
+    "https://ja.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Machida GION Stadium (https://en.wikipedia.org/wiki/Machida_GION_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Machida_GION_Stadium"
+      "text": "Opened 7 October 1990 in Nozuta Park for the city's 30th anniversary",
+      "url": "https://zh.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
     },
     {
-      "text": "Opened 1990",
-      "url": "https://en.wikipedia.org/wiki/Machida_GION_Stadium"
+      "text": "Eight-lane 400 m track with grass pitch; renovated 2012 and 2021",
+      "url": "https://zh.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
     },
     {
-      "text": "Capacity 8924",
-      "url": "https://en.wikipedia.org/wiki/Machida_GION_Stadium"
+      "text": "Named Machida GION Stadium from 1 January 2020",
+      "url": "https://zh.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
     },
     {
-      "text": "Home: Machida Zelvia",
-      "url": "https://en.wikipedia.org/wiki/Machida_GION_Stadium"
+      "text": "Home of Machida Zelvia; also used by rugby's Yokohama Canon Eagles",
+      "url": "https://zh.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Buses from Tsurukawa, Machida and Tama-Center; matchday shuttles",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Main stand built 2012; back stand 2021",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "First J. League match 10 November 2001: Kawasaki v Niigata",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Record 13,828 v Kashima, 21 June 2025",
+      "url": "https://ja.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82%E7%AB%8B%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
     }
   ],
   "sections": {
     "history": {
-      "en": "Machida GION Stadium opened in 1990 in Machida.",
-      "zh": "町田市立陸上競技場於1990年在町田市啟用，是J1 League常用比賽場地。公開資料登錄足球容量約8,924席。"
+      "en": "Machida's municipal athletics stadium opened in Nozuta Park on 7 October 1990, one of three sports facilities planned for the city's 30th anniversary. It has carried the GION sponsor name since 2020.",
+      "zh": "町田市立陸上競技場於1990年10月7日在野津田公園開放，是町田市紀念市制30週年的三大運動設施之一，2020年起冠名町田GION體育場。"
     },
     "architecture": {
-      "en": "Machida GION Stadium lists about 8,924 seats for football.",
-      "zh": "町田市立陸上競技場設有足球用草皮與環繞看台，登錄容量約8,924席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "An eight-lane 400-metre track surrounds the natural grass pitch, and the ground was renovated in 2012 and 2021. The main stand dates from 2012 and the back stand from 2021.",
+      "zh": "場內設400公尺八線道跑道與天然草皮，2012年與2021年兩度整修。六層樓的主看臺於2012年改建完成，後看臺則於2021年增建。"
     },
     "moments": {
-      "en": "Machida GION Stadium hosts J1 League fixtures per the league schedule.",
-      "zh": "町田市立陸上競技場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The first J. League match here was Kawasaki Frontale against Albirex Niigata in November 2001, and 13,828 watched Machida play Kashima in June 2025.",
+      "zh": "2001年11月10日川崎前鋒對新潟天鵝是這裡首場J聯賽；2025年6月21日町田對鹿島吸引13,828人，刷新紀錄。"
     },
     "homeTeam": {
-      "en": "Machida Zelvia list Machida GION Stadium as a home venue in the J1 League.",
-      "zh": "町田澤維亞在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Machida Zelvia play here, and rugby's Yokohama Canon Eagles have also used it.",
+      "zh": "町田澤維亞以此為主場，橄欖球隊橫濱佳能Eagles也曾借用。"
     },
     "visiting": {
-      "en": "The ground is in Machida.",
-      "zh": "球場位於町田市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The park is up in the hills: take a bus from Tsurukawa, Machida or Tama-Center, or the free shuttles run on Zelvia matchdays.",
+      "zh": "球場位於丘陵公園內，可從鶴川、町田或多摩中心站搭巴士前往；町田澤維亞主場日另有接駁車。"
     }
   },
-  "nameZh": "町田市立陸上競技場",
   "nameZhAliases": [
     "町田市立陸上"
   ]

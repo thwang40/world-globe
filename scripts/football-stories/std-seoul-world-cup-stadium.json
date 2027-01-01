@@ -1,49 +1,70 @@
 {
   "stadiumId": "std-seoul-world-cup-stadium",
+  "nameZh": "首爾世界盃競技場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+    "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium",
+    "https://zh.wikipedia.org/wiki/%E9%A6%96%E7%88%BE%E4%B8%96%E7%95%8C%E7%9B%83%E7%AB%B6%E6%8A%80%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Seoul World Cup Stadium (https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium)",
+      "text": "Built for the 2002 World Cup, opened 10 November 2001",
       "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
     },
     {
-      "text": "Opened 2001",
+      "text": "Roof shaped like a traditional kite, 50 m high on 16 masts, covering 90% of seats; 66,704 seats",
       "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
     },
     {
-      "text": "Capacity 66806",
+      "text": "2002 opener France 0-1 Senegal; semi-final Germany 1-0 South Korea",
       "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
     },
     {
-      "text": "Home: FC Seoul",
+      "text": "First leg of the 2013 AFC Champions League final",
+      "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+    },
+    {
+      "text": "Home of FC Seoul since 2004 and the national team since 2001",
+      "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+    },
+    {
+      "text": "World Cup Stadium station on Seoul Metro Line 6",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A6%96%E7%88%BE%E4%B8%96%E7%95%8C%E7%9B%83%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Shopping mall and football museum beneath",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A6%96%E7%88%BE%E4%B8%96%E7%95%8C%E7%9B%83%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Main venue of the 2007 FIFA U-17 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
+    },
+    {
+      "text": "75 private sky boxes",
       "url": "https://en.wikipedia.org/wiki/Seoul_World_Cup_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Seoul World Cup Stadium opened in 2001 in Seongsan-dong.",
-      "zh": "首爾世界盃競技場於2001年在城山洞啟用，是K League 1常用比賽場地。公開資料登錄足球容量約66,806席。"
+      "en": "Seoul World Cup Stadium in Sangam, Mapo, was built for the 2002 FIFA World Cup and opened on 10 November 2001. It is managed by the city's facilities corporation.",
+      "zh": "首爾世界盃競技場位於麻浦區上岩洞，為2002年世界盃興建，2001年11月10日啟用，是亞洲大型足球專用球場之一。"
     },
     "architecture": {
-      "en": "Seoul World Cup Stadium lists about 66,806 seats for football.",
-      "zh": "首爾世界盃競技場設有足球用草皮與環繞看台，登錄容量約66,806席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The roof takes the shape of a traditional Korean kite: 50 metres high, hung from 16 masts and clad in fabric and glazing meant to recall hanji paper. It shelters about 90 percent of the 66,704 seats. There are 75 private sky boxes.",
+      "zh": "屋頂以韓國傳統風箏為造型，高50公尺、由16根桅柱支撐，膜材與聚碳酸酯仿若韓紙，覆蓋66,704個座位中約九成。場內另有75間私人包廂。"
     },
     "moments": {
-      "en": "Seoul World Cup Stadium hosts K League 1 fixtures per the league schedule.",
-      "zh": "首爾世界盃競技場依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The 2002 World Cup opened here with Senegal's 1-0 upset of holders France, and Germany ended South Korea's run with a 1-0 semi-final win. The first leg of the 2013 AFC Champions League final was also played here. It was also the main venue of the 2007 FIFA U-17 World Cup.",
+      "zh": "2002年世界盃開幕戰，塞內加爾1比0爆冷擊敗衛冕軍法國；準決賽德國1比0終結南韓的奇蹟之旅。2013年亞冠決賽首回合同樣在此舉行。2007年世界盃U17足球賽也以此為主球場。"
     },
     "homeTeam": {
-      "en": "FC Seoul list Seoul World Cup Stadium as a home venue in the K League 1.",
-      "zh": "首爾在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "FC Seoul have played here since 2004, and it has been the national team's home since 2001.",
+      "zh": "FC首爾自2004年起以此為主場，韓國國家隊也自2001年起在此出賽。"
     },
     "visiting": {
-      "en": "The ground is in Seongsan-dong.",
-      "zh": "球場位於城山洞，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Take Seoul Metro Line 6 to World Cup Stadium station; a shopping mall and football museum sit beneath the stands.",
+      "zh": "搭首爾地鐵6號線至世界盃體育場站即達，看臺下方有購物商場與足球博物館。"
     }
   },
-  "nameZh": "首爾世界盃競技場",
   "nameZhAliases": [
     "首爾世界盃"
   ]

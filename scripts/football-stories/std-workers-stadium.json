@@ -1,50 +1,72 @@
 {
   "stadiumId": "std-workers-stadium",
+  "nameZh": "北京工人體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Workers'_Stadium"
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B7%A5%E4%BA%BA%E4%BD%93%E8%82%B2%E5%9C%BA",
+    "https://en.wikipedia.org/wiki/Workers%27_Stadium"
   ],
   "claims": [
     {
-      "text": "Workers' Stadium (https://en.wikipedia.org/wiki/Workers'_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Workers'_Stadium"
+      "text": "Original stadium built 1958-59 in 11 months for the PRC's 10th anniversary",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B7%A5%E4%BA%BA%E4%BD%93%E8%82%B2%E5%9C%BA"
     },
     {
-      "text": "Opened 2023",
-      "url": "https://en.wikipedia.org/wiki/Workers'_Stadium"
+      "text": "Hosted National Games and the 1990 Asian Games; 2008 Olympic football",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B7%A5%E4%BA%BA%E4%BD%93%E8%82%B2%E5%9C%BA"
     },
     {
-      "text": "Capacity 68000",
-      "url": "https://en.wikipedia.org/wiki/Workers'_Stadium"
+      "text": "Demolished 2020 and rebuilt in place as a football stadium, keeping the traditional look",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B7%A5%E4%BA%BA%E4%BD%93%E8%82%B2%E5%9C%BA"
     },
     {
-      "text": "Home: Beijing Guoan",
-      "url": "https://en.wikipedia.org/wiki/Workers'_Stadium"
+      "text": "Reopened 15 April 2023; Ye Chugui scored the first goal",
+      "url": "https://en.wikipedia.org/wiki/Workers%27_Stadium"
+    },
+    {
+      "text": "15 June 2023: Argentina 2-0 Australia with Messi scoring after 79 seconds",
+      "url": "https://en.wikipedia.org/wiki/Workers%27_Stadium"
+    },
+    {
+      "text": "Home of Beijing Guoan",
+      "url": "https://en.wikipedia.org/wiki/Workers%27_Stadium"
+    },
+    {
+      "text": "Workers' Stadium station on Lines 3 and 17; near Sanlitun",
+      "url": "https://en.wikipedia.org/wiki/Workers%27_Stadium"
+    },
+    {
+      "text": "First large multi-purpose stadium in Beijing; held 80,000",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B7%A5%E4%BA%BA%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "Record 64,118 v Shanghai Shenhua, 21 March 2026",
+      "url": "https://en.wikipedia.org/wiki/Workers%27_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Workers' Stadium opened in 2023 in Beijing.",
-      "zh": "北京工人體育場於2023年在北京啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約68,000席。"
+      "en": "The original Workers' Stadium was raised in eleven months from 1958 to mark the People's Republic's tenth anniversary and became one of Beijing's landmark buildings. It was demolished in 2020 and rebuilt on the same spot as a football stadium, keeping its traditional appearance. It was Beijing's first large multi-purpose stadium and could hold 80,000.",
+      "zh": "北京工人體育場的前身是1958至1959年僅用11個多月趕建、向建政十週年獻禮的大型體育場。舊場於2020年拆除，依「傳統外觀、現代場館」原則原址重建為專業足球場。舊場是北京第一座大型綜合體育場，最初可容8萬人。"
     },
     "architecture": {
-      "en": "Workers' Stadium lists about 68,000 seats for football.",
-      "zh": "北京工人體育場設有足球用草皮與環繞看台，登錄容量約68,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The new football-only bowl preserves the silhouette of the 1959 building while removing the running track, bringing spectators much closer to play.",
+      "zh": "新工體保留舊場的經典外貌、取消田徑跑道，讓觀眾席更貼近球場。"
     },
     "moments": {
-      "en": "Workers' Stadium hosts Chinese Super League fixtures per the league schedule.",
-      "zh": "北京工人體育場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The old ground staged national games, the 1990 Asian Games and 2008 Olympic football. In June 2023, two months after reopening, Lionel Messi scored after 79 seconds there as Argentina beat Australia 2-0. A record 64,118 watched Beijing Guoan play Shanghai Shenhua in March 2026.",
+      "zh": "舊工體舉辦過多屆全運會、1990年亞運與2008年奧運足球。新場啟用兩個月後的2023年6月15日，梅西開賽僅79秒破門，阿根廷2比0擊敗澳洲。2026年3月21日北京國安對上海申花，64,118人刷新球場紀錄。"
     },
     "homeTeam": {
-      "en": "Beijing Guoan list Workers' Stadium as a home venue in the Chinese Super League.",
-      "zh": "北京國安在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Beijing Guoan, based at the old ground from 1996, returned when the new stadium opened on 15 April 2023.",
+      "zh": "北京國安自1996年起長期以工體為主場，2023年4月15日隨新場啟用重返。"
     },
     "visiting": {
-      "en": "The ground is in Beijing.",
-      "zh": "球場位於北京，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Workers' Stadium station on subway Lines 3 and 17 serves the ground, which is next to the Sanlitun district.",
+      "zh": "地鐵3號線與17號線工人體育場站直達，鄰近三里屯商圈。"
     }
   },
-  "nameZh": "北京工人體育場",
   "nameZhAliases": [
-    "北京工人"
+    "北京工人",
+    "育場"
   ]
 }

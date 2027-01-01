@@ -1,49 +1,49 @@
 {
   "stadiumId": "std-kaohsiung-nanzih-football-stadium",
+  "nameZh": "高雄市立楠梓足球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+    "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Kaohsiung Nanzih Football Stadium (https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+      "text": "Construction began 7 May 2020",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
     },
     {
-      "text": "Opened 2020",
-      "url": "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+      "text": "Opened 12 November 2022",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
     },
     {
-      "text": "Capacity 1200",
-      "url": "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+      "text": "One natural and one artificial 11-a-side pitch",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
     },
     {
-      "text": "Home: Kaohsiung Attackers",
-      "url": "https://en.wikipedia.org/wiki/Kaohsiung_Nanzih_Football_Stadium"
+      "text": "Main building seats 1,200, with 3,000 temporary seats possible",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
     }
   ],
   "sections": {
     "history": {
-      "en": "Kaohsiung Nanzih Football Stadium opened in 2020 in Kaohsiung City.",
-      "zh": "高雄市立楠梓足球場於2020年在高雄啟用，是TFPL常用比賽場地。公開資料登錄足球容量約1,200席。"
+      "en": "Kaohsiung's Nanzih Football Stadium, begun in May 2020 and opened on 12 November 2022, has one natural-grass and one artificial pitch. Its main building holds 1,200 spectators and can add 3,000 temporary seats.",
+      "zh": "高雄市立楠梓足球場2020年5月7日動工、2022年11月12日啟用，設天然與人工草皮球場各一面；主建築可容納1,200人，並可加設3,000席臨時看臺。"
     },
     "architecture": {
-      "en": "Kaohsiung Nanzih Football Stadium lists about 1,200 seats for football.",
-      "zh": "高雄市立楠梓足球場設有足球用草皮與環繞看台，登錄容量約1,200席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Kaohsiung Nanzih Football Stadium hosts TFPL fixtures per the league schedule.",
-      "zh": "高雄市立楠梓足球場依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Kaohsiung Attackers, Taipower list Kaohsiung Nanzih Football Stadium as a home venue in the TFPL.",
-      "zh": "高雄先鋒、臺電在TFPL以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Kaohsiung City.",
-      "zh": "球場位於高雄，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "高雄市立楠梓足球場",
   "nameZhAliases": [
     "高雄市立楠梓足"
   ]

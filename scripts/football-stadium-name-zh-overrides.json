@@ -199,5 +199,24 @@
   },
   "std-gimcheon-stadium": {
     "nameZh": "金泉體育場"
+  },
+  "std-fu-jen-catholic-university-stadium": {
+    "nameZh": "輔仁大學足球場"
+  },
+  "std-ming-chuan-university": {
+    "nameZh": "銘傳大學桃園校區足球場"
+  },
+  "std-xitun-football-field": {
+    "nameZh": "西屯足球場"
+  },
+  "std-national-taiwan-sport-university": {
+    "nameZh": "國立體育大學田徑場"
+  },
+  "std-hindmarsh-stadium": {
+    "nameZh": "海馬許體育場"
+  },
+  "std-wellington-regional-stadium": {
+    "nameZh": "威靈頓地區體育場",
+    "name": "Hnry Stadium"
   }
 }

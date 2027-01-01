@@ -1,49 +1,62 @@
 {
   "stadiumId": "std-jeonju-world-cup-stadium",
+  "nameZh": "全州世界盃競技場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Jeonju_World_Cup_Stadium"
+    "https://en.wikipedia.org/wiki/Jeonju_World_Cup_Stadium",
+    "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
   ],
   "claims": [
     {
-      "text": "Jeonju World Cup Stadium (https://en.wikipedia.org/wiki/Jeonju_World_Cup_Stadium)",
+      "text": "Construction began February 1999; opened 8 November 2001 by President Kim Dae-jung",
       "url": "https://en.wikipedia.org/wiki/Jeonju_World_Cup_Stadium"
     },
     {
-      "text": "Opened 2001",
+      "text": "Hosted the 2011 AFC Champions League final",
       "url": "https://en.wikipedia.org/wiki/Jeonju_World_Cup_Stadium"
     },
     {
-      "text": "Capacity 42477",
+      "text": "2002 matches: Spain 3-1 Paraguay, Portugal 4-0 Poland, Mexico 0-2 USA",
       "url": "https://en.wikipedia.org/wiki/Jeonju_World_Cup_Stadium"
     },
     {
-      "text": "Home: Jeonbuk Hyundai Motors",
+      "text": "Home of Jeonbuk Hyundai Motors",
       "url": "https://en.wikipedia.org/wiki/Jeonju_World_Cup_Stadium"
+    },
+    {
+      "text": "Near Jeonju interchange and express/intercity bus stop",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Fan-shaped roof, sotdae posts, gayageum cables, bridge entrance",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Nicknamed Jeonju Fortress, inherited from the old stadium",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
     }
   ],
   "sections": {
     "history": {
-      "en": "Jeonju World Cup Stadium opened in 2001 in Jeonju.",
-      "zh": "全州世界盃競技場於2001年在全州市啟用，是K League 1常用比賽場地。公開資料登錄足球容量約42,477席。"
+      "en": "Work on Jeonju World Cup Stadium began in February 1999, and President Kim Dae-jung officially opened it on 8 November 2001 ahead of the World Cup co-hosted with Japan.",
+      "zh": "全州世界盃競技場1999年2月動工，2001年11月8日由總統金大中主持啟用，迎接韓日合辦的世界盃。"
     },
     "architecture": {
-      "en": "Jeonju World Cup Stadium lists about 42,477 seats for football.",
-      "zh": "全州世界盃競技場設有足球用草皮與環繞看台，登錄容量約42,477席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Its roof is modelled on a folding fan, the posts on Korean sotdae poles and the supporting cables on the twelve strings of the gayageum; fans cross a bridge over a stream to get in.",
+      "zh": "屋頂以韓國合竹扇為造型，立柱象徵傳統的「率臺」木桿，拉索則代表伽倻琴的十二弦；觀眾須跨過溪上小橋入場。"
     },
     "moments": {
-      "en": "Jeonju World Cup Stadium hosts K League 1 fixtures per the league schedule.",
-      "zh": "全州世界盃競技場依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged three 2002 World Cup matches, including Portugal's 4-0 win over Poland and the United States' 2-0 round-of-16 defeat of Mexico. In 2011 it hosted the AFC Champions League final.",
+      "zh": "2002年世界盃三場比賽包括葡萄牙4比0大勝波蘭，以及16強戰美國2比0淘汰墨西哥。2011年亞冠決賽也在全州舉行。"
     },
     "homeTeam": {
-      "en": "Jeonbuk Hyundai Motors list Jeonju World Cup Stadium as a home venue in the K League 1.",
-      "zh": "全北現代在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Jeonbuk Hyundai Motors play their home matches here. Supporters call it the Fortress of Jeonju, a nickname inherited from the city's old sports ground.",
+      "zh": "全北現代汽車以此為主場。球迷沿用舊全州綜合運動場的暱稱，稱這裡為「全州城」。"
     },
     "visiting": {
-      "en": "The ground is in Jeonju.",
-      "zh": "球場位於全州市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium is close to the Jeonju motorway interchange and the Honam Jeil Gate stop for express and intercity buses.",
+      "zh": "球場鄰近全州交流道與湖南第一門的高速、市外巴士中途站。"
     }
   },
-  "nameZh": "全州世界盃競技場",
   "nameZhAliases": [
     "全州世界盃"
   ]

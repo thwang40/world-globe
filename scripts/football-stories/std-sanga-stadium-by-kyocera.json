@@ -1,50 +1,69 @@
 {
   "stadiumId": "std-sanga-stadium-by-kyocera",
+  "nameZh": "京瓷桑加體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
+    "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera",
+    "https://zh.wikipedia.org/wiki/%E4%BA%AC%E7%93%B7%E6%A1%91%E5%8A%A0%E9%AB%94%E8%82%B2%E5%A0%B4",
+    "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%AC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_by_KYOCERA"
   ],
   "claims": [
     {
-      "text": "Sanga Stadium by Kyocera (https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera)",
+      "text": "Completed early 2020 as Kyoto Stadium in Kameoka",
       "url": "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
     },
     {
-      "text": "Opened 2020",
+      "text": "Kyocera bought naming rights for 2 billion yen over 20 years",
       "url": "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
     },
     {
-      "text": "Capacity 21600",
+      "text": "Four storeys, 27.6 m high; Bermuda grass; shop and restaurant",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E7%93%B7%E6%A1%91%E5%8A%A0%E9%AB%94%E8%82%B2%E5%A0%B4"
+    },
+    {
+      "text": "Home of Kyoto Sanga",
       "url": "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
     },
     {
-      "text": "Home: Kyoto Sanga",
-      "url": "https://en.wikipedia.org/wiki/Sanga_Stadium_by_Kyocera"
+      "text": "3 minutes' walk from JR Kameoka station",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%AC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_by_KYOCERA"
+    },
+    {
+      "text": "936 kW solar on roof",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%AC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_by_KYOCERA"
+    },
+    {
+      "text": "1,100 m2 climbing facility under the back stand",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%AC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_by_KYOCERA"
+    },
+    {
+      "text": "Kirin ga Kuru drama museum 11 January 2020 - 14 February 2021",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%AC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_by_KYOCERA"
     }
   ],
   "sections": {
     "history": {
-      "en": "Sanga Stadium by Kyocera opened in 2020 in Kyoto.",
-      "zh": "京瓷桑加體育場於2020年在京都啟用，是J1 League常用比賽場地。公開資料登錄足球容量約21,600席。"
+      "en": "Sanga Stadium by Kyocera, formerly Kyoto Stadium, was completed in Kameoka in early 2020 in time for that year's season. The Kyoto ceramics company Kyocera bought the naming rights for 20 years.",
+      "zh": "京瓷桑加體育場原名京都體育場，2020年初在龜岡市落成、趕上當年球季；京都企業京瓷購下為期20年的冠名權。"
     },
     "architecture": {
-      "en": "Sanga Stadium by Kyocera lists about 21,600 seats for football.",
-      "zh": "京瓷桑加體育場設有足球用草皮與環繞看台，登錄容量約21,600席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The four-storey steel and concrete stadium is about 28 metres tall, uses a Bermuda grass pitch and includes a shop and a restaurant with terrace seats. Solar panels sit on the roof and a sport-climbing facility is tucked under the back stand.",
+      "zh": "球場為地上4層的鋼筋混凝土與鋼構建築，高約27.6公尺，鋪設百慕達草，內部附設商店與設有露臺座位的餐廳。屋頂裝設太陽能發電設備，後方看臺下方還設有運動攀岩場館。"
     },
     "moments": {
-      "en": "Sanga Stadium by Kyocera hosts J1 League fixtures per the league schedule.",
-      "zh": "京瓷桑加體育場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "During 2020 a museum for the NHK period drama Kirin ga Kuru also operated beneath the stand.",
+      "zh": "啟用首年，看臺下曾開設NHK大河劇《麒麟來了》的龜岡大河劇館。"
     },
     "homeTeam": {
-      "en": "Kyoto Sanga list Sanga Stadium by Kyocera as a home venue in the J1 League.",
-      "zh": "京都不死鳥在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Kyoto Sanga of the J. League play their home matches here.",
+      "zh": "京都不死鳥以此為主場出戰J聯賽。"
     },
     "visiting": {
-      "en": "The ground is in Kyoto.",
-      "zh": "球場位於京都，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "JR Kameoka station on the Sagano Line is only a 3-minute walk away, reachable by train from Kyoto Station.",
+      "zh": "JR嵯峨野線龜岡站步行僅約3分鐘，從京都站搭車即可抵達。"
     }
   },
-  "nameZh": "京瓷桑加體育場",
   "nameZhAliases": [
-    "京瓷桑加"
+    "京瓷桑加",
+    "育場"
   ]
 }

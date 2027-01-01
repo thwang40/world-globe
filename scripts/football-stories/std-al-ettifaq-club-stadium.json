@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-al-ettifaq-club-stadium",
+  "nameZh": "伊蒂法克球場",
   "sources": [
     "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
   ],
   "claims": [
     {
-      "text": "Al-Ettifaq Club Stadium (https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
-    },
-    {
       "text": "Opened 1983",
       "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
     },
     {
-      "text": "Capacity 15000",
+      "text": "Originally named after former club president Abdullah Al-Dabal",
       "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
     },
     {
-      "text": "Home: Al-Ettifaq",
+      "text": "Renovated from 2021, capacity raised to 15,000, athletics track removed",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "Reopened 13 September 2023 under its current name",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "In Dammam",
       "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Al-Ettifaq Club Stadium opened in 1983 in Dammam.",
-      "zh": "Al-Ettifaq Club Stadium於1983年在達曼 (沙烏地阿拉伯)啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約15,000席。"
+      "en": "Al-Ettifaq Club Stadium in Dammam opened in 1983 and was first named after former club president Abdullah Al-Dabal. A rebuild removed the running track, and it reopened under its current name on 13 September 2023.",
+      "zh": "伊蒂法克球場位於達曼，1983年啟用，原以前任會長阿卜杜拉·達巴爾（Abdullah Al-Dabal）命名。球場改建拆除跑道後，於2023年9月13日以現名重新開放。"
     },
     "architecture": {
-      "en": "Al-Ettifaq Club Stadium lists about 15,000 seats for football.",
-      "zh": "Al-Ettifaq Club Stadium設有足球用草皮與環繞看台，登錄容量約15,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Al-Ettifaq Club Stadium hosts Saudi Pro League fixtures per the league schedule.",
-      "zh": "Al-Ettifaq Club Stadium依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Al-Ettifaq list Al-Ettifaq Club Stadium as a home venue in the Saudi Pro League.",
-      "zh": "伊蒂法克在Saudi Pro League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Dammam.",
-      "zh": "球場位於達曼 (沙烏地阿拉伯)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "伊蒂法克球場",
   "nameZhAliases": [
-    "伊蒂法克"
+    "伊蒂法克",
+    "伊蒂法克球場位於達曼"
   ]
 }

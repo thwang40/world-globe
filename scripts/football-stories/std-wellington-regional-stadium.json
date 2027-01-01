@@ -1,50 +1,58 @@
 {
   "stadiumId": "std-wellington-regional-stadium",
+  "nameZh": "威靈頓地區體育場",
   "sources": [
     "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
   ],
   "claims": [
     {
-      "text": "One New Zealand Stadium (https://en.wikipedia.org/wiki/Wellington_Regional_Stadium)",
+      "text": "Built 1999 by Fletcher Construction to replace Athletic Park; first bowl stadium in New Zealand",
       "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
     },
     {
-      "text": "Opened 2000",
+      "text": "Known as the Cake Tin; built on surplus railway land",
       "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
     },
     {
-      "text": "Capacity 34500",
+      "text": "14 November 2009: New Zealand 1-0 Bahrain sealed 2010 World Cup qualification",
       "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
     },
     {
-      "text": "Home: Wellington Phoenix",
+      "text": "2017 playoff v Peru drew 37,034",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    },
+    {
+      "text": "Home of Wellington Phoenix; Hnry naming",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
+    },
+    {
+      "text": "1 km north of the CBD near Wellington railway station",
       "url": "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "One New Zealand Stadium opened in 2000 in Wellington.",
-      "zh": "西太平洋銀行體育場於2000年在威靈頓啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約34,500席。"
+      "en": "Wellington Regional Stadium was built in 1999 on surplus railway land to replace the run-down Athletic Park. Locals call it the Cake Tin, and it now trades as Hnry Stadium.",
+      "zh": "威靈頓地區體育場建在閒置的鐵路用地上，取代老舊的Athletic Park，俗稱「蛋糕模」，現以Hnry Stadium營運。"
     },
     "architecture": {
-      "en": "One New Zealand Stadium lists about 34,500 seats for football.",
-      "zh": "西太平洋銀行體育場設有足球用草皮與環繞看台，登錄容量約34,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Fletcher Construction built it as New Zealand's first bowl stadium, suited to both cricket and rectangular-field sports.",
+      "zh": "由Fletcher Construction承建，是紐西蘭第一座碗形體育場，板球與矩形場地運動皆可舉行。"
     },
     "moments": {
-      "en": "One New Zealand Stadium hosts A-League Men fixtures per the league schedule.",
-      "zh": "西太平洋銀行體育場依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "A 1-0 win over Bahrain here on 14 November 2009 sent the All Whites to the 2010 World Cup, and a 2017 playoff against Peru set a New Zealand football crowd record of 37,034.",
+      "zh": "2009年11月14日紐西蘭在此1比0擊敗巴林，取得2010年世界盃門票；2017年附加賽對祕魯吸引37,034人，創紐西蘭足球觀眾紀錄。"
     },
     "homeTeam": {
-      "en": "Wellington Phoenix list One New Zealand Stadium as a home venue in the A-League Men.",
-      "zh": "威靈頓鳳凰在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Wellington Phoenix call it home, and their fans nickname it the Ring of Fire.",
+      "zh": "威靈頓鳳凰以此為主場，球迷稱之為「火環」。"
     },
     "visiting": {
-      "en": "The ground is in Wellington.",
-      "zh": "球場位於威靈頓，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is about 1 kilometre north of the city centre, close to Wellington railway station.",
+      "zh": "球場位於市中心以北約1公里，鄰近威靈頓火車站。"
     }
   },
-  "nameZh": "西太平洋銀行體育場",
   "nameZhAliases": [
-    "西太平洋銀行"
+    "威靈頓地區"
   ]
 }

@@ -1,49 +1,58 @@
 {
   "stadiumId": "std-peace-stadium-connected-by-softbank",
+  "nameZh": "和平球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
+    "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank",
+    "https://ja.wikipedia.org/wiki/PEACE_STADIUM_Connected_by_SoftBank"
   ],
   "claims": [
     {
-      "text": "Peace Stadium Connected by SoftBank (https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank)",
+      "text": "Built on the former Mitsubishi Heavy Industries Saiwaimachi works as part of Nagasaki Stadium City, led by Japanet",
       "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
     },
     {
-      "text": "Opened 2024",
+      "text": "Groundbreaking 26 June 2022; completion ceremony 6 September 2024",
       "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
     },
     {
-      "text": "Capacity 20027",
+      "text": "20,027 seats, all covered; spectators 5 m from the pitch; hotel integrated into one stand",
       "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
     },
     {
-      "text": "Home: V-Varen Nagasaki",
+      "text": "6 October 2024: V-Varen beat Oita 4-1 before 19,011",
       "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
+    },
+    {
+      "text": "Home of V-Varen Nagasaki",
+      "url": "https://en.wikipedia.org/wiki/Peace_Stadium_Connected_by_SoftBank"
+    },
+    {
+      "text": "About 10 minutes from Nagasaki Station; 3 minutes from Stadium City North tram stop",
+      "url": "https://ja.wikipedia.org/wiki/PEACE_STADIUM_Connected_by_SoftBank"
     }
   ],
   "sections": {
     "history": {
-      "en": "Peace Stadium Connected by SoftBank opened in 2024 in Nagasaki.",
-      "zh": "和平球場於2024年在長崎啟用，是J1 League常用比賽場地。公開資料登錄足球容量約20,027席。"
+      "en": "Peace Stadium is the heart of Nagasaki Stadium City, a redevelopment of a former Mitsubishi Heavy Industries works led by V-Varen owner Japanet. Ground was broken in June 2022 and the stadium was completed in September 2024.",
+      "zh": "和平球場是「長崎體育場城」的核心，由長崎成功丸母公司Japanet主導，改造三菱重工舊廠區而成；2022年6月動工，2024年9月舉行竣工儀式。"
     },
     "architecture": {
-      "en": "Peace Stadium Connected by SoftBank lists about 20,027 seats for football.",
-      "zh": "Peace Stadium Connected by SoftBank設有足球用草皮與環繞看台，登錄容量約20,027席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "All 20,027 seats are under cover and the front rows are just 5 metres from the pitch. One stand is built into a 14-floor hotel, so some guest rooms look straight onto the game.",
+      "zh": "全場20,027席皆有屋頂覆蓋，最前排距球場僅5公尺。其中一面看臺與14層樓的飯店結合，部分客房可直接觀賽。"
     },
     "moments": {
-      "en": "Peace Stadium Connected by SoftBank hosts J1 League fixtures per the league schedule.",
-      "zh": "Peace Stadium Connected by SoftBank依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "V-Varen opened the ground on 6 October 2024 by beating Oita Trinita 4-1 before 19,011 fans.",
+      "zh": "2024年10月6日啟用首戰，長崎成功丸在19,011名球迷面前以4比1擊敗大分三神。"
     },
     "homeTeam": {
-      "en": "V-Varen Nagasaki list Peace Stadium Connected by SoftBank as a home venue in the J1 League.",
-      "zh": "長崎成功丸在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "V-Varen Nagasaki have played here since 2024.",
+      "zh": "長崎成功丸自2024年起以此為主場。"
     },
     "visiting": {
-      "en": "The ground is in Nagasaki.",
-      "zh": "球場位於長崎，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is about 10 minutes on foot from Nagasaki Station, or 3 minutes from the Stadium City North tram stop.",
+      "zh": "從長崎車站步行約10分鐘，路面電車Stadium City North站下車步行約3分鐘。"
     }
   },
-  "nameZh": "和平球場",
   "nameZhAliases": [
     "和平"
   ]

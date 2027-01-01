@@ -1,49 +1,66 @@
 {
   "stadiumId": "std-saitama-stadium-2002",
+  "nameZh": "埼玉2002體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+    "https://en.wikipedia.org/wiki/Saitama_Stadium_2002",
+    "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A02002"
   ],
   "claims": [
     {
-      "text": "Saitama Stadium 2002 (https://en.wikipedia.org/wiki/Saitama_Stadium_2002)",
+      "text": "Built by Azusa Sekkei for the 2002 World Cup; completed September 2001",
       "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
     },
     {
-      "text": "Opened 2001",
+      "text": "Largest football-specific stadium in Japan; capacity 63,700, 62,300 for league games",
       "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
     },
     {
-      "text": "Capacity 63700",
+      "text": "Four 2002 World Cup matches including Japan 2-2 Belgium and semi-final Brazil 1-0 Turkey",
       "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
     },
     {
-      "text": "Home: Urawa Red Diamonds",
+      "text": "Hosted a 2020 Olympic football semi-final; usual venue of Japan's World Cup qualifiers",
+      "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+    },
+    {
+      "text": "Urawa Red Diamonds play home matches here",
+      "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+    },
+    {
+      "text": "1.2 km, about 15 minutes on foot, from Urawa-Misono station on the Saitama Rapid Railway",
+      "url": "https://ja.wikipedia.org/wiki/%E5%9F%BC%E7%8E%89%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A02002"
+    },
+    {
+      "text": "Max stand inclination 30 degrees; 29,000 m2 covered area",
+      "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
+    },
+    {
+      "text": "Omiya Ardija also hosted matches here 2005-2007",
       "url": "https://en.wikipedia.org/wiki/Saitama_Stadium_2002"
     }
   ],
   "sections": {
     "history": {
-      "en": "Saitama Stadium 2002 opened in 2001 in Saitama.",
-      "zh": "埼玉2002體育場於2001年在埼玉啟用，是J1 League常用比賽場地。公開資料登錄足球容量約63,700席。"
+      "en": "Saitama Stadium 2002 was built in Midori Ward for the 2002 FIFA World Cup and completed in September 2001. It is the largest football-specific stadium in Japan.",
+      "zh": "埼玉2002體育場是為2002年世界盃在埼玉市綠區興建的足球專用球場，2001年9月完工，是日本最大的足球專用場地。"
     },
     "architecture": {
-      "en": "Saitama Stadium 2002 lists about 63,700 seats for football.",
-      "zh": "埼玉2002體育場設有足球用草皮與環繞看台，登錄容量約63,700席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Azusa Sekkei designed the ground. It holds 63,700, reduced to 62,300 for league matches so that fans can be segregated, with stands raked at up to 30 degrees and about 29,000 square metres under cover.",
+      "zh": "球場由梓設計操刀，總容量63,700人，聯賽因分隔雙方球迷而減為62,300人；看臺最大傾斜角30度，有頂面積約29,000平方公尺。"
     },
     "moments": {
-      "en": "Saitama Stadium 2002 hosts J1 League fixtures per the league schedule.",
-      "zh": "埼玉2002體育場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged four matches at the 2002 World Cup, including co-host Japan's 2-2 draw with Belgium and Brazil's 1-0 semi-final win over Turkey. It also hosted a men's semi-final at the Tokyo 2020 Olympics.",
+      "zh": "2002年世界盃在此舉行四場比賽，包括地主日本2比2戰平比利時，以及準決賽巴西1比0擊敗土耳其；東京奧運男足準決賽同樣在此進行。日本國家隊的世界盃資格賽主場幾乎都選在這裡。"
     },
     "homeTeam": {
-      "en": "Urawa Red Diamonds list Saitama Stadium 2002 as a home venue in the J1 League.",
-      "zh": "浦和紅鑽在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Urawa Red Diamonds play their home matches here, and their local rivals Omiya Ardija also borrowed it between 2005 and 2007.",
+      "zh": "浦和紅鑽以埼玉2002體育場為主場，2005至2007年間同城的大宮球隊也曾借用。"
     },
     "visiting": {
-      "en": "The ground is in Saitama.",
-      "zh": "球場位於埼玉，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The nearest station is Urawa-Misono on the Saitama Rapid Railway, about 1.2 kilometres or 15 minutes on foot. Extra trains run on matchdays, and roads around the ground can be heavily congested.",
+      "zh": "最近車站是埼玉高速鐵道的浦和美園站，步行約1.2公里、15分鐘；比賽日會加開列車，周邊道路容易壅塞，建議搭鐵路前往。"
     }
   },
-  "nameZh": "埼玉2002體育場",
   "nameZhAliases": [
     "埼玉2002",
     "埼玉"

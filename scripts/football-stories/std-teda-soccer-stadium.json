@@ -1,49 +1,54 @@
 {
   "stadiumId": "std-teda-soccer-stadium",
+  "nameZh": "泰達足球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/TEDA_Soccer_Stadium"
+    "https://en.wikipedia.org/wiki/TEDA_Soccer_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%B3%B0%E8%BE%BE%E8%B6%B3%E7%90%83%E5%9C%BA"
   ],
   "claims": [
     {
-      "text": "TEDA Soccer Stadium (https://en.wikipedia.org/wiki/TEDA_Soccer_Stadium)",
+      "text": "Built 2004 in the Tianjin Economic-Technological Development Area, designed by Peddle Thorp",
       "url": "https://en.wikipedia.org/wiki/TEDA_Soccer_Stadium"
     },
     {
-      "text": "Opened 2004",
+      "text": "First match 25 April 2004 v South Melbourne (2-1); hosted the first CSL opening on 15 May 2004",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E8%BE%BE%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Largely destroyed by the 2015 explosions; rebuilt and reopened July 2023",
       "url": "https://en.wikipedia.org/wiki/TEDA_Soccer_Stadium"
     },
     {
-      "text": "Capacity 36390",
-      "url": "https://en.wikipedia.org/wiki/TEDA_Soccer_Stadium"
+      "text": "No running track; four-tier side stands; pitch heating",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E8%BE%BE%E8%B6%B3%E7%90%83%E5%9C%BA"
     },
     {
-      "text": "Home: Tianjin Jinmen Tiger",
+      "text": "Home of Tianjin Jinmen Tigers",
       "url": "https://en.wikipedia.org/wiki/TEDA_Soccer_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "TEDA Soccer Stadium opened in 2004 in Tianjin.",
-      "zh": "泰達足球場於2004年在天津啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約36,390席。"
+      "en": "TEDA Soccer Stadium was built in 2004 in Tianjin's economic development area and hosted the opening of the first Chinese Super League season. The 2015 Tianjin port explosions wrecked it, and reconstruction finished in July 2023.",
+      "zh": "泰達足球場2004年建於天津濱海新區，當年5月15日舉行首屆中超開幕式。2015年天津港爆炸事故重創球場，重建工程至2023年7月完成。"
     },
     "architecture": {
-      "en": "TEDA Soccer Stadium lists about 36,390 seats for football.",
-      "zh": "泰達足球場設有足球用草皮與環繞看台，登錄容量約36,390席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Australian firm Peddle Thorp designed a track-free ground with four levels on the east and west sides and two behind the goals, plus undersoil heating to stop the turf freezing.",
+      "zh": "球場由澳洲Peddle Thorp設計，不設跑道，東西看臺四層、南北兩層，草皮下方裝有加熱系統以防冬季結凍。"
     },
     "moments": {
-      "en": "TEDA Soccer Stadium hosts Chinese Super League fixtures per the league schedule.",
-      "zh": "泰達足球場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Its first match, on 25 April 2004, was a 2-1 friendly win for TEDA over Australia's South Melbourne.",
+      "zh": "2004年4月25日啟用首戰，天津泰達以2比1擊敗澳洲南墨爾本。"
     },
     "homeTeam": {
-      "en": "Tianjin Jinmen Tiger list TEDA Soccer Stadium as a home venue in the Chinese Super League.",
-      "zh": "天津津門虎在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Tianjin Jinmen Tigers play here; they returned after the rebuild with a league game against Shenzhen on 21 July 2023.",
+      "zh": "天津津門虎以此為主場之一，2023年7月21日以對深圳的中超比賽重返。"
     },
     "visiting": {
-      "en": "The ground is in Tianjin.",
-      "zh": "球場位於天津，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium is in the Tianjin Economic-Technological Development Area in Binhai New Area.",
+      "zh": "球場位於天津濱海新區的經濟技術開發區內。"
     }
   },
-  "nameZh": "泰達足球場",
   "nameZhAliases": [
     "泰達足"
   ]

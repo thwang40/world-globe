@@ -1,49 +1,50 @@
 {
   "stadiumId": "std-king-khalid-sport-city-stadium",
+  "nameZh": "哈立德國王體育城球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+    "https://en.wikipedia.org/wiki/King_Khalid_Sports_City_Stadium",
+    "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9"
   ],
   "claims": [
     {
-      "text": "King Khalid Sports City Stadium (https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+      "text": "Football stadium in Tabuk",
+      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sports_City_Stadium"
     },
     {
-      "text": "Opened 1987",
-      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+      "text": "Seating capacity 12,000",
+      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sports_City_Stadium"
     },
     {
-      "text": "Capacity 151203",
-      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+      "text": "Part of King Khalid Sport City, with shaded stands and natural grass",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9"
     },
     {
-      "text": "Home: Neom",
-      "url": "https://en.wikipedia.org/wiki/King_Khalid_Sport_City_Stadium"
+      "text": "Sport city also has a 500-seat theatre and a 25 m pool",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9"
     }
   ],
   "sections": {
     "history": {
-      "en": "King Khalid Sports City Stadium opened in 1987 in Tabuk.",
-      "zh": "哈立德國王體育城球場於1987年在塔布克啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約151203席。"
+      "en": "King Khalid Sport City Stadium in Tabuk seats 12,000, with shaded stands overlooking a natural grass pitch. It is part of a sport city that also includes a theatre and a swimming pool.",
+      "zh": "哈立德國王體育城球場位於塔布克，設有12,000個座位與遮陽看臺，球場鋪設天然草皮；所在體育城另有劇場與游泳池等設施。"
     },
     "architecture": {
-      "en": "King Khalid Sports City Stadium is a large enclosed bowl built for football in Tabuk.",
-      "zh": "哈立德國王體育城球場設有足球用草皮與環繞看台，登錄容量約151203席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "King Khalid Sports City Stadium hosts Saudi Pro League fixtures per the league schedule.",
-      "zh": "哈立德國王體育城球場依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Neom list King Khalid Sports City Stadium as a home venue in the Saudi Pro League.",
-      "zh": "尼奧姆在Saudi Pro League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Tabuk.",
-      "zh": "球場位於塔布克，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "哈立德國王體育城球場",
   "nameZhAliases": [
     "哈立德國王體育城"
   ]

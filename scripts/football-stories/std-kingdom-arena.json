@@ -1,49 +1,57 @@
 {
   "stadiumId": "std-kingdom-arena",
+  "nameZh": "王國競技場",
   "sources": [
     "https://en.wikipedia.org/wiki/Kingdom_Arena"
   ],
   "claims": [
     {
-      "text": "Kingdom Arena (https://en.wikipedia.org/wiki/Kingdom_Arena)",
+      "text": "Built in 180 days; 26,090 spectators including 20 luxury boxes; retractable roof and centre-hung screen",
       "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
     },
     {
-      "text": "Opened 2024",
+      "text": "Kingdom Holding took management and naming rights in September 2023 as Al-Hilal's home",
       "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
     },
     {
-      "text": "Capacity 26090",
+      "text": "First football match 29 January 2024: Al-Hilal 4-3 Inter Miami",
       "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
     },
     {
-      "text": "Home: Al-Hilal",
+      "text": "Two Guinness World Records on 8 February 2024",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
+    },
+    {
+      "text": "Hosted the 2024 CAF Super Cup final and Fury v Usyk boxing",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
+    },
+    {
+      "text": "In the Hittin neighbourhood of Riyadh; air-conditioned",
       "url": "https://en.wikipedia.org/wiki/Kingdom_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Kingdom Arena opened in 2024 in Riyadh.",
-      "zh": "王國競技場於2024年在利雅德啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約26,090席。"
+      "en": "Kingdom Arena went up in just 180 days in Riyadh's Hittin district. In September 2023 Kingdom Holding took over its management and naming rights so that it could serve as Al-Hilal's home.",
+      "zh": "王國競技場位於利雅德的Hittin區，僅用180天建成。2023年9月王國控股公司取得經營權與冠名權，使其成為利雅德新月（希拉爾）的主場。"
     },
     "architecture": {
-      "en": "Kingdom Arena lists about 26,090 seats for football.",
-      "zh": "王國競技場設有足球用草皮與環繞看台，登錄容量約26,090席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The fully air-conditioned arena has a retractable roof, a four-sided video screen hung above the centre circle and 20 luxury boxes. It holds 26,090 for football.",
+      "zh": "全館設有空調與可開闔屋頂，中圈上方懸吊四面顯示螢幕，另有20間豪華包廂；足球配置可容納26,090人。"
     },
     "moments": {
-      "en": "Kingdom Arena hosts Saudi Pro League fixtures per the league schedule.",
-      "zh": "王國競技場依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The first football match, on 29 January 2024, saw Al-Hilal beat Lionel Messi's Inter Miami 4-3. Ten days later Guinness certified it as the largest covered football stadium and the highest-capacity indoor stadium, and it also staged the 2024 CAF Super Cup final between Al Ahly and Zamalek.",
+      "zh": "2024年1月29日首場足球賽，利雅德新月以4比3擊敗梅西領軍的邁阿密國際。同年2月8日獲金氏世界紀錄認證為最大的有頂足球場及容量最高的室內球場，也舉辦過開羅國民與扎馬雷克對決的2024年非洲超級盃決賽。"
     },
     "homeTeam": {
-      "en": "Al-Hilal list Kingdom Arena as a home venue in the Saudi Pro League.",
-      "zh": "希拉爾在Saudi Pro League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Al-Hilal have played home matches here since the Kingdom Holding agreement; the venue also stages boxing and WWE events.",
+      "zh": "利雅德新月自王國控股接手經營後在此出賽；場館也舉辦職業拳擊與WWE摔角活動。"
     },
     "visiting": {
-      "en": "The ground is in Riyadh.",
-      "zh": "球場位於利雅德，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The arena is in the Hittin neighbourhood of northern Riyadh, and the roofed, air-conditioned bowl keeps spectators out of the summer heat.",
+      "zh": "球場位於利雅德北部的Hittin區，有頂空調看臺讓觀眾在炎夏也能舒適觀賽。"
     }
   },
-  "nameZh": "王國競技場",
   "nameZhAliases": [
     "王國"
   ]

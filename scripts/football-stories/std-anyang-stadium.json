@@ -1,50 +1,52 @@
 {
   "stadiumId": "std-anyang-stadium",
+  "nameZh": "安養綜合運動場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Anyang_Stadium"
+    "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5",
+    "https://en.wikipedia.org/wiki/Anyang_Sports_Complex"
   ],
   "claims": [
     {
-      "text": "Anyang Sports Complex (https://en.wikipedia.org/wiki/Anyang_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Anyang_Stadium"
+      "text": "Opened 30 June 1986 with 17,143 seats",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     },
     {
-      "text": "Opened 1986",
-      "url": "https://en.wikipedia.org/wiki/Anyang_Stadium"
+      "text": "Home of Anyang LG Cheetahs until 2004",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     },
     {
-      "text": "Capacity 17143",
-      "url": "https://en.wikipedia.org/wiki/Anyang_Stadium"
+      "text": "FC Anyang's home since 2013",
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
     },
     {
-      "text": "Home: FC Anyang",
-      "url": "https://en.wikipedia.org/wiki/Anyang_Stadium"
+      "text": "Multi-purpose stadium within the Anyang Sports Complex",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Sports_Complex"
     }
   ],
   "sections": {
     "history": {
-      "en": "Anyang Sports Complex opened in 1986 in Dongan-gu.",
-      "zh": "安養綜合運動場於1986年在東安區啟用，是K League 1常用比賽場地。公開資料登錄足球容量約17,143席。"
+      "en": "Anyang Stadium opened in 1986 and was the home of the Anyang LG Cheetahs until they moved to Seoul in 2004. FC Anyang have played there since their founding in 2013.",
+      "zh": "安養綜合運動場1986年啟用，安養LG獵豹2004年遷往首爾前以此為主場；2013年成立的FC安養接續在此出賽。"
     },
     "architecture": {
-      "en": "Anyang Sports Complex lists about 17,143 seats for football.",
-      "zh": "Anyang Sports Complex設有足球用草皮與環繞看台，登錄容量約17,143席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Anyang Sports Complex hosts K League 1 fixtures per the league schedule.",
-      "zh": "Anyang Sports Complex依K League 1賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "FC Anyang list Anyang Sports Complex as a home venue in the K League 1.",
-      "zh": "安養在K League 1以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Dongan-gu.",
-      "zh": "球場位於東安區，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "安養綜合運動場",
   "nameZhAliases": [
-    "安養綜合"
+    "安養綜合",
+    "安養"
   ]
 }

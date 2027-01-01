@@ -1,51 +1,76 @@
 {
   "stadiumId": "std-shanghai-stadium",
+  "nameZh": "上海體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Shanghai_Stadium"
+    "https://en.wikipedia.org/wiki/Shanghai_Stadium",
+    "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%AB%94%E8%82%B2%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Shanghai Stadium (https://en.wikipedia.org/wiki/Shanghai_Stadium)",
+      "text": "Opened 1997 for the Eighth National Games",
       "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
     },
     {
-      "text": "Opened 1997",
+      "text": "Saddle-shaped membrane roof with 73.5 m cantilever, the world's longest when built",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%AB%94%E8%82%B2%E5%A0%B4"
+    },
+    {
+      "text": "Hosted 2008 Olympic football preliminaries, 2007 Special Olympics opening and 2015 Italian Super Cup",
       "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
     },
     {
-      "text": "Capacity 80000",
+      "text": "Rebuilt 2020-2022 into a football stadium; capacity up from 56,842 to 72,000; track removed",
       "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
     },
     {
-      "text": "Home: Shanghai Shenhua",
+      "text": "Reopened April 2023 with Shenhua v Shandong Taishan",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%AB%94%E8%82%B2%E5%A0%B4"
+    },
+    {
+      "text": "Home of Shanghai SIPG 2009-2019 and Shenhua since 2023",
       "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
+    },
+    {
+      "text": "Line 4 to Shanghai Stadium or Shanghai Indoor Stadium stations",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_Stadium"
+    },
+    {
+      "text": "Known as the 80,000-people stadium",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%AB%94%E8%82%B2%E5%A0%B4"
+    },
+    {
+      "text": "Cost more than 1 billion yuan, funded by the city",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%AB%94%E8%82%B2%E5%A0%B4"
+    },
+    {
+      "text": "1999: A-Mei first Chinese-language singer to perform; sold out",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E9%AB%94%E8%82%B2%E5%A0%B4"
     }
   ],
   "sections": {
     "history": {
-      "en": "Shanghai Stadium opened in 1997 in Shanghai.",
-      "zh": "上海體育場於1997年在上海啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約80,000席。"
+      "en": "Shanghai Stadium in Xuhui opened in 1997 as the main venue of China's Eighth National Games, and locals long called it the 80,000-seat stadium. It was completely reconstructed between 2020 and 2022. Building it cost more than a billion yuan, funded by the Shanghai municipal authorities.",
+      "zh": "上海體育場位於徐匯區，1997年為第八屆全國運動會啟用，俗稱「八萬人體育場」。球場於2020至2022年間全面改造。當年由上海市委與市政府合資興建，耗資十餘億元人民幣。"
     },
     "architecture": {
-      "en": "Shanghai Stadium lists about 80,000 seats for football.",
-      "zh": "上海體育場設有足球用草皮與環繞看台，登錄容量約80,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The original saddle-shaped membrane roof had a 73.5-metre cantilever, a world record when built. The rebuild removed the running track and created a football ground holding about 72,000.",
+      "zh": "原建築採馬鞍形膜結構屋頂，最大懸挑73.5公尺，落成時居世界第一。改造拆除田徑跑道，成為可容約72,000人的專業足球場。"
     },
     "moments": {
-      "en": "Shanghai Stadium hosts Chinese Super League fixtures per the league schedule.",
-      "zh": "上海體育場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It hosted the opening ceremony of the 2007 Special Olympics World Summer Games, 2008 Olympic football and the 2015 Italian Super Cup between Juventus and Lazio. The rebuilt ground reopened in April 2023 with Shenhua facing Shandong Taishan. Taiwanese singer A-Mei packed it in 1999.",
+      "zh": "這裡舉辦過2007年世界夏季特殊奧運會、2008年奧運足球預賽，以及2015年尤文圖斯對拉齊歐的義大利超級盃。2023年4月改造後首戰由上海申花迎戰山東泰山。1999年張惠妹成為首位在此開唱的華人歌手，全場爆滿。"
     },
     "homeTeam": {
-      "en": "Shanghai Shenhua list Shanghai Stadium as a home venue in the Chinese Super League.",
-      "zh": "上海申花在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Shanghai SIPG played here from 2009 to 2019, and Shanghai Shenhua have made it their home since 2023.",
+      "zh": "上海上港2009至2019年以此為主場，上海申花自2023年起進駐。"
     },
     "visiting": {
-      "en": "The ground is in Shanghai.",
-      "zh": "球場位於上海，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Ride Metro Line 4 to Shanghai Stadium or Shanghai Indoor Stadium; Lines 1 and 11 also serve the area.",
+      "zh": "搭地鐵4號線至上海體育場站或上海體育館站；1號線與11號線亦可抵達周邊。"
     }
   },
-  "nameZh": "上海體育場",
   "nameZhAliases": [
     "上海",
-    "年在上海啟用"
+    "上海體育場位於徐匯區"
   ]
 }

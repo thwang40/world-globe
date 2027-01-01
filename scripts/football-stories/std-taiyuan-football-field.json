@@ -1,49 +1,50 @@
 {
   "stadiumId": "std-taiyuan-football-field",
+  "nameZh": "臺中太原足球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+    "https://en.wikipedia.org/wiki/Taiyuan_Football_Field",
+    "https://zh.wikipedia.org/wiki/%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%8E%9F%E8%B6%B3%E7%90%83%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Taiyuan Football Field (https://en.wikipedia.org/wiki/Taiyuan_Football_Field)",
+      "text": "Built by Taichung City Government in 2017, operated by National Taiwan University of Sport",
       "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
     },
     {
-      "text": "Opened 2017",
-      "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+      "text": "At 6-8 Jianjun 1st Street, Beitun District",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%8E%9F%E8%B6%B3%E7%90%83%E5%A0%B4"
     },
     {
-      "text": "Capacity 600",
-      "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
+      "text": "FIFA two-star certified artificial turf",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%8E%9F%E8%B6%B3%E7%90%83%E5%A0%B4"
     },
     {
-      "text": "Home: Taichung Rock",
+      "text": "9 November 2019: Blue Whale's first ticketed match sold out with 600",
       "url": "https://en.wikipedia.org/wiki/Taiyuan_Football_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "Taiyuan Football Field opened in 2017 in Taichung City.",
-      "zh": "臺中太原足球場於2017年在臺中啟用，是TFPL常用比賽場地。公開資料登錄足球容量約600席。"
+      "en": "Taichung's Taiyuan Football Field in Beitun District was built in 2017 with FIFA two-star artificial turf. The women's side Taichung Blue Whale sold out its first ticketed match there, with 600 tickets, on 9 November 2019.",
+      "zh": "臺中太原足球場位於北屯區，2017年建成，鋪設國際足總二星認證人工草皮；2019年11月9日臺中藍鯨在此舉行隊史首場售票賽，600張票全數售出。"
     },
     "architecture": {
-      "en": "Taiyuan Football Field lists about 600 seats for football.",
-      "zh": "臺中太原足球場設有足球用草皮與環繞看台，登錄容量約600席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Taiyuan Football Field hosts TFPL fixtures per the league schedule.",
-      "zh": "臺中太原足球場依TFPL賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Taichung Rock list Taiyuan Football Field as a home venue in the TFPL.",
-      "zh": "臺中磐石在TFPL以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Taichung City.",
-      "zh": "球場位於臺中，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "臺中太原足球場",
   "nameZhAliases": [
     "臺中太原足"
   ]

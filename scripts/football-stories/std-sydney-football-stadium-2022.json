@@ -1,49 +1,65 @@
 {
   "stadiumId": "std-sydney-football-stadium-2022",
+  "nameZh": "雪梨足球場",
   "sources": [
     "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
   ],
   "claims": [
     {
-      "text": "Allianz Stadium (https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022))",
+      "text": "Site was a Victoria Barracks rifle range, then Sydney Sports Ground from 1903 and the first Football Stadium from 1988",
       "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
     },
     {
-      "text": "Opened 2020",
+      "text": "Opened 28 August 2022; 42,500 capacity; $828 million",
       "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
     },
     {
-      "text": "Capacity 42500",
+      "text": "Cox Architecture; John Holland contractor; removable seats swap for standing rails at the north end",
       "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
     },
     {
-      "text": "Home: Sydney FC",
+      "text": "Six 2023 Women's World Cup matches",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
+    },
+    {
+      "text": "Home of Sydney FC",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
+    },
+    {
+      "text": "Moore Park light rail stop",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
+    },
+    {
+      "text": "Guy Sebastian performed on opening night",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
+    },
+    {
+      "text": "Record 41,971 Wallabies v Ireland, 4 July 2026",
       "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
     }
   ],
   "sections": {
     "history": {
-      "en": "Allianz Stadium opened in 2020 in Sydney.",
-      "zh": "雪梨足球場 (2022年)於2020年在雪梨啟用，是A-League Men常用比賽場地。公開資料登錄足球容量約42,500席。"
+      "en": "The Moore Park site was once a military rifle range, then the Sydney Sports Ground and from 1988 the original Football Stadium. The new Sydney Football Stadium, branded Allianz Stadium, replaced it and opened on 28 August 2022.",
+      "zh": "雪梨足球場位於Moore Park，用地歷經軍用靶場、雪梨運動場與1988年的舊足球場；新球場以Allianz Stadium營運，2022年8月28日啟用。"
     },
     "architecture": {
-      "en": "Allianz Stadium lists about 42,500 seats for football.",
-      "zh": "雪梨足球場 (2022年)設有足球用草皮與環繞看台，登錄容量約42,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Designed by Cox Architecture and built by John Holland for A$828 million, it holds 42,500, and seating in parts of the north end can be swapped for standing rails.",
+      "zh": "由Cox Architecture設計、John Holland承建，耗資8.28億澳元，容量42,500人；北端部分座位可換成安全站席欄杆。"
     },
     "moments": {
-      "en": "Allianz Stadium hosts A-League Men fixtures per the league schedule.",
-      "zh": "雪梨足球場 (2022年)依A-League Men賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged six matches of the 2023 FIFA Women's World Cup and is set to host football preliminaries at the 2032 Olympics. The opening night featured Guy Sebastian, and the record crowd of 41,971 watched the Wallabies play Ireland on 4 July 2026.",
+      "zh": "2023年女足世界盃有六場比賽在此舉行，2032年奧運足球預賽也預定使用本場。啟用之夜由歌手Guy Sebastian獻唱；2026年7月4日澳洲對愛爾蘭的橄欖球賽吸引41,971人，為最高紀錄。"
     },
     "homeTeam": {
-      "en": "Sydney FC list Allianz Stadium as a home venue in the A-League Men.",
-      "zh": "雪梨在A-League Men以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Sydney FC play here alongside the Sydney Roosters and the NSW Waratahs.",
+      "zh": "雪梨FC以此為主場，與雪梨雄雞隊及新南威爾斯Waratahs隊共用。"
     },
     "visiting": {
-      "en": "The ground is in Sydney.",
-      "zh": "球場位於雪梨，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Light rail to Moore Park stops close to the ground.",
+      "zh": "搭輕軌至Moore Park站即可步行抵達。"
     }
   },
-  "nameZh": "雪梨足球場",
   "nameZhAliases": [
     "雪梨足"
   ]

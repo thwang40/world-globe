@@ -1,49 +1,62 @@
 {
   "stadiumId": "std-hanghai-stadium",
+  "nameZh": "航海體育場",
   "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%88%AA%E6%B5%B7%E4%BD%93%E8%82%B2%E5%9C%BA",
     "https://en.wikipedia.org/wiki/Hanghai_Stadium"
   ],
   "claims": [
     {
-      "text": "Hanghai Stadium (https://en.wikipedia.org/wiki/Hanghai_Stadium)",
+      "text": "Completed 2002 in southeast Zhengzhou near the airport expressway",
+      "url": "https://zh.wikipedia.org/wiki/%E8%88%AA%E6%B5%B7%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "35,000 m2 floor area, 26 sections and 34 exits",
+      "url": "https://zh.wikipedia.org/wiki/%E8%88%AA%E6%B5%B7%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "Henan Jianye bought it on 29 December 2009 for 118 million yuan, first Chinese club to own a stadium",
+      "url": "https://zh.wikipedia.org/wiki/%E8%88%AA%E6%B5%B7%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "Home of Henan",
       "url": "https://en.wikipedia.org/wiki/Hanghai_Stadium"
     },
     {
-      "text": "Opened 2002",
-      "url": "https://en.wikipedia.org/wiki/Hanghai_Stadium"
+      "text": "Zhongyuan Futa station on Metro Line 5 to the north",
+      "url": "https://zh.wikipedia.org/wiki/%E8%88%AA%E6%B5%B7%E4%BD%93%E8%82%B2%E5%9C%BA"
     },
     {
-      "text": "Capacity 30000",
-      "url": "https://en.wikipedia.org/wiki/Hanghai_Stadium"
+      "text": "Designed for 25,000; football, athletics, performances and exhibitions",
+      "url": "https://zh.wikipedia.org/wiki/%E8%88%AA%E6%B5%B7%E4%BD%93%E8%82%B2%E5%9C%BA"
     },
     {
-      "text": "Home: Henan",
-      "url": "https://en.wikipedia.org/wiki/Hanghai_Stadium"
+      "text": "South-east of airport expressway/Hanghai Road interchange; bus routes",
+      "url": "https://zh.wikipedia.org/wiki/%E8%88%AA%E6%B5%B7%E4%BD%93%E8%82%B2%E5%9C%BA"
     }
   ],
   "sections": {
     "history": {
-      "en": "Hanghai Stadium opened in 2002 in Zhengzhou.",
-      "zh": "航海體育場於2002年在鄭州市啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約30,000席。"
+      "en": "Hanghai Stadium was completed in 2002 in south-east Zhengzhou. In December 2009 Henan Jianye bought it for 118 million yuan, becoming the first Chinese club to own its own ground. It was designed for 25,000 and stages football, athletics, large shows and trade exhibitions.",
+      "zh": "航海體育場2002年建成於鄭州市東南部。2009年12月河南建業以1.18億元人民幣購下球場，成為中國第一家擁有自有球場的俱樂部。球場位於鄭州經濟技術開發區，設計容量25,000人，可舉辦足球、田徑、大型演出與展覽。"
     },
     "architecture": {
-      "en": "Hanghai Stadium lists about 30,000 seats for football.",
-      "zh": "航海體育場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The stadium has about 35,000 square metres of floor space, arranged in 26 seating sections with 34 exits.",
+      "zh": "總建築面積約35,000平方公尺，看臺分26區，設34個疏散口。"
     },
     "moments": {
-      "en": "Hanghai Stadium hosts Chinese Super League fixtures per the league schedule.",
-      "zh": "航海體育場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Henan list Hanghai Stadium as a home venue in the Chinese Super League.",
-      "zh": "河南在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Henan of the Chinese Super League play their home games here.",
+      "zh": "中超球隊河南隊以此為主場。"
     },
     "visiting": {
-      "en": "The ground is in Zhengzhou.",
-      "zh": "球場位於鄭州市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Zhongyuan Futa station on Zhengzhou Metro Line 5 is just north of the ground. Several city bus routes also pass the ground, south-east of the interchange of the airport expressway and Hanghai Road.",
+      "zh": "鄭州地鐵5號線中原福塔站位於球場北側。球場在機場高速公路與航海路立交橋東南側，鄭州公車亦有多條路線行經。"
     }
   },
-  "nameZh": "航海體育場",
   "nameZhAliases": [
     "航海"
   ]

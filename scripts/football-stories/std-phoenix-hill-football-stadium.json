@@ -1,49 +1,70 @@
 {
   "stadiumId": "std-phoenix-hill-football-stadium",
+  "nameZh": "鳳凰山體育公園專業足球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
+    "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium",
+    "https://zh.wikipedia.org/wiki/%E5%87%A4%E5%87%B0%E5%B1%B1%E4%BD%93%E8%82%B2%E5%85%AC%E5%9B%AD%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
   ],
   "claims": [
     {
-      "text": "Phoenix Hill Football Stadium (https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium)",
+      "text": "Construction 2019-2021, built for the 2023 Asian Cup; designed by HKS",
       "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
     },
     {
-      "text": "Opened 2021",
+      "text": "50,695 seats in two tiers with retractable seating",
+      "url": "https://zh.wikipedia.org/wiki/%E5%87%A4%E5%87%B0%E5%B1%B1%E4%BD%93%E8%82%B2%E5%85%AC%E5%9B%AD%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "9 January 2022: 2021 Chinese FA Cup final, Shandong v Shanghai Port",
       "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
     },
     {
-      "text": "Capacity 50695",
+      "text": "September 2023: China 1-1 Malaysia and 0-1 Syria",
       "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
     },
     {
-      "text": "Home: Chengdu Rongcheng",
+      "text": "Home of Chengdu Rongcheng",
       "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
+    },
+    {
+      "text": "In Jinniu District, Chengdu; sponsor name Wuliangye",
+      "url": "https://zh.wikipedia.org/wiki/%E5%87%A4%E5%87%B0%E5%B1%B1%E4%BD%93%E8%82%B2%E5%85%AC%E5%9B%AD%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Lower tier 25,437; upper 22,269; boxes 1,682",
+      "url": "https://zh.wikipedia.org/wiki/%E5%87%A4%E5%87%B0%E5%B1%B1%E4%BD%93%E8%82%B2%E5%85%AC%E5%9B%AD%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "2025-26 AFC Champions League Elite venue",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Hill_Football_Stadium"
+    },
+    {
+      "text": "Work began December 2018; first match 9 January 2022",
+      "url": "https://zh.wikipedia.org/wiki/%E5%87%A4%E5%87%B0%E5%B1%B1%E4%BD%93%E8%82%B2%E5%85%AC%E5%9B%AD%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
     }
   ],
   "sections": {
     "history": {
-      "en": "Phoenix Hill Football Stadium opened in 2021 in Chengdu.",
-      "zh": "鳳凰山體育公園專業足球場於2021年在成都啟用，是Chinese Super League常用比賽場地。公開資料登錄足球容量約50,695席。"
+      "en": "The Phoenix Hill football stadium in Chengdu's Jinniu District was completed in 2021 for the 2023 Asian Cup. China later gave up hosting, and it became a club ground. Its first competitive match came in January 2022.",
+      "zh": "鳳凰山體育公園專業足球場位於成都市金牛區，為2023年亞洲盃而建，2021年6月投用；中國退辦亞洲盃後轉為俱樂部主場。球場2018年12月開工，首場正式比賽則等到2022年1月才舉行。"
     },
     "architecture": {
-      "en": "Phoenix Hill Football Stadium lists about 50,695 seats for football.",
-      "zh": "鳳凰山體育公園專業足球場設有足球用草皮與環繞看台，登錄容量約50,695席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "HKS designed the football-specific arena with 50,695 seats in lower and upper tiers, including retractable lower seating. About 25,400 places are in the lower tier and 22,300 in the upper tier, with more than 1,600 in private boxes.",
+      "zh": "球場由HKS設計，分上下兩層看臺共50,695席，首層含可伸縮座椅，是成都第二座專業足球場。其中首層看臺25,437席、頂層看臺22,269席，另設1,682個包廂座位。"
     },
     "moments": {
-      "en": "Phoenix Hill Football Stadium hosts Chinese Super League fixtures per the league schedule.",
-      "zh": "鳳凰山體育公園專業足球場依Chinese Super League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged the 2021 Chinese FA Cup final between Shandong Taishan and Shanghai Port in January 2022, and China played Malaysia and Syria here in 2023. It has since staged AFC Champions League Elite matches in the 2025-26 season.",
+      "zh": "2022年1月9日，山東泰山與上海海港的2021年中國足協盃決賽在此舉行；2023年9月中國國家隊也在此與馬來西亞、敘利亞交手。2025–26球季亞冠菁英聯賽的賽事也在此進行。"
     },
     "homeTeam": {
-      "en": "Chengdu Rongcheng list Phoenix Hill Football Stadium as a home venue in the Chinese Super League.",
-      "zh": "成都蓉城在Chinese Super League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Chengdu Rongcheng play their Chinese Super League home matches here.",
+      "zh": "成都蓉城以此為中超主場。"
     },
     "visiting": {
-      "en": "The ground is in Chengdu.",
-      "zh": "球場位於成都，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is part of the Phoenix Hill Sports Park in Jinniu District, alongside the arena used for basketball at the 2021 Universiade.",
+      "zh": "球場位於金牛區鳳凰山體育公園內，同園區的體育館曾舉辦世界大學運動會籃球賽事。"
     }
   },
-  "nameZh": "鳳凰山體育公園專業足球場",
   "nameZhAliases": [
     "鳳凰山體育公園專業足"
   ]

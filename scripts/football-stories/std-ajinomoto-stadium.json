@@ -1,51 +1,63 @@
 {
   "stadiumId": "std-ajinomoto-stadium",
+  "nameZh": "東京體育場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
+    "https://en.wikipedia.org/wiki/Ajinomoto_Stadium",
+    "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_(%E5%A4%9A%E7%9B%AE%E7%9A%84%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0)"
   ],
   "claims": [
     {
-      "text": "Ajinomoto Stadium (https://en.wikipedia.org/wiki/Ajinomoto_Stadium)",
+      "text": "Opened March 2001 in Chofu on the former US Kanto Mura site; first Japanese stadium to sell naming rights (Ajinomoto, 2003)",
       "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
     },
     {
-      "text": "Opened 2001",
+      "text": "Two levels with roofed upper tier; pitch sunk below ground because of the adjacent airport's height limit",
       "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
     },
     {
-      "text": "Capacity 48013",
+      "text": "Hosted the 2019 Rugby World Cup opening match and 2020 Olympic rugby; used as a shelter after the 2011 disaster",
       "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
     },
     {
-      "text": "Home: FC Tokyo",
+      "text": "Saudi Arabia's training base at the 2002 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
+    },
+    {
+      "text": "Home of FC Tokyo and Tokyo Verdy",
+      "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
+    },
+    {
+      "text": "About 5 minutes' walk from Tobitakyu station on the Keio Line",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_(%E5%A4%9A%E7%9B%AE%E7%9A%84%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0)"
+    },
+    {
+      "text": "Natural grass on the pitch only; track installed in 2013 for the National Sports Festival",
       "url": "https://en.wikipedia.org/wiki/Ajinomoto_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Ajinomoto Stadium opened in 2001 in Tokyo.",
-      "zh": "東京體育場於2001年在東京啟用，是J1 League常用比賽場地。公開資料登錄足球容量約48,013席。"
+      "en": "Tokyo Stadium opened in Chofu in March 2001 on land formerly used by US forces. From 2003 it became Ajinomoto Stadium, the first Japanese stadium to sell its naming rights.",
+      "zh": "東京體育場2001年3月啟用，建於調布市原美軍「關東村」用地上；2003年起以「味之素體育場」為名，是日本第一座出售冠名權的體育場。"
     },
     "architecture": {
-      "en": "Ajinomoto Stadium lists about 48,013 seats for football.",
-      "zh": "東京體育場設有足球用草皮與環繞看台，登錄容量約48,013席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The two-level, all-seated bowl has a roof over the upper tier and the top of the lower tier. Because Chofu Airport next door imposes a height limit, the pitch is sunk below the surrounding ground. Natural grass covers only the football pitch, with artificial turf around it; a running track was added in 2013 for the National Sports Festival.",
+      "zh": "看臺分上下兩層、全為座席，上層與下層後段有屋頂覆蓋。由於緊鄰調布機場有高度限制，球場地面刻意下挖低於周邊地面。球場僅比賽區鋪天然草皮、周圍為人工草皮；2013年為舉辦國民體育大會才加設田徑跑道。"
     },
     "moments": {
-      "en": "Ajinomoto Stadium hosts J1 League fixtures per the league schedule.",
-      "zh": "東京體育場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Saudi Arabia trained here during the 2002 World Cup. It sheltered evacuees after the 2011 earthquake and tsunami, opened the 2019 Rugby World Cup and hosted rugby at the Tokyo Olympics.",
+      "zh": "2002年世界盃期間是沙烏地阿拉伯隊的主要訓練場；2011年東日本大地震後曾收容災民，2019年舉辦世界盃橄欖球開幕戰，東京奧運橄欖球也在此進行。"
     },
     "homeTeam": {
-      "en": "FC Tokyo, Tokyo Verdy list Ajinomoto Stadium as a home venue in the J1 League.",
-      "zh": "東京、東京綠茵在J1 League以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "FC Tokyo and Tokyo Verdy share the stadium.",
+      "zh": "FC東京與東京綠茵兩支球隊共用東京體育場作為主場。"
     },
     "visiting": {
-      "en": "The ground is in Tokyo.",
-      "zh": "球場位於東京，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Take the Keio Line to Tobitakyu, about 5 minutes on foot; Keio buses also run from Chofu station.",
+      "zh": "搭京王線至飛田給站，步行約5分鐘即達；調布站也有京王巴士可搭。"
     }
   },
-  "nameZh": "東京體育場",
   "nameZhAliases": [
-    "東京",
-    "年在東京啟用"
+    "東京"
   ]
 }

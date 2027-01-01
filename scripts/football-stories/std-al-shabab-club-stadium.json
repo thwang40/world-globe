@@ -1,50 +1,51 @@
 {
   "stadiumId": "std-al-shabab-club-stadium",
+  "nameZh": "沙巴布球場",
   "sources": [
     "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
   ],
   "claims": [
     {
-      "text": "Al-Shabab Club Stadium (https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium)",
+      "text": "Former name Prince Khalid bin Sultan Stadium; sponsor name SHG Arena",
       "url": "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
     },
     {
-      "text": "Opened 2023",
+      "text": "Redevelopment from September 2021 removed the track and roofed the stands",
       "url": "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
     },
     {
-      "text": "Capacity 10000",
+      "text": "21 October 2023: Al-Shabab beat Al-Tai 2-0 in the first league match after rebuilding",
       "url": "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
     },
     {
-      "text": "Home: Diriyah",
+      "text": "Home of Al-Shabab in Riyadh",
       "url": "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Al-Shabab Club Stadium opened in 2023 in Diriyah.",
-      "zh": "沙巴布球場於2023年在迪裡耶啟用，是Saudi Pro League常用比賽場地。公開資料登錄足球容量約10,000席。"
+      "en": "Al-Shabab Club Stadium in Riyadh, formerly Prince Khalid bin Sultan Stadium and now branded SHG Arena, was redeveloped from 2021 with the running track removed and the stands roofed. Al-Shabab marked its return to league play there on 21 October 2023 by beating Al-Tai 2-0.",
+      "zh": "沙巴布球場位於利雅德，原名哈立德·本·蘇丹王子球場，贊助名稱為SHG Arena。球場自2021年起改建，拆除跑道並加蓋看臺頂棚；利雅德青年於2023年10月21日重返主場，以2比0擊敗艾泰。"
     },
     "architecture": {
-      "en": "Al-Shabab Club Stadium lists about 10,000 seats for football.",
-      "zh": "Al-Shabab Club Stadium設有足球用草皮與環繞看台，登錄容量約10,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Al-Shabab Club Stadium hosts Saudi Pro League fixtures per the league schedule.",
-      "zh": "Al-Shabab Club Stadium依Saudi Pro League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Diriyah list Al-Shabab Club Stadium as a home venue in the Saudi Pro League.",
-      "zh": "迪里耶在Saudi Pro League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Diriyah.",
-      "zh": "球場位於迪裡耶，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
-  "nameZh": "沙巴布球場",
   "nameZhAliases": [
-    "沙巴布"
+    "沙巴布",
+    "沙巴布球場位於利雅德"
   ]
 }

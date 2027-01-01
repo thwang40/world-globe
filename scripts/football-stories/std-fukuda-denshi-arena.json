@@ -1,49 +1,67 @@
 {
   "stadiumId": "std-fukuda-denshi-arena",
+  "nameZh": "千葉市蘇我球場",
   "sources": [
-    "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
+    "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%AF%E3%83%80%E9%9B%BB%E5%AD%90%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A",
+    "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena",
+    "https://zh.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E8%98%87%E6%88%91%E7%90%83%E5%A0%B4"
   ],
   "claims": [
     {
-      "text": "Fukuda Denshi Arena (https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena)",
+      "text": "Opened 16 October 2005 in Soga Sports Park on a former Kawasaki Steel site",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%AF%E3%83%80%E9%9B%BB%E5%AD%90%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A"
+    },
+    {
+      "text": "19,781 capacity with 18,500 seats",
       "url": "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
     },
     {
-      "text": "Opened 2005",
+      "text": "First international: Belgium 1-1 Chile, 29 May 2009",
       "url": "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
     },
     {
-      "text": "Capacity 19781",
+      "text": "Japan Good Design Award in 2007",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E8%98%87%E6%88%91%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "Home of JEF United, moved from Ichihara Seaside Stadium",
       "url": "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
     },
     {
-      "text": "Home: JEF United Chiba",
-      "url": "https://en.wikipedia.org/wiki/Fukuda_Denshi_Arena"
+      "text": "About 8 minutes (700 m) on foot from JR Soga station",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%AF%E3%83%80%E9%9B%BB%E5%AD%90%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A"
+    },
+    {
+      "text": "Roof covers nearly all seats; translucent south roof; rainwater collection",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%AF%E3%83%80%E9%9B%BB%E5%AD%90%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A"
+    },
+    {
+      "text": "Record 19,103 v FC Imabari, 29 November 2025",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%AF%E3%83%80%E9%9B%BB%E5%AD%90%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A"
     }
   ],
   "sections": {
     "history": {
-      "en": "Fukuda Denshi Arena opened in 2005 in Chiba.",
-      "zh": "千葉市蘇我球場於2005年在千葉啟用，是J1 League常用比賽場地。公開資料登錄足球容量約19,781席。"
+      "en": "Chiba Soga football stadium, known as Fukuda Denshi Arena or Fuku-Ari, opened in October 2005 on the former site of a Kawasaki Steel works. JEF United moved there from the Ichihara Seaside Stadium.",
+      "zh": "千葉市蘇我球場於2005年10月啟用，建在川崎製鐵舊廠區整建的蘇我運動公園內，冠名為福田電子競技場。市原千葉隨即從市原臨海競技場遷入。"
     },
     "architecture": {
-      "en": "Fukuda Denshi Arena lists about 19,781 seats for football.",
-      "zh": "千葉市蘇我球場設有足球用草皮與環繞看台，登錄容量約19,781席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The football-specific arena holds 19,781, of which 18,500 are seated, and won a Japanese Good Design Award in 2007. The roof covers almost every seat, uses translucent panels over the south stand so that the turf gets light, and collects rainwater.",
+      "zh": "足球專用場可容納19,781人、其中18,500個座位，2007年獲日本優良設計獎。屋頂幾乎覆蓋全部座席，南側看臺採用透光材質讓草皮受陽，屋頂雨水還能回收利用。"
     },
     "moments": {
-      "en": "Fukuda Denshi Arena hosts J1 League fixtures per the league schedule.",
-      "zh": "千葉市蘇我球場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Its first international was a 1-1 draw between Belgium and Chile on 29 May 2009. A club-record 19,103 watched JEF's last home game of 2025, against FC Imabari.",
+      "zh": "首場國際比賽為2009年5月29日比利時1比1戰平智利。2025年11月29日J2最終主場戰對FC今治，19,103人創下最多入場紀錄。"
     },
     "homeTeam": {
-      "en": "JEF United Chiba list Fukuda Denshi Arena as a home venue in the J1 League.",
-      "zh": "市原千葉JEF聯在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "JEF United Ichihara Chiba are the resident club.",
+      "zh": "市原千葉JEF聯以此為主場。"
     },
     "visiting": {
-      "en": "The ground is in Chiba.",
-      "zh": "球場位於千葉，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is about 8 minutes on foot from Soga station on the JR Sotobo, Uchibo and Keiyo lines.",
+      "zh": "從JR外房線、內房線、京葉線交會的蘇我站步行約8分鐘。"
     }
   },
-  "nameZh": "千葉市蘇我球場",
   "nameZhAliases": [
     "千葉市蘇我"
   ]

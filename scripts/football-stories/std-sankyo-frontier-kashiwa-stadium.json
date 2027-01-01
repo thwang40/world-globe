@@ -1,49 +1,74 @@
 {
   "stadiumId": "std-sankyo-frontier-kashiwa-stadium",
+  "nameZh": "日立柏足球場",
   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4",
     "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
   ],
   "claims": [
     {
-      "text": "Sankyo Frontier Kashiwa Stadium (https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium)",
+      "text": "Opened by Hitachi on its own land beside Hitachidai park when the club moved from Kodaira",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4"
+    },
+    {
+      "text": "Built 1985; initially about 5,000 capacity",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4"
+    },
+    {
+      "text": "Enlarged with temporary-style stands for the 1993 J. League; renovated 1995",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4"
+    },
+    {
+      "text": "Sponsor name Sankyo Frontier Kashiwa Stadium; owned by Hitachi",
       "url": "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
     },
     {
-      "text": "Opened 1985",
+      "text": "Home of Kashiwa Reysol",
       "url": "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
     },
     {
-      "text": "Capacity 15900",
-      "url": "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
+      "text": "About 20 minutes' walk from Kashiwa station or take a Tobu bus to Midorigaoka",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4"
     },
     {
-      "text": "Home: Kashiwa Reysol",
-      "url": "https://en.wikipedia.org/wiki/Sankyo_Frontier_Kashiwa_Stadium"
+      "text": "Built only for football; stands very close to the pitch",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4"
+    },
+    {
+      "text": "Supporter campaign led Reysol to consolidate home games here",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4"
+    },
+    {
+      "text": "2011: transferred from Hitachi to Kashiwa Reysol",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4"
+    },
+    {
+      "text": "Nicknamed Hitachidai",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E6%9F%8F%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A0%B4"
     }
   ],
   "sections": {
     "history": {
-      "en": "Sankyo Frontier Kashiwa Stadium opened in 1985 in Kashiwa.",
-      "zh": "日立柏足球場於1985年在柏市啟用，是J1 League常用比賽場地。公開資料登錄足球容量約15,900席。"
+      "en": "Hitachi built the ground on its own land at Hitachidai when its football team moved from Tokyo's Kodaira to Kashiwa. It first held only about 5,000 and was enlarged for the professional era. Supporters campaigned to keep playing here rather than at the larger Kashiwanoha athletics ground, and ownership passed from Hitachi to the club in 2011.",
+      "zh": "日立柏足球場是日立製作所足球部由東京小平遷至柏市時，在日立台公司土地上自建的球場，最初僅容約5,000人，其後為職業化擴建。球迷曾發起運動，要求球隊不要改到附跑道的柏之葉競技場；2011年春天日立總公司將球場以實物出資方式轉讓給俱樂部。"
     },
     "architecture": {
-      "en": "Sankyo Frontier Kashiwa Stadium lists about 15,900 seats for football.",
-      "zh": "日立柏足球場設有足球用草皮與環繞看台，登錄容量約15,900席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Steel stands were added to meet J. League standards and the ground was refurbished again in 1995; it remains a compact football-only venue. Because it was never meant for other sports, the stands sit very close to the natural-grass pitch.",
+      "zh": "為符合J聯賽標準加設鋼構看臺，1995年再度整修，至今仍是緊湊的足球專用場。球場原本就只為足球設計，看臺與天然草皮球場距離極近。"
     },
     "moments": {
-      "en": "Sankyo Frontier Kashiwa Stadium hosts J1 League fixtures per the league schedule.",
-      "zh": "日立柏足球場依J1 League賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Kashiwa Reysol list Sankyo Frontier Kashiwa Stadium as a home venue in the J1 League.",
-      "zh": "柏雷素爾在J1 League以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Kashiwa Reysol, the successor to Hitachi's team, play here. Fans know the ground simply as Hitachidai.",
+      "zh": "承襲日立足球部的柏雷素爾以此為主場，球迷習慣以地名暱稱它為「日立台」。"
     },
     "visiting": {
-      "en": "The ground is in Kashiwa.",
-      "zh": "球場位於柏市，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Walk about 20 minutes from Kashiwa station, or take a Tobu bus from the east exit to Midorigaoka.",
+      "zh": "從JR柏站步行約20分鐘，或在東口搭東武巴士至「緑ヶ丘」站。"
     }
   },
-  "nameZh": "日立柏足球場",
   "nameZhAliases": [
     "日立柏足"
   ]
