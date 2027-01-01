@@ -29,11 +29,11 @@
     },
     "architecture": {
       "en": "Without a confirmed Play-In host, the app shows a placeholder rather than a specific arena capacity or opened year.",
-      "zh": "2027 世界賽入圍賽待公佈期間，應用程式僅顯示占位標記，不包含具體館容量或啟用年分。"
+      "zh": "入圍賽的主辦城市與賽場都尚未公布。此項以「2027 世界賽入圍賽待公佈」標示。"
     },
     "moments": {
       "en": "Upset victories in Play-In rounds have become fan-favorite storylines before Swiss play begins.",
-      "zh": "Play-In 冷門晉級向來是瑞士輪開打前的熱門劇情。"
+      "zh": "入圍賽讓部分賽區的隊伍爭取進入瑞士輪的資格。"
     },
     "homeTeam": {
       "en": "If Demacia Cup replaces Play-In, domestic league champions could face different schedules to earn Worlds slots.",
