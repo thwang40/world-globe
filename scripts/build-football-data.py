@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""Write public/data/football.json from catalog + Wikipedia coordinates."""
+import json
+import subprocess
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CATALOG = ROOT / "scripts/football-catalog.json"
+ALIASES_PATH = ROOT / "scripts/football-wiki-aliases.json"
+OVERRIDES_PATH = ROOT / "scripts/football-intro-overrides.json"
+ZH_SUPPLEMENT_PATH = ROOT / "scripts/football-intro-zh-supplement.json"
+WIKI_PATH = Path("/tmp/football-wiki.json")
+FACTS_PATH = Path("/tmp/football-wiki-facts.json")
+OUT = ROOT / "public/data/football.json"
+CORRECTIONS_PATH = ROOT / "scripts/football-last-fact-corrections.json"
+
+sys.path.insert(0, str(ROOT / "scripts"))
+from sports_wiki_common import (  # noqa: E402
+    find_opening_year_mismatches,
+    intro_from_wiki,
+    intro_zh_from_wiki,
+    load_json,
+    opening_override_ok,
+    scrub_intro_capacity,
+    scrub_intro_years,
+    should_apply_capacity,
+    should_apply_opened,
+    to_traditional_zh,
+    zh_has_cjk,
+)
+
+ALIASES = load_json(ALIASES_PATH, {})
+EXTRA_COORDS = {
+    "Wellington Regional Stadium": (-41.273, 174.786),
+    "McDiarmid Park": (56.409, -3.477),
+    "Taiyuan Football Field": (24.161, 120.721),
+    "Xitun Football Field": (24.175, 120.625),
+    "Stamford Bridge": (51.481667, -0.191111),
+    "Stamford Bridge (stadium)": (51.481667, -0.191111),
+    "Parc des Princes": (48.841389, 2.253056),
+    "Mestalla Stadium": (39.474722, -0.358333),
+    "La Bombonera": (-34.635833, -58.364722),
+    "San Mamés Stadium (2013)": (43.264167, -2.949167),
+    "San Mamés Stadium": (43.264167, -2.949167),
+    "Balaídos Stadium": (42.211944, -8.739722),
+    "Mendizorrotza Stadium": (42.8428, -2.6886),
+    "El Sadar Stadium": (42.7964, -1.6367),
+    "Estadio Bautista Gargantini": (-32.8903, -68.8442),
+    "Estadio Guillermo Laza": (-34.6356, -58.4778),
+    "Estádio Cícero de Souza Marques": (-23.089167, -47.228889),
+    "Estádio José Alvalade": (38.761389, -9.160833),
+    "Estádio Municipal de Braga": (41.562222, -8.583056),
+    "IAI Stadium Nihondaira": (34.711389, 138.239167),
+    "JFE Harenokuni Stadium": (33.956944, 130.944722),
+    "José Amalfitani Stadium": (-34.635278, -58.364722),
+    "Prince Mohamed bin Fahd Stadium": (26.434167, 50.103889),
+    "Sankyo Frontier Kashiwa Stadium": (35.848611, 139.969722),
+    "Stade de la Beaujoire": (47.256944, -1.524722),
+    "Stadion Klub Al-Ettifaq": (26.42528, 50.11417),
+    "Complexo Desportivo FC Alverca": (38.899722, -9.038333),
+    "Uvance Todoroki Stadium by Fujitsu": (35.509722, 139.606389),
+    "Volksparkstadion": (53.587222, 9.898611),
+    "Waldstadion (Frankfurt)": (50.068611, 8.645556),
+    "Deutsche Bank Park": (50.068611, 8.645556),
+    "Waldstadion": (50.068611, 8.645556),
+    "Tainan Municipal Football Field": (22.975556, 120.209722),
+    "Estadio Libertadores de América": (-34.669167, -58.368611),
+    "Estadio Tomás Adolfo Ducó": (-34.606667, -58.429167),
+}
+
+
+def is_generic_intro(text):
+    if not text:
+        return True
+    bits = (
+        "hosts professional football on a grass",
+        "is a semi-professional men's league",
+        "may refer to:",
+    )
+    return any(b in text for b in bits)
+
+
+def ensure_wiki():
+    if not WIKI_PATH.exists():
+        subprocess.check_call([sys.executable, str(ROOT / "scripts/gen_football_catalog.py")])
+        subprocess.check_call([sys.executable, str(ROOT / "scripts/fetch-football-wiki.py")])
+    if not FACTS_PATH.exists():
+        subprocess.check_call([sys.executable, str(ROOT / "scripts/fetch-football-wiki-facts.py")])
+
+
+def apply_wiki_facts(raw, rec, facts, corrections):
+    info = facts.get(raw["wiki"]) or facts.get(ALIASES.get(raw["wiki"], raw["wiki"])) or {}
+    opened = info.get("opened")
+    capacity = info.get("capacity")
+    if should_apply_opened(rec.get("opened"), opened, info.get("openedSource")):
+        corrections.append(
+            {
+                "stadium": raw["id"],
+                "field": "opened",
+                "old": rec.get("opened"),
+                "new": opened,
+                "wiki": raw["wiki"],
+            }
+        )
+        rec["opened"] = opened
+    if should_apply_capacity(rec.get("capacity"), capacity, info.get("capacitySource")):
+        corrections.append(
+            {
+                "stadium": raw["id"],
+                "field": "capacity",
+                "old": rec.get("capacity"),
+                "new": capacity,
+                "wiki": raw["wiki"],
+            }
+        )
+        rec["capacity"] = capacity
+    return rec
+
+
+def place(wiki_title):
+    wiki_all = load_json(WIKI_PATH, {})
+    key = ALIASES.get(wiki_title, wiki_title)
+    info = wiki_all.get(wiki_title) or wiki_all.get(key) or {}
+    lat, lng = info.get("lat"), info.get("lng")
+    resolved = info.get("resolved") or key
+    if lat is None and key in EXTRA_COORDS:
+        lat, lng = EXTRA_COORDS[key]
+    if lat is None and resolved in EXTRA_COORDS:
+        lat, lng = EXTRA_COORDS[resolved]
+    host = "en.wikipedia.org"
+    return {
+        "lat": lat,
+        "lng": lng,
+        "wiki": resolved,
+        "wikiHost": host,
+        "sourceUrl": f"https://{host}/wiki/{resolved.replace(' ', '_')}",
+    }
+
+
+def default_intro_en(raw, rec):
+    name = raw.get("name") or raw.get("wiki")
+    city = raw.get("city") or ""
+    cap = rec.get("capacity")
+    base = f"{name} is a football stadium"
+    if city:
+        base += f" in {city}"
+    base += "."
+    if cap:
+        base += f" It seats about {cap:,} spectators for league matches."
+    return base
+
+
+def main():
+    if not CATALOG.exists():
+        subprocess.check_call([sys.executable, str(ROOT / "scripts/gen_football_catalog.py")])
+    ensure_wiki()
+    intro_overrides = load_json(OVERRIDES_PATH, {})
+    zh_supplement = load_json(ZH_SUPPLEMENT_PATH, {})
+    blob = json.loads(CATALOG.read_text(encoding="utf-8"))
+    wiki_all = load_json(WIKI_PATH, {})
+    facts_all = load_json(FACTS_PATH, {})
+    corrections = []
+    stadium_teams = blob.get("stadiumTeams") or {}
+    stadiums = []
+    for raw in blob["stadiums"]:
+        rec = {k: v for k, v in raw.items()}
+        rec["teamIds"] = stadium_teams.get(raw["id"], [])
+        catalog_en = raw.get("introEn") or ""
+        catalog_zh = raw.get("introZh") or ""
+        rec.update(place(raw["wiki"]))
+        if rec["lat"] is None:
+            raise SystemExit(f"missing coordinates for {raw['id']} ({raw['wiki']})")
+        rec = apply_wiki_facts(raw, rec, facts_all, corrections)
+        wiki_info = wiki_all.get(raw["wiki"]) or wiki_all.get(ALIASES.get(raw["wiki"], ""), {})
+        override = intro_overrides.get(raw["id"]) or {}
+        wiki_en = intro_from_wiki(wiki_info)
+        wiki_zh = intro_zh_from_wiki(wiki_info)
+        intro_en = (
+            override.get("introEn")
+            if override.get("introEn") and opening_override_ok(override.get("introEn"), rec.get("opened"))
+            else None
+        ) or wiki_en or catalog_en or default_intro_en(raw, rec)
+        if is_generic_intro(intro_en) and catalog_en:
+            intro_en = catalog_en
+        if override.get("introZh") and opening_override_ok(override.get("introZh"), rec.get("opened")):
+            intro_zh = override["introZh"]
+        elif raw["id"] in zh_supplement:
+            intro_zh = zh_supplement[raw["id"]]
+        elif wiki_zh and zh_has_cjk(wiki_zh) and not is_generic_intro(wiki_zh):
+            intro_zh = wiki_zh
+        elif catalog_zh and zh_has_cjk(catalog_zh):
+            intro_zh = catalog_zh
+        else:
+            intro_zh = zh_supplement.get(raw["id"], to_traditional_zh(intro_en))
+        intro_en, yr1 = scrub_intro_years(intro_en, rec.get("opened"))
+        intro_zh, yr2 = scrub_intro_years(intro_zh, rec.get("opened"))
+        intro_en, cap1 = scrub_intro_capacity(intro_en, rec.get("capacity"))
+        intro_zh, cap2 = scrub_intro_capacity(intro_zh, rec.get("capacity"))
+        if yr1 or yr2 or cap1 or cap2:
+            corrections.append(
+                {
+                    "stadium": raw["id"],
+                    "field": "intro",
+                    "old": "scrubbed",
+                    "new": f"opened={rec.get('opened')}",
+                    "wiki": raw["wiki"],
+                }
+            )
+        rec["introEn"] = intro_en
+        rec["introZh"] = intro_zh
+        if rec.get("surface") not in ("grass", "hybrid", "artificial"):
+            rec["surface"] = "grass"
+        stadiums.append(rec)
+
+    teams = list(blob["teams"])
+    payload = {
+        "leagueSeasons": blob.get("leagueSeasons", {}),
+        "sources": ["https://en.wikipedia.org/wiki/2025–26_Premier_League"],
+        "teams": teams,
+        "stadiums": stadiums,
+    }
+    mismatches = []
+    for stadium in stadiums:
+        mismatches.extend(find_opening_year_mismatches(stadium))
+    if mismatches:
+        raise SystemExit(
+            "intro opening-year mismatches:\n"
+            + json.dumps(mismatches[:25], ensure_ascii=False, indent=2)
+        )
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
+    CORRECTIONS_PATH.write_text(json.dumps(corrections, ensure_ascii=False, indent=2) + "\n")
+    print("teams", len(teams), "stadiums", len(stadiums), "bytes", OUT.stat().st_size)
+    print("by league teams", Counter(t["league"] for t in teams))
+    print("fact_corrections", len(corrections))
+
+
+if __name__ == "__main__":
+    main()

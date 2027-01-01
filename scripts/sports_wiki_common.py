@@ -1,0 +1,213 @@
+#!/usr/bin/env python3
+"""Shared Wikipedia intro/fact helpers for sports data builds."""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+YEAR_RE = re.compile(r"\b((?:18|19|20)\d{2})\b")
+OPENING_CTX = re.compile(
+    r"(opened|opening|built|constructed|completed|inaugurated|"
+    r"啟用|開幕|落成|啟幕|完工|建成|興建)",
+    re.I,
+)
+CAPACITY_CTX = re.compile(r"([\d,]{3,6})\s*(?:seat|seats|席|人)", re.I)
+
+_CC = None
+
+
+def opencc():
+    global _CC
+    if _CC is not None:
+        return _CC
+    try:
+        from opencc import OpenCC
+
+        _CC = OpenCC("s2twp")
+    except ImportError:
+        subprocess.check_call(
+            [sys.executable, "-m", "pip", "install", "opencc-python-reimplemented", "-q"]
+        )
+        from opencc import OpenCC
+
+        _CC = OpenCC("s2twp")
+    return _CC
+
+
+def to_traditional_zh(text):
+    if not text:
+        return ""
+    cc = opencc()
+    return cc.convert(text) if cc else text
+
+
+def trim_sentences(text, max_n=4, min_n=2):
+    if not text:
+        return ""
+    text = re.sub(r"\s+", " ", text.strip())
+    parts = re.split(r"(?<=[.!?。！？])\s+", text)
+    parts = [p.strip() for p in parts if p.strip() and len(p) > 12]
+    if not parts:
+        return text[:600]
+    chosen = []
+    for p in parts:
+        if len(chosen) >= max_n:
+            break
+        if p[-1] in ".!?。！？" or len(chosen) < max_n - 1:
+            chosen.append(p)
+    while len(chosen) < min_n and len(chosen) < len(parts):
+        nxt = parts[len(chosen)]
+        if nxt not in chosen:
+            chosen.append(nxt)
+    return " ".join(chosen[:max_n])
+
+
+def zh_has_cjk(text, min_chars=8):
+    return sum(1 for c in text if "\u4e00" <= c <= "\u9fff") >= min_chars
+
+
+def opening_years_in_sentence(sentence):
+    if not sentence:
+        return []
+    scrubbed = re.sub(r"20\d{2}[-–]\d{2}\s*季", " ", sentence)
+    scrubbed = re.sub(r"20\d{2}[-–]\d{2}\s*season", " ", scrubbed, flags=re.I)
+    if re.search(r"(動工|動土|groundbreaking|construction began)", scrubbed, re.I):
+        m = re.search(
+            r"((?:18|19|20)\d{2})\s*年?\s*(?:啟用|開幕|啟幕|落成|opened|opening|inaugurated)",
+            scrubbed,
+            re.I,
+        )
+        if m:
+            return [int(m.group(1))]
+        m = re.search(
+            r"(?:啟用|開幕|啟幕|落成|opened|opening|inaugurated)\s*(?:in\s+)?((?:18|19|20)\d{2})",
+            scrubbed,
+            re.I,
+        )
+        return [int(m.group(1))] if m else []
+    if not OPENING_CTX.search(scrubbed):
+        return []
+    return [int(m) for m in YEAR_RE.findall(scrubbed)]
+
+
+def scrub_intro_years(intro, opened):
+    if not intro or opened is None:
+        return intro, False
+    parts = re.split(r"(?<=[.!?。！？])\s+", intro.strip())
+    kept = []
+    changed = False
+    for part in parts:
+        if not part:
+            continue
+        years = opening_years_in_sentence(part)
+        if years and any(y != opened for y in years):
+            changed = True
+            continue
+        kept.append(part)
+    if not kept:
+        return intro, False
+    return " ".join(kept), changed
+
+
+def scrub_intro_capacity(intro, capacity):
+    if not intro or not capacity:
+        return intro, False
+    changed = False
+    parts = []
+    for part in re.split(r"(?<=[.!?。！？])\s+", intro.strip()):
+        if not part:
+            continue
+        conflict = False
+        for m in CAPACITY_CTX.finditer(part):
+            n = int(m.group(1).replace(",", ""))
+            if abs(n - capacity) > max(400, capacity * 0.12):
+                conflict = True
+                break
+        if conflict:
+            changed = True
+            continue
+        parts.append(part)
+    if not parts:
+        return intro, False
+    return " ".join(parts), changed
+
+
+def opening_override_ok(text, opened):
+    if not text or opened is None:
+        return True
+    for part in re.split(r"(?<=[.!?。！？])\s+", text.strip()):
+        years = opening_years_in_sentence(part)
+        if years and any(y != opened for y in years):
+            return False
+    return True
+
+
+def find_opening_year_mismatches(stadium):
+    opened = stadium.get("opened")
+    if opened is None:
+        return []
+    out = []
+    for field in ("introEn", "introZh"):
+        intro = stadium.get(field) or ""
+        for part in re.split(r"(?<=[.!?。！？])\s+", intro.strip()):
+            years = opening_years_in_sentence(part)
+            for y in years:
+                if y != opened:
+                    out.append(
+                        {
+                            "id": stadium["id"],
+                            "field": field,
+                            "year": y,
+                            "opened": opened,
+                            "sentence": part[:120],
+                        }
+                    )
+    return out
+
+
+def sane_wiki_capacity(value):
+    return value is not None and 500 <= value <= 90000
+
+
+def should_apply_opened(current, wiki_opened, source):
+    if wiki_opened is None:
+        return False
+    if current is None:
+        return True
+    if wiki_opened == current:
+        return False
+    if current and abs(wiki_opened - current) > 12:
+        if source != "P1619":
+            return False
+    return source in ("P1619", "P571", "P729", "extract")
+
+
+def should_apply_capacity(current, wiki_cap, source):
+    if not sane_wiki_capacity(wiki_cap):
+        return False
+    if current is None:
+        return True
+    if wiki_cap == current:
+        return False
+    if wiki_cap > current * 2.5 or wiki_cap < current * 0.35:
+        return False
+    if wiki_cap > 90000:
+        return False
+    return source in ("P1083", "extract")
+
+
+def intro_from_wiki(info):
+    return trim_sentences(info.get("extract") or "", 4, 2)
+
+
+def intro_zh_from_wiki(info):
+    raw = info.get("extractZh") or ""
+    return trim_sentences(to_traditional_zh(raw), 4, 2)
+
+
+def load_json(path, default=None):
+    p = Path(path)
+    if not p.exists():
+        return default if default is not None else {}
+    return json.loads(p.read_text())
