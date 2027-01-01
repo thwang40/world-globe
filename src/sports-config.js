@@ -257,10 +257,32 @@ export const SPORTS = {
     showCountryForLeagues: [],
     sharedVenueLeagues: [],
   },
+  golf: {
+    id: "golf",
+    dataPath: "data/golf.json",
+    leagues: ["MensMajor", "WomensMajor", "Players", "RyderCup"],
+    conferences: {},
+    filters: ["MensMajor", "WomensMajor", "Players", "RyderCup", "Famous"],
+    markerColors: {
+      MensMajor: "#1b5e20",
+      WomensMajor: "#ad1457",
+      Players: "#1565c0",
+      RyderCup: "#b8860b",
+    },
+    filterChipColors: {
+      MensMajor: "#1b5e20",
+      WomensMajor: "#ad1457",
+      Players: "#1565c0",
+      RyderCup: "#b8860b",
+      Famous: "#6d4c41",
+    },
+    showCountryForLeagues: ["MensMajor", "WomensMajor", "Players", "RyderCup"],
+    sharedVenueLeagues: [],
+  },
 };
 
 /** Sports tab switcher / hash route order */
-export const SPORT_IDS = ["baseball", "basketball", "football", "f1", "tennis", "nfl", "nhl"];
+export const SPORT_IDS = ["baseball", "basketball", "football", "f1", "tennis", "nfl", "nhl", "golf"];
 
 const SHARED_TEXT = {
   en: {
@@ -321,6 +343,23 @@ const SHARED_TEXT = {
     loadingNhl: "Loading NHL arenas…",
     failNhl: "NHL data could not be loaded.",
     pickNhl: "Choose an NHL team or arena from the list or the map.",
+    golf: "Golf",
+    MensMajor: "Men's majors",
+    WomensMajor: "Women's majors",
+    Players: "The Players",
+    RyderCup: "Ryder Cup",
+    Famous: "Famous courses",
+    courses: "Courses",
+    par: "Par",
+    courseLength: "Course length",
+    designer: "Designer",
+    courseOpened: "Course opened",
+    firstHeldHere: "Event first held here",
+    tournamentDates: "2027 tournament",
+    venueEventStory: "Club & event story",
+    loadingGolf: "Loading golf courses…",
+    failGolf: "Golf data could not be loaded.",
+    pickGolf: "Choose a tournament or course from the list or the map.",
     venueFullStory: "Full story",
     venueHistory: "History",
     venueArchitecture: "Architecture & features",
@@ -472,6 +511,23 @@ const SHARED_TEXT = {
     loadingNhl: "正在載入 NHL 冰球館資料…",
     failNhl: "無法載入 NHL 資料。",
     pickNhl: "從清單或地圖選一支 NHL 球隊或冰球館。",
+    golf: "高爾夫",
+    MensMajor: "男子四大賽",
+    WomensMajor: "女子大賽",
+    Players: "球員錦標賽",
+    RyderCup: "萊德盃",
+    Famous: "名球場",
+    courses: "球場",
+    par: "標準桿",
+    courseLength: "球場長度",
+    designer: "設計者",
+    courseOpened: "球場啟用",
+    firstHeldHere: "本賽事首次在此舉行",
+    tournamentDates: "2027 賽期",
+    venueEventStory: "球會與賽事故事",
+    loadingGolf: "正在載入高爾夫球場資料…",
+    failGolf: "無法載入高爾夫資料。",
+    pickGolf: "從清單或地圖選一項賽事或一座球場。",
     venueFullStory: "詳細介紹",
     venueHistory: "歷史",
     venueArchitecture: "建築與特色",
@@ -604,6 +660,7 @@ const COUNTRY_NAMES = {
     AT: "Austria",
     SG: "Singapore",
     CH: "Switzerland",
+    IE: "Ireland",
   },
   "zh-TW": {
     US: "美國",
@@ -641,6 +698,7 @@ const COUNTRY_NAMES = {
     AT: "奧地利",
     SG: "新加坡",
     CH: "瑞士",
+    IE: "愛爾蘭",
   },
 };
 
