@@ -22,6 +22,9 @@ ICONIC_VENUE_IDS = frozenset(
         "nhl-std-madison-square-garden",
         "nhl-std-bell-centre",
         "nhl-std-scotiabank-saddledome",
+        "golf-crs-augusta-national",
+        "golf-crs-st-andrews",
+        "golf-crs-pebble-beach",
     }
 )
 
