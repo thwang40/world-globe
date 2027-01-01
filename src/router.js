@@ -1,4 +1,7 @@
+import { SPORT_IDS } from "./sports-config.js";
+
 const MODES = new Set(["2d", "street", "3d", "split", "triple"]);
+const SPORTS_SET = new Set(SPORT_IDS);
 const MODE_KEY = "wge-view-mode";
 
 export function rememberMode(mode) {
@@ -26,7 +29,7 @@ export function parseHash(hash = window.location.hash) {
   const route = { view: "globe", countryId: null, cityId: null, pin: null, mode: null, sportId: null, stadiumId: null };
   if (parts[0] === "sports") {
     route.view = "sports";
-    route.sportId = ["baseball", "basketball", "football"].includes(parts[1]) ? parts[1] : null;
+    route.sportId = SPORTS_SET.has(parts[1]) ? parts[1] : null;
     route.stadiumId = route.sportId && parts[2] ? parts[2] : null;
     route.mode = savedMode();
     return route;
@@ -65,7 +68,7 @@ export function parseHash(hash = window.location.hash) {
 export function buildHash(route) {
   if (route?.view === "learn") return route.countryId ? `#/learn/${encodeURIComponent(route.countryId)}` : "#/";
   if (route?.view === "sports") {
-    const sport = ["baseball", "basketball", "football"].includes(route.sportId) ? route.sportId : "baseball";
+    const sport = SPORTS_SET.has(route.sportId) ? route.sportId : "baseball";
     return route.stadiumId ? `#/sports/${sport}/${encodeURIComponent(route.stadiumId)}` : `#/sports/${sport}`;
   }
   if (!route || route.view !== "country" || !route.countryId) {

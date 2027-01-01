@@ -647,7 +647,7 @@ CIRCUITS = {
             "Tilke-designed hillside circuit east of the city."
         ),
         "introZh": (
-            "第 8 彎以長距離全油門左弯聞名，左前輪橫向負載持續時間冠絕賽程。"
+            "第 8 彎以長距離全油門左彎聞名，左前輪橫向負載持續時間冠絕賽程。"
             "2005 年土耳其大獎賽在此首度登場，是伊斯坦堡東側丘陵上的 FIA 一級賽道。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Istanbul_Park",
@@ -773,7 +773,7 @@ CIRCUITS = {
         ),
         "introZh": (
             "賽道沿大道起舞於賭城地標之間，低溫夜賽使輪胎進工作溫區困難，策略變數大。"
-            "2023 年 F1 重返拉斯維加斯，以新街道布局延續這座娛樂之都的賽車傳統。"
+            "2023 年 F1 重返拉斯維加斯，以新街道佈局延續這座娛樂之都的賽車傳統。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit",
     },
@@ -968,12 +968,12 @@ FACTORIES = {
         "opened": 2014,
         "introEn": (
             "Gene Haas placed his European race HQ in a Banbury industrial unit to pair with Dallara ties and "
-            "Ferrari powertrain logistics. The Oxfordshire base opened ahead of Haas F1's 2016 debut as the "
-            "first American-led constructor pits in the UK."
+            "Ferrari powertrain logistics. The Oxfordshire base opened in 2014 as the first American-led "
+            "constructor operations hub in the UK ahead of the squad's later Formula One debut."
         ),
         "introZh": (
-            "金·哈斯 2014 年前後在班伯里設立歐洲總部，便於與達拉拉及法拉利動力合作。"
-            "2016 年哈斯 F1 首度參賽前，這裡已是美資車隊在英國的作戰中心。"
+            "金·哈斯 2014 年在班伯里設立歐洲總部，便於與達拉拉及法拉利動力合作。"
+            "這裡自此成為美資車隊在英國的製造與營運樞紐。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Haas_F1_Team",
     },
@@ -988,13 +988,13 @@ FACTORIES = {
         "country": "DE",
         "opened": 2014,
         "introEn": (
-            "Audi built the Competence Center Motorsport at Neuburg an der Donau for its DTM and endurance "
-            "programmes before the brand entered Formula One in the 2026 era. The Bavarian site opened in 2014 "
-            "with dynos and assembly halls now scaled for F1 hybrid power units and chassis integration."
+            "Audi opened the Competence Center Motorsport at Neuburg an der Donau in 2014 for its DTM and "
+            "endurance programmes. The Bavarian campus now scales its dynos and assembly halls for grand prix "
+            "hybrid power units and chassis integration as the marque races in Formula One again."
         ),
         "introZh": (
             "奧迪 2014 年在多瑙河畔諾伊堡啟用賽車能力中心，原本支撐 DTM 與耐力賽。"
-            "2026 年重返 F1 後，這裡擴充試驗台與組裝線以整合單體與動力單元。"
+            "如今園區擴充測試台與組裝線，服務奧迪再度參與世界一級方程式的研發整合。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
     },
@@ -1150,7 +1150,7 @@ CONSTRUCTORS = [
     },
     {
         "id": "f1-con-haas",
-        "name": "MoneyGram Haas F1 Team",
+        "name": "TGR Haas F1 Team",
         "nameZh": "哈斯 F1 車隊",
         "factoryId": "fac-banbury",
         "wiki": "Haas F1 Team",

@@ -39,6 +39,7 @@ function tx(key) {
 }
 
 function venueWord() {
+  if (state.sportId === "f1") return tx("circuits");
   return state.sportId === "basketball" ? tx("arenas") : tx("stadiums");
 }
 
@@ -47,18 +48,21 @@ function venueCountWord() {
 }
 
 function pickMessage() {
+  if (state.sportId === "f1") return tx("pickCircuit");
   return state.sportId === "basketball" ? tx("pickArena") : tx("pickStadium");
 }
 
 function loadingMessage() {
   if (state.sportId === "basketball") return tx("loadingBasketball");
   if (state.sportId === "football") return tx("loadingFootball");
+  if (state.sportId === "f1") return tx("loadingF1");
   return tx("loadingBaseball");
 }
 
 function failMessage() {
   if (state.sportId === "basketball") return tx("failBasketball");
   if (state.sportId === "football") return tx("failFootball");
+  if (state.sportId === "f1") return tx("failF1");
   return tx("failBaseball");
 }
 
@@ -152,6 +156,14 @@ async function loadPhoto(stadium) {
   return src;
 }
 
+function teamLabel(team) {
+  if (state.sportId === "f1" && team.league === "Calendar" && team.round) {
+    const gp = teamName(team);
+    return zh() ? `第 ${team.round} 站 · ${gp}` : `R${team.round} · ${gp}`;
+  }
+  return teamName(team);
+}
+
 function teamBlock(team) {
   const payload = data();
   const config = cfg();
@@ -166,7 +178,7 @@ function teamBlock(team) {
         shared
           ? `<button type="button">${escapeHtml(teamName(team))}</button>
              <p class="sports-park sports-park-muted">${escapeHtml(tx("pbaNoHome"))}</p>`
-          : `<button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamName(team))}</button>
+          : `<button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamLabel(team))}</button>
              ${primary ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>` : ""}`
       }
       ${extras
@@ -212,12 +224,18 @@ function listHtml() {
 
 function leagueSection(league, leagueTeams) {
   const config = cfg();
+  let ordered = leagueTeams;
+  if (state.sportId === "f1" && league === "Calendar") {
+    ordered = [...leagueTeams].sort((a, b) => (a.round || 0) - (b.round || 0));
+  } else if (state.sportId === "f1" && league === "Constructors") {
+    ordered = [...leagueTeams].sort((a, b) => a.name.localeCompare(b.name));
+  }
   const conferences = config.conferences[league] || [];
   const body = conferences.length
     ? conferences
-        .filter((conference) => leagueTeams.some((team) => team.conference === conference))
+        .filter((conference) => ordered.some((team) => team.conference === conference))
         .map((conference) => {
-          const groupTeams = leagueTeams.filter((team) => team.conference === conference);
+          const groupTeams = ordered.filter((team) => team.conference === conference);
           return `
             <section class="sports-conference">
               <h4>${escapeHtml(filterLabel(conference))} <span>${groupTeams.length} ${escapeHtml(tx("teams"))}</span></h4>
@@ -226,19 +244,70 @@ function leagueSection(league, leagueTeams) {
           `;
         })
         .join("")
-    : leagueTeams.map(teamBlock).join("");
+    : ordered.map(teamBlock).join("");
+  const countLabel =
+    state.sportId === "f1" && league === "Calendar" ? (zh() ? "場大獎賽" : "Grands Prix") : tx("teams");
   return `
     <section class="sports-league">
-      <h3>${escapeHtml(league)} <span>${leagueTeams.length} ${escapeHtml(tx("teams"))}</span></h3>
+      <h3>${escapeHtml(filterLabel(league))} <span>${ordered.length} ${escapeHtml(countLabel)}</span></h3>
       ${body}
     </section>
   `;
 }
 
+function formatRaceDate(iso) {
+  if (!iso) return tx("unknown");
+  try {
+    return new Date(`${iso}T12:00:00Z`).toLocaleDateString(zh() ? "zh-TW" : "en", {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+      timeZone: "UTC",
+    });
+  } catch {
+    return iso;
+  }
+}
+
+function f1FactsHtml(stadium, teams) {
+  const cal = teams.find((team) => team.league === "Calendar");
+  const rows = [];
+  rows.push(
+    `<div><dt>${escapeHtml(tx("country"))}</dt><dd>${escapeHtml(countryLabel(stadium.country, getLocale()))}</dd></div>`,
+  );
+  if (cal) {
+    rows.push(
+      `<div><dt>${escapeHtml(tx("round"))}</dt><dd>${escapeHtml(String(cal.round))}</dd></div>`,
+      `<div><dt>${escapeHtml(tx("raceDate"))}</dt><dd>${escapeHtml(formatRaceDate(cal.raceEnd))}</dd></div>`,
+    );
+    if (cal.sprint) {
+      rows.push(`<div><dt>${escapeHtml(tx("sprint"))}</dt><dd>${escapeHtml(zh() ? "是" : "Yes")}</dd></div>`);
+    }
+  }
+  if (stadium.league === "Calendar") {
+    rows.push(
+      `<div><dt>${escapeHtml(tx("length"))}</dt><dd>${escapeHtml(`${stadium.lengthKm} ${tx("km")}`)}</dd></div>`,
+      `<div><dt>${escapeHtml(tx("corners"))}</dt><dd>${escapeHtml(String(stadium.corners))}</dd></div>`,
+      `<div><dt>${escapeHtml(tx("lapRecord"))}</dt><dd>${escapeHtml(zh() ? stadium.lapRecordZh || stadium.lapRecord : stadium.lapRecord)}</dd></div>`,
+      `<div><dt>${escapeHtml(tx("firstGp"))}</dt><dd>${escapeHtml(String(stadium.firstGp || stadium.opened))}</dd></div>`,
+    );
+  } else {
+    rows.push(
+      `<div><dt>${escapeHtml(tx("opened"))}</dt><dd>${escapeHtml(stadium.opened || tx("unknown"))}</dd></div>`,
+    );
+  }
+  return rows.join("");
+}
+
 function detailHtml(stadium) {
   if (!stadium) return `<p class="sports-empty">${escapeHtml(pickMessage())}</p>`;
-  const teams = teamsFor(stadium)
+  const homeTeams = teamsFor(stadium);
+  const teams = homeTeams
     .map((team) => {
+      if (state.sportId === "f1") {
+        const label = team.league === "Calendar" ? teamLabel(team) : teamName(team);
+        return label;
+      }
       const country =
         cfg().showCountryForLeagues.includes(team.league) && team.country
           ? ` · ${countryLabel(team.country, getLocale())}`
@@ -248,18 +317,24 @@ function detailHtml(stadium) {
     .join(zh() ? "、" : ", ");
   const intro = zh() ? stadium.introZh : stadium.introEn;
   const note = zh() ? stadium.noteZh : stadium.noteEn;
-  const kickerKind = stadium.sharedVenue ? tx("sharedVenue") : stadium.secondary ? tx("secondary") : venueWord();
+  const kickerKind =
+    state.sportId === "f1"
+      ? stadium.league === "Constructors"
+        ? tx("factories")
+        : tx("circuits")
+      : stadium.sharedVenue
+        ? tx("sharedVenue")
+        : stadium.secondary
+          ? tx("secondary")
+          : venueWord();
   const countryFact =
-    stadium.country && cfg().showCountryForLeagues.some((l) => teamsFor(stadium).some((t) => t.league === l))
+    stadium.country && cfg().showCountryForLeagues.some((l) => homeTeams.some((t) => t.league === l)) && state.sportId !== "f1"
       ? `<div><dt>${escapeHtml(tx("country"))}</dt><dd>${escapeHtml(countryLabel(stadium.country, getLocale()))}</dd></div>`
       : "";
-  return `
-    <article class="sports-card" data-listen-section="stadium">
-      <p class="sports-kicker">${escapeHtml(stadiumLeagueLabel(stadium))} · ${escapeHtml(kickerKind)}</p>
-      <h2>${escapeHtml(stadiumName(stadium))}</h2>
-      <p class="sports-teams">${escapeHtml(teams)}</p>
-      <div class="sports-photo" data-stadium-photo="${escapeHtml(stadium.id)}" hidden></div>
-      <dl class="sports-facts">
+  const factsBlock =
+    state.sportId === "f1"
+      ? f1FactsHtml(stadium, homeTeams)
+      : `
         <div><dt>${escapeHtml(tx("city"))}</dt><dd>${escapeHtml(zh() ? stadium.cityZh || stadium.city : stadium.city)}</dd></div>
         ${countryFact}
         <div><dt>${escapeHtml(tx("opened"))}</dt><dd>${escapeHtml(stadium.openedUnknown ? tx("unavailable") : stadium.opened || tx("unknown"))}</dd></div>
@@ -270,6 +345,16 @@ function detailHtml(stadium) {
             : ""
         }
         ${stadium.roof ? `<div><dt>${escapeHtml(tx("roof"))}</dt><dd>${escapeHtml(label("roof", stadium.roof))}</dd></div>` : ""}
+      `;
+  return `
+    <article class="sports-card" data-listen-section="stadium">
+      <p class="sports-kicker">${escapeHtml(stadiumLeagueLabel(stadium))} · ${escapeHtml(kickerKind)}</p>
+      <h2>${escapeHtml(stadiumName(stadium))}</h2>
+      <p class="sports-teams">${escapeHtml(teams)}</p>
+      <div class="sports-photo" data-stadium-photo="${escapeHtml(stadium.id)}" hidden></div>
+      <dl class="sports-facts">
+        ${state.sportId === "f1" ? `<div><dt>${escapeHtml(tx("city"))}</dt><dd>${escapeHtml(zh() ? stadium.cityZh || stadium.city : stadium.city)}</dd></div>` : ""}
+        ${factsBlock}
       </dl>
       ${note ? `<p class="sports-note">${escapeHtml(note)}</p>` : ""}
       <p>${sentenceHtml(intro)}</p>
@@ -429,6 +514,7 @@ export async function mountSports(options = {}) {
               <button type="button" data-sport="baseball"></button>
               <button type="button" data-sport="basketball"></button>
               <button type="button" data-sport="football"></button>
+              <button type="button" data-sport="f1"></button>
             </div>
             <h2 data-sports-title></h2>
             <p data-sports-later hidden></p>
