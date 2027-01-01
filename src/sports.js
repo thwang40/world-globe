@@ -158,13 +158,12 @@ function teamBlock(team) {
   const shared = config.sharedVenueLeagues.includes(team.league) && !team.stadiumId;
   return `
     <div class="sports-team">
-      <button type="button">${escapeHtml(teamName(team))}</button>
       ${
         shared
-          ? `<p class="sports-park sports-park-muted">${escapeHtml(tx("pbaNoHome"))}</p>`
-          : primary
-            ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>`
-            : ""
+          ? `<button type="button">${escapeHtml(teamName(team))}</button>
+             <p class="sports-park sports-park-muted">${escapeHtml(tx("pbaNoHome"))}</p>`
+          : `<button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamName(team))}</button>
+             ${primary ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>` : ""}`
       }
       ${extras
         .map((stadium) => `<button type="button" class="sports-park is-secondary" data-stadium="${escapeHtml(stadium.id)}">${escapeHtml(stadiumName(stadium))}</button>`)
