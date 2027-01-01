@@ -1,0 +1,61 @@
+{
+  "stadiumId": "tpbl-xinzhuang",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E6%96%B0%E8%8E%8A%E9%AB%94%E8%82%B2%E9%A4%A8",
+    "https://iplay.sports.gov.tw/GymInfo/Index/5953",
+    "https://kings.tpbl.basketball/about",
+    "https://dea.tpbl.basketball/about"
+  ],
+  "claims": [
+    {
+      "text": "1999年9月動工、2002年5月18日啟用",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E6%96%B0%E8%8E%8A%E9%AB%94%E8%82%B2%E9%A4%A8"
+    },
+    {
+      "text": "地址新北市新莊區中華路一段75號",
+      "url": "https://iplay.sports.gov.tw/GymInfo/Index/5953"
+    },
+    {
+      "text": "捷運中和新蘆線新莊站1號出口沿中華路步行約10分鐘",
+      "url": "https://iplay.sports.gov.tw/GymInfo/Index/5953"
+    },
+    {
+      "text": "公車新莊體育場站：藍18、299、99、616、805",
+      "url": "https://iplay.sports.gov.tw/GymInfo/Index/5953"
+    },
+    {
+      "text": "新莊體育館站257僅來程、回程不經過",
+      "url": "https://iplay.sports.gov.tw/GymInfo/Index/5953"
+    },
+    {
+      "text": "新北國王主場館為新莊體育館",
+      "url": "https://kings.tpbl.basketball/about"
+    },
+    {
+      "text": "新北中信特攻主場館為新莊體育館",
+      "url": "https://dea.tpbl.basketball/about"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "New Taipei Xinzhuang Gymnasium broke ground in September 1999 and opened on 18 May 2002 at 75 Zhonghua Road Section 1 in the Xinzhuang sports park. The city-owned hall later became a regular stop for professional basketball in northern Taiwan.",
+      "zh": "新莊體育館1999年9月動工、2002年5月18日啟用，地址為新北市新莊區中華路一段75號。市立場館後來成為北臺灣職業籃球常用檔期。"
+    },
+    "architecture": {
+      "en": "The indoor gym seats about 4,500 spectators. Fixed lower seating and a municipal roof keep the layout compact compared with larger domes.",
+      "zh": "室內場館約4,500席。固定下層看台與市立館體讓空間比大型巨蛋緊湊。"
+    },
+    "moments": {
+      "en": "National invitational tournaments and league playoffs have used the floor before the TPBL era. Weekend schedules sometimes place both New Taipei clubs on consecutive dates in the same building.",
+      "zh": "職業化前全國邀請賽與聯盟季後賽曾在此比賽。週末檔期有時會讓兩支新北TPBL球隊連續使用同一場館。"
+    },
+    "homeTeam": {
+      "en": "TPBL lists the New Taipei Kings and New Taipei CTBC DEA with Xinzhuang Gymnasium as their home arena in 2026–27. Ticket listings name the host club for each date.",
+      "zh": "2026–27季TPBL新北國王與新北中信特攻官方資料均列新莊體育館為主場館。購票頁會標示當日主隊。"
+    },
+    "visiting": {
+      "en": "Take MRT Zhonghe–Xinlu Line to Xinzhuang Station, exit 1, then walk Zhonghua Road Section 1 for about ten minutes. Buses stop at Xinzhuang Stadium (Blue 18, 99, 299, 616, 805). Route 257 serves the gym inbound only—return trips do not stop at Xinzhuang Gymnasium.",
+      "zh": "搭捷運中和新蘆線至新莊站1號出口，沿中華路一段步行約10分鐘。公車「新莊體育場」站有藍18、99、299、616、805。257路僅來程停靠「新莊體育館」站，回程不經過該站。"
+    }
+  }
+}

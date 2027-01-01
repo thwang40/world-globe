@@ -1,0 +1,57 @@
+{
+  "stadiumId": "el-bdc",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Basketball_Development_Center",
+    "https://en.wikipedia.org/wiki/Anadolu_Efes_S.K.",
+    "https://en.wikipedia.org/wiki/2026–27_EuroLeague",
+    "https://en.wikipedia.org/wiki/Kazlıçeşme_railway_station"
+  ],
+  "claims": [
+    {
+      "text": "The Basketball Development Center opened in 2024 in Zeytinburnu on the former Abdi İpekçi Arena site",
+      "url": "https://en.wikipedia.org/wiki/Basketball_Development_Center"
+    },
+    {
+      "text": "The main court seats 10,000, with a 1,000-seat training hall and three 500-seat halls",
+      "url": "https://en.wikipedia.org/wiki/Basketball_Development_Center"
+    },
+    {
+      "text": "The first event was the President's Cup between Fenerbahçe and Anadolu Efes on 29 September 2024",
+      "url": "https://en.wikipedia.org/wiki/Basketball_Development_Center"
+    },
+    {
+      "text": "Anadolu Efes won the EuroLeague in 2021 and 2022",
+      "url": "https://en.wikipedia.org/wiki/Anadolu_Efes_S.K."
+    },
+    {
+      "text": "Beşiktaş became the 20th EuroLeague team for 2026-27 and plays at the center with Efes",
+      "url": "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
+    },
+    {
+      "text": "Kazlıçeşme station on the Marmaray line sits by 10. Yıl Avenue",
+      "url": "https://en.wikipedia.org/wiki/Kazlıçeşme_railway_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Turkish Basketball Federation built its new base where the Abdi İpekçi Arena stood until demolition in 2018. The complex opened in September 2024, and the federation moved its headquarters in that month.",
+      "zh": "土耳其籃球協會在2018年拆除的Abdi İpekçi球館原址打造新基地。園區2024年9月啟用，協會總部也在同月遷入。"
+    },
+    "architecture": {
+      "en": "Seven blocks hold a 10,000-seat main court, a 1,000-seat national team hall, three smaller halls and a 3x3 court. A hotel, museum, library, basketball high school and solar panels complete the campus.",
+      "zh": "七棟建築包含10,000席主場、1,000席國家隊訓練館、三座小館與3對3球場。另有飯店、博物館、圖書館、籃球高中與太陽能發電系統。"
+    },
+    "moments": {
+      "en": "The first match was the President's Cup between Fenerbahçe and Anadolu Efes on 29 September 2024. National team qualifiers for both the women's and men's EuroBasket followed that November.",
+      "zh": "首場賽事是2024年9月29日Fenerbahçe對安納多盧艾菲斯的總統盃。同年11月女子與男子歐錦賽資格賽接連在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Anadolu Efes, EuroLeague champions in 2021 and 2022, are joined by Beşiktaş in 2026–27. Beşiktaş earned their place as the league's 20th team after finishing runners-up in the EuroCup.",
+      "zh": "2021、2022年歐洲聯賽冠軍安納多盧艾菲斯，2026–27季與貝西克塔斯共用本館。貝西克塔斯以EuroCup亞軍身分成為聯盟第20支球隊。"
+    },
+    "visiting": {
+      "en": "Ride the Marmaray rail line to Kazlıçeşme beside 10. Yıl Avenue in Zeytinburnu, west of the old city walls. Parking on site is limited to a few hundred cars, so rail is the better bet on derby nights.",
+      "zh": "搭Marmaray通勤鐵路至舊城牆西側、10. Yıl大道旁的Kazlıçeşme站。園區停車位僅數百個，德比戰之夜搭火車較穩當。"
+    }
+  }
+}

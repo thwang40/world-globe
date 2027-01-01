@@ -1,0 +1,54 @@
+{
+  "stadiumId": "cba-hangzhou",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hangzhou_Gymnasium",
+    "https://zh.wikipedia.org/wiki/杭州体育馆",
+    "https://zh.wikipedia.org/wiki/浙江广厦雄狮篮球俱乐部",
+    "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛",
+    "https://zh.wikipedia.org/wiki/2025年至2026年中国男子篮球职业联赛"
+  ],
+  "claims": [
+    {
+      "text": "Hangzhou Gymnasium opened in 1966 with a capacity of 5,136",
+      "url": "https://en.wikipedia.org/wiki/Hangzhou_Gymnasium"
+    },
+    {
+      "text": "It stands at 210 Tiyuchang Road, Gongshu District, was renovated from 2018 for the Asian Games and hosted 2023 Asian Games boxing",
+      "url": "https://zh.wikipedia.org/wiki/杭州体育馆"
+    },
+    {
+      "text": "Zhejiang Guangsha played here from 2005 to 2018 and have been at Huanglong since 2023",
+      "url": "https://zh.wikipedia.org/wiki/浙江广厦雄狮篮球俱乐部"
+    },
+    {
+      "text": "Guangsha list Huanglong Sports Center Gymnasium as their 2026-27 home",
+      "url": "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛"
+    },
+    {
+      "text": "Guangsha finished as 2025-26 CBA runners-up",
+      "url": "https://zh.wikipedia.org/wiki/2025年至2026年中国男子篮球职业联赛"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "A landmark of 1960s Hangzhou, the former Zhejiang Provincial Gymnasium was renamed Hangzhou Gymnasium in 2001 after a city-funded upgrade. It was Zhejiang Guangsha's CBA home from 2005 until the Asian Games closure in 2018.",
+      "zh": "這座1960年代杭州地標原名浙江省人民體育館，2001年市府出資改造後更名杭州體育館。2005年至2018年亞運閉館前，一直是浙江廣廈的CBA主場。"
+    },
+    "architecture": {
+      "en": "The intimate bowl seats 5,136, small by current CBA standards. A four-year restoration brought the exterior and interior back to 1960s craftsmanship while adding a training hall and underground parking.",
+      "zh": "館內5,136席，以今日CBA標準而言相當緊湊。歷時約四年的修繕讓內外立面回到1960年代工藝風貌，並新增訓練館與地下車庫。"
+    },
+    "moments": {
+      "en": "After reopening, the restored hall staged boxing at the Hangzhou Asian Games in 2023. Guangsha have since returned for one-off nostalgia games, including dates in 2024 and 2026.",
+      "zh": "修復後的場館於2023年舉辦杭州亞運拳擊賽。廣廈隊此後偶爾回娘家打情懷紀念賽，2024年與2026年都曾回歸。"
+    },
+    "homeTeam": {
+      "en": "Zhejiang Guangsha Lions now play their regular home games at Huanglong Sports Center Gymnasium. The club reached the 2026 CBA finals, losing to Shanghai.",
+      "zh": "浙江廣廈雄獅的固定主場已改為黃龍體育中心體育館。球隊打進2026年CBA總決賽，不敵上海。"
+    },
+    "visiting": {
+      "en": "The gymnasium is at 210 Tiyuchang Road in central Gongshu District, convenient from downtown hotels. For a Guangsha league game this season, head to Huanglong unless the club announces a special return.",
+      "zh": "地址為拱墅區體育場路210號，從市區飯店前往方便。本季看廣廈聯賽主場請到黃龍，除非球隊公告回館紀念賽。"
+    }
+  }
+}

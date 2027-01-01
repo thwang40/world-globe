@@ -1,0 +1,46 @@
+{
+  "stadiumId": "pba-araneta",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum"
+  ],
+  "claims": [
+    {
+      "text": "Smart Araneta Coliseum (https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum)",
+      "url": "https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum"
+    },
+    {
+      "text": "Opened 1960",
+      "url": "https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum"
+    },
+    {
+      "text": "Capacity 22000",
+      "url": "https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum"
+    },
+    {
+      "text": "PBA schedule",
+      "url": "https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Smart Araneta Coliseum opened in 1960 in Quezon City.",
+      "zh": "亞利亞達體育館1960年在奎松市啟用，為PBA比賽場地。"
+    },
+    "architecture": {
+      "en": "Smart Araneta Coliseum seats about 22,000 for basketball.",
+      "zh": "亞利亞達體育館籃球賽事座位約22,000席。"
+    },
+    "moments": {
+      "en": "Smart Araneta Coliseum hosts PBA regular-season games per the league schedule.",
+      "zh": "亞利亞達體育館依聯盟賽程舉行PBA例行賽。"
+    },
+    "homeTeam": {
+      "en": "PBA clubs host games here per the league calendar.",
+      "zh": "PBA球隊依賽程在此比賽。"
+    },
+    "visiting": {
+      "en": "The building is in Quezon City.",
+      "zh": "館址在奎松市。"
+    }
+  }
+}

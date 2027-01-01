@@ -1,0 +1,48 @@
+{
+  "stadiumId": "plg-hsinchu",
+  "sources": [
+    "https://pleagueofficial.com/team/8",
+    "https://sports.ltn.com.tw/news/breakingnews/5608305",
+    "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E5%B8%82%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8"
+  ],
+  "claims": [
+    {
+      "text": "洋基工程方舟主場館為新竹市立體育館",
+      "url": "https://pleagueofficial.com/team/8"
+    },
+    {
+      "text": "新竹市東區公園路295號",
+      "url": "https://pleagueofficial.com/team/8"
+    },
+    {
+      "text": "2026–27季部分主場在苗栗巨蛋",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5608305"
+    },
+    {
+      "text": "1989年啟用",
+      "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E5%B8%82%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Hsinchu Municipal Gymnasium opened in 1989 in Hsinchu’s East District. P.League+ schedules Yankey Ark home games here, with some 2026–27 dates also listed at Miaoli Dome.",
+      "zh": "新竹市立體育館1989年在新竹市東區啟用。P.League+洋基工程方舟主場設於此，2026–27季部分賽事亦排苗栗巨蛋。"
+    },
+    "architecture": {
+      "en": "The gym seats about 3,000 for basketball configurations.",
+      "zh": "新竹市立體育館籃球賽事座位約3,000席。"
+    },
+    "moments": {
+      "en": "City finals and P.League+ regular-season games appear on the municipal calendar when the hall is available.",
+      "zh": "市內決賽與P.League+例行賽在場館空檔時排定。"
+    },
+    "homeTeam": {
+      "en": "P.League+ lists Yankey Ark with Hsinchu Municipal Gymnasium (295 Gongyuan Road) as their primary home.",
+      "zh": "P.League+洋基工程方舟官方列新竹市立體育館（公園路295號）為主場。"
+    },
+    "visiting": {
+      "en": "From Hsinchu Railway Station, walk east via the rear-station underpass to Gongyuan Road; the arena is about ten to fifteen minutes on foot per the team site.",
+      "zh": "新竹火車站後站人行地下道出站後往東大路、公園路步行約10至15分鐘可達，依球隊官網交通說明。"
+    }
+  }
+}

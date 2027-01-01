@@ -1,0 +1,48 @@
+{
+  "stadiumId": "kbl-suwon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Suwon_Gymnasium",
+    "https://ko.wikipedia.org/wiki/수원KT소닉붐아레나",
+    "https://ko.wikipedia.org/wiki/수원_KT_소닉붐"
+  ],
+  "claims": [
+    {
+      "text": "Suwon Gymnasium was built in 1984 for 1988 Olympic handball and holds 5,145",
+      "url": "https://en.wikipedia.org/wiki/Suwon_Gymnasium"
+    },
+    {
+      "text": "It hosted handball and table tennis at the 2014 Asian Games",
+      "url": "https://en.wikipedia.org/wiki/Suwon_Gymnasium"
+    },
+    {
+      "text": "Suwon KT Sonicboom Arena in Geumgok-dong, Gwonseon District, has been KT's home since 2021-22; WKBL's OK Savings Bank used it in 2018-19",
+      "url": "https://ko.wikipedia.org/wiki/수원KT소닉붐아레나"
+    },
+    {
+      "text": "KT were KBL championship runners-up in 2023-24 after moving from Busan in 2021",
+      "url": "https://ko.wikipedia.org/wiki/수원_KT_소닉붐"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Suwon's basketball story involves two halls: the 1984 Suwon Gymnasium in the city sports complex, raised for Olympic handball, and the west-side arena in Geumgok-dong that now carries the Sonicboom name. KT moved to the city in 2021 and made the latter its home.",
+      "zh": "水原的籃球故事牽涉兩座場館：市綜合運動場內、1984年為奧運手球興建的水原體育館，以及金谷洞如今掛上Sonicboom之名的西區球館。KT於2021年遷入水原，以後者為主場。"
+    },
+    "architecture": {
+      "en": "The 5,145 figure belongs to the Olympic-era gymnasium, a municipal hall shared with other indoor sports. The Sonicboom Arena is a separate, smaller-scale club venue in Gwonseon District that earlier hosted women's professional basketball in 2018–19.",
+      "zh": "5,145席是奧運時期水原體育館的數字，那是與其他室內運動共用的市立場館。KT音爆球館則是勸善區另一座較貼近球團使用的場地，2018–19季曾作為女子職籃主場。"
+    },
+    "moments": {
+      "en": "The older gymnasium staged Olympic handball in 1988 and returned to international duty for handball and table tennis at the 2014 Asian Games. KT's Suwon era reached a high point with the 2023–24 championship series, where they finished runners-up.",
+      "zh": "舊館1988年舉行奧運手球賽，2014年亞運再承辦手球與桌球。KT的水原時代在2023–24季攀上高峰，打進總冠軍賽並獲得亞軍。"
+    },
+    "homeTeam": {
+      "en": "Suwon KT Sonicboom arrived from Busan and share their parent company with the KT Wiz baseball team in the same city. The franchise began in Gwangju in 1997 and passed through Yeosu and Busan before settling here.",
+      "zh": "水原KT由釜山遷來，與同城職棒KT巫師同屬一個母企業。球團1997年在光州起家，歷經麗水與釜山，最後落腳水原。"
+    },
+    "visiting": {
+      "en": "For KT games, set your destination to the Sonicboom Arena in Geumgok-dong rather than the Suwon Sports Complex across town. The two venues are easy to confuse on map searches, so check the district reads Gwonseon.",
+      "zh": "看KT主場賽事，導航目的地應設金谷洞的音爆球館，而不是市區另一側的水原綜合運動場。地圖搜尋容易混淆，請確認行政區是勸善區。"
+    }
+  }
+}

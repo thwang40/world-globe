@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-osaka",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
+  ],
+  "claims": [
+    {
+      "text": "Ookini Arena Maishima (https://en.wikipedia.org/wiki/Ookini_Arena_Maishima)",
+      "url": "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
+    },
+    {
+      "text": "Capacity 7056",
+      "url": "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
+    },
+    {
+      "text": "Home: Osaka Evessa",
+      "url": "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ookini Arena Maishima hosts B.PREMIER basketball in Osaka.",
+      "zh": "Ookini Arena Maishima位於大阪，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Ookini Arena Maishima seats about 7,056 for basketball.",
+      "zh": "Ookini Arena Maishima籃球賽事座位約7,056席。"
+    },
+    "moments": {
+      "en": "Ookini Arena Maishima hosts B.League regular-season games per the league schedule.",
+      "zh": "Ookini Arena Maishima依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Osaka Evessa list Ookini Arena Maishima as a home venue in the B.PREMIER.",
+      "zh": "大阪Evessa在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Osaka.",
+      "zh": "館址在大阪。"
+    }
+  }
+}

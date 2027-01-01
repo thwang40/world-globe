@@ -1,0 +1,46 @@
+{
+  "stadiumId": "cba-zuchang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Zuchang Gymnasium (https://en.wikipedia.org/wiki/Zuchang_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
+    },
+    {
+      "text": "CBA venue",
+      "url": "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
+    },
+    {
+      "text": "Capacity 6000",
+      "url": "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
+    },
+    {
+      "text": "Home: Fujian Sturgeons",
+      "url": "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Zuchang Gymnasium hosts CBA basketball in Jinjiang.",
+      "zh": "祖昌體育館位於晉江，舉辦CBA賽事。"
+    },
+    "architecture": {
+      "en": "Zuchang Gymnasium seats about 6,000 for basketball.",
+      "zh": "祖昌體育館籃球賽事座位約6,000席。"
+    },
+    "moments": {
+      "en": "Zuchang Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "祖昌體育館依聯盟賽程舉行CBA例行賽。"
+    },
+    "homeTeam": {
+      "en": "Fujian Sturgeons list Zuchang Gymnasium as a home venue in the CBA.",
+      "zh": "福建鱘在CBA以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Jinjiang.",
+      "zh": "館址在晉江。"
+    }
+  }
+}

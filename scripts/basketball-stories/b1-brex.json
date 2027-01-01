@@ -1,0 +1,52 @@
+{
+  "stadiumId": "b1-brex",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brex_Arena_Utsunomiya",
+    "https://ja.wikipedia.org/wiki/宇都宮市体育館",
+    "https://ja.wikipedia.org/wiki/宇都宮ブレックス"
+  ],
+  "claims": [
+    {
+      "text": "Brex Arena Utsunomiya is home of the Brex; the main arena measures 38 by 50 metres",
+      "url": "https://en.wikipedia.org/wiki/Brex_Arena_Utsunomiya"
+    },
+    {
+      "text": "The Utsunomiya City Gymnasium dates from 1979, used the Brex Arena nickname from May 2009 and took the Tochigin Brex Arena Utsunomiya name on 24 August 2026",
+      "url": "https://ja.wikipedia.org/wiki/宇都宮市体育館"
+    },
+    {
+      "text": "It is about five minutes on foot from Eki Higashi Koen-mae tram stop, with extra buses on game days",
+      "url": "https://ja.wikipedia.org/wiki/宇都宮市体育館"
+    },
+    {
+      "text": "Brex won B.League titles in 2016-17, 2021-22 and 2024-25",
+      "url": "https://ja.wikipedia.org/wiki/宇都宮ブレックス"
+    },
+    {
+      "text": "The existing gymnasium was upgraded for the B.Premier review after a new arena plan could not be finalised in time",
+      "url": "https://ja.wikipedia.org/wiki/宇都宮市体育館"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "This is the Utsunomiya City Gymnasium, set up in 1979 and used for basketball at the 1980 National Sports Festival. The Brex nickname arrived in 2009, and a bank sponsorship made it Tochigin Brex Arena Utsunomiya in August 2026.",
+      "zh": "本館即1979年設置的宇都宮市體育館，曾是1980年國民體育大會籃球賽場之一。2009年起以Brex Arena為暱稱，2026年8月冠上栃木銀行之名。"
+    },
+    "architecture": {
+      "en": "A 38-by-50-metre main floor is backed by a sub-arena and a martial arts hall. Basketball seating is only about 2,900, which packs the crowd tight against the court.",
+      "zh": "主場地38公尺乘50公尺，另附副場與武道場。籃球座位僅約2,900席，觀眾緊貼球場。"
+    },
+    "moments": {
+      "en": "The club that calls it home won the first B.League championship in 2016–17 and repeated in 2021–22. In 2024–25 it edged Ryukyu 73–71 in the deciding game of the final series.",
+      "zh": "主隊在2016–17季拿下B聯盟元年冠軍，2021–22季再度封王。2024–25季總決賽決勝戰以73比71險勝琉球。"
+    },
+    "homeTeam": {
+      "en": "Utsunomiya Brex are the only B.League tenant and one of the league's most decorated clubs, with three B.League crowns. Renovating this city hall, rather than waiting for a new arena, was part of their route into the B.Premier tier.",
+      "zh": "宇都宮Brex是館內唯一的B聯盟球隊，以三座B聯盟冠軍名列最成功球團。球隊選擇改修這座市立體育館而非等待新館，以取得B Premier資格。"
+    },
+    "visiting": {
+      "en": "Get off at Eki Higashi Koen-mae on the tram line and walk about five minutes to Motoimaizumi. The club also runs extra buses from Utsunomiya station and elsewhere for home games.",
+      "zh": "搭輕軌至「駅東公園前」站，步行約5分鐘即達元今泉的球館。主場比賽日另有從宇都宮站等地出發的加班公車。"
+    }
+  }
+}

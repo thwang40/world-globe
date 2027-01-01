@@ -1,0 +1,52 @@
+{
+  "stadiumId": "b1-toyota-tokyo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo",
+    "https://en.wikipedia.org/wiki/Alvark_Tokyo",
+    "https://ja.wikipedia.org/wiki/TOYOTA_ARENA_TOKYO"
+  ],
+  "claims": [
+    {
+      "text": "Toyota Arena Tokyo in Aomi, on the former Palette Town site, officially opened on 3 October 2025",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+    },
+    {
+      "text": "It uses an oval seating layout, center-hung board and dual ribbon displays",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+    },
+    {
+      "text": "Sun Rockers Shibuya share it from the 2026-27 season",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+    },
+    {
+      "text": "Alvark won B.League titles in 2018 and 2019",
+      "url": "https://en.wikipedia.org/wiki/Alvark_Tokyo"
+    },
+    {
+      "text": "It is four minutes from Aomi station on the Yurikamome and six from Tokyo Teleport on the Rinkai Line",
+      "url": "https://ja.wikipedia.org/wiki/TOYOTA_ARENA_TOKYO"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Toyota's property arm proposed the arena in 2020 for the land left by the Palette Town complex. Construction began in July 2023 and the doors opened on 3 October 2025, giving Alvark Tokyo a permanent home.",
+      "zh": "豐田旗下不動產公司2020年提出在Palette Town舊址興建球館。2023年7月動工、2025年10月3日開幕，東京Alvark從此有了固定的家。"
+    },
+    "architecture": {
+      "en": "Instead of a horseshoe built around a concert stage, the seating forms an oval designed for sport sightlines. Basketball capacity is about 10,000, with a box-shaped centre scoreboard and two tiers of ribbon screens.",
+      "zh": "看台不採配合演唱會舞台的U字形，而是以觀賽視線為主的橢圓形。籃球容量約10,000人，配置箱型中央螢幕與雙層環場燈帶。"
+    },
+    "moments": {
+      "en": "Opening night in October 2025 began the arena's first B.League season. A year later it became a two-club house as Sun Rockers Shibuya joined, and volleyball's Tokyo Great Bears also bring selected matches.",
+      "zh": "2025年10月開幕展開球館的首個B聯盟球季。一年後澀谷Sunrockers加入，成為雙主隊球館，排球東京Great Bears也排入部分賽事。"
+    },
+    "homeTeam": {
+      "en": "Alvark Tokyo, back-to-back B.League champions in 2018 and 2019, are the primary tenant. The Sun Rockers co-use the building from 2026–27.",
+      "zh": "2018、2019年完成B聯盟二連霸的東京Alvark是主要使用球隊。澀谷Sunrockers自2026–27季起共同使用。"
+    },
+    "visiting": {
+      "en": "Walk about four minutes from Aomi station on the Yurikamome line or six from Tokyo Teleport on the Rinkai line. With two home clubs, check which team is hosting before buying merchandise or finding your cheering side.",
+      "zh": "百合海鷗線青海站步行約4分鐘，臨海線東京電訊站約6分鐘。兩隊共用球館，購買周邊或找應援區前先確認當天主場球隊。"
+    }
+  }
+}

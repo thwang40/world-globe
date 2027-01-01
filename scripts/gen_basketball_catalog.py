@@ -67,7 +67,7 @@ NBA_ARENAS = [
     ("nba-lca", "Little Caesars Arena", "Little Caesars Arena", "Detroit", "底特律", "US", 2017, 20332, "Little Caesars Arena"),
     ("nba-msg", "Madison Square Garden", "麥迪遜廣場花園", "New York", "紐約", "US", 1968, 19812, "Madison Square Garden"),
     ("nba-moda", "Moda Center", "Moda Center", "Portland", "波特蘭", "US", 1995, 19411, "Moda Center"),
-    ("nba-footprint", "Footprint Center", "Mortgage Matchup Center", "Phoenix", "鳳凰城", "US", 1992, 17071, "Footprint Center"),
+    ("nba-footprint", "Mortgage Matchup Center", "Mortgage Matchup Center", "Phoenix", "鳳凰城", "US", 1992, 17071, "Mortgage Matchup Center"),
     ("nba-paycom", "Paycom Center", "Paycom Center", "Oklahoma City", "奧克拉荷馬市", "US", 2002, 18203, "Paycom Center"),
     ("nba-rocket", "Rocket Arena", "Rocket Arena", "Cleveland", "克里夫蘭", "US", 1994, 19432, "Rocket Mortgage FieldHouse"),
     ("nba-scotiabank", "Scotiabank Arena", "Scotiabank Arena", "Toronto", "多倫多", "CA", 1999, 19800, "Scotiabank Arena"),
@@ -78,7 +78,7 @@ NBA_ARENAS = [
     ("nba-td", "TD Garden", "TD Garden", "Boston", "波士頓", "US", 1995, 19156, "TD Garden"),
     ("nba-toyota-hou", "Toyota Center", "Toyota Center", "Houston", "休士頓", "US", 2003, 18055, "Toyota Center"),
     ("nba-united", "United Center", "United Center", "Chicago", "芝加哥", "US", 1994, 20917, "United Center"),
-    ("nba-wells", "Wells Fargo Center", "Xfinity Mobile Arena", "Philadelphia", "費城", "US", 1996, 20007, "Wells Fargo Center (Philadelphia)"),
+    ("nba-wells", "Xfinity Mobile Arena", "Xfinity Mobile Arena", "Philadelphia", "費城", "US", 1996, 20007, "Xfinity Mobile Arena"),
 ]
 for aid, name, name_zh, city, city_zh, country, opened, cap, wiki in NBA_ARENAS:
     arena(
@@ -135,16 +135,16 @@ for tid, name, name_zh, conf, sid in nba_rows:
 arena(
     "tpbl-taichung",
     "TPBL",
-    "Taichung Intercontinental Basketball Stadium",
-    "Taichung Intercontinental Basketball Stadium",
-    "臺中洲際籃球館",
+    "Taichung Intercontinental Mini Egg",
+    "Taichung Intercontinental Mini Egg",
+    "臺中洲際迷你蛋",
     "Taichung",
     "臺中",
     "TW",
-    2006,
-    16000,
-    intro_en="Taichung Intercontinental Basketball Stadium hosts TPBL games including the Formosa Dreamers’ home games in the 2026–27 season.",
-    intro_zh="臺中洲際籃球館在 2026–27 季是 TPBL 賽事場地，也是福爾摩沙夢想家的主場。",
+    2017,
+    3000,
+    intro_en="The Taichung Intercontinental Mini Egg (multipurpose hall on the third floor of the Intercontinental Baseball Creative Park) opened in July 2017 with about 3,000 seats. In the 2026–27 TPBL season the Formosa Dreamers play their home games here.",
+    intro_zh="臺中洲際迷你蛋位於洲際棒球文創園區三樓多功能館，2017年7月啟用，約3,000席。2026–27季TPBL福爾摩沙夢想家主場在此舉行。",
 )
 arena(
     "tpbl-hsinchu",
@@ -251,7 +251,7 @@ arena(
     1993,
     15000,
     intro_en="Taoyuan Arena is the Taoyuan Pauian Pilots’ P. LEAGUE+ home; the club has also used venues such as Banqiao for selected games.",
-    intro_zh="桃園體育館是 P. LEAGUE+ 桃園璏園領航猿主場；球隊部分賽事也曾使用板橋等場館。",
+    intro_zh="桃園體育館是 P. LEAGUE+ 桃園璞園領航猿主場；球隊部分賽事也曾使用板橋等場館。",
 )
 arena(
     "plg-hsinchu",
@@ -282,7 +282,7 @@ arena(
     intro_zh="成大中正堂是 PLG 台鋼獵鷹主場據點，部分賽事也使用高雄鳳山體育館。",
 )
 team("plg-braves", "PLG", "Taipei Fubon Braves", "臺北富邦勇士", "plg-heping")
-team("plg-pilots", "PLG", "Taoyuan Pauian Pilots", "桃園璏園領航猿", "plg-taoyuan")
+team("plg-pilots", "PLG", "Taoyuan Pauian Pilots", "桃園璞園領航猿", "plg-taoyuan")
 team("plg-ark", "PLG", "Yankey Ark", "洋基工程方舟", "plg-hsinchu")
 team("plg-ghosthawks", "PLG", "TSG GhostHawks", "台鋼獵鷹", "plg-ncku")
 

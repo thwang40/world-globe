@@ -1,0 +1,53 @@
+{
+  "stadiumId": "el-adidas",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adidas_Arena",
+    "https://en.wikipedia.org/wiki/Paris_Basketball",
+    "https://en.wikipedia.org/wiki/2026–27_EuroLeague",
+    "https://en.wikipedia.org/wiki/Porte_de_la_Chapelle_station"
+  ],
+  "claims": [
+    {
+      "text": "Adidas Arena in Porte de la Chapelle was inaugurated on 11 February 2024 with Paris beating Saint-Quentin 87-65",
+      "url": "https://en.wikipedia.org/wiki/Adidas_Arena"
+    },
+    {
+      "text": "It has 8,000 seats for sport and 9,000 for concerts, plus two community gymnasiums",
+      "url": "https://en.wikipedia.org/wiki/Adidas_Arena"
+    },
+    {
+      "text": "Paris won the 2024 EuroCup and the 2025 French league and cup",
+      "url": "https://en.wikipedia.org/wiki/Paris_Basketball"
+    },
+    {
+      "text": "Paris list Adidas Arena and Accor Arena for the 2026-27 EuroLeague",
+      "url": "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
+    },
+    {
+      "text": "Porte de la Chapelle is on Paris Métro line 12",
+      "url": "https://en.wikipedia.org/wiki/Porte_de_la_Chapelle_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Known during planning as Paris Arena II, the hall rose in the 18th arrondissement as part of the 2024 Olympic programme. It was inaugurated in February 2024 with a league game in which Paris Basketball beat Saint-Quentin 87–65.",
+      "zh": "本館籌建期稱Paris Arena II，是2024年奧運建設的一環，落腳巴黎18區。2024年2月以聯賽揭幕，巴黎籃球隊87比65擊敗聖康坦。"
+    },
+    "architecture": {
+      "en": "The modular house by SCAU and NP2F holds 8,000 for sport and 9,000 for shows. Two gymnasiums inside the project are set aside for local clubs and residents.",
+      "zh": "SCAU與NP2F設計的模組化場館，體育賽事8,000席、演出可達9,000人。建案另含兩座供在地社團與居民使用的體育館。"
+    },
+    "moments": {
+      "en": "The arena was an Olympic site in the summer of 2024, months after it opened. That autumn it began hosting EuroLeague nights, and in the first season Paris reached the playoffs through the play-in.",
+      "zh": "啟用僅數月，這裡就在2024年夏天成為奧運賽場。同年秋天迎來歐洲聯賽，巴黎隊首季即透過附加賽打進季後賽。"
+    },
+    "homeTeam": {
+      "en": "Paris Basketball, founded only in 2018, won the EuroCup in 2024 and a French league and cup double in 2025. The club also lists Accor Arena as a second EuroLeague venue for 2026–27.",
+      "zh": "巴黎籃球隊2018年才成立，2024年就拿下EuroCup，2025年再奪法國聯賽與盃賽雙冠。2026–27季歐洲聯賽另將Accor Arena列為第二場地。"
+    },
+    "visiting": {
+      "en": "Take Métro line 12 to Porte de la Chapelle on the northern edge of Paris. Check your ticket, because some bigger fixtures move to Accor Arena in Bercy on the other side of the city.",
+      "zh": "搭巴黎地鐵12號線至市區北緣的Porte de la Chapelle站。部分大場面改在城市另一端的貝爾西Accor Arena，出發前請核對票面。"
+    }
+  }
+}

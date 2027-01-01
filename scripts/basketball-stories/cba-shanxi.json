@@ -1,0 +1,46 @@
+{
+  "stadiumId": "cba-shanxi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Shanxi Sports Centre Gymnasium (https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+    },
+    {
+      "text": "CBA venue",
+      "url": "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+    },
+    {
+      "text": "Capacity 10000",
+      "url": "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+    },
+    {
+      "text": "Home: Shanxi Loongs",
+      "url": "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Shanxi Sports Centre Gymnasium hosts CBA basketball in Taiyuan.",
+      "zh": "山西體育中心位於太原，舉辦CBA賽事。"
+    },
+    "architecture": {
+      "en": "Shanxi Sports Centre Gymnasium seats about 10,000 for basketball.",
+      "zh": "山西體育中心籃球賽事座位約10,000席。"
+    },
+    "moments": {
+      "en": "Shanxi Sports Centre Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "山西體育中心依聯盟賽程舉行CBA例行賽。"
+    },
+    "homeTeam": {
+      "en": "Shanxi Loongs list Shanxi Sports Centre Gymnasium as a home venue in the CBA.",
+      "zh": "山西猛龍在CBA以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Taiyuan.",
+      "zh": "館址在太原。"
+    }
+  }
+}

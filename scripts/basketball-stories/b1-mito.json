@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-mito",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adastria_Mito_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Adastria Mito Arena (https://en.wikipedia.org/wiki/Adastria_Mito_Arena)",
+      "url": "https://en.wikipedia.org/wiki/Adastria_Mito_Arena"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Adastria_Mito_Arena"
+    },
+    {
+      "text": "Capacity 5000",
+      "url": "https://en.wikipedia.org/wiki/Adastria_Mito_Arena"
+    },
+    {
+      "text": "Home: Ibaraki Robots",
+      "url": "https://en.wikipedia.org/wiki/Adastria_Mito_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Adastria Mito Arena hosts B.PREMIER basketball in Mito.",
+      "zh": "Adastria Mito Arena位於水戶，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Adastria Mito Arena seats about 5,000 for basketball.",
+      "zh": "Adastria Mito Arena籃球賽事座位約5,000席。"
+    },
+    "moments": {
+      "en": "Adastria Mito Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "Adastria Mito Arena依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Ibaraki Robots list Adastria Mito Arena as a home venue in the B.PREMIER.",
+      "zh": "茨城機器人在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Mito.",
+      "zh": "館址在水戶。"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "kbl-ulsan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dongchun_Gymnasium",
+    "https://ko.wikipedia.org/wiki/동천체육관",
+    "https://ko.wikipedia.org/wiki/울산_현대모비스_피버스"
+  ],
+  "claims": [
+    {
+      "text": "Dongchun Gymnasium is in Jung District, Ulsan, and opened in January 2001 after construction setbacks",
+      "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
+    },
+    {
+      "text": "Work began in August 1991, was halted in March 1996 over leaks and cracks, resumed in February 1999 and finished in August 2000",
+      "url": "https://ko.wikipedia.org/wiki/동천체육관"
+    },
+    {
+      "text": "Its Teflon ceiling admits natural light",
+      "url": "https://ko.wikipedia.org/wiki/동천체육관"
+    },
+    {
+      "text": "Hyundai Mobis Phoebus have used it since 2001 and have seven championship-series titles",
+      "url": "https://ko.wikipedia.org/wiki/울산_현대모비스_피버스"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Dongchun had a troubled birth: work started in 1991 but was stopped in 1996 at about 70 percent after leaks and floor cracks. Rebuilding resumed in 1999, and the hall opened in January 2001 just as Mobis settled in Ulsan.",
+      "zh": "東川體育館誕生過程波折：1991年開工，1996年因漏水與地板龜裂，在進度約七成時被勒令停工。1999年復工，2001年1月啟用，正好迎接遷入蔚山的摩比斯球團。"
+    },
+    "architecture": {
+      "en": "A Teflon roof membrane lets daylight into the hall, which makes it one of the brighter gyms in Korean basketball. Seating for games is counted at 5,535, and the grounds include a futsal pitch and foot-volleyball courts.",
+      "zh": "屋頂採用可透光的鐵氟龍材質，讓自然光灑進館內，是韓國籃球採光出色的球館之一。比賽座位以5,535席計，園區另設五人制足球場與足排球場。"
+    },
+    "moments": {
+      "en": "The franchise that plays here holds seven KBL championship-series wins, including 2006–07, 2009–10 and 2018–19. Three straight titles from 2012–13 to 2014–15 defined the Dongchun era.",
+      "zh": "主隊握有七座KBL總冠軍，包括2006–07、2009–10與2018–19季。其中2012–13至2014–15的三連霸，定義了東川時代。"
+    },
+    "homeTeam": {
+      "en": "Ulsan Hyundai Mobis Phoebus trace their roots to the Kia company side founded in 1986 and won the KBL's inaugural 1997 championship as Busan Kia. Ulsan has been their base since 2001.",
+      "zh": "蔚山現代摩比斯的根源是1986年成立的起亞實業隊，並以釜山起亞之名拿下1997年KBL元年總冠軍。2001年起定居蔚山。"
+    },
+    "visiting": {
+      "en": "The gymnasium is in Namoe-dong, Jung District, north of the Taehwa River. Ulsan has no metro, so plan on a city bus or taxi and leave extra time for the post-game rush from the car parks.",
+      "zh": "球館位於蔚山中區南外洞、太和江以北。蔚山沒有地鐵，請以市公車或計程車前往，賽後停車場散場需多留一些時間。"
+    }
+  }
+}

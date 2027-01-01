@@ -1,0 +1,52 @@
+{
+  "stadiumId": "kbl-changwon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Changwon_Gymnasium",
+    "https://ko.wikipedia.org/wiki/창원실내체육관",
+    "https://ko.wikipedia.org/wiki/창원_LG_세이커스"
+  ],
+  "claims": [
+    {
+      "text": "Changwon Gymnasium is the home arena of the Changwon LG Sakers",
+      "url": "https://en.wikipedia.org/wiki/Changwon_Gymnasium"
+    },
+    {
+      "text": "The arena stands at 450 Wonidae-ro, Seongsan District, inside Changwon Sports Park, and holds 6,000",
+      "url": "https://ko.wikipedia.org/wiki/창원실내체육관"
+    },
+    {
+      "text": "More than 7,500 spectators attended LG v Busan KT on 31 December 2018",
+      "url": "https://ko.wikipedia.org/wiki/창원실내체육관"
+    },
+    {
+      "text": "LG won their first KBL championship in 2024-25 after a seven-game final against SK",
+      "url": "https://ko.wikipedia.org/wiki/창원_LG_세이커스"
+    },
+    {
+      "text": "LG finished first in the 2025-26 regular season",
+      "url": "https://ko.wikipedia.org/wiki/창원_LG_세이커스"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Changwon Gymnasium opened in 1996 inside the Changwon Sports Park and was ready when the KBL launched the following year with LG among its clubs. The Sakers are the only team from that start to have changed neither name nor home city.",
+      "zh": "昌原體育館1996年於昌原體育公園啟用，隔年KBL開打時正好迎來LG這支創始球隊。獵隼隊是創始以來唯一隊名與連高地都沒換過的球團。"
+    },
+    "architecture": {
+      "en": "The hall holds 6,000 around the main court, with a basement practice floor used for badminton. Its gross floor area is about 14,100 square metres, compact enough to keep the upper rows close to the action.",
+      "zh": "主場地周圍設6,000席，地下1樓另有作為羽球場的輔助場地。總樓地板面積約14,100平方公尺，量體緊湊，上層座位離球場不遠。"
+    },
+    "moments": {
+      "en": "A New Year's Eve game against Busan KT in 2018 drew more than 7,500, well beyond the seated figure. The biggest prize arrived in 2024–25, when LG survived a seven-game final with Seoul SK for the club's first championship.",
+      "zh": "2018年除夕對釜山KT一戰湧入超過7,500人，遠超過座位數。最大的榮耀在2024–25季到來，LG與首爾SK鏖戰七場，拿下隊史首座總冠軍。"
+    },
+    "homeTeam": {
+      "en": "The Changwon LG Sakers followed that first title by finishing top of the 2025–26 regular season. Home crowds have long been a point of pride, with the club leading league attendance for seven straight seasons from 1997–98.",
+      "zh": "昌原LG奪冠後，2025–26季又拿下例行賽第一。主場人氣向來是球隊招牌，從1997–98季起連續七季高居聯盟觀眾人數之首。"
+    },
+    "visiting": {
+      "en": "The address is 450 Wonidae-ro in Seongsan District, within the Changwon Sports Park. The main stadium next door is a useful landmark for drivers and taxi riders arriving from elsewhere in South Gyeongsang.",
+      "zh": "地址為昌原市城山區元伊大路450號，位於昌原體育公園內。從慶尚南道其他城市開車或搭計程車前來，可用一旁的主運動場當地標。"
+    }
+  }
+}

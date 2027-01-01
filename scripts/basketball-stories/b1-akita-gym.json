@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-akita-gym",
+  "sources": [
+    "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
+  ],
+  "claims": [
+    {
+      "text": "CNA Arena Akita (https://en.wikipedia.org/wiki/CNA_Arena_Akita)",
+      "url": "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
+    },
+    {
+      "text": "Capacity 5000",
+      "url": "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
+    },
+    {
+      "text": "Home: Akita Northern Happinets",
+      "url": "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "CNA Arena Akita hosts B.PREMIER basketball in Akita.",
+      "zh": "CNA Arena Akita位於秋田，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "CNA Arena Akita seats about 5,000 for basketball.",
+      "zh": "CNA Arena Akita籃球賽事座位約5,000席。"
+    },
+    "moments": {
+      "en": "CNA Arena Akita hosts B.League regular-season games per the league schedule.",
+      "zh": "CNA Arena Akita依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Akita Northern Happinets list CNA Arena Akita as a home venue in the B.PREMIER.",
+      "zh": "秋田北部快船在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Akita.",
+      "zh": "館址在秋田。"
+    }
+  }
+}

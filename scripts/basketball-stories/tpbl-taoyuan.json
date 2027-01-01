@@ -1,0 +1,47 @@
+{
+  "stadiumId": "tpbl-taoyuan",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8",
+    "https://leopards.tpbl.basketball/about"
+  ],
+  "claims": [
+    {
+      "text": "1993年啟用",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8"
+    },
+    {
+      "text": "容量15,000",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8"
+    },
+    {
+      "text": "桃園台啤永豐雲豹主場為桃園體育館",
+      "url": "https://leopards.tpbl.basketball/about"
+    },
+    {
+      "text": "機場捷運A19體育園區站",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Taoyuan Arena opened in 1993 in the Taoyuan sports park. The TPBL Taoyuan Taiwan Beer Leopards play home games in the municipal bowl.",
+      "zh": "桃園體育館1993年在桃園體育園區啟用。TPBL桃園台啤永豐雲豹主場在此。"
+    },
+    "architecture": {
+      "en": "The arena holds about 15,000 spectators under an indoor roof.",
+      "zh": "桃園體育館籃球賽事座位約15,000席。"
+    },
+    "moments": {
+      "en": "TPBL lists regular-season home dates for the Leopards on the league schedule.",
+      "zh": "TPBL例行賽依聯盟公布之雲豹主場檔期在此舉行。"
+    },
+    "homeTeam": {
+      "en": "TPBL lists the Taoyuan Taiwan Beer Leopards with Taoyuan Arena as their home venue.",
+      "zh": "TPBL桃園台啤永豐雲豹官方列桃園體育館為主場館。"
+    },
+    "visiting": {
+      "en": "Taoyuan Airport MRT A19 Taoyuan Sports Park Station is the nearest rail stop; local buses also serve Zhongshan Road frontage.",
+      "zh": "桃園機場捷運A19體育園區站為最近捷運站；中山路沿線亦有公車。"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-ota",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ota_City_General_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Ota City General Gymnasium (https://en.wikipedia.org/wiki/Ota_City_General_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Ota_City_General_Gymnasium"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Ota_City_General_Gymnasium"
+    },
+    {
+      "text": "Capacity 5000",
+      "url": "https://en.wikipedia.org/wiki/Ota_City_General_Gymnasium"
+    },
+    {
+      "text": "Home: Gunma Crane Thunders",
+      "url": "https://en.wikipedia.org/wiki/Ota_City_General_Gymnasium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ota City General Gymnasium hosts B.PREMIER basketball in Ota.",
+      "zh": "太田市立體育館位於太田，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Ota City General Gymnasium seats about 5,000 for basketball.",
+      "zh": "太田市立體育館籃球賽事座位約5,000席。"
+    },
+    "moments": {
+      "en": "Ota City General Gymnasium hosts B.League regular-season games per the league schedule.",
+      "zh": "太田市立體育館依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Gunma Crane Thunders list Ota City General Gymnasium as a home venue in the B.PREMIER.",
+      "zh": "群馬起重機雷電在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Ota.",
+      "zh": "館址在太田。"
+    }
+  }
+}

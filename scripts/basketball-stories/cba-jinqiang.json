@@ -1,0 +1,46 @@
+{
+  "stadiumId": "cba-jinqiang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+  ],
+  "claims": [
+    {
+      "text": "Jinqiang International Event Center (https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center)",
+      "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+    },
+    {
+      "text": "CBA venue",
+      "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+    },
+    {
+      "text": "Capacity 15000",
+      "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+    },
+    {
+      "text": "Home: Sichuan Blue Whales",
+      "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Jinqiang International Event Center hosts CBA basketball in Chengdu.",
+      "zh": "金強國際賽事中心位於成都，舉辦CBA賽事。"
+    },
+    "architecture": {
+      "en": "Jinqiang International Event Center seats about 15,000 for basketball.",
+      "zh": "金強國際賽事中心籃球賽事座位約15,000席。"
+    },
+    "moments": {
+      "en": "Jinqiang International Event Center hosts CBA regular-season games per the league schedule.",
+      "zh": "金強國際賽事中心依聯盟賽程舉行CBA例行賽。"
+    },
+    "homeTeam": {
+      "en": "Sichuan Blue Whales list Jinqiang International Event Center as a home venue in the CBA.",
+      "zh": "四川鯨魚在CBA以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Chengdu.",
+      "zh": "館址在成都。"
+    }
+  }
+}

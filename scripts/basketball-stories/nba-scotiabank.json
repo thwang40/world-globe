@@ -1,0 +1,64 @@
+{
+  "stadiumId": "nba-scotiabank",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Scotiabank_Arena",
+    "https://en.wikipedia.org/wiki/Kawhi_Leonard",
+    "https://en.wikipedia.org/wiki/Scottie_Barnes"
+  ],
+  "claims": [
+    {
+      "text": "Built around the 1941 Toronto Postal Delivery Building; Raptors ownership bought it in December 1994; Maple Leaf Gardens Ltd. acquired Raptors and unfinished arena in 1998; opened 19 February 1999 as Air Canada Centre; renamed 1 July 2018",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    },
+    {
+      "text": "Retains Art Deco limestone facades with 13 bas-reliefs by Louis Temporale; Maple Leaf Square crowds nicknamed Jurassic Park; 19,800 basketball seats listed in catalog",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    },
+    {
+      "text": "First Raptors game 21 February 1999 won 102-87 over Vancouver; 2016 All-Star Game first outside the US; 2019 Finals Games 1, 2 and 5",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    },
+    {
+      "text": "Kawhi Leonard Game 7 buzzer-beater beat Philadelphia 92-90 in 2019",
+      "url": "https://en.wikipedia.org/wiki/Kawhi_Leonard"
+    },
+    {
+      "text": "Leonard traded back to the Raptors in 2026",
+      "url": "https://en.wikipedia.org/wiki/Kawhi_Leonard"
+    },
+    {
+      "text": "Scottie Barnes plays for the Raptors",
+      "url": "https://en.wikipedia.org/wiki/Scottie_Barnes"
+    },
+    {
+      "text": "Maple Leafs share the arena; Raptors played 2020-21 in Tampa",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    },
+    {
+      "text": "Connected to Union Station rail, subway and regional bus services and the PATH",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The arena grew out of the Toronto Postal Delivery Building, a 1941 mail terminal beside Union Station that had sat idle after Canada Post moved out. The expansion Raptors bought it in late 1994, and the Maple Leafs’ parent company took over the team and the half-built project in 1998. It opened as Air Canada Centre in February 1999 and took the Scotiabank name in 2018.",
+      "zh": "球館前身是1941年建成、緊鄰Union Station的多倫多郵政分送大樓，郵局遷出後一度閒置。擴編球隊暴龍在1994年底買下，1998年楓葉隊母公司接手球隊與蓋到一半的工程。1999年2月以Air Canada Centre之名啟用，2018年改冠Scotiabank。"
+    },
+    "architecture": {
+      "en": "Builders kept the postal building’s Art Deco limestone walls on the Bay Street and Lake Shore sides and tucked a modern bowl behind them. Thirteen bas-relief carvings by Louis Temporale still trace the history of Canadian communication and transport. Outside the west end, Maple Leaf Square’s big screen draws the playoff crowds known as “Jurassic Park.”",
+      "zh": "施工時保留郵政大樓面向Bay Street與Lake Shore的裝飾藝術石灰岩立面，在後方嵌入現代看台。Louis Temporale的13幅浮雕仍訴說加拿大通訊與運輸的歷史。西側Maple Leaf Square的大螢幕，季後賽期間聚集被稱為「侏羅紀公園」的人潮。"
+    },
+    "moments": {
+      "en": "Kawhi Leonard’s Game 7 buzzer-beater against Philadelphia bounced on the rim four times on 12 May 2019 before dropping for a 92–90 win. The Raptors went on to host Games 1, 2 and 5 of the Finals and win their first title in Oakland. In 2016 the building staged the first NBA All-Star Game held outside the United States.",
+      "zh": "2019年5月12日第七戰，雷納德底線壓哨球在籃框上彈了四下落袋，以92比90淘汰76人。暴龍隨後在此舉行總決賽第一、二、五戰，最終在奧克蘭拿下隊史首冠。2016年這裡也舉辦首場在美國境外舉行的NBA明星賽。"
+    },
+    "homeTeam": {
+      "en": "The Toronto Raptors have been the NBA’s lone Canadian franchise since the Grizzlies left Vancouver. Leonard returned by trade in 2026, joining Scottie Barnes on a roster chasing a second banner. The Maple Leafs share the arena, and the team spent 2020–21 in Tampa during the pandemic.",
+      "zh": "灰熊離開溫哥華後，多倫多暴龍一直是NBA唯一的加拿大球隊。雷納德2026年經交易回歸，與Scottie Barnes聯手追逐第二面冠軍旗。球館與楓葉隊共用，疫情期間暴龍2020–21球季曾暫遷坦帕。"
+    },
+    "visiting": {
+      "en": "Scotiabank Arena connects directly to Union Station, with GO Transit commuter trains, VIA Rail and the TTC subway all under one roof. The indoor PATH network also connects the arena with much of the downtown core.",
+      "zh": "球館與Union Station直接相連，GO通勤列車、VIA Rail鐵路與TTC地鐵都匯集於此。室內PATH步道網通往金融區各棟大樓，不必走到街面就能抵達。"
+    }
+  }
+}

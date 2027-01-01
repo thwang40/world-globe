@@ -1,0 +1,55 @@
+{
+  "stadiumId": "nbl-adelaide",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre",
+    "https://en.wikipedia.org/wiki/Adelaide_36ers"
+  ],
+  "claims": [
+    {
+      "text": "The Adelaide Entertainment Centre was officially opened on 20 July 1991 by Premier John Bannon",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    },
+    {
+      "text": "The main arena has an 85 metre clear span with eight roof trusses weighing 216 tonnes",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    },
+    {
+      "text": "The 36ers made the venue their home in 2019 and drew a record 10,044 on 2 January 2026",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    },
+    {
+      "text": "Sports mode holds about 10,000 and the maximum capacity is 11,300",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    },
+    {
+      "text": "Bowden railway station is about a minute's walk from the main entrance",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    },
+    {
+      "text": "The 36ers have won four NBL championships",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_36ers"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The state government commissioned the centre because Apollo Stadium, with room for only 3,500, was losing touring acts to other cities. Premier John Bannon opened it in July 1991, and the 36ers finally moved across in 2019.",
+      "zh": "僅能容納3,500人的阿波羅體育館留不住巡迴演出，州政府因此興建本館。1991年7月由州長班農主持啟用，36人隊則到2019年才正式遷入。"
+    },
+    "architecture": {
+      "en": "An 85-metre clear span carried on eight steel trusses keeps the bowl free of columns. The headline capacity is about 12,000, but basketball is usually set for around 10,000, and a 2010 upgrade costing A$52 million added a new entry and theatre space.",
+      "zh": "八組鋼桁架撐起85公尺的無柱跨距，看台視線不受遮擋。名目容量約12,000人，籃球模式通常約10,000人；2010年耗資5,200萬澳元的翻修則增建新入口與劇場空間。"
+    },
+    "moments": {
+      "en": "On 2 January 2026, a crowd of 10,044 watched the 36ers meet the Sydney Kings, the club's best home attendance. Netball has its own landmark here too, with the Thunderbirds winning the 2024 Super Netball grand final before 9,694.",
+      "zh": "2026年1月2日對雪梨國王一役吸引10,044人，刷新36人隊主場紀錄。籃網球也在此留名，雷鳥隊2024年在9,694人面前奪下超級籃網球聯賽總冠軍。"
+    },
+    "homeTeam": {
+      "en": "The Adelaide 36ers are South Australia's only NBL club and hold four league championships. Their move from the purpose-built basketball arena at Findon roughly matched the venue to surging ticket demand.",
+      "zh": "阿德雷德36人是南澳唯一的NBL球隊，握有四座聯盟冠軍。球隊從原本的專用籃球館搬來，讓場地規模跟上大增的購票需求。"
+    },
+    "visiting": {
+      "en": "The centre sits on Port Road in Hindmarsh, just north-west of the city. Bowden station is about a minute from the main doors, trams run free to and from the centre of town, and on-site parking is charged on event nights.",
+      "zh": "場館位於市中心西北方辛馬許區的港口路上。鮑登車站步行約一分鐘可達正門，往返市區的電車免費，活動當天館內停車場另行收費。"
+    }
+  }
+}

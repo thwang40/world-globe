@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-mikawa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
+  ],
+  "claims": [
+    {
+      "text": "Wing Arena Kariya (https://en.wikipedia.org/wiki/Wing_Arena_Kariya)",
+      "url": "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
+    },
+    {
+      "text": "Capacity 2376",
+      "url": "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
+    },
+    {
+      "text": "Home: SeaHorses Mikawa",
+      "url": "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Wing Arena Kariya hosts B.PREMIER basketball in Kariya.",
+      "zh": "Wing Arena Kariya位於刈谷，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Wing Arena Kariya seats about 2,376 for basketball.",
+      "zh": "Wing Arena Kariya籃球賽事座位約2,376席。"
+    },
+    "moments": {
+      "en": "Wing Arena Kariya hosts B.League regular-season games per the league schedule.",
+      "zh": "Wing Arena Kariya依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "SeaHorses Mikawa list Wing Arena Kariya as a home venue in the B.PREMIER.",
+      "zh": "三河海馬在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Kariya.",
+      "zh": "館址在刈谷。"
+    }
+  }
+}

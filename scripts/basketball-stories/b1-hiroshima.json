@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-hiroshima",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+  ],
+  "claims": [
+    {
+      "text": "Hiroshima Sun Plaza (https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza)",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+    },
+    {
+      "text": "Capacity 6052",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+    },
+    {
+      "text": "Home: Hiroshima Dragonflies",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Hiroshima Sun Plaza hosts B.PREMIER basketball in Hiroshima.",
+      "zh": "廣島 Sun Plaza位於廣島，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Hiroshima Sun Plaza seats about 6,052 for basketball.",
+      "zh": "廣島 Sun Plaza籃球賽事座位約6,052席。"
+    },
+    "moments": {
+      "en": "Hiroshima Sun Plaza hosts B.League regular-season games per the league schedule.",
+      "zh": "廣島 Sun Plaza依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Hiroshima Dragonflies list Hiroshima Sun Plaza as a home venue in the B.PREMIER.",
+      "zh": "廣島蜻蜓在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Hiroshima.",
+      "zh": "館址在廣島。"
+    }
+  }
+}

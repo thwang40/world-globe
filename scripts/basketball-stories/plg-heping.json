@@ -1,0 +1,48 @@
+{
+  "stadiumId": "plg-heping",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%92%8C%E5%B9%B3%E7%B1%83%E7%90%83%E9%A4%A8",
+    "https://www.tpehpbasketball.com.tw/zh_TW/trafficStadium",
+    "https://pleagueofficial.com/team/1"
+  ],
+  "claims": [
+    {
+      "text": "2017年6月8日啟用",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%92%8C%E5%B9%B3%E7%B1%83%E7%90%83%E9%A4%A8"
+    },
+    {
+      "text": "臺北富邦勇士主場館列和平籃球館",
+      "url": "https://pleagueofficial.com/team/1"
+    },
+    {
+      "text": "文湖線科技大樓站步行約10至12分鐘",
+      "url": "https://www.tpehpbasketball.com.tw/zh_TW/trafficStadium"
+    },
+    {
+      "text": "地址臺北市大安區敦南街76巷28號",
+      "url": "https://www.tpehpbasketball.com.tw/zh_TW/trafficStadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Taipei Heping Basketball Gymnasium opened on 8 June 2017. P.League+ schedules the Taipei Fubon Braves for home games in the same city-owned hall when the arena is on their calendar.",
+      "zh": "臺北和平籃球館2017年6月8日啟用。P.League+臺北富邦勇士主場賽事亦在這座市立館舉行。"
+    },
+    "architecture": {
+      "en": "Basketball capacity is 5,000 seats in the main bowl with auxiliary warmup courts below grade.",
+      "zh": "主場館籃球容量5,000席，地下另有暖身場。"
+    },
+    "moments": {
+      "en": "Universiade basketball in 2017 and later national-team qualifiers occupied the floor before P.League+ added regular-season dates.",
+      "zh": "2017年世大運籃球與後續國家隊資格賽曾使用此地。P.League+例行賽後亦排入固定檔期。"
+    },
+    "homeTeam": {
+      "en": "P.League+ lists the Taipei Fubon Braves with Heping Basketball Gymnasium as a home venue.",
+      "zh": "P.League+臺北富邦勇士官方資料列和平籃球館為主場館。"
+    },
+    "visiting": {
+      "en": "Use MRT Wenhu Line Technology Building Station and walk about ten to twelve minutes via Fuxing South Road and Xinyi Road Section 3. Buses 237, 295, and 298 stop at Da-an Sports Center.",
+      "zh": "捷運文湖線科技大樓站下車，沿復興南路、辛亥路三段步行約10至12分鐘。公車237、295、298至大安運動中心站。"
+    }
+  }
+}

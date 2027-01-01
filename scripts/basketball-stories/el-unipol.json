@@ -1,0 +1,52 @@
+{
+  "stadiumId": "el-unipol",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Forum_di_Milano",
+    "https://en.wikipedia.org/wiki/2014_Euroleague_Final_Four",
+    "https://en.wikipedia.org/wiki/Assago_Milanofiori_Forum_(Milan_Metro)"
+  ],
+  "claims": [
+    {
+      "text": "The Forum di Milano in Assago was opened on 26 October 1990 by the Cabassi family",
+      "url": "https://en.wikipedia.org/wiki/Forum_di_Milano"
+    },
+    {
+      "text": "It received the 1994 European Prize for Architecture for sports venues",
+      "url": "https://en.wikipedia.org/wiki/Forum_di_Milano"
+    },
+    {
+      "text": "Capacity rose from 11,500 to 12,700 for the 2014 Final Four, and it hosted 2026 Winter Olympics skating",
+      "url": "https://en.wikipedia.org/wiki/Forum_di_Milano"
+    },
+    {
+      "text": "Maccabi beat Real Madrid 98-86 in overtime in the 2014 final there",
+      "url": "https://en.wikipedia.org/wiki/2014_Euroleague_Final_Four"
+    },
+    {
+      "text": "Milanofiori Forum station on Metro Line 2 serves the arena",
+      "url": "https://en.wikipedia.org/wiki/Assago_Milanofiori_Forum_(Milan_Metro)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Giuseppe and Luca Cabassi opened the Forum in Assago in 1990, just outside Milan. It has since traded as FilaForum, DatchForum and Mediolanum Forum, with Unipol taking the name in 2024.",
+      "zh": "Cabassi父子1990年在米蘭近郊的阿薩戈啟用Forum。其後歷經FilaForum、DatchForum、Mediolanum Forum等名稱，2024年由Unipol冠名。"
+    },
+    "architecture": {
+      "en": "The 40,000-square-metre complex has four tiers and seats 12,700 for basketball, with more for standing concerts. Its design earned the 1994 European Prize for Architecture for sports venues.",
+      "zh": "占地40,000平方公尺的場館分四層看台，籃球12,700席，演唱會含站位可更多。其設計獲1994年歐洲運動場館建築獎。"
+    },
+    "moments": {
+      "en": "The 2014 EuroLeague Final Four here ended with Maccabi upsetting Real Madrid 98–86 in overtime. In February 2026 the building hosted Winter Olympic figure skating and short track.",
+      "zh": "2014年歐洲聯賽四強在此落幕，馬卡比延長賽以98比86爆冷擊敗皇馬。2026年2月又舉行冬奧花式滑冰與短道競速。"
+    },
+    "homeTeam": {
+      "en": "Olimpia Milano, Italy's most decorated club and currently sponsored as Armani, have played here since 1990. Both EuroLeague and Serie A games are staged on the Forum floor.",
+      "zh": "義大利戰功最彪炳的米蘭奧林匹亞自1990年起以此為家，目前冠名Armani。歐洲聯賽與義甲賽事都在Forum進行。"
+    },
+    "visiting": {
+      "en": "Ride Metro Line 2 (green) to Assago Milanofiori Forum, the southern end of that branch. The station gets very crowded after games, so buy your return ticket in advance.",
+      "zh": "搭地鐵2號綠線至支線南端的Assago Milanofiori Forum站。散場時車站十分擁擠，建議事先買好回程票。"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "stadiumId": "cba-nanjing",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nanjing_Youth_Olympic_Sports_Park_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Nanjing Youth Olympic Sports Park Arena (https://en.wikipedia.org/wiki/Nanjing_Youth_Olympic_Sports_Park_Arena)",
+      "url": "https://en.wikipedia.org/wiki/Nanjing_Youth_Olympic_Sports_Park_Arena"
+    },
+    {
+      "text": "CBA venue",
+      "url": "https://en.wikipedia.org/wiki/Nanjing_Youth_Olympic_Sports_Park_Arena"
+    },
+    {
+      "text": "Capacity 10000",
+      "url": "https://en.wikipedia.org/wiki/Nanjing_Youth_Olympic_Sports_Park_Arena"
+    },
+    {
+      "text": "Home: Nanjing Monkey Kings",
+      "url": "https://en.wikipedia.org/wiki/Nanjing_Youth_Olympic_Sports_Park_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Nanjing Youth Olympic Sports Park Arena hosts CBA basketball in Nanjing.",
+      "zh": "南京青奧體育公園位於南京，舉辦CBA賽事。"
+    },
+    "architecture": {
+      "en": "Nanjing Youth Olympic Sports Park Arena seats about 10,000 for basketball.",
+      "zh": "南京青奧體育公園籃球賽事座位約10,000席。"
+    },
+    "moments": {
+      "en": "Nanjing Youth Olympic Sports Park Arena hosts CBA regular-season games per the league schedule.",
+      "zh": "南京青奧體育公園依聯盟賽程舉行CBA例行賽。"
+    },
+    "homeTeam": {
+      "en": "Nanjing Monkey Kings list Nanjing Youth Olympic Sports Park Arena as a home venue in the CBA.",
+      "zh": "南京同曦在CBA以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Nanjing.",
+      "zh": "館址在南京。"
+    }
+  }
+}

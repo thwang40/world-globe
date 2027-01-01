@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-saga",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saga_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Saga Arena (https://en.wikipedia.org/wiki/Saga_Arena)",
+      "url": "https://en.wikipedia.org/wiki/Saga_Arena"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Saga_Arena"
+    },
+    {
+      "text": "Capacity 8400",
+      "url": "https://en.wikipedia.org/wiki/Saga_Arena"
+    },
+    {
+      "text": "Home: Saga Ballooners",
+      "url": "https://en.wikipedia.org/wiki/Saga_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Saga Arena hosts B.PREMIER basketball in Saga.",
+      "zh": "Saga Arena位於佐賀，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Saga Arena seats about 8,400 for basketball.",
+      "zh": "Saga Arena籃球賽事座位約8,400席。"
+    },
+    "moments": {
+      "en": "Saga Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "Saga Arena依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Saga Ballooners list Saga Arena as a home venue in the B.PREMIER.",
+      "zh": "佐賀氣球人在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Saga.",
+      "zh": "館址在佐賀。"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "plg-ncku",
+  "sources": [
+    "https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets",
+    "https://pleagueofficial.com/team/5",
+    "https://zh.wikipedia.org/wiki/%E6%88%90%E6%AF%85%E5%A4%A7%E5%AD%B8"
+  ],
+  "claims": [
+    {
+      "text": "台鋼獵鷹主場含成大中正堂",
+      "url": "https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets"
+    },
+    {
+      "text": "主場亦包含高雄鳳山體育館",
+      "url": "https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets"
+    },
+    {
+      "text": "成大中正堂地址臺南市東區大學路1號",
+      "url": "https://ticket-tsgghosthawks.tsgsports.tw/info/Tickets"
+    },
+    {
+      "text": "1973年啟用相關校史",
+      "url": "https://zh.wikipedia.org/wiki/%E6%88%90%E6%AF%85%E5%A4%A7%E5%AD%B8"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "National Cheng Kung University’s Chung Cheng Gym sits on the main NCKU campus in Tainan. P.League+ schedules TSG GhostHawks home dates here alongside games at Kaohsiung Fengshan Gymnasium.",
+      "zh": "成大中正堂在臺南成功大學校園內。P.League+台鋼獵鷹部分主場在此，另安排高雄鳳山體育館檔期。"
+    },
+    "architecture": {
+      "en": "The university hall seats about 3,000 for basketball layouts listed in the catalog.",
+      "zh": "成大中正堂籃球賽事座位約3,000席。"
+    },
+    "moments": {
+      "en": "UBA college finals and P.League+ regular-season games appear when the league publishes home dates at NCKU.",
+      "zh": "UBA大專賽與P.League+例行賽在聯盟公告成大檔期時舉行。"
+    },
+    "homeTeam": {
+      "en": "P.League+ lists TSG GhostHawks home games at Chung Cheng Gym (1 University Road, Tainan) per the club ticket site.",
+      "zh": "P.League+台鋼獵鷹售票站列成大中正堂（臺南市東區大學路1號）為主場地點之一。"
+    },
+    "visiting": {
+      "en": "Take TRA to Tainan Station or city buses to the NCKU campus gates, then walk to Chung Cheng Gym. Fengshan home dates require travel to Kaohsiung Fengshan Gymnasium instead.",
+      "zh": "搭台鐵至臺南站或市區公車至成大校門，步行至中正堂。若賽程列鳳山體育館，需改往高雄鳳山。"
+    }
+  }
+}

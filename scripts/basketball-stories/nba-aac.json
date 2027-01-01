@@ -1,0 +1,62 @@
+{
+  "stadiumId": "nba-aac",
+  "sources": [
+    "https://en.wikipedia.org/wiki/American_Airlines_Center",
+    "https://en.wikipedia.org/wiki/2011_NBA_Finals",
+    "https://en.wikipedia.org/wiki/Dirk_Nowitzki",
+    "https://en.wikipedia.org/wiki/Cooper_Flagg",
+    "https://en.wikipedia.org/wiki/Victory_station"
+  ],
+  "claims": [
+    {
+      "text": "Opened 17 July 2001 at a cost of $420 million in Victory Park, replacing Reunion Arena for the Mavericks and Stars; dallas voters approved hotel and rental-car taxes toward funding",
+      "url": "https://en.wikipedia.org/wiki/American_Airlines_Center"
+    },
+    {
+      "text": "Designed by David M. Schwarz with brick facades and arches; Quonset-like roof earned the nickname 'The Hangar'; PNC Plaza holds the Dirk Nowitzki statue",
+      "url": "https://en.wikipedia.org/wiki/American_Airlines_Center"
+    },
+    {
+      "text": "Hosted 2006, 2011 and 2024 NBA Finals games; the Heat closed the 2006 series in Dallas; the Mavericks won the 2011 series 4-2",
+      "url": "https://en.wikipedia.org/wiki/American_Airlines_Center"
+    },
+    {
+      "text": "2011 Finals Game 4: Nowitzki, questionable with flu, hit a driving layup with 14.4 seconds left",
+      "url": "https://en.wikipedia.org/wiki/2011_NBA_Finals"
+    },
+    {
+      "text": "Nowitzki passed 30,000 points on 7 March 2017 and scored 30 in his final home game on 9 April 2019",
+      "url": "https://en.wikipedia.org/wiki/Dirk_Nowitzki"
+    },
+    {
+      "text": "Cooper Flagg plays for the Dallas Mavericks after the 2025 draft",
+      "url": "https://en.wikipedia.org/wiki/Cooper_Flagg"
+    },
+    {
+      "text": "Victory station serves Trinity Railway Express and DART Green and Orange Line trains",
+      "url": "https://en.wikipedia.org/wiki/Victory_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "American Airlines Center opened on 17 July 2001 as the replacement for the aging Reunion Arena, which both the Mavericks and the NHL’s Stars had outgrown. Dallas voters approved hotel and rental-car taxes to cover part of the $420 million project, while the two teams took on the rest, including overruns. The building was also meant to anchor Victory Park, a new district on the site of an old power plant just north of downtown.",
+      "zh": "美國航空中心2001年7月17日啟用，接替獨行俠與冰球達拉斯星隊都嫌老舊狹小的Reunion Arena。總造價約4.2億美元，達拉斯選民通過以旅館稅與租車稅分擔部分經費，其餘含超支由兩隊負擔。球館同時肩負帶動勝利公園（Victory Park）新街區的任務，基地原是市中心北側的舊發電廠。"
+    },
+    "architecture": {
+      "en": "Architect David M. Schwarz gave the arena a deliberately traditional face of sweeping brick façades and smooth arches rather than a glass-box look. The curved roof reads like a giant Quonset hut, which, together with the airline sponsor, earned it the nickname “The Hangar.” On the south side, PNC Plaza serves as the main approach with fountains, large video screens and the bronze of Dirk Nowitzki frozen in his one-legged fadeaway.",
+      "zh": "建築師David M. Schwarz刻意採用傳統語彙，以大面積紅磚立面與圓潤拱窗取代玻璃盒子外觀。弧形屋頂像巨大的半圓形機棚，加上航空公司冠名，球迷暱稱它為「The Hangar」。南側PNC廣場是主要入口，有噴泉、大型螢幕，以及諾威斯基招牌金雞獨立後仰跳投的銅像。"
+    },
+    "moments": {
+      "en": "The Heat clinched the 2006 Finals on this floor, and Dallas answered five years later. In Game 4 of the 2011 Finals, Nowitzki played through the flu and drove for a layup with 14.4 seconds left to level the series, which the Mavericks went on to win 4–2. He passed 30,000 career points here on 7 March 2017, then scored 30 in his last home game on 9 April 2019.",
+      "zh": "2006年總決賽熱火就在這裡封王，五年後獨行俠完成復仇。2011年總決賽第四戰，諾威斯基帶著流感上陣，終場前14.4秒切入上籃追平系列賽，最後達拉斯以4比2奪冠。2017年3月7日他在此突破生涯30,000分，2019年4月9日最後一場主場比賽又攻下30分告別。"
+    },
+    "homeTeam": {
+      "en": "The Dallas Mavericks have played here since 2001 and reached the Finals again in 2024 before falling to Boston. The 2011 banner remains the franchise’s first championship, won with Nowitzki as its face. Cooper Flagg, the top pick of the 2025 draft, now carries the next era on the same court, which the team shares with the Stars’ ice.",
+      "zh": "達拉斯獨行俠2001年起以此為主場，2024年再度打進總決賽，最終不敵波士頓。2011年冠軍旗仍是隊史首冠，代表人物正是諾威斯基。2025年選秀狀元庫柏·佛拉格接下新時代重任，球場也與達拉斯星隊的冰面共用。"
+    },
+    "visiting": {
+      "en": "Victory station sits beside the arena and is served by Trinity Railway Express commuter trains to Fort Worth as well as DART light rail’s Green and Orange lines. Arriving from the south side brings you across PNC Plaza, past the Nowitzki statue and its fountains.",
+      "zh": "球館旁的Victory站可搭往返沃斯堡的Trinity Railway Express通勤鐵路，也有DART輕軌綠線與橘線停靠。從南側進場會穿過有噴泉的PNC廣場，沿途就能看到諾威斯基銅像。"
+    }
+  }
+}

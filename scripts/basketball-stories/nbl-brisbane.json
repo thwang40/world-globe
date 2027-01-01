@@ -1,0 +1,51 @@
+{
+  "stadiumId": "nbl-brisbane",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre",
+    "https://en.wikipedia.org/wiki/Brisbane_Bullets"
+  ],
+  "claims": [
+    {
+      "text": "The Brisbane Entertainment Centre in Boondall opened on 20 February 1986 with Torvill and Dean",
+      "url": "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
+    },
+    {
+      "text": "It cost $71 million and has 11,000 tiered seats",
+      "url": "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
+    },
+    {
+      "text": "The Bullets won the 2007 NBL championship with home finals here and made it their full-time home in 2024-25",
+      "url": "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
+    },
+    {
+      "text": "Boondall station on the Shorncliffe line serves the venue and buses do not run to it",
+      "url": "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
+    },
+    {
+      "text": "The Bullets have won championships in 1985, 1987 and 2007",
+      "url": "https://en.wikipedia.org/wiki/Brisbane_Bullets"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Brisbane City Council opened the Boondall centre in February 1986 with ice dancers Torvill and Dean, and ownership passed to Stadiums Queensland in 2002. The Bullets played here until 1997, drifted to other courts and returned full time for 2024–25.",
+      "zh": "布里斯本市政府1986年2月啟用這座本德爾場館，首秀是冰舞名將Torvill與Dean，2002年產權移交昆士蘭體育場管理局。子彈隊打到1997年後轉往他館，2024–25季全面回歸。"
+    },
+    "architecture": {
+      "en": "Built for A$71 million, the arena carries 11,000 tiered seats and can reach about 14,500 in its largest configuration. An intimate mode closes off half the house for smaller events.",
+      "zh": "工程耗資7,100萬澳元，固定階梯看台11,000席，最大配置約14,500人。另有僅開放半場的緊湊模式供小型活動使用。"
+    },
+    "moments": {
+      "en": "The Bullets won the 1987 championship with a 2–0 sweep of Perth and clinched the series on this floor. A 1990 grand final game drew 13,221, then a national NBL record, and the 2007 title series over the Melbourne Tigers was also hosted here.",
+      "zh": "子彈隊1987年以2比0橫掃伯斯奪冠，封王戰就在本館。1990年總冠軍賽單場湧入13,221人，創下當時澳洲NBL紀錄；2007年擊敗墨爾本老虎的冠軍系列賽也在此進行。"
+    },
+    "homeTeam": {
+      "en": "The Brisbane Bullets were NBL foundation members and have three championships, from 1985, 1987 and 2007. After leaving the league in 2008 they came back in 2016–17, initially splitting games between venues.",
+      "zh": "布里斯本子彈是NBL創始球隊，擁有1985、1987與2007三座冠軍。2008年退出聯盟後於2016–17季回歸，起初分散在不同場館比賽。"
+    },
+    "visiting": {
+      "en": "Take the Shorncliffe line to Boondall station, as buses do not serve the centre even on event nights. Drivers come off the Gateway Motorway and have about 4,000 parking spaces.",
+      "zh": "搭Shorncliffe線火車至Boondall站；即使有活動，公車也不開到場館。開車族由Gateway高速公路下交流道，場區約有4,000個車位。"
+    }
+  }
+}

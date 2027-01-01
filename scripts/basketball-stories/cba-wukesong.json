@@ -1,0 +1,53 @@
+{
+  "stadiumId": "cba-wukesong",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wukesong_Arena",
+    "https://en.wikipedia.org/wiki/Basketball_at_the_2008_Summer_Olympics",
+    "https://zh.wikipedia.org/wiki/北京首钢霹雳鸭篮球俱乐部",
+    "https://en.wikipedia.org/wiki/Wukesong_station"
+  ],
+  "claims": [
+    {
+      "text": "Wukesong Arena was built for the 2008 Olympic basketball tournament and completed on 11 January 2008",
+      "url": "https://en.wikipedia.org/wiki/Wukesong_Arena"
+    },
+    {
+      "text": "About 18,000 attended the 2017 CBA All-Star Game and the arena hosted 2022 Olympic ice hockey",
+      "url": "https://en.wikipedia.org/wiki/Wukesong_Arena"
+    },
+    {
+      "text": "The United States beat Spain for men's basketball gold at the 2008 Olympics",
+      "url": "https://en.wikipedia.org/wiki/Basketball_at_the_2008_Summer_Olympics"
+    },
+    {
+      "text": "Beijing Ducks used Wukesong from 2012 to 2026 and moved to Shougang Ice Hockey Arena and Capital Gymnasium for 2026-27",
+      "url": "https://zh.wikipedia.org/wiki/北京首钢霹雳鸭篮球俱乐部"
+    },
+    {
+      "text": "Wukesong station exit B1 leads into the entertainment complex",
+      "url": "https://en.wikipedia.org/wiki/Wukesong_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ground was broken in March 2005 and the arena was completed in January 2008 for Olympic basketball. It later traded as MasterCard Center, LeSports Center and Cadillac Arena, and is also known as the Bloomage Biotech Runbaiyan Center.",
+      "zh": "五棵松體育館2005年3月動工、2008年1月完工，專為北京奧運籃球賽打造。其後歷經萬事達中心、樂視體育中心與凱迪拉克中心等冠名，亦稱華熙生物·潤百顏中心。"
+    },
+    "architecture": {
+      "en": "The venue is configured at about 18,000 for basketball, with the full arena quoted at 19,000 across a site of 63,000 square metres. A Finnish-made rink added in 2016 brought ice hockey onto the same floor in a smaller seating layout.",
+      "zh": "籃球配置約18,000席，全館容量以19,000人計，建築面積6.3萬平方公尺。2016年加裝芬蘭廠商製作的冰球場地，冰球配置的座位較少。"
+    },
+    "moments": {
+      "en": "The United States men reclaimed Olympic gold on this floor in August 2008, beating Spain in a high-scoring final. Nine years later about 18,000 filled the building for the CBA All-Star Game, and in 2022 it was a main Olympic ice hockey site.",
+      "zh": "2008年8月，美國男籃在此以高比分決賽擊敗西班牙，重奪奧運金牌。九年後約18,000人擠進CBA全明星賽，2022年它又成為冬奧冰球主場館。"
+    },
+    "homeTeam": {
+      "en": "The Beijing Ducks won CBA titles in 2012, 2014 and 2015 with Wukesong as their headline home. The club now splits dates between Shougang Ice Hockey Arena for early-season games and this Bloomage Biotech Runbaiyan Center for later regular-season and playoff blocks—check tickets for which building hosts each night.",
+      "zh": "北京首鋼2012、2014、2015年三度奪冠，五棵松長期是球隊招牌主場。現行賽季分時使用首鋼冰球館與華熙潤百顏中心（五棵松），季初多在冰球館、三月起的賽事與季後賽常回到此館。購票時須對照票面場館。"
+    },
+    "visiting": {
+      "en": "Beijing Subway Line 1 stops at Wukesong, where exit B1 opens inside the Fuxing Road entertainment complex. Night games overlap with concert traffic on the western Fifth Ring Road connectors.",
+      "zh": "北京地鐵1號線五棵松站B1出口直通復興路商業園區。夜間賽事與西五環車流、演唱會檔期常疊加，需預留進館時間。"
+    }
+  }
+}

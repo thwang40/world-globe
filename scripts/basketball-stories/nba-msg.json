@@ -1,0 +1,51 @@
+{
+  "stadiumId": "nba-msg",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+    "https://www.nba.com/knicks"
+  ],
+  "claims": [
+    {
+      "text": "Current Garden opened February 11, 1968 above Penn Station",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    },
+    {
+      "text": "$1 billion renovation phases 2011–2013 with Chase bridges and new concourses",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    },
+    {
+      "text": "Knicks won NBA titles 1970 and 1973; Willis Reed limped for 1970 Finals Game 7",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    },
+    {
+      "text": "Ali–Frazier Fight of the Century boxing March 8, 1971 at MSG",
+      "url": "https://en.wikipedia.org/wiki/Fight_of_the_Century"
+    },
+    {
+      "text": "Transit: Penn Station Amtrak/LIRR/NJ Transit; subway 1 2 3 A C E at 34th",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The present Madison Square Garden opened on 11 February 1968 astride the demolished Beaux-Arts Pennsylvania Station, the fourth building to carry the name. Irving Felt’s round arena kept the Knicks and Rangers downtown when planners floated moves to New Jersey. Major renovations landed in 1991 and again from 2011–2013, a $1 billion project that widened concourses while the NBA and NHL seasons continued. The Garden remains the oldest arena in the NBA and shares a city block with the busiest rail hub in North America.",
+      "zh": "現代麥迪遜廣場花園1968年2月11日在被拆除的賓州車站舊址上方啟用，是第四代「花園」館。費爾特圓形設計把尼克與遊騎兵留在曼哈頓中城，回應新澤西遷館提案。1991年與2011–2013年兩波大裝修耗資十億美元，在NBA與NHL賽季空檔加寬走廊。此館為NBA最老現役球館，並與北美最繁忙鐵路樞紐同街。"
+    },
+    "architecture": {
+      "en": "The Knicks play on a circular seating bowl hung inside the Penn Plaza complex, listing about 19,812 for NBA games with no seat far from the 94-foot court. The 2011–2013 rebuild installed the Chase bridges—pedestrian walkways suspended from the ceiling so fans look straight down at the hardwood. A multicolored concave ceiling ring and Chase Square lobby replaced cramped 1960s corridors. MSG Theater and Hulu Theater share the block, but the main arena’s round sightlines stay the reference image for New York basketball.",
+      "zh": "尼克在賓州廣場綜合體內的圓形看台出賽，NBA登錄約19,812席，距94英尺球場都不遠。2011–2013年整修增設Chase天橋，從天花板懸吊步道俯看地板。圓形凹面天花與Chase Square大廳取代1960年代狹窄走廊。同一街區還有劇院場館，但主館圓形視野仍是紐約籃球標誌畫面。"
+    },
+    "moments": {
+      "en": "Willis Reed’s Game 7 entrance and the Knicks’ 113–99 win over the Lakers clinched the 1970 NBA title in front of a roaring bowl. The Knicks repeated as champions in 1973 with another Finals run at the Garden. On 8 March 1971 Muhammad Ali and Joe Frazier staged the “Fight of the Century” before a sold-out crowd that outshone any regular-season Knicks night. The Knicks also reached the NBA Finals in 1994 and 1999, playing home Finals games here, and the arena has hosted the NBA All-Star Game.",
+      "zh": "1970年總決賽第七戰，威利斯·瑞德帶傷入場，尼克以113比99擊敗湖人奪冠，看台為之沸騰。1973年尼克再度在館內拿下總冠軍。1971年3月8日穆罕默德·阿里與喬·弗雷澤上演「世紀之戰」，全場席捲觀眾，聲勢蓋過例行賽。尼克後來在1994與1999年打進總決賽，都在此主場出賽；館內也辦過NBA明星賽。"
+    },
+    "homeTeam": {
+      "en": "The New York Knicks have played home games here since the building opened, sharing ownership history with Rangers parent Madison Square Garden Sports. Walt Frazier, Patrick Ewing, and present-day stars inherit a sideline beneath the round ceiling that television identifies instantly. Secondary tenants include St. John’s Big East tournament games; the Liberty played most seasons here before Barclays and Prudential layovers.",
+      "zh": "紐約尼克自現館啟用後主場不變，與遊騎兵同屬MSG體育體系。弗雷澤、尤因到當代球星都在這條邊線上競技，圓形天花是轉播識別符。聖約翰大學與大東錦標賽亦使用此館。"
+    },
+    "visiting": {
+      "en": "Amtrak, Long Island Rail Road, and NJ Transit all terminate at Penn Station under the arena, with exits onto 31st–33rd streets. New York City Subway 1, 2, and 3 trains stop at 34th Street–Penn Station on Seventh Avenue, while A, C, and E lines serve the Eighth Avenue side; PATH adds 33rd Street from New Jersey. Evening Knicks games flood Midtown with commuters—arrive via rail when possible because curbside security queues wrap the Seventh Avenue entrances.",
+      "zh": "美鐵、長島鐵路與新澤西通勤鐵路匯入賓州車站，出口通往31至33街。地鐵1、2、3線在第七大道34街–賓州車站停靠，A、C、E線在西側服務，PATH也到33街。尼克夜賽讓中城人潮與通勤客疊加，建議搭鐵路進館，第七大道入口安檢隊伍常繞街。"
+    }
+  }
+}

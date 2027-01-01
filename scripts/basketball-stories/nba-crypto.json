@@ -1,0 +1,47 @@
+{
+  "stadiumId": "nba-crypto",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Crypto.com_Arena",
+    "https://www.nba.com/lakers/schedule"
+  ],
+  "claims": [
+    {
+      "text": "Opened 17 October 1999 as Staples Center downtown beside LA Convention Center",
+      "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+    },
+    {
+      "text": "Los Angeles Lakers NBA home; LA Kings NHL; LA Sparks WNBA",
+      "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+    },
+    {
+      "text": "Clippers played here 1999–2000 through 2023–24 then moved to Intuit Dome",
+      "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+    },
+    {
+      "text": "Lakers NBA Finals at arena in 2000–02, 2004, 2008–10, 2020 among seasons",
+      "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Crypto.com Arena opened on 17 October 1999 on Figueroa Street beside the Los Angeles Convention Center and L.A. Live, replacing the Great Western Forum for Lakers home dates. Anschutz Entertainment Group developed the building as a downtown hub for the Lakers, Kings, and later the Sparks. The Clippers shared the floor from the 1999–2000 season through 2023–24 before opening Intuit Dome in Inglewood. The venue was renamed Crypto.com Arena in December 2021 while fans still often call it Staples Center.",
+      "zh": "Crypto.com Arena於1999年10月17日在洛杉磯市中心Figueroa街啟用，毗鄰洛杉磯會議中心與L.A. Live，湖人從大西部論壇遷入此地。安舒茨娛樂集團將館體打造成湖人、國王與後來火花隊的樞紐；快艇則自1999–2000季至2023–24季與他隊共用球場，2024–25季起改到英格伍德的Intuit Dome。2021年12月起冠名為Crypto.com Arena，球迷仍常稱史泰博中心。"
+    },
+    "architecture": {
+      "en": "The concrete-and-steel bowl lists about 19,060 seats for NBA basketball, with club levels and suites ringing the court Lakers and Kings share on different schedules. The footprint sits directly atop what was once parking for the convention center, with pedestrian bridges into L.A. Live. A center-hung scoreboard and ribbon boards were upgraded repeatedly as the building aged into its third decade.",
+      "zh": "鋼筋混凝土碗狀看台NBA賽事約19,060席，包廂與俱樂部層環繞湖人與國王輪流使用的場地。館體壓在原會展中心停車區上，並以天橋連通L.A. Live。中央懸掛大螢幕與環場LED歷經多次升級，支撐三十年的密集檔期。"
+    },
+    "moments": {
+      "en": "The Lakers played NBA Finals games here during the 2000–2002 three-peat and again in 2004, 2008–2010, and the 2020 bubble championship run celebrated back on Figueroa. Kobe Bryant’s 81-point game in 2006 and the “Fisher 0.4” buzzer in 2004 belong to the building’s Lakers lore. The Kings won Stanley Cup Finals games on this ice in 2012 and 2014. The Grammy Awards and major concert residencies pack the bowl between sports seasons.",
+      "zh": "湖人曾在2000–2002三連霸、2004、2008–2010與2020年總冠軍賽季於此打總決賽，2020年奪冠後也在Figueroa街慶祝。布萊恩2006年81分與費雪2004年0.4秒絕殺都寫進館內傳奇。國王隊2012與2014年史丹利盃決賽亦在此冰上取勝。葛萊美獎與大型演唱會在球季空檔填滿檔期。"
+    },
+    "homeTeam": {
+      "en": "For the 2026–27 NBA season the Los Angeles Lakers are the sole NBA tenant, still sharing the building with the Kings and WNBA’s Los Angeles Sparks. Lakers championship banners hang from the rafters above the hardwood. Visit days mix purple-and-gold store displays with hockey and concert load-ins on the same concourses.",
+      "zh": "2026–27季NBA只有洛杉磯湖人使用此館籃球場，並與國王冰球隊及WNBA洛杉磯火花共用建築。冠軍旗幟懸在硬木地板上方。非比賽日可見紫金周邊與冰球、演唱會轉場在同一圈走廊進行。"
+    },
+    "visiting": {
+      "en": "LA Metro A and E Lines stop at Pico Station a short walk south of the arena, with Figueroa Street carrying bus routes through the L.A. Live campus. Paid lots surround the convention center; game nights close streets for fan plazas. Allow extra time when Kings, Lakers, and concerts land on the same weekend—security lines stack along Chick Hearn Court.",
+      "zh": "洛杉磯捷運A線與E線在Pico站下車，步行穿過L.A. Live即可到館。Figueroa街公車經會展園區，周邊多收費停車場，賽夜常封街辦球迷廣場。國王、湖人與演唱會撞檔的週末要預留較長安檢時間，排隊多半在Chick Hearn Court一側。"
+    }
+  }
+}

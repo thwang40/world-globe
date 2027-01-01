@@ -1,0 +1,63 @@
+{
+  "stadiumId": "nba-paycom",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Paycom_Center",
+    "https://en.wikipedia.org/wiki/2025_NBA_Finals"
+  ],
+  "claims": [
+    {
+      "text": "Opened 8 June 2002 as Ford Center under the 1993 MAPS sales-tax program, built to minimum NBA and NHL specifications; later Oklahoma City Arena, Chesapeake Energy Arena, Paycom Center 2021",
+      "url": "https://en.wikipedia.org/wiki/Paycom_Center"
+    },
+    {
+      "text": "Voters approved $121 million upgrade in 2008; new scoreboard in 2023; 18,203 basketball seats",
+      "url": "https://en.wikipedia.org/wiki/Paycom_Center"
+    },
+    {
+      "text": "Temporary home of the New Orleans Hornets 2005-2007 after Hurricane Katrina; SuperSonics relocated in 2008",
+      "url": "https://en.wikipedia.org/wiki/Paycom_Center"
+    },
+    {
+      "text": "11 March 2020 Jazz game postponed after Rudy Gobert illness, leading to NBA suspension",
+      "url": "https://en.wikipedia.org/wiki/Paycom_Center"
+    },
+    {
+      "text": "Thunder won 2025 Finals Game 7 103-91 on 22 June 2025",
+      "url": "https://en.wikipedia.org/wiki/2025_NBA_Finals"
+    },
+    {
+      "text": "Shai Gilgeous-Alexander was 2025 Finals MVP",
+      "url": "https://en.wikipedia.org/wiki/2025_NBA_Finals"
+    },
+    {
+      "text": "New city-owned arena to replace Paycom Center; Thunder to move when ready",
+      "url": "https://en.wikipedia.org/wiki/Paycom_Center"
+    },
+    {
+      "text": "Oklahoma City Streetcar serves the arena at Arena station",
+      "url": "https://en.wikipedia.org/wiki/Paycom_Center"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Oklahoma City built the Ford Center through its MAPS sales-tax program before it had any major-league tenant, opening it in June 2002 without many luxury features. Hurricane Katrina then sent the New Orleans Hornets here for two seasons, and the crowds convinced the league. In 2008 the Seattle SuperSonics relocated and became the Thunder.",
+      "zh": "奧克拉荷馬市在尚無大聯盟球隊時，就用MAPS銷售稅計畫興建Ford Center，2002年6月啟用時刻意省去豪華配備。卡崔娜風災讓紐奧良黃蜂暫遷此地兩季，熱烈票房打動了聯盟。2008年西雅圖超音速搬來，改名雷霆。"
+    },
+    "architecture": {
+      "en": "The original bowl was built to the minimum NBA and NHL specifications, so voters approved a $121 million upgrade in 2008 to add clubs, restaurants, suites and new locker rooms for the incoming team. A 2023 refresh hung a new scoreboard with wraparound video. Basketball capacity is 18,203 on three main seating levels.",
+      "zh": "原始設計只符合NBA與NHL最低標準，2008年選民通過1.21億美元改建案，為新球隊加設俱樂部、餐廳、包廂與更衣室。2023年換上環繞式影像的新記分板。籃球賽事可容納18,203人，分三層主要看台。"
+    },
+    "moments": {
+      "en": "On 22 June 2025 the Thunder beat Indiana 103–91 in Game 7 to win their first title since moving to Oklahoma. The arena had already hosted a Finals in 2012, when the young team took Game 1 from Miami. It was also here on 11 March 2020 that a postponed game against Utah after Rudy Gobert fell ill triggered the league-wide suspension.",
+      "zh": "2025年6月22日第七戰，雷霆以103比91擊敗溜馬，拿下遷入奧克拉荷馬後首冠。2012年年輕的雷霆首次在此打總決賽，第一戰擊敗熱火。2020年3月11日對爵士的比賽因戈貝爾身體不適而延期，隨即引發NBA全聯盟停賽。"
+    },
+    "homeTeam": {
+      "en": "The Oklahoma City Thunder reached the Finals in 2012, only four seasons after arriving. Shai Gilgeous-Alexander, the 2025 Finals MVP, leads the present group. The city has voted to build a new downtown arena nearby, so Paycom Center’s years as the Thunder’s home are numbered.",
+      "zh": "奧克拉荷馬城雷霆遷入僅四季，就在2012年打進總決賽。2025年總決賽MVP吉爾吉斯-亞歷山大是現任核心。市民已投票通過在附近興建新球館，Paycom Center作為雷霆主場的日子進入倒數。"
+    },
+    "visiting": {
+      "en": "The Oklahoma City Streetcar has an Arena stop at the door, looping through downtown and Bricktown. The arena is in the heart of downtown, across Reno Avenue from the site chosen for its successor. Bricktown restaurants make an easy pregame stop.",
+      "zh": "奧克拉荷馬市路面電車在門口設Arena站，環行市中心與Bricktown。球館位於市中心，Reno Avenue對面即是接班新館的預定地。賽前到Bricktown用餐很方便。"
+    }
+  }
+}

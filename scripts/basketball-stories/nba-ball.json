@@ -1,0 +1,62 @@
+{
+  "stadiumId": "nba-ball",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ball_Arena",
+    "https://en.wikipedia.org/wiki/2023_NBA_Finals",
+    "https://en.wikipedia.org/wiki/2005_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/Denver_Nuggets",
+    "https://en.wikipedia.org/wiki/Ball_Arena%E2%80%93Elitch_Gardens_station"
+  ],
+  "claims": [
+    {
+      "text": "Opened October 1999 replacing McNichols Sports Arena; first event was a Celine Dion concert on 1 October 1999 dedicated to the Columbine community",
+      "url": "https://en.wikipedia.org/wiki/Ball_Arena"
+    },
+    {
+      "text": "Known as Pepsi Center until naming rights went to Ball Corporation in October 2020",
+      "url": "https://en.wikipedia.org/wiki/Ball_Arena"
+    },
+    {
+      "text": "Atrium holds a suspended sculpture of hockey and basketball athletes; a $135 million renovation announced in 2026 adds a glass East Atrium facade",
+      "url": "https://en.wikipedia.org/wiki/Ball_Arena"
+    },
+    {
+      "text": "Won the 2023 NBA title at home in Game 5 on 12 June 2023, 94-89 over Miami",
+      "url": "https://en.wikipedia.org/wiki/2023_NBA_Finals"
+    },
+    {
+      "text": "Hosted the 2005 NBA All-Star Game on 20 February 2005; East won 125-115 and Allen Iverson was MVP",
+      "url": "https://en.wikipedia.org/wiki/2005_NBA_All-Star_Game"
+    },
+    {
+      "text": "Nuggets came to the NBA from the ABA in 1976; Avalanche and Mammoth share the arena",
+      "url": "https://en.wikipedia.org/wiki/Denver_Nuggets"
+    },
+    {
+      "text": "Ball Arena-Elitch Gardens light rail station serves the C, E and W lines",
+      "url": "https://en.wikipedia.org/wiki/Ball_Arena%E2%80%93Elitch_Gardens_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ball Arena opened in October 1999 as Pepsi Center, taking over from McNichols Sports Arena for both the Nuggets and the Avalanche. Its very first event was a Celine Dion concert on 1 October, which she dedicated to the Columbine community less than six months after the school shooting. Naming rights passed to Colorado-based Ball Corporation in October 2020.",
+      "zh": "波爾體育館1999年10月啟用時名為百事中心（Pepsi Center），接替McNichols Sports Arena成為金塊與雪崩隊的新家。首場活動是10月1日席琳·狄翁演唱會，她把演出獻給半年前才經歷校園槍擊的Columbine社區。2020年10月冠名權轉給科羅拉多本地的Ball公司。"
+    },
+    "architecture": {
+      "en": "The complex pairs the arena bowl with a Nuggets practice facility and an entrance atrium where a suspended sculpture shows hockey and basketball players caught mid-action. A $135 million upgrade announced in 2026 adds a new glass façade on an expanded East Atrium, wider concourses and new clubs by the 2028–29 season. Surrounding parking lots are also slated to become a large mixed-use neighborhood linking the building back to downtown.",
+      "zh": "園區除了主館看台，還包含金塊練球場，入口中庭懸吊一件描繪冰球與籃球選手動作瞬間的雕塑。2026年公布的1.35億美元整修，預計在2028–29球季前擴建東側中庭、換上玻璃立面、拓寬走道並增設俱樂部區。周邊停車場也規劃改建為大型複合街區，把球館重新接回市中心。"
+    },
+    "moments": {
+      "en": "On 12 June 2023 Nikola Jokić and the Nuggets beat Miami 94–89 in Game 5 to win the franchise’s first NBA title on their own floor. The 2005 All-Star Game brought the league’s showcase to Denver, with the East winning 125–115 behind MVP Allen Iverson. The building also hosted most of the 2008 Democratic National Convention, where Barack Obama was formally nominated.",
+      "zh": "2023年6月12日第五戰，約基奇領軍以94比89擊敗熱火，金塊在主場拿下隊史首座總冠軍。2005年明星賽在此舉行，東區以125比115獲勝，艾佛森獲選MVP。2008年民主黨全國代表大會的大部分議程也在館內舉行，歐巴馬在此正式獲得提名。"
+    },
+    "homeTeam": {
+      "en": "The Denver Nuggets joined the NBA from the ABA in 1976 and waited nearly half a century for a championship. Jokić, a 2014 second-round pick, grew into a three-time MVP and the hub of the offense. The Avalanche, who won Stanley Cups in 2001 and 2022, and the lacrosse Mammoth share the same roof.",
+      "zh": "丹佛金塊1976年從ABA併入NBA，苦等近半世紀才嘗到冠軍滋味。2014年第二輪出身的約基奇成長為三屆年度MVP，也是全隊進攻的軸心。2001與2022年兩度奪得史丹利盃的雪崩隊，以及袋棍球Mammoth隊也同用這座屋頂。"
+    },
+    "visiting": {
+      "en": "RTD’s Ball Arena–Elitch Gardens light rail station, on the C, E and W lines, lies just northwest of the building near 9th Street and Chopper Circle. Drivers use the Speer Boulevard corridor, with two Interstate 25 exits close by. The rail stop also serves the neighboring Elitch Gardens amusement park.",
+      "zh": "RTD輕軌的Ball Arena–Elitch Gardens站有C、E、W線停靠，就在球館西北側、9th Street與Chopper Circle路口附近。開車者多走Speer Boulevard，附近有兩個I-25州際公路交流道。同一站也服務隔壁的Elitch Gardens遊樂園。"
+    }
+  }
+}

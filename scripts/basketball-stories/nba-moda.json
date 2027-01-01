@@ -1,0 +1,66 @@
+{
+  "stadiumId": "nba-moda",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Moda_Center",
+    "https://en.wikipedia.org/wiki/Damian_Lillard",
+    "https://en.wikipedia.org/wiki/Portland_Trail_Blazers",
+    "https://en.wikipedia.org/wiki/Ja_Morant",
+    "https://en.wikipedia.org/wiki/Rose_Quarter_Transit_Center"
+  ],
+  "claims": [
+    {
+      "text": "Opened 12 October 1995 as the Rose Garden at a cost of $262 million; Paul Allen built it to replace Memorial Coliseum; renamed Moda Center in 2013 despite fan petition; Blazers sold out every home game from 1977 at the Coliseum",
+      "url": "https://en.wikipedia.org/wiki/Moda_Center"
+    },
+    {
+      "text": "Ellerbe Becket precast concrete frame with saddle-shaped roof; acoustical cloud of 160 rotating panels; basketball capacity reduced to 19,980 before the 1998 season from 21,485",
+      "url": "https://en.wikipedia.org/wiki/Moda_Center"
+    },
+    {
+      "text": "2 May 2014: Lillard hit a series-winning buzzer three against Houston",
+      "url": "https://en.wikipedia.org/wiki/Damian_Lillard"
+    },
+    {
+      "text": "23 April 2019: Lillard hit a 37-foot buzzer three and scored 50 to eliminate Oklahoma City",
+      "url": "https://en.wikipedia.org/wiki/Damian_Lillard"
+    },
+    {
+      "text": "Blazers won the 1977 NBA title",
+      "url": "https://en.wikipedia.org/wiki/Portland_Trail_Blazers"
+    },
+    {
+      "text": "Thomas Dundon bought the Blazers from Paul Allen's estate in March 2026",
+      "url": "https://en.wikipedia.org/wiki/Moda_Center"
+    },
+    {
+      "text": "Ja Morant traded to Portland in 2026; Lillard on the Trail Blazers",
+      "url": "https://en.wikipedia.org/wiki/Ja_Morant"
+    },
+    {
+      "text": "Rose Quarter Transit Center served by MAX Blue and Red lines; Yellow Line at Interstate/Rose Quarter",
+      "url": "https://en.wikipedia.org/wiki/Rose_Quarter_Transit_Center"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Blazers had outgrown the 12,888-seat Memorial Coliseum, where they sold out every game for years after their 1977 title run. Owner Paul Allen built a new arena on the Coliseum’s parking lot, and the Rose Garden opened in October 1995. The 2013 rename to Moda Center brought petitions from fans who preferred the old Rose City name.",
+      "zh": "拓荒者在僅12,888席的Memorial Coliseum多年場場售罄，球館早已不敷使用。老闆Paul Allen在舊館停車場上興建新球場，1995年10月以Rose Garden之名啟用。2013年改名Moda Center時，懷念「玫瑰花園」舊名的球迷還發起連署抗議。"
+    },
+    "architecture": {
+      "en": "Ellerbe Becket built a precast-concrete frame topped by a saddle-shaped roof. Its signature feature is the “acoustical cloud,” 160 rotating panels overhead that bounce crowd noise back down or soak it up, an attempt to recreate the roar of the old Coliseum. Basketball seating was trimmed from 21,485 to 19,980 before the 1998 season.",
+      "zh": "Ellerbe Becket以預鑄混凝土結構撐起馬鞍形屋頂。最具特色的是「聲學雲」：天花板懸吊160片可旋轉面板，能把噪音反射回場內或加以吸收，試圖重現舊館的震耳歡呼。籃球座位在1998年球季前由21,485席縮減為19,980席。"
+    },
+    "moments": {
+      "en": "Damian Lillard beat Houston with a three at the buzzer on 2 May 2014 to win a playoff series. On 23 April 2019 he pulled up from 37 feet to finish a 50-point night and knock out Oklahoma City.",
+      "zh": "2014年5月2日，里拉德壓哨三分擊敗火箭，直接拿下系列賽。2019年4月23日他在約11公尺外出手絕殺雷霆，全場50分。兩記壓哨都發生在這座球館。"
+    },
+    "homeTeam": {
+      "en": "The Portland Trail Blazers won their only title in 1977 at the old Coliseum next door. Lillard has returned to the team, and Ja Morant joined in 2026, while Thomas Dundon bought the franchise from Paul Allen’s estate that March. The WNBA’s revived Portland Fire also play here.",
+      "zh": "波特蘭拓荒者唯一的冠軍是1977年在隔壁舊館拿下。里拉德重返球隊，摩蘭特2026年加盟；同年3月Thomas Dundon向Paul Allen遺產管理方買下球隊。重生的WNBA Portland Fire也在此出賽。"
+    },
+    "visiting": {
+      "en": "TriMet’s Rose Quarter Transit Center sits beside the arena with MAX Blue and Red Line trains and many bus routes, and the Yellow Line stops nearby at Interstate/Rose Quarter. That rail access was one reason this site was chosen in the first place. The building sits in the Rose Quarter across the Willamette River from downtown.",
+      "zh": "TriMet的Rose Quarter轉運中心緊鄰球館，有MAX藍線、紅線與多條公車，黃線則停靠附近的Interstate/Rose Quarter站。便利的軌道運輸正是當年選址的原因之一。球館所在的Rose Quarter與市中心隔著威拉米特河相望。"
+    }
+  }
+}

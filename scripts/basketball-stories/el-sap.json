@@ -1,0 +1,52 @@
+{
+  "stadiumId": "el-sap",
+  "sources": [
+    "https://en.wikipedia.org/wiki/SAP_Garden",
+    "https://en.wikipedia.org/wiki/FC_Bayern_Munich_(basketball)",
+    "https://en.wikipedia.org/wiki/Olympiazentrum_station"
+  ],
+  "claims": [
+    {
+      "text": "SAP Garden in Olympiapark was completed in summer 2024 on the former Radstadion site",
+      "url": "https://en.wikipedia.org/wiki/SAP_Garden"
+    },
+    {
+      "text": "Designed by 3XN, with 12,500 seats, shared with EHC Red Bull Munich",
+      "url": "https://en.wikipedia.org/wiki/SAP_Garden"
+    },
+    {
+      "text": "The first game was on 27 September 2024 when Buffalo beat Red Bull Munich 5-0",
+      "url": "https://en.wikipedia.org/wiki/SAP_Garden"
+    },
+    {
+      "text": "Bayern play international games at SAP Garden and domestic games at BMW Park",
+      "url": "https://en.wikipedia.org/wiki/FC_Bayern_Munich_(basketball)"
+    },
+    {
+      "text": "Olympiazentrum station on U3 serves the Olympiapark",
+      "url": "https://en.wikipedia.org/wiki/Olympiazentrum_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Munich chose the spot of the old cycling stadium, demolished in 2015, for a new arena in the 1972 Olympic park. The foundation stone was laid in 2021 and the hall was ready for the 2024–25 season.",
+      "zh": "慕尼黑選定2015年拆除的舊自行車場原址，在1972年奧運公園內建新館。2021年奠基，2024–25季啟用迎賓。"
+    },
+    "architecture": {
+      "en": "Danish studio 3XN designed an arena of up to 12,500 seats that switches between ice and hardwood. The basketball setup is about 11,500.",
+      "zh": "丹麥3XN事務所設計的球館最多12,500席，可在冰面與木地板間切換。籃球配置約11,500席。"
+    },
+    "moments": {
+      "en": "The first game, on 27 September 2024, was ice hockey: the NHL's Buffalo Sabres beat Red Bull Munich 5–0, with Munich native JJ Peterka cheered on his return. Bayern's EuroLeague basketball began there that season.",
+      "zh": "2024年9月27日首戰是冰球，NHL水牛城軍刀5比0勝慕尼黑紅牛，返鄉的慕尼黑子弟JJ Peterka獲熱烈喝采。同季拜仁歐洲聯賽籃球也在此開打。"
+    },
+    "homeTeam": {
+      "en": "Bayern Munich use SAP Garden for EuroLeague nights while domestic games stay at BMW Park, in use since 1972. The club won German titles in 2023–24 and 2024–25.",
+      "zh": "拜仁慕尼黑的歐洲聯賽在SAP Garden進行，國內賽事仍留在自1972年沿用的BMW Park。球隊連奪2023–24與2024–25季德國冠軍。"
+    },
+    "visiting": {
+      "en": "Take U-Bahn U3 to Olympiazentrum or U1 to Gern, with tram and bus stops also around the park. Give yourself time for the walk across the Olympic grounds.",
+      "zh": "搭地鐵U3至Olympiazentrum站或U1至Gern站，公園周邊另有電車與公車站。穿越奧運園區需要一段步行時間。"
+    }
+  }
+}
