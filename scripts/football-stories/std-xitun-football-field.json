@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-xitun-football-field",
+  "nameZh": "西屯足球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Xitun_District"
+  ],
+  "claims": [
+    {
+      "text": "Built by Taichung City Government in 2024",
+      "url": "https://en.wikipedia.org/wiki/Xitun_District"
+    },
+    {
+      "text": "In Xitun District, Taichung",
+      "url": "https://en.wikipedia.org/wiki/Xitun_District"
+    },
+    {
+      "text": "Home to Taichung Futuro and Taichung Rock",
+      "url": "https://en.wikipedia.org/wiki/Xitun_District"
+    },
+    {
+      "text": "Also used by Taichung Blue Whale women's side",
+      "url": "https://en.wikipedia.org/wiki/Xitun_District"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Xitun Football Field was built by the Taichung City Government in 2024. Taichung Futuro, Taichung Rock and the women's side Taichung Blue Whale are among the teams based there.",
+      "zh": "西屯足球場由臺中市政府於2024年興建，臺中Futuro、臺中磐石與女足臺中藍鯨等球隊以此為主場。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "西屯足"
+  ]
+}

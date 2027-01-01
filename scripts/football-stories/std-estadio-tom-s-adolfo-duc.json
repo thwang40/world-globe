@@ -24,15 +24,15 @@
   "sections": {
     "history": {
       "en": "Estadio Tomás Adolfo Ducó opened in 1949 in Buenos Aires.",
-      "zh": "托馬斯·阿道夫·杜科球場——Estadio Tomás Adolfo Ducó於1949年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約48,314席。"
+      "zh": "托馬斯·阿道夫·杜科球場於1949年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約48,314席。"
     },
     "architecture": {
       "en": "Estadio Tomás Adolfo Ducó lists about 48,314 seats for football.",
-      "zh": "Estadio Tomás Adolfo Ducó設有足球用草皮與環繞看台，登錄容量約48,314席。媒體席與看台配置依聯賽安全規範維護。"
+      "zh": "托馬斯·阿道夫·杜科球場ás Adolfo Ducó設有足球用草皮與環繞看台，登錄容量約48,314席。媒體席與看台配置依聯賽安全規範維護。"
     },
     "moments": {
       "en": "Estadio Tomás Adolfo Ducó hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Tomás Adolfo Ducó依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "zh": "托馬斯·阿道夫·杜科球場ás Adolfo Ducó依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
     },
     "homeTeam": {
       "en": "Huracán list Estadio Tomás Adolfo Ducó as a home venue in the Liga Profesional.",
@@ -43,10 +43,8 @@
       "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "托馬斯·阿道夫·杜科球場",
+  "nameZh": "湯瑪斯·阿道夫·杜科球場",
   "nameZhAliases": [
-    "托馬斯·阿道夫·杜科",
-    "托馬斯",
     "阿道夫",
     "杜科球場"
   ]

@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-pohang-steel-yard",
+  "nameZh": "浦項鋼園球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pohang_Steel_Yard",
+    "https://ko.wikipedia.org/wiki/%ED%8F%AC%ED%95%AD%EC%8A%A4%ED%8B%B8%EC%95%BC%EB%93%9C"
+  ],
+  "claims": [
+    {
+      "text": "Completed 1990 as South Korea's first football-specific stadium, pushed by POSCO chairman Park Tae-joon",
+      "url": "https://en.wikipedia.org/wiki/Pohang_Steel_Yard"
+    },
+    {
+      "text": "Opening match November 1990: POSCO Atoms v Korea University",
+      "url": "https://en.wikipedia.org/wiki/Pohang_Steel_Yard"
+    },
+    {
+      "text": "Inside the POSCO works; stands about 4 m from the pitch, roofed on all four sides",
+      "url": "https://ko.wikipedia.org/wiki/%ED%8F%AC%ED%95%AD%EC%8A%A4%ED%8B%B8%EC%95%BC%EB%93%9C"
+    },
+    {
+      "text": "Damaged by Typhoon Hinnamnor in 2022",
+      "url": "https://en.wikipedia.org/wiki/Pohang_Steel_Yard"
+    },
+    {
+      "text": "Home of Pohang Steelers",
+      "url": "https://en.wikipedia.org/wiki/Pohang_Steel_Yard"
+    },
+    {
+      "text": "In the industrial area 12 km from Pohang station; buses and free parking",
+      "url": "https://en.wikipedia.org/wiki/Pohang_Steel_Yard"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "POSCO chairman Park Tae-joon pushed for a purpose-built ground to help professionalise the company team, and the Steel Yard opened in November 1990 as South Korea's first football-specific stadium. POSCO Atoms played Korea University in the opening match.",
+      "zh": "浦項製鐵會長朴泰俊為推動球隊職業化而力主興建，浦項鋼園球場1990年11月啟用，是南韓第一座足球專用球場，揭幕戰由浦項製鐵隊對高麗大學。"
+    },
+    "architecture": {
+      "en": "Set inside the steelworks, it has four roofed, two-level stands only about 4 metres from the pitch, among the closest in Korean football.",
+      "zh": "球場設於製鐵廠區內，四面雙層看臺皆有屋頂，距場邊僅約4公尺，是韓國數一數二貼近球員的球場。"
+    },
+    "moments": {
+      "en": "In 2022 Typhoon Hinnamnor damaged the ground, forcing the Steelers to play a home fixture at Suwon's stadium; the club marked the 30th anniversary in 2020 with a stadium-themed kit.",
+      "zh": "2022年軒嵐諾颱風造成球場受損，浦項製鐵被迫移師水原打主場；球場啟用30週年的2020年，球隊曾將球場圖樣印上主場球衣。"
+    },
+    "homeTeam": {
+      "en": "Pohang Steelers have played league home games here since 1991.",
+      "zh": "浦項製鐵自1991年起在此進行聯賽主場。"
+    },
+    "visiting": {
+      "en": "The stadium is in the industrial district south of the city, about 12 kilometres from Pohang station; local buses serve it and parking is free.",
+      "zh": "球場位於市區南側工業區，距浦項車站約12公里，可搭市區公車前往，場邊停車免費。"
+    }
+  },
+  "nameZhAliases": [
+    "浦項鋼園"
+  ]
+}

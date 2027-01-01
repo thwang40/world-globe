@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-al-shabab-club-stadium",
+  "nameZh": "沙巴布球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Former name Prince Khalid bin Sultan Stadium; sponsor name SHG Arena",
+      "url": "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
+    },
+    {
+      "text": "Redevelopment from September 2021 removed the track and roofed the stands",
+      "url": "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
+    },
+    {
+      "text": "21 October 2023: Al-Shabab beat Al-Tai 2-0 in the first league match after rebuilding",
+      "url": "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
+    },
+    {
+      "text": "Home of Al-Shabab in Riyadh",
+      "url": "https://en.wikipedia.org/wiki/Al-Shabab_Club_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Al-Shabab Club Stadium in Riyadh, formerly Prince Khalid bin Sultan Stadium and now branded SHG Arena, was redeveloped from 2021 with the running track removed and the stands roofed. Al-Shabab marked its return to league play there on 21 October 2023 by beating Al-Tai 2-0.",
+      "zh": "沙巴布球場位於利雅德，原名哈立德·本·蘇丹王子球場，贊助名稱為SHG Arena。球場自2021年起改建，拆除跑道並加蓋看臺頂棚；利雅德青年於2023年10月21日重返主場，以2比0擊敗艾泰。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "沙巴布",
+    "沙巴布球場位於利雅德"
+  ]
+}

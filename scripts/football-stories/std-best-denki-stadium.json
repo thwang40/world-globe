@@ -1,0 +1,60 @@
+{
+  "stadiumId": "std-best-denki-stadium",
+  "nameZh": "東平尾公園博多之森球技場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Best_Denki_Stadium",
+    "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B9%B3%E5%B0%BE%E5%85%AC%E5%9C%92%E5%8D%9A%E5%A4%9A%E3%81%AE%E6%A3%AE%E7%90%83%E6%8A%80%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Fukuoka's first football-specific stadium, built 1995 for the Universiade",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    },
+    {
+      "text": "Renamed Level-5 Stadium 2008-2019 and Best Denki Stadium from 2020",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    },
+    {
+      "text": "Japan beat South Korea 2-0 in the 1995 Universiade final; Japan 3-2 Mexico in 1996",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    },
+    {
+      "text": "2019 Rugby World Cup venue",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    },
+    {
+      "text": "Floodlights built into the roof; end stands uncovered",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B9%B3%E5%B0%BE%E5%85%AC%E5%9C%92%E5%8D%9A%E5%A4%9A%E3%81%AE%E6%A3%AE%E7%90%83%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Home of Avispa Fukuoka",
+      "url": "https://en.wikipedia.org/wiki/Best_Denki_Stadium"
+    },
+    {
+      "text": "About 25 minutes' walk from Fukuoka Airport station; Nishitetsu bus to Higashi-Hirao Park entrance",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B9%B3%E5%B0%BE%E5%85%AC%E5%9C%92%E5%8D%9A%E5%A4%9A%E3%81%AE%E6%A3%AE%E7%90%83%E6%8A%80%E5%A0%B4"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Hakatanomori football stadium in Higashi-Hirao Park was built in 1995 as Fukuoka's first football-only ground, to serve the Universiade. It has been called Best Denki Stadium since 2020.",
+      "zh": "東平尾公園博多之森球技場於1995年為世界大學運動會而建，是福岡市第一座足球專用場；2020年起冠名Best Denki Stadium。"
+    },
+    "architecture": {
+      "en": "Floodlights are integrated into the roofs of the main and back stands, so there are no light towers, while the ends behind the goals are open bench seating.",
+      "zh": "照明燈具與主看臺、後看臺屋頂一體化，場內不設燈柱；兩端球門後看臺則是露天長椅。"
+    },
+    "moments": {
+      "en": "Japan beat South Korea 2-0 here in the 1995 Universiade final and defeated Mexico 3-2 in a 1996 Kirin Cup match. The ground was also a venue of the 2019 Rugby World Cup.",
+      "zh": "1995年世大運男足決賽日本2比0擊敗南韓，1996年麒麟盃日本3比2勝墨西哥；2019年也是世界盃橄欖球賽場地之一。"
+    },
+    "homeTeam": {
+      "en": "Avispa Fukuoka play their home games here.",
+      "zh": "福岡黃蜂以此為主場。"
+    },
+    "visiting": {
+      "en": "From Fukuoka Airport station it is about a 25-minute walk; Nishitetsu buses stop at Higashi-Hirao Park entrance, and matchday shuttles run.",
+      "zh": "從地下鐵福岡機場站步行約25分鐘，或搭西鐵巴士至「東平尾公園入口」站；比賽日另有接駁車。"
+    }
+  }
+}

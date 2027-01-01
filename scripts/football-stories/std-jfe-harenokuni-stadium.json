@@ -1,0 +1,64 @@
+{
+  "stadiumId": "std-jfe-harenokuni-stadium",
+  "nameZh": "岡山縣綜合運動公園體育場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%B8%A3%E7%B6%9C%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4",
+    "https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium",
+    "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%B7%8F%E5%90%88%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Completed 1957 as the Tsushima sports park stadium on a former army drill ground",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%B8%A3%E7%B6%9C%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Main venue of the 1962 National Sports Festival; rebuilt from 2001 to May 2003",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%B8%A3%E7%B6%9C%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Design by Okayama-born designer Eiji Mitooka; statue of Kinue Hitomi at the entrance",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%B8%A3%E7%B6%9C%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "JFE naming rights from 1 February 2025",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%B8%A3%E7%B6%9C%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Home of Fagiano Okayama",
+      "url": "https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium"
+    },
+    {
+      "text": "About 20 minutes from JR Okayama west exit; 10 minutes from Hokaiin station",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%B7%8F%E5%90%88%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Record J. League crowd 18,269 v Gamba Osaka, 4 August 2013",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%B7%8F%E5%90%88%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E9%99%B8%E4%B8%8A%E7%AB%B6%E6%8A%80%E5%A0%B4"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium in Okayama's prefectural sports park was completed in 1957 on a former army drill ground. It was the main venue of the 1962 National Sports Festival and was fully rebuilt between 2001 and 2003.",
+      "zh": "岡山縣綜合運動公園體育場1957年建於舊陸軍練兵場原址，曾是1962年國民體育大會主會場，2001至2003年全面改建，2025年起冠名JFE晴之國體育場。"
+    },
+    "architecture": {
+      "en": "Okayama-born industrial designer Eiji Mitooka oversaw the visual design of the rebuild. A statue of Olympic runner Kinue Hitomi stands by the main entrance.",
+      "zh": "改建的整體視覺設計由岡山出身的設計師水戶岡銳治操刀；正門前立有1928年奧運銀牌跑者人見絹枝的銅像。"
+    },
+    "moments": {
+      "en": "A J2 match against Gamba Osaka on 4 August 2013 drew 18,269, the ground's J. League record.",
+      "zh": "2013年8月4日J2對大阪飛腳的比賽有18,269人進場，是本場J聯賽最多觀眾紀錄。"
+    },
+    "homeTeam": {
+      "en": "Fagiano Okayama use this athletics stadium as their home.",
+      "zh": "岡山綠雉以這座附田徑跑道的體育場為主場。"
+    },
+    "visiting": {
+      "en": "It is about 20 minutes on foot from JR Okayama station's west exit, or 10 minutes from Hokaiin station.",
+      "zh": "JR岡山站西口步行約20分鐘，法界院站步行約10分鐘。"
+    }
+  },
+  "nameZhAliases": [
+    "岡山縣綜合運動公園"
+  ]
+}

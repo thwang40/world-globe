@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-central-coast-stadium",
+  "nameZh": "中岸球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Grew from Waterside Park (1915) on reclaimed land by Brisbane Water; Grahame Park from 1939",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+    },
+    {
+      "text": "Built for the North Sydney Bears; opened early 2000",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+    },
+    {
+      "text": "Seating on three sides; open southern end views Brisbane Water through palm trees",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+    },
+    {
+      "text": "Three 2003 Rugby World Cup matches",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+    },
+    {
+      "text": "Home of Central Coast Mariners since 2005",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+    },
+    {
+      "text": "Walking distance of Gosford station",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+    },
+    {
+      "text": "All-seater capacity 20,059",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The ground on Gosford's waterfront began as Waterside Park in 1915, on reclaimed marshland, and was renamed Grahame Park in 1939. The modern stadium, built for the North Sydney Bears rugby league club, opened in early 2000.",
+      "zh": "中岸球場的前身是1915年在填海沼地上開闢的Waterside Park，1939年改名Grahame Park；現今球場原為北雪梨熊聯盟式橄欖球隊打造，2000年初啟用。"
+    },
+    "architecture": {
+      "en": "Stands line only three sides of the rectangular pitch; the open southern end looks out to Brisbane Water through a row of palms. All 20,059 places are seats.",
+      "zh": "矩形球場僅三面設看臺，開放的南端隔著一排棕櫚樹可望見Brisbane Water水灣。全場20,059席皆為座位。"
+    },
+    "moments": {
+      "en": "It staged three group matches at the 2003 Rugby World Cup.",
+      "zh": "2003年世界盃橄欖球賽有三場分組賽在此舉行。"
+    },
+    "homeTeam": {
+      "en": "The Central Coast Mariners have played here since the A-League's launch in 2005.",
+      "zh": "中岸水手自2005年澳足甲級聯賽成立起便以此為主場。"
+    },
+    "visiting": {
+      "en": "The stadium is within walking distance of Gosford town centre and Gosford railway station.",
+      "zh": "球場距Gosford市區與火車站都在步行範圍內。"
+    }
+  },
+  "nameZhAliases": [
+    "中岸"
+  ]
+}

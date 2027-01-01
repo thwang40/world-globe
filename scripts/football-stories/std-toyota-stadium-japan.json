@@ -1,0 +1,68 @@
+{
+  "stadiumId": "std-toyota-stadium-japan",
+  "nameZh": "豐田體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_Stadium_(Japan)",
+    "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+  ],
+  "claims": [
+    {
+      "text": "Built 2001, designed by Kisho Kurokawa",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Japan)"
+    },
+    {
+      "text": "Accordion-style retractable roof, not closed since 2015 because of maintenance cost",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Japan)"
+    },
+    {
+      "text": "Roof hung by cables from four corner masts because roads and a river hemmed in the site",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+    },
+    {
+      "text": "Venue of the FIFA Club World Cup and 2019 Rugby World Cup",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Japan)"
+    },
+    {
+      "text": "Home of Nagoya Grampus",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Japan)"
+    },
+    {
+      "text": "17 minutes' walk from Toyotashi station; 21 minutes from Shin-Toyota",
+      "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0"
+    },
+    {
+      "text": "Named after Toyota City; Toyota Motor does not hold naming rights",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Japan)"
+    },
+    {
+      "text": "Record attendance 43,579, Nagoya v Kashima, 11 August 2018",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Japan)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Toyota Stadium was completed in 2001 in Toyota City, Aichi, as a football-specific ground. Nagoya Grampus often play there, although it lies outside Nagoya itself. The name comes from the city rather than from a naming-rights deal with the carmaker.",
+      "zh": "豐田體育場2001年建於愛知縣豐田市，是足球專用球場；雖位於名古屋市外，仍是名古屋鯨魚的重要主場。場名中的「豐田」取自所在的豐田市，並非車廠買下的冠名權。"
+    },
+    "architecture": {
+      "en": "Architect Kisho Kurokawa hung the roof by cables from four masts at the corners, since roads and a river left no room for supports outside the stands. The accordion-like roof has stayed open since 2015 to save on maintenance.",
+      "zh": "建築師黑川紀章在看臺四角豎立桅柱，以鋼索吊掛屋頂，因為基地受道路與河川限制，看臺外側沒有支撐空間。手風琴般摺疊的開闔屋頂自2015年起因維護成本考量未再關閉。"
+    },
+    "moments": {
+      "en": "The ground has hosted FIFA Club World Cup matches and was used for the 2019 Rugby World Cup under the name City of Toyota Stadium. The record crowd of 43,579 saw Nagoya play Kashima on 11 August 2018.",
+      "zh": "這裡舉辦過世界冠軍球隊盃賽事；2019年世界盃橄欖球期間則以City of Toyota Stadium的名稱出賽。2018年8月11日名古屋鯨魚對鹿島鹿角，43,579人寫下最高入場紀錄。"
+    },
+    "homeTeam": {
+      "en": "Nagoya Grampus use it for home league games, sharing it with rugby side Toyota Verblitz.",
+      "zh": "名古屋鯨魚在此舉行聯賽主場，橄欖球隊Toyota Verblitz亦共用場地。"
+    },
+    "visiting": {
+      "en": "It is about 17 minutes on foot from Meitetsu Toyotashi station, or 21 minutes from Shin-Toyota on the Aichi Loop Line.",
+      "zh": "從名鐵豐田市站步行約17分鐘，或從愛知環狀鐵道新豐田站步行約21分鐘。"
+    }
+  },
+  "nameZhAliases": [
+    "豐田",
+    "年建於愛知縣豐田市"
+  ]
+}

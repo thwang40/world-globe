@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-mount-smart-stadium",
+  "nameZh": "斯馬特山球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Built in the quarried remains of the Rarotonga/Mount Smart volcanic cone, 10 km south of the city centre",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    },
+    {
+      "text": "Officially opened 1967",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    },
+    {
+      "text": "All Whites' 1982 World Cup home qualifiers; 1990 Commonwealth Games main stadium",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    },
+    {
+      "text": "Home of Auckland FC and the Warriors; Go Media naming from 2023",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    },
+    {
+      "text": "Auckland FC agreement runs to at least 2029",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    },
+    {
+      "text": "Penrose station",
+      "url": "https://en.wikipedia.org/wiki/Mount_Smart_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mount Smart Stadium sits inside the quarried remains of a volcanic cone in Penrose, about 10 kilometres south of central Auckland. A plan approved in 1953 led to its official opening in 1967.",
+      "zh": "斯馬特山球場建在Penrose區一座被採石挖空的火山錐內，距奧克蘭市中心約10公里；1953年通過興建計畫，1967年正式啟用。"
+    },
+    "architecture": {
+      "en": "The bowl uses the quarry's natural shape, and the main grandstand roof became famous in the late 1980s as a bungee-jumping platform.",
+      "zh": "看臺利用採石場的凹地地形而建；1980年代末，主看臺屋頂還曾被當作高空彈跳跳臺。"
+    },
+    "moments": {
+      "en": "New Zealand played their home qualifiers here on the way to a first World Cup in 1982, and it was the main stadium of the 1990 Commonwealth Games.",
+      "zh": "紐西蘭國家隊在此打完主場資格賽，首度晉級1982年世界盃；1990年大英國協運動會也以此為主體育場。"
+    },
+    "homeTeam": {
+      "en": "Auckland FC, who joined the A-League in 2024, play here under a deal running to at least 2029, alongside the New Zealand Warriors rugby league side.",
+      "zh": "奧克蘭FC自2024年加入澳足甲級聯賽起以此為主場，合約至少到2029年，並與聯盟式橄欖球紐西蘭勇士隊共用。"
+    },
+    "visiting": {
+      "en": "Penrose railway station serves the ground.",
+      "zh": "可搭火車至Penrose站前往球場。"
+    }
+  },
+  "nameZhAliases": [
+    "斯馬特山"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-kaohsiung-nanzih-football-stadium",
+  "nameZh": "高雄市立楠梓足球場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Construction began 7 May 2020",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "Opened 12 November 2022",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "One natural and one artificial 11-a-side pitch",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "Main building seats 1,200, with 3,000 temporary seats possible",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E6%A5%A0%E6%A2%93%E8%B6%B3%E7%90%83%E5%A0%B4"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kaohsiung's Nanzih Football Stadium, begun in May 2020 and opened on 12 November 2022, has one natural-grass and one artificial pitch. Its main building holds 1,200 spectators and can add 3,000 temporary seats.",
+      "zh": "高雄市立楠梓足球場2020年5月7日動工、2022年11月12日啟用，設天然與人工草皮球場各一面；主建築可容納1,200人，並可加設3,000席臨時看臺。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "高雄市立楠梓足"
+  ]
+}

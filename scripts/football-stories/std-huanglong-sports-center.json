@@ -1,0 +1,68 @@
+{
+  "stadiumId": "std-huanglong-sports-center",
+  "nameZh": "黃龍體育中心",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Huanglong_Sports_Center",
+    "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%BE%99%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
+  ],
+  "claims": [
+    {
+      "text": "Football stadium built 1997-2000 with twin suspension towers holding a partial roof",
+      "url": "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+    },
+    {
+      "text": "2007 Women's World Cup group matches and Brazil v USA semi-final",
+      "url": "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+    },
+    {
+      "text": "2022 Asian Games football, including women's final",
+      "url": "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+    },
+    {
+      "text": "51,000 capacity",
+      "url": "https://en.wikipedia.org/wiki/Huanglong_Sports_Center"
+    },
+    {
+      "text": "Home of Zhejiang before 2020 and from 2024",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%BE%99%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
+    },
+    {
+      "text": "Next to Huanglong Cave scenic area, on Huanglong Road; near Zhejiang University Xixi campus",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%BE%99%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
+    },
+    {
+      "text": "Largest modern sports facility in Zhejiang before Hangzhou Olympic Sports Center",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%BE%99%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
+    },
+    {
+      "text": "400 m track; underpass to warm-up ground",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%BE%99%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
+    },
+    {
+      "text": "Hosted the 2015 and 2023 Chinese Super Cup",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%BE%99%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Huanglong, or Yellow Dragon, Sports Center in Hangzhou's Xihu District began construction in the 1990s, and its stadium was completed in 2000. It was renovated for the Hangzhou Asian Games. Before the Hangzhou Olympic Sports Center opened it was the largest and most complete sports complex in Zhejiang.",
+      "zh": "黃龍體育中心位於杭州市西湖區黃龍路，體育場1997年6月開工、2000年10月投用，2019年起為杭州亞運全面改造。在杭州奧體中心啟用前，這裡是浙江省規模最大、功能最完整的體育設施。"
+    },
+    "architecture": {
+      "en": "The circular stadium's partial roof is suspended by cables from a pair of towers at opposite ends, and it seats about 51,000. A 400-metre track rings the grass pitch, and an underpass links the stadium to its warm-up ground.",
+      "zh": "圓形主場以兩座高塔斜拉鋼索懸吊挑棚，覆蓋部分看臺，可容約51,000人。場內設400公尺標準跑道與天然草皮，並有地下通道通往北側熱身場。"
+    },
+    "moments": {
+      "en": "At the 2007 FIFA Women's World Cup it hosted group games and the Brazil v United States semi-final, and at the Asian Games it staged the women's football final. It also staged the Chinese FA Super Cup in 2015 and 2023.",
+      "zh": "2007年女足世界盃在此進行分組賽與巴西對美國的準決賽；杭州亞運女足金牌戰亦在本場舉行。2015年與2023年的中國足協超級盃也在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Zhejiang, now Zhejiang Professional, are based here and returned from 2024.",
+      "zh": "浙江隊2020年前與2024年起以此為中超主場。"
+    },
+    "visiting": {
+      "en": "It is in the city centre beside the Huanglong Cave scenic area, close to Zhejiang University's Xixi campus.",
+      "zh": "球場鄰近黃龍洞風景區與浙江大學西溪校區，位於市區，交通便利。"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "stadiumId": "std-incheon-football-stadium",
+  "nameZh": "仁川足球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Incheon_Football_Stadium",
+    "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C%EC%B6%95%EA%B5%AC%EC%A0%84%EC%9A%A9%EA%B2%BD%EA%B8%B0%EC%9E%A5",
+    "https://zh.wikipedia.org/wiki/%E4%BB%81%E5%B7%9D%E8%B6%B3%E7%90%83%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Replaced the much larger Incheon Munhak Stadium for Incheon United; first match 11 March 2012 v Suwon",
+      "url": "https://en.wikipedia.org/wiki/Incheon_Football_Stadium"
+    },
+    {
+      "text": "Built on the site of the demolished Sungui sports complex as a public-private project",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C%EC%B6%95%EA%B5%AC%EC%A0%84%EC%9A%A9%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Designed for 20,891 spectators; stands very close to the pitch",
+      "url": "https://en.wikipedia.org/wiki/Incheon_Football_Stadium"
+    },
+    {
+      "text": "Team benches recessed into the stands",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BB%81%E5%B7%9D%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "Venue of the 2017 FIFA U-20 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Incheon_Football_Stadium"
+    },
+    {
+      "text": "Dowon station on the Seoul Metropolitan Subway",
+      "url": "https://en.wikipedia.org/wiki/Incheon_Football_Stadium"
+    },
+    {
+      "text": "About 110 billion won; halted June-November 2011 over Homeplus; finished for 2012",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C%EC%B6%95%EA%B5%AC%EC%A0%84%EC%9A%A9%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Single-tier like Dortmund; standing south end; about 2,000 parking spaces",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C%EC%B6%95%EA%B5%AC%EC%A0%84%EC%9A%A9%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "6 September 2013 Korea v Haiti",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C%EC%B6%95%EA%B5%AC%EC%A0%84%EC%9A%A9%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Formerly Sungui Arena Park; named 23 February 2012",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C%EC%B6%95%EA%B5%AC%EC%A0%84%EC%9A%A9%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Incheon Football Stadium was built on the site of the old Sungui sports complex and gave Incheon United a compact home in place of the much larger Munhak Stadium. The first match, against Suwon Samsung Bluewings, was played on 11 March 2012. The public-private project cost about 110 billion won; work stalled for months in 2011 over a supermarket tenant but finished in time for the 2012 season. Once known as Sungui Arena Park, it was officially named in February 2012.",
+      "zh": "仁川足球場建於拆除的崇義綜合運動場舊址，讓仁川聯告別偌大的文鶴競技場；首戰於2012年3月11日對水原三星舉行。這項官民合作工程耗資約1,100億韓元，2011年一度因場內大賣場進駐爭議停工數月，仍趕在2012年球季開幕前完工。工地昔稱崇義球場園區，2012年2月23日定名為「仁川足球專用競技場」。"
+    },
+    "architecture": {
+      "en": "The football-only ground was designed for 20,891 spectators, with stands pulled unusually close to the pitch and team benches sunk into the seating. The single-tier design takes after Borussia Dortmund's ground, the south end is built for standing supporters and there is parking for about 2,000 cars below.",
+      "zh": "足球專用看臺設計容量20,891人，與球場距離極近，球隊板凳席嵌入看臺之中。單層看臺的設計比照多特蒙德主場，南看臺為供球迷站立應援的區域，地下停車場可停約2,000輛車。"
+    },
+    "moments": {
+      "en": "It was one of the venues of the 2017 FIFA U-20 World Cup. South Korea played a friendly against Haiti here on 6 September 2013.",
+      "zh": "2017年世界盃U20足球賽也選用這座球場。2013年9月6日韓國國家隊在此與海地進行友誼賽。"
+    },
+    "homeTeam": {
+      "en": "Incheon United are the resident side.",
+      "zh": "仁川聯以此為主場。"
+    },
+    "visiting": {
+      "en": "Dowon station on Seoul Metropolitan Subway Line 1 is beside the ground.",
+      "zh": "搭首都圈電鐵1號線至桃源站即可抵達。"
+    }
+  },
+  "nameZhAliases": [
+    "仁川足"
+  ]
+}

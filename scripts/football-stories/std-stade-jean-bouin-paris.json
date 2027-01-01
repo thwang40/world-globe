@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Opened in October 1925, the ground honours Jean Bouin, silver medallist in the 5,000 metres at the 1912 Olympics. An expansion project closed it from 2010 until it returned in 2013 with 20,000 seats.",
-      "zh": "讓·布安球場——Stade Jean-Bouin1925年10月啟用，紀念1912年奧運5000公尺銀牌得主 Jean Bouin。2010年起因擴建暫停使用，2013年以2萬席的新面貌重返。"
+      "zh": "讓·布安球場1925年10月啟用，紀念1912年奧運5000公尺銀牌得主 Jean Bouin。2010年起因擴建暫停使用，2013年以2萬席的新面貌重返。"
     },
     "architecture": {
       "en": "The multi-purpose venue sits in the 16th arrondissement directly across from the Parc des Princes. Rugby club Stade Français played at Charléty while the work went on.",
@@ -61,6 +61,7 @@
   },
   "nameZh": "讓·布安球場",
   "nameZhAliases": [
-    "讓·布安"
+    "讓·布安",
+    "布安球場"
   ]
 }

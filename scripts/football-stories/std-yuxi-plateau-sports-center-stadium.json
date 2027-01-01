@@ -1,0 +1,52 @@
+{
+  "stadiumId": "std-yuxi-plateau-sports-center-stadium",
+  "nameZh": "玉溪高原體育運動中心體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium",
+    "https://zh.wikipedia.org/wiki/%E7%8E%89%E6%BA%AA%E9%AB%98%E5%8E%9F%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Built for the 16th Yunnan Provincial Games (2022)",
+      "url": "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium"
+    },
+    {
+      "text": "Main venue of the 2022 Yunnan Games",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E6%BA%AA%E9%AB%98%E5%8E%9F%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83%E9%AB%94%E8%82%B2%E5%A0%B4"
+    },
+    {
+      "text": "Expanded to 30,300 seats in January 2025",
+      "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E6%BA%AA%E9%AB%98%E5%8E%9F%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E4%B8%AD%E5%BF%83%E9%AB%94%E8%82%B2%E5%A0%B4"
+    },
+    {
+      "text": "Home of Yunnan Yukun",
+      "url": "https://en.wikipedia.org/wiki/Yuxi_Plateau_Sports_Center_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Yuxi Plateau Sports Center Stadium was the main venue of Yunnan's 2022 provincial games and was expanded to 30,300 seats in January 2025. Yunnan Yukun play there.",
+      "zh": "玉溪高原體育運動中心體育場是2022年雲南省運動會主場館，2025年1月擴建至30,300席，現為雲南玉昆的主場。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "玉溪高原體育運動中心",
+    "玉溪高原體育運動中心體育"
+  ]
+}

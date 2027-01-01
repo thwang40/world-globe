@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-tainan-municipal-football-field",
+  "nameZh": "臺南市立足球場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AB%8B%E8%B6%B3%E7%90%83%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Located in the South District of Tainan",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AB%8B%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "Managed by the Tainan City Government Sports Bureau",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AB%8B%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "Football-only ground within the Tainan Municipal Stadium complex",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AB%8B%E8%B6%B3%E7%90%83%E5%A0%B4"
+    },
+    {
+      "text": "Home of Tainan's Taiwan Steel team",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AB%8B%E8%B6%B3%E7%90%83%E5%A0%B4"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Tainan Municipal Football Field is a football-only ground in the South District, part of the municipal stadium complex run by the city's Sports Bureau. Tainan City TSG play home matches there.",
+      "zh": "臺南市立足球場位於南區，是臺南市立體育場園區內的足球專用場地，由市政府體育局管理，臺南市台鋼在此出戰主場。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "臺南市立足"
+  ]
+}

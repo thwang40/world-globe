@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-qingdao-youth-football-stadium",
+  "nameZh": "青島青春足球場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E9%9D%92%E6%98%A5%E8%B6%B3%E7%90%83%E5%9C%BA",
+    "https://en.wikipedia.org/wiki/Qingdao_Youth_Football_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Construction 31 July 2020 to 8 April 2023; first used 25 April 2023",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E9%9D%92%E6%98%A5%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "First cable-supported grid structure with fluoroplastic membrane stadium; roof spans 234 by 198 m",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E9%9D%92%E6%98%A5%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Wave-inspired facade; side stands 7.5 m from the pitch",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E9%9D%92%E6%98%A5%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "October 2024: China played 2026 World Cup qualifier here",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E9%9D%92%E6%98%A5%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Home of Qingdao Hainiu since 2023",
+      "url": "https://en.wikipedia.org/wiki/Qingdao_Youth_Football_Stadium"
+    },
+    {
+      "text": "1 Jingcheng Road, Chengyang District",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E9%9D%92%E6%98%A5%E8%B6%B3%E7%90%83%E5%9C%BA"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Qingdao Youth Football Stadium was built from July 2020 to April 2023 for the Asian Cup that China later gave up. It became Qingdao Hainiu's new home.",
+      "zh": "青島青春足球場2020年7月動工、2023年4月竣工，原為亞洲盃比賽場地；中國退辦後成為青島海牛的新主場。"
+    },
+    "architecture": {
+      "en": "A cable-supported grid roof covered in thin fluoroplastic film spans about 234 by 198 metres, lets sunlight reach the turf and tops a wave-like facade. The side stands start 7.5 metres from the pitch.",
+      "zh": "全球首座索承網格加氟塑膜結構球場，屋蓋跨度約234公尺乘198公尺，透光膜讓草皮受陽；外牆呈海浪曲線，東西看臺首排距草皮僅7.5公尺。"
+    },
+    "moments": {
+      "en": "In October 2024 China played a 2026 World Cup qualifier here, the ground's first senior international.",
+      "zh": "2024年10月中國國家隊在此出戰2026年世界盃亞洲區資格賽，是球場首場國際A級賽。"
+    },
+    "homeTeam": {
+      "en": "Qingdao Hainiu have played here since 2023, opening it against Beijing Guoan.",
+      "zh": "青島海牛自2023年起在此出賽，首場對手是北京國安。"
+    },
+    "visiting": {
+      "en": "The stadium is at 1 Jingcheng Road in Chengyang District.",
+      "zh": "球場位於城陽區靖城路1號。"
+    }
+  },
+  "nameZhAliases": [
+    "青島青春足"
+  ]
+}

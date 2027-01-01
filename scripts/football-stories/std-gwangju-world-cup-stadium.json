@@ -1,0 +1,76 @@
+{
+  "stadiumId": "std-gwangju-world-cup-stadium",
+  "nameZh": "光州世界盃競技場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium",
+    "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+  ],
+  "claims": [
+    {
+      "text": "Built for the 2002 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Unofficially called Guus Hiddink Stadium",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "2002 quarter-final: Spain 0-0 South Korea, Korea won 5-3 on penalties",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Group games Spain 3-1 Slovenia and China 0-2 Costa Rica",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Main venue of the 2015 Summer Universiade",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Home of Gwangju FC",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Groundbreaking November 1998; built 1998-2001",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    },
+    {
+      "text": "Track area grassed for the World Cup; now multi-purpose",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Gwangju Sangmu 2003-2010, then moved to Sangju",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Quarter-final attendance 42,114",
+      "url": "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Gwangju World Cup Stadium was built for the 2002 FIFA World Cup. It is also informally called Guus Hiddink Stadium in honour of the coach who led South Korea to the semi-finals. Building work began in November 1998 and finished in 2001.",
+      "zh": "光州世界盃競技場為2002年世界盃而建；為紀念率領南韓闖進四強的總教練希丁克，這裡也被非正式地稱為希丁克體育場。工程自1998年11月展開，2001年完成。"
+    },
+    "architecture": {
+      "en": "Turf was laid over the athletics area so the ground could open as a football venue for the World Cup; today it hosts both football and athletics.",
+      "zh": "世界盃期間在田徑跑道區鋪上草皮、以足球專用場形式啟用，如今則是足球與田徑兼用的綜合體育場。"
+    },
+    "moments": {
+      "en": "In the quarter-final on 21 June 2002, South Korea held Spain 0-0 and won 5-3 on penalties to reach the semi-finals for the first time. The stadium later staged the ceremonies and athletics of the 2015 Universiade. That quarter-final drew 42,114.",
+      "zh": "2002年6月21日八強戰，南韓與西班牙0比0平手後以5比3贏得PK大戰，史上首度晉級世界盃四強。2015年世界大學運動會的開閉幕式與田徑也在此舉行。那場八強戰共有42,114人進場；分組賽西班牙3比1勝斯洛維尼亞、中國0比2負哥斯大黎加也在此進行。"
+    },
+    "homeTeam": {
+      "en": "Gwangju FC play their K League home games here. Gwangju Sangmu used it from 2003 to 2010 before the military side moved to Sangju.",
+      "zh": "光州FC在此舉行K聯賽主場比賽。軍隊球隊光州尚武在2003至2010年間以此為主場，遷往尚州後由市民球隊光州FC接手。"
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "光州世界盃",
+    "光州世界盃競技場為"
+  ]
+}

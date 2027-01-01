@@ -119,6 +119,17 @@ BANNED_META_PHRASES = re.compile(
     re.I,
 )
 
+BANNED_ZH_BOILERPLATE = re.compile(
+    r"(常用比賽場地|公開資料登錄足球容量|"
+    r"媒體席與看台配置依聯賽安全規範|"
+    r"重要賽事檔次以賽程表與新聞報導為準|"
+    r"主場賽事資訊以球會公告為準|"
+    r"建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險|"
+    r"依.{0,12}聯賽賽程舉行聯賽或盃賽主場比賽)",
+)
+
+FOOTBALL_OPTIONAL_SECTIONS = frozenset({"architecture", "moments", "homeTeam", "visiting"})
+
 
 def stadium_detail(stadium):
     return stadium.get("detail") or {}
@@ -451,12 +462,94 @@ def assert_no_repeated_detail_sentences(stadiums, min_len=30, min_venues=3):
     if dupes:
         dupes.sort(key=lambda x: -x[1])
         raise SystemExit(
-            "repeated detail sentences (3+ venues):\n"
+            f"repeated detail sentences ({min_venues}+ venues):\n"
             + json.dumps(
                 [{"count": c, "sentence": s[:120]} for s, c in dupes[:15]],
                 ensure_ascii=False,
                 indent=2,
             )
+        )
+
+
+def assert_no_repeated_detail_zh_field_sentences(stadiums, min_len=24, min_venues=4):
+    """Fail when the same sentence appears in one detail section's zh across too many venues."""
+    counter = Counter()
+    for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
+        sections = normalized_story_sections(stadium_detail(rec))
+        for key in STORY_SECTION_IDS:
+            zh = (sections.get(key) or {}).get("zh") or ""
+            if not zh.strip():
+                continue
+            for part in re.split(r"(?<=[.!?。！？])\s+", zh.strip()):
+                norm = _normalize_sentence(part)
+                if len(norm) < min_len:
+                    continue
+                counter[(key, norm)] += 1
+    dupes = [(k, s, c) for (k, s), c in counter.items() if c >= min_venues]
+    if dupes:
+        dupes.sort(key=lambda x: -x[2])
+        raise SystemExit(
+            f"repeated detail section 繁中 sentences ({min_venues}+ venues):\n"
+            + json.dumps(
+                [
+                    {"section": k, "count": c, "sentence": s[:120]}
+                    for k, s, c in dupes[:20]
+                ],
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+
+
+def assert_no_zh_boilerplate(stadiums):
+    errors = []
+    for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
+        sections = normalized_story_sections(stadium_detail(rec))
+        for key in STORY_SECTION_IDS:
+            zh = (sections.get(key) or {}).get("zh") or ""
+            if BANNED_ZH_BOILERPLATE.search(zh):
+                errors.append({"id": rec["id"], "section": key})
+    if errors:
+        raise SystemExit(
+            "conservative-template 繁中 boilerplate:\n"
+            + json.dumps(errors[:40], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_football_detail_shape(stadiums, *, sport_label="football"):
+    errors = []
+    for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
+        sid = rec["id"]
+        detail = stadium_detail(rec)
+        sources = detail.get("sources")
+        if not sources or not isinstance(sources, list) or not all(sources):
+            errors.append({"id": sid, "issue": "missing sources list"})
+        sections = normalized_story_sections(detail)
+        hist = sections.get("history") or {}
+        if not (hist.get("en") or "").strip() or not (hist.get("zh") or "").strip():
+            errors.append({"id": sid, "issue": "history must have en and zh"})
+        for key in STORY_SECTION_IDS:
+            if key == "history":
+                continue
+            block = sections.get(key) or {}
+            en = (block.get("en") or "").strip()
+            zh = (block.get("zh") or "").strip()
+            if key in FOOTBALL_OPTIONAL_SECTIONS:
+                if (en and not zh) or (zh and not en):
+                    errors.append({"id": sid, "issue": f"{key} en/zh mismatch"})
+                continue
+            if not en or not zh:
+                errors.append({"id": sid, "issue": f"empty {key}"})
+    if errors:
+        raise SystemExit(
+            f"{sport_label} detail shape errors:\n"
+            + json.dumps(errors[:40], ensure_ascii=False, indent=2)
         )
 
 
@@ -471,9 +564,14 @@ def validate_stadium_stories(
     extra_iconic_ids=None,
     min_chars_for_id=None,
     only_with_detail=False,
+    football_loose_shape=False,
+    check_zh_boilerplate=False,
+    check_zh_field_duplicates=False,
 ):
     targets = _stadiums_with_detail(stadiums, only_with_detail) if only_with_detail else stadiums
-    if only_with_detail:
+    if football_loose_shape:
+        assert_football_detail_shape(targets, sport_label=sport_label)
+    elif only_with_detail:
         assert_detail_shape(targets, sport_label=sport_label)
     else:
         assert_detail_shape(stadiums, sport_label=sport_label)
@@ -491,6 +589,12 @@ def validate_stadium_stories(
     assert_detail_capacity(targets)
     assert_detail_uses_stadium_name_zh(targets)
     assert_no_repeated_detail_sentences(targets, min_venues=repeated_sentence_min_venues)
+    if check_zh_field_duplicates:
+        assert_no_repeated_detail_zh_field_sentences(
+            targets, min_venues=repeated_sentence_min_venues
+        )
+    if check_zh_boilerplate:
+        assert_no_zh_boilerplate(targets)
 
 
 # Back-compat alias

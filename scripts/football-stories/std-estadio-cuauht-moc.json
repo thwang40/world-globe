@@ -24,15 +24,15 @@
   "sections": {
     "history": {
       "en": "Estadio Cuauhtémoc opened in 1968 in Puebla.",
-      "zh": "夸烏特莫克球場——Estadio Cuauhtémoc於1968年在普埃布拉州啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約47,417席。"
+      "zh": "誇烏特莫克球場，夸烏特莫克球場於1968年在普埃布拉州啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約47,417席。"
     },
     "architecture": {
       "en": "Estadio Cuauhtémoc lists about 47,417 seats for football.",
-      "zh": "Estadio Cuauhtémoc設有足球用草皮與環繞看台，登錄容量約47,417席。媒體席與看台配置依聯賽安全規範維護。"
+      "zh": "夸烏特莫克球場émoc設有足球用草皮與環繞看台，登錄容量約47,417席。媒體席與看台配置依聯賽安全規範維護。"
     },
     "moments": {
       "en": "Estadio Cuauhtémoc hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Cuauhtémoc依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "zh": "夸烏特莫克球場émoc依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
     },
     "homeTeam": {
       "en": "Puebla list Estadio Cuauhtémoc as a home venue in the Liga MX.",
@@ -43,8 +43,8 @@
       "zh": "球場位於普埃布拉州，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "夸烏特莫克球場",
+  "nameZh": "誇烏特莫克球場",
   "nameZhAliases": [
-    "夸烏特莫克"
+    "誇烏特莫克"
   ]
 }

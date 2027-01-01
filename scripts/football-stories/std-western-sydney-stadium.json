@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-western-sydney-stadium",
+  "nameZh": "西雪梨體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Site used for horse racing and cricket from the 1840s-1860s; Cumberland Oval, then Parramatta Stadium opened 1986",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    },
+    {
+      "text": "Opened 14 April 2019 at a cost of $300 million; 30,000 capacity",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    },
+    {
+      "text": "Populous design, Lendlease; steep stands and 1,000-capacity safe standing",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    },
+    {
+      "text": "Predecessor staged the 2014 AFC Champions League final crowd of the Wanderers",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    },
+    {
+      "text": "Home of Western Sydney Wanderers",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    },
+    {
+      "text": "Parramatta station and Prince Alfred Square light rail stop; ferry to Parramatta wharf",
+      "url": "https://en.wikipedia.org/wiki/Western_Sydney_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Parramatta site has hosted sport since a colonial racecourse, later Cumberland Oval and then the predecessor Parramatta Stadium, which Queen Elizabeth II opened in 1986. Western Sydney Stadium, now CommBank Stadium, replaced it in April 2019.",
+      "zh": "此地自殖民時代賽馬場起便是運動場所，歷經Cumberland Oval與1986年英女王揭幕的Parramatta Stadium；西雪梨體育場於2019年4月取代舊場，現以CommBank Stadium營運。"
+    },
+    "architecture": {
+      "en": "Populous and Lendlease built steep stands for 30,000, including Australia's first large safe-standing bays, with room for 1,000 in the Wanderers' active end.",
+      "zh": "Populous與Lendlease打造30,000人的陡斜看臺，並設澳洲首批大型安全站席，供流浪者熱情球迷區約1,000人使用。"
+    },
+    "moments": {
+      "en": "The old stadium on this site sold out for the Wanderers' 2014 AFC Champions League final, the success that strengthened the case for a larger ground.",
+      "zh": "前身球場曾在流浪者2014年亞冠決賽時爆滿，這股熱潮也推動了擴建新球場。"
+    },
+    "homeTeam": {
+      "en": "Western Sydney Wanderers share the stadium with the Parramatta Eels.",
+      "zh": "西雪梨流浪者與Parramatta Eels橄欖球隊共用球場。"
+    },
+    "visiting": {
+      "en": "It is a short walk from Parramatta's centre; use Parramatta railway station, the Prince Alfred Square light rail stop or the river ferry from Circular Quay.",
+      "zh": "可搭火車至Parramatta站、輕軌至Prince Alfred Square站，或從Circular Quay搭渡輪到Parramatta碼頭。"
+    }
+  },
+  "nameZhAliases": [
+    "西雪梨"
+  ]
+}

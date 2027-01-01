@@ -163,7 +163,16 @@ def ensure_name_in_story(raw: dict, name_zh: str) -> None:
     if zh.startswith("球場"):
         sec["zh"] = name_zh + zh[2:]
         return
-    sec["zh"] = f"{name_zh}——{zh}"
+    rest = re.sub(r"^[A-Za-z][A-Za-z0-9 .'’\-/&]*?(?=於)", "", zh.strip())
+    if not rest:
+        rest = zh.strip()
+    if rest.startswith("於") or rest.startswith("在"):
+        sec["zh"] = name_zh + rest
+        return
+    if re.match(r"[\u4e00-\u9fff]", rest):
+        sec["zh"] = f"{name_zh}，{rest}"
+        return
+    sec["zh"] = f"{name_zh}——{rest}"
 
 
 def normalize_label_name(name_zh: str) -> str:

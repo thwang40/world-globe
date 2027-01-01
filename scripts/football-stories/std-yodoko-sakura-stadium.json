@@ -1,0 +1,61 @@
+{
+  "stadiumId": "std-yodoko-sakura-stadium",
+  "nameZh": "長居球技場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%95%B7%E5%B1%85%E7%90%83%E6%8A%80%E5%A0%B4",
+    "https://en.wikipedia.org/wiki/Yanmar_Hanasaka_Stadium",
+    "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B1%85%E7%90%83%E6%8A%80%E5%A0%B4"
+  ],
+  "claims": [
+    {
+      "text": "Opened 25 April 1987",
+      "url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E5%B1%85%E7%90%83%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Third stadium of the Nagai Park complex in Higashisumiyoshi, Osaka",
+      "url": "https://en.wikipedia.org/wiki/Yanmar_Hanasaka_Stadium"
+    },
+    {
+      "text": "Named Kincho Stadium after 2010 renovation; Yodoko Sakura Stadium from 2021; now Yanmar Hanasaka Stadium",
+      "url": "https://en.wikipedia.org/wiki/Yanmar_Hanasaka_Stadium"
+    },
+    {
+      "text": "Expanded 2019-2021",
+      "url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E5%B1%85%E7%90%83%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Home of Cerezo Osaka from 2010",
+      "url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E5%B1%85%E7%90%83%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "5 minutes' walk from Nagai station; 3 minutes from Tsurugaoka",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B1%85%E7%90%83%E6%8A%80%E5%A0%B4"
+    },
+    {
+      "text": "Opened 1987 with artificial turf; converted to natural grass in 2010",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B1%85%E7%90%83%E6%8A%80%E5%A0%B4"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Nagai Ball Game Stadium opened in April 1987 as part of the Nagai Park sports complex. Naming sponsors have called it Kincho Stadium, Yodoko Sakura Stadium and now Yanmar Hanasaka Stadium. It began with artificial turf and was converted to natural grass in 2010 so that Cerezo could use it.",
+      "zh": "長居球技場1987年4月25日開場，是大阪長居公園運動園區的球類專用場；冠名歷經金鳥體育場、Yodoko櫻花體育場，現稱Yanmar Hanasaka Stadium。開場時全面鋪設人工草皮，2010年為供大阪櫻花使用而改鋪天然草皮。"
+    },
+    "architecture": {
+      "en": "A 2019-2021 renovation enlarged the ground to about 25,000 places.",
+      "zh": "2019至2021年的工程擴建看臺，使球場容量提升至約25,000人。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "Cerezo Osaka began using the ground in 2010.",
+      "zh": "大阪櫻花自2010年起在此舉行主場比賽。"
+    },
+    "visiting": {
+      "en": "It is 5 minutes from Nagai station on the Midosuji subway and JR Hanwa lines, or 3 minutes from JR Tsurugaoka.",
+      "zh": "地鐵御堂筋線與JR阪和線長居站步行約5分鐘，JR鶴丘站步行約3分鐘。"
+    }
+  }
+}
