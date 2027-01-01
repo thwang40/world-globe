@@ -48,6 +48,9 @@ SKIP_KEYS = {
 def walk(obj, path, hits, sport):
     if isinstance(obj, dict):
         for key, value in obj.items():
+            # Required attribution must retain the photographer's credited name.
+            if key == "author" and len(path) >= 1 and path[-1] == "photo":
+                continue
             walk(value, path + [str(key)], hits, sport)
         return
     if isinstance(obj, list):

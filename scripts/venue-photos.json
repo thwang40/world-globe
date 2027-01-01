@@ -3000,21 +3000,11 @@
     "author": "Alexice",
     "license": "CC BY-SA 4.0"
   },
-  "football:std-xitun-football-field": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Taichung_skyline.png/960px-Taichung_skyline.png",
-    "filePage": "https://commons.wikimedia.org/wiki/File:Taichung_skyline.png",
-    "author": "毛貓大少爺 from Taipei, Taiwan",
-    "license": "CC BY-SA 2.0"
-  },
+  "football:std-xitun-football-field": null,
   "football:std-taiyuan-football-field": null,
   "football:std-tainan-municipal-football-field": null,
   "football:std-fu-jen-catholic-university-stadium": null,
-  "football:std-ming-chuan-university": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/MCU_Taipei_Campus_stele_20050201.jpg/960px-MCU_Taipei_Campus_stele_20050201.jpg",
-    "filePage": "https://commons.wikimedia.org/wiki/File:MCU_Taipei_Campus_stele_20050201.jpg",
-    "author": "The original uploader was Richy at Chinese Wikipedia .",
-    "license": "CC BY-SA 3.0"
-  },
+  "football:std-ming-chuan-university": null,
   "f1:f1-circ-bahrain": {
     "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/2012_Bahrain_Grand_Prix_2.jpg/960px-2012_Bahrain_Grand_Prix_2.jpg",
     "filePage": "https://commons.wikimedia.org/wiki/File:2012_Bahrain_Grand_Prix_2.jpg",
@@ -3168,21 +3158,11 @@
     "author": "Alan Hunt",
     "license": "CC BY-SA 2.0"
   },
-  "f1:fac-faenza": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/2024-08-24_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3342_by_Stepro.jpg/960px-2024-08-24_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3342_by_Stepro.jpg",
-    "filePage": "https://commons.wikimedia.org/wiki/File:2024-08-24_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3342_by_Stepro.jpg",
-    "author": "Steffen Prößdorf",
-    "license": "CC BY-SA 4.0"
-  },
+  "f1:fac-faenza": null,
   "f1:fac-enstone": null,
   "f1:fac-banbury": null,
   "f1:fac-neuburg": null,
-  "f1:fac-grove": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Silverstone_Sponsor_Driving_Day_-_Martini_May_2015_%2819324843276%29.jpg/960px-Silverstone_Sponsor_Driving_Day_-_Martini_May_2015_%2819324843276%29.jpg",
-    "filePage": "https://commons.wikimedia.org/wiki/File:Silverstone_Sponsor_Driving_Day_-_Martini_May_2015_%2819324843276%29.jpg",
-    "author": "United Autosports",
-    "license": "CC BY-SA 2.0"
-  },
+  "f1:fac-grove": null,
   "f1:fac-silverstone-am": null,
   "f1:fac-fishers": null,
   "motogp:motogp-circ-buriram": {
@@ -3355,18 +3335,8 @@
     "author": "Zach Catanzareti Photo",
     "license": "CC BY 2.0"
   },
-  "motogp:motogp-base-lcr": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/LCR_Honda_team_garage.jpg/960px-LCR_Honda_team_garage.jpg",
-    "filePage": "https://commons.wikimedia.org/wiki/File:LCR_Honda_team_garage.jpg",
-    "author": "ranpie",
-    "license": "CC BY-SA 2.0"
-  },
-  "motogp:motogp-base-tech3": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Olivier_Jacque_1996_JapanGP.jpg/960px-Olivier_Jacque_1996_JapanGP.jpg",
-    "filePage": "https://commons.wikimedia.org/wiki/File:Olivier_Jacque_1996_JapanGP.jpg",
-    "author": "Rikita",
-    "license": "CC BY-SA 3.0"
-  },
+  "motogp:motogp-base-lcr": null,
+  "motogp:motogp-base-tech3": null,
   "motogp:motogp-base-pramac": {
     "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/MotoGP_-_Sachsenring_2018_%2843963148561%29.jpg/960px-MotoGP_-_Sachsenring_2018_%2843963148561%29.jpg",
     "filePage": "https://commons.wikimedia.org/wiki/File:MotoGP_-_Sachsenring_2018_%2843963148561%29.jpg",
@@ -5191,12 +5161,7 @@
     "license": "CC BY 2.0"
   },
   "esports:esports-std-worlds-nagoya-tbc": null,
-  "esports:esports-std-worlds-playin-tbc": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/League_of_Legends_Season_2_World_Championship_finals_panorama_%288095444017%29.jpg/960px-League_of_Legends_Season_2_World_Championship_finals_panorama_%288095444017%29.jpg",
-    "filePage": "https://commons.wikimedia.org/wiki/File:League_of_Legends_Season_2_World_Championship_finals_panorama_%288095444017%29.jpg",
-    "author": "artubr",
-    "license": "CC BY 2.0"
-  },
+  "esports:esports-std-worlds-playin-tbc": null,
   "esports:esports-std-suwon-cc": null,
   "esports:esports-std-seoul-arena": null,
   "esports:esports-std-lol-park": {
@@ -5277,12 +5242,7 @@
     "author": "Legolas1024",
     "license": "CC BY-SA 4.0"
   },
-  "esports:esports-std-ti-2027-tbc": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/The_International_2012.jpg/960px-The_International_2012.jpg",
-    "filePage": "https://commons.wikimedia.org/wiki/File:The_International_2012.jpg",
-    "author": "DarthBotto",
-    "license": "CC BY-SA 3.0"
-  },
+  "esports:esports-std-ti-2027-tbc": null,
   "winter:winter-ven-kitzbuehel-streif": null,
   "winter:winter-ven-wengen-lauberhorn": {
     "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Lauberhorn_and_Tschuggen.jpg/960px-Lauberhorn_and_Tschuggen.jpg",
@@ -5347,12 +5307,7 @@
     "author": "Luigi Rosa",
     "license": "CC BY-SA 2.0"
   },
-  "winter:winter-ven-livigno": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Livigno_sera.jpg/960px-Livigno_sera.jpg",
-    "filePage": "https://commons.wikimedia.org/wiki/File:Livigno_sera.jpg",
-    "author": "Maurizio Moro5153",
-    "license": "CC BY-SA 4.0"
-  },
+  "winter:winter-ven-livigno": null,
   "winter:winter-ven-antholz": {
     "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Panorama_della_valle_di_anterselva.jpg/960px-Panorama_della_valle_di_anterselva.jpg",
     "filePage": "https://commons.wikimedia.org/wiki/File:Panorama_della_valle_di_anterselva.jpg",
@@ -5889,12 +5844,7 @@
     "author": "Deensel",
     "license": "CC BY 2.0"
   },
-  "hosts:hosts-ven-osvaldo-dibb": {
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Para_Uno.JPG/960px-Para_Uno.JPG",
-    "filePage": "https://commons.wikimedia.org/wiki/File:Para_Uno.JPG",
-    "author": "Hazaña17",
-    "license": "CC BY-SA 3.0"
-  },
+  "hosts:hosts-ven-osvaldo-dibb": null,
   "hosts:hosts-city-riyadh": {
     "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
     "filePage": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",

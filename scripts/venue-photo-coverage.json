@@ -12,17 +12,17 @@
   "football": {
     "venues": 338,
     "withWiki": 338,
-    "withPhoto": 323
+    "withPhoto": 321
   },
   "f1": {
     "venues": 35,
     "withWiki": 35,
-    "withPhoto": 27
+    "withPhoto": 25
   },
   "motogp": {
     "venues": 33,
     "withWiki": 33,
-    "withPhoto": 31
+    "withPhoto": 29
   },
   "tabletennis": {
     "venues": 12,
@@ -82,12 +82,12 @@
   "esports": {
     "venues": 18,
     "withWiki": 18,
-    "withPhoto": 15
+    "withPhoto": 13
   },
   "winter": {
     "venues": 22,
     "withWiki": 22,
-    "withPhoto": 16
+    "withPhoto": 15
   },
   "horseracing": {
     "venues": 10,
@@ -107,6 +107,6 @@
   "hosts": {
     "venues": 65,
     "withWiki": 65,
-    "withPhoto": 60
+    "withPhoto": 59
   }
 }
