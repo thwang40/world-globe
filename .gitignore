@@ -4,3 +4,4 @@ dist
 *.log
 data-src
 .vite
+scripts/__pycache__/
