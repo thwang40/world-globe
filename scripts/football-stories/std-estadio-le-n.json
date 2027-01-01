@@ -1,7 +1,10 @@
 {
   "stadiumId": "std-estadio-le-n",
   "nameZh": "萊昂球場",
-  "nameZhAliases": ["萊昂", "Nou Camp"],
+  "nameZhAliases": [
+    "萊昂",
+    "Nou Camp"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
   ],
@@ -33,8 +36,8 @@
       "zh": "萊昂球場1965年8月動工，1967年3月1日開幕戰山度士二比一勝河床。歷經產權爭議後，帕丘卡集團2021年7月宣布收購。"
     },
     "architecture": {
-      "en": "The bowl lists about 31,297 seats on a 105 by 68 metre grass pitch in central Mexico's Bajío region.",
-      "zh": "位於墨西哥中部巴希奧地區，105乘68公尺草皮看台約31,297席。"
+      "en": "The bowl lists about 27,432 seats on a 105 by 68 metre grass pitch in central Mexico's Bajío region.",
+      "zh": "位於墨西哥中部巴希奧地區，105乘68公尺草皮看台約27,432席。"
     },
     "moments": {
       "en": "West Germany edged England 3–2 after extra time in a 1970 World Cup quarter-final here, and the ground also staged Olympic football in 1968 plus group and knockout ties in 1986.",

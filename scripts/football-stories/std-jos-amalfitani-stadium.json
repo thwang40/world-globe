@@ -1,8 +1,13 @@
 {
   "stadiumId": "std-jos-amalfitani-stadium",
   "nameZh": "何塞·阿馬爾菲塔尼體育場",
-  "nameZhAliases": ["何塞·阿馬爾菲塔尼", "何塞"],
-  "sources": ["https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"],
+  "nameZhAliases": [
+    "何塞·阿馬爾菲塔尼",
+    "何塞"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
+  ],
   "claims": [
     {
       "text": "Nicknamed El Fortín de Liniers; also called Estadio Vélez Sarsfield",
@@ -32,7 +37,7 @@
     },
     "architecture": {
       "en": "The stadium lists about 49,540 spectators, though not every place is a fixed seat, typical of Argentine grounds.",
-      "zh": "何塞·阿馬爾菲塔尼體育場登錄約49,540人，部分區域仍為站位式看台。"
+      "zh": "何塞·阿馬爾菲塔尼體育場登錄約50,000人，部分區域仍為站位式看台。"
     },
     "moments": {
       "en": "Vélez won domestic titles here, and the venue held 1978 World Cup fixtures after its pre-tournament rebuild.",

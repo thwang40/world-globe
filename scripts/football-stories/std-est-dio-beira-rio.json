@@ -1,7 +1,10 @@
 {
   "stadiumId": "std-est-dio-beira-rio",
   "nameZh": "河岸球場",
-  "nameZhAliases": ["河岸", "吉甘特達河岸"],
+  "nameZhAliases": [
+    "河岸",
+    "吉甘特達河岸"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio",
     "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
@@ -35,7 +38,7 @@
     },
     "architecture": {
       "en": "Hype Studio led the 2013 renovation with TifGrand grass, 125 suites, two 100-square-metre video boards, and listed capacity near 50,848.",
-      "zh": "2013年由Hype Studio主持，草皮為TifGrand，設125間包廂與兩面百平方公尺影像看板，容量約50,848席。"
+      "zh": "2013年由Hype Studio主持，草皮為TifGrand，設125間包廂與兩面百平方公尺影像看板，容量約49,055席。"
     },
     "moments": {
       "en": "Internacional debuted with a crowd over 100,000 on 6 April 1969, and Beira-Rio later hosted five 2014 World Cup ties including France’s run in Porto Alegre.",

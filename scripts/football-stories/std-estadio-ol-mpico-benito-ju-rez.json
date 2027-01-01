@@ -1,8 +1,13 @@
 {
   "stadiumId": "std-estadio-ol-mpico-benito-ju-rez",
   "nameZh": "貝尼託華雷斯奧林匹克運動場",
-  "nameZhAliases": ["貝尼託華雷斯奧林匹克", "貝尼託華雷斯奧林匹克運動"],
-  "sources": ["https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"],
+  "nameZhAliases": [
+    "貝尼託華雷斯奧林匹克",
+    "貝尼託華雷斯奧林匹克運動"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+  ],
   "claims": [
     {
       "text": "Opened 12 May 1981 in Ciudad Juárez on Chamizal parkland",
@@ -27,8 +32,8 @@
       "zh": "華雷斯城貝尼託華雷斯奧林匹克運動場1981年5月12日首賽，墨西哥對馬德里競技零比零，逾兩萬人到場。"
     },
     "architecture": {
-      "en": "The UACJ-owned bowl combines a running track with a 105 by 68 metre grass pitch and lists about 19,703 seats, Liga MX’s smallest registered total.",
-      "zh": "自治大學擁有的田徑跑道環繞105乘68公尺草皮，墨超登錄約19,703席，為聯賽最小。"
+      "en": "The UACJ-owned bowl combines a running track with a 105 by 68 metre grass pitch and lists about 22,300 seats, Liga MX’s smallest registered total.",
+      "zh": "自治大學擁有的田徑跑道環繞105乘68公尺草皮，墨超登錄約22,300席，為聯賽最小。"
     },
     "moments": {
       "en": "Pope Francis celebrated mass near the stadium in February 2016, and FC Juárez hosted Eintracht Frankfurt in a 2024 friendly on the border ground.",

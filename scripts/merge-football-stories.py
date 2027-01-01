@@ -12,8 +12,11 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from sports_story_common import (  # noqa: E402
     assert_football_stadium_name_zh_catalog,
     flatten_story_sections,
+    normalized_story_sections,
+    stadium_detail,
     validate_stadium_stories,
 )
+from sports_wiki_common import intro_capacity_numbers  # noqa: E402
 
 NAME_ZH_OVERRIDES_PATH = ROOT / "scripts" / "football-stadium-name-zh-overrides.json"
 FACT_OVERRIDES_PATH = ROOT / "scripts" / "football-stadium-fact-overrides.json"
@@ -102,6 +105,19 @@ def football_zh_min(stadium_id: str) -> int:
     return 65
 
 
+def _football_history_only_detail(stadium: dict) -> bool:
+    detail = stadium_detail(stadium)
+    if not detail:
+        return False
+    sections = normalized_story_sections(detail)
+    for key in ("architecture", "moments", "homeTeam", "visiting"):
+        block = sections.get(key) or {}
+        if (block.get("zh") or "").strip() or (block.get("en") or "").strip():
+            return False
+    hist = sections.get("history") or {}
+    return bool((hist.get("zh") or "").strip())
+
+
 def football_zh_min_dynamic(stadium: dict) -> int:
     sid = stadium.get("id") or ""
     if sid in FOOTBALL_FLAGSHIP:
@@ -112,6 +128,11 @@ def football_zh_min_dynamic(stadium: dict) -> int:
         return 35
     if league == "TFPL" or (league in ASIA_PACIFIC_LEAGUES and cap and cap < 8000):
         return 35
+    if _football_history_only_detail(stadium):
+        return 35
+    americas = {"MLS", "Liga MX", "Liga Profesional", "Série A"}
+    if league in americas:
+        return 120
     if sid.startswith("std-"):
         return 200
     return 65
@@ -210,6 +231,28 @@ def apply_fact_overrides(stadiums: list[dict]) -> None:
                 stadium.pop(f"{field}Unknown", None)
 
 
+def reconcile_intro_capacity(stadiums: list[dict]) -> None:
+    """Align introEn capacity mentions with catalog capacity after story merges."""
+    for stadium in stadiums:
+        if not stadium.get("detail"):
+            continue
+        cap = stadium.get("capacity")
+        if not cap or stadium.get("capacityUnknown"):
+            continue
+        tol = max(150, int(cap * 0.008))
+        intro = stadium.get("introEn") or ""
+        new_intro = intro
+        for n in intro_capacity_numbers(intro):
+            if abs(n - cap) <= tol:
+                continue
+            for old in (f"{n:,}", str(n)):
+                if old in new_intro:
+                    new_intro = new_intro.replace(old, f"{cap:,}", 1)
+                    break
+        if new_intro != intro:
+            stadium["introEn"] = new_intro
+
+
 def apply_story_name_zh(stadium: dict, raw: dict) -> None:
     nz = (raw.get("nameZh") or "").strip()
     if nz:
@@ -262,6 +305,7 @@ def main():
         apply_story_name_zh(stadium, raw)
         merged += 1
     sync_name_zh_from_labels(payload["stadiums"])
+    reconcile_intro_capacity(payload["stadiums"])
     assert_football_stadium_name_zh_catalog(payload["stadiums"])
     validate_football_stories(payload["stadiums"])
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

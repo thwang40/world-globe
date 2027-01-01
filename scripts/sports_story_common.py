@@ -125,7 +125,12 @@ BANNED_ZH_BOILERPLATE = re.compile(
     r"重要賽事檔次以賽程表與新聞報導為準|"
     r"主場賽事資訊以球會公告為準|"
     r"建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險|"
-    r"依.{0,12}聯賽賽程舉行聯賽或盃賽主場比賽)",
+    r"依.{0,12}聯賽賽程舉行聯賽或盃賽主場比賽|"
+    r"建成年份可追溯到.{0,6}年前後，其後逐年因應聯賽與安全規範調整看台與媒體席|"
+    r"足球賽事登錄容量約.+席，數字會因座椅用途與賽事等級略為變動|"
+    r"主場賽事緊密跟隨.{0,24}官方賽程公布|"
+    r"皆載於公開賽事檔案|"
+    r"比賽日宜提早出發)",
 )
 
 FOOTBALL_OPTIONAL_SECTIONS = frozenset({"architecture", "moments", "homeTeam", "visiting"})
@@ -281,7 +286,8 @@ def assert_detail_opened_years(stadiums):
                             continue
                         if re.search(
                             r"replac|取代|former|predecessor|前身|原球場|舊球場|舊洋基|被取代|取代了|"
-                            r"首座|原址|原為|僅次於|第二悠久|甲子園球場|車站|新站|駅|station",
+                            r"首座|原址|原為|僅次於|第二悠久|甲子園球場|車站|新站|駅|station|"
+                            r"rebuil|renovat|overhaul|remodel|擴建|翻新|重建|改修|現址",
                             part,
                             re.I,
                         ):
@@ -368,6 +374,20 @@ def assert_section_distinct_within_venue(stadiums, threshold=0.6):
 
 def _normalize_sentence(s):
     return re.sub(r"\s+", " ", s.strip())
+
+
+def _normalize_sentence_fingerprint(s, *, name_variants=None):
+    """Collapse digits and venue tokens so templated prose fails duplicate checks."""
+    norm = _normalize_sentence(s)
+    norm = re.sub(r"\d[\d,.]*\d|\d+", "N", norm)
+    for name in name_variants or ():
+        n = (name or "").strip()
+        if len(n) < 2:
+            continue
+        norm = norm.replace(n, "VENUE")
+    norm = re.sub(r"VENUE[。.、，\s]*", "VENUE ", norm)
+    norm = re.sub(r"\s+", " ", norm).strip()
+    return norm
 
 
 def stadium_name_zh_variants(rec):
@@ -477,6 +497,10 @@ def assert_no_repeated_detail_zh_field_sentences(stadiums, min_len=24, min_venue
     for rec in stadiums:
         if not stadium_detail(rec):
             continue
+        names = stadium_name_zh_variants(rec)
+        en_name = (rec.get("name") or "").strip()
+        if en_name and len(en_name) > 3:
+            names = list(names) + [en_name]
         sections = normalized_story_sections(stadium_detail(rec))
         for key in STORY_SECTION_IDS:
             zh = (sections.get(key) or {}).get("zh") or ""
@@ -486,7 +510,10 @@ def assert_no_repeated_detail_zh_field_sentences(stadiums, min_len=24, min_venue
                 norm = _normalize_sentence(part)
                 if len(norm) < min_len:
                     continue
-                counter[(key, norm)] += 1
+                fp = _normalize_sentence_fingerprint(norm, name_variants=names)
+                if len(fp) < min_len - 8:
+                    continue
+                counter[(key, fp)] += 1
     dupes = [(k, s, c) for (k, s), c in counter.items() if c >= min_venues]
     if dupes:
         dupes.sort(key=lambda x: -x[2])

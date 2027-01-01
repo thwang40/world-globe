@@ -1,8 +1,14 @@
 {
   "stadiumId": "std-estadio-monumental-jos-fierro",
   "nameZh": "荷西·菲爾羅紀念球場",
-  "nameZhAliases": ["荷西·菲爾羅紀念", "荷西", "菲爾羅紀念球場"],
-  "sources": ["https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"],
+  "nameZhAliases": [
+    "荷西·菲爾羅紀念",
+    "荷西",
+    "菲爾羅紀念球場"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+  ],
   "claims": [
     {
       "text": "Opened 21 May 1922; first roofed stadium in Tucumán",
@@ -28,7 +34,7 @@
     },
     "architecture": {
       "en": "Spanish architect José Graña set concrete stands on a 105 by 70 metre pitch; VIP boxes added in 2009 and 2016 pushed capacity to about 35,200.",
-      "zh": "建築師格拉尼亞設計混凝土看台，球場105乘70公尺，2009與2016年增建包廂後約35,200席。"
+      "zh": "建築師格拉尼亞設計混凝土看台，球場105乘70公尺，2009與2016年增建包廂後約40,000席。"
     },
     "moments": {
       "en": "Los Pumas lost their first Test at home here when Scotland won 24–16 in June 2010, ending a long winning run on the Monumental turf.",

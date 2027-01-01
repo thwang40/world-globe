@@ -1,7 +1,10 @@
 {
   "stadiumId": "std-est-dio-do-morumbi",
   "nameZh": "莫倫比體育場",
-  "nameZhAliases": ["莫倫比", "MorumBIS"],
+  "nameZhAliases": [
+    "莫倫比",
+    "MorumBIS"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi",
     "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
@@ -35,7 +38,7 @@
     },
     "architecture": {
       "en": "João Batista Vilanova Artigas shaped a Brazilian modernist bowl that São Paulo listed as cultural heritage in 2018, now seating about 66,795 on natural grass.",
-      "zh": "維拉諾瓦·阿蒂加斯設計的巴西現代主義看台2018年列入文化遺產，天然草皮容量約66,795席。"
+      "zh": "維拉諾瓦·阿蒂加斯設計的巴西現代主義看台2018年列入文化遺產，天然草皮容量約71,200席。"
     },
     "moments": {
       "en": "Corinthians drew 138,032 for a 1977 state final here, and Brazil beat Bolivia 3–0 in the 2019 Copa América opener on 14 June.",

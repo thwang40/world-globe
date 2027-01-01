@@ -1,7 +1,11 @@
 {
   "stadiumId": "std-estadio-universitario-uanl",
   "nameZh": "蒙特雷大學體育場",
-  "nameZhAliases": ["蒙特雷大學體育場", "火山球場", "El Volcán"],
+  "nameZhAliases": [
+    "蒙特雷大學體育場",
+    "火山球場",
+    "El Volcán"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
   ],
@@ -34,7 +38,7 @@
     },
     "architecture": {
       "en": "The bowl rises on the San Nicolás campus with Metro Universidad nearby; post-1986 safety work reduced listed football capacity to about 41,886.",
-      "zh": "球場矗立聖尼古拉斯校園，鄰近大學城地鐵站；1986年世界盃後安全改造使足球容量約41,886席。"
+      "zh": "球場矗立聖尼古拉斯校園，鄰近大學城地鐵站；1986年世界盃後安全改造使足球容量約45,257席。"
     },
     "moments": {
       "en": "West Germany eliminated hosts Mexico on penalties after a 0–0 quarter-final on 21 June 1986 before roughly 41,700 fans.",

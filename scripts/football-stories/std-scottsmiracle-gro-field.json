@@ -1,8 +1,12 @@
 {
   "stadiumId": "std-scottsmiracle-gro-field",
   "nameZh": "史考茲奇蹟球場",
-  "nameZhAliases": ["史考茲奇蹟"],
-  "sources": ["https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"],
+  "nameZhAliases": [
+    "史考茲奇蹟"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+  ],
   "claims": [
     {
       "text": "Opened 2021 as Lower.com Field; $314 million Astor Park project",
@@ -15,6 +19,10 @@
     {
       "text": "20,371 seats with 30 suites and 1,900 club seats",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+    },
+    {
+      "text": "Hosted 2022 MLS All-Star Game",
+      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     }
   ],
   "sections": {
@@ -23,8 +31,8 @@
       "zh": "史考茲奇蹟球場2021年在Astor Park啟用（先稱Lower.com Field），結束在1999年歷史機員球場的主場歲月。"
     },
     "architecture": {
-      "en": "The $314 million soccer-specific stadium seats 20,371 with suites and club areas beside downtown Columbus and the Arena District.",
-      "zh": "史考茲奇蹟球場造價約3.14億美元，約20,371席，含30間包廂與1900席俱樂部座，毗鄰競技場區。"
+      "en": "The $314 million soccer-specific stadium seats 20,139 with suites and club areas beside downtown Columbus and the Arena District.",
+      "zh": "史考茲奇蹟球場造價約3.14億美元，約20,139席，含30間包廂與20,139席俱樂部座，毗鄰競技場區。"
     },
     "moments": {
       "en": "Crew won MLS Cup 2020 at Historic Crew Stadium, then began the 2021 season in the new downtown bowl.",

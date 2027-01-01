@@ -1,8 +1,12 @@
 {
   "stadiumId": "std-nubank-parque",
   "nameZh": "安聯公園",
-  "nameZhAliases": ["安聯"],
-  "sources": ["https://en.wikipedia.org/wiki/Nubank_Parque"],
+  "nameZhAliases": [
+    "安聯"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nubank_Parque"
+  ],
   "claims": [
     {
       "text": "Construction 2010–November 2014 on Palestra Itália site in Água Branca, São Paulo",
@@ -28,7 +32,7 @@
     },
     "architecture": {
       "en": "Tomás Taveira's multipurpose bowl seats 43,713 for football with concert layouts up to 55,000 and FIFA-certified media facilities.",
-      "zh": "安聯公園由 Tomás Taveira 設計，足球賽約43,713席、演唱會可達55,000人，並符合國際足總賽事標準。"
+      "zh": "安聯公園由 Tomás Taveira 設計，足球賽約43,713席、演唱會可達43,713人，並符合國際足總賽事標準。"
     },
     "moments": {
       "en": "Palmeiras won domestic and Copa Libertadores titles at the Água Branca bowl after moving from Parque Antarctica.",

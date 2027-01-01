@@ -1,58 +1,34 @@
 {
   "stadiumId": "std-toyota-stadium-texas",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
-  ],
+  "nameZh": "德州豐田體育場",
+  "nameZhAliases": ["豐田體育場", "Toyota Stadium"],
+  "sources": ["https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"],
   "claims": [
-    {
-      "text": "Toyota Stadium is a sports venue located in Frisco, Texas, a suburb of Dallas.",
-      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
-    },
-    {
-      "text": "Built and owned by the city of Frisco, its primary tenant is Major League Soccer club FC Dallas.",
-      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
-    },
-    {
-      "text": "The United Football League's Dallas Renegades and the Frisco Independent School District, which supported the construction to host their high school football games, also utilize the stadium.",
-      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
-    },
-    {
-      "text": "Opened 2005",
-      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
-    },
-    {
-      "text": "Capacity 20500",
-      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
-    },
-    {
-      "text": "Home: FC Dallas",
-      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
-    }
+    {"text": "Opened 6 August 2005 in Frisco, Texas as a city-built MLS soccer-specific stadium", "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"},
+    {"text": "Primary tenant FC Dallas; also hosts National Soccer Hall of Fame exhibits", "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"},
+    {"text": "Listed capacity about 20,500 for soccer", "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"},
+    {"text": "Frisco ISD uses the venue for high school football under its partnership with the city", "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"}
   ],
   "sections": {
     "history": {
-      "en": "Toyota Stadium opened in 2005 in Frisco as a city-built home for FC Dallas, one of MLS's early soccer-specific grounds in the Dallas suburbs.",
-      "zh": "德州豐田體育場於2005年在達拉斯郊區弗里斯科啟用，由市政府出資建造，是達拉斯FC在美國職業足球大聯盟的主場之一。場館亦納入國家足球名人堂，近年展開整體改建以拓展座位與商業空間，足球賽事登錄約20,500席，周末賽日周邊快速路車流顯著增加，建議提早抵達。德州豐田體育場在弗里斯科的看臺分區與動線，配合2005年落成後的規模調整到約20500席規模，皆載於公開賽事檔案。球迷入場須遵循主辦單位公布的安全分區。"
+      "en": "Frisco opened Toyota Stadium in August 2005 to give FC Dallas a suburban Dallas soccer-specific home and to anchor the National Soccer Hall of Fame campus.",
+      "zh": "德州豐田體育場2005年8月在弗里斯科啟用，為達拉斯FC提供足球專用主場，並承載國家足球名人堂館區。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "The open-bowl soccer ground holds about 20,500 spectators with a natural grass pitch.",
+      "zh": "開放式足球專用場約可容納20,500人，天然草皮比賽區。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium has hosted U.S. Open Cup finals and MLS playoff matches for FC Dallas.",
+      "zh": "場館曾承辦美國公開賽盃決賽與達拉斯FC美職季後賽主場。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "FC Dallas list Toyota Stadium as their MLS home.",
+      "zh": "達拉斯FC以德州豐田體育場為美職主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The complex sits beside the Dallas North Tollway in Frisco with light-rail access from Dallas.",
+      "zh": "園區位於弗里斯科、達拉斯北收費公路旁，可由達拉斯輕軌轉乘抵達。"
     }
-  },
-  "nameZh": "德州豐田體育場",
-  "nameZhAliases": [
-    "德州豐田"
-  ]
+  }
 }
