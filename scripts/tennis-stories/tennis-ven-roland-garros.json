@@ -1,0 +1,37 @@
+{
+  "stadiumId": "tennis-ven-roland-garros",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Roland_Garros",
+    "https://en.wikipedia.org/wiki/French_Open",
+    "https://en.wikipedia.org/wiki/Court_Philippe-Chatrier"
+  ],
+  "claims": [
+    {"text": "Stade Roland Garros opened in 1928 for France's Davis Cup defense against the United States", "url": "https://en.wikipedia.org/wiki/Stade_Roland_Garros"},
+    {"text": "Court Philippe-Chatrier was rebuilt with a retractable roof completed for the 2020 French Open", "url": "https://en.wikipedia.org/wiki/Court_Philippe-Chatrier"},
+    {"text": "The French Open is the only Grand Slam still played on clay courts", "url": "https://en.wikipedia.org/wiki/French_Open"},
+    {"text": "Suzanne Lenglen's 15,225-capacity show court opened in 1994 beside historic club grounds", "url": "https://en.wikipedia.org/wiki/Stade_Roland_Garros"},
+    {"text": "The venue lies in Paris's 16th arrondissement within Bois de Boulogne", "url": "https://en.wikipedia.org/wiki/Stade_Roland_Garros"}
+  ],
+  "sections": {
+    "history": {
+      "en": "France needed a dedicated clay citadel to host Davis Cup in 1928, and the stadium complex in west Paris became the permanent home of the French Championships thereafter. The tournament joined the Open Era in 1968 while retaining terre battue that rewards sliding footwork and heavy topspin. Decades of perimeter expansion added show courts and fan alleys without abandoning the dusty spring ritual in late May and early June.",
+      "zh": "羅蘭·加洛斯球場一帶自1928年為迎戰美國戴維斯盃在巴黎西郊興建紅土園區，此后法國錦標賽固定在此舉行。1968年進入公開賽時代，粉紅土仍獎賞滑步與上旋。數十年周邊增建外圍球場與球迷巷道，五月底六月初的紅土儀式感從未中斷。"
+    },
+    "architecture": {
+      "en": "Philippe-Chatrier’s sunken bowl towers over the grounds with bronze-toned seating and a roof that can close within minutes when Paris drizzle arrives. Suzanne Lenglen and Simonne Mathieu courts spread capacity across the clay acreage, while green-painted off-piste walkways channel crowds between red rectangles. The playing surface is crushed brick layered over limestone, producing slower, higher bounces than hard courts.",
+      "zh": "夏特里耶球場下沉式看台與銅色座席環繞園區，屋頂可在巴黎細雨來臨時快速關合。蘇珊·蓮格蘭與西蒙娜·馬蒂厄球場分散觀眾，綠色步道在紅土場之間引導人流。擊球面為碎石覆於石灰岩上，彈跳較硬地更慢、更高。"
+    },
+    "moments": {
+      "en": "Björn Borg’s six French titles defined baseline clay mastery before Rafael Nadal rewrote the record with fourteen championships here. Chris Evert won seven women’s singles crowns on this dirt, linking patience with angle. More recently night sessions under Chatrier’s roof delivered five-set epics that stretched Paris sunsets deep into floodlit rallies.",
+      "zh": "比約·伯格六冠奠定底線紅土典範，拉法·納達爾後來以十四冠改寫男單紀錄。克里斯·埃弗特七冠將耐心與角度刻入女子史冊。夏特里耶開頂後的夜賽更上演五盤馬拉松，把巴黎日落延伸至燈光下的長多拍。"
+    },
+    "homeTeam": {
+      "en": "The French Tennis Federation stages the Internationaux de France as its flagship event, lending hospitality and protocol to visiting tours while celebrating French champions like Yannick Noah and Amélie Mauresmo. Club members still mingle on ancillary courts when the slam is not in session, but May belongs to the global draw.",
+      "zh": "法國網球總會以法網為旗艦賽，接待各巡迴賽團隊並慶祝亞尼克·諾阿、阿梅莉·毛瑞斯莫等地主傳奇。非賽期會員仍可使用附屬球場，五月則屬於全球抽籤陣容。"
+    },
+    "visiting": {
+      "en": "Metro Line 10 to Porte d’Auteuil or Michel-Ange–Molitor feeds short walks to the gates, with shuttle buses on busy match days. Grandstand tickets assign specific courts, while grounds passes unlock outer clay show courts where queues form early for unreserved seats. Expect passport checks at security and limited re-entry once inside the walled complex.",
+      "zh": "搭乘地鐵10號線至奧特伊門或米歇爾·安傑—莫利托站，步行即達入口，賽事高峰日有接駁巴士。看台票指定球場，場地通行證可進外圍紅土場，無座席區須提早排隊。安檢嚴格，入園後再入規則有限，宜預留時間。"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-khalifa-tennis-complex",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex",
+    "https://en.wikipedia.org/wiki/Qatar_TotalEnergies_Open"
+  ],
+  "claims": [
+    {"text": "The Khalifa complex opened in Doha in 1993", "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"},
+    {"text": "Center Court seats about 7,038 for WTA tour events", "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"},
+    {"text": "The Qatar Ladies Open lineage began in 1993 on outdoor hard courts", "url": "https://en.wikipedia.org/wiki/Qatar_TotalEnergies_Open"},
+    {"text": "The venue also hosts squash championships beside tennis courts", "url": "https://en.wikipedia.org/wiki/Khalifa_International_Tennis_and_Squash_Complex"},
+    {"text": "February desert evenings cool hard courts after daytime heat", "url": "https://en.wikipedia.org/wiki/Qatar_TotalEnergies_Open"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Qatar’s federation opened the Khalifa International Tennis and Squash Complex in 1993, giving the WTA an early-season hard-court port before Dubai and Indian Wells. The Qatar TotalEnergies Open label replaced earlier title sponsors while keeping the tournament as a premiere WTA 1000 stop. Political calendar shifts sometimes moved the event, but Doha remained the Gulf’s laboratory for women’s elite tennis.",
+      "zh": "1993年卡達總會啟用哈里發國際網球與壁球中心，讓WTA在杜拜與印第安威爾斯前擁有硬地港。道達美冠名取代舊贊助，賽事仍維持女子一千分水準。日期曾因政治或賽程調整，但多哈始終是中東女子頂尖網球的試驗場。"
+    },
+    "architecture": {
+      "en": "Low-rise seating bowls hug outdoor hard courts beside squash glass courts in a fenced sports city block. Floodlights turn February evenings into television-friendly sessions when daytime desert heat subsides. VIP tents line walkways between tennis and squash halls sharing one security perimeter.",
+      "zh": "低矮看台緊貼戶外硬地，壁球玻璃場同處園區。泛光燈讓二月夜晚適合轉播，白日酷暑退去後打球舒適。VIP帳篷沿網球與壁球館間步道排列，共用安檢區。"
+    },
+    "moments": {
+      "en": "Iga Swiatek and Victoria Azarenka lifted trophies during Doha weeks that rewarded aggressive hard-court hitting. Maria Sharapova’s early titles here helped brand the Gulf swing before Indian Wells peaks. Petra Kvitová twice battled through three-set finals under floodlights.",
+      "zh": "伊加·斯維雅特克與阿扎倫卡在多哈週以攻勢硬地奪冠。瑪麗亞·莎拉波娃早期冠軍則為海灣賽季打響名號。佩特拉·科維托娃兩度在三盤夜間決賽勝出。"
+    },
+    "homeTeam": {
+      "en": "Qatar Tennis Federation schedules WTA weeks while national squash programs share the venue’s back courts. Energy-sector sponsors dominate hospitality chalets though rosters stay international.",
+      "zh": "卡達網球總會安排WTA賽程，國家壁球計畫共用後場。能源贊助商主導款待區，參賽名單仍屬全球巡迴。"
+    },
+    "visiting": {
+      "en": "Hamad International Airport lies minutes away by taxi on Al Matar Street. Alcohol-free concessions and prayer facilities reflect local customs inside the gates. Clear-bag policies apply, and rideshare pickup zones sit outside the main pavilion.",
+      "zh": "哈馬德國際機場經阿爾馬塔街計程車數分鐘可達。園區內無酒類並設禱告室，反映當地習俗。採透明包安檢，共乘上下車區在主館外。"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-caja-magica",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Manzanares_Park_Tennis_Center",
+    "https://en.wikipedia.org/wiki/Madrid_Open_(tennis)"
+  ],
+  "claims": [
+    {"text": "Caja Mágica opened in 2009 on Madrid's Manzanares riverside", "url": "https://en.wikipedia.org/wiki/Manzanares_Park_Tennis_Center"},
+    {"text": "Manolo Santana Stadium is the 12,500-capacity main court", "url": "https://en.wikipedia.org/wiki/Manzanares_Park_Tennis_Center"},
+    {"text": "The Madrid Open is a combined ATP Masters 1000 and WTA 1000 clay event", "url": "https://en.wikipedia.org/wiki/Madrid_Open_(tennis)"},
+    {"text": "The steel-clad complex stacks multiple show courts in one shell", "url": "https://en.wikipedia.org/wiki/Manzanares_Park_Tennis_Center"},
+    {"text": "The tournament left the Real Club de la Puerta de Hierro in 2009", "url": "https://en.wikipedia.org/wiki/Madrid_Open_(tennis)"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Madrid’s clay Masters shed its private club address in 2009 for the Manzanares Park campus known as Caja Mágica, giving Spain a chromatic multi-court factory at altitude. Ion Țiriac’s promotional flair still colors the draw, but the venue now belongs to the city’s riverfront revival. Spring crowds arrive when La Liga seasons climax, blending football chants with clay grunts.",
+      "zh": "2009年馬德里紅土大師賽告別私人球會，遷入曼薩納雷斯河畔的魔法盒球場園區，在高海拔打造彩色多層球場。提里亞克的行銷創意仍在，但場館已融入城市親水更新。春季賽期與西甲收官交疊，足球口號與紅土怒吼同框。"
+    },
+    "architecture": {
+      "en": "Bold red, blue, and green panels wrap three primary bowls stacked vertically, each with its own retractable seating bowl on crushed brick. High-desert sunshine at roughly 650 metres elevation makes the clay fly faster than Paris, challenging topspin artists. Footbridges connect upper tiers with views toward the Royal Palace skyline.",
+      "zh": "紅藍綠鋼板包覆三座垂直堆疊的主場，碾碎磚紅土鋪設於約六百五十公尺海拔，球速較巴黎更快。天橋連接上層看台，可遠眺王宮天際線。"
+    },
+    "moments": {
+      "en": "Rafael Nadal won five Madrid titles on home clay, adapting to the unique altitude bounce. Serena Williams and Petra Kvitová traded power-hitting finals in the women’s week. Novak Djokovic’s 2018 title run proved he could tame high-bouncing dirt outside Roland Garros.",
+      "zh": "納達爾五次在家鄉高彈跳紅土奪冠。瑟琳娜與科維托娃以火力互換女單決賽。2018年喬科維奇奪冠則顯示他也能在羅蘭·加洛斯以外驯服高彈土。"
+    },
+    "homeTeam": {
+      "en": "Madrid’s municipal sports agency maintains the park while tournament promoters sell Spain’s biggest combined ATP-WTA clay week. Local youngsters wave flags for Carlos Alcaraz and Garbiñe Muguruza when schedules align.",
+      "zh": "市政體育機構維護園區，賽事公司則承辦西班牙最大規模的男女合辦紅土週。卡洛斯·阿爾卡拉斯與加比涅·穆古魯扎出賽時，小球員會在場邊揮旗。"
+    },
+    "visiting": {
+      "en": "Metro Line 3 to Legazpi or San Fermín–Orcasur leaves a riverside walk along the Manzanares. Driving access uses underground garages beneath the shell, though match-day queues stack on the M-30 beltway. Evening sessions cool slightly but sunscreen remains mandatory on uncovered outer courts.",
+      "zh": "地鐵3號線到勒加斯基或聖菲爾明站，沿曼薩納雷斯河步行入園。自駕可進地下車庫，賽日M-30環線常塞車。夜賽稍涼，無頂外場仍須防曬。"
+    }
+  }
+}

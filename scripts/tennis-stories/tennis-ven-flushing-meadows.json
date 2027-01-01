@@ -1,0 +1,37 @@
+{
+  "stadiumId": "tennis-ven-flushing-meadows",
+  "sources": [
+    "https://en.wikipedia.org/wiki/USTA_Billie_Jean_King_National_Tennis_Center",
+    "https://en.wikipedia.org/wiki/US_Open_(tennis)",
+    "https://en.wikipedia.org/wiki/Arthur_Ashe_Stadium"
+  ],
+  "claims": [
+    {"text": "The US Open moved from Forest Hills to Flushing Meadows in 1978", "url": "https://en.wikipedia.org/wiki/US_Open_(tennis)"},
+    {"text": "Arthur Ashe Stadium opened in 1997 and seats 23,771 with a retractable roof added in 2016", "url": "https://en.wikipedia.org/wiki/Arthur_Ashe_Stadium"},
+    {"text": "The venue was renamed for Billie Jean King in 2006", "url": "https://en.wikipedia.org/wiki/USTA_Billie_Jean_King_National_Tennis_Center"},
+    {"text": "DecoTurf acrylic hard courts replace the surface every August before the slam", "url": "https://en.wikipedia.org/wiki/USTA_Billie_Jean_King_National_Tennis_Center"},
+    {"text": "Louis Armstrong Stadium regained a retractable roof in 2018 as a second show court", "url": "https://en.wikipedia.org/wiki/USTA_Billie_Jean_King_National_Tennis_Center"}
+  ],
+  "sections": {
+    "history": {
+      "en": "New York’s championship left the private West Side Tennis Club in Forest Hills for a public park campus in 1978, trading intimacy for acreage beside the Mets’ ballpark. The USTA invested in Arthur Ashe Stadium during the 1990s boom and later roofed both main bowls so September thunderstorms would not halt prime-time television. Renaming the complex for Billie Jean King in 2006 cemented equity messaging before equal prize money became standard across slams.",
+      "zh": "1978年美網自森林山遷入比莉·珍·金國家網球中心所在的法拉盛公園，與大都會棒球場為鄰，換取更大場地。網球協會在1990年代興建亞瑟·艾許球場，後來為兩座主場加裝屋頂，避免九月雷暴切斷黃金時段轉播。2006年以比莉·珍·金命名園區，在四大滿貫獎金平等成為常態前，已強調性平訊息。"
+    },
+    "architecture": {
+      "en": "Arthur Ashe’s cavernous bowl is the largest tennis stadium in the world, with a lattice roof that slides shut while louvers keep airflow on humid nights. Louis Armstrong and Grandstand courts stack seating around outer rectangles of DecoTurf laid atop asphalt. Color-coded wayfinding and elevated walkways help forty thousand daily visitors circulate between courts in Corona Park.",
+      "zh": "亞瑟·艾許球場是全球最大的網球主場，格狀屋頂可滑動關閉，百葉仍讓潮濕夜賽有空氣流動。路易士·阿姆斯壯與新看台球場環繞鋪在瀝青上的DecoTurf硬地。科學園配色指標與高架步道協助每日數萬觀眾在公園內換場。"
+    },
+    "moments": {
+      "en": "Arthur Ashe’s own victory in the inaugural stadium named for him closed a symbolic loop for American tennis. Serena Williams won six US Open singles titles amid night-session roars that define Queens in late summer. Rafael Nadal and Novak Djokovic traded epic semifinals here, while Bianca Andreescu’s 2019 breakthrough stunned a hometown crowd expecting another Williams march.",
+      "zh": "亞瑟·艾許在以自己名字命名的球場奪冠，為美國網球寫下象徵句點。瑟琳娜·威廉絲六冠伴隨皇后區夜場吶喊，成為夏末標誌。納達爾與喬科維奇在此互換史詩級四強，2019年比安卡·安德列斯庫爆冷奪冠則讓期待威廉絲的地主球迷愕然。"
+    },
+    "homeTeam": {
+      "en": "The United States Tennis Association operates the National Tennis Center as the US Open’s landlord and developmental hub, seeding American juniors through regional camps funded by slam revenue. New York corporate suites fill Ashe’s suites each September, but the draw lists global rankings rather than a single franchise.",
+      "zh": "美國網球協會營運國家網球中心，既是美網地主也是培育基地，以大滿貫收益資助各地夏令營。九月亞瑟·艾許包廂坐滿企業客戶，但簽表依世界排名，並無單一職業隊。"
+    },
+    "visiting": {
+      "en": "The 7 subway line to Mets–Willets Point drops fans at the south gate, with Long Island Rail Road specials on busy weekends. Driving means remote lots and shuttle loops because on-site parking is scarce. Night matches end late enough that the subway remains the safest bet back to Manhattan.",
+      "zh": "搭乘7號線至大都會—威利斯角站可達南門，週末高峰另有長島鐵路臨時班次。自駕需停遠端轉接駁，園區車位稀少。夜賽結束常已深夜，地鐵往返曼哈頓通常最可靠。"
+    }
+  }
+}

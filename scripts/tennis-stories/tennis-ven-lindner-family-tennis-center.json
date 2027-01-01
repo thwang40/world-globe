@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-lindner-family-tennis-center",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center",
+    "https://en.wikipedia.org/wiki/Cincinnati_Open"
+  ],
+  "claims": [
+    {"text": "The Lindner Family Tennis Center opened in Mason, Ohio in 1979", "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"},
+    {"text": "Center Court seats about 11,400 for the Cincinnati Open", "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"},
+    {"text": "The tournament is a Masters 1000 and WTA 1000 hard-court stop two weeks before the US Open", "url": "https://en.wikipedia.org/wiki/Cincinnati_Open"},
+    {"text": "Seven match courts plus five practice courts spread across suburban campus lawns", "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"},
+    {"text": "The event was founded in 1899 and became an ATP Masters stop in the Open Era", "url": "https://en.wikipedia.org/wiki/Cincinnati_Open"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Cincinnati’s Western & Southern Open moved to a dedicated Mason campus in 1979, giving the Midwest a permanent hard-court Masters home amid corporate sponsors from regional banks. The draw now combines ATP and WTA weeks each August, serving as the final tune-up before Flushing Meadows. Heat indexes routinely pass ninety degrees, earning the nickname \"Fifth Slam\" for draw strength.",
+      "zh": "1979年辛辛那提賽遷入林德納家族網球中心，讓中西部擁有常設硬地大師基地，地區銀行長年贊助。八月男女合辦週成為美網前最後磨槍站，常與九十華氏濕熱氣溫相伴，頂尖籤表也赢得「第五大滿貫」稱號。"
+    },
+    "architecture": {
+      "en": "Center Court anchors a radial layout of outer stadiums named for local benefactors, all on Decoturf-style acrylic. Covered walkways between courts shield queues during thunderstorms that sweep across southwestern Ohio. A separate player building hides behind berms so practice courts stay visible to fans with grounds badges.",
+      "zh": "中央球場為核心，外圍紀念冠名小場環繞，鋪設DecoTurf壓克力硬地。有頂步道在俄亥俄西南雷雨時保護排隊人潮。選手樓藏在土丘後，持有場地證的球迷仍可看見練習場。"
+    },
+    "moments": {
+      "en": "Boris Becker and Pete Sampras dueled here in the 1990s when August points decided US Open seedings. Andy Roddick won hometown-style support despite hailing from Texas, while Andy Murray ended droughts with night finals under lights. Bianca Andreescu lifted her last pre-injury trophy in 2019 on these courts.",
+      "zh": "1990年代貝克與桑普拉斯在此決鬥，八月積分攸關美網種子。安迪·羅迪克獲得近似主場的支持，穆雷曾在夜間決賽破荒。2019年安德列斯庫在傷勢惡化前最後一冠亦出自此站。"
+    },
+    "homeTeam": {
+      "en": "Tennis for Charity and Cincinnati corporate foundations fund junior pathways while Western & Southern insurance branding wraps every grandstand. The venue doubles as a concert bowl when the tours leave town.",
+      "zh": "慈善網球與當地基金會資助青少年通道，西方與南方保險品牌覆蓋看台。賽季結束後場館也舉辦演唱會。"
+    },
+    "visiting": {
+      "en": "Interstate 71 to Kings Island exits feeds acres of free parking uncommon among Masters stops. Cincinnati streetcar connections stop short of Mason, so driving dominates. Arrive early for outer-court seats because uncovered bleachers bake under midday sun.",
+      "zh": "自71號州際幹道往國王島出口可抵，大面積免費停車在大師賽中少見。辛辛那提電車不到梅森，自駕為主。想坐外場無遮席須提早入園，正午看台曝曬嚴重。"
+    }
+  }
+}

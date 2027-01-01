@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-qizhong-forest-sports-city",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Qizhong_Forest_Sports_City_Arena",
+    "https://en.wikipedia.org/wiki/Shanghai_Masters"
+  ],
+  "claims": [
+    {"text": "Qizhong Forest Sports City Arena opened in 2009 with a magnolia-shaped retractable roof", "url": "https://en.wikipedia.org/wiki/Qizhong_Forest_Sports_City_Arena"},
+    {"text": "Center Court seats approximately 15,000", "url": "https://en.wikipedia.org/wiki/Qizhong_Forest_Sports_City_Arena"},
+    {"text": "The Rolex Shanghai Masters is an ATP Masters 1000 hard-court event each October", "url": "https://en.wikipedia.org/wiki/Shanghai_Masters"},
+    {"text": "The venue was China's first tennis stadium designed with a sliding roof", "url": "https://en.wikipedia.org/wiki/Qizhong_Forest_Sports_City_Arena"},
+    {"text": "The complex is in Minhang District southwest of downtown Shanghai", "url": "https://en.wikipedia.org/wiki/Qizhong_Forest_Sports_City_Arena"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Shanghai’s Masters leap from an indoor carpet event to a 15,000-seat cathedral coincided with the 2009 opening of Qizhong’s magnolia-roof arena in Minhang. The Rolex Shanghai Masters closes the Asian hard-court autumn swing with ranking points that shape ATP Finals qualification. Pandemic years interrupted travel, but the roofed show court returned as the premium indoor-outdoor hybrid in China.",
+      "zh": "2009年旗忠森林體育城網球館的木蘭花開頂主場啟用，上海大師賽從室內地毯站升級為一萬五千席硬地殿堂。勞力士上海大師賽為亞洲秋賽收官，積分直接影響年終資格。疫情暫停旅行後，開頂主場仍是中國最重要的網球混合場館。"
+    },
+    "architecture": {
+      "en": "Eight steel petals glide to cover or expose the main bowl, echoing the city flower while shielding October drizzle. Outer hard courts ring the forested campus named for local topography. Broadcast compounds sit on plazas wide enough for sponsor villages scaled to Chinese telecom brands.",
+      "zh": "八片鋼瓣可開合覆蓋主場，呼應市花並擋住十月細雨。外圍硬地環繞林木體育城。轉播區與贊助村落在廣場上展開，規模符合電信品牌的行銷需求。"
+    },
+    "moments": {
+      "en": "Novak Djokovic claimed four Shanghai titles during the venue’s first decade, mastering indoor-hard speed. Roger Federer’s 2010 three-set thriller with Andy Murray showcased night-session acoustics. Daniil Medvedev’s 2018 breakthrough run signaled a new generation on slick October courts.",
+      "zh": "喬科維奇在場館首十年四度奪冠，熟悉室內硬地節奏。2010年費德勒對穆雷三盤夜賽展現館內音效。2018年梅德韋杰夫爆冷奪冠則預告新世代的到來。"
+    },
+    "homeTeam": {
+      "en": "Shanghai municipal sports bureaus co-host with the ATP, encouraging school clinics on outer courts when stands empty. Chinese corporate hospitality dominates suites, though draws remain international.",
+      "zh": "上海市體育部門與ATP共辦，賽期空檔安排校園推廣。企業款待坐滿包廂，簽表仍為國際陣容。"
+    },
+    "visiting": {
+      "en": "Line 1 metro to Xinzhuang plus buses into Minhang serve fans who skip driving on the elevated Yan’an Expressway. Taxis from Pudong Airport cross town in rush-hour traffic, so many fans book hotels near Qibao. Clear-bag security mirrors other Chinese sports venues.",
+      "zh": "地鐵一號線莘莊站轉公車可達，避開延安高架塞車。浦東機場計程車穿越市區較久，許多人住七寶附近。安檢採透明包規範，與其他中國體育館類似。"
+    }
+  }
+}

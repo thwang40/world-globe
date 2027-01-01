@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-optics-valley-tennis-center",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center",
+    "https://en.wikipedia.org/wiki/Wuhan_Open"
+  ],
+  "claims": [
+    {"text": "Optics Valley International Tennis Center opened in 2014 with Wuhan Open debut", "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"},
+    {"text": "Center Court seats about 15,000 on outdoor hard courts", "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"},
+    {"text": "The Wuhan Open is a WTA 1000 event each September", "url": "https://en.wikipedia.org/wiki/Wuhan_Open"},
+    {"text": "The venue anchors the Optics Valley development in Hubei", "url": "https://en.wikipedia.org/wiki/Optics_Valley_International_Tennis_Center"},
+    {"text": "Petra Kvitová won multiple Wuhan titles including the inaugural 2014 edition", "url": "https://en.wikipedia.org/wiki/Wuhan_Open"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Wuhan’s government opened the Optics Valley International Tennis Center in 2014 alongside the inaugural Wuhan Open, boosting central China’s place on the WTA 1000 map after the US Open. The Yangtze hub hoped to marry tech-park investment with sports tourism each late September. Health interruptions paused crowds temporarily, but the stadium remained the blueprint for modern Chinese tennis bowls.",
+      "zh": "2014年武漢市政府啟用光谷國際網球中心並首辦武漢公開賽，讓華中在美網後躋身WTA一千分版圖。長江樞紐欲結合科技園投資與九月體育旅遊。健康因素曾暫停觀眾，場館仍是中國現代網球巨蛋的樣板。"
+    },
+    "architecture": {
+      "en": "A symmetrical hard-court bowl rises beside optics-industry campuses with broad concourses for sponsor exhibitions. Color gradients on seating wings echo the venue’s science-park branding. Practice lanes hide behind berms so trucks can haul equipment straight from the Yangtze freight corridor.",
+      "zh": "對稱硬地巨蛋毗鄰光電園區，寬敞走廊供贊助展示。看台色帶呼應科技主題。練習場藏於土丘後，物流車可沿長江貨運通道直達。"
+    },
+    "moments": {
+      "en": "Petra Kvitová captured early Wuhan crowns with lefty power suited to fast October hard courts. Ashleigh Barty’s 2019 title preceded her world-number-one season climax. Li Na’s legacy loomed over every local broadcast even after her retirement thanks to Wuhan’s pride in hometown champions.",
+      "zh": "科維托娃以左手火力的快硬場奪得早期冠軍。2019年巴蒂捧杯為其登頂世界第一鋪路。李娜退休後仍是本地轉播的精神象徵，武漢球迷以此為傲。"
+    },
+    "homeTeam": {
+      "en": "Wuhan sports bureau and WTA promoters co-manage the event, while Optics Valley enterprises buy suites to entertain clients. National-team training occasionally borrows outer courts when the calendar clears.",
+      "zh": "武漢體育局與WTA主辦方共同營運，光電企業購買包廂接待客戶。賽程空檔時國家隊有時征用外圍場訓練。"
+    },
+    "visiting": {
+      "en": "Metro Line 11 to Optics Valley station plus shuttle buses navigate the development’s wide boulevards. September humidity along the Yangtze makes evening sessions more comfortable than afternoon qualifiers. Tickets often pair with technology expo passes during local festival weekends.",
+      "zh": "地鐵11號線光谷站轉接駁巴士可入園。九月長江濕熱，晚場比下午資格賽舒適。門票有時結合科技展通行證，配合當地節慶週末。"
+    }
+  }
+}

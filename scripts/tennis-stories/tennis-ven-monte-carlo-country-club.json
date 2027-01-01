@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-monte-carlo-country-club",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Monte_Carlo_Country_Club",
+    "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"
+  ],
+  "claims": [
+    {"text": "The Monte Carlo tournament dates to 1897", "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"},
+    {"text": "Court Rainier III is the main stadium overlooking the Mediterranean", "url": "https://en.wikipedia.org/wiki/Monte_Carlo_Country_Club"},
+    {"text": "The event is the first ATP Masters 1000 clay stop each spring", "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"},
+    {"text": "Rafael Nadal won eleven Monte Carlo singles titles", "url": "https://en.wikipedia.org/wiki/Monte-Carlo_Masters"},
+    {"text": "The club straddles Roquebrune-Cap-Martin beside Monaco", "url": "https://en.wikipedia.org/wiki/Monte_Carlo_Country_Club"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Riviera aristocrats founded the Monte Carlo tournament in the nineteenth century, long before the Open Era turned it into the ATP’s opening European clay Masters. The country club hugs a hillside between Monaco and France, keeping sea views that television loves. Rain delays and sea gusts still interrupt April practice when clouds roll in off the Ligurian coast.",
+      "zh": "里維埃拉貴族在十九世紀創辦蒙地卡羅賽，公開賽時代後成為ATP歐洲紅土季首站大師賽。蒙地卡羅鄉村俱樂部坐落在摩納哥與法國交界山坡，海天一色是轉播招牌。四月練習常因利古里亞海飄來的雲雨與海風延遲。"
+    },
+    "architecture": {
+      "en": "Court Rainier III terraces seats toward the water, with terracotta-toned clay and steep upper tiers that amplify partisan chants. Secondary courts step down the slope, linked by palm-shaded walkways. Wind screens and clay cannons help ground crews reset surfaces after salt air dries the top layer.",
+      "zh": "雷尼爾三世球場階梯看台面朝大海，陶紅色紅土與陡峭上層強化吶喊回音。次級球場沿坡而下，棕櫚遮蔭步道相接。防風網與滾壓機協助海風乾燥表土後重塑球速。"
+    },
+    "moments": {
+      "en": "Rafael Nadal’s eleven titles turned the cliff-side court into his personal April classroom. Guillermo Vilas and Björn Borg preceded him as clay specialists who thrived on slow dirt here. Fabio Fognini’s 2019 upset run remains the wildest local narrative in the Masters era.",
+      "zh": "拉法·納達爾十一冠把懸崖球場變成四月教室。維拉斯與伯格也曾在此慢土稱王。2019年法比奧·福尼尼爆冷奪冠則是大師賽時代最戲劇化的地主故事。"
+    },
+    "homeTeam": {
+      "en": "The Monte Carlo Country Club members still play when the tour is elsewhere, but tournament week is operated with ATP oversight and Monegasque sponsors who treat yachts in the harbor as luxury suites. No franchise resides here—only invited pros chasing clay confidence before Madrid and Rome.",
+      "zh": "賽程空檔時鄉村俱樂部會員仍可使用球場，賽事週則由ATP與摩納哥贊助商主導，港灣游艇變身款待區。沒有常駐球隊，只有為馬德里與羅馬暖身的邀請選手。"
+    },
+    "visiting": {
+      "en": "Fans typically stay in Monaco or Nice and ride trains to Roquebrune–Cap-Martin, then climb stairs to the gates. Parking is tight on the corniche, so shuttles from Menton help on busy days. Dress is smart casual, mirroring the principality’s polished crowds.",
+      "zh": "觀眾多住摩納哥或尼斯，搭火車至羅克布呂訥—卡普馬丹後爬階梯入場。懸崖公路車位緊，熱門時段可由芒通接駁。穿著宜休閒體面，呼應公國觀眾的講究。"
+    }
+  }
+}

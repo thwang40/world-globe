@@ -1,0 +1,37 @@
+{
+  "stadiumId": "tennis-ven-wimbledon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/All_England_Lawn_Tennis_and_Croquet_Club",
+    "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon",
+    "https://en.wikipedia.org/wiki/Centre_Court_(Wimbledon)"
+  ],
+  "claims": [
+    {"text": "The Championships began in 1877 at a nearby Worple Road site before moving to Church Road in 1922", "url": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon"},
+    {"text": "Centre Court's retractable roof completed installation in 2009", "url": "https://en.wikipedia.org/wiki/Centre_Court_(Wimbledon)"},
+    {"text": "Wimbledon is the only Grand Slam still played on grass courts", "url": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon"},
+    {"text": "The All England Club is a private members' club hosting the tournament each June and July", "url": "https://en.wikipedia.org/wiki/All_England_Lawn_Tennis_and_Croquet_Club"},
+    {"text": "Court 1 opened in 1997 with steep seating for about 11,500 spectators", "url": "https://en.wikipedia.org/wiki/All_England_Lawn_Tennis_and_Croquet_Club"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The All England Croquet and Lawn Tennis Club staged the world’s first lawn tennis championship in 1877, then relocated to Church Road in 1922 when Worple Road could no longer hold growing crowds. Wimbledon resisted switching surfaces when the other majors embraced hard courts and clay, preserving rye-grass traditions of all-white dress codes and royalty in the Royal Box. The Middle Sunday rest day vanished in 2022, but strawberries, umbrellas, and rain delays remain part of the British summer narrative.",
+      "zh": "溫布頓全英網球俱樂部1877年於沃普爾路舉辦史上首屆草地網球錦標賽，1922年觀眾暴增後遷至教堂路。當其他大滿貫轉向硬地與紅土，溫布頓仍堅持黑麥草與全白著裝，皇家包廂見證百年儀式。2022年起取消中間星期日休賽，但草莓奶油、雨傘與因雨延賽仍是英國夏日的象徵。"
+    },
+    "architecture": {
+      "en": "Centre Court’s symmetrical bowl seats nearly fifteen thousand and hides a trussed sliding roof that preserves grass photosynthesis when open. Noel 1’s horseshoe profile looms beside it, while outer courts tuck behind ivy-clad walkways on manicured lawns. Groundskeepers swap between perennial ryegrass blends that wear down through two weeks of foot traffic.",
+      "zh": "中央球場對稱看台可容近一萬五千人，桁架滑動屋頂開啟時仍讓草皮曬到陽光。一號球場馬蹄形立面矗立一旁，外圍場則藏在常春藤步道與修剪草坪之間。草務團隊在兩週賽期使用多年生黑麥草配方，承受腳步與滾壓。"
+    },
+    "moments": {
+      "en": "Rod Laver completed calendar-year slams in the amateur and Open eras with Wimbledon crowns anchoring both feats. Björn Borg and John McEnroe’s 1980 final tie-break on Centre Court still defines grass theatre. Andy Murray ended Britain’s 77-year men’s singles drought in 2013, and marathon fifth sets under closed roofs have stretched evenings until local curfews.",
+      "zh": "羅德·拉沃在業餘與公開賽時代皆靠溫網冠軍完成年度全滿貫。1980年伯格對麥肯羅的決勝搶七仍是草地戲劇標竿。2013年安迪·莫瑞終結英國男子七十七年冠軍荒；關頂後的五盤馬拉松更常拖到宵禁邊緣。"
+    },
+    "homeTeam": {
+      "en": "The private club governs the grounds year-round, but the Championships fortnight is an international television property orchestrated with the Lawn Tennis Association’s blessing. British players receive Centre Court scheduling advantages on opening days, yet the scoreboard lists no resident professional team—only invited champions across singles, doubles, and wheelchair draws.",
+      "zh": "私人俱樂部全年管理園區，錦標賽兩週則是國際轉播盛事，並與草地網球協會協作。地主選手在首幾日較易排進中央場，但計分板沒有常駐職業隊，只有各單雙打與輪椅組別的受邀冠軍。"
+    },
+    "visiting": {
+      "en": "Southfields and Wimbledon stations on the District line connect to queue culture on Henman Hill for ground passes, while debenture holders enter Centre Court through dedicated gates. Trains can be packed during Centre Court night sessions, so many fans walk the hill from remote parking or rideshare drop-offs. Dress codes inside show courts discourage denim and require discreet sponsors.",
+      "zh": "區域線南菲爾茲或溫布頓站可轉赴亨曼山排隊購買場地證，永久席位持有人則由專用入口進中央球場。夜賽日火車極擠，不少人選擇遠端停車後步行上山。主要球場著裝要求保守，牛仔褲與過度贊助標誌皆不宜。"
+    }
+  }
+}

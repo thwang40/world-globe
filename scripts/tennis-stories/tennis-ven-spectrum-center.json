@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-spectrum-center",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spectrum_Center",
+    "https://en.wikipedia.org/wiki/WTA_Finals"
+  ],
+  "claims": [
+    {"text": "Spectrum Center opened in 2005 as the Charlotte Hornets' NBA arena", "url": "https://en.wikipedia.org/wiki/Spectrum_Center"},
+    {"text": "The WTA Finals are scheduled to move to Charlotte in 2027", "url": "https://en.wikipedia.org/wiki/WTA_Finals"},
+    {"text": "The venue seats about 19,077 for basketball with modular floors for tennis", "url": "https://en.wikipedia.org/wiki/Spectrum_Center"},
+    {"text": "Trade Street elevation gives the building a honeycomb facade", "url": "https://en.wikipedia.org/wiki/Spectrum_Center"},
+    {"text": "Practice courts for a tennis Finals week would use the nearby convention center", "url": "https://en.wikipedia.org/wiki/WTA_Finals"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Spectrum Center opened in 2005 on Charlotte’s Trade Street as the Charlotte Bobcats and later Hornets home, replacing the old Coliseum with an uptown NBA bowl. The WTA announced a Finals relocation to this market for 2027, planning indoor hard courts atop the basketball floor with practice sites at the convention center. Tennis history here is still ahead of the first serve, but the contract signals the tour’s push into the American Southeast.",
+      "zh": "2005年光譜中心在夏洛特貿易街開幕，接替舊體育館成為黃蜂NBA主場。WTA宣布2027年年終總決賽移師此地，計畫在籃球地板上搭建室內硬地，練習場則用鄰近會展中心。網球史尚未在這裡開拍，但合約顯示巡迴賽深耕美國東南的企圖。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

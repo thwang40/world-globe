@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-sobeys-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aviva_Centre",
+    "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+  ],
+  "claims": [
+    {"text": "Aviva Centre opened at York University in Toronto in 2004", "url": "https://en.wikipedia.org/wiki/Aviva_Centre"},
+    {"text": "The stadium was renamed Sobeys Stadium under a grocery sponsorship", "url": "https://en.wikipedia.org/wiki/Aviva_Centre"},
+    {"text": "Toronto hosts the ATP Masters 1000 Canadian Open in alternate years", "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"},
+    {"text": "Centre Court seats about 12,345 with a partial roof", "url": "https://en.wikipedia.org/wiki/Aviva_Centre"},
+    {"text": "The complex includes twelve outdoor hard courts on campus", "url": "https://en.wikipedia.org/wiki/Aviva_Centre"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Toronto’s National Bank Open men’s week landed at York University’s Aviva Centre in 2004, replacing downtown sites with a suburban hard-court campus that now carries Sobeys naming rights. Odd-numbered summers bring the ATP Masters 1000 draw while Montreal hosts WTA 1000 tennis. Canadian banking sponsors still treat the event as the country’s flagship outdoor swing stop.",
+      "zh": "2004年多倫多男子加拿大公開賽遷入約克大學Sobeys體育場，以郊區硬地園區取代市中心舊址，沿用超市品牌冠名。奇數年夏季承接ATP大師一千分，蒙特婁則輪值女子賽。加拿大銀行贊助仍視本站為戶外夏季旗艦站。"
+    },
+    "architecture": {
+      "en": "Centre Court’s canopy shields the player benches while uncovered upper decks catch Lake Ontario breezes. Twelve outer courts fan across university land with temporary hospitality villages for corporate suites. Practice walls sit behind security fences opened to grounds-pass holders.",
+      "zh": "中央場雨棚遮住選手席，上層無頂看台可感受安大略湖風。十二片外圍硬地散布校園，企業款待帳篷臨時搭建。持有場地證者可隔柵觀看練習牆。"
+    },
+    "moments": {
+      "en": "Jo-Wilfried Tsonga upset Roger Federer en route to the 2014 title in front of multicultural crowds. Milos Raonic carried Canadian hopes deep into draws before injury setbacks. Andy Murray’s 2015 triumph gave Britain a rare Masters shield on North American hard courts.",
+      "zh": "2014年特松加爆冷擊敗費德勒奪冠，多元觀眾沸騰。米洛斯·拉奧尼奇曾背負加拿大厚望深闖簽表。2015年穆雷奪冠為英國帶來少見的北美硬地大師盃。"
+    },
+    "homeTeam": {
+      "en": "Tennis Canada’s Toronto office programs the ATP week with grocer Sobeys branding on every towel. York University students gain internships running media rooms while Maple Leaf Sports partners handle premium seats.",
+      "zh": "加拿大網球協會多倫多辦公室籌辦ATP週，Sobeys標誌印在毛巾上。約克大學學生實習媒體席，楓葉體育合作夥伴負責高端席位。"
+    },
+    "visiting": {
+      "en": "York University Station on Line 1 connects via a campus walk with shuttle loops on busy sessions. Driving from Pearson Airport means Highway 401 traffic plus on-campus parking passes sold in advance. Summer humidity pairs with evening winds, so jackets help after sunset.",
+      "zh": "一號線約克大學站步行入校，尖峰時段有接駁車。從 Pearson 機場走401號公路易塞車，校園停車證需預購。夏季濕熱，日落後帶薄外套較舒適。"
+    }
+  }
+}

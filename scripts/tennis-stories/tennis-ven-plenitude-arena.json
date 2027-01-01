@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-plenitude-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Paris_La_Défense_Arena",
+    "https://en.wikipedia.org/wiki/Paris_Masters"
+  ],
+  "claims": [
+    {"text": "Paris La Défense Arena opened in Nanterre in 2017", "url": "https://en.wikipedia.org/wiki/Paris_La_Défense_Arena"},
+    {"text": "The Rolex Paris Masters moved its indoor center court to the arena in 2025", "url": "https://en.wikipedia.org/wiki/Paris_Masters"},
+    {"text": "The bowl seats about 40,000 for concerts and roughly 16,500 for tennis", "url": "https://en.wikipedia.org/wiki/Paris_La_Défense_Arena"},
+    {"text": "Plenitude branding names the show court during the Masters week", "url": "https://en.wikipedia.org/wiki/Paris_Masters"},
+    {"text": "The arena is the last ATP Masters 1000 before the ATP Finals", "url": "https://en.wikipedia.org/wiki/Paris_Masters"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Paris La Défense Arena opened in 2017 as a U Arena for rugby and concerts, then rebranded for sponsor naming cycles. The Rolex Paris Masters relocated its indoor hard-court week from the old Bercy hall to Nanterre in 2025, keeping late-October ranking drama on the calendar’s final Masters 1000 stop before Turin. French federation officials pitched the move as a larger-capacity bridge between business districts and suburban transit.",
+      "zh": "2017年南泰爾Plenitude競技場前身拉德芳斯巨蛋啟用，先辦橄欖球與演唱會，後因贊助更名。2025年羅力士巴黎大師賽將室內硬地週自舊貝西館遷入此地，成為年終賽前最後一站大師一千分。法國網球界稱此舉可連結商業區與郊區交通並擴大容量。"
+    },
+    "architecture": {
+      "en": "A rectangular bowl with four steep tiers folds a center court onto a concert floor using modular decking and acoustic curtains. Retractable seating sections hide when rugby posts or stage rigs arrive. Indoor climate control stabilizes November-adjacent speeds that reward explosive first serves.",
+      "zh": "四座陡坡組成矩形巨蛋，模組地板與隔音幕把中央場架於演唱會地面之上。可收合看台在橄欖球門或舞台拆卸後露出網球場。室內空調穩定球速，利好強力一發。"
+    },
+    "moments": {
+      "en": "Historic Bercy nights featured Novak Djokovic and Daniil Medvedev duels before the venue shift. Paris crowns often foreshadow ATP Finals qualifiers, so five-setters under the roof carry Turin implications. Gael Monfils fed home crowds with highlight-reel winners whenever schedules allowed.",
+      "zh": "舊貝西館時代喬科維奇與梅德韋杰夫常上演五盤大戰。巴黎冠軍往往預示年終賽資格，室內長盤具指標意義。蓋爾·莫菲斯在家鄉觀眾面前屢獻花式致勝球。"
+    },
+    "homeTeam": {
+      "en": "FFT and tournament promoter Roseland run operations while La Défense corporate tenants buy blocks of suites overlooking the transformed floor. No club tenant exists, but rugby club Racing 92 shares the building on winter weekends.",
+      "zh": "法國網球總會與羅斯蘭公司營運賽事，拉德芳斯企業租下俯瞰球場的包廂。雖無網球常駐隊，冬季週末由橄欖球隊與演唱會共用場館。"
+    },
+    "visiting": {
+      "en": "RER A and Transilien La Défense stations funnel commuters into a ten-minute walk through the Esplanade. Parking garages under the arena fill early on weeknights, so many fans arrive via Metro Line 1 to Esplanade de La Défense. Expect airport-style security when converting from concert mode to tennis.",
+      "zh": "RER A與大巴黎快線拉德芳斯站步行約十分鐘經廣場入館。地下停車週間夜場易滿，多數人改搭地鐵一號線。演唱會模式轉網球時安檢如機場等級，須預留時間。"
+    }
+  }
+}

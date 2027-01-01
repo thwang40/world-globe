@@ -1,0 +1,36 @@
+{
+  "stadiumId": "tennis-ven-national-tennis-center-beijing",
+  "sources": [
+    "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)",
+    "https://en.wikipedia.org/wiki/China_Open_(tennis)"
+  ],
+  "claims": [
+    {"text": "The National Tennis Center opened in 2004 for Olympic tennis", "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"},
+    {"text": "Lotus Court seats 10,000 under a petal-shaped roof", "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"},
+    {"text": "The China Open is a WTA 1000 and ATP 500 combined event each September", "url": "https://en.wikipedia.org/wiki/China_Open_(tennis)"},
+    {"text": "The complex includes multiple show courts on Olympic Green", "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"},
+    {"text": "The venue sits beside the Bird's Nest stadium in Chaoyang District", "url": "https://en.wikipedia.org/wiki/National_Tennis_Center_(Beijing)"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Beijing built the National Tennis Center beside the 2008 Olympic Stadium to host tennis medals, then repurposed the lotus-roof bowls for the China Open each September. The tournament pairs a WTA 1000 week with an ATP 500 men’s draw, giving Asia a post-US Open showcase on outdoor hard courts. Smog and cool autumn nights once challenged players, though scheduling shifts eased air-quality concerns.",
+      "zh": "北京為2008奧運在鳥巢旁興建國家網球中心，蓮花屋頂球場後來承辦九月中國公開賽。賽事結合WTA一千分與ATP五百男子週，成為美網後亞洲硬地秀場。早年霧霾與秋夜寒意考驗選手，調整賽程後空氣問題已緩和。"
+    },
+    "architecture": {
+      "en": "Lotus Court’s ribbed shell mimics a bloom over teal hard courts laid across Olympic Green lawns. Diamond Court and other secondary bowls reuse similar paneling with smaller capacities. Broad plazas connect to the Bird’s Nest sightlines that tourists photograph between sessions.",
+      "zh": "蓮花球場肋狀外殼如花朵覆蓋奧林匹克公園的藍綠硬地。鑽石球場等次級場沿用類似板面、容量較小。寬廣廣場與鳥巢同框，是觀賽間的旅遊拍照點。"
+    },
+    "moments": {
+      "en": "Novak Djokovic dominated the men’s draw with six China Open titles on these courts. Naomi Osaka and Caroline Wozniacki celebrated WTA 1000 trophies under Beijing spotlights. Olympic gold medal matches in 2008 delivered Rafael Nadal and Elena Dementieva on the same surface before the tour returned annually.",
+      "zh": "喬科維奇六度在中國公開賽男單稱王。大坂直美與沃茲妮亞奇曾在這裡舉起WTA一千分獎盃。2008年奧運男女金牌賽也由納達爾與德門蒂耶娃在此奪金，此後巡迴賽年年回歸。"
+    },
+    "homeTeam": {
+      "en": "Beijing municipal authorities and the China Open promoter coordinate security and transport with Olympic legacy operators. Chinese telecom and liquor brands fill signage arches while juniors from national academies watch from practice bleachers.",
+      "zh": "北京市與賽事主辦協調安保與交通，承接奧運遺產營運經驗。電信與酒類品牌佔滿拱門廣告，國家隊青少年在練習看台觀摩。"
+    },
+    "visiting": {
+      "en": "Subway Line 8 to Olympic Sports Center Station deposits fans at secured perimeters with ID checks. September Golden Week tourism spikes hotel rates near the Fourth Ring Road. Evenings cool quickly, so layered clothing helps on open grandstands.",
+      "zh": "地鐵八號線奧體中心站下車，入口需查證。九月黃金週旅館價格上漲。夜間降溫快，露天看台宜備外套。"
+    }
+  }
+}
