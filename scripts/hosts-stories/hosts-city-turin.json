@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-turin",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2006_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Turin hosted the 2006 Winter Olympics from 10 to 26 February.",
+      "url": "https://en.wikipedia.org/wiki/2006_Winter_Olympics"
+    },
+    {
+      "text": "The city used the Oval Lingotto for speed skating and mountain venues such as Sestriere.",
+      "url": "https://en.wikipedia.org/wiki/2006_Winter_Olympics"
+    },
+    {
+      "text": "The 2006 opening ceremony took place in the Stadio Olimpico Grande Torino.",
+      "url": "https://en.wikipedia.org/wiki/2006_Winter_Olympics"
+    },
+    {
+      "text": "Turin was Italy's second Winter Olympic host after Cortina.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Turin hosted the 2006 Winter Olympics from 10 to 26 February.",
+      "zh": "皮埃蒙特首府在 2006 年 2 月 10 日至 26 日舉行冬季奧運。"
+    },
+    "architecture": {
+      "en": "The city used the Oval Lingotto for speed skating and mountain venues such as Sestriere.",
+      "zh": "市區以林格托橢圓館舉行競速滑冰，山地場地包括塞斯特列雷。"
+    },
+    "moments": {
+      "en": "The 2006 opening ceremony took place in the Stadio Olimpico Grande Torino.",
+      "zh": "2006 年開幕典禮在都靈奧林匹克大球場舉行。"
+    },
+    "homeTeam": {
+      "en": "Turin was Italy's second Winter Olympic host after Cortina.",
+      "zh": "杜林是繼科爾蒂納之後義大利第二座冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "Turin is the capital of Piedmont in north-west Italy.",
+      "zh": "杜林是義大利西北部皮埃蒙特大區的首府。"
+    }
+  },
+  "nameZh": "杜林"
+}

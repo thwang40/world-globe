@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-cortina",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Cortina d'Ampezzo hosted the 1956 Winter Olympics and co-hosted the 2026 Winter Olympics with Milan.",
+      "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
+    },
+    {
+      "text": "The Dolomite resort used its ice stadium and nearby ski mountains. In 2026 it hosted sliding and alpine events.",
+      "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
+    },
+    {
+      "text": "Cortina was awarded 1944 before those Games were cancelled. The 2026 closing ceremony was in Verona, not Cortina.",
+      "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
+    },
+    {
+      "text": "Cortina is a two-time Winter Olympic host.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Cortina d'Ampezzo hosted the 1956 Winter Olympics and co-hosted the 2026 Winter Olympics with Milan.",
+      "zh": "科爾蒂納丹佩佐主辦 1956 年冬季奧運，並與米蘭共同主辦 2026 年冬季奧運。"
+    },
+    "architecture": {
+      "en": "The Dolomite resort used its ice stadium and nearby ski mountains. In 2026 it hosted sliding and alpine events.",
+      "zh": "這座位於多洛米蒂的度假地使用冰上體育場與鄰近雪山，2026 年承辦滑行與高山項目。"
+    },
+    "moments": {
+      "en": "Cortina was awarded 1944 before those Games were cancelled. The 2026 closing ceremony was in Verona, not Cortina.",
+      "zh": "科爾蒂納曾獲 1944 年主辦權，該屆後來取消。2026 年閉幕典禮在維羅納而非科爾蒂納舉行。"
+    },
+    "homeTeam": {
+      "en": "Cortina is a two-time Winter Olympic host.",
+      "zh": "科爾蒂納是兩度主辦冬季奧運的城市。"
+    },
+    "visiting": {
+      "en": "The town is in the Veneto Dolomites of northern Italy.",
+      "zh": "小鎮位於義大利北部威尼托的多洛米蒂山區。"
+    }
+  },
+  "nameZh": "科爾蒂納丹佩佐"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-helsinki",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1952_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Helsinki hosted the 1952 Summer Olympics from 19 July to 3 August after the 1940 Games were cancelled.",
+      "url": "https://en.wikipedia.org/wiki/1952_Summer_Olympics"
+    },
+    {
+      "text": "The Helsinki Olympic Stadium tower became a symbol of the 1952 Games. Paavo Nurmi lit the flame in the stadium.",
+      "url": "https://en.wikipedia.org/wiki/1952_Summer_Olympics"
+    },
+    {
+      "text": "Emil Zátopek won the 5,000 metres, 10,000 metres and marathon in Helsinki.",
+      "url": "https://en.wikipedia.org/wiki/1952_Summer_Olympics"
+    },
+    {
+      "text": "Helsinki is Finland's only Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Helsinki hosted the 1952 Summer Olympics from 19 July to 3 August after the 1940 Games were cancelled.",
+      "zh": "赫爾辛基在 1940 年奧運取消後，於 1952 年 7 月 19 日至 8 月 3 日主辦夏季奧運。"
+    },
+    "architecture": {
+      "en": "The Helsinki Olympic Stadium tower became a symbol of the 1952 Games. Paavo Nurmi lit the flame in the stadium.",
+      "zh": "赫爾辛基奧林匹克體育場的高塔成為 1952 年奧運象徵，帕沃·魯米在場內點燃聖火。"
+    },
+    "moments": {
+      "en": "Emil Zátopek won the 5,000 metres, 10,000 metres and marathon in Helsinki.",
+      "zh": "埃米爾·札托佩克在赫爾辛基連奪 5000 公尺、10000 公尺與馬拉松金牌。"
+    },
+    "homeTeam": {
+      "en": "Helsinki is Finland's only Olympic host city.",
+      "zh": "赫爾辛基是芬蘭唯一的奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The Olympic Stadium is north of the city centre and served by tram.",
+      "zh": "奧林匹克體育場位於市中心北方，可搭電車前往。"
+    }
+  },
+  "nameZh": "赫爾辛基"
+}

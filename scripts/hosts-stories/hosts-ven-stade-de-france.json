@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-stade-de-france",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Stade_de_France"
+  ],
+  "claims": [
+    {
+      "text": "The Stade de France hosted the 1998 World Cup final, where France beat Brazil 3-0.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The national stadium was built for the 1998 World Cup in Saint-Denis. Final attendance was listed at 80,000.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Zinedine Zidane scored twice in the 1998 final.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Saint-Denis is the World Cup final city for France 1998.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_France"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Stade de France hosted the 1998 World Cup final, where France beat Brazil 3-0.",
+      "zh": "法蘭西體育場舉行 1998 年世界盃決賽，法國以 3 比 0 擊敗巴西。"
+    },
+    "architecture": {
+      "en": "The national stadium was built for the 1998 World Cup in Saint-Denis. Final attendance was listed at 80,000.",
+      "zh": "這座國家體育場為 1998 年世界盃在聖但尼興建，決賽觀眾人數紀錄為 80000 人。"
+    },
+    "moments": {
+      "en": "Zinedine Zidane scored twice in the 1998 final.",
+      "zh": "席丹在 1998 年決賽攻進兩球。"
+    },
+    "homeTeam": {
+      "en": "Saint-Denis is the World Cup final city for France 1998.",
+      "zh": "聖但尼是 1998 年法國世界盃的決賽城市。"
+    },
+    "visiting": {
+      "en": "The stadium is north of Paris and served by Saint-Denis–Porte de Paris station.",
+      "zh": "球場位於巴黎北方，可搭 Saint-Denis–Porte de Paris 站前往。"
+    }
+  },
+  "nameZh": "法蘭西體育場"
+}

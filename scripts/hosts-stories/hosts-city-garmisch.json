@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-garmisch",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1936_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Garmisch-Partenkirchen hosted the 1936 Winter Olympics from 6 to 16 February.",
+      "url": "https://en.wikipedia.org/wiki/1936_Winter_Olympics"
+    },
+    {
+      "text": "The ski stadium and ice rink sat in the twin Bavarian towns at the foot of the Alps.",
+      "url": "https://en.wikipedia.org/wiki/1936_Winter_Olympics"
+    },
+    {
+      "text": "The 1936 Winter Games preceded the Berlin Summer Olympics of the same year.",
+      "url": "https://en.wikipedia.org/wiki/1936_Winter_Olympics"
+    },
+    {
+      "text": "The Bavarian twin towns remain Germany's sole Winter Olympic host.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Garmisch-Partenkirchen hosted the 1936 Winter Olympics from 6 to 16 February.",
+      "zh": "加爾米施-帕滕基興這對巴伐利亞雙鎮在 1936 年 2 月接下冬季奧運，賽期為 6 日至 16 日。"
+    },
+    "architecture": {
+      "en": "The ski stadium and ice rink sat in the twin Bavarian towns at the foot of the Alps.",
+      "zh": "滑雪場與冰場位於阿爾卑斯山腳的巴伐利亞雙鎮。"
+    },
+    "moments": {
+      "en": "The 1936 Winter Games preceded the Berlin Summer Olympics of the same year.",
+      "zh": "1936 年冬奧早於同年的柏林夏季奧運。"
+    },
+    "homeTeam": {
+      "en": "The Bavarian twin towns remain Germany's sole Winter Olympic host.",
+      "zh": "這對巴伐利亞雙鎮仍是德國唯一的冬季奧運主辦地。"
+    },
+    "visiting": {
+      "en": "The towns are about 90 minutes by train from Munich.",
+      "zh": "從慕尼黑搭火車約 90 分鐘可達。"
+    }
+  },
+  "nameZh": "加爾米施-帕滕基興"
+}

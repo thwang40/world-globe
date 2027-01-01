@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-rasunda",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/R%C3%A5sunda_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Råsunda Stadium in Solna hosted the 1958 World Cup final, where Brazil beat Sweden 5-2.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Råsunda was Sweden's national stadium until it closed in 2012. Final attendance was listed at 49,737.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "A 17-year-old Pelé scored twice in the 1958 final.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Solna is immediately north of Stockholm.",
+      "url": "https://en.wikipedia.org/wiki/R%C3%A5sunda_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Råsunda Stadium in Solna hosted the 1958 World Cup final, where Brazil beat Sweden 5-2.",
+      "zh": "索爾納的羅桑達球場舉行 1958 年世界盃決賽，巴西以 5 比 2 擊敗瑞典。"
+    },
+    "architecture": {
+      "en": "Råsunda was Sweden's national stadium until it closed in 2012. Final attendance was listed at 49,737.",
+      "zh": "羅桑達在 2012 年關閉前是瑞典國家體育場，決賽觀眾人數紀錄為 49737 人。"
+    },
+    "moments": {
+      "en": "A 17-year-old Pelé scored twice in the 1958 final.",
+      "zh": "17 歲的比利在 1958 年決賽攻進兩球。"
+    },
+    "homeTeam": {
+      "en": "Solna is immediately north of Stockholm.",
+      "zh": "索爾納緊鄰斯德哥爾摩北方。"
+    },
+    "visiting": {
+      "en": "The former stadium site is in Solna, Greater Stockholm.",
+      "zh": "舊球場原址位於大斯德哥爾摩的索爾納。"
+    }
+  },
+  "nameZh": "羅桑達球場"
+}

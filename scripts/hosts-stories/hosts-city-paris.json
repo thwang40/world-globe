@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-paris",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
+    "https://en.wikipedia.org/wiki/1900_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/2024_Summer_Olympics"
+  ],
+  "claims": [
+    {
+      "text": "Paris hosted Summer Olympics in 1900, 1924 and 2024",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "The 2024 opening ceremony was on 26 July 2024",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "Paris surfing events in 2024 were held in Tahiti",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "Paris is a three-time Summer Olympic host",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Paris hosted the Summer Olympics in 1900 beside the Exposition Universelle, then again in 1924. The city became a three-time host when the 2024 Games began on 26 July 2024.",
+      "zh": "巴黎在 1900 年配合世界博覽會主辦夏季奧運，1924 年再度舉行。2024 年 7 月 26 日揭幕後，巴黎成為三度主辦夏季奧運的城市。"
+    },
+    "architecture": {
+      "en": "The 2024 ceremony used the Seine rather than a single stadium parade. Surfing was staged in Teahupo'o, Tahiti, far from the Paris venue cluster.",
+      "zh": "2024 年揭幕儀式改在塞納河上進行，而非單一體育場進場。衝浪項目則遠在大溪地的 Teahupo'o 舉行。"
+    },
+    "moments": {
+      "en": "Paris 1924 later inspired the film Chariots of Fire. A century later the 2024 Games closed on 11 August 2024.",
+      "zh": "1924 年巴黎奧運後來成為電影《火戰車》的背景。一百年後，2024 年奧運在 8 月 11 日閉幕。"
+    },
+    "homeTeam": {
+      "en": "Paris shares the three-time Summer host distinction with London, and Los Angeles will join that group in 2028.",
+      "zh": "巴黎與倫敦同為三度主辦夏季奧運的城市，洛杉磯將在 2028 年加入這個行列。"
+    },
+    "visiting": {
+      "en": "Most 2024 venues sat in the Paris region, with extra sites such as Marseille for football and Tahiti for surfing.",
+      "zh": "2024 年多數場館位於巴黎地區，足球另在馬賽舉行，衝浪則在大溪地。"
+    }
+  }
+}

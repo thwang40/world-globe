@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-milan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Milan co-hosted the 2026 Winter Olympics with Cortina d'Ampezzo from 6 to 22 February 2026.",
+      "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
+    },
+    {
+      "text": "The opening ceremony was at San Siro. Ice hockey and other indoor sports used Milan-area arenas.",
+      "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
+    },
+    {
+      "text": "Milano Cortina 2026 was the first Olympics officially co-hosted by two cities. Norway led the medal table.",
+      "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics"
+    },
+    {
+      "text": "Milan is Italy's third Winter Olympic host city after Cortina and Turin.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Milan co-hosted the 2026 Winter Olympics with Cortina d'Ampezzo from 6 to 22 February 2026.",
+      "zh": "米蘭與科爾蒂納丹佩佐在 2026 年 2 月 6 日至 22 日共同主辦冬季奧運。"
+    },
+    "architecture": {
+      "en": "The opening ceremony was at San Siro. Ice hockey and other indoor sports used Milan-area arenas.",
+      "zh": "開幕典禮在聖西羅球場舉行，冰球等室內項目使用米蘭一帶場館。"
+    },
+    "moments": {
+      "en": "Milano Cortina 2026 was the first Olympics officially co-hosted by two cities. Norway led the medal table.",
+      "zh": "2026 年米蘭科爾蒂納冬奧是首屆正式由兩座城市共同主辦的奧運，挪威名列獎牌榜第一。"
+    },
+    "homeTeam": {
+      "en": "Milan is Italy's third Winter Olympic host city after Cortina and Turin.",
+      "zh": "米蘭是繼科爾蒂納與杜林之後義大利第三座冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "San Siro is in western Milan, reached by metro line 5.",
+      "zh": "聖西羅位於米蘭西部，可搭地鐵 5 號線前往。"
+    }
+  },
+  "nameZh": "米蘭"
+}

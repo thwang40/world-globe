@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-yokohama",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Nissan_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "International Stadium Yokohama hosted the 2002 World Cup final, where Brazil beat Germany 2-0.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The stadium, now Nissan Stadium, was Japan's largest football venue for 2002. Final attendance was 69,029.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Ronaldo scored both goals in the 2002 final.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Yokohama staged the final of the first World Cup held in Asia.",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "International Stadium Yokohama hosted the 2002 World Cup final, where Brazil beat Germany 2-0.",
+      "zh": "橫濱國際綜合競技場舉行 2002 年世界盃決賽，巴西以 2 比 0 擊敗德國。"
+    },
+    "architecture": {
+      "en": "The stadium, now Nissan Stadium, was Japan's largest football venue for 2002. Final attendance was 69,029.",
+      "zh": "這座現稱日產球場的場館是 2002 年日本最大的足球場，決賽觀眾人數為 69029 人。"
+    },
+    "moments": {
+      "en": "Ronaldo scored both goals in the 2002 final.",
+      "zh": "羅納度在 2002 年決賽攻進兩球。"
+    },
+    "homeTeam": {
+      "en": "Yokohama staged the final of the first World Cup held in Asia.",
+      "zh": "橫濱舉行史上第一屆亞洲世界盃的決賽。"
+    },
+    "visiting": {
+      "en": "The stadium is in Shin-Yokohama, reached by JR and subway lines.",
+      "zh": "球場位於新橫濱，可搭 JR 與地鐵前往。"
+    }
+  },
+  "nameZh": "橫濱國際綜合競技場"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-lillehammer",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1994_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Lillehammer hosted the 1994 Winter Olympics from 12 to 27 February.",
+      "url": "https://en.wikipedia.org/wiki/1994_Winter_Olympics"
+    },
+    {
+      "text": "The Lysgårdsbakken ski jump and Håkons Hall became the compact town's landmarks.",
+      "url": "https://en.wikipedia.org/wiki/1994_Winter_Olympics"
+    },
+    {
+      "text": "1994 was the first Winter Olympics on a cycle staggered from the Summer Games.",
+      "url": "https://en.wikipedia.org/wiki/1994_Winter_Olympics"
+    },
+    {
+      "text": "Lillehammer was Norway's second Winter Olympic host after Oslo.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lillehammer hosted the 1994 Winter Olympics from 12 to 27 February.",
+      "zh": "挪威湖畔小鎮在 1994 年 2 月 12 日至 27 日舉行冬季奧運。"
+    },
+    "architecture": {
+      "en": "The Lysgårdsbakken ski jump and Håkons Hall became the compact town's landmarks.",
+      "zh": "Lysgårdsbakken 跳台與霍康大廳成為這座緊湊小鎮的地標。"
+    },
+    "moments": {
+      "en": "1994 was the first Winter Olympics on a cycle staggered from the Summer Games.",
+      "zh": "1994 年是冬奧與夏奧錯開週期後的首屆。"
+    },
+    "homeTeam": {
+      "en": "Lillehammer was Norway's second Winter Olympic host after Oslo.",
+      "zh": "利勒哈默爾是繼奧斯陸之後挪威第二座冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The town sits on Lake Mjøsa north of Oslo.",
+      "zh": "小鎮位於奧斯陸北方的米約薩湖畔。"
+    }
+  },
+  "nameZh": "利勒哈默爾"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-grenoble",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1968_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Grenoble hosted the 1968 Winter Olympics from 6 to 18 February.",
+      "url": "https://en.wikipedia.org/wiki/1968_Winter_Olympics"
+    },
+    {
+      "text": "Venues spread through the city and nearby Chamrousse, Autrans and Villard-de-Lans.",
+      "url": "https://en.wikipedia.org/wiki/1968_Winter_Olympics"
+    },
+    {
+      "text": "Jean-Claude Killy won three alpine gold medals at the 1968 Games.",
+      "url": "https://en.wikipedia.org/wiki/1968_Winter_Olympics"
+    },
+    {
+      "text": "Grenoble was France's second Winter Olympic host after Chamonix.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Grenoble hosted the 1968 Winter Olympics from 6 to 18 February.",
+      "zh": "法國阿爾卑斯門戶城市在 1968 年 2 月 6 日至 18 日舉行冬季奧運。"
+    },
+    "architecture": {
+      "en": "Venues spread through the city and nearby Chamrousse, Autrans and Villard-de-Lans.",
+      "zh": "場館分散在市區與鄰近的 Chamrousse、Autrans 與 Villard-de-Lans。"
+    },
+    "moments": {
+      "en": "Jean-Claude Killy won three alpine gold medals at the 1968 Games.",
+      "zh": "讓-克洛德·基利在 1968 年冬奧奪得三面高山滑雪金牌。"
+    },
+    "homeTeam": {
+      "en": "Grenoble was France's second Winter Olympic host after Chamonix.",
+      "zh": "格勒諾勃是繼夏慕尼之後法國第二座冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The city sits at the edge of the French Alps in Isère.",
+      "zh": "城市位於伊澤爾省法國阿爾卑斯山邊緣。"
+    }
+  },
+  "nameZh": "格勒諾勃"
+}

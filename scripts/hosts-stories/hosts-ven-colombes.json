@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-colombes",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Stade_Olympique_Yves-du-Manoir"
+  ],
+  "claims": [
+    {
+      "text": "The Colombes Olympic Stadium hosted the 1938 World Cup final, where Italy beat Hungary 4-2.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The ground had already served the 1924 Paris Olympics. The 1938 final attendance was listed at 45,000.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Italy became the first nation to win consecutive World Cups in 1938.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Colombes is a north-western suburb of Paris.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Olympique_Yves-du-Manoir"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Colombes Olympic Stadium hosted the 1938 World Cup final, where Italy beat Hungary 4-2.",
+      "zh": "哥倫布奧林匹克體育場舉行 1938 年世界盃決賽，義大利以 4 比 2 擊敗匈牙利。"
+    },
+    "architecture": {
+      "en": "The ground had already served the 1924 Paris Olympics. The 1938 final attendance was listed at 45,000.",
+      "zh": "這座球場曾用於 1924 年巴黎奧運，1938 年決賽觀眾人數紀錄為 45000 人。"
+    },
+    "moments": {
+      "en": "Italy became the first nation to win consecutive World Cups in 1938.",
+      "zh": "義大利在 1938 年成為第一支衛冕成功的世界盃冠軍。"
+    },
+    "homeTeam": {
+      "en": "Colombes is a north-western suburb of Paris.",
+      "zh": "哥倫布是巴黎西北郊區。"
+    },
+    "visiting": {
+      "en": "The stadium, now Yves-du-Manoir, is in Colombes.",
+      "zh": "這座現稱伊夫·迪馬努瓦的球場位於哥倫布。"
+    }
+  },
+  "nameZh": "哥倫布奧林匹克體育場"
+}

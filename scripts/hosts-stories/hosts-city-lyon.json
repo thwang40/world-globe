@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-lyon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2030_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "The 2030 Winter Olympics will be hosted by the French Alps, with Lyon as a main ice-sport cluster from 1 to 17 February 2030.",
+      "url": "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+    },
+    {
+      "text": "Ice hockey moved toward Lyon after Nice dropped ice events. Speed skating will be at Thialf in Heerenveen.",
+      "url": "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+    },
+    {
+      "text": "Alpes 2030 is the first Olympics officially hosted by a region rather than a single city.",
+      "url": "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+    },
+    {
+      "text": "Lyon is the organising hub for several 2030 ice venues.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The 2030 Winter Olympics will be hosted by the French Alps, with Lyon as a main ice-sport cluster from 1 to 17 February 2030.",
+      "zh": "2030 年冬季奧運由法國阿爾卑斯主辦，里昂是 2 月 1 日至 17 日的主要冰上賽區。"
+    },
+    "architecture": {
+      "en": "Ice hockey moved toward Lyon after Nice dropped ice events. Speed skating will be at Thialf in Heerenveen.",
+      "zh": "尼斯退出冰上項目後，冰球改往里昂，競速滑冰則在海倫芬的 Thialf 舉行。"
+    },
+    "moments": {
+      "en": "Alpes 2030 is the first Olympics officially hosted by a region rather than a single city.",
+      "zh": "2030 年阿爾卑斯冬奧是首屆正式由區域而非單一城市主辦的奧運。"
+    },
+    "homeTeam": {
+      "en": "Lyon is the organising hub for several 2030 ice venues.",
+      "zh": "里昂是 2030 年多座冰上場館的籌辦樞紐。"
+    },
+    "visiting": {
+      "en": "Lyon is in Auvergne-Rhône-Alpes, with mountain venues in Savoie and Haute-Savoie.",
+      "zh": "里昂位於奧弗涅-隆阿爾卑斯，山地場館分佈在薩瓦與上薩瓦。"
+    }
+  },
+  "nameZh": "里昂"
+}

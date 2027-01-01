@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-rose-bowl",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Rose_Bowl"
+  ],
+  "claims": [
+    {
+      "text": "The Rose Bowl hosted the 1994 World Cup final, where Brazil beat Italy on penalties after a 0-0 draw.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The Pasadena stadium is a historic American football bowl that was adapted for the World Cup. Final attendance was 94,194.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The 1994 final was the first World Cup final decided by a penalty shoot-out.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Pasadena hosted the final of the United States' first World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Rose_Bowl"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Rose Bowl hosted the 1994 World Cup final, where Brazil beat Italy on penalties after a 0-0 draw.",
+      "zh": "玫瑰碗球場舉行 1994 年世界盃決賽，巴西在 0 比 0 後以十二碼擊敗義大利。"
+    },
+    "architecture": {
+      "en": "The Pasadena stadium is a historic American football bowl that was adapted for the World Cup. Final attendance was 94,194.",
+      "zh": "這座位於帕薩迪納的美式足球碗形球場為世界盃調整使用，決賽觀眾人數為 94194 人。"
+    },
+    "moments": {
+      "en": "The 1994 final was the first World Cup final decided by a penalty shoot-out.",
+      "zh": "1994 年決賽是史上第一場以十二碼決勝的世界盃冠軍戰。"
+    },
+    "homeTeam": {
+      "en": "Pasadena hosted the final of the United States' first World Cup.",
+      "zh": "帕薩迪納舉行美國首次主辦的世界盃決賽。"
+    },
+    "visiting": {
+      "en": "The Rose Bowl is in Pasadena, north-east of downtown Los Angeles.",
+      "zh": "玫瑰碗位於洛杉磯市中心東北方的帕薩迪納。"
+    }
+  },
+  "nameZh": "玫瑰碗球場"
+}

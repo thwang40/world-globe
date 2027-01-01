@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-sochi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2014_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Sochi hosted the 2014 Winter Olympics from 7 to 23 February.",
+      "url": "https://en.wikipedia.org/wiki/2014_Winter_Olympics"
+    },
+    {
+      "text": "A coastal cluster held ice venues, while Krasnaya Polyana in the mountains hosted snow sports.",
+      "url": "https://en.wikipedia.org/wiki/2014_Winter_Olympics"
+    },
+    {
+      "text": "The 2014 Games were the most expensive Olympics staged up to that time.",
+      "url": "https://en.wikipedia.org/wiki/2014_Winter_Olympics"
+    },
+    {
+      "text": "Sochi is Russia's only Winter Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sochi hosted the 2014 Winter Olympics from 7 to 23 February.",
+      "zh": "黑海度假城市在 2014 年 2 月 7 日至 23 日舉行冬季奧運。"
+    },
+    "architecture": {
+      "en": "A coastal cluster held ice venues, while Krasnaya Polyana in the mountains hosted snow sports.",
+      "zh": "海岸賽區設置冰上場館，山區的克拉斯納亞波利亞納承辦雪上項目。"
+    },
+    "moments": {
+      "en": "The 2014 Games were the most expensive Olympics staged up to that time.",
+      "zh": "2014 年賽會是當時史上最昂貴的奧運。"
+    },
+    "homeTeam": {
+      "en": "Sochi is Russia's only Winter Olympic host city.",
+      "zh": "索契是俄羅斯唯一的冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The city is a Black Sea resort in southern Russia.",
+      "zh": "這座城市是俄羅斯南方的黑海度假地。"
+    }
+  },
+  "nameZh": "索契"
+}

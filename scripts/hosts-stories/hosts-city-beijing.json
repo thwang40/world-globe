@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-city-beijing",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2008_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/2022_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Beijing hosted the 2008 Summer Olympics and the 2022 Winter Olympics, the first city to stage both.",
+      "url": "https://en.wikipedia.org/wiki/2008_Summer_Olympics"
+    },
+    {
+      "text": "The National Stadium, known as the Bird's Nest, hosted 2008 ceremonies and the 2022 opening and closing. Ice events used the Water Cube, converted to the Ice Cube.",
+      "url": "https://en.wikipedia.org/wiki/2008_Summer_Olympics"
+    },
+    {
+      "text": "Usain Bolt set world records in Beijing in 2008. Beijing 2022 began on 4 February 2022.",
+      "url": "https://en.wikipedia.org/wiki/2008_Summer_Olympics"
+    },
+    {
+      "text": "Beijing is the only city on both the Summer and Winter host lists.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Beijing hosted the 2008 Summer Olympics and the 2022 Winter Olympics, the first city to stage both.",
+      "zh": "北京主辦 2008 年夏季奧運與 2022 年冬季奧運，是首座兼辦夏冬奧的城市。兩屆賽會都把國家體育場作為核心場館。"
+    },
+    "architecture": {
+      "en": "The National Stadium, known as the Bird's Nest, hosted 2008 ceremonies and the 2022 opening and closing. Ice events used the Water Cube, converted to the Ice Cube.",
+      "zh": "國家體育場「鳥巢」舉行 2008 年典禮與 2022 年開閉幕。冰上項目使用由水立方改建的冰立方。奧林匹克公園因此同時留下夏奧與冬奧的場館記憶。"
+    },
+    "moments": {
+      "en": "Usain Bolt set world records in Beijing in 2008. Beijing 2022 began on 4 February 2022.",
+      "zh": "尤塞恩·博爾特在 2008 年北京奧運締造世界紀錄。2022 年冬奧於 2 月 4 日揭幕。"
+    },
+    "homeTeam": {
+      "en": "Beijing is the only city on both the Summer and Winter host lists.",
+      "zh": "北京是唯一同時名列夏季與冬季奧運主辦名單的城市。"
+    },
+    "visiting": {
+      "en": "The Olympic Green is in Chaoyang, north of central Beijing.",
+      "zh": "奧林匹克公園位於北京市中心北方的朝陽區。"
+    }
+  },
+  "nameZh": "北京"
+}

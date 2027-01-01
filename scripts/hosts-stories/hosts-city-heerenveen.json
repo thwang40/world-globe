@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-heerenveen",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2030_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Heerenveen will host long-track speed skating for the 2030 Winter Olympics at Thialf.",
+      "url": "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+    },
+    {
+      "text": "Thialf is an indoor oval with a capacity of about 12,500. France lacked a suitable domestic speed-skating venue.",
+      "url": "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+    },
+    {
+      "text": "The IOC approved Thialf as the 2030 speed-skating venue in 2026.",
+      "url": "https://en.wikipedia.org/wiki/2030_Winter_Olympics"
+    },
+    {
+      "text": "Heerenveen is a Dutch co-venue for a French-hosted Winter Olympics.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Heerenveen will host long-track speed skating for the 2030 Winter Olympics at Thialf.",
+      "zh": "海倫芬的 Thialf 冰館將承辦 2030 年冬季奧運競速滑冰。"
+    },
+    "architecture": {
+      "en": "Thialf is an indoor oval with a capacity of about 12,500. France lacked a suitable domestic speed-skating venue.",
+      "zh": "Thialf 是室內橢圓館，容量約 12500 人。法國國內缺少合適的競速滑冰場。"
+    },
+    "moments": {
+      "en": "The IOC approved Thialf as the 2030 speed-skating venue in 2026.",
+      "zh": "國際奧委會在 2026 年批准 Thialf 作為 2030 年競速滑冰場館。"
+    },
+    "homeTeam": {
+      "en": "Heerenveen is a Dutch co-venue for a French-hosted Winter Olympics.",
+      "zh": "海倫芬是法國主辦冬奧中的荷蘭協辦場地。"
+    },
+    "visiting": {
+      "en": "Heerenveen is in Friesland in the northern Netherlands.",
+      "zh": "海倫芬位於荷蘭北部的菲士蘭省。"
+    }
+  },
+  "nameZh": "海倫芬"
+}

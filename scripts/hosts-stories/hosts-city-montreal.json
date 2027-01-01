@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-montreal",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1976_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Montreal hosted the 1976 Summer Olympics from 17 July to 1 August.",
+      "url": "https://en.wikipedia.org/wiki/1976_Summer_Olympics"
+    },
+    {
+      "text": "The Olympic Stadium's inclined tower and retractable roof became the Games' signature, though the roof was finished years later.",
+      "url": "https://en.wikipedia.org/wiki/1976_Summer_Olympics"
+    },
+    {
+      "text": "Nadia Comăneci scored the first perfect 10 in Olympic gymnastics in Montreal.",
+      "url": "https://en.wikipedia.org/wiki/1976_Summer_Olympics"
+    },
+    {
+      "text": "Montreal is Canada's only Summer Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Montreal hosted the 1976 Summer Olympics from 17 July to 1 August.",
+      "zh": "蒙特婁在 1976 年 7 月 17 日至 8 月 1 日主辦夏季奧運。"
+    },
+    "architecture": {
+      "en": "The Olympic Stadium's inclined tower and retractable roof became the Games' signature, though the roof was finished years later.",
+      "zh": "奧林匹克體育場的斜塔與可開闔屋頂成為賽會標誌，但屋頂多年後才完工。"
+    },
+    "moments": {
+      "en": "Nadia Comăneci scored the first perfect 10 in Olympic gymnastics in Montreal.",
+      "zh": "納迪婭·科馬內奇在蒙特婁拿下奧運體操史上第一個滿分 10 分。"
+    },
+    "homeTeam": {
+      "en": "Montreal is Canada's only Summer Olympic host city.",
+      "zh": "蒙特婁是加拿大唯一的夏季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Olympic Park, reached by Pie-IX metro station.",
+      "zh": "體育場位於奧林匹克公園，可搭 Pie-IX 地鐵站前往。"
+    }
+  },
+  "nameZh": "蒙特婁"
+}

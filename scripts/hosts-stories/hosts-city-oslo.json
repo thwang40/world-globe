@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-oslo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1952_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Oslo hosted the 1952 Winter Olympics from 14 to 25 February.",
+      "url": "https://en.wikipedia.org/wiki/1952_Winter_Olympics"
+    },
+    {
+      "text": "Holmenkollen hosted ski jumping, and Bislett Stadion staged speed skating.",
+      "url": "https://en.wikipedia.org/wiki/1952_Winter_Olympics"
+    },
+    {
+      "text": "The 1952 Games brought the Winter Olympics to a national capital for the first time.",
+      "url": "https://en.wikipedia.org/wiki/1952_Winter_Olympics"
+    },
+    {
+      "text": "Oslo was Norway's first Winter Olympic host, before Lillehammer in 1994.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Oslo hosted the 1952 Winter Olympics from 14 to 25 February.",
+      "zh": "挪威首都在 1952 年 2 月 14 日至 25 日迎接冬季奧運。"
+    },
+    "architecture": {
+      "en": "Holmenkollen hosted ski jumping, and Bislett Stadion staged speed skating.",
+      "zh": "霍爾門科倫舉行跳台滑雪，比斯雷特體育場舉行競速滑冰。"
+    },
+    "moments": {
+      "en": "The 1952 Games brought the Winter Olympics to a national capital for the first time.",
+      "zh": "1952 年冬奧首次在國家首都舉行。"
+    },
+    "homeTeam": {
+      "en": "Oslo was Norway's first Winter Olympic host, before Lillehammer in 1994.",
+      "zh": "奧斯陸是挪威第一座冬季奧運主辦城市，早於 1994 年的利勒哈默爾。"
+    },
+    "visiting": {
+      "en": "Holmenkollen is north of central Oslo and reached by metro.",
+      "zh": "霍爾門科倫位於奧斯陸市中心北方，可搭地鐵前往。"
+    }
+  },
+  "nameZh": "奧斯陸"
+}

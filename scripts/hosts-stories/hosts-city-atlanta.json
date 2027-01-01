@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-atlanta",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1996_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Atlanta hosted the 1996 Summer Olympics, the centennial Games, from 19 July to 4 August.",
+      "url": "https://en.wikipedia.org/wiki/1996_Summer_Olympics"
+    },
+    {
+      "text": "Centennial Olympic Stadium was later converted into Turner Field and then Georgia State Stadium.",
+      "url": "https://en.wikipedia.org/wiki/1996_Summer_Olympics"
+    },
+    {
+      "text": "Muhammad Ali lit the cauldron in Atlanta. A bombing in Centennial Olympic Park struck during the Games.",
+      "url": "https://en.wikipedia.org/wiki/1996_Summer_Olympics"
+    },
+    {
+      "text": "Atlanta is Georgia's Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Atlanta hosted the 1996 Summer Olympics, the centennial Games, from 19 July to 4 August.",
+      "zh": "亞特蘭大主辦 1996 年夏季奧運，也就是百年奧運，賽期為 7 月 19 日至 8 月 4 日。"
+    },
+    "architecture": {
+      "en": "Centennial Olympic Stadium was later converted into Turner Field and then Georgia State Stadium.",
+      "zh": "百年奧林匹克體育場後來改為透納球場，再轉為喬治亞州立大學體育場。"
+    },
+    "moments": {
+      "en": "Muhammad Ali lit the cauldron in Atlanta. A bombing in Centennial Olympic Park struck during the Games.",
+      "zh": "穆罕默德·阿里在亞特蘭大點燃聖火。百年奧林匹克公園在賽期間發生爆炸案。"
+    },
+    "homeTeam": {
+      "en": "Atlanta is Georgia's Olympic host city.",
+      "zh": "亞特蘭大是喬治亞州的奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The former Olympic stadium is south of downtown Atlanta near Georgia State University.",
+      "zh": "舊奧運主場館位於亞特蘭大市中心南方，鄰近喬治亞州立大學。"
+    }
+  },
+  "nameZh": "亞特蘭大"
+}

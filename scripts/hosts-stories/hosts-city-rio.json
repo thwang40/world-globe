@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-rio",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2016_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+  ],
+  "claims": [
+    {
+      "text": "Rio de Janeiro hosted the 2016 Summer Olympics and the World Cup finals of 1950 and 2014 at the Maracanã.",
+      "url": "https://en.wikipedia.org/wiki/2016_Summer_Olympics"
+    },
+    {
+      "text": "The Maracanã was built for 1950, renovated for 2014, and hosted 2016 ceremonies. Barra and Deodoro were the other 2016 venue clusters.",
+      "url": "https://en.wikipedia.org/wiki/2016_Summer_Olympics"
+    },
+    {
+      "text": "Uruguay beat Brazil 2-1 in the decisive 1950 match. Germany beat Argentina 1-0 after extra time in the 2014 final.",
+      "url": "https://en.wikipedia.org/wiki/2016_Summer_Olympics"
+    },
+    {
+      "text": "Rio is the first South American city to host the Summer Olympics.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Rio de Janeiro hosted the 2016 Summer Olympics and the World Cup finals of 1950 and 2014 at the Maracanã.",
+      "zh": "里約熱內盧主辦 2016 年夏季奧運，並在馬拉卡納球場舉行 1950 與 2014 年世界盃決賽。"
+    },
+    "architecture": {
+      "en": "The Maracanã was built for 1950, renovated for 2014, and hosted 2016 ceremonies. Barra and Deodoro were the other 2016 venue clusters.",
+      "zh": "馬拉卡納為 1950 年興建，2014 年整修，並舉行 2016 年典禮。巴拉與德奧多羅是 2016 年另外兩個賽區。"
+    },
+    "moments": {
+      "en": "Uruguay beat Brazil 2-1 in the decisive 1950 match. Germany beat Argentina 1-0 after extra time in the 2014 final.",
+      "zh": "烏拉圭在 1950 年關鍵戰以 2 比 1 擊敗巴西。2014 年決賽德國在延長賽以 1 比 0 擊敗阿根廷。"
+    },
+    "homeTeam": {
+      "en": "Rio is the first South American city to host the Summer Olympics.",
+      "zh": "里約是南美洲第一座夏季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The Maracanã is in northern Rio, served by Maracanã station.",
+      "zh": "馬拉卡納位於里約北區，可搭馬拉卡納車站前往。"
+    }
+  },
+  "nameZh": "里約熱內盧"
+}

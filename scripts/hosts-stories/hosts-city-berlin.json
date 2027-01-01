@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-city-berlin",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1936_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Berlin hosted the 1936 Summer Olympics and later staged the 2006 World Cup final at the Olympiastadion.",
+      "url": "https://en.wikipedia.org/wiki/1936_Summer_Olympics"
+    },
+    {
+      "text": "The Olympiastadion was built for 1936 and renovated for the 2006 World Cup. Its roof and blue track remain civic landmarks.",
+      "url": "https://en.wikipedia.org/wiki/1936_Summer_Olympics"
+    },
+    {
+      "text": "Jesse Owens won four gold medals in Berlin in 1936. Italy beat France on penalties in the 2006 World Cup final.",
+      "url": "https://en.wikipedia.org/wiki/1936_Summer_Olympics"
+    },
+    {
+      "text": "Berlin appears on both the Olympic host list and the World Cup final venue list.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Berlin hosted the 1936 Summer Olympics and later staged the 2006 World Cup final at the Olympiastadion.",
+      "zh": "柏林主辦 1936 年夏季奧運，後來又在奧林匹克體育場舉行 2006 年世界盃決賽。"
+    },
+    "architecture": {
+      "en": "The Olympiastadion was built for 1936 and renovated for the 2006 World Cup. Its roof and blue track remain civic landmarks.",
+      "zh": "奧林匹克體育場為 1936 年興建，2006 年世界盃前整修，屋頂與藍色跑道仍是城市地標。"
+    },
+    "moments": {
+      "en": "Jesse Owens won four gold medals in Berlin in 1936. Italy beat France on penalties in the 2006 World Cup final.",
+      "zh": "傑西·歐文斯在 1936 年柏林奧運奪得四面金牌。義大利在 2006 年世界盃決賽以十二碼擊敗法國。"
+    },
+    "homeTeam": {
+      "en": "Berlin appears on both the Olympic host list and the World Cup final venue list.",
+      "zh": "柏林同時出現在奧運主辦城市與世界盃決賽場地名單。"
+    },
+    "visiting": {
+      "en": "The Olympiastadion is in Westend, reached by the U-Bahn Olympia-Stadion station.",
+      "zh": "奧林匹克體育場位於 Westend，可搭地鐵 Olympia-Stadion 站前往。"
+    }
+  },
+  "nameZh": "柏林"
+}

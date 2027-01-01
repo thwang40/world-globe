@@ -1,0 +1,47 @@
+{
+  "stadiumId": "hosts-city-st-louis",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
+    "https://en.wikipedia.org/wiki/1904_Summer_Olympics"
+  ],
+  "claims": [
+    {
+      "text": "The 1904 Games were moved from Chicago to St. Louis",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "St. Louis hosted the 1904 Summer Olympics",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "The 1904 Games opened on 1 July 1904",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    },
+    {
+      "text": "The Games coincided with the World's Fair",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Chicago was first awarded the 1904 Olympics, but the Games moved to St. Louis to coincide with the Louisiana Purchase Exposition. Competition ran from 1 July to 23 November 1904.",
+      "zh": "1904 年奧運原本交給芝加哥，後來為配合路易斯安那購地博覽會改到聖路易舉行。賽期從 1904 年 7 月 1 日延續到 11 月 23 日。"
+    },
+    "architecture": {
+      "en": "Francis Field on the Washington University campus served as the main stadium. The fairgrounds framed much of the sprawling programme.",
+      "zh": "華盛頓大學校園的弗朗西斯運動場是主要場館，博覽會場地則承載許多分散的比賽。"
+    },
+    "moments": {
+      "en": "The 1904 marathon became notorious for its heat, dust and disputed finish. The Games were the first Olympics held in the United States.",
+      "zh": "1904 年馬拉松因酷熱、塵土與爭議終點而惡名昭彰。這也是美國首次主辦奧運。"
+    },
+    "homeTeam": {
+      "en": "St. Louis remains the only Olympic host city in Missouri.",
+      "zh": "聖路易至今仍是密蘇里州唯一的奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "Francis Field is on the Washington University Danforth Campus in St. Louis.",
+      "zh": "弗朗西斯運動場位於聖路易的華盛頓大學丹福斯校園。"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-ven-bernabeu",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium",
+    "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+  ],
+  "claims": [
+    {
+      "text": "The Santiago Bernabéu hosted the 1982 World Cup final, where Italy beat West Germany 3-1.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The Real Madrid stadium was rebuilt again in the 2020s and is a candidate venue for the 2030 World Cup.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Paolo Rossi scored in the 1982 final as Italy won a third title.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Madrid is Spain's World Cup final city and a 2030 host city.",
+      "url": "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Santiago Bernabéu hosted the 1982 World Cup final, where Italy beat West Germany 3-1.",
+      "zh": "伯納烏球場舉行 1982 年世界盃決賽，義大利以 3 比 1 擊敗西德。"
+    },
+    "architecture": {
+      "en": "The Real Madrid stadium was rebuilt again in the 2020s and is a candidate venue for the 2030 World Cup.",
+      "zh": "這座皇家馬德里主場在 2020 年代再度改建，也是 2030 年世界盃候選場館。"
+    },
+    "moments": {
+      "en": "Paolo Rossi scored in the 1982 final as Italy won a third title.",
+      "zh": "保羅·羅西在 1982 年決賽進球，義大利第三度奪冠。"
+    },
+    "homeTeam": {
+      "en": "Madrid is Spain's World Cup final city and a 2030 host city.",
+      "zh": "馬德里是西班牙的世界盃決賽城市，也是 2030 年主辦城市。"
+    },
+    "visiting": {
+      "en": "The Bernabéu is on Paseo de la Castellana in northern Madrid.",
+      "zh": "伯納烏位於馬德里北方的卡斯蒂利亞大道。"
+    }
+  },
+  "nameZh": "伯納烏球場"
+}

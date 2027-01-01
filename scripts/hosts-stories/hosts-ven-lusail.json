@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-lusail",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Lusail_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Lusail Stadium hosted the 2022 World Cup final, where Argentina beat France on penalties after a 3-3 draw.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The stadium was built for the 2022 World Cup north of Doha. Final attendance was 88,966.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Lionel Messi won the World Cup with Argentina in Lusail.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Lusail is Qatar's World Cup final city.",
+      "url": "https://en.wikipedia.org/wiki/Lusail_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lusail Stadium hosted the 2022 World Cup final, where Argentina beat France on penalties after a 3-3 draw.",
+      "zh": "盧塞爾體育場舉行 2022 年世界盃決賽，阿根廷在 3 比 3 後以十二碼擊敗法國。"
+    },
+    "architecture": {
+      "en": "The stadium was built for the 2022 World Cup north of Doha. Final attendance was 88,966.",
+      "zh": "球場為 2022 年世界盃在杜哈北方興建，決賽觀眾人數為 88966 人。"
+    },
+    "moments": {
+      "en": "Lionel Messi won the World Cup with Argentina in Lusail.",
+      "zh": "梅西在盧塞爾隨阿根廷奪得世界盃。"
+    },
+    "homeTeam": {
+      "en": "Lusail is Qatar's World Cup final city.",
+      "zh": "盧塞爾是卡達的世界盃決賽城市。"
+    },
+    "visiting": {
+      "en": "Lusail is a planned city north of Doha, linked by metro.",
+      "zh": "盧塞爾是杜哈北方的規劃新城，有地鐵連接。"
+    }
+  },
+  "nameZh": "盧塞爾體育場"
+}

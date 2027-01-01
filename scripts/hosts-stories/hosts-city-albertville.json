@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-albertville",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1992_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Albertville hosted the 1992 Winter Olympics from 8 to 23 February.",
+      "url": "https://en.wikipedia.org/wiki/1992_Winter_Olympics"
+    },
+    {
+      "text": "Events spread across Savoie, including ski sites at Val d'Isère, Les Menuires and Méribel.",
+      "url": "https://en.wikipedia.org/wiki/1992_Winter_Olympics"
+    },
+    {
+      "text": "1992 was the last year the Winter and Summer Olympics were held in the same year.",
+      "url": "https://en.wikipedia.org/wiki/1992_Winter_Olympics"
+    },
+    {
+      "text": "Albertville is also listed among venues for the 2030 French Alps Games.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Albertville hosted the 1992 Winter Olympics from 8 to 23 February.",
+      "zh": "薩瓦山谷小鎮在 1992 年 2 月 8 日至 23 日舉行冬季奧運。"
+    },
+    "architecture": {
+      "en": "Events spread across Savoie, including ski sites at Val d'Isère, Les Menuires and Méribel.",
+      "zh": "賽事分散在薩瓦省，滑雪場包括瓦勒迪澤爾、Les Menuires 與梅里貝爾。"
+    },
+    "moments": {
+      "en": "1992 was the last year the Winter and Summer Olympics were held in the same year.",
+      "zh": "1992 年是冬季與夏季奧運同年舉行的最後一年。"
+    },
+    "homeTeam": {
+      "en": "Albertville is also listed among venues for the 2030 French Alps Games.",
+      "zh": "阿爾貝維爾也名列 2030 年法國阿爾卑斯冬奧場地。"
+    },
+    "visiting": {
+      "en": "The town is in the Tarentaise valley of Savoie.",
+      "zh": "小鎮位於薩瓦省塔朗泰斯河谷。"
+    }
+  },
+  "nameZh": "阿爾貝維爾"
+}

@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-city-rome",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1960_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Rome hosted the 1960 Summer Olympics and the World Cup finals of 1934 and 1990.",
+      "url": "https://en.wikipedia.org/wiki/1960_Summer_Olympics"
+    },
+    {
+      "text": "The 1960 Games used the Stadio Olimpico and reused ancient sites such as the Basilica of Maxentius for wrestling. The 1990 final was also at the Olimpico.",
+      "url": "https://en.wikipedia.org/wiki/1960_Summer_Olympics"
+    },
+    {
+      "text": "Italy beat Czechoslovakia 2-1 after extra time in the 1934 World Cup final in Rome. West Germany beat Argentina 1-0 in the 1990 final.",
+      "url": "https://en.wikipedia.org/wiki/1960_Summer_Olympics"
+    },
+    {
+      "text": "Rome is Italy's only Summer Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Rome hosted the 1960 Summer Olympics and the World Cup finals of 1934 and 1990.",
+      "zh": "羅馬主辦 1960 年夏季奧運，並舉行 1934 與 1990 年世界盃決賽。"
+    },
+    "architecture": {
+      "en": "The 1960 Games used the Stadio Olimpico and reused ancient sites such as the Basilica of Maxentius for wrestling. The 1990 final was also at the Olimpico.",
+      "zh": "1960 年奧運使用奧林匹克體育場，角力甚至借用古蹟馬克森提烏斯殿。1990 年世界盃決賽也在奧林匹克體育場舉行。"
+    },
+    "moments": {
+      "en": "Italy beat Czechoslovakia 2-1 after extra time in the 1934 World Cup final in Rome. West Germany beat Argentina 1-0 in the 1990 final.",
+      "zh": "義大利在 1934 年羅馬世界盃決賽延長賽以 2 比 1 擊敗捷克斯洛伐克。1990 年決賽西德以 1 比 0 擊敗阿根廷。"
+    },
+    "homeTeam": {
+      "en": "Rome is Italy's only Summer Olympic host city.",
+      "zh": "羅馬是義大利唯一的夏季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The Stadio Olimpico is in the Foro Italico complex north of central Rome.",
+      "zh": "奧林匹克體育場位於羅馬市中心北方的意大利論壇園區。"
+    }
+  },
+  "nameZh": "羅馬"
+}

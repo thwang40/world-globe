@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-nagano",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1998_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Nagano hosted the 1998 Winter Olympics from 7 to 22 February.",
+      "url": "https://en.wikipedia.org/wiki/1998_Winter_Olympics"
+    },
+    {
+      "text": "The M-Wave speed-skating hall and Hakuba ski venues served the mountain prefecture.",
+      "url": "https://en.wikipedia.org/wiki/1998_Winter_Olympics"
+    },
+    {
+      "text": "NHL players competed in Olympic ice hockey for the first time in Nagano.",
+      "url": "https://en.wikipedia.org/wiki/1998_Winter_Olympics"
+    },
+    {
+      "text": "Nagano was Japan's second Winter Olympic host after Sapporo.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Nagano hosted the 1998 Winter Olympics from 7 to 22 February.",
+      "zh": "本州中部山城在 1998 年 2 月 7 日至 22 日舉行冬季奧運。"
+    },
+    "architecture": {
+      "en": "The M-Wave speed-skating hall and Hakuba ski venues served the mountain prefecture.",
+      "zh": "M-Wave 競速滑冰館與白馬滑雪場服務這個山地縣。"
+    },
+    "moments": {
+      "en": "NHL players competed in Olympic ice hockey for the first time in Nagano.",
+      "zh": "NHL 球員在長野首次參加奧運冰球。"
+    },
+    "homeTeam": {
+      "en": "Nagano was Japan's second Winter Olympic host after Sapporo.",
+      "zh": "長野是繼札幌之後日本第二座冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The city is in central Honshu, reached by shinkansen from Tokyo.",
+      "zh": "城市位於本州中部，可從東京搭新幹線前往。"
+    }
+  },
+  "nameZh": "長野"
+}

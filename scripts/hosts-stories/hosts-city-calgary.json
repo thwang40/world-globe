@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-calgary",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1988_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Calgary hosted the 1988 Winter Olympics from 13 to 28 February.",
+      "url": "https://en.wikipedia.org/wiki/1988_Winter_Olympics"
+    },
+    {
+      "text": "The Olympic Oval on the University of Calgary campus hosted speed skating. Ski events used Nakiska at Kananaskis.",
+      "url": "https://en.wikipedia.org/wiki/1988_Winter_Olympics"
+    },
+    {
+      "text": "The 1988 Games were the first Winter Olympics scheduled for 16 days.",
+      "url": "https://en.wikipedia.org/wiki/1988_Winter_Olympics"
+    },
+    {
+      "text": "Calgary was Canada's first Winter Olympic host.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Calgary hosted the 1988 Winter Olympics from 13 to 28 February.",
+      "zh": "亞伯達草原城市在 1988 年 2 月 13 日至 28 日舉行冬季奧運。"
+    },
+    "architecture": {
+      "en": "The Olympic Oval on the University of Calgary campus hosted speed skating. Ski events used Nakiska at Kananaskis.",
+      "zh": "卡加利大學的奧運橢圓館舉行競速滑冰，滑雪則在卡納納斯基斯的 Nakiska。"
+    },
+    "moments": {
+      "en": "The 1988 Games were the first Winter Olympics scheduled for 16 days.",
+      "zh": "1988 年冬奧是首屆排定 16 天賽期的冬季奧運。"
+    },
+    "homeTeam": {
+      "en": "Calgary was Canada's first Winter Olympic host.",
+      "zh": "卡加利是加拿大第一座冬季奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "The city sits on the edge of the Canadian Rockies in Alberta.",
+      "zh": "城市位於亞伯達省加拿大洛磯山脈邊緣。"
+    }
+  },
+  "nameZh": "卡加利"
+}

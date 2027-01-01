@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-soccer-city",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/FNB_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Soccer City hosted the 2010 World Cup final, where Spain beat the Netherlands 1-0 after extra time.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The Johannesburg stadium, also called FNB Stadium, was rebuilt for 2010 with a calabash-inspired shell.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Andrés Iniesta scored the winning goal in extra time. The 2010 tournament was the first World Cup in Africa.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Johannesburg is South Africa's World Cup final city.",
+      "url": "https://en.wikipedia.org/wiki/FNB_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Soccer City hosted the 2010 World Cup final, where Spain beat the Netherlands 1-0 after extra time.",
+      "zh": "足球城體育場舉行 2010 年世界盃決賽，西班牙在延長賽以 1 比 0 擊敗荷蘭。"
+    },
+    "architecture": {
+      "en": "The Johannesburg stadium, also called FNB Stadium, was rebuilt for 2010 with a calabash-inspired shell.",
+      "zh": "這座位於約翰尼斯堡、又稱 FNB 體育場的場館為 2010 年重建，外觀靈感來自葫蘆。"
+    },
+    "moments": {
+      "en": "Andrés Iniesta scored the winning goal in extra time. The 2010 tournament was the first World Cup in Africa.",
+      "zh": "伊涅斯塔在延長賽攻進致勝球。2010 年是非洲首次主辦世界盃。"
+    },
+    "homeTeam": {
+      "en": "Johannesburg is South Africa's World Cup final city.",
+      "zh": "約翰尼斯堡是南非的世界盃決賽城市。"
+    },
+    "visiting": {
+      "en": "Soccer City is in Soweto, south-west of central Johannesburg.",
+      "zh": "足球城位於約翰尼斯堡市中心西南的索韋托。"
+    }
+  },
+  "nameZh": "足球城體育場"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-brisbane",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2032_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Brisbane is scheduled to host the 2032 Summer Olympics from 23 July to 8 August 2032.",
+      "url": "https://en.wikipedia.org/wiki/2032_Summer_Olympics"
+    },
+    {
+      "text": "A new Brisbane Stadium is planned as the main venue, with events also in Melbourne and Sydney.",
+      "url": "https://en.wikipedia.org/wiki/2032_Summer_Olympics"
+    },
+    {
+      "text": "The IOC Session in Tokyo approved Brisbane on 21 July 2021. The Games will fall in Brisbane's winter.",
+      "url": "https://en.wikipedia.org/wiki/2032_Summer_Olympics"
+    },
+    {
+      "text": "Brisbane will be Australia's third Olympic host city.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Brisbane is scheduled to host the 2032 Summer Olympics from 23 July to 8 August 2032.",
+      "zh": "布里斯本預定於 2032 年 7 月 23 日至 8 月 8 日主辦夏季奧運。"
+    },
+    "architecture": {
+      "en": "A new Brisbane Stadium is planned as the main venue, with events also in Melbourne and Sydney.",
+      "zh": "新的布里斯本體育場預定作為主場館，墨爾本與雪梨也會承辦部分項目。"
+    },
+    "moments": {
+      "en": "The IOC Session in Tokyo approved Brisbane on 21 July 2021. The Games will fall in Brisbane's winter.",
+      "zh": "國際奧委會於 2021 年 7 月 21 日在東京全會通過布里斯本主辦。賽期落在布里斯本的冬季。"
+    },
+    "homeTeam": {
+      "en": "Brisbane will be Australia's third Olympic host city.",
+      "zh": "布里斯本將成為澳洲第三座奧運主辦城市。"
+    },
+    "visiting": {
+      "en": "Venue plans centre on Brisbane, with extra Queensland sites still being confirmed.",
+      "zh": "場館規劃以布里斯本為核心，昆士蘭其他場地仍在確認。"
+    }
+  },
+  "nameZh": "布里斯本"
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-ven-nacional-santiago",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "https://en.wikipedia.org/wiki/Estadio_Nacional_Julio_Mart%C3%ADnez_Pr%C3%A1danos"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Nacional in Santiago hosted the 1962 World Cup final, where Brazil beat Czechoslovakia 3-1.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "The national stadium is Chile's largest football ground. Final attendance was listed at 68,679.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Brazil retained the World Cup in 1962 after winning in 1958.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    },
+    {
+      "text": "Santiago is Chile's World Cup host city.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Nacional_Julio_Mart%C3%ADnez_Pr%C3%A1danos"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Nacional in Santiago hosted the 1962 World Cup final, where Brazil beat Czechoslovakia 3-1.",
+      "zh": "聖地牙哥的智利國家體育場舉行 1962 年世界盃決賽，巴西以 3 比 1 擊敗捷克斯洛伐克。"
+    },
+    "architecture": {
+      "en": "The national stadium is Chile's largest football ground. Final attendance was listed at 68,679.",
+      "zh": "國家體育場是智利最大的足球場，決賽觀眾人數紀錄為 68679 人。"
+    },
+    "moments": {
+      "en": "Brazil retained the World Cup in 1962 after winning in 1958.",
+      "zh": "巴西在 1958 年奪冠後，於 1962 年成功衛冕。"
+    },
+    "homeTeam": {
+      "en": "Santiago is Chile's World Cup host city.",
+      "zh": "聖地牙哥是智利的世界盃主辦城市。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Ñuñoa district of Santiago.",
+      "zh": "球場位於聖地牙哥的紐尼亞區。"
+    }
+  },
+  "nameZh": "智利國家體育場"
+}

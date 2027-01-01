@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-st-moritz",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1948_Winter_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "St. Moritz hosted the Winter Olympics in 1928 and 1948.",
+      "url": "https://en.wikipedia.org/wiki/1948_Winter_Olympics"
+    },
+    {
+      "text": "The resort used its frozen lake, bobsleigh run and ski slopes rather than a single stadium.",
+      "url": "https://en.wikipedia.org/wiki/1948_Winter_Olympics"
+    },
+    {
+      "text": "The 1948 Games were the first Olympics after the Second World War.",
+      "url": "https://en.wikipedia.org/wiki/1948_Winter_Olympics"
+    },
+    {
+      "text": "The Swiss resort remains one of the few Winter hosts chosen twice by the IOC.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "St. Moritz hosted the Winter Olympics in 1928 and 1948.",
+      "zh": "聖莫里茲在 1928 與 1948 年主辦冬季奧運。"
+    },
+    "architecture": {
+      "en": "The resort used its frozen lake, bobsleigh run and ski slopes rather than a single stadium.",
+      "zh": "度假地使用結冰湖面、雪車道與滑雪坡，而非單一體育場。"
+    },
+    "moments": {
+      "en": "The 1948 Games were the first Olympics after the Second World War.",
+      "zh": "1948 年冬奧是第二次世界大戰後的首屆奧運。"
+    },
+    "homeTeam": {
+      "en": "The Swiss resort remains one of the few Winter hosts chosen twice by the IOC.",
+      "zh": "這座瑞士度假地仍是少數兩度獲國際奧委會選中的冬季主辦地。"
+    },
+    "visiting": {
+      "en": "The resort is in Switzerland's Engadin valley in Graubünden.",
+      "zh": "度假地位於瑞士格勞賓登州的恩加丁山谷。"
+    }
+  },
+  "nameZh": "聖莫里茲"
+}

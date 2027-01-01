@@ -1,0 +1,49 @@
+{
+  "stadiumId": "hosts-city-seoul",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1988_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts",
+    "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+  ],
+  "claims": [
+    {
+      "text": "Seoul hosted the 1988 Summer Olympics and co-hosted the 2002 World Cup with Japan.",
+      "url": "https://en.wikipedia.org/wiki/1988_Summer_Olympics"
+    },
+    {
+      "text": "Seoul Olympic Stadium in Jamsil was the 1988 main venue. Seoul World Cup Stadium hosted 2002 matches in the capital.",
+      "url": "https://en.wikipedia.org/wiki/1988_Summer_Olympics"
+    },
+    {
+      "text": "The 1988 Games brought a wide field after the boycotts of 1980 and 1984. South Korea reached the 2002 semi-finals.",
+      "url": "https://en.wikipedia.org/wiki/1988_Summer_Olympics"
+    },
+    {
+      "text": "The Korean capital remains the country's political and sporting centre for global events.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Seoul hosted the 1988 Summer Olympics and co-hosted the 2002 World Cup with Japan.",
+      "zh": "首爾主辦 1988 年夏季奧運，並與日本共同主辦 2002 年世界盃。"
+    },
+    "architecture": {
+      "en": "Seoul Olympic Stadium in Jamsil was the 1988 main venue. Seoul World Cup Stadium hosted 2002 matches in the capital.",
+      "zh": "蠶室的首爾奧林匹克運動場是 1988 年主場館，首爾世界盃競技場則承辦 2002 年首都賽事。"
+    },
+    "moments": {
+      "en": "The 1988 Games brought a wide field after the boycotts of 1980 and 1984. South Korea reached the 2002 semi-finals.",
+      "zh": "1988 年奧運在 1980 與 1984 年抵制之後迎來較完整的參賽陣容。南韓在 2002 年世界盃打進四強。"
+    },
+    "homeTeam": {
+      "en": "The Korean capital remains the country's political and sporting centre for global events.",
+      "zh": "這座南韓首都仍是該國舉辦全球賽事的政治與體育中心。"
+    },
+    "visiting": {
+      "en": "Jamsil Sports Complex is on Seoul Metro Line 2.",
+      "zh": "蠶室綜合運動場位於首爾地鐵 2 號線。"
+    }
+  },
+  "nameZh": "首爾"
+}

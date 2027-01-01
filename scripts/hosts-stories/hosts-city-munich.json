@@ -1,0 +1,48 @@
+{
+  "stadiumId": "hosts-city-munich",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1972_Summer_Olympics",
+    "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+  ],
+  "claims": [
+    {
+      "text": "Munich hosted the 1972 Summer Olympics and the 1974 World Cup final at the Olympiastadion.",
+      "url": "https://en.wikipedia.org/wiki/1972_Summer_Olympics"
+    },
+    {
+      "text": "Frei Otto's tented roof covers the Olympic Park stadium, hall and pool. The same stadium hosted the 1974 final.",
+      "url": "https://en.wikipedia.org/wiki/1972_Summer_Olympics"
+    },
+    {
+      "text": "The Munich massacre interrupted the 1972 Games. West Germany beat the Netherlands 2-1 in the 1974 World Cup final.",
+      "url": "https://en.wikipedia.org/wiki/1972_Summer_Olympics"
+    },
+    {
+      "text": "West Germany used Munich as a showcase capital of Bavarian sport across two major tournaments.",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Munich hosted the 1972 Summer Olympics and the 1974 World Cup final at the Olympiastadion.",
+      "zh": "慕尼黑主辦 1972 年夏季奧運，並在奧林匹克體育場舉行 1974 年世界盃決賽。"
+    },
+    "architecture": {
+      "en": "Frei Otto's tented roof covers the Olympic Park stadium, hall and pool. The same stadium hosted the 1974 final.",
+      "zh": "弗賴·奧托的帳篷屋頂覆蓋奧林匹克公園的體育場、體育館與泳池，1974 年決賽也在此舉行。"
+    },
+    "moments": {
+      "en": "The Munich massacre interrupted the 1972 Games. West Germany beat the Netherlands 2-1 in the 1974 World Cup final.",
+      "zh": "慕尼黑慘案打斷 1972 年奧運。1974 年世界盃決賽西德以 2 比 1 擊敗荷蘭。"
+    },
+    "homeTeam": {
+      "en": "West Germany used Munich as a showcase capital of Bavarian sport across two major tournaments.",
+      "zh": "西德把慕尼黑當作巴伐利亞體育的展示舞台，連續承辦兩項大賽。"
+    },
+    "visiting": {
+      "en": "Olympiapark is in northern Munich and is served by the U-Bahn Olympiazentrum.",
+      "zh": "奧林匹克公園位於慕尼黑北方，可搭地鐵 Olympiazentrum 前往。"
+    }
+  },
+  "nameZh": "慕尼黑"
+}
