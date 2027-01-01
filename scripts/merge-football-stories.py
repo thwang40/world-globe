@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Merge per-venue football story JSON into public/data/football.json (partial OK)."""
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -194,6 +195,40 @@ def load_story(stadium_id: str):
     return flatten_story_sections(nested)
 
 
+TOR_TO_CITY = {"託盧卡": "托盧卡", "託雷翁": "托雷翁"}
+
+
+def _apply_tor_to(text: str) -> str:
+    for old, new in TOR_TO_CITY.items():
+        text = text.replace(old, new)
+    return text
+
+
+def _replace_qiuhui_in_zh(text: str) -> str:
+    if not text:
+        return text
+    for old, new in (
+        ("高爾夫球會", "高爾夫俱樂部"),
+        ("足球會", "足球俱樂部"),
+        ("排球會", "排球俱樂部"),
+        ("職業球會", "職業俱樂部"),
+        ("教區球會", "教區俱樂部"),
+        ("當地球會", "當地俱樂部"),
+        ("小球會", "小型俱樂部"),
+        ("兩家球會", "兩家俱樂部"),
+        ("兩球會", "兩家俱樂部"),
+        ("球會", "俱樂部"),
+    ):
+        text = text.replace(old, new)
+    return text
+
+
+def _normalize_detail_zh_qiuhui(detail: dict) -> None:
+    for key, val in list(detail.items()):
+        if key.endswith("Zh") and isinstance(val, str):
+            detail[key] = _replace_qiuhui_in_zh(_apply_tor_to(val))
+
+
 def sync_name_zh_from_labels(stadiums: list[dict]) -> None:
     if not LABELS_PATH.exists():
         return
@@ -204,6 +239,46 @@ def sync_name_zh_from_labels(stadiums: list[dict]) -> None:
             stadium["name"] = row["name"]
         if row.get("nameZh"):
             stadium["nameZh"] = row["nameZh"]
+        if row.get("city"):
+            stadium["city"] = row["city"]
+        if row.get("cityZh"):
+            stadium["cityZh"] = _apply_tor_to(row["cityZh"])
+
+
+def _zh_has_cjk(text: str) -> bool:
+    return bool(re.search(r"[\u4e00-\u9fff]", text or ""))
+
+
+def intro_zh_from_detail(stadium: dict) -> str:
+    detail = stadium.get("detail") or {}
+    hist = (detail.get("historyZh") or "").strip()
+    if not hist:
+        return ""
+    parts = re.split(r"(?<=[。！？])", hist)
+    out = ""
+    for part in parts:
+        part = part.strip()
+        if not part:
+            continue
+        out += part
+        if len(out) >= 100 or out.count("。") >= 2:
+            break
+    return (out or hist[:140]).strip()
+
+
+def sync_intro_zh_from_detail(stadiums: list[dict]) -> None:
+    """Card 繁中摘要：有 sourced detail 時以 historyZh 開頭句取代英文 wiki 摘要。"""
+    for stadium in stadiums:
+        if not stadium.get("detail"):
+            continue
+        intro_zh = (stadium.get("introZh") or "").strip()
+        intro_en = (stadium.get("introEn") or "").strip()
+        if _zh_has_cjk(intro_zh) and intro_zh != intro_en:
+            stadium["introZh"] = _replace_qiuhui_in_zh(_apply_tor_to(intro_zh))
+            continue
+        derived = intro_zh_from_detail(stadium)
+        if derived:
+            stadium["introZh"] = _replace_qiuhui_in_zh(_apply_tor_to(derived))
 
 
 def load_name_zh_overrides() -> dict:
@@ -280,6 +355,11 @@ def main():
         payload = json.loads(OUT.read_text(encoding="utf-8"))
         stadiums = payload.get("stadiums") or []
         sync_name_zh_from_labels(stadiums)
+        apply_fact_overrides(stadiums)
+        sync_intro_zh_from_detail(stadiums)
+        for stadium in stadiums:
+            if stadium.get("detail"):
+                _normalize_detail_zh_qiuhui(stadium["detail"])
         assert_football_stadium_name_zh_catalog(stadiums)
         validate_football_stories(stadiums)
         n = sum(1 for s in payload["stadiums"] if s.get("detail"))
@@ -302,9 +382,11 @@ def main():
         stadium.pop("fullStory", None)
         raw = load_story_raw(stadium["id"])
         stadium["detail"] = load_story(stadium["id"])
+        _normalize_detail_zh_qiuhui(stadium["detail"])
         apply_story_name_zh(stadium, raw)
         merged += 1
     sync_name_zh_from_labels(payload["stadiums"])
+    sync_intro_zh_from_detail(payload["stadiums"])
     reconcile_intro_capacity(payload["stadiums"])
     assert_football_stadium_name_zh_catalog(payload["stadiums"])
     validate_football_stories(payload["stadiums"])

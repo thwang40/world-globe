@@ -1,0 +1,51 @@
+{
+  "stadiumId": "tennis-ven-pala-alpitour",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pala_Alpitour",
+    "https://en.wikipedia.org/wiki/ATP_Finals"
+  ],
+  "claims": [
+    {
+      "text": "Pala Alpitour opened beside Turin's Olympic Park in 2014",
+      "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"
+    },
+    {
+      "text": "The Nitto ATP Finals moved from London's O2 to Turin in 2021",
+      "url": "https://en.wikipedia.org/wiki/ATP_Finals"
+    },
+    {
+      "text": "Center Court seats about 12,572 for indoor hard courts",
+      "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"
+    },
+    {
+      "text": "The top eight singles players compete in round-robin groups before knockouts",
+      "url": "https://en.wikipedia.org/wiki/ATP_Finals"
+    },
+    {
+      "text": "The arena hosted events during the 2006 Winter Olympics nearby",
+      "url": "https://en.wikipedia.org/wiki/Pala_Alpitour"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Turin’s Pala Alpitour debuted in 2014 as a multipurpose indoor arena beside Olympic Park venues from the 2006 Winter Games. The ATP shifted its season-ending Nitto Finals from London’s O2 in 2021, trading Thames skyline for Alpine approaches and Fiat-era industrial renewal. November now brings round-robin drama on indoor hard courts that crown the year’s points leader.",
+      "zh": "2014年都靈阿爾卑斯宮在冬奥公園旁啟用，承接綜合室內活動。2021年ATP年終總決賽自倫敦O2移師都靈，泰晤士天際線換成阿爾卑斯山口與菲亞特工業更新。十一月的室內硬地循環賽決定年度積分王。"
+    },
+    "architecture": {
+      "en": "Steeply raked seating wraps a convertible hardwood floor that crews overlay with blue Plexicushion for tennis. Acoustic panels tame crowd noise when Italian football fans trade the space for concerts. Player lounges sit underground with direct bus tunnels to Lingotto hotels.",
+      "zh": "陡坡看台環繞可轉換木地板，工程隊覆蓋藍色硬地供網球使用。隔音板在演唱會或足球活動時壓低噪音。選手休息室位於地下，巴士隧道直達靈格托酒店區。"
+    },
+    "moments": {
+      "en": "Novak Djokovic extended his ATP Finals trophy count after the Turin move, threading round-robin escapes into title runs. Stefan Edberg-era indoor classics in New York or Hanover set the template this arena now hosts. Jannik Sinner’s local support turned November week into a national television event across Italy.",
+      "zh": "喬科維奇遷都後續寫年終賽冠軍紀錄，循環賽險境仍能突圍奪冠。埃德伯格年代在紐約或漢諾威的室內經典為此館樹立範本。揚尼克·辛納的家鄉助威讓十一月成為義大利電視盛事。"
+    },
+    "homeTeam": {
+      "en": "The ATP Finals are held at the Inalpi Arena (Pala Alpitour) in Turin.",
+      "zh": "ATP年終總決賽在都靈的伊納爾皮競技場（原帕拉峰競技場）舉行。"
+    },
+    "visiting": {
+      "en": "Turin Porta Susa station links high-speed rail to the Santa Rita area near the arena.",
+      "zh": "都靈波塔蘇薩站以高鐵連結競技場附近的聖麗塔一帶。"
+    }
+  }
+}

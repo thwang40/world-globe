@@ -1,0 +1,51 @@
+{
+  "stadiumId": "tennis-ven-iga-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/IGA_Stadium",
+    "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+  ],
+  "claims": [
+    {
+      "text": "IGA Stadium opened in Montreal's Jarry Park in 1996",
+      "url": "https://en.wikipedia.org/wiki/IGA_Stadium"
+    },
+    {
+      "text": "The stadium seats about 11,215 under a retractable roof added later",
+      "url": "https://en.wikipedia.org/wiki/IGA_Stadium"
+    },
+    {
+      "text": "Montreal hosts the WTA 1000 Canadian Open in alternate years with Toronto",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+    },
+    {
+      "text": "The venue replaced an older clay-focused site at Jarry Park",
+      "url": "https://en.wikipedia.org/wiki/IGA_Stadium"
+    },
+    {
+      "text": "Bianca Andreescu won the 2019 title weeks before her US Open breakthrough",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Montreal’s Jarry Park traded its 1960s clay bowl for the roofed IGA Stadium in 1996, keeping Quebec’s turn on the Canada-wide Masters/WTA 1000 rotation. Even-numbered summers now bring the women’s super-week while Toronto hosts ATP in those years. Bilingual crowds and festival food trucks give the stop a distinct Francophone flavor on DecoTurf.",
+      "zh": "1996年蒙特婁賈里公園以帶開頂的IGA體育場取代1960年代紅土碗，維持加拿大輪值賽制中魁北克的一棒。偶數年夏季女子一千分週在此舉行，多倫多則承接同期男子賽。法英雙語球迷與餐車嘉年華，讓硬地週有濃厚法式風情。"
+    },
+    "architecture": {
+      "en": "The cantilevered roof shades baselines while steep seating hugs the alleys for intimate sightlines. Outer courts sprawl on the island park’s lawns beside community tennis clubs. A broadcast compound sits near rue Faillon with views toward Olympic Stadium’s tower.",
+      "zh": "挑簷屋頂遮護底線，陡坡看台貼近邊線視野親密。外圍球場散布公園草坪，毗鄰社區俱樂部。轉播區靠近法永街，可遠眺奧林匹克塔。"
+    },
+    "moments": {
+      "en": "Bianca Andreescu’s 2019 title run electrified Montreal before she conquered Flushing Meadows. Rafael Nadal grinded out three-set finals when the men’s draw rotated here. Serena Williams collected multiple crowns here during summer hard-court peaks.",
+      "zh": "2019年安德列斯庫在家鄉夺冠，為隨後美網冠軍鋪路。納達爾在男子輪值年也曾在此苦戰三盤決賽。瑟琳娜·威廉絲也在夏季硬地高峰期多次捧杯。"
+    },
+    "homeTeam": {
+      "en": "Tennis Canada stages the National Bank Open (WTA) at IGA Stadium in Parc Jarry, Montreal.",
+      "zh": "加拿大網球協會在蒙特婁賈里公園的IGA體育場主辦國家銀行公開賽（WTA）。"
+    },
+    "visiting": {
+      "en": "Montreal Metro Lines 1 and 5 stop at Jean-Talon and Jarry stations near Parc Jarry.",
+      "zh": "蒙特婁地鐵一號與五號線於讓—塔隆與賈里站停靠賈里公園附近。"
+    }
+  }
+}

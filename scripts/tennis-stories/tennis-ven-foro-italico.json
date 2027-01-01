@@ -1,0 +1,51 @@
+{
+  "stadiumId": "tennis-ven-foro-italico",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Foro_Italico",
+    "https://en.wikipedia.org/wiki/Italian_Open_(tennis)"
+  ],
+  "claims": [
+    {
+      "text": "Campo Centrale at Foro Italico opened in 1930",
+      "url": "https://en.wikipedia.org/wiki/Foro_Italico"
+    },
+    {
+      "text": "The Italian Open is an ATP Masters 1000 and WTA 1000 clay tournament each May",
+      "url": "https://en.wikipedia.org/wiki/Italian_Open_(tennis)"
+    },
+    {
+      "text": "Marble statues and fascist-era mosaics surround the tennis campus",
+      "url": "https://en.wikipedia.org/wiki/Foro_Italico"
+    },
+    {
+      "text": "Rafael Nadal won ten Rome singles titles on the slow clay",
+      "url": "https://en.wikipedia.org/wiki/Italian_Open_(tennis)"
+    },
+    {
+      "text": "The complex lies north of Vatican City along the Tiber River",
+      "url": "https://en.wikipedia.org/wiki/Foro_Italico"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mussolini’s sports city project unveiled Foro Italico in the 1930s with marble obelisks and outdoor arenas that later hosted Italy’s biggest clay Masters. The Internazionali BNL d’Italia became a combined ATP and WTA 1000 stop, testing patience on dirt that plays slower than Madrid. Roman spring weather swings from sunburn to chill rains that slick the red rectangles.",
+      "zh": "1930年代法西斯體育城計畫建成義大利論壇網球中心，大理石方尖碑與戶外球場後來承辦義大利最大紅土大師賽。羅馬公開賽成為男女合辦一千分週，土場比馬德里更黏。春天天氣忽曬忽雨，紅土被淋後球速驟變。"
+    },
+    "architecture": {
+      "en": "Campo Centrale seats about 10,900 with steep tiers beneath the Stadio del Tennis façade. Athlete statues flank staircases, and bright clay contrasts with whitewashed concourses. Practice courts nestle behind pine trees where whispering winds can still delay serves.",
+      "zh": "中央球場約一萬零九百席，陡坡看台毗鄰網球場立面。階梯兩側矗立選手雕像，亮紅土襯白牆。松樹後的練習場偶有微風干擾發球。"
+    },
+    "moments": {
+      "en": "Novak Djokovic staged three-hour finals with Nadal before Rome became another chapter in their clay trilogy. Iga Swiatek’s 2023 title streak showcased modern heavy topspin on Rome’s dust. Djokovic’s 2019 championship extended his spring clay momentum through another best-of-three final week.",
+      "zh": "喬科維奇與納達爾曾在羅馬上演三小時決賽，延續紅土三部曲。伊加·斯維雅特克2023年連勝凸顯現代上旋在羅馬塵土上的威力。2019年喬科維奇在這裡封王，延續春季紅土勢頭。"
+    },
+    "homeTeam": {
+      "en": "The Italian Tennis and Padel Federation stages the Internazionali BNL d'Italia at Foro Italico.",
+      "zh": "義大利網球與板式網球總會在羅馬福羅·伊塔利科主辦義大利公開賽。"
+    },
+    "visiting": {
+      "en": "Rome tram Line 2 serves the Mancini stop beside the Foro Italico complex.",
+      "zh": "羅馬電車二號線於曼奇尼站停靠福羅·伊塔利科園區旁。"
+    }
+  }
+}

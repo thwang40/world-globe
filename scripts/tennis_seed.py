@@ -724,7 +724,7 @@ VENUES = {
     },
     "tennis-ven-plenitude-arena": {
         "name": "Plenitude Arena",
-        "nameZh": "Plenitude競技場",
+        "nameZh": "巴黎拉德芳斯競技場",
         "wiki": "Paris La Défense Arena",
         "lat": 48.8950,
         "lng": 2.2297,

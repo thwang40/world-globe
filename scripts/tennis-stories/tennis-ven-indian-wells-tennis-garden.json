@@ -1,0 +1,51 @@
+{
+  "stadiumId": "tennis-ven-indian-wells-tennis-garden",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden",
+    "https://en.wikipedia.org/wiki/Indian_Wells_Open"
+  ],
+  "claims": [
+    {
+      "text": "Indian Wells Tennis Garden opened in 2000 for the combined ATP and WTA event",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"
+    },
+    {
+      "text": "Stadium 1 seats approximately 16,100 with steep desert sightlines",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"
+    },
+    {
+      "text": "The tournament is a Masters 1000 on the ATP and WTA 1000 tier",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Open"
+    },
+    {
+      "text": "More than two dozen match courts surround the two main stadiums",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"
+    },
+    {
+      "text": "The venue sits in Riverside County's Coachella Valley desert climate",
+      "url": "https://en.wikipedia.org/wiki/Indian_Wells_Tennis_Garden"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Charlie Pasarell’s vision moved the desert stop from a modest hotel site into a 2000 campus that now draws one of tennis’s largest weekly attendances. Indian Wells became a combined ATP and WTA showcase each March, pairing hard courts with celebrity galleries and music stages. The Tennis Garden upgrades keep pace with broadcast demands while preserving palm-lined practice rows.",
+      "zh": "帕薩雷爾推動賽事在2000年遷入印第安威爾斯網球園，三月男女合辦站成為全球觀賽人數前列的硬地盛會。棕櫚夾道的練習場與主舞台音樂，讓印第安威爾斯有嘉年華味。園區持續翻新以符合轉播規格，同時保留熟悉沙漠氛圍。"
+    },
+    "architecture": {
+      "en": "Stadium 1’s cantilevered roof shades upper rows while Stadium 2 offers a more intimate secondary bowl. Hard courts radiate from central plazas with giant screens for overflow crowds. Desert sun drives most matches to afternoon shade or evening sessions under lights along Washington Street.",
+      "zh": "一號球場挑簷屋頂為上層看台遮陽，二號球場則較親密。硬地場以廣場為心向外放射，巨型螢幕服務無座觀眾。沙漠日照使多數比賽安排在午後陰影或華盛頓街燈光夜場。"
+    },
+    "moments": {
+      "en": "Roger Federer tied Novak Djokovic with five Indian Wells titles during the desert’s California swing peak. Serena Williams battled through boos in 2001 before later lifting multiple trophies. Rafael Nadal’s 2007 teenage duel with Novak Djokovic foreshadowed a rivalry that would define hard-court seasons.",
+      "zh": "費德勒與喬科維奇各五次奪冠，寫下加州春季硬地傳奇。2001年瑟琳娜·威廉絲在噓聲中挺進，日後多次捧杯。2007年少年納達爾對喬科維奇的對決，預告了硬地賽季的長期對抗。"
+    },
+    "homeTeam": {
+      "en": "The BNP Paribas Open (ATP and WTA) is staged at the Indian Wells Tennis Garden.",
+      "zh": "BNP Paribas Open（ATP與WTA）在印第安威爾斯網球園舉行。"
+    },
+    "visiting": {
+      "en": "The venue lies in Indian Wells, California, about 30 km southeast of Palm Springs International Airport.",
+      "zh": "場館位於加利福尼亞印第安威爾斯，約在棕櫚泉國際機場東南三十公里。"
+    }
+  }
+}

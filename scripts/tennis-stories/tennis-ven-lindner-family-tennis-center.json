@@ -1,0 +1,51 @@
+{
+  "stadiumId": "tennis-ven-lindner-family-tennis-center",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center",
+    "https://en.wikipedia.org/wiki/Cincinnati_Open"
+  ],
+  "claims": [
+    {
+      "text": "The Lindner Family Tennis Center opened in Mason, Ohio in 1979",
+      "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"
+    },
+    {
+      "text": "Center Court seats about 11,400 for the Cincinnati Open",
+      "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"
+    },
+    {
+      "text": "The tournament is a Masters 1000 and WTA 1000 hard-court stop two weeks before the US Open",
+      "url": "https://en.wikipedia.org/wiki/Cincinnati_Open"
+    },
+    {
+      "text": "Seven match courts plus five practice courts spread across suburban campus lawns",
+      "url": "https://en.wikipedia.org/wiki/Lindner_Family_Tennis_Center"
+    },
+    {
+      "text": "The event was founded in 1899 and became an ATP Masters stop in the Open Era",
+      "url": "https://en.wikipedia.org/wiki/Cincinnati_Open"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Cincinnati’s Western & Southern Open moved to a dedicated Mason campus in 1979, giving the Midwest a permanent hard-court Masters home amid corporate sponsors from regional banks. The draw now combines ATP and WTA weeks each August, serving as the final tune-up before Flushing Meadows. Heat indexes routinely pass ninety degrees, earning the nickname \"Fifth Slam\" for draw strength.",
+      "zh": "1979年辛辛那提賽遷入林德納家族網球中心，讓中西部擁有常設硬地大師基地，地區銀行長年贊助。八月男女合辦週成為美網前最後磨槍站，常與九十華氏濕熱氣溫相伴，頂尖籤表也赢得「第五大滿貫」稱號。"
+    },
+    "architecture": {
+      "en": "Center Court anchors a radial layout of outer stadiums named for local benefactors, all on Decoturf-style acrylic. Covered walkways between courts shield queues during thunderstorms that sweep across southwestern Ohio. A separate player building hides behind berms so practice courts stay visible to fans with grounds badges.",
+      "zh": "中央球場為核心，外圍紀念冠名小場環繞，鋪設DecoTurf壓克力硬地。有頂步道在俄亥俄西南雷雨時保護排隊人潮。選手樓藏在土丘後，持有場地證的球迷仍可看見練習場。"
+    },
+    "moments": {
+      "en": "Boris Becker and Pete Sampras dueled here in the 1990s when August points decided US Open seedings. Andy Roddick won Cincinnati titles with Midwest crowd energy, while Andy Murray ended droughts with night finals under lights. Daniil Medvedev captured the 2019 men’s trophy with straight-sets force on these courts.",
+      "zh": "1990年代貝克與桑普拉斯在此決鬥，八月積分攸關美網種子。安迪·羅迪克在辛辛那提兩度奪冠，穆雷也曾於夜間決賽破荒。2019年梅德韋杰夫在此直落二封王。"
+    },
+    "homeTeam": {
+      "en": "The Western & Southern Open (ATP and WTA) is played at the Lindner Family Tennis Center in Mason, Ohio.",
+      "zh": "辛辛那提大師賽（ATP與WTA）在俄亥俄州梅森的林德納家族網球中心舉行。"
+    },
+    "visiting": {
+      "en": "The Lindner Family Tennis Center is in Mason, northern Greater Cincinnati, reached from Interstate 71.",
+      "zh": "林德納家族網球中心位於大辛辛那提北側的梅森，可由71號州際公路抵達。"
+    }
+  }
+}

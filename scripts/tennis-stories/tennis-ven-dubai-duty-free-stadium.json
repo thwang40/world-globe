@@ -1,0 +1,51 @@
+{
+  "stadiumId": "tennis-ven-dubai-duty-free-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships",
+    "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The Dubai Duty Free Tennis Stadium opened within the Aviation Club in 2001",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"
+    },
+    {
+      "text": "Center Court seats about 5,000 with close baseline sightlines",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium"
+    },
+    {
+      "text": "The event is a WTA 1000 and ATP 500 combined hard-court week",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"
+    },
+    {
+      "text": "Night sessions illuminate courts beside Dubai Creek aviation facilities",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Stadium"
+    },
+    {
+      "text": "Martina Hingis and Novak Djokovic collected multiple singles titles here",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Duty_Free_Tennis_Championships"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Dubai’s aviation-themed club complex added a show court in 2001 so the Duty Free Championships could anchor the Gulf’s February hard-court swing with WTA 1000 prestige and a growing ATP draw. Close-to-the-court seating and night-session lighting gave television a boutique foil to larger Masters campuses. Tax-free hospitality remains part of the sales pitch for sponsors flying in from Europe and Asia.",
+      "zh": "2001年杜拜免稅網球場於航空俱樂部園區啟用，讓免稅錦標賽成為海灣二月硬地重鎮，兼具WTA一千分與成長中的ATP陣容。近距離看台與夜間燈光提供不同於大型大師賽的轉播視角。免稅款待仍是歐亞贊助商飛來的理由之一。"
+    },
+    "architecture": {
+      "en": "A compact bowl wraps the main rectangle with tiered seating that keeps fans near net posts. Outdoor hard courts radiate inside the Aviation Club fence with palm landscaping and skyline glimpses toward downtown towers. Temporary practice bubbles appear when desert winds kick up dust.",
+      "zh": "小型碗狀看台貼近球場，球迷幾乎坐在網柱旁。硬地場在航空俱樂部圍欄內放射排列，棕櫚綠化間可遠眺市中心摩天樓。沙塵風起時會加裝臨時練習帳篷。"
+    },
+    "moments": {
+      "en": "Justine Henin and Martina Hingis ruled early WTA fields before Elina Svitolina notched hometown-adjacent titles for Ukrainian expatriates in the Emirates. Roger Federer revived seasons with February trophies that prefaced spring Masters runs.",
+      "zh": "賈斯汀·海寧與辛吉絲主宰早期女子場，後來伊蓮娜·斯維托琳娜則為旅居阿聯的烏克蘭球迷奪冠。羅傑·費德勒亦在此以二月冠軍為春季大師賽暖身。"
+    },
+    "homeTeam": {
+      "en": "Dubai Duty Free sponsors the WTA 1000 Dubai Tennis Championships at the Aviation Club.",
+      "zh": "杜拜免税店集團冠名WTA1000杜拜網球錦標賽，賽事於航空俱樂部球場舉行。"
+    },
+    "visiting": {
+      "en": "The Aviation Club tennis centre is in Al Garhoud, east of Dubai International Airport (DXB).",
+      "zh": "航空俱樂部網球中心位於加胡德，在杜拜國際機場東側。"
+    }
+  }
+}

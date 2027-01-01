@@ -1,0 +1,53 @@
+{
+  "stadiumId": "tennis-ven-plenitude-arena",
+  "nameZh": "巴黎拉德芳斯競技場",
+  "nameZhAliases": ["拉德芳斯競技場", "Plenitude Arena"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Paris_La_Défense_Arena",
+    "https://en.wikipedia.org/wiki/Paris_Masters"
+  ],
+  "claims": [
+    {
+      "text": "Paris La Défense Arena opened in Nanterre in 2017",
+      "url": "https://en.wikipedia.org/wiki/Paris_La_Défense_Arena"
+    },
+    {
+      "text": "The Rolex Paris Masters moved its indoor center court to the arena in 2025",
+      "url": "https://en.wikipedia.org/wiki/Paris_Masters"
+    },
+    {
+      "text": "The bowl seats about 40,000 for concerts and roughly 16,500 for tennis",
+      "url": "https://en.wikipedia.org/wiki/Paris_La_Défense_Arena"
+    },
+    {
+      "text": "Plenitude branding names the show court during the Masters week",
+      "url": "https://en.wikipedia.org/wiki/Paris_Masters"
+    },
+    {
+      "text": "The arena is the last ATP Masters 1000 before the ATP Finals",
+      "url": "https://en.wikipedia.org/wiki/Paris_Masters"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Paris La Défense Arena opened in Nanterre in October 2017 for rugby and concerts, using U Arena and Paris La Défense naming before Eni Plenitude title sponsorship. The Rolex Paris Masters moved its indoor week from the AccorHotels Arena (Bercy) to this bowl in 2025 as the final ATP Masters 1000 before the ATP Finals in Turin.",
+      "zh": "2017年巴黎拉德芳斯競技場於南泰爾啟用，先作橄欖球與演唱會場館，後歷經U Arena與巴黎拉德芳斯等冠名；2025年羅力士巴黎大師賽自貝西體育館遷入此地，大師賽中央場由Plenitude冠名。"
+    },
+    "architecture": {
+      "en": "A rectangular bowl with four steep tiers folds a center court onto a concert floor using modular decking and acoustic curtains. Retractable seating sections hide when rugby posts or stage rigs arrive. Indoor climate control stabilizes November-adjacent speeds that reward explosive first serves.",
+      "zh": "四座陡坡組成矩形巨蛋，模組地板與隔音幕把中央場架於演唱會地面之上。可收合看台在橄欖球門或舞台拆卸後露出網球場。室內空調穩定球速，利好強力一發。"
+    },
+    "moments": {
+      "en": "Historic Bercy nights featured Novak Djokovic and Daniil Medvedev in three-set finals before the venue shift. Paris crowns often foreshadow ATP Finals qualifiers, so long indoor matches carry Turin implications. Gaël Monfils fed home crowds with highlight-reel winners whenever schedules allowed.",
+      "zh": "舊貝西館時代喬科維奇與梅德韋杰夫常在室內硬地三盤決賽交手。巴黎冠軍往往預示年終賽資格，深秋長盤仍具指標意義。蓋爾·莫菲斯在家鄉觀眾面前屢獻花式致勝球。"
+    },
+    "homeTeam": {
+      "en": "The French Tennis Federation stages the Rolex Paris Masters; Racing 92 also uses Paris La Défense Arena.",
+      "zh": "法國網球總會主辦羅力士巴黎大師賽；拉辛92橄欖球隊亦使用巴黎拉德芳斯競技場。"
+    },
+    "visiting": {
+      "en": "RER A and Transilien serve Gare de La Défense; Paris Métro Line 1 stops at Esplanade de La Défense.",
+      "zh": "RER A與大巴黎快線於拉德芳斯車站服務；巴黎地鐵一號線在拉德芳斯廣場站停靠。"
+    }
+  }
+}

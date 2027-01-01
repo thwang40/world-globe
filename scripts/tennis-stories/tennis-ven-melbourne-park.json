@@ -1,0 +1,52 @@
+{
+  "stadiumId": "tennis-ven-melbourne-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Melbourne_Park",
+    "https://en.wikipedia.org/wiki/Australian_Open",
+    "https://en.wikipedia.org/wiki/Rod_Laver_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Melbourne Park opened in 1988 when the Australian Open relocated from Kooyong Lawn Tennis Club",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Park"
+    },
+    {
+      "text": "Rod Laver Arena seats about 14,820 and gained a retractable roof in 1995",
+      "url": "https://en.wikipedia.org/wiki/Rod_Laver_Arena"
+    },
+    {
+      "text": "The Australian Open became the first Grand Slam played on a hard court in 1988 at this site",
+      "url": "https://en.wikipedia.org/wiki/Australian_Open"
+    },
+    {
+      "text": "Margaret Court Arena added a second operable roof in time for the 2015 tournament",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Park"
+    },
+    {
+      "text": "The precinct sits beside the Yarra River in Melbourne and hosts other events beyond tennis",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Australian Open outgrew Kooyong and moved to a purpose-built riverbank campus in 1988, giving the sport a January hard-court slam with room for night sessions and festival crowds. Melbourne Park expanded through the 1990s and 2000s with secondary roofs and more show courts while keeping the tournament in the southern hemisphere summer. Today it anchors the calendar’s opening major and underpins Tennis Australia’s national base.",
+      "zh": "澳網在科伊翁俱樂部不敷使用後，1988年遷入雅拉河畔的墨爾本公園，成為南半球盛夏的硬地大滿貫基地，夜場與嘉年華人潮有了空間。1990至2000年代園區增建次級開頂球場與更多外圍場地，仍固定在夏季舉行。如今它是賽季首座大滿貫舞台，也是澳洲網球協會的本部核心。"
+    },
+    "architecture": {
+      "en": "Rod Laver Arena dominates with a steep seating bowl and a 1995 retractable roof that turned blistering afternoons into playable evenings. Margaret Court Arena and John Cain Arena add smaller roofs, while outer courts and fan plazas spill toward Olympic Boulevard. The mix of DecoTurf-style hard courts and landscaped concourses defines a modern slam precinct rather than a single club house.",
+      "zh": "羅德·拉沃球場以陡坡看台與可開合屋蓋為核心，把酷暑午後變成可開打的夜賽。瑪格麗特·考特與約翰·開恩球場提供較小尺寸的開頂場地，外圍球場與球迷廣場延伸至奧林匹克大道。硬地鋪面與綠化步行區組合，呈現現代大滿貫園區而非單一會所格局。"
+    },
+    "moments": {
+      "en": "Martina Hingis and Martina Navratilova bookended eras of Melbourne champions before Serena Williams piled up multiple AO crowns in the 2000s and 2010s. Rafael Nadal’s five-hour 2009 final against Fernando Verdasco remains a heat-soaked Rod Laver epic. Novak Djokovic later tied the venue’s identity to a record eleven Australian Open men’s titles played under these roofs.",
+      "zh": "辛吉絲與娜拉提洛娃代表不同世代的女王，瑟琳娜·威廉絲則在2000至2010年代多次奪冠。2009年拉法·納達爾對費爾南多·瓦達斯科的五盤硬地決賽成為酷暑下的經典。諾瓦克·喬科維奇此後以十一座澳網男單冠軍，與這片開頂硬地緊密連結。"
+    },
+    "homeTeam": {
+      "en": "Tennis Australia owns Melbourne Park and stages the Australian Open.",
+      "zh": "澳洲網球協會擁有墨爾本公園並主辦澳洲公開賽。"
+    },
+    "visiting": {
+      "en": "Trams stop on Swan Street and Olympic Boulevard; City Loop trains serve Richmond and Jolimont stations near the precinct.",
+      "zh": "電車於斯旺街與奧林匹克大道設站；城環鐵路里奇蒙與喬利蒙站鄰近賽區。"
+    }
+  }
+}

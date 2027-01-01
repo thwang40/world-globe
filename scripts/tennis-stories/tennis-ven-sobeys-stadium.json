@@ -1,0 +1,51 @@
+{
+  "stadiumId": "tennis-ven-sobeys-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aviva_Centre",
+    "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+  ],
+  "claims": [
+    {
+      "text": "Aviva Centre opened at York University in Toronto in 2004",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Centre"
+    },
+    {
+      "text": "The stadium was renamed Sobeys Stadium under a grocery sponsorship",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Centre"
+    },
+    {
+      "text": "Toronto hosts the ATP Masters 1000 Canadian Open in alternate years",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Open_(tennis)"
+    },
+    {
+      "text": "Centre Court seats about 12,345 with a partial roof",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Centre"
+    },
+    {
+      "text": "The complex includes twelve outdoor hard courts on campus",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Centre"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Toronto’s National Bank Open men’s week landed at York University’s Aviva Centre in 2004, replacing downtown sites with a suburban hard-court campus that now carries Sobeys naming rights. Odd-numbered summers bring the ATP Masters 1000 draw while Montreal hosts WTA 1000 tennis. Canadian banking sponsors still treat the event as the country’s flagship outdoor swing stop.",
+      "zh": "2004年多倫多男子加拿大公開賽遷入約克大學Sobeys體育場，以郊區硬地園區取代市中心舊址，沿用超市品牌冠名。奇數年夏季承接ATP大師一千分，蒙特婁則輪值女子賽。加拿大銀行贊助仍視本站為戶外夏季旗艦站。"
+    },
+    "architecture": {
+      "en": "Centre Court’s canopy shields the player benches while uncovered upper decks catch Lake Ontario breezes. Twelve outer courts fan across university land with temporary hospitality villages for corporate suites. Practice walls sit behind security fences opened to grounds-pass holders.",
+      "zh": "中央場雨棚遮住選手席，上層無頂看台可感受安大略湖風。十二片外圍硬地散布校園，企業款待帳篷臨時搭建。持有場地證者可隔柵觀看練習牆。"
+    },
+    "moments": {
+      "en": "Jo-Wilfried Tsonga beat Roger Federer in the 2014 final before multicultural crowds. Milos Raonic carried Canadian hopes deep into home draws before injury setbacks. Rafael Nadal’s 2018 title on these campus courts showed how the hard courts reward heavy baseline offense.",
+      "zh": "2014年特松加在決賽擊敗費德勒奪冠，多元觀眾沸騰。米洛斯·拉奧尼奇曾背負加拿大厚望深闖簽表。2018年納達爾在此捧盃，顯示校園硬地有利底線火力。"
+    },
+    "homeTeam": {
+      "en": "Tennis Canada stages the National Bank Open (ATP) at Sobeys Stadium on the York University campus in Toronto.",
+      "zh": "加拿大網球協會在多倫多約克大學校園的Sobeys體育場主辦國家銀行公開賽（ATP）。"
+    },
+    "visiting": {
+      "en": "Toronto Subway Line 1 stops at York University station on the campus.",
+      "zh": "多倫多地鐵一號線於約克大學站停靠校園內。"
+    }
+  }
+}
