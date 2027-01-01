@@ -4,7 +4,7 @@
   "claims": [
     {"text": "Opened 3 September 1922; home of Italian Grand Prix since 1950 championship", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
     {"text": "Royal Park setting with long straights and Parabolica; length about 5.793 km", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
-    {"text": "Lap record 1:21.046 Rubens Barrichello 2004", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
+    {"text": "Lap record 1:20.901 Lando Norris 2025", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
     {"text": "Chicanes added after 1960s accidents to cut top speeds", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
     {"text": "Tifosi fill grandstands especially for Ferrari", "url": "https://en.wikipedia.org/wiki/Italian_Grand_Prix"}
   ],
@@ -18,7 +18,7 @@
       "zh": "現行佈局以 Curva Grande、Lesmo 彎搭配數百米直道，Ascari 減速彎與終點 Parabolica 再接起跑直道。車隊多半使用低阻尾翼，因為全油門時間遠多於煞車點。賽道穿梭在林間，秋日光影與強烈牽引氣流形成的車陣，比複雜彎道更決定戰局。"
     },
     "moments": {
-      "en": "Rubens Barrichello’s 2004 lap record still symbolises the V10 low-downforce era. Aaravai tragedies reshaped the track in the 1960s and 1970s, yet tifosi celebrations continue whenever a Ferrari leads on Sunday. Slipstreaming duels down the main straight into the first chicane remain the signature passing zone, often decided in metres at 350 km/h.",
+      "en": "Rubens Barrichello’s 2004 lap record still symbolises the V10 low-downforce era. Fatal accidents in the 1960s and 1970s reshaped the track, yet tifosi celebrations continue whenever a Ferrari leads on Sunday. Slipstreaming duels down the main straight into the first chicane remain the signature passing zone, often decided in metres at 350 km/h.",
       "zh": "2004年巴里切羅創下的單圈紀錄仍是 V10 低阻時代的象徵。1960與1970年代的意外促使賽道改線，但只要紅色賽車領跑，義大利車迷仍會沸騰。主直道衝進一號彎的牽引氣流攻防是經典超車點，常在時速三百五十公里下以公尺定勝負。"
     },
     "homeTeam": {
