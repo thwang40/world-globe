@@ -1,0 +1,47 @@
+{
+  "stadiumId": "combat-std-tottenham",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium",
+    "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Daniel_Dubois"
+  ],
+  "claims": [
+    {
+      "text": "Tottenham Hotspur Stadium opened in April 2019",
+      "url": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium"
+    },
+    {
+      "text": "Anthony Joshua vs Daniel Dubois was held at Tottenham Hotspur Stadium on 21 September 2024",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Daniel_Dubois"
+    },
+    {
+      "text": "The stadium has a retractable grass pitch above a separate NFL field",
+      "url": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium"
+    },
+    {
+      "text": "Seating capacity is about 62,000",
+      "url": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Tottenham Hotspur Stadium opened in April 2019 on White Hart Lane in North London. The club designed the ground for NFL games with a dividing pitch system and later welcomed Queensberry and Matchroom boxing on the same floor plate.",
+      "zh": "托特納姆熱刺球場於2019年4月在北倫敦白哈特巷啟用。俱樂部為NFL設計可分式草皮，日後亦在同一樓板承辦Queensberry與Matchroom拳擊賽。"
+    },
+    "architecture": {
+      "en": "Two pitches stack inside the bowl: a retractable grass surface for Spurs football and a synthetic NFL field underneath. For boxing, crews cover the playing surface to erect a ring surrounded by steep stands holding about 62,000 seats.",
+      "zh": "碗型內疊兩片場地：可收合草皮供足球，下方為NFL人工場。拳擊賽時覆蓋球場搭台，陡峭看台約六萬二千席環繞拳台。"
+    },
+    "moments": {
+      "en": "Daniel Dubois knocked Anthony Joshua out in the fifth round of their IBF heavyweight title bout at Tottenham Hotspur Stadium on 21 September 2024. The upset aired on pay-per-view from a football ground that had opened primarily for Tottenham and NFL London games.",
+      "zh": "2024年9月21日，Daniel Dubois在托特納姆熱刺球場第五回合擊倒Anthony Joshua，奪下IBF重量級金腰帶。這場爆冷在主要服務足球與NFL倫敦賽的球場付費轉播。"
+    },
+    "homeTeam": {
+      "en": "Tottenham Hotspur Football Club owns the stadium; boxing cards are promoted as one-off rentals.",
+      "zh": "托特納姆熱刺足球俱樂部擁有球場；拳擊賽以單次租用方式舉辦。"
+    },
+    "visiting": {
+      "en": "White Hart Lane National Rail and Tottenham Hale stations connect the ground to central London.",
+      "zh": "可經White Hart Lane國鐵站與Tottenham Hale站前往，連接倫敦市中心。"
+    }
+  }
+}

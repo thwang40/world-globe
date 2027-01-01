@@ -1,0 +1,428 @@
+{
+  "season": "2025",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+    "https://en.wikipedia.org/wiki/T-Mobile_Arena",
+    "https://en.wikipedia.org/wiki/UFC_Apex",
+    "https://en.wikipedia.org/wiki/Caesars_Palace",
+    "https://en.wikipedia.org/wiki/Wembley_Stadium",
+    "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium",
+    "https://en.wikipedia.org/wiki/Kingdom_Arena",
+    "https://en.wikipedia.org/wiki/Korakuen_Hall"
+  ],
+  "teams": [
+    {
+      "id": "combat-venue-msg",
+      "league": "Boxing",
+      "filterTags": [
+        "Boxing",
+        "UFC"
+      ],
+      "name": "Madison Square Garden",
+      "nameZh": "麥迪遜廣場花園",
+      "stadiumId": "combat-std-msg",
+      "country": "US"
+    },
+    {
+      "id": "combat-venue-t-mobile",
+      "league": "UFC",
+      "filterTags": [
+        "Boxing",
+        "UFC"
+      ],
+      "name": "T-Mobile Arena",
+      "nameZh": "T-Mobile Arena",
+      "stadiumId": "combat-std-t-mobile",
+      "country": "US"
+    },
+    {
+      "id": "combat-venue-ufc-apex",
+      "league": "UFC",
+      "filterTags": [
+        "UFC"
+      ],
+      "name": "UFC Apex",
+      "nameZh": "UFC Apex",
+      "stadiumId": "combat-std-ufc-apex",
+      "country": "US"
+    },
+    {
+      "id": "combat-venue-caesars",
+      "league": "Boxing",
+      "filterTags": [
+        "Boxing"
+      ],
+      "name": "Caesars Palace",
+      "nameZh": "凱薩宮",
+      "stadiumId": "combat-std-caesars",
+      "country": "US"
+    },
+    {
+      "id": "combat-venue-wembley",
+      "league": "Boxing",
+      "filterTags": [
+        "Boxing"
+      ],
+      "name": "Wembley Stadium",
+      "nameZh": "溫布利球場",
+      "stadiumId": "combat-std-wembley",
+      "country": "GB"
+    },
+    {
+      "id": "combat-venue-tottenham",
+      "league": "Boxing",
+      "filterTags": [
+        "Boxing"
+      ],
+      "name": "Tottenham Hotspur Stadium",
+      "nameZh": "托特納姆熱刺球場",
+      "stadiumId": "combat-std-tottenham",
+      "country": "GB"
+    },
+    {
+      "id": "combat-venue-kingdom-arena",
+      "league": "Boxing",
+      "filterTags": [
+        "Boxing",
+        "UFC"
+      ],
+      "name": "Kingdom Arena",
+      "nameZh": "王國競技場",
+      "stadiumId": "combat-std-kingdom-arena",
+      "country": "SA"
+    },
+    {
+      "id": "combat-venue-korakuen",
+      "league": "Boxing",
+      "filterTags": [
+        "Boxing"
+      ],
+      "name": "Korakuen Hall",
+      "nameZh": "後樂園大廳",
+      "stadiumId": "combat-std-korakuen",
+      "country": "JP"
+    }
+  ],
+  "stadiums": [
+    {
+      "id": "combat-std-msg",
+      "league": "Boxing",
+      "name": "Madison Square Garden",
+      "nameZh": "麥迪遜廣場花園",
+      "city": "New York",
+      "cityZh": "紐約",
+      "country": "US",
+      "lat": 40.7505,
+      "lng": -73.9934,
+      "opened": 1968,
+      "capacity": 20789,
+      "surface": "ring",
+      "roof": "indoor",
+      "introEn": "Madison Square Garden opened on 11 February 1968 as the fourth arena on the Penn Station block in Midtown Manhattan. Boxing cards and UFC events have both used the main arena bowl.",
+      "introZh": "麥迪遜廣場花園於1968年2月11日在曼哈頓中城賓州車站街區啟用，為該址第四座館舍。拳擊賽與UFC賽事都曾使用主場館內場。",
+      "wiki": "Madison Square Garden",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+      "teamIds": [
+        "combat-venue-msg"
+      ],
+      "detail": {
+        "sources": [
+          "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+          "https://en.wikipedia.org/wiki/Fight_of_the_Century",
+          "https://en.wikipedia.org/wiki/UFC_205"
+        ],
+        "historyEn": "The present Madison Square Garden opened on 11 February 1968 as the fourth arena on the Midtown block above Pennsylvania Station. Boxing has headlined the building since the relocation, and the UFC made its New York debut at the same address in 2016 after state law changed.",
+        "historyZh": "現址麥迪遜廣場花園於1968年2月11日啟用，為賓州車站上方第四座館舍。搬遷後拳擊賽長期在此主辦，2016年紐約州修法後，UFC也在同一地址首次登場。",
+        "architectureEn": "The Garden's cylindrical shell rises directly over the commuter rail concourse, so event crowds share the Penn Station transit hub. Interior configurations swing from ice hockey to concert seating to a raised ring or Octagon in the main bowl.",
+        "architectureZh": "花園圓柱形外殼聳立於通勤鐵路大廳上方，賽事人潮與賓州車站轉運動線交疊。內場可從冰球、演唱會切換為拳台或八角籠配置。",
+        "momentsEn": "Joe Frazier handed Muhammad Ali his first professional loss in the billed Fight of the Century at Madison Square Garden on 8 March 1971 before a sold-out crowd. On 12 November 2016, UFC 205 crowned Conor McGregor as the promotion's first simultaneous two-division champion by finishing Eddie Alvarez at the same venue.",
+        "momentsZh": "1971年3月8日，Joe Frazier在麥迪遜廣場花園的「世紀之戰」擊敗Muhammad Ali，寫下阿里首敗。2016年11月12日，UFC 205在同館舉行，Conor McGregor擊倒Eddie Alvarez，成為UFC首位同時持有兩個量級冠軍的選手。",
+        "teamEn": "No single promotion owns the Garden; Top Rank, Matchroom, and the UFC rent the building for individual cards.",
+        "teamZh": "沒有單一推廣商擁有花園；Top Rank、Matchroom與UFC均以租用方式在此舉辦個別賽事。",
+        "visitEn": "The arena address is 4 Pennsylvania Plaza; Penn Station and the 34 Street subway complex serve fight nights.",
+        "visitZh": "館址為賓州廣場4號；賽事夜可經賓州車站與34街地鐵轉運。"
+      }
+    },
+    {
+      "id": "combat-std-t-mobile",
+      "league": "Boxing",
+      "name": "T-Mobile Arena",
+      "nameZh": "T-Mobile Arena",
+      "city": "Las Vegas",
+      "cityZh": "拉斯維加斯",
+      "country": "US",
+      "lat": 36.1028,
+      "lng": -115.1781,
+      "opened": 2016,
+      "capacity": 20000,
+      "surface": "ring",
+      "roof": "indoor",
+      "introEn": "T-Mobile Arena opened on 6 April 2016 on the Las Vegas Strip and seats about 20,000 for boxing and UFC. The joint venture between MGM Resorts and Anschutz Entertainment Group operates the building.",
+      "introZh": "T-Mobile Arena於2016年4月6日在拉斯維加斯大道啟用，拳擊與UFC賽事座位約兩萬。館舍由美高梅與安舒茨娛樂集團合資營運。",
+      "wiki": "T-Mobile Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/T-Mobile_Arena",
+      "teamIds": [
+        "combat-venue-t-mobile"
+      ],
+      "detail": {
+        "sources": [
+          "https://en.wikipedia.org/wiki/T-Mobile_Arena",
+          "https://en.wikipedia.org/wiki/UFC_200",
+          "https://en.wikipedia.org/wiki/UFC_264",
+          "https://en.wikipedia.org/wiki/Saúl_Álvarez_vs._Julio_César_Chávez_Jr."
+        ],
+        "historyEn": "T-Mobile Arena opened on 6 April 2016 between New York-New York and Park MGM on the Las Vegas Strip. MGM Resorts International and Anschutz Entertainment Group developed the joint venture arena to host hockey, boxing, and UFC pay-per-views.",
+        "historyZh": "T-Mobile Arena於2016年4月6日在拉斯維加斯大道紐約-紐約與Park MGM之間啟用。美高梅國際與安舒茨合資興建，承辦冰球、拳擊與UFC付費直播。",
+        "architectureEn": "The facade stacks perforated metal panels above a glass lobby facing the Strip. Interior seating scales to roughly 20,000 for combat sports, with floor sections hugging a raised ring or cage.",
+        "architectureZh": "立面以穿孔金屬板疊於面向大道的玻璃入口之上。室內格鬥運動座位約兩萬，內場環繞升高拳台或鐵籠。",
+        "momentsEn": "UFC 200 anchored the arena's first summer in Las Vegas on 9 July 2016 with a stacked pay-per-view card. Canelo Álvarez defeated Julio César Chávez Jr. over twelve rounds at T-Mobile Arena on 6 May 2017 in front of a boxing-record indoor crowd for Nevada. Conor McGregor's trilogy rubber match with Dustin Poirier closed UFC 264 at the same building on 10 July 2021.",
+        "momentsZh": "2016年7月9日，UFC 200在拉斯維加斯為館舍首個夏季扛鼎付費直播。2017年5月6日，Canelo Álvarez在此十二回合擊敗Julio César Chávez Jr.，寫下內華達室內拳擊觀眾紀錄。2021年7月10日，UFC 264在同館舉行McGregor對Poirier三戰。",
+        "teamEn": "The Vegas Golden Knights are permanent tenants, while the UFC and major boxing promoters book the building for marquee weekends.",
+        "teamZh": "維加斯黃金騎士為固定租客，UFC與大型拳擊推廣商則租用周末主打卡。",
+        "visitEn": "The arena sits at 3780 South Las Vegas Boulevard within the MGM Resorts campus.",
+        "visitZh": "館址為南拉斯維加斯大道3780號，位於美高梅度假村園區內。"
+      }
+    },
+    {
+      "id": "combat-std-ufc-apex",
+      "league": "UFC",
+      "name": "UFC Apex",
+      "nameZh": "UFC Apex",
+      "city": "Las Vegas",
+      "cityZh": "拉斯維加斯",
+      "country": "US",
+      "lat": 36.0691,
+      "lng": -115.1723,
+      "opened": 2019,
+      "capacity": 1000,
+      "surface": "ring",
+      "roof": "indoor",
+      "introEn": "UFC Apex sits inside the UFC Performance Institute campus in Enterprise, Nevada, and opened in 2019. It became the promotion's primary Las Vegas host for UFC Fight Night cards during the 2020–21 period.",
+      "introZh": "UFC Apex位於內華達州恩特普賴斯的UFC表現學院園區內，2019年啟用。2020至2021年間成為UFC在拉斯維加斯舉辦Fight Night的主要場館。",
+      "wiki": "UFC Apex",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/UFC_Apex",
+      "teamIds": [
+        "combat-venue-ufc-apex"
+      ],
+      "detail": {
+        "sources": [
+          "https://en.wikipedia.org/wiki/UFC_Apex",
+          "https://en.wikipedia.org/wiki/UFC_252",
+          "https://en.wikipedia.org/wiki/UFC_Performance_Institute"
+        ],
+        "historyEn": "UFC Apex opened in 2019 beside the UFC Performance Institute in Enterprise, Nevada. The promotion shifted Las Vegas Fight Night cards into the sound stage during 2020 and 2021 when larger Strip arenas were unavailable.",
+        "historyZh": "UFC Apex於2019年在內華達州恩特普賴斯的UFC表現學院旁啟用。2020至2021年大型大道館舍無法使用時，推廣方將拉斯維加斯Fight Night移入此攝影棚場館。",
+        "architectureEn": "The building is a broadcast-ready sound stage with about 1,000 seats hugging the Octagon. Overhead rigs and LED panels were built for television-first shows rather than arena-scale crowds.",
+        "architectureZh": "館內為電視規格攝影棚，約一千席緊貼八角籠。上空桁架與LED面以轉播優先，而非大體育館人潮。",
+        "momentsEn": "Stipe Miocic finished Daniel Cormier in the UFC 252 heavyweight trilogy main event at UFC Apex on 15 August 2020. The card aired globally from the small room that became the promotion's pandemic-era Las Vegas base.",
+        "momentsZh": "2020年8月15日，Stipe Miocic在UFC Apex的UFC 252主賽終結Daniel Cormier，完成重量級三部曲。該夜全球直播，小型場館成為疫情期拉斯維加斯基地。",
+        "teamEn": "The UFC owns and books UFC Apex for Fight Night cards and featured bouts tied to the Performance Institute.",
+        "teamZh": "UFC擁有並排程Apex，用於Fight Night與和表現學院連動的焦點戰。",
+        "visitEn": "The campus address is 6650 El Camino Road in Enterprise, southwest of the Strip resort corridor.",
+        "visitZh": "園區地址為恩特普賴斯El Camino Road 6650號，位於大道度假區西南方。"
+      }
+    },
+    {
+      "id": "combat-std-caesars",
+      "league": "Boxing",
+      "name": "Caesars Palace",
+      "nameZh": "凱薩宮",
+      "city": "Paradise",
+      "cityZh": "天堂市",
+      "country": "US",
+      "lat": 36.1161,
+      "lng": -115.1764,
+      "opened": 1966,
+      "capacity": 15000,
+      "surface": "ring",
+      "roof": "open",
+      "introEn": "Caesars Palace opened in 1966 on the Las Vegas Strip. Its outdoor stadium east of the hotel hosted major heavyweight championship bouts from the 1980s through the 1990s.",
+      "introZh": "凱薩宮於1966年在拉斯維加斯大道開幕。飯店東側戶外體育場自1980年代至1990年代承辦多場重量級冠軍賽。",
+      "wiki": "Caesars Palace",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caesars_Palace",
+      "teamIds": [
+        "combat-venue-caesars"
+      ],
+      "detail": {
+        "sources": [
+          "https://en.wikipedia.org/wiki/Caesars_Palace",
+          "https://en.wikipedia.org/wiki/Larry_Holmes_vs._Gerry_Cooney",
+          "https://en.wikipedia.org/wiki/Riddick_Bowe_vs._Evander_Holyfield_II"
+        ],
+        "historyEn": "Jay Sarno opened Caesars Palace in 1966 with Roman-themed architecture on the developing Las Vegas Strip. Promoters later built temporary outdoor grandstands east of the hotel for closed-circuit era heavyweight spectacles.",
+        "historyZh": "Jay Sarno於1966年以羅馬主題建築在拉斯維加斯大道開幕凱薩宮。日後推廣商在飯店東側搭建臨時戶外看台，承辦封閉場轉播時代的大型拳王戰。",
+        "architectureEn": "The outdoor arena occupied a paved bowl beside the hotel towers, with portable seating rising in stacked sections under desert skies. Indoor showrooms inside the resort continued to host smaller cards when weather closed the stadium.",
+        "architectureZh": "戶外場位於塔樓旁的鋪面洼地，可移動看台在沙漠天空下層層疊高。飯店內廳則在氣候不佳時承辦較小型賽事。",
+        "momentsEn": "Larry Holmes stopped Gerry Cooney in the thirteenth round on 11 June 1982 at the Caesars Palace outdoor stadium in a scheduled fifteen-rounder. Evander Holyfield recaptured the heavyweight title against Riddick Bowe in their rematch outdoors at Caesars on 6 November 1993 with a majority decision after twelve rounds.",
+        "momentsZh": "1982年6月11日，Larry Holmes在凱薩戶外場第十三回合終結Gerry Cooney，原定十五回合。1993年11月6日，Evander Holyfield在凱薩戶外場與Riddick Bowe二戰十二回合後，以多數判決奪回重量級冠軍。",
+        "teamEn": "Don King and other Las Vegas promoters rented the Caesars outdoor bowl for pay-per-view heavyweight cards through the 1990s.",
+        "teamZh": "Don King等拉斯維加斯推廣商在1990年代租用凱薩戶外場舉辦重量級付費直播。",
+        "visitEn": "The resort address is 3570 South Las Vegas Boulevard on the west side of the Strip.",
+        "visitZh": "度假村地址為南拉斯維加斯大道3570號，位於大道西側。"
+      }
+    },
+    {
+      "id": "combat-std-wembley",
+      "league": "Boxing",
+      "name": "Wembley Stadium",
+      "nameZh": "溫布利球場",
+      "city": "London",
+      "cityZh": "倫敦",
+      "country": "GB",
+      "lat": 51.556,
+      "lng": -0.2796,
+      "opened": 2007,
+      "capacity": 90000,
+      "surface": "pitch",
+      "roof": "partial",
+      "introEn": "The present Wembley Stadium opened in 2007 on the site of the twin-towered ground. Anthony Joshua headlined multiple heavyweight boxing nights in front of six-figure crowds.",
+      "introZh": "現代溫布利球場於2007年在雙塔舊址啟用。Anthony Joshua曾多次在此主辦Heavyweight拳擊夜，吸引十萬級觀眾。",
+      "wiki": "Wembley Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wembley_Stadium",
+      "teamIds": [
+        "combat-venue-wembley"
+      ],
+      "detail": {
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wembley_Stadium",
+          "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Wladimir_Klitschko",
+          "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Dillian_Whyte"
+        ],
+        "historyEn": "The present Wembley Stadium opened in 2007 with the arch that replaced the old Twin Towers. English football remains the primary tenant, but Matchroom Boxing has repeatedly brought outdoor heavyweight cards to the national stadium bowl.",
+        "historyZh": "現代溫布利球場於2007年啟用，拱門取代舊雙塔。英式足球為主要住戶，Matchroom Boxing亦多次將戶外重量級賽事帶入國家體育場內場。",
+        "architectureEn": "The sunken bowl and partial roof let boxing crews install a ring on the pitch while upper tiers hold six-figure crowds. The arch provides structural support without pillars blocking sightlines in the upper decks.",
+        "architectureZh": "下凹碗型與局部屋頂讓拳擊團隊可在球場草地搭台，上層看台可容十萬級觀眾。拱門提供結構支撐，上層看台無柱遮蔽視線。",
+        "momentsEn": "Anthony Joshua stopped Wladimir Klitschko in the eleventh round at Wembley Stadium on 29 April 2017 before about 90,000 fans. Tyson Fury knocked out Dillian Whyte with an uppercut in the sixth round of their WBC heavyweight title fight at the same ground on 23 April 2022.",
+        "momentsZh": "2017年4月29日，Anthony Joshua在溫布利第十一回合擊倒Wladimir Klitschko，現場約九萬人。2022年4月23日，Tyson Fury在同場第六回合上勾擊倒Dillian Whyte，奪下WBC重量級金腰帶。",
+        "teamEn": "The Football Association owns Wembley; boxing promoters lease the pitch and bowl for single-night shows.",
+        "teamZh": "英格蘭足球總會擁有溫布利；拳擊推廣商以單晚租用草地與看台。",
+        "visitEn": "Wembley Stadium sits beside Wembley Park on the London Underground Metropolitan and Jubilee lines.",
+        "visitZh": "溫布利球場毗鄰溫布利公園站，可搭乘倫敦地鐵大都會線與朱比利線。"
+      }
+    },
+    {
+      "id": "combat-std-tottenham",
+      "league": "Boxing",
+      "name": "Tottenham Hotspur Stadium",
+      "nameZh": "托特納姆熱刺球場",
+      "city": "London",
+      "cityZh": "倫敦",
+      "country": "GB",
+      "lat": 51.6043,
+      "lng": -0.0664,
+      "opened": 2019,
+      "capacity": 62000,
+      "surface": "pitch",
+      "roof": "indoor",
+      "introEn": "Tottenham Hotspur Stadium opened in April 2019 in North London with a retractable grass pitch. The NFL and boxing promotions have staged arena cards on the same site.",
+      "introZh": "托特納姆熱刺球場於2019年4月在北倫敦啟用，具可收合草皮。NFL與拳擊推廣單位曾在同一園區舉辦賽事。",
+      "wiki": "Tottenham Hotspur Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium",
+      "teamIds": [
+        "combat-venue-tottenham"
+      ],
+      "detail": {
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium",
+          "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Daniel_Dubois"
+        ],
+        "historyEn": "Tottenham Hotspur Stadium opened in April 2019 on White Hart Lane in North London. The club designed the ground for NFL games with a dividing pitch system and later welcomed Queensberry and Matchroom boxing on the same floor plate.",
+        "historyZh": "托特納姆熱刺球場於2019年4月在北倫敦白哈特巷啟用。俱樂部為NFL設計可分式草皮，日後亦在同一樓板承辦Queensberry與Matchroom拳擊賽。",
+        "architectureEn": "Two pitches stack inside the bowl: a retractable grass surface for Spurs football and a synthetic NFL field underneath. For boxing, crews cover the playing surface to erect a ring surrounded by steep stands holding about 62,000 seats.",
+        "architectureZh": "碗型內疊兩片場地：可收合草皮供足球，下方為NFL人工場。拳擊賽時覆蓋球場搭台，陡峭看台約六萬二千席環繞拳台。",
+        "momentsEn": "Daniel Dubois knocked Anthony Joshua out in the fifth round of their IBF heavyweight title bout at Tottenham Hotspur Stadium on 21 September 2024. The upset aired on pay-per-view from a football ground that had opened primarily for Tottenham and NFL London games.",
+        "momentsZh": "2024年9月21日，Daniel Dubois在托特納姆熱刺球場第五回合擊倒Anthony Joshua，奪下IBF重量級金腰帶。這場爆冷在主要服務足球與NFL倫敦賽的球場付費轉播。",
+        "teamEn": "Tottenham Hotspur Football Club owns the stadium; boxing cards are promoted as one-off rentals.",
+        "teamZh": "托特納姆熱刺足球俱樂部擁有球場；拳擊賽以單次租用方式舉辦。",
+        "visitEn": "White Hart Lane National Rail and Tottenham Hale stations connect the ground to central London.",
+        "visitZh": "可經White Hart Lane國鐵站與Tottenham Hale站前往，連接倫敦市中心。"
+      }
+    },
+    {
+      "id": "combat-std-kingdom-arena",
+      "league": "Boxing",
+      "name": "Kingdom Arena",
+      "nameZh": "王國競技場",
+      "city": "Riyadh",
+      "cityZh": "利雅德",
+      "country": "SA",
+      "lat": 24.7746,
+      "lng": 46.7389,
+      "opened": 2024,
+      "capacity": 26000,
+      "surface": "ring",
+      "roof": "indoor",
+      "introEn": "Kingdom Arena opened in Riyadh in 2024 as part of the Riyadh Season build-out. Saudi-promoted boxing and UFC cards have headlined the venue for global pay-per-view audiences.",
+      "introZh": "王國競技場於2024年在利雅德啟用，屬利雅德季節建設一環。沙國主辦的拳擊與UFC賽事在此登上全球付費轉播。",
+      "wiki": "Kingdom Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kingdom_Arena",
+      "teamIds": [
+        "combat-venue-kingdom-arena"
+      ],
+      "detail": {
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kingdom_Arena",
+          "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Oleksandr_Usyk",
+          "https://en.wikipedia.org/wiki/Anthony_Joshua_vs._Francis_Ngannou"
+        ],
+        "historyEn": "Kingdom Arena opened in Riyadh in 2024 as part of the Riyadh Season entertainment build-out north of the city core. Saudi organizers have positioned the bowl for global boxing pay-per-views and UFC cards in the same calendar.",
+        "historyZh": "王國競技場於2024年在利雅德啟用，屬利雅德季節娛樂建設北擴計畫。沙國主辦方將此館定位為全球拳擊付費轉播與UFC賽事的共用場地。",
+        "architectureEn": "The indoor arena seats about 26,000 under a contemporary shell designed for concerts, combat sports, and esports. Workers convert the floor from staging to a boxing ring or Octagon between event weeks.",
+        "architectureZh": "室內館約兩萬六千席，當代外殼可承辦演唱會、格鬥與電競。賽事周之間可將地面從舞台轉為拳台或八角籠。",
+        "momentsEn": "Anthony Joshua stopped Francis Ngannou in the second round at Kingdom Arena on 8 March 2024 in a heavyweight bout that paired boxing with the former UFC champion. Oleksandr Usyk outpointed Tyson Fury over twelve rounds at the same venue on 18 May 2024 to unify the four major heavyweight belts.",
+        "momentsZh": "2024年3月8日，Anthony Joshua在王國競技場第二回合終結前UFC冠軍Francis Ngannou。2024年5月18日，Oleksandr Usyk在同館十二回合點數擊敗Tyson Fury，統一四大重量級金腰帶。",
+        "teamEn": "General Entertainment Authority events and Riyadh Season programming book Kingdom Arena for combat-sport weekends.",
+        "teamZh": "沙國娛樂總局與利雅德季節節目安排王國競技場的格鬥周末。",
+        "visitEn": "The venue lies in Riyadh's northwest expansion district with road links toward King Khalid International Airport.",
+        "visitZh": "場館位於利雅德西北擴建區，道路可通往哈立德國王國際機場方向。"
+      }
+    },
+    {
+      "id": "combat-std-korakuen",
+      "league": "Boxing",
+      "name": "Korakuen Hall",
+      "nameZh": "後樂園大廳",
+      "city": "Tokyo",
+      "cityZh": "東京",
+      "country": "JP",
+      "lat": 35.6986,
+      "lng": 139.751,
+      "opened": 1962,
+      "capacity": 2005,
+      "surface": "ring",
+      "roof": "indoor",
+      "introEn": "Korakuen Hall opened in Bunkyo, Tokyo, on 16 April 1962. Japanese boxing title fights and major prizefights have filled its compact bowl for more than six decades.",
+      "introZh": "後樂園大廳於1962年4月16日在東京文京區開幕。日本拳擊冠軍賽與重要職業拳賽六十餘年來在此舉行。",
+      "wiki": "Korakuen Hall",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Korakuen_Hall",
+      "teamIds": [
+        "combat-venue-korakuen"
+      ],
+      "detail": {
+        "sources": [
+          "https://en.wikipedia.org/wiki/Korakuen_Hall",
+          "https://en.wikipedia.org/wiki/Fighting_Harada",
+          "https://en.wikipedia.org/wiki/Yoko_Gushiken"
+        ],
+        "historyEn": "Korakuen Hall opened in Bunkyo, Tokyo, on 16 April 1962 beside the Tokyo Dome City complex. Japanese commissions and promoters have treated the compact room as the country's default stage for domestic title fights and world-championship cards.",
+        "historyZh": "後樂園大廳於1962年4月16日在東京文京區、東京巨蛋城旁開幕。日本拳擊委員會與推廣商長期將這座小館視為國內冠軍賽與世界拳王的預設舞台。",
+        "architectureEn": "The hall packs steep seats within a near-square footprint of just over two thousand capacity. Low ceilings and bright ring lights keep cameras close to fighters, which is why Japanese broadcasters favour the building for weekly cards.",
+        "architectureZh": "館內在略逾兩千席的方形空間內堆疊陡峭看台。低天花與明亮拳台燈讓鏡頭貼近選手，日本轉播因此偏好每周賽事在此拍攝。",
+        "momentsEn": "Fighting Harada packed Korakuen Hall while defending world flyweight and bantamweight titles in the 1960s after turning professional in Tokyo. Yoko Gushiken headlined the same building through the late 1970s, stopping challengers on world-title defenses broadcast nationwide from Bunkyo.",
+        "momentsZh": "原田騰在1960年代於東京轉職後，多次在後樂園大廳衛冕蒼蠅級與雛量級世界冠軍。具志堅用高在1970年代末同館衛冕WBA次蠅量級，全國轉播的衛冕戰在文京區上演。",
+        "teamEn": "Japanese promoters including Teiken and Kyoei assemble weekly fight cards at Korakuen Hall for domestic television.",
+        "teamZh": "帝拳、協榮等日本推廣商每周在後樂園組裝國內電視轉播賽程。",
+        "visitEn": "The hall stands at 1-3-61 Koraku in Bunkyo City, walking distance from Suidobashi and Korakuen stations.",
+        "visitZh": "地址為文京區後樂1-3-61，步行可達水道橋與後樂園站。"
+      }
+    }
+  ]
+}
