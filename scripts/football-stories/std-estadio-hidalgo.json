@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Hidalgo opened in 1993 in Pachuca.",
-      "zh": "Estadio Hidalgo於1993年在帕丘卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
+      "zh": "伊達爾戈球場——Estadio Hidalgo於1993年在帕丘卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
     },
     "architecture": {
       "en": "Estadio Hidalgo lists about 30,000 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於帕丘卡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Hidalgo"
+  "nameZh": "伊達爾戈球場",
+  "nameZhAliases": [
+    "伊達爾戈"
+  ]
 }

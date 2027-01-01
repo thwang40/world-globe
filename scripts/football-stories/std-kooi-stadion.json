@@ -33,7 +33,7 @@
   "sections": {
     "history": {
       "en": "SC Cambuur played at the Cambuurstadion from the club’s founding in 1964. Plans for a new ground behind the WTC Expo were first presented in 2013, and construction began in June 2022.",
-      "zh": "Kooi Stadion——甘堡爾自1964年建隊起使用舊 Cambuur 球場。2013年首度提出在 WTC 展覽館後方建新場，2022年6月動工。"
+      "zh": "庫伊球場——Kooi Stadion——甘堡爾自1964年建隊起使用舊 Cambuur 球場。2013年首度提出在 WTC 展覽館後方建新場，2022年6月動工。"
     },
     "architecture": {
       "en": "The stadium is part of the Elfstedenpark area development and holds 15,000, half as many again as the old ground.",
@@ -52,5 +52,8 @@
       "zh": "球場位於弗里斯蘭省首府呂伐登、WTC 展覽館附近的 Elfstedenpark 園區。"
     }
   },
-  "nameZh": "Kooi Stadion"
+  "nameZh": "庫伊球場",
+  "nameZhAliases": [
+    "庫伊"
+  ]
 }

@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "The stadium replaced the ageing Konya Atatürk Stadium, in use since the early 1950s, and forms part of a planned Olympic village of sports venues.",
-      "zh": "Konya Metropolitan Municipality Stadium取代1950年代初起使用的舊 Atatürk 球場，屬於科尼亞奧林匹克村運動園區的一部分。"
+      "zh": "科尼亞大都會球場——Konya Metropolitan Municipality Stadium取代1950年代初起使用的舊 Atatürk 球場，屬於科尼亞奧林匹克村運動園區的一部分。"
     },
     "architecture": {
       "en": "Its rounded, undulating stands evoke the dance of the whirling dervishes, and the roof is built like a spoked wheel.",
@@ -55,5 +55,8 @@
       "zh": "球場位於科尼亞主要城區 Selçuklu，從市中心北上請預留路程。"
     }
   },
-  "nameZh": "Konya Metropolitan Municipality Stadium"
+  "nameZh": "科尼亞大都會球場",
+  "nameZhAliases": [
+    "科尼亞大都會"
+  ]
 }

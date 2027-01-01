@@ -24,6 +24,7 @@ SKIP_PREMIUM = {
     "std-westfalenstadion",
     "std-maracan-stadium",
     "std-la-bombonera",
+    "std-estadio-azteca",
 }
 
 SENT_SPLIT = re.compile(r"(?<=[.!?。！？])\s+")

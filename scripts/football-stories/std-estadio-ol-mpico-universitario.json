@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Olímpico Universitario opened in 1952 in Mexico City.",
-      "zh": "Estadio Olímpico Universitario於1952年在墨西哥城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約83,954席。"
+      "zh": "大學奧林匹克體育場——Estadio Olímpico Universitario於1952年在墨西哥城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約83,954席。"
     },
     "architecture": {
       "en": "Estadio Olímpico Universitario lists about 83,954 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於墨西哥城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Olímpico Universitario"
+  "nameZh": "大學奧林匹克體育場",
+  "nameZhAliases": [
+    "大學奧林匹克"
+  ]
 }

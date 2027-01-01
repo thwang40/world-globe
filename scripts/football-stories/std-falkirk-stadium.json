@@ -51,5 +51,8 @@
       "zh": "球場位於蘇格蘭中部福爾柯克、消防局正對面，這是尋找入口的好地標。"
     }
   },
-  "nameZh": "Falkirk Stadium"
+  "nameZh": "福爾柯克球場",
+  "nameZhAliases": [
+    "福爾柯克"
+  ]
 }

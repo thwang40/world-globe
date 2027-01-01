@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Soldier Field opened in 1924 in Chicago.",
-      "zh": "軍人球場於1924年在芝加哥啟用，是MLS常用比賽場地。公開資料登錄足球容量約24,955席。"
+      "zh": "士兵球場——軍人球場於1924年在芝加哥啟用，是MLS常用比賽場地。公開資料登錄足球容量約24,955席。"
     },
     "architecture": {
       "en": "Soldier Field lists about 24,955 seats for football.",
@@ -40,11 +40,11 @@
     },
     "visiting": {
       "en": "The ground is in Chicago.",
-      "zh": "球場位於芝加哥，建議查詢當地大眾運輸或地圖路線，賽日宜提早出發較為保險。"
+      "zh": "球場位於芝加哥，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "軍人球場",
+  "nameZh": "士兵球場",
   "nameZhAliases": [
-    "軍人"
+    "士兵"
   ]
 }

@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "El Cilindro opened in 1950 in Avellaneda.",
-      "zh": "El Cilindro於1950年在阿韋利亞內達 (阿根廷)啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約55,880席。"
+      "zh": "圓柱體球場——El Cilindro於1950年在阿韋利亞內達 (阿根廷)啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約55,880席。"
     },
     "architecture": {
       "en": "El Cilindro lists about 55,880 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於阿韋利亞內達 (阿根廷)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "El Cilindro"
+  "nameZh": "圓柱體球場",
+  "nameZhAliases": [
+    "圓柱體"
+  ]
 }

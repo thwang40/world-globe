@@ -59,5 +59,9 @@
       "zh": "球場位於蒂爾堡的 Goirleseweg 路上，從市中心循地址即可輕鬆找到。"
     }
   },
-  "nameZh": "Koning Willem II Stadion"
+  "nameZh": "威廉二世球場",
+  "nameZhAliases": [
+    "威廉二世",
+    "紀念威廉二世國王"
+  ]
 }

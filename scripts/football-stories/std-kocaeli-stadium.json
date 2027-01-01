@@ -51,5 +51,8 @@
       "zh": "球場位於伊斯坦堡以東、伊茲米特灣畔的伊茲密特，可當日往返。"
     }
   },
-  "nameZh": "Kocaeli Stadium"
+  "nameZh": "科賈埃利球場",
+  "nameZhAliases": [
+    "科賈埃利"
+  ]
 }

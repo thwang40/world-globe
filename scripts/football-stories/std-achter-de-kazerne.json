@@ -52,5 +52,9 @@
       "zh": "球場位於安特衛普與布魯塞爾之間的梅赫倫，搭火車短程旅行即可抵達。"
     }
   },
-  "nameZh": "AFAS-stadion Achter de Kazerne"
+  "nameZh": "梅赫倫球場",
+  "nameZhAliases": [
+    "梅赫倫",
+    "梅赫倫自"
+  ]
 }

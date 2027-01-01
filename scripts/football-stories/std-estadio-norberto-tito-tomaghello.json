@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Norberto \"Tito\" Tomaghello opened in 1978 in Florencio Varela.",
-      "zh": "Estadio Norberto \"Tito\" Tomaghello於1978年在弗洛倫西奧·巴雷拉啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約18,700席。"
+      "zh": "諾貝托·蒂托·托馬蓋洛球場——Estadio Norberto \"Tito\" Tomaghello於1978年在弗洛倫西奧·巴雷拉啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約18,700席。"
     },
     "architecture": {
       "en": "Estadio Norberto \"Tito\" Tomaghello lists about 18,700 seats for football.",
@@ -43,5 +43,11 @@
       "zh": "球場位於弗洛倫西奧·巴雷拉，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Norberto \"Tito\" Tomaghello"
+  "nameZh": "諾貝托·蒂托·托馬蓋洛球場",
+  "nameZhAliases": [
+    "諾貝托·蒂托·托馬蓋洛",
+    "諾貝托",
+    "蒂托",
+    "托馬蓋洛球場"
+  ]
 }

@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Monumental José Fierro opened in 1922 in San Miguel de Tucumán.",
-      "zh": "Estadio Monumental José Fierro於1922年在聖米格爾-德相簿曼啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約40,000席。"
+      "zh": "荷西·菲爾羅紀念球場——Estadio Monumental José Fierro於1922年在聖米格爾-德相簿曼啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約40,000席。"
     },
     "architecture": {
       "en": "Estadio Monumental José Fierro lists about 40,000 seats for football.",
@@ -43,5 +43,10 @@
       "zh": "球場位於聖米格爾-德相簿曼，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Monumental José Fierro"
+  "nameZh": "荷西·菲爾羅紀念球場",
+  "nameZhAliases": [
+    "荷西·菲爾羅紀念",
+    "荷西",
+    "菲爾羅紀念球場"
+  ]
 }

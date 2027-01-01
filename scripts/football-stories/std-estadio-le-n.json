@@ -43,5 +43,8 @@
       "zh": "球場位於Leon，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio León"
+  "nameZh": "萊昂球場",
+  "nameZhAliases": [
+    "萊昂"
+  ]
 }

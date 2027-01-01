@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Monumental Presidente Perón opened in 1951 in Córdoba.",
-      "zh": "Estadio Monumental Presidente Perón於1951年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約32,535席。"
+      "zh": "貝隆總統紀念球場——Estadio Monumental Presidente Perón於1951年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約32,535席。"
     },
     "architecture": {
       "en": "Estadio Monumental Presidente Perón lists about 32,535 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於科爾多巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Monumental Presidente Perón"
+  "nameZh": "貝隆總統紀念球場",
+  "nameZhAliases": [
+    "貝隆總統紀念"
+  ]
 }

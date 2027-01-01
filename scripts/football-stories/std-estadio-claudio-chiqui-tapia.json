@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Claudio Chiqui Tapia opened in 1916 in Buenos Aires.",
-      "zh": "Estadio Claudio Chiqui Tapia於1916年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約4,400席。"
+      "zh": "克勞迪奧·奇基·塔皮亞球場——Estadio Claudio Chiqui Tapia於1916年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約4,400席。"
     },
     "architecture": {
       "en": "Estadio Claudio Chiqui Tapia lists about 4,400 seats for football.",
@@ -43,5 +43,11 @@
       "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Claudio Chiqui Tapia"
+  "nameZh": "克勞迪奧·奇基·塔皮亞球場",
+  "nameZhAliases": [
+    "克勞迪奧·奇基·塔皮亞",
+    "克勞迪奧",
+    "奇基",
+    "塔皮亞球場"
+  ]
 }

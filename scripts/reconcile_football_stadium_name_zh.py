@@ -11,8 +11,18 @@ ROOT = Path(__file__).resolve().parents[1]
 STORY_DIR = ROOT / "scripts" / "football-stories"
 LABELS_PATH = ROOT / "scripts" / "football-stadium-labels.json"
 DATA_PATH = ROOT / "public" / "data" / "football.json"
+OVERRIDES_PATH = ROOT / "scripts" / "football-stadium-name-zh-overrides.json"
 
 _SUFFIXES = ("球場", "體育場", "競技場", "運動場", "公園", "體育館")
+
+
+def load_manual() -> dict[str, dict]:
+    base = dict(MANUAL)
+    if OVERRIDES_PATH.exists():
+        ov = json.loads(OVERRIDES_PATH.read_text(encoding="utf-8"))
+        for sid, row in ov.items():
+            base[sid] = {**base.get(sid, {}), **row}
+    return base
 _STOP = frozenset(
     {
         "比賽",
@@ -71,7 +81,6 @@ MANUAL: dict[str, dict] = {
     "std-anfield": {"nameZh": "安菲爾德球場", "nameZhAliases": ["安菲爾德"]},
     "std-craven-cottage": {"nameZh": "克拉文農舍球場", "nameZhAliases": ["卡雲農舍球場"]},
     "std-la-bombonera": {"nameZh": "糖果盒球場", "nameZhAliases": ["阿爾韋託·J·阿曼多體育場", "拉邦博內拉"]},
-    "std-maracan-stadium": {"nameZh": "馬拉簡拿運動場", "nameZhAliases": ["馬拉簡拿"]},
 }
 
 
@@ -163,7 +172,29 @@ def normalize_label_name(name_zh: str) -> str:
     return name_zh.strip()
 
 
+def _has_cjk(text: str) -> bool:
+    return bool(re.search(r"[\u4e00-\u9fff]", text or ""))
+
+
+def pick_name_zh(manual: dict, labels_row: dict, raw: dict, catalog_nz: str) -> str:
+    if (manual.get("nameZh") or "").strip():
+        return normalize_label_name(manual["nameZh"].strip())
+    label = normalize_label_name((labels_row.get("nameZh") or "").strip())
+    if label and _has_cjk(label) and not re.search(r"[（(]", label):
+        return label
+    raw_nz = normalize_label_name((raw.get("nameZh") or "").strip())
+    if raw_nz and _has_cjk(raw_nz):
+        return raw_nz
+    return normalize_label_name(catalog_nz or label or raw_nz)
+
+
 def main():
+    import subprocess
+
+    subprocess.check_call(
+        [__import__("sys").executable, str(ROOT / "scripts/apply_football_stadium_name_zh_overrides.py")]
+    )
+    manual_all = load_manual()
     labels = json.loads(LABELS_PATH.read_text(encoding="utf-8"))
     payload = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     by_id = {s["id"]: s for s in payload.get("stadiums") or []}
@@ -175,11 +206,10 @@ def main():
         raw = json.loads(path.read_text(encoding="utf-8"))
         if raw.get("stadiumId") and raw["stadiumId"] != sid:
             continue
-        manual = MANUAL.get(sid, {})
+        manual = manual_all.get(sid, {})
         labels_row = labels.get(sid) or {}
         catalog_nz = (by_id.get(sid) or {}).get("nameZh") or ""
-        name_zh = (manual.get("nameZh") or raw.get("nameZh") or labels_row.get("nameZh") or catalog_nz).strip()
-        name_zh = normalize_label_name(name_zh)
+        name_zh = pick_name_zh(manual, labels_row, raw, catalog_nz)
         if not name_zh:
             continue
 
@@ -191,7 +221,10 @@ def main():
                 sec["zh"] = sec["zh"].replace(old, new, 1)
                 zh_text = zh_all(raw)
 
-        aliases = list(manual.get("nameZhAliases") or [])
+        if manual.get("nameZhAliases") == []:
+            aliases = []
+        else:
+            aliases = list(manual.get("nameZhAliases") or [])
         for a in infer_aliases(name_zh, zh_text):
             if a not in aliases:
                 aliases.append(a)
@@ -223,7 +256,7 @@ def main():
             path.write_text(after, encoding="utf-8")
             updated_stories += 1
 
-        if sid in labels:
+        if sid in labels and _has_cjk(name_zh) and not re.search(r"[（(]", name_zh):
             if labels[sid].get("nameZh") != name_zh:
                 labels[sid]["nameZh"] = name_zh
                 updated_labels += 1

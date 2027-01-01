@@ -41,7 +41,7 @@
   "sections": {
     "history": {
       "en": "The ground opened in January 2011 as MMArena, replacing the Stade Léon-Bollée. It was France’s first stadium naming deal, with insurer MMA, and took Marie Marvingt’s name in 2022.",
-      "zh": "Stade Marie-Marvingt2011年1月以 MMArena 啟用，取代 Léon-Bollée 球場；與保險公司 MMA 的合約是法國首例球場冠名，2022年改以 Marie Marvingt 命名。"
+      "zh": "馬麗·馬爾万球場——Stade Marie-Marvingt2011年1月以 MMArena 啟用，取代 Léon-Bollée 球場；與保險公司 MMA 的合約是法國首例球場冠名，2022年改以 Marie Marvingt 命名。"
     },
     "architecture": {
       "en": "Vinci’s subsidiary Le Mans Stadium holds a 35-year concession. The all-seated venue is the second-largest sports arena in the region.",
@@ -60,5 +60,8 @@
       "zh": "球場位於勒芒南部的體育園區。賽車週期間周邊交通繁忙，請提早規劃。"
     }
   },
-  "nameZh": "Stade Marie-Marvingt"
+  "nameZh": "馬麗·馬爾万球場",
+  "nameZhAliases": [
+    "馬麗·馬爾万"
+  ]
 }

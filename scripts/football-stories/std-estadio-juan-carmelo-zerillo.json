@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Juan Carmelo Zerillo opened in 1924 in La Plata.",
-      "zh": "Estadio Juan Carmelo Zerillo於1924年在拉普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,973席。"
+      "zh": "胡安·卡梅洛·澤里略球場——Estadio Juan Carmelo Zerillo於1924年在拉普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,973席。"
     },
     "architecture": {
       "en": "Estadio Juan Carmelo Zerillo lists about 30,973 seats for football.",
@@ -43,5 +43,11 @@
       "zh": "球場位於拉普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Juan Carmelo Zerillo"
+  "nameZh": "胡安·卡梅洛·澤里略球場",
+  "nameZhAliases": [
+    "澤里略球場",
+    "胡安·卡梅洛·澤里略",
+    "胡安",
+    "卡梅洛"
+  ]
 }

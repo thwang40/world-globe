@@ -9,7 +9,14 @@ STORY_DIR = ROOT / "scripts" / "football-stories"
 OUT = ROOT / "public" / "data" / "football.json"
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from sports_story_common import flatten_story_sections, validate_stadium_stories  # noqa: E402
+from sports_story_common import (  # noqa: E402
+    assert_football_stadium_name_zh_catalog,
+    flatten_story_sections,
+    validate_stadium_stories,
+)
+
+NAME_ZH_OVERRIDES_PATH = ROOT / "scripts" / "football-stadium-name-zh-overrides.json"
+LABELS_PATH = ROOT / "scripts" / "football-stadium-labels.json"
 
 FOOTBALL_FLAGSHIP = {
     "std-camp-nou",
@@ -75,6 +82,30 @@ def load_story(stadium_id: str):
     return flatten_story_sections(nested)
 
 
+def sync_name_zh_from_labels(stadiums: list[dict]) -> None:
+    if not LABELS_PATH.exists():
+        return
+    labels = json.loads(LABELS_PATH.read_text(encoding="utf-8"))
+    for stadium in stadiums:
+        row = labels.get(stadium["id"]) or {}
+        if row.get("name"):
+            stadium["name"] = row["name"]
+        if row.get("nameZh"):
+            stadium["nameZh"] = row["nameZh"]
+
+
+def load_name_zh_overrides() -> dict:
+    if not NAME_ZH_OVERRIDES_PATH.exists():
+        return {}
+    return json.loads(NAME_ZH_OVERRIDES_PATH.read_text(encoding="utf-8"))
+
+
+def apply_catalog_name_overrides(stadium: dict, overrides: dict) -> None:
+    row = overrides.get(stadium["id"]) or {}
+    if row.get("name"):
+        stadium["name"] = row["name"]
+
+
 def apply_story_name_zh(stadium: dict, raw: dict) -> None:
     nz = (raw.get("nameZh") or "").strip()
     if nz:
@@ -100,8 +131,11 @@ def main():
     league_filter = parse_leagues(sys.argv)
     if "--validate-only" in sys.argv:
         payload = json.loads(OUT.read_text(encoding="utf-8"))
+        stadiums = payload.get("stadiums") or []
+        sync_name_zh_from_labels(stadiums)
+        assert_football_stadium_name_zh_catalog(stadiums)
         validate_stadium_stories(
-            payload.get("stadiums") or [],
+            stadiums,
             **football_validate_kwargs(),
         )
         n = sum(1 for s in payload["stadiums"] if s.get("detail"))
@@ -109,6 +143,10 @@ def main():
         return
 
     payload = json.loads(OUT.read_text(encoding="utf-8"))
+    sync_name_zh_from_labels(payload["stadiums"])
+    name_overrides = load_name_zh_overrides()
+    for stadium in payload["stadiums"]:
+        apply_catalog_name_overrides(stadium, name_overrides)
     merged = 0
     for stadium in payload["stadiums"]:
         if league_filter and stadium.get("league") not in league_filter:
@@ -121,6 +159,8 @@ def main():
         stadium["detail"] = load_story(stadium["id"])
         apply_story_name_zh(stadium, raw)
         merged += 1
+    sync_name_zh_from_labels(payload["stadiums"])
+    assert_football_stadium_name_zh_catalog(payload["stadiums"])
     validate_stadium_stories(payload["stadiums"], **football_validate_kwargs())
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("merged", merged, "football stadiums with detail")

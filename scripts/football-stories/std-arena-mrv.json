@@ -43,5 +43,8 @@
       "zh": "球場位於貝洛奧裡藏特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Arena MRV"
+  "nameZh": "MRV競技場",
+  "nameZhAliases": [
+    "MRV"
+  ]
 }

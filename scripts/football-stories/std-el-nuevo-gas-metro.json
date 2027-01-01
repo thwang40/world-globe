@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Pedro Bidegain opened in 1993 in Buenos Aires.",
-      "zh": "Estadio Pedro Bidegain於1993年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,000席。"
+      "zh": "佩德羅·比德蓋恩球場——Estadio Pedro Bidegain於1993年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,000席。"
     },
     "architecture": {
       "en": "Estadio Pedro Bidegain lists about 50,000 seats for football.",
@@ -43,5 +43,10 @@
       "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Pedro Bidegain"
+  "nameZh": "佩德羅·比德蓋恩球場",
+  "nameZhAliases": [
+    "佩德羅·比德蓋恩",
+    "佩德羅",
+    "比德蓋恩球場"
+  ]
 }

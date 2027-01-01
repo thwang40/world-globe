@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Gigante de Arroyito opened in 1926 in Rosario.",
-      "zh": "Estadio Gigante de Arroyito於1926年在羅薩裡奧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約46,000席。"
+      "zh": "阿羅約托巨人體育場——Estadio Gigante de Arroyito於1926年在羅薩裡奧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約46,000席。"
     },
     "architecture": {
       "en": "Estadio Gigante de Arroyito lists about 46,000 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於羅薩裡奧，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Gigante de Arroyito"
+  "nameZh": "阿羅約托巨人體育場",
+  "nameZhAliases": [
+    "阿羅約托巨人"
+  ]
 }

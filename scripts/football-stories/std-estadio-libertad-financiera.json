@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Libertad Financiera opened in 2002 in San Luis Potosí City.",
-      "zh": "Estadio Libertad Financiera於2002年在聖路易斯波託西啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約25,709席。"
+      "zh": "金融自由球場——Estadio Libertad Financiera於2002年在聖路易斯波託西啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約25,709席。"
     },
     "architecture": {
       "en": "Estadio Libertad Financiera lists about 25,709 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於聖路易斯波託西，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Libertad Financiera"
+  "nameZh": "金融自由球場",
+  "nameZhAliases": [
+    "金融自由"
+  ]
 }

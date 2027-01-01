@@ -60,5 +60,8 @@
       "zh": "球場位於土耳其東南部迪亞巴克爾的 Kayapınar 區，從舊城前往請先查詢交通。"
     }
   },
-  "nameZh": "Diyarbakır Stadium"
+  "nameZh": "迪亞巴克爾球場",
+  "nameZhAliases": [
+    "迪亞巴克爾"
+  ]
 }

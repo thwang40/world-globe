@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Víctor Legrotaglie opened in 1934 in Mendoza.",
-      "zh": "Estadio Víctor Legrotaglie於1934年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約11,500席。"
+      "zh": "維克托·萊格羅塔列球場——Estadio Víctor Legrotaglie於1934年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約11,500席。"
     },
     "architecture": {
       "en": "Estadio Víctor Legrotaglie lists about 11,500 seats for football.",
@@ -43,5 +43,10 @@
       "zh": "球場位於門多薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Víctor Legrotaglie"
+  "nameZh": "維克托·萊格羅塔列球場",
+  "nameZhAliases": [
+    "維克托·萊格羅塔列",
+    "維克托",
+    "萊格羅塔列球場"
+  ]
 }

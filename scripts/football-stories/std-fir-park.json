@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Motherwell, formed in 1886, moved to Fir Park in 1896 from Dalziel Park. The ground also served as Gretna’s temporary home in 2007–08.",
-      "zh": "馬瑟韋爾1886年成軍，1896年由 Dalziel Park 遷至 Fir Park；2007–08賽季曾供 Gretna 暫用。"
+      "zh": "冷杉公園球場——馬瑟韋爾1886年成軍，1896年由 Dalziel Park 遷至 Fir Park；2007–08賽季曾供 Gretna 暫用。"
     },
     "architecture": {
       "en": "The ground looks unbalanced, with one large stand against three smaller ones. A main stand was never completed across the full length, leaving part of its frame unused.",
@@ -55,5 +55,8 @@
       "zh": "球場位於北拉納克郡的馬瑟韋爾，火車站步行約15分鐘即可抵達。"
     }
   },
-  "nameZh": "Fir Park"
+  "nameZh": "冷杉公園球場",
+  "nameZhAliases": [
+    "冷杉公園"
+  ]
 }

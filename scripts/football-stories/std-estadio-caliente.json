@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Caliente opened in 2006 in Tijuana.",
-      "zh": "Estadio Caliente於2006年在提華納啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約27,333席。"
+      "zh": "火熱球場——Estadio Caliente於2006年在提華納啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約27,333席。"
     },
     "architecture": {
       "en": "Estadio Caliente lists about 27,333 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於提華納，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Caliente"
+  "nameZh": "火熱球場",
+  "nameZhAliases": [
+    "火熱"
+  ]
 }

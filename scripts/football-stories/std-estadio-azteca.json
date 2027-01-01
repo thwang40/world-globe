@@ -1,50 +1,60 @@
 {
   "stadiumId": "std-estadio-azteca",
+  "nameZh": "班諾特球場",
+  "nameZhAliases": [
+    "阿茲特克球場",
+    "班諾特"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    "https://en.wikipedia.org/wiki/Estadio_Azteca",
+    "https://apnews.com/article/azteca-stadium-banorte-2026-world-cup-d7366075d1e58a40499e5cbdc9f024f8"
   ],
   "claims": [
     {
-      "text": "Estadio Azteca (https://en.wikipedia.org/wiki/Estadio_Azteca)",
+      "text": "Opened in 1966 in Mexico City as Estadio Azteca",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     },
     {
-      "text": "Opened 1966",
+      "text": "Renamed Estadio Banorte on 14 March 2025 under a naming-rights and modernization deal with Banorte and Grupo Ollamani",
+      "url": "https://apnews.com/article/azteca-stadium-banorte-2026-world-cup-d7366075d1e58a40499e5cbdc9f024f8"
+    },
+    {
+      "text": "Listed football capacity about 87,523",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     },
     {
-      "text": "Capacity 87523",
+      "text": "Club América list the ground as a Liga MX home venue",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     },
     {
-      "text": "Home: América",
+      "text": "Hosted men's World Cup finals in 1970 and 1986 and is set to host the 2026 World Cup opener",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "FIFA World Cup matches at the venue are expected to use the Azteca name under FIFA sponsorship rules",
+      "url": "https://www.espn.com/soccer/story/_/id/44253209/estadio-azteca-banorte-new-name-world-cup-2026-remodel"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Azteca opened in 1966 in Mexico City.",
-      "zh": "阿茲特克體育場於1966年在墨西哥城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約87,523席。"
+      "en": "Estadio Azteca opened in 1966 in Mexico City. On 14 March 2025 it was rebranded Estadio Banorte after Banorte and Grupo Ollamani agreed naming rights tied to stadium modernization financing.",
+      "zh": "球場1966年在墨西哥城啟用，長期稱為阿茲特克球場。2025年3月14日起因班諾特銀行與奧拉馬尼集團的冠名與融資協議，官方名稱改為班諾特球場。"
     },
     "architecture": {
-      "en": "Estadio Azteca lists about 87,523 seats for football.",
-      "zh": "阿茲特克體育場設有足球用草皮與環繞看台，登錄容量約87,523席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Estadio Banorte lists about 87,523 seats for football, making it one of the largest club grounds in the Americas.",
+      "zh": "班諾特球場足球賽事登錄約87,523席，是美洲規模最大的足球場之一；現代化工程持續更新設施。"
     },
     "moments": {
-      "en": "Estadio Azteca hosts Liga MX fixtures per the league schedule.",
-      "zh": "阿茲特克體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It hosted the 1970 and 1986 men's World Cup finals and is scheduled for the opening match of the 2026 World Cup. FIFA tournaments are expected to use the historic Azteca branding despite the commercial rename.",
+      "zh": "這裡曾舉行1970與1986年男子世界盃決賽，並將承辦2026年世界盃開幕戰。國際足總賽事期間仍可能沿用阿茲特克球場名稱。"
     },
     "homeTeam": {
-      "en": "América, Atlante, Cruz Azul list Estadio Azteca as a home venue in the Liga MX.",
-      "zh": "美洲、阿藍特、藍十字在Liga MX以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "Club América and other Liga MX sides have staged home matches here across the stadium's history.",
+      "zh": "美洲足球俱樂部與其他墨超球隊長期在此出賽；賽季主場安排以聯賽與球會公告為準。"
     },
     "visiting": {
-      "en": "The ground is in Mexico City.",
-      "zh": "球場位於墨西哥城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The ground is in southern Mexico City on the historic Azteca site.",
+      "zh": "班諾特球場位於墨西哥城南部的阿茲特克園區，建議搭乘大眾運輸前往，賽日宜提早出發。"
     }
-  },
-  "nameZh": "阿茲特克體育場",
-  "nameZhAliases": [
-    "阿茲特克"
-  ]
+  }
 }

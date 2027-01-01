@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Bautista Gargantini opened in 1925 in Mendoza.",
-      "zh": "Estadio Bautista Gargantini於1925年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約14,000席。"
+      "zh": "包蒂斯塔·加甘提尼球場——Estadio Bautista Gargantini於1925年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約14,000席。"
     },
     "architecture": {
       "en": "Estadio Bautista Gargantini lists about 14,000 seats for football.",
@@ -43,5 +43,10 @@
       "zh": "球場位於門多薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Bautista Gargantini"
+  "nameZh": "包蒂斯塔·加甘提尼球場",
+  "nameZhAliases": [
+    "包蒂斯塔·加甘提尼",
+    "包蒂斯塔",
+    "加甘提尼球場"
+  ]
 }

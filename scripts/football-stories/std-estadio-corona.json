@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Corona opened in 2009 in Torreón.",
-      "zh": "Estadio Corona於2009年在託雷翁啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
+      "zh": "科羅娜球場——Estadio Corona於2009年在託雷翁啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
     },
     "architecture": {
       "en": "Estadio Corona lists about 30,000 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於託雷翁，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Corona"
+  "nameZh": "科羅娜球場",
+  "nameZhAliases": [
+    "科羅娜"
+  ]
 }

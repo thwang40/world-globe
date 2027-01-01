@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Telstar’s home in Velsen-Zuid opened in 1948 and saw modest renovations in 1999, 2009 and 2025. It has traded under the names BUKO Stadion and 711 Stadion.",
-      "zh": "Sportpark Schoonenberg——泰斯達位於 Velsen-Zuid 的主場1948年啟用，1999、2009與2025年陸續整修，冠名曾用 BUKO 與711。"
+      "zh": "舍嫩貝格運動公園球場——Sportpark Schoonenberg——泰斯達位於 Velsen-Zuid 的主場1948年啟用，1999、2009與2025年陸續整修，冠名曾用 BUKO 與711。"
     },
     "architecture": {
       "en": "A 1999 conversion made the east stand all-seated, the west stand added new changing rooms in 2009, and north and south stands arrived in 2025.",
@@ -55,5 +55,8 @@
       "zh": "球場位於阿姆斯特丹以西、近海的 Velsen-Zuid，座位有限，購票宜趁早。"
     }
   },
-  "nameZh": "Sportpark Schoonenberg"
+  "nameZh": "舍嫩貝格運動公園球場",
+  "nameZhAliases": [
+    "舍嫩貝格運動公園"
+  ]
 }

@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio José María Minella opened in 1978 in Mar del Plata.",
-      "zh": "Estadio José María Minella於1978年在馬德普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,180席。"
+      "zh": "何塞·瑪利亞·米內利亞球場——Estadio José María Minella於1978年在馬德普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,180席。"
     },
     "architecture": {
       "en": "Estadio José María Minella lists about 50,180 seats for football.",
@@ -43,5 +43,11 @@
       "zh": "球場位於馬德普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio José María Minella"
+  "nameZh": "何塞·瑪利亞·米內利亞球場",
+  "nameZhAliases": [
+    "何塞·瑪利亞·米內利亞",
+    "何塞",
+    "瑪利亞",
+    "米內利亞球場"
+  ]
 }

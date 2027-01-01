@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Libertadores de América – Ricardo Enrique Bochini opened in 2009 in Avellaneda.",
-      "zh": "Estadio Libertadores de América – Ricardo Enrique Bochini於2009年在阿韋利亞內達 (阿根廷)啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約43,364席。"
+      "zh": "美洲解放者球場——Estadio Libertadores de América – Ricardo Enrique Bochini於2009年在阿韋利亞內達 (阿根廷)啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約43,364席。"
     },
     "architecture": {
       "en": "Estadio Libertadores de América – Ricardo Enrique Bochini lists about 43,364 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於阿韋利亞內達 (阿根廷)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Libertadores de América – Ricardo Enrique Bochini"
+  "nameZh": "美洲解放者球場",
+  "nameZhAliases": [
+    "美洲解放者"
+  ]
 }

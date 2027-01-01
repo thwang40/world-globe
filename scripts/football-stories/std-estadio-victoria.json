@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Victoria opened in 2003 in Aguascalientes City.",
-      "zh": "維多利亞運動場 (墨西哥)於2003年在阿瓜斯卡連特斯啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約35,000席。"
+      "zh": "阿瓜斯卡維多利亞體育場——維多利亞運動場 (墨西哥)於2003年在阿瓜斯卡連特斯啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約35,000席。"
     },
     "architecture": {
       "en": "Estadio Victoria lists about 35,000 seats for football.",
@@ -43,9 +43,8 @@
       "zh": "球場位於阿瓜斯卡連特斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "維多利亞運動場 (墨西哥)",
+  "nameZh": "阿瓜斯卡維多利亞體育場",
   "nameZhAliases": [
-    "維多利亞運動場",
-    "墨西哥"
+    "阿瓜斯卡維多利亞"
   ]
 }

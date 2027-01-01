@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Universitario opened in 1967 in San Nicolás de los Garza.",
-      "zh": "Estadio Universitario於1967年在聖尼古拉斯-德洛斯加爾薩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約45,257席。"
+      "zh": "蒙特雷大學體育場——Estadio Universitario於1967年在聖尼古拉斯-德洛斯加爾薩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約45,257席。"
     },
     "architecture": {
       "en": "Estadio Universitario lists about 45,257 seats for football.",
@@ -43,5 +43,9 @@
       "zh": "球場位於聖尼古拉斯-德洛斯加爾薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Universitario"
+  "nameZh": "蒙特雷大學體育場",
+  "nameZhAliases": [
+    "大學體育場",
+    "蒙特雷大學"
+  ]
 }

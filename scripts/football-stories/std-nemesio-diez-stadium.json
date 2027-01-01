@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Nemesio Diez Stadium opened in 1954 in Toluca.",
-      "zh": "Nemesio Diez Stadium於1954年在託盧卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約21,091席。"
+      "zh": "內梅西奧·狄茲球場——Nemesio Diez Stadium於1954年在託盧卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約21,091席。"
     },
     "architecture": {
       "en": "Nemesio Diez Stadium lists about 21,091 seats for football.",
@@ -43,5 +43,10 @@
       "zh": "球場位於託盧卡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Nemesio Diez Stadium"
+  "nameZh": "內梅西奧·狄茲球場",
+  "nameZhAliases": [
+    "內梅西奧·狄茲",
+    "內梅西奧",
+    "狄茲球場"
+  ]
 }

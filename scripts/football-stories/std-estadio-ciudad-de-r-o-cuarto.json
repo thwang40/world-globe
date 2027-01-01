@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Ciudad de Río Cuarto opened in 1938 in Río Cuarto.",
-      "zh": "Estadio Ciudad de Río Cuarto於1938年在裡奧誇爾託啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約12,000席。"
+      "zh": "里奧夸爾托市球場——Estadio Ciudad de Río Cuarto於1938年在裡奧誇爾託啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約12,000席。"
     },
     "architecture": {
       "en": "Estadio Ciudad de Río Cuarto lists about 12,000 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於裡奧誇爾託，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Ciudad de Río Cuarto"
+  "nameZh": "里奧夸爾托市球場",
+  "nameZhAliases": [
+    "里奧夸爾托市"
+  ]
 }

@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Allianz Field opened in 2019 in Saint Paul.",
-      "zh": "安聯體育場 (美國)於2019年在聖保羅啟用，是MLS常用比賽場地。公開資料登錄足球容量約19,400席。"
+      "zh": "明尼蘇達安聯球場——安聯體育場 (美國)於2019年在聖保羅啟用，是MLS常用比賽場地。公開資料登錄足球容量約19,400席。"
     },
     "architecture": {
       "en": "Allianz Field lists about 19,400 seats for football.",
@@ -43,9 +43,8 @@
       "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "安聯體育場 (美國)",
+  "nameZh": "明尼蘇達安聯球場",
   "nameZhAliases": [
-    "安聯體育場",
-    "美國"
+    "明尼蘇達安聯"
   ]
 }

@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estádio Cícero de Souza Marques opened in 1954 in Bragança Paulista.",
-      "zh": "Estádio Cícero de Souza Marques於1954年在布拉幹薩-保利斯塔啟用，是Série A常用比賽場地。公開資料登錄足球容量約15,966席。"
+      "zh": "西西羅·德索薩·馬克斯球場——Estádio Cícero de Souza Marques於1954年在布拉幹薩-保利斯塔啟用，是Série A常用比賽場地。公開資料登錄足球容量約15,966席。"
     },
     "architecture": {
       "en": "Estádio Cícero de Souza Marques lists about 15,966 seats for football.",
@@ -43,5 +43,11 @@
       "zh": "球場位於布拉幹薩-保利斯塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estádio Cícero de Souza Marques"
+  "nameZh": "西西羅·德索薩·馬克斯球場",
+  "nameZhAliases": [
+    "西西羅·德索薩·馬克斯",
+    "西西羅",
+    "德索薩",
+    "馬克斯球場"
+  ]
 }

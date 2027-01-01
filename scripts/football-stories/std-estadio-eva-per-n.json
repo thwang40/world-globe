@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Eva Perón opened in 1951 in Junín.",
-      "zh": "Estadio Eva Perón於1951年在胡寧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約23,000席。"
+      "zh": "伊娃·貝隆球場——Estadio Eva Perón於1951年在胡寧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約23,000席。"
     },
     "architecture": {
       "en": "Estadio Eva Perón lists about 23,000 seats for football.",
@@ -43,5 +43,10 @@
       "zh": "球場位於胡寧，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Eva Perón"
+  "nameZh": "伊娃·貝隆球場",
+  "nameZhAliases": [
+    "伊娃·貝隆",
+    "伊娃",
+    "貝隆球場"
+  ]
 }

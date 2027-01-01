@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Corregidora opened in 1985 in Querétaro City.",
-      "zh": "Estadio Corregidora於1985年在克雷塔羅啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約35,575席。"
+      "zh": "科雷希多拉球場——Estadio Corregidora於1985年在克雷塔羅啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約35,575席。"
     },
     "architecture": {
       "en": "Estadio Corregidora lists about 35,575 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於克雷塔羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Corregidora"
+  "nameZh": "科雷希多拉球場",
+  "nameZhAliases": [
+    "科雷希多拉"
+  ]
 }

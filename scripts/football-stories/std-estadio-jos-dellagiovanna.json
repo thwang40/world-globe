@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio José Dellagiovanna opened in 1936 in Victoria.",
-      "zh": "Estadio José Dellagiovanna於1936年在維多利亞啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約26,282席。"
+      "zh": "何塞·德拉吉奧萬納球場——Estadio José Dellagiovanna於1936年在維多利亞啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約26,282席。"
     },
     "architecture": {
       "en": "Estadio José Dellagiovanna lists about 26,282 seats for football.",
@@ -43,5 +43,10 @@
       "zh": "球場位於維多利亞，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio José Dellagiovanna"
+  "nameZh": "何塞·德拉吉奧萬納球場",
+  "nameZhAliases": [
+    "何塞·德拉吉奧萬納",
+    "何塞",
+    "德拉吉奧萬納球場"
+  ]
 }

@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Arena Condá opened in 1976 in Chapecó.",
-      "zh": "Arena Condá於1976年在沙佩科啟用，是Série A常用比賽場地。公開資料登錄足球容量約22,600席。"
+      "zh": "孔達競技場——Arena Condá於1976年在沙佩科啟用，是Série A常用比賽場地。公開資料登錄足球容量約22,600席。"
     },
     "architecture": {
       "en": "Arena Condá lists about 22,600 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於沙佩科，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Arena Condá"
+  "nameZh": "孔達競技場",
+  "nameZhAliases": [
+    "孔達"
+  ]
 }

@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez opened in 1929 in Lanús.",
-      "zh": "Estadio Ciudad de Lanús – Néstor Díaz Pérez於1929年在拉努斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,584席。"
+      "zh": "拉努斯市球場——Estadio Ciudad de Lanús – Néstor Díaz Pérez於1929年在拉努斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,584席。"
     },
     "architecture": {
       "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez lists about 49,584 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於拉努斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Ciudad de Lanús – Néstor Díaz Pérez"
+  "nameZh": "拉努斯市球場",
+  "nameZhAliases": [
+    "拉努斯市"
+  ]
 }

@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "El Gigante de Alberdi opened in 1929 in Córdoba.",
-      "zh": "El Gigante de Alberdi於1929年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約34,830席。"
+      "zh": "阿爾韋迪巨人體育場——El Gigante de Alberdi於1929年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約34,830席。"
     },
     "architecture": {
       "en": "El Gigante de Alberdi lists about 34,830 seats for football.",
@@ -43,5 +43,8 @@
       "zh": "球場位於科爾多巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "El Gigante de Alberdi"
+  "nameZh": "阿爾韋迪巨人體育場",
+  "nameZhAliases": [
+    "阿爾韋迪巨人"
+  ]
 }

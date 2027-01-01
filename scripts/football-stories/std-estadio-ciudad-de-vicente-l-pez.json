@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Ciudad de Vicente López opened in 1979 in Florida Este.",
-      "zh": "Estadio Ciudad de Vicente López於1979年在東佛羅裡達啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約28,530席。"
+      "zh": "維森特·洛佩斯市球場——Estadio Ciudad de Vicente López於1979年在東佛羅裡達啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約28,530席。"
     },
     "architecture": {
       "en": "Estadio Ciudad de Vicente López lists about 28,530 seats for football.",
@@ -43,5 +43,10 @@
       "zh": "球場位於東佛羅裡達，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Ciudad de Vicente López"
+  "nameZh": "維森特·洛佩斯市球場",
+  "nameZhAliases": [
+    "維森特·洛佩斯市",
+    "維森特",
+    "洛佩斯市球場"
+  ]
 }

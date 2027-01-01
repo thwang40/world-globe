@@ -24,7 +24,7 @@
   "sections": {
     "history": {
       "en": "Estadio Jorge Luis Hirschi opened in 1907 in La Plata.",
-      "zh": "Estadio Jorge Luis Hirschi於1907年在拉普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,018席。"
+      "zh": "豪爾赫·路易斯·希爾奇球場——Estadio Jorge Luis Hirschi於1907年在拉普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,018席。"
     },
     "architecture": {
       "en": "Estadio Jorge Luis Hirschi lists about 30,018 seats for football.",
@@ -43,5 +43,11 @@
       "zh": "球場位於拉普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
     }
   },
-  "nameZh": "Estadio Jorge Luis Hirschi"
+  "nameZh": "豪爾赫·路易斯·希爾奇球場",
+  "nameZhAliases": [
+    "豪爾赫·路易斯·希爾奇",
+    "豪爾赫",
+    "路易斯",
+    "希爾奇球場"
+  ]
 }
