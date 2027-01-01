@@ -39,6 +39,7 @@ jobs:
           python3 scripts/build-tennis-data.py --validate-only
           python3 scripts/build-nfl-data.py --validate-only
           python3 scripts/build-nhl-data.py --validate-only
+          python3 scripts/build-volleyball-data.py --validate-only
       - name: Build
         run: npm run build
         env:

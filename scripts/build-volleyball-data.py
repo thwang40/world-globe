@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""Build public/data/volleyball.json from scripts/volleyball_seed.py (offline)."""
+import argparse
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "public/data/volleyball.json"
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sports_build_common import (  # noqa: E402
+    assert_intro_opened_match,
+    assert_no_trailing_paren_name,
+    assert_required_fields,
+    assert_sport_zh_tw,
+)
+from sports_venue_detail import (  # noqa: E402
+    assert_all_venue_details,
+    merge_detail_into_stadium,
+)
+from volleyball_seed import SEASON, SOURCES, STADIUMS, TEAMS  # noqa: E402
+from volleyball_venue_details import DETAILS  # noqa: E402
+
+# Club counts per 2026–27 competition, keyed by division where a league has two.
+EXPECTED_TEAMS = {
+    "TPVL": 5,
+    "SV.Men": 12,
+    "SV.Women": 14,
+    "SuperLega": 12,
+    "SerieA1": 14,
+    "Efeler": 14,
+    "Sultanlar": 14,
+    "PlusLiga": 14,
+    "TauronKobiet": 12,
+    "BR.Men": 12,
+    "BR.Women": 12,
+    "KR.Men": 7,
+    "KR.Women": 7,
+}
+EXPECTED_STADIUMS = 127
+
+
+def team_record(team):
+    rec = {"id": team["id"], "league": team["league"]}
+    if team.get("conference"):
+        rec["conference"] = team["conference"]
+    rec.update(
+        filterTags=[],
+        name=team["name"],
+        nameZh=team["nameZh"],
+        stadiumId=team["stadiumId"],
+    )
+    if team.get("secondaryIds"):
+        rec["secondaryIds"] = list(team["secondaryIds"])
+    return rec
+
+
+def source_url(std, detail):
+    if std.get("wiki"):
+        return f"https://{std['wikiHost']}/wiki/{quote(std['wiki'].replace(' ', '_'), safe='_()')}"
+    return detail["sources"][0]
+
+
+def build_payload():
+    teams = [team_record(t) for t in TEAMS]
+
+    stadiums = []
+    for sid, std in STADIUMS.items():
+        primary = [t for t in teams if t["stadiumId"] == sid]
+        tenants = primary + [t for t in teams if sid in t.get("secondaryIds", [])]
+        if not tenants:
+            raise SystemExit(f"stadium without a team: {sid}")
+        detail = DETAILS.get(sid)
+        if not detail:
+            raise SystemExit(f"stadium without a venue story: {sid}")
+        rec = {"id": sid, "league": tenants[0]["league"]}
+        for key in (
+            "name",
+            "nameZh",
+            "city",
+            "cityZh",
+            "country",
+            "lat",
+            "lng",
+            "opened",
+            "capacity",
+            "surface",
+            "roof",
+            "introEn",
+            "introZh",
+        ):
+            rec[key] = std[key]
+        rec["wiki"] = std.get("wiki", "")
+        rec["wikiHost"] = std.get("wikiHost", "")
+        rec["sourceUrl"] = source_url(std, detail)
+        rec["teamIds"] = [t["id"] for t in tenants]
+        for flag in ("openedUnknown", "capacityUnknown"):
+            if std.get(flag):
+                rec[flag] = True
+        if not primary:
+            rec["secondary"] = True
+        if len(tenants) > 1:
+            rec["sharedVenue"] = True
+        merge_detail_into_stadium(rec, detail)
+        stadiums.append(rec)
+
+    return {"season": SEASON, "sources": SOURCES, "teams": teams, "stadiums": stadiums}
+
+
+def assert_counts(payload):
+    teams, stadiums = payload["teams"], payload["stadiums"]
+    counts = Counter(t.get("conference") or t["league"] for t in teams)
+    wrong = {
+        key: (counts.get(key, 0), EXPECTED_TEAMS.get(key, 0))
+        for key in set(counts) | set(EXPECTED_TEAMS)
+        if counts.get(key, 0) != EXPECTED_TEAMS.get(key, 0)
+    }
+    if wrong:
+        raise SystemExit(f"team counts (got, expected): {wrong}")
+    if len(stadiums) != EXPECTED_STADIUMS:
+        raise SystemExit(f"expected {EXPECTED_STADIUMS} stadiums, got {len(stadiums)}")
+
+    for label, items in (("team", teams), ("stadium", stadiums)):
+        dupes = [key for key, n in Counter(i["id"] for i in items).items() if n > 1]
+        if dupes:
+            raise SystemExit(f"duplicate {label} ids: {dupes}")
+
+    team_ids = {t["id"] for t in teams}
+    stadium_ids = {s["id"] for s in stadiums}
+    for team in teams:
+        missing = [sid for sid in (team["stadiumId"], *team.get("secondaryIds", [])) if sid not in stadium_ids]
+        if missing:
+            raise SystemExit(f"{team['id']} points at unknown stadiums: {missing}")
+    for stadium in stadiums:
+        if not stadium["teamIds"] or set(stadium["teamIds"]) - team_ids:
+            raise SystemExit(f"{stadium['id']} has bad teamIds: {stadium['teamIds']}")
+
+
+def validate_payload(payload):
+    assert_counts(payload)
+    teams, stadiums = payload["teams"], payload["stadiums"]
+    assert_required_fields(
+        teams,
+        stadiums,
+        ["id", "league", "name", "nameZh", "stadiumId"],
+        [
+            "id",
+            "name",
+            "nameZh",
+            "city",
+            "cityZh",
+            "country",
+            "lat",
+            "lng",
+            "capacity",
+            "surface",
+            "roof",
+            "introEn",
+            "introZh",
+            "sourceUrl",
+        ],
+    )
+    assert_no_trailing_paren_name(stadiums)
+    assert_sport_zh_tw(teams, stadiums)
+    assert_intro_opened_match(stadiums)
+    detail_errors = assert_all_venue_details(stadiums, require_all=True)
+    if detail_errors:
+        raise SystemExit("venue detail validation:\n" + str(detail_errors[:12]))
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--validate-only", action="store_true")
+    args = parser.parse_args()
+    if args.validate_only:
+        if not OUT.is_file():
+            raise SystemExit(f"missing {OUT}")
+        payload = json.loads(OUT.read_text(encoding="utf-8"))
+    else:
+        payload = build_payload()
+    validate_payload(payload)
+    if args.validate_only:
+        print(f"OK: {OUT} ({len(payload['teams'])} teams, {len(payload['stadiums'])} stadiums)")
+        return
+    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"wrote {OUT} ({len(payload['teams'])} teams, {len(payload['stadiums'])} stadiums)")
+
+
+if __name__ == "__main__":
+    main()
