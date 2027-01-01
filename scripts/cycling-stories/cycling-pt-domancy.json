@@ -1,0 +1,49 @@
+{
+  "stadiumId": "cycling-pt-domancy",
+  "nameZh": "多芒西坡",
+  "sources": [
+    "https://www.letour.fr/en/news/2027/stage-10/annecy-sallanches-2/1356730",
+    "https://www.letour.fr/en/news/2027/the-wonder-road/1356684",
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Stage 10 is 171 km from Annecy to Sallanches on 13 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The Côte de Domancy is climbed twice",
+      "url": "https://www.letour.fr/en/news/2027/stage-10/annecy-sallanches-2/1356730"
+    },
+    {
+      "text": "The second Domancy ascent is the final launchpad",
+      "url": "https://www.letour.fr/en/news/2027/stage-10/annecy-sallanches-2/1356730"
+    },
+    {
+      "text": "Bernard Hinault won the 1980 worlds at Sallanches",
+      "url": "https://www.letour.fr/en/news/2027/stage-10/annecy-sallanches-2/1356730"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Côte de Domancy returns on stage 10 of the 2027 Tour, Tuesday 13 July. Stage 10 on 13 July 2027 runs 171 km from Annecy to Sallanches. The Côte de Domancy is climbed twice, and the second ascent is the final launchpad. Sallanches hosted Bernard Hinault's 1980 world championship win. After the Plan du Salève and Brison climbs, riders pass the finish line once and then face a series of steep ascents. The second climb of Domancy is the last launchpad. Stage 10 is listed as a mountain stage with 3,750 m of climbing on the official stage page. It sits between Grand Colombier and the Bastille Day finish at Les Saisies. ASO links Sallanches with Bernard Hinault's 1980 world championship win on the nearby Domancy climb. The 2027 stage uses the same roads before the Worlds return to Haute-Savoie later in the summer.",
+      "zh": "多芒西坡在2027年環法第十站回歸，日期為7月13日星期二。2027年7月13日第十站從安錫到薩朗什，全程171公里。多芒西坡會爬兩次，第二次是最後跳板。薩朗什曾是貝爾納·伊諾1980年公路世界錦標賽奪冠之地。越過薩萊夫高原與布里松爬坡後，車手先經過一次終點線，再面對一連串陡坡。第二次多芒西爬坡是最後跳板。官方賽段頁把第十站列為登山賽段，爬升3750公尺。它排在大科隆比耶山之後、巴士底日萊薩濟終點之前。主辦單位把薩朗什與貝爾納·伊諾1980年在附近多芒西坡贏得公路世界錦標賽連在一起。2027年賽段使用同一帶道路，稍後世界錦標賽也會回到上薩瓦。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

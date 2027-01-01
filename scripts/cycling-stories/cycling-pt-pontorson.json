@@ -1,0 +1,47 @@
+{
+  "stadiumId": "cycling-pt-pontorson",
+  "nameZh": "蓬托松",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Pontorson starts stage 5 on 7 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 5 is 178 km from Pontorson to Plumelec",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Pontorson is a first-time Tour stage town",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 5 is listed as hilly",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Pontorson starts stage 5 on Wednesday 7 July 2027. The stage covers 178 km to Plumelec. ASO names Pontorson among the nine first-time stage towns of this edition. Pontorson starts Tour de France 2027 stage 5 on 7 July. The hilly stage covers 178 km to Plumelec. Pontorson is a first-time Tour stage town. It sits between the Cherbourg loop and the Vannes–Angers stage on 8 July. The town sits in Normandy near Mont-Saint-Michel, though the official 2027 notes used here only confirm the stage start, distance and first-time status. Pontorson is the first of two new French stage towns named on the 2027 list, alongside Les Saisies and Hasparren. The start comes two days after the race returns from Britain.",
+      "zh": "蓬托松在2027年7月7日星期三作為第五站出發點。賽段為前往普呂梅萊克的178公里。主辦單位把蓬托松列入本屆九座首次登場城市。蓬托松是2027年環法第五站出發點，日期為7月7日。這條丘陵賽段178公里抵達普呂梅萊克。蓬托松首次成為環法賽段城市。它排在瑟堡繞圈之後、7月8日瓦訥至昂熱賽段之前。該鎮位於諾曼第、鄰近聖米歇爾山，不過此處採用的2027官方說明只確認出發、距離與首次登場。蓬托松是2027年名單上兩座新法國賽段城市之一，另外還有萊薩濟與阿斯帕倫。出發日距離賽事從英國返回已過兩天。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

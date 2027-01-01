@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-due-santi",
+  "nameZh": "雙聖山口",
+  "sources": [
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/",
+    "https://www.giroditalia.it/en/the-route/"
+  ],
+  "claims": [
+    {
+      "text": "Passo Due Santi finishes stage 12 on 20 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The stage starts in Montecatini Terme",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The stage is 173 km",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The Giro tackles Passo dei Due Santi for the first time",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Passo Due Santi finishes stage 12 on Thursday 20 May 2027. The stage covers 173 km from Montecatini Terme to Zeri, locality Passo Due Santi. Passo Due Santi is the summit finish of Giro 2027 stage 12 on 20 May. The 173 km stage starts in Montecatini Terme and is designated the Tappa Bartali. The Pink Caravan tackles Passo dei Due Santi for the first time. RCS calls it an unprecedented uphill finish and this edition's Tappa Bartali. Most of the climbing sits in the second half, on a finale suited to pure climbers. Stage 12 follows the Mugello circuit finish and precedes the Borgo Val di Taro–Reggio Emilia stage. It is one of seven uphill finishes in 2027.",
+      "zh": "雙聖山口在2027年5月20日星期四迎接第十二站終點。賽段為從蒙特卡蒂尼泰爾梅到澤里、地點雙聖山口的173公里。雙聖山口是2027年環義第十二站山頂終點，日期為5月20日。這條173公里賽段從蒙特卡蒂尼泰爾梅出發，並被指定為巴爾塔利站。粉紅車隊首次挑戰雙聖山口。主辦單位稱之為前所未有的上坡終點，也是本屆巴爾塔利站。大部分爬升集中在後半段，終點適合純登山手。第十二站接在穆傑洛賽道終點之後，下一站是博爾戈瓦爾迪塔羅至雷焦艾米利亞。它是2027年七個上坡終點之一。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

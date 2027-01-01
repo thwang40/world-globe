@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-zoncolan",
+  "nameZh": "宗科蘭山",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Monte Zoncolan finishes stage 20 on 29 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The final climb is 10.1 km at 11.9 percent",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Ramps reach 22 percent",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Zoncolan hosts its eighth Giro stage finish",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Monte Zoncolan finishes stage 20 on Saturday 29 May 2027, six years after Lorenzo Fortunato's win. The stage covers 180 km from Pordenone and an ascent from the Ovaro side. Monte Zoncolan is the summit finish of Giro 2027 stage 20 on 29 May, from Pordenone. The final climb is 10.1 km at 11.9 percent, with ramps to 22 percent, from the Ovaro side last used when Chris Froome won in 2018. It is Zoncolan's eighth Giro stage finish. The final climb is 10.1 km at 11.9 percent, with ramps reaching 22 percent. Passo Duron and Sella Valcalda come before the Zoncolan ascent. Zoncolan hosts its eighth Giro stage finish. Race organisers expect the climb is set to decide the general classification before the Rome finale. Chris Froome won on the Ovaro side in 2018, the last Zoncolan finish before 2027. Previous winners also include Gilberto Simoni, Ivan Basso, Igor Antón, Michael Rogers and Lorenzo Fortunato. Monte Zoncolan has been a Giro icon since 2003. Gilberto Simoni won the first Giro finish here and the climb is known for average gradients above 11 percent on the Ovaro side.",
+      "zh": "宗科蘭山在2027年5月29日星期六迎接第二十站終點，距離洛倫佐·福圖納托奪勝已六年。賽段為從波代諾內出發的180公里，並從奧瓦羅一側攀登。宗科蘭山是2027年環義第二十站山頂終點，5月29日從波代諾內出發。最後爬坡長10.1公里、平均坡度11.9%，最陡達22%，走奧瓦羅一側，上次使用是2018年克里斯·弗魯姆奪勝。這是宗科蘭第八次舉辦環義終點。最後爬坡長10.1公里、平均坡度11.9%，最陡達22%。宗科蘭之前還有杜龍山口與瓦爾卡爾達鞍部。宗科蘭第八次舉辦環義終點。克里斯·弗魯姆2018年在奧瓦羅一側奪勝，是2027年前最近一次宗科蘭終點。先前冠軍還包括吉爾伯托·西蒙尼、伊萬·巴索、伊戈爾·安東、邁克爾·羅傑斯與洛倫佐·福圖納托。宗科蘭山自2003年起成為環義經典爬坡。吉爾伯托·西莫尼在此拿下首個環義終點，奧瓦羅一側平均坡度常超過百分之十一。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "Monte Zoncolan has been a Giro icon since 2003. Gilberto Simoni won the first Giro finish here and the climb is known for average gradients above 11 percent on the Ovaro side.",
+      "zh": "宗科蘭山自2003年起成為環義經典爬坡。吉爾伯托·西莫尼在此拿下首個環義終點，奧瓦羅一側平均坡度常超過百分之十一。"
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

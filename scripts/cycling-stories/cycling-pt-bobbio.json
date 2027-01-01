@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-bobbio",
+  "nameZh": "博比奧高原",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Piani di Bobbio finishes stage 14 on 22 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Stage 14 is 187 km from Cantù Arena",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The stage has 4,900 m of climbing",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "The finish is at the Piani di Bobbio ski lifts",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Piani di Bobbio finishes stage 14 on 22 May 2027. The stage covers Cantù Arena as the start and Piani di Bobbio/Valtorta as the uphill finish. Piani di Bobbio/Valtorta is the uphill finish of Giro 2027 stage 14 on 22 May. The stage covers 187 km from Cantù Arena and 4,900 m of climbing. The final ascent reaches the Piani di Bobbio ski lifts. RCS calls it one of the main challenges of the second week, after Ghisallo and the later Lombardy climbs. Valtorta is named with Piani di Bobbio on the official finish line. The stage is one of seven uphill finishes on the 2027 Giro. The stage has 4,900 m of elevation gain. Recovery after this finish matters for the Monza–Milano time trial the next day.",
+      "zh": "博比奧高原在2027年5月22日迎接第十四站終點。賽段為坎圖競技場為出發點，博比奧高原／瓦爾托爾塔為上坡終點。博比奧高原／瓦爾托爾塔是2027年環義第十四站上坡終點，日期為5月22日。賽程從坎圖競技場出發、全程187公里、爬升4900公尺。最後爬坡抵達博比奧高原滑雪纜車。主辦單位稱之為第二週主要挑戰之一，前面是吉薩洛與後續倫巴底爬坡。官方終點把瓦爾托爾塔與博比奧高原並列。該站是2027年環義七個上坡終點之一。該站爬升4900公尺。這場終點後的恢復，會影響隔天蒙紮至米蘭計時賽。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

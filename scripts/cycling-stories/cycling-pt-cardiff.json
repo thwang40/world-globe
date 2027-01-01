@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-cardiff",
+  "nameZh": "卡地夫",
+  "sources": [
+    "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027",
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Cardiff finishes stage 3 on 4 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Côte de Caerffili is 2 km at 8.1 percent, 12 km from the finish",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    },
+    {
+      "text": "The run-in passes near Cardiff Castle and Principality Stadium",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    },
+    {
+      "text": "Cardiff is a first-time Tour stage town",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Cardiff finishes stage 3 on 4 July 2027 and closes the British Grand Départ. ASO lists Cardiff among first-time stage towns. Geraint Thomas, the 2018 Tour winner, was born in the Welsh capital. Cardiff finishes Tour de France 2027 stage 3 on 4 July. The Côte de Caerffili, 2 km at 8.1 percent, sits 12 km from the finish. The run-in passes near Cardiff Castle and Principality Stadium. Race organisers expect a very fast run through Cardiff will pass close to the 11th-century castle and the Principality Stadium. Those landmarks sit on the finishing circuit of the Welsh stage. The Grand Départ page lists Cardiff's population at about 384,000. After this finish the race transfers to France for a rest day in Cherbourg-en-Cotentin on 5 July. The Côte de Caerffili, 2 km at 8.1 percent, is 12 km from the finish and is expected to draw the general-classification riders into the fight. The stage is 223 km from Welshpool.",
+      "zh": "卡地夫在2027年7月4日迎接第三站終點，並結束英國大出發。主辦單位把卡地夫列為首次登場城市。2018年環法冠軍傑蘭特·湯瑪斯出生於這座威爾斯首府。卡地夫是2027年環法第三站終點，日期為7月4日。距離終點12公里處有凱菲利坡，長2公里、平均坡度8.1%。終點前路線靠近卡地夫城堡與威爾斯千年球場。這些地標位於威爾斯站的終點路線上。終點之後，賽事轉往法國，7月5日在瑟堡休息。凱菲利坡長2公里、坡度8.1%，距離終點12公里，預期會把總成績車手捲入戰局。該站從威爾斯普出發，全程223公里。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

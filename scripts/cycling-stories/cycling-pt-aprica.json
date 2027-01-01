@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-aprica",
+  "nameZh": "阿普里卡",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Aprica finishes stage 16 on 25 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Stage 16 is 192 km from Sondrio",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The stage has about 5,700 m of climbing",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Aprica's first Giro finish was in 1962",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Aprica finishes stage 16 on 25 May 2027 after 192 km from Sondrio. RCS says 65 years have passed since the first Giro finish here, in 1962, when Vittorio Adorni won. Aprica finishes Giro 2027 stage 16 on 25 May after 192 km from Sondrio and about 5,700 m of climbing. It has been 65 years since Aprica's first Giro stage finish, in 1962, won by Vittorio Adorni. The resort finish comes after Mortirolo, Gavia and Mortirolo again. Official notes call Aprica a place linked with memorable Corsa Rosa exploits. Aprica sits in Lombardy, the same region as the Mortirolo and Gavia climbs. The 2027 finish is the close of the queen Alpine stage. Stage 16 is described as one of the toughest days of the race, with 5,700 m of climbing. The next day is a flatter stage from Chiari to Vo'.",
+      "zh": "阿普里卡在2027年5月25日迎接第十六站終點，賽段從松德里奧出發、全程192公里。主辦單位表示，此地首次環義終點是1962年，由維托里奧·阿多爾尼奪勝，距今已65年。阿普里卡是2027年環義第十六站終點，5月25日承接從松德里奧出發的192公里與約5700公尺爬升。阿普里卡首次舉辦環義終點是1962年，由維托里奧·阿多爾尼奪勝，距今已65年。度假地終點出現在莫蒂羅洛、加維亞、再一次莫蒂羅洛之後。官方說明稱阿普里卡與環義難忘戰績相連。阿普里卡位於倫巴底，與莫蒂羅洛、加維亞同屬一區。2027年終點是阿爾卑斯皇后站的收束。第十六站被形容為本屆最艱難的日子之一，爬升5700公尺。隔天是從基亞里到沃的較平賽段。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

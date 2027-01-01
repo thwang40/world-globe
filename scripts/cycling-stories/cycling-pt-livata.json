@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-livata",
+  "nameZh": "利瓦塔山",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Monte Livata finishes stage 9 on 16 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Stage 9 is 180 km from Itri",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The climb was used in the previous Giro Next Gen",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "Stage 9 is a mountain stage in Lazio",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Monte Livata finishes stage 9 on Sunday 16 May 2027. The stage covers 180 km from Itri to Subiaco-Monte Livata, closing the first nine days of racing. Monte Livata is the summit finish of Giro 2027 stage 9 on 16 May. The 180 km mountain stage starts in Itri. The official route notes the climb was already used in the previous Giro Next Gen. The final ascent reaches the mountain resort in the Lazio Apennines. RCS says the climb was already featured in the previous Giro Next Gen. Antonio Tiberi, the 2024 white-jersey winner, told the route presentation that the Livata stage passes close to his home. That quote is from the official unveiling, not from a later rumour. The summit finish is an important test before the first rest day. Stage 10 then starts in Palombara Sabina on 18 May.",
+      "zh": "利瓦塔山在2027年5月16日星期日迎接第九站終點。賽段為從伊特里到蘇比亞科–利瓦塔山的180公里，結束前九天賽事。利瓦塔山是2027年環義第九站山頂終點，日期為5月16日。這條180公里登山賽段從伊特里出發。賽程指出這段爬坡已在上一屆新生代環義使用過。最後爬坡抵達拉齊奧亞平寧的山區度假地。主辦單位指出，這段爬坡已在上一屆新生代環義出現過。2024年白衫得主安東尼奧·蒂貝里在路線發表會上表示，利瓦塔站靠近他的家鄉。這段話出自官方發表會，而非後來的傳聞。這個山頂終點是第一個休息日前的重要考驗。第十站接著在5月18日從帕隆巴拉薩比納出發。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

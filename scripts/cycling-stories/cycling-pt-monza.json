@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-monza",
+  "nameZh": "蒙紮國家賽車場",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Stage 15 is a 37.3 km time trial from Monza to Milano",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The time trial starts inside the Autodromo Nazionale",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The time trial is on 23 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Milano's 2027 finish is its 91st Giro stage finish",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Monza starts stage 15 on Sunday 23 May 2027. The stage covers a 37.3 km individual time trial from the Autodromo Nazionale to Milano. Stage 15 on 23 May 2027 is a 37.3 km individual time trial from the Autodromo Nazionale Monza to Milano. Milano's 2027 finish is its 91st Giro stage finish. The course is predominantly flat and fast, suited to time-trial specialists. RCS says it could prove decisive for the general classification. The time trial follows the Piani di Bobbio mountain stage. After the second rest day, the race resumes in Sondrio on 25 May. Milano became the first city to host 90 Giro stage finishes in 2026, and the 2027 finish raises that total to 91. The last two time trials finishing in Milano, in 2020 and 2021, were won by Filippo Ganna.",
+      "zh": "蒙紮國家賽車場在2027年5月23日星期日作為第十五站出發點。賽段為從國家賽車場到米蘭的37.3公里個人計時賽。2027年5月23日第十五站是從蒙紮國家賽車場到米蘭的37.3公里個人計時賽。米蘭2027年的終點是該市第91次舉辦環義賽段終點。路線以平坦快速為主，適合計時專家。主辦單位表示，這站可能對總成績具有決定性。計時賽接在博比奧高原登山站之後。第二個休息日之後，賽事於5月25日在松德里奧恢復。米蘭在2026年成為第一座舉辦90次環義終點的城市，2027年終點把這個數字提高到91。最近兩次在米蘭結束的計時賽是2020與2021年，都由菲利普·甘納奪勝。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

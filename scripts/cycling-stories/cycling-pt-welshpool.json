@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-welshpool",
+  "nameZh": "威爾斯普",
+  "sources": [
+    "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027",
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Welshpool starts stage 3 on 4 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 3 is 223 km from Welshpool to Cardiff",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The stage takes place entirely within Wales",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    },
+    {
+      "text": "Welshpool is a first-time Tour stage town",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Welshpool starts stage 3 on Sunday 4 July 2027. The stage covers 223 km entirely in Wales, finishing in Cardiff. ASO names Welshpool as a first-time Tour stage town. Welshpool starts Tour de France 2027 stage 3 on 4 July. The 223 km stage stays in Wales and finishes in Cardiff. Welshpool is a first-time Tour stage town. The Grand Départ note says the opening 80 kilometres are straightforward. After that the road adds long climbs, including Epynt at 3.7 km and 7.9 percent. Welshpool is in Powys, with a listed population of about 6,300. The Wales stage is the third and last day of the British Grand Départ before the rest day in Cherbourg. Beyond kilometre 125 the race enters the old coal-mining area, where climbs become shorter and steeper. The Côte de Caerffili then sits 12 km from Cardiff.",
+      "zh": "威爾斯普在2027年7月4日星期日作為第三站出發點。賽段為全程在威爾斯、終點卡地夫的223公里。主辦單位指出威爾斯普首次成為環法賽段城市。威爾斯普是2027年環法第三站出發點，日期為7月4日。這條223公里賽段全程在威爾斯境內，終點在卡地夫。威爾斯普首次成為環法賽段城市。之後道路加入長坡，其中包括長3.7公里、坡度7.9%的埃平特。威爾斯站是英國大出發的第三天，也是最後一天，之後在瑟堡休息。過了125公里後，賽事進入舊煤礦區，爬坡變得更短更陡。隨後距離卡地夫12公里處是凱菲利坡。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

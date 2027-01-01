@@ -1,0 +1,47 @@
+{
+  "stadiumId": "cycling-pt-toulouse",
+  "nameZh": "土魯斯",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Toulouse hosts rest day 3 on 19 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 16 is a 33 km time trial in Toulouse on 20 July",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The two time trials total 71 km",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 16 is listed as an individual time-trial",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Toulouse hosts rest day 3 on Monday 19 July 2027, then stage 16 on Tuesday 20 July. The stage covers a 33 km individual time trial that starts and finishes in the city. Toulouse hosts the third rest day on 19 July 2027, then a 33 km individual time trial around the city on 20 July. That time trial is stage 16 of the Tour. The Toulouse test is the second time trial of the race, after Blois–Chambord. Together they make 71 km against the clock, which ASO calls the longest total since 2012. Toulouse is one of three rest-day hosts in 2027, with Cherbourg and Haute-Savoie. The city then stages a closed time trial rather than a road stage. The time trial comes after the Rodez–Albi stage and before the Muret–Pau stage. It is the last chance against the clock before the Pyrenean queen stage.",
+      "zh": "土魯斯在2027年7月19日星期一舉辦第三個休息日，7月20日星期二再舉行第十六站。賽段為在本市起訖的33公里個人計時賽。土魯斯於2027年7月19日舉辦第三個休息日，7月20日再舉行繞行市區的33公里個人計時賽。這場計時賽是環法第十六站。土魯斯計時賽是本屆第二場計時賽，前一場是布盧瓦至香波堡。兩場合計71公里，主辦單位稱之為2012年以來最長。土魯斯是2027年三個休息地主之一，另外兩個是瑟堡與上薩瓦。該市接著舉辦的是計時賽，而非公路賽段。計時賽排在羅德茲至阿爾比之後、米雷至波城之前。這是庇里牛斯皇后站之前最後一次個人計時。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

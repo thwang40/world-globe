@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-carlisle",
+  "nameZh": "卡萊爾",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general",
+    "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+  ],
+  "claims": [
+    {
+      "text": "Carlisle finishes stage 1 on 2 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 1 is 185 km from Edinburgh to Carlisle",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Carlisle is a first-time Tour stage town",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The stage is listed as flat",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Carlisle appears on the 2027 route as the finish of stage 1 on Friday 2 July. ASO lists the town among first-time stage locations, after previous British visits that never used Carlisle as a Tour finish. Carlisle is the finish of Tour de France 2027 stage 1 on 2 July. The stage covers a 185 km run from Edinburgh. Carlisle is a first-time Tour stage town. The Grand Départ notes say the last kilometres into Carlisle are flat after the race crosses from Scotland into England. The finishing straight is described as short. Carlisle is a regular Tour of Britain stop that now makes a first Tour de France appearance. The 185 km stage is the opening day of a 3,479 km race that ends in Paris on 25 July. Sprinters are expected to contest the first yellow jersey in Carlisle.",
+      "zh": "卡萊爾列入2027年賽段，是7月2日星期五第一站終點。主辦單位把這座城鎮列為首次登場地點，先前英國站從未把卡萊爾當作環法終點。卡萊爾是2027年環法第一站終點，日期為7月2日。賽程從愛丁堡出發、全程185公里。卡萊爾首次成為環法賽段城市。終點直路被形容為很短。卡萊爾是環英賽常客，如今首次登上環法。這條185公里賽段是全程3479公里、7月25日在巴黎結束的第一天。短距離好手可望在卡萊爾爭奪第一件黃衫。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

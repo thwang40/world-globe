@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-roma",
+  "nameZh": "羅馬",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Roma hosts the Giro 2027 finale on 30 May",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "Stage 21 is 131 km and starts and finishes in Roma",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The urban circuit is about 9 km, raced eight times",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Roma hosts its 52nd Giro stage finish",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Roma hosts the Grand Finale of the 110th Giro on Sunday 30 May 2027. RCS says the race ends in the capital for the ninth time and, for the first time, for five consecutive years. Roma hosts the Giro 2027 Grand Finale on Sunday 30 May. Stage 21 is a 131 km flat stage with an urban circuit of about 9 km raced eight times. It is Roma's 52nd Giro stage finish and the fifth consecutive year the race ends in the capital. Stage 21 is a 131 km flat stage that starts and finishes in Roma. An urban circuit of about 9 km is raced eight times through the historic centre. The 2027 Giro starts in Trieste on 8 May and covers 3,418.9 km with 50,250 m of climbing. Rome is the close of that route. Roma hosts its 52nd Giro stage finish. The winner lifts the Trofeo Senza Fine for the fifth consecutive year in the Eternal City.",
+      "zh": "羅馬在2027年5月30日星期日主辦第110屆環義終點。主辦單位表示，賽事第九次在首都結束，也是首次連續五年在此收官。第二十一站從羅馬出發並回到羅馬，是整條3418.9公里路線的最後一天。羅馬於2027年5月30日星期日主辦環義終點。第二十一站是131公里平路賽，市區繞圈約9公里、共跑八圈。這是羅馬第52次舉辦環義終點，也是連續第五年在首都結束。第二十一站是131公里平路，在羅馬起訖。市區繞圈約9公里，在歷史中心共跑八圈。2027年環義5月8日從的里雅斯特出發，全程3418.9公里、爬升50250公尺。羅馬是這條路線的終點。羅馬第52次舉辦環義終點。冠軍將連續第五年在永恆之城舉起無盡獎盃。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

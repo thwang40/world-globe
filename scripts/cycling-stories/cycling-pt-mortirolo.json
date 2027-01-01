@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-mortirolo",
+  "nameZh": "莫蒂羅洛山口",
+  "sources": [
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/",
+    "https://www.giroditalia.it/en/the-route/"
+  ],
+  "claims": [
+    {
+      "text": "Mortirolo is climbed twice on stage 16 on 25 May 2027",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "Mortirolo is the Montagna Pantani of the 2027 Giro",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "The climb has featured 17 times",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "It was first climbed from Monno in 1990",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Passo del Mortirolo is climbed twice on stage 16, Tuesday 25 May 2027. RCS names the climb the Montagna Pantani for this edition and lists the sequence Mortirolo–Gavia–Mortirolo. Passo del Mortirolo is climbed twice on Giro 2027 stage 16 on 25 May, from Sondrio to Aprica. RCS names Mortirolo the Montagna Pantani for this edition. The climb has featured 17 times, first from Monno in 1990. The official notes say Mortirolo has featured 17 times, first from Monno in 1990, most recently in 2025. The 2027 stage starts in Sondrio and finishes in Aprica. Stage 16 is 192 km with about 5,700 m of climbing, the toughest day on paper. Mortirolo shares that day with Gavia, the Cima Coppi. Garzelli called the double Mortirolo stage a link to Marco Pantani at the route presentation. The climb remains one of the Giro's steepest historic tests. Pantani's lone 1999 Mortirolo descent marked the stage. The pass has appeared 17 times in the Giro, including the 1990 first crossing from Monno.",
+      "zh": "莫蒂羅洛山口在2027年5月25日星期二第十六站會爬兩次。主辦單位將本屆此坡指定為潘塔尼山，並列出莫蒂羅洛–加維亞–莫蒂羅洛的順序。莫蒂羅洛山口在2027年5月25日環義第十六站會爬兩次，路線從松德里奧到阿普里卡。主辦單位將本屆莫蒂羅洛指定為潘塔尼山。此坡至今已出現17次，1990年首次從蒙諾一側攀登。2027年該站從松德里奧出發、在阿普里卡結束。第十六站192公里、爬升約5700公尺，是紙面上最艱難的一天。莫蒂羅洛與科皮峯加維亞同一天出現。加爾澤利在路線發表會上表示，兩次莫蒂羅洛的賽段讓人想起馬可·潘塔尼。這段爬坡仍是環義最陡的歷史考驗之一。1999年潘塔尼在莫蒂羅洛下山單飛成為名場面。此山口在環義出現十七次，1990年首次從蒙諾一側登頂。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "Pantani's lone 1999 Mortirolo descent marked the stage. The pass has appeared 17 times in the Giro, including the 1990 first crossing from Monno.",
+      "zh": "1999年潘塔尼在莫蒂羅洛下山單飛成為名場面。此山口在環義出現十七次，1990年首次從蒙諾一側登頂。"
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

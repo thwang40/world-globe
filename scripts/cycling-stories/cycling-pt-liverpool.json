@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-liverpool",
+  "nameZh": "利物浦",
+  "sources": [
+    "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027",
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Liverpool finishes stage 2 on 3 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 2 is 223 km from Keswick",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Liverpool is a first-time Tour finish",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The run-in is fairly flat through built-up areas",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Liverpool finishes stage 2 on 3 July 2027 after 223 km from Keswick. ASO lists Liverpool among first-time stage towns, with the finish as the city's first Tour arrival. Liverpool finishes Tour de France 2027 stage 2 on 3 July after 223 km from Keswick. The official Grand Départ notes five categorised climbs before a flatter run-in. Liverpool is a first-time Tour finish. Riders must stay alert on the descent before the kilometre-to-go banner. The Grand Départ page lists Liverpool's population at about 504,000. The city sits in the Liverpool City Region and hosts the second British stage of the 2027 Tour. Breakaway specialists may use the five categorised climbs, while sprinters who survive can still contest Liverpool. Large crowds are expected on the city finish.",
+      "zh": "利物浦在2027年7月3日迎接第二站終點，賽段從凱西克出發、全程223公里。主辦單位把利物浦列為首次登場城市，這也是該市第一次舉辦環法終點。利物浦是2027年環法第二站終點，7月3日承接從凱西克出發的223公里。利物浦首次舉辦環法終點。車手在剩餘一公里旗幟前的下坡必須保持警覺。該市位於利物浦城市區域，主辦2027年環法在英國的第二個賽段。突圍好手可利用五座計分登山，撐過爬坡的衝刺手仍能在利物浦爭勝。城市終點預期會有大批觀眾。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}
