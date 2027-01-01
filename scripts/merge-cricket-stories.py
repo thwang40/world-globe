@@ -43,6 +43,9 @@ def load_story_raw(stadium_id: str) -> dict:
         raise SystemExit(f"球會 is not allowed in {path}")
     if "賽事與地圖標題使用" in blob:
         raise SystemExit(f"template sentence is not allowed in {path}")
+    for bad in ("維基", "記載", "官方表格", "路線頁", "資料顯示", "測試賽場地列表"):
+        if bad in blob:
+            raise SystemExit(f"source-meta phrase {bad!r} in {path}")
     return raw
 
 
@@ -82,6 +85,7 @@ def main():
             repeated_sentence_min_venues=4,
             check_zh_boilerplate=True,
             check_zh_field_duplicates=True,
+            check_detail_source_meta=True,
         )
         n = sum(1 for s in stadiums if s.get("detail"))
         print("validate-only ok", "with detail", n, "of", len(stadiums))
@@ -109,6 +113,7 @@ def main():
         repeated_sentence_min_venues=4,
         check_zh_boilerplate=True,
         check_zh_field_duplicates=True,
+        check_detail_source_meta=True,
     )
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("merged", merged, "cricket venues with detail")

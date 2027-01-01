@@ -71,7 +71,7 @@ IPL_TEAMS = [
     {
         "id": "cricket-ipl-srh",
         "name": "Sunrisers Hyderabad",
-        "nameZh": "海得拉巴太陽升起",
+        "nameZh": "海得拉巴旭日者",
         "stadiumId": "cricket-std-uppal",
     },
 ]

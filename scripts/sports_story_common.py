@@ -119,6 +119,26 @@ BANNED_META_PHRASES = re.compile(
     re.I,
 )
 
+# Detail prose must state facts; sources live in ``sources``, not narrative meta.
+BANNED_ZH_DETAIL_SOURCE_META = re.compile(
+    r"(維基|記載|官方表格|路線頁|資料顯示|資訊欄記載|測試賽場地列表)",
+)
+
+BANNED_EN_DETAIL_SOURCE_META = re.compile(
+    r"(Wikipedia(?:'s| lists| records| says| writes)|"
+    r"according to Wikipedia|"
+    r"official (?:route )?page lists|"
+    r"official table|"
+    r"Test[- ]ground list records|"
+    r"the (?:data|dataset) shows)",
+    re.I,
+)
+
+BANNED_ZH_CARD_DATE_FILLER = re.compile(
+    r"(終點日是\d|2027年第\d+站排在|第\d+站排在\d+月|"
+    r"賽段終點日為\d+月\d+日)",
+)
+
 BANNED_ZH_BOILERPLATE = re.compile(
     r"(常用比賽場地|公開資料登錄足球容量|"
     r"媒體席與看台配置依聯賽安全規範|"
@@ -547,6 +567,52 @@ def assert_no_zh_boilerplate(stadiums):
         )
 
 
+def _detail_zh_field_text(detail):
+    for flat_key, _leg in FLAT_TO_LEGACY:
+        zh = (detail.get(f"{flat_key}Zh") or "").strip()
+        if zh:
+            yield flat_key, zh
+    sections = normalized_story_sections(detail)
+    for key in STORY_SECTION_IDS:
+        zh = (sections.get(key) or {}).get("zh") or ""
+        if zh.strip():
+            yield key, zh
+
+
+def _detail_en_field_text(detail):
+    for flat_key, _leg in FLAT_TO_LEGACY:
+        en = (detail.get(f"{flat_key}En") or "").strip()
+        if en:
+            yield flat_key, en
+    sections = normalized_story_sections(detail)
+    for key in STORY_SECTION_IDS:
+        en = (sections.get(key) or {}).get("en") or ""
+        if en.strip():
+            yield key, en
+
+
+def assert_no_detail_source_meta(stadiums):
+    errors = []
+    for rec in stadiums:
+        detail = stadium_detail(rec)
+        if not detail:
+            continue
+        sid = rec.get("id")
+        for field, zh in _detail_zh_field_text(detail):
+            if BANNED_ZH_DETAIL_SOURCE_META.search(zh):
+                errors.append({"id": sid, "field": f"{field}Zh", "issue": "source-meta-zh"})
+            if BANNED_ZH_CARD_DATE_FILLER.search(zh):
+                errors.append({"id": sid, "field": f"{field}Zh", "issue": "card-date-filler-zh"})
+        for field, en in _detail_en_field_text(detail):
+            if BANNED_EN_DETAIL_SOURCE_META.search(en):
+                errors.append({"id": sid, "field": f"{field}En", "issue": "source-meta-en"})
+    if errors:
+        raise SystemExit(
+            "detail prose must not cite sources or duplicate card dates:\n"
+            + json.dumps(errors[:50], ensure_ascii=False, indent=2)
+        )
+
+
 def assert_football_detail_shape(stadiums, *, sport_label="football"):
     errors = []
     for rec in stadiums:
@@ -594,6 +660,7 @@ def validate_stadium_stories(
     football_loose_shape=False,
     check_zh_boilerplate=False,
     check_zh_field_duplicates=False,
+    check_detail_source_meta=False,
 ):
     targets = _stadiums_with_detail(stadiums, only_with_detail) if only_with_detail else stadiums
     if football_loose_shape:
@@ -622,6 +689,8 @@ def validate_stadium_stories(
         )
     if check_zh_boilerplate:
         assert_no_zh_boilerplate(targets)
+    if check_detail_source_meta:
+        assert_no_detail_source_meta(targets)
 
 
 # Back-compat alias
