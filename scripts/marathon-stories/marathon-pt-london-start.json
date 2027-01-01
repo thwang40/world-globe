@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-london-start",
+  "sources": [
+    "https://www.londonmarathonevents.co.uk/london-marathon/event-overview",
+    "https://www.londonmarathonevents.co.uk/london-marathon/article/announcing-2027-tcs-london-marathon-double-two-days-one-event-100000-people",
+    "https://en.wikipedia.org/wiki/London_Marathon",
+    "https://en.wikipedia.org/wiki/Blackheath,_London"
+  ],
+  "claims": [
+    {
+      "text": "The 2027 London Marathon start line is listed at Greenwich/Blackheath",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/event-overview"
+    },
+    {
+      "text": "The 2027 race takes place on 24 and 25 April 2027",
+      "url": "https://www.londonmarathonevents.co.uk/london-marathon/article/announcing-2027-tcs-london-marathon-double-two-days-one-event-100000-people"
+    },
+    {
+      "text": "The London Marathon was founded in 1981 by Chris Brasher and John Disley",
+      "url": "https://en.wikipedia.org/wiki/London_Marathon"
+    },
+    {
+      "text": "The course starts in Blackheath and finishes at The Mall",
+      "url": "https://en.wikipedia.org/wiki/London_Marathon"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Chris Brasher and John Disley founded the London Marathon in 1981 after seeing New York's five-borough race. The start has long been split across Greenwich Park and Blackheath so a huge field can leave together. In 2027 that start area is used on both 24 and 25 April.",
+      "zh": "克里斯·布拉舍與約翰·迪斯利看過紐約五大區賽事後，於 1981 年創辦倫敦馬拉松。起點長期分在格林威治公園與布萊克希斯，好讓龐大隊伍同時出發。2027 年倫敦馬拉松起點在 4 月 24 日與 25 日都會使用。"
+    },
+    "architecture": {
+      "en": "Blackheath is an open heath on the Greenwich and Lewisham border, high enough to look back toward the Thames. Start pens sit on the heath roads rather than inside a stadium. The first miles then drop toward the river and the Cutty Sark stretch.",
+      "zh": "布萊克希斯是格林威治與路易舍姆交界的開闊荒原，地勢高到能回望泰晤士河。起跑架設在荒原道路上，不是體育場內。倫敦馬拉松起點之後的前幾英里會下坡靠近河邊與卡蒂薩克號一帶。"
+    },
+    "moments": {
+      "en": "The 2027 Double is a one-year plan for 100,000 runners across two mornings. Elite men race on Saturday 24 April, and elite women race on Sunday 25 April. Both elite fields still leave from the same south-east London start zone.",
+      "zh": "2027 年雙日賽是為期一年的安排，兩個早晨合計十萬名跑者。菁英男子在 4 月 24 日星期六出賽，菁英女子在 4 月 25 日出賽。兩批菁英仍從倫敦東南部同一起跑區出發。倫敦馬拉松起點因此要連續兩天作業。"
+    },
+    "homeTeam": {
+      "en": "London Marathon Events organises the race. The official overview lists elevation gain of 246 feet on the Greenwich-to-Westminster route.",
+      "zh": "倫敦馬拉松賽事由 London Marathon Events 主辦。賽事總覽寫明從格林威治到西敏的路線爬升 246 英尺。"
+    },
+    "visiting": {
+      "en": "Blackheath and Greenwich stations serve the start side. Roads around the heath close early, so spectators pick a viewing bank rather than trying to cross the pens.",
+      "zh": "布萊克希斯站與格林威治站服務起點這一側。荒原周邊道路很早封閉，觀眾會先選好觀看坡面，不會試圖穿越起跑架。"
+    }
+  }
+}

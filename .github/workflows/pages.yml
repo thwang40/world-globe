@@ -49,6 +49,8 @@ jobs:
           python3 scripts/merge-rugby-stories.py --validate-only
           python3 scripts/build-cycling-data.py --validate-only
           python3 scripts/merge-cycling-stories.py --validate-only
+          python3 scripts/build-marathon-data.py --validate-only
+          python3 scripts/merge-marathon-stories.py --validate-only
           python3 scripts/apply_sport_stadium_name_zh_overrides.py
           python3 scripts/merge-baseball-stories.py --validate-only
           python3 scripts/merge-basketball-stories.py --validate-only

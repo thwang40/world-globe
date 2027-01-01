@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-berlin-finish",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Berlin_Marathon",
+    "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+    "https://www.generali-berlin-marathon.com/en/news-media/media-section/numbers-and-records",
+    "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/assefa-adola-berlin-marathon-2026"
+  ],
+  "claims": [
+    {
+      "text": "The Berlin Marathon starts and finishes near the Brandenburg Gate",
+      "url": "https://en.wikipedia.org/wiki/Berlin_Marathon"
+    },
+    {
+      "text": "Eliud Kipchoge holds the men's course record of 2:01:09 from 2022",
+      "url": "https://www.generali-berlin-marathon.com/en/news-media/media-section/numbers-and-records"
+    },
+    {
+      "text": "Tigst Assefa set the women's course record of 2:11:04 in 2026",
+      "url": "https://www.generali-berlin-marathon.com/en/news-media/media-section/numbers-and-records"
+    },
+    {
+      "text": "The Brandenburg Gate stands at 52.5163 N, 13.3777 E",
+      "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Before 1990 the Berlin Marathon could only use West Berlin streets. On 30 September 1990, days before reunification, runners passed through the Brandenburg Gate for the first time. The modern finish still sits beside that gate after the city loop.",
+      "zh": "1990 年以前，柏林馬拉松只能使用西柏林街道。1990 年 9 月 30 日，距兩德統一僅數日，跑者首次穿過布蘭登堡門。現行終點在城市環線之後，仍落在這座城門旁。柏林馬拉松終點因此帶著統一前後的城市記憶。"
+    },
+    "architecture": {
+      "en": "The Brandenburg Gate is the neoclassical gate on Pariser Platz, with Doric columns and the Quadriga chariot above. Finish scaffolding stands on the western approach, looking back through the gate toward Unter den Linden. The gate is a monument, not a stadium, yet it frames the last metres.",
+      "zh": "布蘭登堡門是巴黎廣場上的新古典主義城門，有多立克柱與上方的四馬戰車。終點鷹架立在西側引道，可回望城門與菩提樹下大街。城門是紀念建築而不是體育場，卻框住最後數百公尺。柏林馬拉松終點借用的是這座城市象徵。"
+    },
+    "moments": {
+      "en": "Eliud Kipchoge ran 2:01:09 through this finish in 2022, still the men's course record. Tigst Assefa won in 2026 in 2:11:04 after fading in the last kilometres, taking 49 seconds off her 2023 mark. Paul Tergat had earlier used the post-2003 finish to set a world record of 2:04:55.",
+      "zh": "埃魯德·基普喬蓋 2022 年在此終點跑出 2 小時 01 分 09 秒，至今仍是男子賽道紀錄。蒂格斯特·阿塞法 2026 年在最後幾公里失速後仍以 2 小時 11 分 04 秒奪冠，比她 2023 年的成績快 49 秒。保羅·特加特更早在 2003 年後的新終點跑出 2 小時 04 分 55 秒世界紀錄。柏林馬拉松終點因此累積多場世界級成績。"
+    },
+    "homeTeam": {
+      "en": "SCC EVENTS lists Kipchoge and Assefa as the current running course-record holders on the official numbers page. The 2027 race is the first under the Generali name.",
+      "zh": "SCC EVENTS 在賽事紀錄頁把基普喬蓋與阿塞法列為現行長跑賽道紀錄保持人。2027 年是首屆以 Generali 為名的賽事。"
+    },
+    "visiting": {
+      "en": "Brandenburger Tor and Unter den Linden stations serve the finish. Pariser Platz fills with invited guests, so public viewing is usually west of the gate.",
+      "zh": "布蘭登堡門站與菩提樹下大街站服務終點。巴黎廣場多留給受邀賓客，一般觀眾通常在城門西側觀看。"
+    }
+  }
+}

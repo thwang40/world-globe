@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-boston-finish",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Copley_Square",
+    "https://en.wikipedia.org/wiki/Boston_Marathon",
+    "https://www.baa.org/news/130th-boston-marathon-presented-by-bank-of-america-featured-course-records-and-back-to-back-champions/",
+    "https://www.worldathletics.org/en/news/korir-lokedi-course-record-boston-marathon"
+  ],
+  "claims": [
+    {
+      "text": "The Boston Marathon has finished at Copley Square since 1986",
+      "url": "https://en.wikipedia.org/wiki/Copley_Square"
+    },
+    {
+      "text": "John Korir set the men's course record of 2:01:52 in 2026",
+      "url": "https://www.baa.org/news/130th-boston-marathon-presented-by-bank-of-america-featured-course-records-and-back-to-back-champions/"
+    },
+    {
+      "text": "Sharon Lokedi set the women's course record of 2:17:22 in 2025",
+      "url": "https://en.wikipedia.org/wiki/Boston_Marathon"
+    },
+    {
+      "text": "The finish line is on Boylston Street beside Copley Square",
+      "url": "https://en.wikipedia.org/wiki/Boston_Marathon"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Boston's finish has moved several times, from Irvington Oval to Exeter Street and later the Prudential area. Since 1986 the line has sat on Boylston Street by Copley Square and the Boston Public Library. The last right-hand turn from Hereford Street onto Boylston is the image most finishers remember.",
+      "zh": "波士頓終點曾多次搬遷，從歐文頓橢圓場地到艾希特街，後來又到 Prudential 一帶。1986 年起終點線固定在科普利廣場與波士頓公共圖書館旁的波爾斯頓街。從赫里福德街右轉進入波爾斯頓街，是多數完賽者記得的最後畫面。波士頓馬拉松終點因此與這座廣場綁在一起。"
+    },
+    "architecture": {
+      "en": "Copley Square is a public park framed by Trinity Church, the Boston Public Library and the Hancock Tower. The painted finish line sits on Boylston between Exeter and Dartmouth, in front of the library facade. A centennial monument in the square marks the race rather than a stadium gate.",
+      "zh": "科普利廣場是由三一教堂、波士頓公共圖書館與漢考克大樓圍成的公共公園。終點彩線畫在艾希特街與達特茅斯街之間的波爾斯頓街上，正對圖書館立面。廣場裡的百年紀念碑標示這場賽事，而不是體育場大門。波士頓馬拉松終點就落在這段市區街道上。"
+    },
+    "moments": {
+      "en": "On 20 April 2026 John Korir finished on Boylston in 2:01:52, cutting Geoffrey Mutai's 2011 mark by 70 seconds. Sharon Lokedi won the same day in 2:18:51, still short of her own 2025 course record of 2:17:22. The 2013 bombing near this finish remains part of the square's public memory.",
+      "zh": "2026 年 4 月 20 日，約翰·科里爾在波爾斯頓街以 2 小時 01 分 52 秒完賽，比傑佛瑞·穆泰 2011 年的舊紀錄快 70 秒。莎朗·洛凱蒂同日以 2 小時 18 分 51 秒奪冠，仍不及她 2025 年 2 小時 17 分 22 秒的女子賽道紀錄。2013 年終點附近的爆炸案，也留在這座廣場的公共記憶裡。波士頓馬拉松終點因此同時承載速度與城市傷痛。"
+    },
+    "homeTeam": {
+      "en": "The Boston Athletic Association runs finish operations from the Back Bay blocks around Copley. Bank of America is the presenting sponsor named on the 2027 race notices.",
+      "zh": "波士頓體育協會在科普利周邊的後灣街區調度終點作業。2027 年賽事公告列出的冠名贊助是美國銀行。"
+    },
+    "visiting": {
+      "en": "Copley station on the Green Line is the closest subway stop. Boylston Street itself is closed on race day, so spectators walk in from Dartmouth or Clarendon.",
+      "zh": "綠線科普利站是最近的地鐵站。比賽日波爾斯頓街封閉，觀眾多從達特茅斯街或克拉倫登街步行進入。"
+    }
+  }
+}

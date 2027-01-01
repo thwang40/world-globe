@@ -76,6 +76,8 @@ _ZH_PROPER_NOUN_PAIRS = (
     ("正官莊", "正官庄"),
     ("秋田莊內", "秋田庄內"),
     ("鳥棲", "鳥栖"),
+    # OpenCC s2t maps 松起→鬆起; Taiwan keeps 馬拉松起點.
+    ("馬拉鬆起", "馬拉松起"),
     ("拉茨瓦維採", "拉茨瓦維采"),
     # OpenCC s2t maps 托→託; Taiwan transliterations keep 托 (Toluca, Torreón, etc.).
     ("託盧卡", "托盧卡"),

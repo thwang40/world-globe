@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-newyork-start",
+  "sources": [
+    "https://www.nyrr.org/tcsnycmarathon/home",
+    "https://en.wikipedia.org/wiki/New_York_City_Marathon",
+    "https://en.wikipedia.org/wiki/Fort_Wadsworth",
+    "https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge"
+  ],
+  "claims": [
+    {
+      "text": "The 2027 TCS New York City Marathon is scheduled for 7 November 2027",
+      "url": "https://www.nyrr.org/tcsnycmarathon/home"
+    },
+    {
+      "text": "The five-borough course has been used since 1976",
+      "url": "https://en.wikipedia.org/wiki/New_York_City_Marathon"
+    },
+    {
+      "text": "Fort Wadsworth is on Staten Island at the Narrows",
+      "url": "https://en.wikipedia.org/wiki/Fort_Wadsworth"
+    },
+    {
+      "text": "The Verrazzano-Narrows Bridge carries the start of the modern course",
+      "url": "https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The first New York City Marathon in 1970 stayed inside Central Park. In 1976 the race expanded to all five boroughs and began crossing the Verrazzano-Narrows Bridge from Staten Island. The 2027 start remains at Fort Wadsworth on 7 November.",
+      "zh": "1970 年首屆紐約馬拉松只在中央公園內舉行。1976 年賽事擴及五大行政區，開始從史泰登島跨越維拉札諾海峽大橋。2027 年紐約馬拉松起點仍在華茲沃堡，日期是 11 月 7 日。"
+    },
+    "architecture": {
+      "en": "Fort Wadsworth is a historic coastal fort at the Staten Island end of the Narrows. Start villages sit on the fort grounds before the climb onto the bridge deck. The first mile is a high bridge crossing, not a city-street start.",
+      "zh": "華茲沃堡是海峽史泰登島一側的歷史海岸要塞。起跑村設在要塞地面，之後才爬上橋面。第一英里是高架過橋，不是市區街道起跑。紐約馬拉松起點因此與這座要塞綁在一起。"
+    },
+    "moments": {
+      "en": "The bridge start is the race's postcard image, with the field climbing above the harbour. Tamirat Tola left this start in 2023 and later set the men's course record of 2:04:58. The 2027 countdown on the NYRR home page points to 7 November.",
+      "zh": "過橋起跑是這場賽事的明信片畫面，隊伍在港口上方爬升。塔米拉特·托拉 2023 年從紐約馬拉松起點出發，其後以 2 小時 04 分 58 秒寫下男子賽道紀錄。紐約路跑協會首頁的 2027 年倒數指向 11 月 7 日。"
+    },
+    "homeTeam": {
+      "en": "New York Road Runners organises the race. TCS has been the title sponsor since 2013.",
+      "zh": "紐約路跑協會主辦這場賽事。TCS 自 2013 年起擔任冠名贊助。"
+    },
+    "visiting": {
+      "en": "Most runners reach Staten Island by ferry or special race transport. Spectators on the Brooklyn side usually wait at the far end of the bridge rather than inside the fort.",
+      "zh": "多數跑者搭渡輪或賽事接駁到史泰登島。布魯克林這一側的觀眾通常在橋的另一端等候，不會進入要塞。"
+    }
+  }
+}

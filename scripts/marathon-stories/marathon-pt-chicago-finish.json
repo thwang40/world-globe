@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-chicago-finish",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Marathon",
+    "https://en.wikipedia.org/wiki/Grant_Park_(Chicago)",
+    "https://www.worldathletics.org/en/news/ratified-world-marathon-record-kelvin-kiptum",
+    "https://worldathletics.org/competitions/world-athletics-label-road-races/calendar-results/7208317/result"
+  ],
+  "claims": [
+    {
+      "text": "The Chicago Marathon generally begins and ends in Grant Park",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Marathon"
+    },
+    {
+      "text": "Kelvin Kiptum set the men's course record of 2:00:35 in 2023",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Marathon"
+    },
+    {
+      "text": "Ruth Chepngetich set the women's course record of 2:09:56 in 2024",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Marathon"
+    },
+    {
+      "text": "Grant Park sits at 41.87583 N, 87.61889 W",
+      "url": "https://en.wikipedia.org/wiki/Grant_Park_(Chicago)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Chicago's finish has stayed in Grant Park even as the neighbourhood route grew. Runners return from the South and West sides and close on the lakefront lawns. The park finish is why the race can put start and finish on the same downtown map.",
+      "zh": "即使社區路線不斷擴大，芝加哥終點仍留在格蘭特公園。跑者從南側與西側社區折返，最後回到湖畔草坪。因為終點與起點同在市中心，地圖上能同時看到兩處。芝加哥馬拉松終點因此與公園南段綁在一起。"
+    },
+    "architecture": {
+      "en": "The finish pin sits near the park centre south of the start corrals. Columbus Drive and the park paths carry the last mile, with the lake to the east. There is no stadium bowl, only a downtown park finish chute.",
+      "zh": "終點圖釘靠近最後一英里走哥倫布大道與公園步道，東側就是湖面。這裡沒有體育場看台，只有市中心公園裡的終點通道。芝加哥馬拉松終點因此是開放的城市空間。"
+    },
+    "moments": {
+      "en": "Kelvin Kiptum finished here in 2:00:35 on 8 October 2023, a ratified world record at the time. Ruth Chepngetich finished in 2:09:56 on 13 October 2024, the first woman under 2:10 and still the listed course record. World Athletics later ratified both marks.",
+      "zh": "凱爾文·基普圖姆 2023 年 10 月 8 日在此以 2 小時 00 分 35 秒完賽，當時是經認證的世界紀錄。露絲·切普恩蓋蒂奇 2024 年 10 月 13 日跑出 2 小時 09 分 56 秒，成為首位突破 2 小時 10 分的女子選手，也仍是列名的賽道紀錄。世界田徑後來認證了這兩項成績。芝加哥馬拉松終點因此同時保有現行男女紀錄。"
+    },
+    "homeTeam": {
+      "en": "The race admits about 50,000 runners and times only those who finish within six and a half hours. Bank of America remains the title sponsor.",
+      "zh": "賽事約收五萬名跑者，只為六個半小時內完賽者計時。美國銀行仍是冠名贊助。"
+    },
+    "visiting": {
+      "en": "The finish is a short walk from the Loop. Race-day street closures mean spectators should arrive before the elite leaders return to the park.",
+      "zh": "終點從 Loop 步行可達。比賽日道路封閉，觀眾應在菁英領先集團回到公園前抵達。"
+    }
+  }
+}

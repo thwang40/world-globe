@@ -1,0 +1,49 @@
+{
+  "stadiumId": "marathon-pt-tokyo-finish",
+  "sources": [
+    "https://www.marathon.tokyo/en/about/outline/",
+    "https://www.marathon.tokyo/en/about/course/",
+    "https://en.wikipedia.org/wiki/Tokyo_Marathon",
+    "https://www.marathon.tokyo/en/about/past/2026/"
+  ],
+  "claims": [
+    {
+      "text": "The 2027 Tokyo Marathon course finishes at Tokyo Station Gyoko-dori Avenue",
+      "url": "https://www.marathon.tokyo/en/about/outline/"
+    },
+    {
+      "text": "From 2017 the full marathon finish moved to Tokyo Station",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Marathon"
+    },
+    {
+      "text": "Benson Kipruto holds the men's course record of 2:02:16 from 2024",
+      "url": "https://www.marathon.tokyo/en/about/course/"
+    },
+    {
+      "text": "Brigid Kosgei set the women's course record of 2:14:29 in 2026",
+      "url": "https://www.marathon.tokyo/en/about/past/2026/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Until 2016 the Tokyo Marathon finished at Tokyo Big Sight on the waterfront. The 2017 redesign brought the full-marathon finish to Gyoko-dori beside Tokyo Station, a change the race still uses. The 2027 course list again ends at Tokyo Station after Ginza and Hibiya.",
+      "zh": "2016 年以前，東京馬拉松在臨海的東京國際展示場結束。2017 年改線後，全程終點移到東京車站旁的行幸通，此後沿用至今。2027 年路線仍在銀座與日比谷之後回到東京車站。東京馬拉松終點因此從灣岸移回都心。"
+    },
+    "architecture": {
+      "en": "Gyoko-dori is the broad imperial avenue that runs from the station plaza toward the palace gardens. Finish gantries sit on this straight, with the red-brick Marunouchi station building behind the last metres. The avenue gives television a long finishing shot that the old Big Sight finish never offered.",
+      "zh": "行幸通是從車站廣場通往皇居外苑的寬闊大道。終點拱門立在這段直線上，最後數百公尺後方就是丸之內紅磚站房。東京馬拉松終點因此能拍到舊日展示場終點沒有的長鏡頭。"
+    },
+    "moments": {
+      "en": "Benson Kipruto ran 2:02:16 on this finish in 2024, still the men's course record on the official performance table. Brigid Kosgei returned in 2026 and stopped the clock at 2:14:29, a new women's course record. Tadese Takele won the 2026 men's race in 2:03:37 without taking Kipruto's mark.",
+      "zh": "班森·基普魯托 2024 年在此終點跑出 2 小時 02 分 16 秒，至今仍是成績公告上的男子賽道紀錄。布麗吉德·柯斯蓋 2026 年再訪，以 2 小時 14 分 29 秒改寫女子賽道紀錄。塔德塞·塔克萊 2026 年以 2 小時 03 分 37 秒拿下男子冠軍，但沒有追上基普魯托的成績。東京馬拉松終點因此同時掛著兩項現行紀錄。"
+    },
+    "homeTeam": {
+      "en": "The Tokyo Marathon Foundation publishes the finish cut-off as 16:10, seven hours after the 9:10 start. Finish operations sit in the Marunouchi station district rather than at the Shinjuku start.",
+      "zh": "東京馬拉松財團法人公布的終點關門時間是 16 時 10 分，也就是 9 時 10 分起跑後七小時。終點作業設在丸之內車站一帶，與新宿起點分開。"
+    },
+    "visiting": {
+      "en": "Tokyo Station is the obvious rail hub for the finish. The Gyoko-dori sidewalks fill early, so late arrivals usually watch from Marunouchi side streets.",
+      "zh": "東京車站是前往終點最直接的鐵路樞紐。行幸通人行道很早就會擠滿，晚到的觀眾多半改在丸之內側巷觀看。"
+    }
+  }
+}
