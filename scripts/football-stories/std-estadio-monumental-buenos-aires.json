@@ -61,5 +61,7 @@
     }
   },
   "nameZh": "紀念碑球場",
-  "nameZhAliases": []
+  "nameZhAliases": [
+    "紀念碑"
+  ]
 }

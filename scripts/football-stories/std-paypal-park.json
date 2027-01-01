@@ -48,5 +48,7 @@
     }
   },
   "nameZh": "PayPal公園",
-  "nameZhAliases": []
+  "nameZhAliases": [
+    "PayPal"
+  ]
 }

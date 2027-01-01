@@ -48,5 +48,8 @@
     }
   },
   "nameZh": "士兵球場",
-  "nameZhAliases": []
+  "nameZhAliases": [
+    "士兵",
+    "士兵球場由"
+  ]
 }

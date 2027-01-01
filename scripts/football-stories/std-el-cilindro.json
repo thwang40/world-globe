@@ -49,5 +49,7 @@
     }
   },
   "nameZh": "圓柱體球場",
-  "nameZhAliases": []
+  "nameZhAliases": [
+    "圓柱體"
+  ]
 }

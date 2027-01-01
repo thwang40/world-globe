@@ -48,5 +48,7 @@
     }
   },
   "nameZh": "BMO體育場",
-  "nameZhAliases": []
+  "nameZhAliases": [
+    "BMO"
+  ]
 }

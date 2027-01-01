@@ -48,5 +48,7 @@
     }
   },
   "nameZh": "BBVA體育場",
-  "nameZhAliases": []
+  "nameZhAliases": [
+    "BBVA"
+  ]
 }

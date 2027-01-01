@@ -48,5 +48,8 @@
     }
   },
   "nameZh": "梅賽德斯-賓士體育場",
-  "nameZhAliases": []
+  "nameZhAliases": [
+    "梅賽德斯-賓士",
+    "梅賽德斯"
+  ]
 }
