@@ -116,5 +116,17 @@ def validate_guide_payload(payload: dict, root: Path) -> None:
             if not (img_root / rel).is_file():
                 errors.append(f"missing image file: public/{rel}")
 
+    for sec in sections:
+        for block in sec.get("blocks") or []:
+            for photo in block.get("photos") or []:
+                rel = photo.get("src", "")
+                if not rel.startswith("img/cities/"):
+                    errors.append(f"card photo src must be under img/cities/: {rel}")
+                    continue
+                if not (img_root / rel).is_file():
+                    errors.append(f"missing card photo: public/{rel}")
+                if not photo.get("sourceUrl"):
+                    errors.append(f"card photo missing sourceUrl: {rel}")
+
     if errors:
         raise SystemExit("city guide validation:\n" + "\n".join(errors[:40]))
