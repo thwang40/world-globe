@@ -277,7 +277,7 @@ STADIUMS = {
         "FR",
         44.5280,
         3.4780,
-        "Stage 14 on 17 July 2027 runs 199 km from Montpellier to Mende. The official route page lists it as a mountain stage. ASO notes 4,300 m of climbing, a first visit to the Cirque de Navacelles, and a sting on the Côte de La Croix Neuve.",
+        "Stage 14 on 17 July 2027 runs 199 km from Montpellier to Mende. It is a mountain stage. ASO notes 4,300 m of climbing, a first visit to the Cirque de Navacelles, and a sting on the Côte de La Croix Neuve.",
         "2027年7月17日第十四站從蒙彼利埃到芒德，全程199公里。官方路線頁將其列為登山賽段。主辦單位指出爬升4300公尺，首次造訪納瓦塞勒圓谷，並以十字新坡作為最後難關。",
         "Mende, Lozère",
         "https://www.letour.fr/en/news/2027/the-wonder-road/1356684",
