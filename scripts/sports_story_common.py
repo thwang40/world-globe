@@ -125,8 +125,10 @@ BANNED_ZH_DETAIL_SOURCE_META = re.compile(
 )
 
 BANNED_EN_DETAIL_SOURCE_META = re.compile(
-    r"(Wikipedia(?:'s| lists| records| says| writes)|"
-    r"according to Wikipedia|"
+    r"(Wikipedia|Wikimedia|"
+    r"according to|"
+    r"lists a capacity|"
+    r"per the official|"
     r"official (?:route )?page lists|"
     r"official table|"
     r"Test[- ]ground list records|"
