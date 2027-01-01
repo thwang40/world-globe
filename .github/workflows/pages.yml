@@ -73,6 +73,7 @@ jobs:
           python3 scripts/merge-football-stories.py --validate-only
           python3 scripts/validate-venue-photos.py
           python3 scripts/validate-sports-en-source-meta.py
+          python3 scripts/validate-venue-videos.py
       - name: Build
         run: npm run build
         env:

@@ -797,6 +797,45 @@ function f1FactsHtml(stadium, teams) {
   return rows.join("");
 }
 
+function youtubeSearchQuery(stadium) {
+  const name = stadium?.name || "";
+  const lower = name.toLowerCase();
+  if (state.sportId === "f1" || state.sportId === "motogp") {
+    return /circuit|autodromo|ring|park|monaco/.test(lower) ? `${name} tour` : `${name} circuit tour`;
+  }
+  if (state.sportId === "golf") return `${name} golf course tour`;
+  if (state.sportId === "horseracing") return `${name} tour`;
+  if (state.sportId === "cycling" || state.sportId === "marathon") return `${name} course tour`;
+  if (/stadium|arena|park|ground|dome|field|centre|center|garden|coliseum|ballpark/.test(lower)) {
+    return `${name} tour`;
+  }
+  return `${name} stadium tour`;
+}
+
+function venueVideoHtml(stadium) {
+  const query = youtubeSearchQuery(stadium);
+  const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
+  const video = stadium?.video;
+  const embed = video?.videoId
+    ? `
+      <div class="sports-video-embed" data-video-embed="${escapeHtml(video.videoId)}">
+        <button type="button" class="sports-video-play" data-video-play="${escapeHtml(video.videoId)}" aria-label="${escapeHtml(tx("videoPlay"))}">
+          <img src="https://i.ytimg.com/vi/${escapeHtml(video.videoId)}/hqdefault.jpg" alt="" loading="lazy" decoding="async" />
+          <span>${escapeHtml(tx("videoPlay"))}</span>
+        </button>
+      </div>
+      <p class="sports-video-meta">${escapeHtml(video.title)} · ${escapeHtml(video.channel)}</p>
+      <a class="sports-video-search" href="https://www.youtube.com/watch?v=${escapeHtml(video.videoId)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tx("videoWatch"))}</a>`
+    : "";
+  return `
+    <section class="sports-video">
+      <h3>${escapeHtml(tx("videos"))}</h3>
+      ${embed}
+      <a class="sports-video-search" href="${escapeHtml(searchUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tx("videoSearch"))}</a>
+    </section>
+  `;
+}
+
 function venueFullStoryHtml(stadium) {
   const detail = stadium?.detail;
   if (!detail) return "";
@@ -926,6 +965,7 @@ function detailHtml(stadium) {
       </dl>
       ${note ? `<p class="sports-note">${escapeHtml(note)}</p>` : ""}
       <p class="sports-intro">${sentenceHtml(intro)}</p>
+      ${venueVideoHtml(stadium)}
       ${venueFullStoryHtml(stadium)}
       <div class="learn-listen-bar" data-listen-bar hidden>
         <button type="button" data-listen-pause data-pause-label="${escapeHtml(tx("pause"))}" data-resume-label="${escapeHtml(tx("resume"))}">${escapeHtml(tx("pause"))}</button>
@@ -1135,6 +1175,13 @@ function bind(root) {
     const button = event.currentTarget;
     const img = button.querySelector("img");
     openPhotoLightbox(button.dataset.photoEnlarge, img?.alt || "");
+  });
+  root.querySelector("[data-video-play]")?.addEventListener("click", (event) => {
+    const button = event.currentTarget;
+    const videoId = button.dataset.videoPlay;
+    const host = button.closest("[data-video-embed]");
+    if (!videoId || !host) return;
+    host.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(videoId)}?autoplay=1" title="${escapeHtml(tx("videos"))}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
   });
 }
 
