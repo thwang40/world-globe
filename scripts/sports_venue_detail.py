@@ -31,6 +31,23 @@ ICONIC_VENUE_IDS = frozenset(
 MAX_SENTENCES_PER_SECTION = 4
 MAX_OPENING_YEAR_MENTIONS = 1
 
+META_NAME_ZH_RE = re.compile(r"賽事與地圖標題使用「")
+WRAPPER_ONLY_RE = re.compile(r"^\(\s*\)$")
+
+
+def normalize_detail_section_text(text):
+    """Strip DETAILS_EXTRA-style outer parentheses; empty wrappers become blank."""
+    text = (text or "").strip()
+    if not text or WRAPPER_ONLY_RE.match(text):
+        return ""
+    if text.startswith("(") and text.endswith(")"):
+        inner = text[1:-1].strip()
+        if inner and not (inner.startswith("(") and inner.endswith(")")):
+            return inner
+        if inner:
+            return inner
+    return text
+
 FILLER_ZH_RE = re.compile(
     r"(地址本身就是吸引力|本身就是吸引力|這就是建築被建造來保護|沒有改變地址|"
     r"地址卻沒搬家|追逐新地址|仍在更新|因此成為|因此是|因此仍|這種組合讓|"
@@ -60,11 +77,15 @@ def detail_field_map(detail):
     out = {}
     for key in DETAIL_KEYS:
         if f"{key}En" in detail:
-            out[f"{key}En"] = detail.get(f"{key}En") or ""
-            out[f"{key}Zh"] = detail.get(f"{key}Zh") or ""
+            out[f"{key}En"] = normalize_detail_section_text(detail.get(f"{key}En"))
+            out[f"{key}Zh"] = normalize_detail_section_text(detail.get(f"{key}Zh"))
         elif key in detail and isinstance(detail[key], dict):
-            out[f"{key}En"] = detail[key].get("en") or detail[key].get("En") or ""
-            out[f"{key}Zh"] = detail[key].get("zh") or detail[key].get("Zh") or ""
+            out[f"{key}En"] = normalize_detail_section_text(
+                detail[key].get("en") or detail[key].get("En")
+            )
+            out[f"{key}Zh"] = normalize_detail_section_text(
+                detail[key].get("zh") or detail[key].get("Zh")
+            )
     sources = detail.get("sources")
     if sources:
         out["sources"] = list(sources)
@@ -77,7 +98,15 @@ def merge_detail_into_stadium(stadium, detail):
     flat = detail_field_map(detail)
     if not flat:
         return
-    stadium["detail"] = flat
+    merged = {}
+    for k, v in flat.items():
+        if k == "sources":
+            merged[k] = v
+            continue
+        if isinstance(v, str) and v.strip():
+            merged[k] = v.strip()
+    if merged:
+        stadium["detail"] = merged
 
 
 def _zh_len(text):
@@ -127,11 +156,32 @@ def assert_venue_detail(stadium, *, require_all=True):
     for key in DETAIL_KEYS:
         en = (detail.get(f"{key}En") or "").strip()
         zh = (detail.get(f"{key}Zh") or "").strip()
-        if require_all and (not en or not zh):
+        if en in ("()", "（）") or zh in ("()", "（）"):
+            errors.append({"stadium": stadium["id"], "section": key, "issue": "literal empty parentheses"})
+        if not en and not zh:
+            continue
+        if require_all and ((en and not zh) or (zh and not en)):
             errors.append({"stadium": stadium["id"], "section": key, "issue": "empty"})
             continue
         all_zh += zh
         all_en += en
+        for lang, text in (("en", en), ("zh", zh)):
+            if text.startswith("(") or text.endswith(")"):
+                errors.append(
+                    {
+                        "stadium": stadium["id"],
+                        "section": key,
+                        "issue": f"leading/trailing parentheses in {lang}",
+                    }
+                )
+            if META_NAME_ZH_RE.search(text):
+                errors.append(
+                    {
+                        "stadium": stadium["id"],
+                        "section": key,
+                        "issue": "venue name meta sentence in detail",
+                    }
+                )
         if zh_contains_simplified(zh):
             errors.append({"stadium": stadium["id"], "section": key, "issue": "simplified zh"})
         if "格林貝" in zh and stadium["id"] == "nfl-std-lambeau-field":

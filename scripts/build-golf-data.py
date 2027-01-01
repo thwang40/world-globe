@@ -27,7 +27,6 @@ from sports_story_common import (  # noqa: E402
 from sports_venue_detail import (  # noqa: E402
     assert_all_venue_details,
     merge_detail_into_stadium,
-    _split_sentences,
 )
 
 GOLF_DETAILS_ALL = {**GOLF_DETAILS, **DETAILS_EXTRA}
@@ -36,7 +35,7 @@ FAMOUS_COURSES = {"golf-crs-augusta-national", "golf-crs-st-andrews", "golf-crs-
 YARDS_TO_METRES = 0.9144
 
 
-def _longest_name_substring_in_text(name_zh, text, min_len=6):
+def _longest_name_substring_in_text(name_zh, text, min_len=4):
     if not name_zh or not text:
         return ""
     best = ""
@@ -51,6 +50,7 @@ def _longest_name_substring_in_text(name_zh, text, min_len=6):
 
 
 def ensure_detail_mentions_stadium_name_zh(stadium):
+    """Register nameZhAliases from intro/detail overlap; never inject meta lead copy."""
     names = stadium_name_zh_variants(stadium)
     zh = detail_section_text(stadium, "zh")
     if any(n in zh for n in names):
@@ -58,7 +58,14 @@ def ensure_detail_mentions_stadium_name_zh(stadium):
     nz = (stadium.get("nameZh") or "").strip()
     if not nz:
         return
-    for blob in (zh, (stadium.get("introZh") or "")):
+    intro_zh = (stadium.get("introZh") or "").strip()
+    if intro_zh and nz in intro_zh:
+        aliases = list(stadium.get("nameZhAliases") or [])
+        if nz not in aliases:
+            stadium["nameZhAliases"] = aliases + [nz]
+        if any(n in zh for n in stadium_name_zh_variants(stadium)):
+            return
+    for blob in (zh, intro_zh, (stadium.get("introEn") or "")):
         sub = _longest_name_substring_in_text(nz, blob)
         if sub:
             aliases = list(stadium.get("nameZhAliases") or [])
@@ -67,14 +74,6 @@ def ensure_detail_mentions_stadium_name_zh(stadium):
             stadium["nameZhAliases"] = aliases
             if any(n in zh for n in stadium_name_zh_variants(stadium)):
                 return
-    detail = stadium.get("detail") or {}
-    visit = (detail.get("visitZh") or "").strip()
-    history = (detail.get("historyZh") or "").strip()
-    lead = f"賽事與地圖標題使用「{nz}」這個正式球場名稱。"
-    if len(_split_sentences(visit)) >= 4:
-        detail["historyZh"] = lead + history
-    else:
-        detail["visitZh"] = lead + visit
 
 
 def on_tour(team, tour):

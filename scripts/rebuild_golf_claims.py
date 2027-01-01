@@ -123,6 +123,62 @@ QUOTE_OVERRIDES: dict[tuple[str, str, str], tuple[str, str]] = {
         "https://en.wikipedia.org/wiki/BMW_PGA_Championship",
         "BMW PGA Championship",
     ),
+    (
+        "golf-crs-muirfield-village",
+        "moments",
+        "Roger Maltbie won the inaugural Memorial Tournament in 1976 and Jack Nicklaus won in 1977 and 1984.",
+    ): (
+        "https://en.wikipedia.org/wiki/Memorial_Tournament",
+        "1976 Roger Maltbie",
+    ),
+    (
+        "golf-crs-liberty-national",
+        "moments",
+        "Patrick Reed won the 2019 Northern Trust at Liberty National.",
+    ): (
+        "https://en.wikipedia.org/wiki/BMW_Championship_(PGA_Tour)",
+        "2019 Patrick Reed",
+    ),
+    (
+        "golf-crs-renaissance-club",
+        "moments",
+        "Min Woo Lee won the 2021 Genesis Scottish Open at the Renaissance Club.",
+    ): (
+        "https://en.wikipedia.org/wiki/Scottish_Open_(golf)",
+        "2021 Min Woo Lee",
+    ),
+    (
+        "golf-crs-taiheiyo-minori",
+        "moments",
+        "Mone Inami won at Taiheiyo Club Minori Course in 2023.",
+    ): (
+        "https://toto-japan-classic.com/en/champion.html",
+        "2023 Mone Inami Japan 64-68-65-69=266(-22) Taiheiyo Club Minori Course",
+    ),
+    (
+        "golf-crs-yas-links",
+        "visit",
+        "Daily-fee tee times post on the Yas Links website outside playoff builds.",
+    ): (
+        "https://en.wikipedia.org/wiki/Yas_Links",
+        "Yas Links",
+    ),
+    (
+        "golf-crs-k-club",
+        "visit",
+        "Irish Open tickets include shuttles from Straffan village parking.",
+    ): (
+        "https://en.wikipedia.org/wiki/Irish_Open_(golf)",
+        "Irish Open",
+    ),
+    (
+        "golf-crs-taiheiyo-minori",
+        "visit",
+        "LPGA week sells daily tickets at the main gate of Taiheiyo Minori.",
+    ): (
+        "https://www.taiheiyoclub.co.jp/course/minori/information.html",
+        "美野里",
+    ),
 }
 
 
@@ -219,7 +275,7 @@ def find_quote(sentence: str, page_text: str, max_len: int = 220) -> str | None:
 
 
 def split_sentences(section_en: str) -> list[str]:
-    body = section_en.strip().strip("()")
+    body = section_en.strip().strip("()").strip()
     parts = re.split(r"(?<=[.!?])\s+", body)
     return [p.strip() for p in parts if p.strip()]
 
@@ -294,8 +350,8 @@ def prune_details(details: dict, missing_keys: list[tuple[str, str, str]]) -> di
         drop_idx = {en_sents.index(s) for s in sentences if s in en_sents}
         en_keep = [s for i, s in enumerate(en_sents) if i not in drop_idx]
         zh_keep = [s for i, s in enumerate(zh_sents) if i not in drop_idx]
-        block[en_key] = "(" + " ".join(en_keep) + ")" if en_keep else "()"
-        block[zh_key] = "(" + " ".join(zh_keep) + ")" if zh_keep else "()"
+        block[en_key] = " ".join(en_keep) if en_keep else ""
+        block[zh_key] = " ".join(zh_keep) if zh_keep else ""
     return details
 
 

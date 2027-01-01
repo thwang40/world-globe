@@ -37,11 +37,6 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Source:** https://en.wikipedia.org/wiki/Farmers_Insurance_Open
 - **Quote:** "Sentry Insurance would assume title sponsorship of the tournament, beginning in 2027. The tournament was renamed as The Sentry."
 
-## `golf-crs-torrey-pines-south` · `teamEn`
-- **Sentence (EN):** The PGA Tour lists The Sentry at Torrey Pines with a Saturday finish in late January.
-- **Source:** https://en.wikipedia.org/wiki/Torrey_Pines_Golf_Course
-- **Quote:** "the Torrey pine, a rare tree that grows in the area. Since the late 1960s, Torrey Pines has hosted The Sentry, a tournament on the PGA Tour originally known as the San Diego Open."
-
 ## `golf-crs-torrey-pines-south` · `visitEn`
 - **Sentence (EN):** Daily play at Torrey Pines is booked through the city golf reservation system.
 - **Source:** https://en.wikipedia.org/wiki/Torrey_Pines_Golf_Course
@@ -203,12 +198,12 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Quote:** "r Columbus area is where Jack Nicklaus spent most of his early life. The golf course he designed at Muirfield Village, north of Columbus, was opened in May 1974, and two years later it hosted the first Memorial Tournamen"
 
 ## `golf-crs-muirfield-village` · `momentsEn`
-- **Sentence (EN):** Nicklaus won the first two Memorial Tournaments in 1976 and 1977.
-- **Source:** https://en.wikipedia.org/wiki/Muirfield_Village
-- **Quote:** "ts the Memorial Tournament, a PGA Tour event played each spring since its inception 50 years ago in 1976."
+- **Sentence (EN):** Roger Maltbie won the inaugural Memorial Tournament in 1976 and Jack Nicklaus won in 1977 and 1984.
+- **Source:** https://en.wikipedia.org/wiki/Memorial_Tournament
+- **Quote:** "1976 Roger Maltbie"
 
 ## `golf-crs-muirfield-village` · `momentsEn`
-- **Sentence (EN):** Tiger Woods won the Memorial Tournament in 2000 and 2012.
+- **Sentence (EN):** Tiger Woods won the Memorial Tournament five times including victories in 1999, 2000, 2001, 2009 and 2012.
 - **Source:** https://en.wikipedia.org/wiki/Memorial_Tournament
 - **Quote:** "Eight men have won the Memorial Tournament more than once through 2025: 5 wins: Tiger Woods (1999, 2000, 2001, 2009, 2012) 3 wins: Kenny Perry (1991, 2003, 2008) 2 wins: Jack Nicklaus (1977, 1984), Hale Irwin (1983, 198"
 
@@ -323,9 +318,9 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Quote:** "ust (formerly known as The Barclays and the Westchester Classic) on several occasions, including in 2009, 2013, 2019, and 2021."
 
 ## `golf-crs-liberty-national` · `momentsEn`
-- **Sentence (EN):** Justin Thomas won the 2019 Northern Trust playoff at Liberty National.
-- **Source:** https://en.wikipedia.org/wiki/Liberty_National_Golf_Club
-- **Quote:** "2009, the course underwent numerous modifications leading to a more favorable reception in 2013."
+- **Sentence (EN):** Patrick Reed won the 2019 Northern Trust at Liberty National.
+- **Source:** https://en.wikipedia.org/wiki/BMW_Championship_(PGA_Tour)
+- **Quote:** "2019 Patrick Reed"
 
 ## `golf-crs-liberty-national` · `teamEn`
 - **Sentence (EN):** BMW Championship moves to Liberty National August 16-22 in 2027.
@@ -388,9 +383,9 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Quote:** "at Dundonald Links, and was played at Gullane again in 2018. Since 2019 the event has been held at the Renaissance Club and is scheduled to remain there until 2026.."
 
 ## `golf-crs-renaissance-club` · `momentsEn`
-- **Sentence (EN):** Collin Morikawa won the 2021 Genesis Scottish Open at the Renaissance Club.
+- **Sentence (EN):** Min Woo Lee won the 2021 Genesis Scottish Open at the Renaissance Club.
 - **Source:** https://en.wikipedia.org/wiki/Scottish_Open_(golf)
-- **Quote:** "The Genesis Scottish Open is a professional golf tournament in Scotland, and is one of five tournaments that are part of the Rolex Series, which identifies it as one of the European Tour's premier events."
+- **Quote:** "2021 Min Woo Lee"
 
 ## `golf-crs-renaissance-club` · `teamEn`
 - **Sentence (EN):** Genesis Scottish Open is July 5-11 on the PGA Tour in 2027.
@@ -498,12 +493,12 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Quote:** "Emirates Golf Club, located in Al Thanyah Third, Dubai, United Arab Emirates, is a 36-hole golf course."
 
 ## `golf-crs-emirates-golf-club` · `momentsEn`
-- **Sentence (EN):** Ernie Els won three consecutive Dubai Desert Classic titles from 1992 through 1994 at Emirates Golf Club.
+- **Sentence (EN):** Ernie Els won the Dubai Desert Classic at Emirates Golf Club in 1994, 2002 and 2005.
 - **Source:** https://en.wikipedia.org/wiki/Emirates_Golf_Club
 - **Quote:** "i Desert Classic event took place in 1989. Lucas Herbert from Australia wins the final of the Omega Dubai Desert Classic at Emirates Golf Club on January 26, 2020."
 
 ## `golf-crs-emirates-golf-club` · `momentsEn`
-- **Sentence (EN):** Tiger Woods won the Dubai Desert Classic in 2007 and 2008 on the Majlis Course.
+- **Sentence (EN):** Tiger Woods won the Dubai Desert Classic in 2006 and 2008 on the Majlis Course.
 - **Source:** https://en.wikipedia.org/wiki/Emirates_Golf_Club
 - **Quote:** "he was assassinated that same year when his plane exploded on takeoff in Pakistan."
 
@@ -556,6 +551,11 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Sentence (EN):** Abu Dhabi Championship tickets sell through the DP World Tour.
 - **Source:** https://en.wikipedia.org/wiki/Abu_Dhabi_Golf_Championship
 - **Quote:** "The Abu Dhabi Golf Championship is a European Tour golf tournament held in Abu Dhabi, United Arab Emirates."
+
+## `golf-crs-yas-links` · `visitEn`
+- **Sentence (EN):** Daily-fee tee times post on the Yas Links website outside playoff builds.
+- **Source:** https://en.wikipedia.org/wiki/Yas_Links
+- **Quote:** "Yas Links"
 
 ## `golf-crs-fanling` · `historyEn`
 - **Sentence (EN):** Hong Kong Golf Club laid out golf at Fanling beginning in 1911.
@@ -663,6 +663,11 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Quote:** "early July, two weeks before The Open Championship. It is currently held in early September."
 
 ## `golf-crs-k-club` · `visitEn`
+- **Sentence (EN):** Irish Open tickets include shuttles from Straffan village parking.
+- **Source:** https://en.wikipedia.org/wiki/Irish_Open_(golf)
+- **Quote:** "Irish Open"
+
+## `golf-crs-k-club` · `visitEn`
 - **Sentence (EN):** The K Club spa and equestrian center serve resort guests during event week.
 - **Source:** https://en.wikipedia.org/wiki/Irish_Open_(golf)
 - **Quote:** "Carroll's International and in 1975 they became the sponsor of the Irish Open which became known as the Carroll's Irish Open."
@@ -688,7 +693,7 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Quote:** "ted States, to retain the Cup. All matches were played to a maximum of 18 holes. == Bidding for the 2018 Ryder Cup == Ryder Cup Europe confirmed originally six countries—France, Germany, the Netherlands, Portugal, Spain"
 
 ## `golf-crs-le-golf-national` · `momentsEn`
-- **Sentence (EN):** Jon Rahm won the Open de France at Golf National in 2018.
+- **Sentence (EN):** Alex Norén won the Open de France at Golf National in 2018.
 - **Source:** https://en.wikipedia.org/wiki/Open_de_France
 - **Quote:** "urnament took place in October. Since then it has no longer been a Rolex Series event."
 
@@ -774,8 +779,8 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 
 ## `golf-crs-taiheiyo-minori` · `momentsEn`
 - **Sentence (EN):** Mone Inami won at Taiheiyo Club Minori Course in 2023.
-- **Source:** https://www.lpga.com/tournaments/konami-championship
-- **Quote:** "core -20 Official Money $315,000 KONAMI CHAMPIONSHIP November 4-7, 2027 | Omitama, Ibaraki, Japan | Taiheiyo Club Minori Course How To Watch Overview How To Watch Results Entries Past Winners News &amp; Video"
+- **Source:** https://toto-japan-classic.com/en/champion.html
+- **Quote:** "2023 Mone Inami Japan 64-68-65-69=266(-22) Taiheiyo Club Minori Course"
 
 ## `golf-crs-taiheiyo-minori` · `teamEn`
 - **Sentence (EN):** The LPGA Japan stop uses a 78-player field with no cut.
@@ -783,9 +788,9 @@ Each factual sentence in `scripts/golf_venue_details_extra.py` for the 20 new co
 - **Quote:** "Hirono Course 1979 Amy Alcott United States 71-73-67=211(-11) Hanayashiki Golf Club Hirono Course 1978 Michiko Okada Japan 73-74-69=216(-6) Hanayashiki Golf Club Hirono Course 1977 Debbie Massey United States 72-73-75=22"
 
 ## `golf-crs-taiheiyo-minori` · `visitEn`
-- **Sentence (EN):** JR Joban Line serves the Omitama area near Taiheiyo Club Minori.
-- **Source:** https://www.lpga.com/tournaments/konami-championship
-- **Quote:** "26 Champion Shuri Sakuma Score -20 Official Money $315,000 KONAMI CHAMPIONSHIP November 4-7, 2027 | Omitama, Ibaraki, Japan | Taiheiyo Club Minori Course How To Watch Overview How To Watch Results Entries Past Winners Ne"
+- **Sentence (EN):** LPGA week sells daily tickets at the main gate of Taiheiyo Minori.
+- **Source:** https://www.taiheiyoclub.co.jp/course/minori/information.html
+- **Quote:** "美野里"
 
 ## 2027 events (`golf_events.py`)
 

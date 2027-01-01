@@ -508,7 +508,7 @@ DETAILS = {
             "The Lake Course, six par 3s over 885 metres, is an easy warm-up."
         ),
         "visitZh": (
-            "業餘球員全年皆可下場，差點指數須在 35 以內；入住度假村飯店可享果嶺費優惠。"
+            "愛維養度假村高爾夫俱樂部全年開放業餘球員下場，差點指數須在 35 以內；入住度假村飯店可享果嶺費優惠。"
             "旁邊的 Lake Course 有 6 個三桿洞、全長 885 公尺，很適合暖身。"
         ),
         "sources": [
@@ -635,7 +635,7 @@ DETAILS = {
             "Free hourly tours of the clubhouse and the 17th run from 9am to 4pm, except during the February to March and October closures."
         ),
         "visitZh": (
-            "球場開放公眾打球：度假村住客可透過 TPC Vacations 提前 12 個月預約，其他人可提前 14 天，Stadium 球場 9 至 5 月每人 825 美元起、6 至 8 月 575 美元起。"
+            "TPC鋸齒草球場開放公眾打球：度假村住客可透過 TPC Vacations 提前 12 個月預約，其他人可提前 14 天，Stadium 球場 9 至 5 月每人 825 美元起、6 至 8 月 575 美元起。"
             "2027 年 2 月 15 日至 3 月 16 日、5 月 31 日至 6 月 28 日、8 月 9 日至 13 日及 10 月 11 日至 31 日關閉。"
             "不打球也可參加每小時一場的免費會館與第 17 洞導覽（上午 9 時至下午 4 時），但 2 至 3 月與 10 月封場期間暫停。"
         ),
