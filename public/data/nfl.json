@@ -904,6 +904,11 @@
           "https://en.wikipedia.org/wiki/Lambeau_Leap",
           "https://www.packers.com/lambeau-field/parking"
         ]
+      },
+      "video": {
+        "videoId": "cNddLOUkVp0",
+        "title": "For the first time at Lambeau Field this season….",
+        "channel": "Green Bay Packers"
       }
     },
     {
@@ -1418,7 +1423,12 @@
           "https://en.wikipedia.org/wiki/Los_Angeles_Chargers"
         ]
       },
-      "sharedVenue": true
+      "sharedVenue": true,
+      "video": {
+        "videoId": "LVWMzKZyh_U",
+        "title": "Everything That Goes Into A SoFi Stadium Game Day | LA Chargers",
+        "channel": "Los Angeles Chargers"
+      }
     },
     {
       "id": "nfl-std-soldier-field",

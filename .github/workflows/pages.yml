@@ -70,6 +70,7 @@ jobs:
           python3 scripts/merge-basketball-stories.py --validate-only
           python3 scripts/reconcile_football_stadium_name_zh.py
           python3 scripts/merge-football-stories.py --validate-only
+          python3 scripts/validate-venue-videos.py
       - name: Build
         run: npm run build
         env:
