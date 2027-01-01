@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-shenzhen-sports-center-stadium",
+  "nameZh": "深圳體育中心球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Replaced the ageing Shenzhen Stadium site; plan announced 2018",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "Construction began 24 May 2020; completed 2025; 45,000 capacity",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "28 March 2025: Shenzhen Peng City's first home match, 31,205",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "Hosted football at the 2025 National Games",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "Home of Shenzhen Peng City",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "2018 plan targeted 30 June 2020; completed 2025",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    },
+    {
+      "text": "Renaming from Shenzhen Stadium to Shenzhen Sports Center Stadium",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Sports_Center_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The city decided in 2018 to replace the old Shenzhen Stadium, whose capacity and parking had become a barrier to major events, with a new sports center. Construction began in May 2020. The original target of finishing by June 2020 slipped, and the stadium was completed in 2025. The project also renamed the site the Shenzhen Sports Center.",
+      "zh": "深圳市在2018年決定改造老舊的深圳體育場，因原場容量與停車空間不足以承辦大型賽事；新的深圳體育中心球場工程於2020年5月動工。原規劃最遲2020年6月完工，實際拖至2025年才完成。原深圳體育場用地一併更名為深圳體育中心。"
+    },
+    "architecture": {
+      "en": "The scheme replaced the old site with a football-specific stadium of 45,000 places alongside a larger indoor arena.",
+      "zh": "規劃以45,000席的專業足球場取代舊場，並擴大鄰近室內體育館的容量。"
+    },
+    "moments": {
+      "en": "Shenzhen Peng City's first home match in the new stadium, on 28 March 2025, drew 31,205, and it staged football at the 2025 National Games.",
+      "zh": "2025年3月28日深圳新鵬城首個新主場之戰吸引31,205人，同年第十五屆全運會足球賽事也在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Shenzhen Peng City of the Chinese Super League are the home side.",
+      "zh": "中超球隊深圳新鵬城以此為主場。"
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "深圳體育中心"
+  ]
+}

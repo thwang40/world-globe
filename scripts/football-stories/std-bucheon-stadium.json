@@ -1,0 +1,52 @@
+{
+  "stadiumId": "std-bucheon-stadium",
+  "nameZh": "富川綜合運動場",
+  "sources": [
+    "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5",
+    "https://en.wikipedia.org/wiki/Bucheon_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Completed 2001 with 34,456 seats",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Bucheon SK played here until moving to Jeju in 2006",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Home of Bucheon FC 1995 since 2008",
+      "url": "https://en.wikipedia.org/wiki/Bucheon_Stadium"
+    },
+    {
+      "text": "Bucheon Stadium station on Seoul Line 7 and the Seohae Line is nearby",
+      "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Bucheon Stadium was completed in 2001 and hosted Bucheon SK until the club moved to Jeju in 2006. Bucheon FC 1995 have played there since 2008, with a station on Line 7 and the Seohae Line beside the complex.",
+      "zh": "富川綜合運動場2001年完工，富川SK於2006年遷往濟州前以此為主場；富川FC 1995自2008年起在此出賽，首爾地鐵7號線與西海線的富川綜合運動場站就在旁邊。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "富川綜合",
+    "富川"
+  ]
+}

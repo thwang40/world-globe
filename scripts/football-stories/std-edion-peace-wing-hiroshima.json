@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-edion-peace-wing-hiroshima",
+  "nameZh": "Edion和平翼廣島球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima",
+    "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%82%AA%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0%E5%BA%83%E5%B3%B6"
+  ],
+  "claims": [
+    {
+      "text": "Site in Hiroshima's Central Park chosen February 2019, near the A-Bomb Dome and Hiroshima Castle",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "About 370,000 signatures backed a new stadium in January 2013",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "Opened 1 February 2024; 28,520 capacity",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "About 8 m between pitch and stands; saddle roof inspired by wings of hope; 42 m high",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "23 February 2024: Sanfrecce beat Urawa 2-0, Yuki Ohashi first goal",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "Home of Sanfrecce Hiroshima and Sanfrecce Regina",
+      "url": "https://en.wikipedia.org/wiki/Edion_Peace_Wing_Hiroshima"
+    },
+    {
+      "text": "10 minutes from Kencho-mae (Astram) and Genbaku Dome-mae tram stop",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%82%AA%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0%E5%BA%83%E5%B3%B6"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Calls for a football-only stadium grew after Sanfrecce's league titles, with about 370,000 people signing a petition in 2013. The city chose a site in Central Park near the A-Bomb Dome and Hiroshima Castle, and the ground opened on 1 February 2024.",
+      "zh": "廣島三箭奪下聯賽冠軍後，興建專用足球場的呼聲高漲，2013年約37萬人連署支持。市府最終選定原爆圓頂館與廣島城附近的中央公園，Edion和平翼廣島球場於2024年2月1日啟用。"
+    },
+    "architecture": {
+      "en": "Only about 8 metres separate the stands from the pitch. A white saddle-shaped roof rises high over the south stand and dips to the north, evoking Hiroshima's wings of hope, and a single steep tier behind the south goal is reserved for home fans.",
+      "zh": "看臺距球場僅約8公尺。白色鞍形屋頂在南側高高拱起、向北側傾斜，呼應象徵廣島的「希望之翼」；南側球門後的單層陡看臺專屬主場球迷，容量28,520人。"
+    },
+    "moments": {
+      "en": "In the first competitive match on 23 February 2024, Sanfrecce beat Urawa 2-0, with Yuki Ohashi scoring the stadium's first goal.",
+      "zh": "2024年2月23日首場正式比賽，廣島三箭2比0擊敗浦和紅鑽，大橋祐紀攻入新球場首顆進球。"
+    },
+    "homeTeam": {
+      "en": "It is home to Sanfrecce Hiroshima and their women's side Sanfrecce Regina, who moved from the multi-purpose Big Arch.",
+      "zh": "廣島三箭與女子隊廣島三箭女王告別郊區的Big Arch綜合體育場，以此為新主場。"
+    },
+    "visiting": {
+      "en": "Walk about 10 minutes from Kencho-mae on the Astram Line or the Genbaku Dome-mae tram stop, or about 30 minutes from Hiroshima Station.",
+      "zh": "Astram Line縣廳前站或廣島電鐵原爆圓頂館前站步行約10分鐘；從廣島站步行約30分鐘。"
+    }
+  },
+  "nameZhAliases": [
+    "Edion和平翼廣島"
+  ]
+}

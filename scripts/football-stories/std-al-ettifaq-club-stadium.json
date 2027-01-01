@@ -1,0 +1,55 @@
+{
+  "stadiumId": "std-al-ettifaq-club-stadium",
+  "nameZh": "伊蒂法克球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Opened 1983",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "Originally named after former club president Abdullah Al-Dabal",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "Renovated from 2021, capacity raised to 15,000, athletics track removed",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "Reopened 13 September 2023 under its current name",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    },
+    {
+      "text": "In Dammam",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Al-Ettifaq Club Stadium in Dammam opened in 1983 and was first named after former club president Abdullah Al-Dabal. A rebuild removed the running track, and it reopened under its current name on 13 September 2023.",
+      "zh": "伊蒂法克球場位於達曼，1983年啟用，原以前任會長阿卜杜拉·達巴爾（Abdullah Al-Dabal）命名。球場改建拆除跑道後，於2023年9月13日以現名重新開放。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "伊蒂法克",
+    "伊蒂法克球場位於達曼"
+  ]
+}

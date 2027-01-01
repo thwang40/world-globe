@@ -1,0 +1,71 @@
+{
+  "stadiumId": "std-pudong-football-stadium",
+  "nameZh": "浦東足球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pudong_Football_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%B5%A6%E4%B8%9C%E8%B6%B3%E7%90%83%E5%9C%BA"
+  ],
+  "claims": [
+    {
+      "text": "Construction began 28 April 2018 to HPP Architekten plans; completed October 2020",
+      "url": "https://en.wikipedia.org/wiki/Pudong_Football_Stadium"
+    },
+    {
+      "text": "White metal exterior evoking a porcelain bowl; 37,000 capacity",
+      "url": "https://en.wikipedia.org/wiki/Pudong_Football_Stadium"
+    },
+    {
+      "text": "Front row 8.5 m from the pitch",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%A6%E4%B8%9C%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Opening event: 2020 League of Legends World Championship final",
+      "url": "https://en.wikipedia.org/wiki/Pudong_Football_Stadium"
+    },
+    {
+      "text": "Had been due to host the 2023 Asian Cup final before China withdrew",
+      "url": "https://en.wikipedia.org/wiki/Pudong_Football_Stadium"
+    },
+    {
+      "text": "Home of Shanghai Port; SAIC Motor Pudong Arena sponsor name",
+      "url": "https://en.wikipedia.org/wiki/Pudong_Football_Stadium"
+    },
+    {
+      "text": "In Jinqiao, Pudong",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%A6%E4%B8%9C%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "China's first football stadium newly designed strictly to FIFA standards",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%A6%E4%B8%9C%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "22 April 2023 Shanghai Port's first 2023 home match",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B5%A6%E4%B8%9C%E8%B6%B3%E7%90%83%E5%9C%BA"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Pudong Football Stadium in Jinqiao, built from 2018 to 2020, was China's first top-tier ground designed from scratch to FIFA standards. It was due to stage the 2023 Asian Cup final before China withdrew as host.",
+      "zh": "浦東足球場位於浦東新區金橋鎮，2018年4月動工，是中國首座完全按國際足總標準全新設計的大型專業足球場；原定舉行2023年亞洲盃決賽，後因中國退辦而取消。"
+    },
+    "architecture": {
+      "en": "HPP Architekten gave it a white metal shell recalling a porcelain bowl. It holds 37,000, with the front row just 8.5 metres from the pitch.",
+      "zh": "德國HPP建築事務所以白色金屬外殼勾勒出瓷碗意象，人稱「白玉碗」；可容納37,000人，首排距球場僅8.5公尺。"
+    },
+    "moments": {
+      "en": "Its first event was the 2020 League of Legends World Championship final on 31 October 2020.",
+      "zh": "首場大型活動是2020年10月31日的英雄聯盟世界大賽總決賽。"
+    },
+    "homeTeam": {
+      "en": "Shanghai Port of the Chinese Super League are the home club. Their first home match of the 2023 season there was played on 22 April 2023.",
+      "zh": "上海海港以浦東足球場為主場。2023年4月22日，上海海港在此舉行該球季首場主場比賽。"
+    },
+    "visiting": {
+      "en": "The ground is in Jinqiao town in the Pudong New Area.",
+      "zh": "球場座落於浦東新區金橋鎮。"
+    }
+  },
+  "nameZhAliases": [
+    "浦東足"
+  ]
+}

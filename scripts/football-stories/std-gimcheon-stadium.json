@@ -1,0 +1,52 @@
+{
+  "stadiumId": "std-gimcheon-stadium",
+  "nameZh": "金泉體育場",
+  "sources": [
+    "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5",
+    "https://en.wikipedia.org/wiki/Gimcheon_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Completed April 2000",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Main stadium of Gimcheon Sports Town",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Main venue of the 2006 National Sports Festival",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%B2%9C%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+    },
+    {
+      "text": "Home of Gimcheon Sangmu",
+      "url": "https://en.wikipedia.org/wiki/Gimcheon_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Gimcheon Stadium, completed in 2000 as the main arena of Gimcheon Sports Town, was the principal venue of the 2006 National Sports Festival. It is the home of Gimcheon Sangmu.",
+      "zh": "金泉體育場2000年完工，是金泉綜合運動園區的主場館，曾任2006年全國體育大會主會場，現為金泉尚武的主場。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "金泉",
+    "現為金泉尚武的主場"
+  ]
+}

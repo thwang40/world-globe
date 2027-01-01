@@ -16,6 +16,7 @@ from sports_story_common import (  # noqa: E402
 )
 
 NAME_ZH_OVERRIDES_PATH = ROOT / "scripts" / "football-stadium-name-zh-overrides.json"
+FACT_OVERRIDES_PATH = ROOT / "scripts" / "football-stadium-fact-overrides.json"
 LABELS_PATH = ROOT / "scripts" / "football-stadium-labels.json"
 
 FOOTBALL_FLAGSHIP = {
@@ -34,7 +35,63 @@ FOOTBALL_FLAGSHIP = {
     "std-parc-des-princes",
     "std-stamford-bridge-stadium",
     "std-juventus-stadium",
+    "std-saitama-stadium-2002",
+    "std-nissan-stadium-yokohama",
+    "std-seoul-world-cup-stadium",
+    "std-shanghai-stadium",
+    "std-workers-stadium",
+    "std-king-abdullah-sports-city-stadium",
+    "std-kingdom-arena",
+    "std-prince-mohamed-bin-fahd-stadium",
+    "std-jeju-world-cup-stadium",
+    "std-daejeon-world-cup-stadium",
+    "std-gwangju-world-cup-stadium",
+    "std-ulsan-munsu-football-stadium",
+    "std-incheon-football-stadium",
+    "std-ajinomoto-stadium",
+    "std-kashima-soccer-stadium",
+    "std-huanglong-sports-center",
+    "std-jinan-olympic-sports-center-stadium",
+    "std-lang-park",
+    "std-sydney-football-stadium-2022",
+    "std-melbourne-rectangular-stadium",
+    "std-western-sydney-stadium",
+    "std-noevir-stadium-kobe",
+    "std-toyota-stadium-japan",
+    "std-dalian-suoyuwan-football-stadium",
+    "std-longxing-football-stadium",
+    "std-phoenix-hill-football-stadium",
+    "std-tiexi-stadium",
 }
+
+ASIA_PACIFIC_LEAGUES = frozenset(
+    {
+        "J1 League",
+        "K League 1",
+        "A-League Men",
+        "Chinese Super League",
+        "Saudi Pro League",
+        "TFPL",
+    }
+)
+
+# Venues with little published material: one or two sourced sentences are enough.
+ASIA_PACIFIC_SHORT_STORIES = frozenset(
+    {
+        "std-al-ettifaq-club-stadium",
+        "std-al-hazem-club-stadium",
+        "std-al-majma-ah-sports-city-stadium",
+        "std-al-shabab-club-stadium",
+        "std-king-khalid-sport-city-stadium",
+        "std-prince-sultan-bin-abdulaziz-sports-city-stadium",
+        "std-anyang-stadium",
+        "std-bucheon-stadium",
+        "std-gangneung-stadium",
+        "std-gimcheon-stadium",
+        "std-qingdao-west-coast-university-city-sports-center",
+        "std-yuxi-plateau-sports-center-stadium",
+    }
+)
 
 
 def football_zh_min(stadium_id: str) -> int:
@@ -45,16 +102,53 @@ def football_zh_min(stadium_id: str) -> int:
     return 65
 
 
-def football_validate_kwargs():
+def football_zh_min_dynamic(stadium: dict) -> int:
+    sid = stadium.get("id") or ""
+    if sid in FOOTBALL_FLAGSHIP:
+        return 280
+    league = stadium.get("league") or ""
+    cap = stadium.get("capacity") or 0
+    if sid in ASIA_PACIFIC_SHORT_STORIES:
+        return 35
+    if league == "TFPL" or (league in ASIA_PACIFIC_LEAGUES and cap and cap < 8000):
+        return 35
+    if sid.startswith("std-"):
+        return 200
+    return 65
+
+
+def football_validate_kwargs(stadiums: list[dict] | None = None):
+    by_id = {s["id"]: s for s in (stadiums or [])}
+
+    def min_chars(sid: str) -> int:
+        return football_zh_min_dynamic(by_id.get(sid) or {"id": sid})
+
     return {
         "sport_label": "football",
         "zh_min_chars": 65,
         "iconic_min_chars": 280,
         "section_similarity_threshold": 0.78,
         "repeated_sentence_min_venues": 25,
-        "min_chars_for_id": football_zh_min,
+        "min_chars_for_id": min_chars,
         "only_with_detail": True,
+        "football_loose_shape": True,
     }
+
+
+def validate_football_stories(stadiums: list[dict]) -> None:
+    kwargs = football_validate_kwargs(stadiums)
+    validate_stadium_stories(stadiums, **kwargs)
+    # Americas prose still carries templated sentences, so the anti-filler checks
+    # are limited to the Asia-Pacific batch.
+    validate_stadium_stories(
+        [s for s in stadiums if s.get("league") in ASIA_PACIFIC_LEAGUES],
+        **{
+            **kwargs,
+            "repeated_sentence_min_venues": 4,
+            "check_zh_boilerplate": True,
+            "check_zh_field_duplicates": True,
+        },
+    )
 
 
 def load_story_raw(stadium_id: str) -> dict:
@@ -106,6 +200,19 @@ def apply_catalog_name_overrides(stadium: dict, overrides: dict) -> None:
         stadium["name"] = row["name"]
 
 
+def apply_fact_overrides(stadiums: list[dict]) -> None:
+    """Correct card facts that the data build gets wrong; null means unknown."""
+    overrides = json.loads(FACT_OVERRIDES_PATH.read_text(encoding="utf-8"))
+    for stadium in stadiums:
+        for field, value in (overrides.get(stadium["id"]) or {}).items():
+            if value is None:
+                stadium.pop(field, None)
+                stadium[f"{field}Unknown"] = True
+            else:
+                stadium[field] = value
+                stadium.pop(f"{field}Unknown", None)
+
+
 def apply_story_name_zh(stadium: dict, raw: dict) -> None:
     nz = (raw.get("nameZh") or "").strip()
     if nz:
@@ -134,10 +241,7 @@ def main():
         stadiums = payload.get("stadiums") or []
         sync_name_zh_from_labels(stadiums)
         assert_football_stadium_name_zh_catalog(stadiums)
-        validate_stadium_stories(
-            stadiums,
-            **football_validate_kwargs(),
-        )
+        validate_football_stories(stadiums)
         n = sum(1 for s in payload["stadiums"] if s.get("detail"))
         print("validate-only ok", "with detail", n, "of", len(payload["stadiums"]))
         return
@@ -147,6 +251,7 @@ def main():
     name_overrides = load_name_zh_overrides()
     for stadium in payload["stadiums"]:
         apply_catalog_name_overrides(stadium, name_overrides)
+    apply_fact_overrides(payload["stadiums"])
     merged = 0
     for stadium in payload["stadiums"]:
         if league_filter and stadium.get("league") not in league_filter:
@@ -161,7 +266,7 @@ def main():
         merged += 1
     sync_name_zh_from_labels(payload["stadiums"])
     assert_football_stadium_name_zh_catalog(payload["stadiums"])
-    validate_stadium_stories(payload["stadiums"], **football_validate_kwargs())
+    validate_football_stories(payload["stadiums"])
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("merged", merged, "football stadiums with detail")
 

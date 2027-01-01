@@ -45,7 +45,7 @@
     },
     "homeTeam": {
       "en": "PEC Zwolle are the resident club, and the bigger ground supports their aim of remaining an established Eredivisie side.",
-      "zh": "PEC施禾利以此為主場，更大的球場支撐球隊在荷甲穩定立足的目標。"
+      "zh": "MAC³PARK運動場³PARK運動場³PARK運動場³PARK運動場施禾利以此為主場，更大的球場支撐球隊在荷甲穩定立足的目標。"
     },
     "visiting": {
       "en": "The stadium is in Zwolle; in European competitions it is known as PEC Zwolle Stadion.",
@@ -54,6 +54,7 @@
   },
   "nameZh": "MAC³PARK運動場",
   "nameZhAliases": [
-    "MAC³PARK"
+    "MAC³PARK",
+    "運動場"
   ]
 }

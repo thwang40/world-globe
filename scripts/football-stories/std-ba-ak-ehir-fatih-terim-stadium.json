@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Opened to the public on 26 July 2014, the stadium is named for footballer and coach Fatih Terim. Construction took about sixteen months and cost ₺178 million.",
-      "zh": "法蒂赫·特里姆球場——Başakşehir Fatih Terim Stadium2014年7月26日對外啟用，以球員兼教練 Fatih Terim 命名；工期約16個月，造價1.78億里拉。"
+      "zh": "法蒂赫·特里姆球場2014年7月26日對外啟用，以球員兼教練 Fatih Terim 命名；工期約16個月，造價1.78億里拉。"
     },
     "architecture": {
       "en": "The complex combines the stadium with a 34-room camp facility, three training pitches, car parks and shops on a 160,000 square metre site.",
@@ -61,6 +61,8 @@
   },
   "nameZh": "法蒂赫·特里姆球場",
   "nameZhAliases": [
-    "法蒂赫·特里姆"
+    "法蒂赫·特里姆",
+    "法蒂赫",
+    "特里姆球場"
   ]
 }

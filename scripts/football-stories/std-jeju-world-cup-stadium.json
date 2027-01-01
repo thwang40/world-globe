@@ -1,0 +1,72 @@
+{
+  "stadiumId": "std-jeju-world-cup-stadium",
+  "nameZh": "濟州世界盃競技場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jeju_World_Cup_Stadium",
+    "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+  ],
+  "claims": [
+    {
+      "text": "In Seogwipo, built for the 2002 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Jeju_World_Cup_Stadium"
+    },
+    {
+      "text": "Bowl shaped like a volcanic crater; roof evokes traditional Jeju fishing nets",
+      "url": "https://en.wikipedia.org/wiki/Jeju_World_Cup_Stadium"
+    },
+    {
+      "text": "Temporary East Stand seats were later removed",
+      "url": "https://en.wikipedia.org/wiki/Jeju_World_Cup_Stadium"
+    },
+    {
+      "text": "2002 matches: Brazil 4-0 China, Slovenia 1-3 Paraguay, Germany 1-0 Paraguay",
+      "url": "https://en.wikipedia.org/wiki/Jeju_World_Cup_Stadium"
+    },
+    {
+      "text": "Home of Jeju SK since 2006",
+      "url": "https://en.wikipedia.org/wiki/Jeju_World_Cup_Stadium"
+    },
+    {
+      "text": "Seogwipo new intercity bus terminal nearby",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Pitch 14 m below ground to block wind and cut cost",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "Groundbreaking 20 February 1999; opened 9 December 2001",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    },
+    {
+      "text": "2002 typhoons damaged the roof, prompting criticism",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC%EC%9B%94%EB%93%9C%EC%BB%B5%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Jeju World Cup Stadium was built in Seogwipo for the 2002 FIFA World Cup with about 42,000 places. Temporary seating in the East Stand was later removed and reused at other venues. Ground was broken in February 1999 and the stadium opened in December 2001. Typhoons damaged the new roof in 2002, drawing criticism of the construction work.",
+      "zh": "濟州世界盃競技場是為2002年世界盃在西歸浦市興建的足球場，賽時容量約42,000人；東看臺的臨時座椅日後拆除移往其他場館。工程1999年2月20日動土，2001年12月9日開場。2002年颱風風神與鹿莎先後吹壞屋頂，工程品質一度飽受批評。"
+    },
+    "architecture": {
+      "en": "Its form echoes the mouth of a volcano, drawing on Jeju's volcanic landscape and surrounding sea, while the roof recalls the nets of the island's traditional fishing boats. To block the island's strong winds and save money, the pitch was set 14 metres below ground level.",
+      "zh": "球場以火山口為造型，呼應濟州的火山地景與環海環境；屋頂則取材自傳統漁船的漁網。為抵擋濟州強風並節省工程費，球場場地下挖至地面以下14公尺。"
+    },
+    "moments": {
+      "en": "Three 2002 World Cup matches were played here: Brazil's 4-0 win over China, Paraguay's 3-1 victory over Slovenia and Germany's 1-0 round-of-16 defeat of Paraguay.",
+      "zh": "2002年世界盃在此舉行三場比賽：巴西4比0大勝中國、巴拉圭3比1勝斯洛維尼亞，以及16強戰德國1比0擊敗巴拉圭。"
+    },
+    "homeTeam": {
+      "en": "Jeju SK have been based here since 2006.",
+      "zh": "濟州SK自2006年起以此為主場。"
+    },
+    "visiting": {
+      "en": "The stadium is in Seogwipo on the south coast, near the city's newer intercity bus terminal.",
+      "zh": "球場位於濟州島南岸的西歸浦市，鄰近西歸浦新市外巴士客運站。"
+    }
+  },
+  "nameZhAliases": [
+    "濟州世界盃",
+    "濟州世界盃競技場是為"
+  ]
+}

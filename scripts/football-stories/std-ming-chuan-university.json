@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-ming-chuan-university",
+  "nameZh": "銘傳大學桃園校區足球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ming_Chuan_University",
+    "https://zh.wikipedia.org/wiki/%E9%8A%98%E5%82%B3%E5%A4%A7%E5%AD%B8"
+  ],
+  "claims": [
+    {
+      "text": "University bought land in Guishan in 1967",
+      "url": "https://en.wikipedia.org/wiki/Ming_Chuan_University"
+    },
+    {
+      "text": "Taoyuan campus established August 1993",
+      "url": "https://zh.wikipedia.org/wiki/%E9%8A%98%E5%82%B3%E5%A4%A7%E5%AD%B8"
+    },
+    {
+      "text": "Campus has a floodlit 400 m track, football pitch and stands",
+      "url": "https://zh.wikipedia.org/wiki/%E9%8A%98%E5%82%B3%E5%A4%A7%E5%AD%B8"
+    },
+    {
+      "text": "The university football club plays home matches on the Taoyuan campus",
+      "url": "https://en.wikipedia.org/wiki/Ming_Chuan_University"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The football pitch on Ming Chuan University's Taoyuan campus in Guishan sits in an outdoor sports area with a floodlit 400-metre track and stands. The university's own club plays its home matches on the campus.",
+      "zh": "銘傳大學桃園校區足球場位於龜山，戶外運動區設有夜間照明的400公尺田徑場與看臺；銘傳大學足球隊在桃園校區出戰主場賽事。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "銘傳大學桃園校區足"
+  ]
+}

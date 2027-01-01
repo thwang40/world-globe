@@ -24,15 +24,15 @@
   "sections": {
     "history": {
       "en": "Estadio Marcelo Bielsa opened in 1911 in Rosario.",
-      "zh": "馬塞洛·貝爾薩球場——Estadio Marcelo Bielsa於1911年在羅薩裡奧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,000席。"
+      "zh": "馬塞洛·貝爾薩球場於1911年在羅薩裡奧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,000席。"
     },
     "architecture": {
       "en": "Estadio Marcelo Bielsa lists about 49,000 seats for football.",
-      "zh": "Estadio Marcelo Bielsa設有足球用草皮與環繞看台，登錄容量約49,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "zh": "馬塞洛·貝爾薩球場設有足球用草皮與環繞看台，登錄容量約49,000席。媒體席與看台配置依聯賽安全規範維護。"
     },
     "moments": {
       "en": "Estadio Marcelo Bielsa hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Marcelo Bielsa依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "zh": "馬塞洛·貝爾薩球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
     },
     "homeTeam": {
       "en": "Newell's Old Boys list Estadio Marcelo Bielsa as a home venue in the Liga Profesional.",
@@ -46,7 +46,6 @@
   "nameZh": "馬塞洛·貝爾薩球場",
   "nameZhAliases": [
     "馬塞洛·貝爾薩",
-    "馬塞洛",
-    "貝爾薩球場"
+    "馬塞洛"
   ]
 }

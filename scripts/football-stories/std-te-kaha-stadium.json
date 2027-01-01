@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-te-kaha-stadium",
+  "nameZh": "One New Zealand 體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+  ],
+  "claims": [
+    {
+      "text": "Replaces Lancaster Park, damaged in the 2011 earthquake and demolished in 2019",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Construction began January 2023; formally opened 27 March 2026",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Permanent ETFE-clad roof 32 m above ground; 25,000 permanent seats, 5,000 temporary",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Seating bowl pattern inspired by the hammerhead shark",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Te Kaha means the strength, a name gifted by Ngāi Tūāhuriri",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Bounded by Hereford, Madras, Tuam and Barbadoes streets",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    },
+    {
+      "text": "Wellington Phoenix taking matches there against Western Sydney Wanderers",
+      "url": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "One New Zealand Stadium at Te Kaha replaces Lancaster Park, which was badly damaged in the 2011 Christchurch earthquake. Te Kaha means strength, and the city formally opened the venue on 27 March 2026.",
+      "zh": "One New Zealand 體育場位於Te Kaha園區，取代2011年基督城地震中嚴重受損的Lancaster Park；Te Kaha在毛利語意為「力量」，球場於2026年3月27日正式啟用。"
+    },
+    "architecture": {
+      "en": "A permanent steel roof clad in thin ETFE plastic sits 32 metres above the ground. There are 25,000 permanent seats, with room for 5,000 temporary ones, in a black-and-grey bowl patterned after the hammerhead shark.",
+      "zh": "永久屋頂以鋼構覆上ETFE薄膜，高32公尺；固定座位25,000席，可再加5,000席臨時座位，黑灰相間的看臺紋樣取材自雙髻鯊。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "The stadium is primarily a rugby home, and the Wellington Phoenix have scheduled men's and women's A-League games against Western Sydney Wanderers there.",
+      "zh": "球場以橄欖球為主，威靈頓鳳凰也安排男、女子隊在此迎戰西雪梨流浪者。"
+    },
+    "visiting": {
+      "en": "It fills the central-city block bounded by Hereford, Madras, Tuam and Barbadoes streets.",
+      "zh": "球場位於市中心，介於Hereford、Madras、Tuam與Barbadoes四條街之間。"
+    }
+  },
+  "nameZhAliases": [
+    "One New Zealand "
+  ]
+}

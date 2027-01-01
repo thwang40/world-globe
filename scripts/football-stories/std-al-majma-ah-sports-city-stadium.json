@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-al-majma-ah-sports-city-stadium",
+  "nameZh": "馬季邁阿體育城球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Majmaah_Sports_City_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Main stadium of the Majmaah sports city complex",
+      "url": "https://en.wikipedia.org/wiki/Majmaah_Sports_City_Stadium"
+    },
+    {
+      "text": "Used mostly for football",
+      "url": "https://en.wikipedia.org/wiki/Majmaah_Sports_City_Stadium"
+    },
+    {
+      "text": "Previously Prince Salman, then King Salman Sport City Stadium",
+      "url": "https://en.wikipedia.org/wiki/Majmaah_Sports_City_Stadium"
+    },
+    {
+      "text": "Renamed 29 May 2019",
+      "url": "https://en.wikipedia.org/wiki/Majmaah_Sports_City_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Majmaah Sports City Stadium is the main ground of the Majmaah sports city complex. Formerly named for King Salman, it took its current name on 29 May 2019.",
+      "zh": "馬季邁阿體育城球場是馬季邁阿體育城的主球場，過去曾以薩勒曼國王命名，2019年5月29日改用現名。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  "nameZhAliases": [
+    "馬季邁阿體育城"
+  ]
+}

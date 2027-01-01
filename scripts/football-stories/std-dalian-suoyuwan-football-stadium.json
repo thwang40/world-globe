@@ -1,0 +1,84 @@
+{
+  "stadiumId": "std-dalian-suoyuwan-football-stadium",
+  "nameZh": "大連梭魚灣專業足球場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA",
+    "https://en.wikipedia.org/wiki/Dalian_Suoyuwan_Football_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Construction 2020-2023 by China State Construction; opened 29 April 2023",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Surrounded by sea on three sides; design inspired by waves and conches",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "About 63,000 seats; 2.2 km running ramp around the ground",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "63,677 seats",
+      "url": "https://en.wikipedia.org/wiki/Dalian_Suoyuwan_Football_Stadium"
+    },
+    {
+      "text": "16 June 2023: China 4-0 Myanmar",
+      "url": "https://en.wikipedia.org/wiki/Dalian_Suoyuwan_Football_Stadium"
+    },
+    {
+      "text": "Home of Dalian Pro in 2023 and Dalian Yingbo since 2024",
+      "url": "https://en.wikipedia.org/wiki/Dalian_Suoyuwan_Football_Stadium"
+    },
+    {
+      "text": "Record 61,185 v Beijing Guoan, 5 May 2025",
+      "url": "https://en.wikipedia.org/wiki/Dalian_Suoyuwan_Football_Stadium"
+    },
+    {
+      "text": "East side of Diamond Bay seaside park, Ganjingzi",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Zhongsheng naming from 1 May 2025",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Two natural grass training pitches to the east",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "26.5 hectares; 136,000 m2 floor area",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    },
+    {
+      "text": "Located in the Diamond Bay seaside area",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%A2%AD%E9%B1%BC%E6%B9%BE%E4%B8%93%E4%B8%9A%E8%B6%B3%E7%90%83%E5%9C%BA"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Dalian Suoyuwan Football Stadium was built by China State Construction from 2020 and opened in April 2023, the city's first international-standard football-only ground. Since May 2025 it has carried the sponsor name of the Zhongsheng group.",
+      "zh": "大連梭魚灣專業足球場2020年10月動工，2023年4月29日啟用，是大連首座國際標準的專業足球場。2025年5月起由中升集團冠名，全稱中升·大連梭魚灣足球場。"
+    },
+    "architecture": {
+      "en": "Surrounded by the sea on three sides, it takes its shape from waves and conch shells, holds 63,677 and is ringed by a 2.2-kilometre running ramp. Two natural-grass training pitches sit on its east side. The site covers about 26.5 hectares with 136,000 square metres of floor space.",
+      "zh": "球場三面環海，設計靈感取自「海浪與海螺」，可容63,677人，外圍環繞2.2公里慢跑坡道。場館東側另配有兩塊天然草足球訓練場。總用地約26.5公頃、總建築面積約13.6萬平方公尺。"
+    },
+    "moments": {
+      "en": "China beat Myanmar 4-0 in a friendly here in June 2023, and 61,185 fans watched Dalian Yingbo play Beijing Guoan in May 2025.",
+      "zh": "2023年6月16日中國隊在此4比0擊敗緬甸；2025年5月5日大連英博迎戰北京國安，吸引61,185人進場。"
+    },
+    "homeTeam": {
+      "en": "Dalian Pro played here in 2023, and Dalian Yingbo have used it since 2024.",
+      "zh": "大連人於2023年在此出賽，2024年起由大連英博接手作為主場。"
+    },
+    "visiting": {
+      "en": "It is on the east side of the Diamond Bay seaside park in Ganjingzi District. The seaside setting is part of Diamond Bay.",
+      "zh": "球場位於甘井子區鑽石灣世界濱海公園東側。鄰近鑽石灣海濱一帶。"
+    }
+  },
+  "nameZhAliases": [
+    "大連梭魚灣專業足",
+    "足球場"
+  ]
+}

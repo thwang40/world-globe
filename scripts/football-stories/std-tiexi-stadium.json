@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-tiexi-stadium",
+  "nameZh": "瀋陽鐵西體育場",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E9%93%81%E8%A5%BF%E4%BD%93%E8%82%B2%E5%9C%BA",
+    "https://en.wikipedia.org/wiki/Tiexi_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "New Tiexi stadium construction began 30 June 2006 as a backup venue for the 2008 Olympics, completed June 2008",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E9%93%81%E8%A5%BF%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "Home of Liaoning 2008-2013 and 2016-2019",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E9%93%81%E8%A5%BF%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "Converted in 2025 to a 40,000 football stadium with the track removed; reopened 31 May 2025",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E9%93%81%E8%A5%BF%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "Liaoning Tieren beat Shijiazhuang Gongfu 1-0 at the reopening",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E9%93%81%E8%A5%BF%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "66 Zhonggong North Street, Tiexi District",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E9%93%81%E8%A5%BF%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "6 November 2019 last match before disbanding; ground then disused",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E9%93%81%E8%A5%BF%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "140,000 m2 site; 35,000 m2 floor area",
+      "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E9%93%81%E8%A5%BF%E4%BD%93%E8%82%B2%E5%9C%BA"
+    },
+    {
+      "text": "Gymnasium capacity 4,000",
+      "url": "https://en.wikipedia.org/wiki/Tiexi_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Tiexi Stadium was begun in 2006 as a backup venue for Shenyang's 2008 Olympic football. Delayed by the harsh winter, it was finished in June 2008 and gave Liaoning's team a home in the city again after 13 years. The old Liaoning club's last home match before it was disbanded was played there in November 2019, after which the ground fell out of use.",
+      "zh": "瀋陽鐵西體育場2006年6月開工，原為2008年北京奧運瀋陽賽區備用場地，受嚴寒影響延至2008年6月竣工，讓遼足闊別13年重返瀋陽。2019年11月6日遼寧隊解散前的最後一場主場在此舉行，此後球場一度荒廢、不對外開放。"
+    },
+    "architecture": {
+      "en": "A 2025 conversion dug down the bowl, removed the athletics track and installed new seating and screens for football. The site covers 140,000 square metres.",
+      "zh": "2025年改造下挖場地、以草地取代跑道，並更換座椅與大螢幕，轉型為專業足球場。園區佔地14萬平方公尺、建築面積3.5萬平方公尺。"
+    },
+    "moments": {
+      "en": "Liaoning Tieren reopened it on 31 May 2025 with a 1-0 win over Shijiazhuang Gongfu.",
+      "zh": "2025年5月31日改建揭幕戰，遼寧鐵人1比0擊敗石家莊功夫。"
+    },
+    "homeTeam": {
+      "en": "The old Liaoning club played here from 2008 to 2013 and 2016 to 2019; Liaoning Tieren are the current tenants.",
+      "zh": "遼寧足球隊曾在2008至2013年及2016至2019年以此為主場，如今由遼寧鐵人使用。"
+    },
+    "visiting": {
+      "en": "The stadium is at 66 Zhonggong North Street in Tiexi District. A 4,000-seat gymnasium shares the site.",
+      "zh": "球場位於鐵西區重工北街66號。同一園區另有可容4,000人的體育館。"
+    }
+  },
+  "nameZhAliases": [
+    "瀋陽鐵西"
+  ]
+}

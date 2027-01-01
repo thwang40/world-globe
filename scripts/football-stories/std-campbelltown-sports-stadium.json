@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-campbelltown-sports-stadium",
+  "nameZh": "金寶鎮體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Campbelltown_Sports_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Formerly Orana Park and Campbelltown Sports Ground; owned by Campbelltown City Council in Leumeah",
+      "url": "https://en.wikipedia.org/wiki/Campbelltown_Sports_Stadium"
+    },
+    {
+      "text": "Used oval configuration before redevelopment",
+      "url": "https://en.wikipedia.org/wiki/Campbelltown_Sports_Stadium"
+    },
+    {
+      "text": "Record crowd 20,527, Wests Tigers v Cowboys, 2005",
+      "url": "https://en.wikipedia.org/wiki/Campbelltown_Sports_Stadium"
+    },
+    {
+      "text": "Five matches of the 2020 AFC Women's Olympic qualifiers; Korea training base in 2023",
+      "url": "https://en.wikipedia.org/wiki/Campbelltown_Sports_Stadium"
+    },
+    {
+      "text": "Macarthur FC's home since 2020-21",
+      "url": "https://en.wikipedia.org/wiki/Campbelltown_Sports_Stadium"
+    },
+    {
+      "text": "Next to Leumeah railway station",
+      "url": "https://en.wikipedia.org/wiki/Campbelltown_Sports_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Campbelltown Sports Stadium in Leumeah, south-western Sydney, was formerly known as Orana Park and was once an oval ground. It is owned by Campbelltown City Council.",
+      "zh": "金寶鎮體育場位於雪梨西南部的Leumeah，舊名Orana Park，早年為橢圓形場地，由Campbelltown市議會所有。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "It hosted five matches of the 2020 AFC Women's Olympic qualifying tournament and was South Korea's training base for the 2023 Women's World Cup. The record crowd is 20,527, for a rugby league match in 2005.",
+      "zh": "2020年亞足聯女足奧運資格賽有五場在此舉行，2023年女足世界盃期間則是南韓隊訓練基地；最高入場紀錄是2005年一場聯盟式橄欖球賽的20,527人。"
+    },
+    "homeTeam": {
+      "en": "Macarthur FC have been based here since joining the A-League in 2020-21, sharing it with Wests Tigers fixtures.",
+      "zh": "麥克阿瑟FC自2020–21球季加入聯賽起以此為主場，Wests Tigers橄欖球隊也安排部分賽事在此。"
+    },
+    "visiting": {
+      "en": "The ground is right next to Leumeah railway station.",
+      "zh": "球場緊鄰Leumeah火車站。"
+    }
+  },
+  "nameZhAliases": [
+    "金寶鎮"
+  ]
+}
