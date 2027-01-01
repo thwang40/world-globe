@@ -14,6 +14,7 @@ OVERRIDES_PATH = ROOT / "scripts/football-intro-overrides.json"
 ZH_SUPPLEMENT_PATH = ROOT / "scripts/football-intro-zh-supplement.json"
 WIKI_BY_ID_PATH = ROOT / "scripts/football-stadium-wiki-by-id.json"
 MANUAL_FACTS_PATH = ROOT / "scripts/football-stadium-manual-facts.json"
+LABELS_PATH = ROOT / "scripts/football-stadium-labels.json"
 WIKI_PATH = Path("/tmp/football-wiki.json")
 FACTS_PATH = Path("/tmp/football-wiki-facts.json")
 OUT = ROOT / "public/data/football.json"
@@ -33,6 +34,8 @@ from sports_wiki_common import (  # noqa: E402
     scrub_wiki_lead_artifacts,
     should_apply_capacity,
     should_apply_opened,
+    city_field_invalid,
+    clean_location_cell,
     to_traditional_zh,
     zh_has_cjk,
 )
@@ -42,6 +45,7 @@ EXPECTATIONS_PATH = ROOT / "scripts/football-league-expectations.json"
 ALIASES = load_json(ALIASES_PATH, {})
 WIKI_BY_ID = load_json(WIKI_BY_ID_PATH, {})
 MANUAL_FACTS = load_json(MANUAL_FACTS_PATH, {})
+STADIUM_LABELS = load_json(LABELS_PATH, {})
 PLACE_INTRO_RE = re.compile(
         r"\bis a (?:province|locality|district|municipality|metropolitan municipality|"
     r"neighborhood|partido|department)\b|"
@@ -104,6 +108,10 @@ def ensure_wiki():
         subprocess.check_call([sys.executable, str(ROOT / "scripts/fetch-football-wiki.py")])
     if not FACTS_PATH.exists():
         subprocess.check_call([sys.executable, str(ROOT / "scripts/fetch-football-wiki-facts.py")])
+    if not LABELS_PATH.exists():
+        subprocess.check_call(
+            [sys.executable, str(ROOT / "scripts/generate_football_stadium_labels.py")]
+        )
 
 
 def effective_wiki(stadium_id, wiki_title):
@@ -192,6 +200,69 @@ def assert_mls_conferences(teams):
     west = sum(1 for t in mls if t.get("conference") == "West")
     if east != 15 or west != 15:
         raise SystemExit(f"MLS conference split: East={east} West={west} (expected 15/15)")
+
+
+def apply_stadium_labels(raw, rec, corrections):
+    labels = STADIUM_LABELS.get(raw["id"]) or {}
+    for field in ("city", "cityZh"):
+        rec[field] = clean_location_cell(rec.get(field) or "")
+    for field in ("name", "nameZh", "city", "cityZh"):
+        if field not in labels:
+            continue
+        val = labels[field]
+        if field in ("city", "cityZh"):
+            val = clean_location_cell(val or "")
+        if rec.get(field) != val:
+            corrections.append(
+                {
+                    "stadium": raw["id"],
+                    "field": field,
+                    "old": rec.get(field),
+                    "new": val,
+                    "wiki": "labels",
+                }
+            )
+            rec[field] = val
+    if rec.get("city") and city_field_invalid(rec.get("cityZh") or ""):
+        raise SystemExit(
+            f"stadium {raw['id']} missing cityZh for city {rec.get('city')!r} in labels file"
+        )
+    return rec
+
+
+def assert_stadium_city_labels(stadiums):
+    bad = []
+    for rec in stadiums:
+        for field in ("city", "cityZh"):
+            v = rec.get(field) or ""
+            if city_field_invalid(v):
+                bad.append({"id": rec["id"], "field": field, "value": v[:80]})
+    if bad:
+        raise SystemExit(
+            "stadium city/cityZh must be set and free of wikitext:\n"
+            + json.dumps(bad[:40], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_stadium_display_names(stadiums):
+    bad = []
+    for rec in stadiums:
+        name = (rec.get("name") or "").strip()
+        city = (rec.get("city") or "").split(",")[0].strip()
+        if name and city and name.lower() == city.lower():
+            bad.append({"id": rec["id"], "issue": "name equals city", "name": name})
+        elif name and city and name.lower() in city.lower() and len(name) <= len(city) + 2:
+            if not re.search(
+                r"(stadium|arena|park|field|ground|estadio|stade|stadion|bridge|nou)",
+                name,
+                re.I,
+            ):
+                bad.append({"id": rec["id"], "issue": "name looks like place", "name": name})
+    if bad:
+        raise SystemExit(
+            "stadium display name must be a venue, not only a place:\n"
+            + json.dumps(bad[:30], ensure_ascii=False, indent=2)
+        )
 
 
 def apply_manual_facts(rec, corrections):
@@ -285,8 +356,8 @@ def assert_intro_quality(stadiums):
 
 
 def default_intro_en(raw, rec):
-    name = raw.get("name") or raw.get("wiki")
-    city = raw.get("city") or ""
+    name = rec.get("name") or raw.get("name") or raw.get("wiki")
+    city = rec.get("city") or raw.get("city") or ""
     cap = rec.get("capacity")
     base = f"{name} is a football stadium"
     if city:
@@ -298,9 +369,11 @@ def default_intro_en(raw, rec):
 
 
 def main():
+    global STADIUM_LABELS
     if not CATALOG.exists():
         subprocess.check_call([sys.executable, str(ROOT / "scripts/gen_football_catalog.py")])
     ensure_wiki()
+    STADIUM_LABELS = load_json(LABELS_PATH, {})
     intro_overrides = load_json(OVERRIDES_PATH, {})
     zh_supplement = load_json(ZH_SUPPLEMENT_PATH, {})
     blob = json.loads(CATALOG.read_text(encoding="utf-8"))
@@ -321,6 +394,7 @@ def main():
             raise SystemExit(f"missing coordinates for {raw['id']} ({raw['wiki']})")
         rec = apply_wiki_facts(raw, rec, facts_all, corrections)
         rec = apply_manual_facts(rec, corrections)
+        rec = apply_stadium_labels(raw, rec, corrections)
         wiki_key = ALIASES.get(raw["wiki"], raw["wiki"])
         wiki_info = wiki_all.get(raw["wiki"]) or wiki_all.get(wiki_key, {})
         if is_generic_intro(wiki_info.get("extract") or ""):
@@ -380,6 +454,8 @@ def main():
     assert_no_null_opened_capacity(stadiums, facts_all)
     assert_stadium_wiki_targets(stadiums)
     assert_intro_quality(stadiums)
+    assert_stadium_city_labels(stadiums)
+    assert_stadium_display_names(stadiums)
     payload = {
         "leagueSeasons": blob.get("leagueSeasons", {}),
         "sources": ["https://en.wikipedia.org/wiki/2025–26_Premier_League"],

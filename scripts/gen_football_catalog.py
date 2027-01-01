@@ -2,6 +2,7 @@
 """Build scripts/football-catalog.json from Wikipedia season pages + TFPL manual tables."""
 import json
 import re
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -160,15 +161,14 @@ def dedupe_club_rows(rows):
 
 
 def clean_wiki_cell(raw):
-    if not raw:
-        return ""
-    t = raw.strip()
-    t = re.sub(r"\{\{[^}]*\}\}", "", t)
-    t = re.sub(r"<ref[^>]*>.*?</ref>", "", t, flags=re.S)
-    t = re.sub(r"<ref[^/]*/>", "", t)
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from sports_wiki_common import clean_location_cell
+
+    t = clean_location_cell(raw)
     t = re.sub(r"<hr\s*/?>", " / ", t, flags=re.I)
-    t = re.sub(r"'''+?", "", t)
-    return t.strip()
+    if " / " in t:
+        t = t.split(" / ")[0].strip()
+    return t
 
 
 def wiki_link_title(cell):
