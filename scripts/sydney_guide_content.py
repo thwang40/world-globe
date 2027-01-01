@@ -228,16 +228,6 @@ GUIDE = {
                     "sourceTitleZh": "星宇航空 — 台北至雪梨",
                     "captured": CHECKED,
                 },
-                {
-                    "type": "image",
-                    "src": "img/cities/sydney/flights-eva-brisbane.webp",
-                    "captionEn": "EVA Air Brisbane–Taipei route — connect to Sydney in Australia.",
-                    "captionZh": "長榮航空布里斯本—台北航線，可再轉澳洲國內線至雪梨。",
-                    "sourceUrl": EVA_BNE_TPE,
-                    "sourceTitleEn": "EVA Air — BNE–TPE",
-                    "sourceTitleZh": "長榮航空 — 布里斯本至台北",
-                    "captured": CHECKED,
-                },
             ],
             "sources": [
                 {"titleEn": "China Airlines TPE–SYD booking", "titleZh": "華航台北—雪梨訂位", "url": CI_TPE_SYD_BOOK, "checked": CHECKED},

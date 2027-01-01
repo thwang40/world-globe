@@ -37,13 +37,6 @@ SHOTS = [
         "full_page": False,
     },
     {
-        "id": "flights-eva-brisbane",
-        "file": "flights-eva-brisbane.webp",
-        "url": "https://flights.evaair.com/en-au/flights-from-brisbane-to-taipei",
-        "wait_ms": 10000,
-        "full_page": False,
-    },
-    {
         "id": "airport-terminal-maps",
         "file": "airport-terminal-maps.webp",
         "url": "https://www.sydneyairport.com.au/airport-guide/arriving/international/maps",
