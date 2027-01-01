@@ -49,6 +49,7 @@ function venueWord() {
   if (isRacingSport()) return tx("circuits");
   if (state.sportId === "golf") return tx("courses");
   if (state.sportId === "cycling") return tx("cyclingPoint");
+  if (state.sportId === "badminton") return tx("venues");
   if (state.sportId === "marathon") return tx("coursePoints");
   if (state.sportId === "sumo") return tx("sumoVenues");
   if (state.sportId === "hosts") return tx("hostCities");
@@ -62,7 +63,7 @@ function venueCountWord() {
 function pickMessage() {
   if (state.sportId === "f1") return tx("pickCircuit");
   if (state.sportId === "motogp") return tx("pickMotogp");
-  if (state.sportId === "tennis") return tx("pickVenue");
+  if (state.sportId === "tennis" || state.sportId === "tabletennis") return tx(state.sportId === "tabletennis" ? "pickTabletennis" : "pickVenue");
   if (state.sportId === "nfl") return tx("pickNfl");
   if (state.sportId === "nhl") return tx("pickNhl");
   if (state.sportId === "volleyball") return tx("pickVolleyball");
@@ -71,6 +72,7 @@ function pickMessage() {
   if (state.sportId === "rugby") return tx("pickRugby");
   if (state.sportId === "cycling") return tx("pickCycling");
   if (state.sportId === "marathon") return tx("pickMarathon");
+  if (state.sportId === "badminton") return tx("pickBadminton");
   if (state.sportId === "sumo") return tx("pickSumo");
   if (state.sportId === "hosts") return tx("pickHosts");
   return state.sportId === "basketball" ? tx("pickArena") : tx("pickStadium");
@@ -82,6 +84,7 @@ function loadingMessage() {
   if (state.sportId === "f1") return tx("loadingF1");
   if (state.sportId === "motogp") return tx("loadingMotogp");
   if (state.sportId === "tennis") return tx("loadingTennis");
+  if (state.sportId === "tabletennis") return tx("loadingTabletennis");
   if (state.sportId === "nfl") return tx("loadingNfl");
   if (state.sportId === "nhl") return tx("loadingNhl");
   if (state.sportId === "volleyball") return tx("loadingVolleyball");
@@ -90,6 +93,7 @@ function loadingMessage() {
   if (state.sportId === "rugby") return tx("loadingRugby");
   if (state.sportId === "cycling") return tx("loadingCycling");
   if (state.sportId === "marathon") return tx("loadingMarathon");
+  if (state.sportId === "badminton") return tx("loadingBadminton");
   if (state.sportId === "sumo") return tx("loadingSumo");
   if (state.sportId === "hosts") return tx("loadingHosts");
   return tx("loadingBaseball");
@@ -101,6 +105,7 @@ function failMessage() {
   if (state.sportId === "f1") return tx("failF1");
   if (state.sportId === "motogp") return tx("failMotogp");
   if (state.sportId === "tennis") return tx("failTennis");
+  if (state.sportId === "tabletennis") return tx("failTabletennis");
   if (state.sportId === "nfl") return tx("failNfl");
   if (state.sportId === "nhl") return tx("failNhl");
   if (state.sportId === "volleyball") return tx("failVolleyball");
@@ -109,6 +114,7 @@ function failMessage() {
   if (state.sportId === "rugby") return tx("failRugby");
   if (state.sportId === "cycling") return tx("failCycling");
   if (state.sportId === "marathon") return tx("failMarathon");
+  if (state.sportId === "badminton") return tx("failBadminton");
   if (state.sportId === "sumo") return tx("failSumo");
   if (state.sportId === "hosts") return tx("failHosts");
   return tx("failBaseball");
@@ -237,7 +243,7 @@ function teamLeagueLabel(team) {
     state.sportId === "rugby" ||
     state.sportId === "cycling" ||
     state.sportId === "marathon" ||
-    state.sportId === "sumo"
+    state.sportId === "badminton" || state.sportId === "sumo"
   ) {
     if (state.sportId === "sumo" && team.bashoLeague) return filterLabel(team.bashoLeague);
     return filterLabel(team.league);
@@ -340,9 +346,11 @@ function teamBlock(team) {
              ${primary ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>` : ""}
              ${
                (state.sportId === "tennis" ||
+                 state.sportId === "tabletennis" ||
                  state.sportId === "golf" ||
                  state.sportId === "cycling" ||
                  state.sportId === "marathon" ||
+                 state.sportId === "badminton" ||
                  state.sportId === "hosts" ||
                  state.sportId === "cricket" ||
                  state.sportId === "rugby" ||
@@ -352,7 +360,8 @@ function teamBlock(team) {
                  : ""
              }
              ${
-               state.sportId === "golf" && primary?.venueUnannounced
+               (state.sportId === "golf" || state.sportId === "badminton" || state.sportId === "tabletennis") &&
+               (primary?.venueUnannounced || team.venueUnannounced)
                  ? `<p class="sports-park sports-park-muted">${escapeHtml(tx("venueUnannounced"))}</p>`
                  : ""
              }
@@ -449,7 +458,7 @@ function leagueSection(league, leagueTeams) {
     (state.sportId === "motogp" && league === "Teams")
   ) {
     ordered = [...leagueTeams].sort((a, b) => a.name.localeCompare(b.name));
-  } else if (state.sportId === "tennis" || state.sportId === "golf") {
+  } else if (state.sportId === "tennis" || state.sportId === "tabletennis" || state.sportId === "golf") {
     ordered = [...leagueTeams].sort(
       (a, b) =>
         (teamEventDates(a).eventEnd || "").localeCompare(teamEventDates(b).eventEnd || "") ||
@@ -459,7 +468,7 @@ function leagueSection(league, leagueTeams) {
     ordered = [...leagueTeams].sort((a, b) => teamName(a).localeCompare(teamName(b)));
   } else if (state.sportId === "cycling") {
     ordered = [...leagueTeams].sort((a, b) => (a.eventStart || "").localeCompare(b.eventStart || "") || (a.round || 0) - (b.round || 0));
-  } else if (state.sportId === "marathon" || state.sportId === "sumo") {
+  } else if (state.sportId === "marathon" || state.sportId === "sumo" || state.sportId === "badminton") {
     ordered = [...leagueTeams].sort((a, b) => (a.eventStart || "").localeCompare(b.eventStart || ""));
   } else if (state.sportId === "hosts") {
     ordered = [...leagueTeams].sort((a, b) => (a.year || 0) - (b.year || 0));
@@ -488,7 +497,7 @@ function leagueSection(league, leagueTeams) {
     countLabel = tx("constructorsCount");
   } else if (state.sportId === "motogp" && league === "Teams") {
     countLabel = tx("constructorsCount");
-  } else if (state.sportId === "tennis") {
+  } else if (state.sportId === "tennis" || state.sportId === "tabletennis") {
     countLabel = tx("events");
   } else if (state.sportId === "golf") {
     countLabel = ordered.length === 1 && !zh() ? "event" : tx("events");
@@ -496,7 +505,7 @@ function leagueSection(league, leagueTeams) {
     countLabel = tx("cyclingPoints");
   } else if (state.sportId === "marathon") {
     countLabel = tx("coursePoints");
-  } else if (state.sportId === "sumo") {
+  } else if (state.sportId === "badminton" || state.sportId === "sumo") {
     countLabel = tx("events");
   } else if (state.sportId === "hosts") {
     countLabel = ordered.length === 1 && !zh() ? "event" : tx("hostEvents");
@@ -747,11 +756,12 @@ function detailHtml(stadium) {
       }
       if (
         state.sportId === "tennis" ||
+        state.sportId === "tabletennis" ||
         state.sportId === "golf" ||
         state.sportId === "hosts" ||
         state.sportId === "cycling" ||
         state.sportId === "marathon" ||
-        state.sportId === "sumo" ||
+        state.sportId === "badminton" || state.sportId === "sumo" ||
         (state.sportId === "cricket" && team.league === "Test") ||
         (state.sportId === "rugby" && team.league === "RWC2027")
       ) {
@@ -771,7 +781,7 @@ function detailHtml(stadium) {
       ? stadium.league === "Calendar"
         ? tx("circuits")
         : tx("factories")
-      : state.sportId === "tennis" || state.sportId === "marathon" || state.sportId === "sumo"
+      : state.sportId === "tennis" || state.sportId === "sumo" || state.sportId === "tabletennis" || state.sportId === "marathon"
         ? filterLabel(stadium.league)
         : stadium.sharedVenue
         ? tx("sharedVenue")
@@ -779,13 +789,13 @@ function detailHtml(stadium) {
           ? tx("secondary")
           : venueWord();
   const countryFact =
-    stadium.country && cfg().showCountryForLeagues.some((l) => homeTeams.some((t) => t.league === l)) && !isRacingSport() && state.sportId !== "tennis" && state.sportId !== "golf" && state.sportId !== "hosts" && state.sportId !== "cycling" && state.sportId !== "marathon" && state.sportId !== "sumo"
+    stadium.country && cfg().showCountryForLeagues.some((l) => homeTeams.some((t) => t.league === l)) && !isRacingSport() && state.sportId !== "tennis" && state.sportId !== "sumo" && state.sportId !== "tabletennis" && state.sportId !== "golf" && state.sportId !== "hosts" && state.sportId !== "cycling" && state.sportId !== "marathon"
       ? `<div><dt>${escapeHtml(tx("country"))}</dt><dd>${escapeHtml(countryLabel(stadium.country, getLocale()))}</dd></div>`
       : "";
   const factsBlock =
     isRacingSport()
       ? f1FactsHtml(stadium, homeTeams)
-      : state.sportId === "tennis"
+      : state.sportId === "tennis" || state.sportId === "tabletennis"
         ? tennisFactsHtml(stadium, homeTeams)
         : state.sportId === "golf"
           ? golfFactsHtml(stadium, homeTeams)
@@ -816,7 +826,7 @@ function detailHtml(stadium) {
       <p class="sports-teams">${escapeHtml(teams)}</p>
       <div class="sports-photo" data-stadium-photo="${escapeHtml(stadium.id)}" hidden></div>
       <dl class="sports-facts">
-        ${["f1", "motogp", "tennis", "golf", "hosts", "cycling", "marathon", "sumo"].includes(state.sportId) ? `<div><dt>${escapeHtml(tx("city"))}</dt><dd>${escapeHtml(zh() ? stadium.cityZh || stadium.city : stadium.city)}</dd></div>` : ""}
+        ${["f1", "motogp", "tennis", "tabletennis", "golf", "hosts", "cycling", "marathon", "sumo"].includes(state.sportId) ? `<div><dt>${escapeHtml(tx("city"))}</dt><dd>${escapeHtml(zh() ? stadium.cityZh || stadium.city : stadium.city)}</dd></div>` : ""}
         ${factsBlock}
       </dl>
       ${note ? `<p class="sports-note">${escapeHtml(note)}</p>` : ""}
@@ -1055,6 +1065,7 @@ export async function mountSports(options = {}) {
               <button type="button" data-sport="football"></button>
               <button type="button" data-sport="f1"></button>
               <button type="button" data-sport="motogp"></button>
+              <button type="button" data-sport="tabletennis"></button>
               <button type="button" data-sport="tennis"></button>
               <button type="button" data-sport="nfl"></button>
               <button type="button" data-sport="nhl"></button>
@@ -1065,6 +1076,7 @@ export async function mountSports(options = {}) {
               <button type="button" data-sport="cycling"></button>
               <button type="button" data-sport="marathon"></button>
               <button type="button" data-sport="sumo"></button>
+              <button type="button" data-sport="badminton"></button>
               <button type="button" data-sport="hosts"></button>
             </div>
             <h2 data-sports-title></h2>
