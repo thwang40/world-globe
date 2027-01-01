@@ -1,0 +1,1056 @@
+{
+  "season": "2026",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_current_NFL_stadiums"
+  ],
+  "teams": [
+    {
+      "id": "nfl-buffalo-bills",
+      "league": "NFL",
+      "conference": "AFC East",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Buffalo Bills",
+      "nameZh": "比爾",
+      "stadiumId": "nfl-std-highmark-stadium"
+    },
+    {
+      "id": "nfl-miami-dolphins",
+      "league": "NFL",
+      "conference": "AFC East",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Miami Dolphins",
+      "nameZh": "海豚",
+      "stadiumId": "nfl-std-hard-rock-stadium"
+    },
+    {
+      "id": "nfl-new-england-patriots",
+      "league": "NFL",
+      "conference": "AFC East",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "New England Patriots",
+      "nameZh": "愛國者",
+      "stadiumId": "nfl-std-gillette-stadium"
+    },
+    {
+      "id": "nfl-new-york-jets",
+      "league": "NFL",
+      "conference": "AFC East",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "New York Jets",
+      "nameZh": "噴氣機",
+      "stadiumId": "nfl-std-metlife-stadium"
+    },
+    {
+      "id": "nfl-baltimore-ravens",
+      "league": "NFL",
+      "conference": "AFC North",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Baltimore Ravens",
+      "nameZh": "烏鴉",
+      "stadiumId": "nfl-std-mt-bank-stadium"
+    },
+    {
+      "id": "nfl-cincinnati-bengals",
+      "league": "NFL",
+      "conference": "AFC North",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Cincinnati Bengals",
+      "nameZh": "猛虎",
+      "stadiumId": "nfl-std-paycor-stadium"
+    },
+    {
+      "id": "nfl-cleveland-browns",
+      "league": "NFL",
+      "conference": "AFC North",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Cleveland Browns",
+      "nameZh": "布朗",
+      "stadiumId": "nfl-std-huntington-bank-field"
+    },
+    {
+      "id": "nfl-pittsburgh-steelers",
+      "league": "NFL",
+      "conference": "AFC North",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Pittsburgh Steelers",
+      "nameZh": "鋼人",
+      "stadiumId": "nfl-std-acrisure-stadium"
+    },
+    {
+      "id": "nfl-houston-texans",
+      "league": "NFL",
+      "conference": "AFC South",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Houston Texans",
+      "nameZh": "德州人",
+      "stadiumId": "nfl-std-nrg-stadium"
+    },
+    {
+      "id": "nfl-indianapolis-colts",
+      "league": "NFL",
+      "conference": "AFC South",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Indianapolis Colts",
+      "nameZh": "小馬",
+      "stadiumId": "nfl-std-lucas-oil-stadium"
+    },
+    {
+      "id": "nfl-jacksonville-jaguars",
+      "league": "NFL",
+      "conference": "AFC South",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Jacksonville Jaguars",
+      "nameZh": "美洲虎",
+      "stadiumId": "nfl-std-everbank-stadium"
+    },
+    {
+      "id": "nfl-tennessee-titans",
+      "league": "NFL",
+      "conference": "AFC South",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Tennessee Titans",
+      "nameZh": "泰坦",
+      "stadiumId": "nfl-std-nissan-stadium"
+    },
+    {
+      "id": "nfl-kansas-city-chiefs",
+      "league": "NFL",
+      "conference": "AFC West",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Kansas City Chiefs",
+      "nameZh": "酋長",
+      "stadiumId": "nfl-std-arrowhead-stadium"
+    },
+    {
+      "id": "nfl-denver-broncos",
+      "league": "NFL",
+      "conference": "AFC West",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Denver Broncos",
+      "nameZh": "野馬",
+      "stadiumId": "nfl-std-empower-field-at-mile-high"
+    },
+    {
+      "id": "nfl-las-vegas-raiders",
+      "league": "NFL",
+      "conference": "AFC West",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Las Vegas Raiders",
+      "nameZh": "突襲者",
+      "stadiumId": "nfl-std-allegiant-stadium"
+    },
+    {
+      "id": "nfl-los-angeles-chargers",
+      "league": "NFL",
+      "conference": "AFC West",
+      "filterTags": [
+        "AFC"
+      ],
+      "name": "Los Angeles Chargers",
+      "nameZh": "充電器",
+      "stadiumId": "nfl-std-sofi-stadium"
+    },
+    {
+      "id": "nfl-dallas-cowboys",
+      "league": "NFL",
+      "conference": "NFC East",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Dallas Cowboys",
+      "nameZh": "牛仔",
+      "stadiumId": "nfl-std-att-stadium"
+    },
+    {
+      "id": "nfl-new-york-giants",
+      "league": "NFL",
+      "conference": "NFC East",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "New York Giants",
+      "nameZh": "巨人",
+      "stadiumId": "nfl-std-metlife-stadium"
+    },
+    {
+      "id": "nfl-philadelphia-eagles",
+      "league": "NFL",
+      "conference": "NFC East",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Philadelphia Eagles",
+      "nameZh": "老鷹",
+      "stadiumId": "nfl-std-lincoln-financial-field"
+    },
+    {
+      "id": "nfl-washington-commanders",
+      "league": "NFL",
+      "conference": "NFC East",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Washington Commanders",
+      "nameZh": "指揮官",
+      "stadiumId": "nfl-std-northwest-stadium"
+    },
+    {
+      "id": "nfl-chicago-bears",
+      "league": "NFL",
+      "conference": "NFC North",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Chicago Bears",
+      "nameZh": "熊",
+      "stadiumId": "nfl-std-soldier-field"
+    },
+    {
+      "id": "nfl-detroit-lions",
+      "league": "NFL",
+      "conference": "NFC North",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Detroit Lions",
+      "nameZh": "雄獅",
+      "stadiumId": "nfl-std-ford-field"
+    },
+    {
+      "id": "nfl-green-bay-packers",
+      "league": "NFL",
+      "conference": "NFC North",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Green Bay Packers",
+      "nameZh": "包裝工",
+      "stadiumId": "nfl-std-lambeau-field"
+    },
+    {
+      "id": "nfl-minnesota-vikings",
+      "league": "NFL",
+      "conference": "NFC North",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Minnesota Vikings",
+      "nameZh": "維京人",
+      "stadiumId": "nfl-std-us-bank-stadium"
+    },
+    {
+      "id": "nfl-atlanta-falcons",
+      "league": "NFL",
+      "conference": "NFC South",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Atlanta Falcons",
+      "nameZh": "獵鷹",
+      "stadiumId": "nfl-std-mercedes-benz-stadium"
+    },
+    {
+      "id": "nfl-carolina-panthers",
+      "league": "NFL",
+      "conference": "NFC South",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Carolina Panthers",
+      "nameZh": "黑豹",
+      "stadiumId": "nfl-std-bank-of-america-stadium"
+    },
+    {
+      "id": "nfl-new-orleans-saints",
+      "league": "NFL",
+      "conference": "NFC South",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "New Orleans Saints",
+      "nameZh": "聖徒",
+      "stadiumId": "nfl-std-caesars-superdome"
+    },
+    {
+      "id": "nfl-tampa-bay-buccaneers",
+      "league": "NFL",
+      "conference": "NFC South",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Tampa Bay Buccaneers",
+      "nameZh": "海盜",
+      "stadiumId": "nfl-std-raymond-james-stadium"
+    },
+    {
+      "id": "nfl-arizona-cardinals",
+      "league": "NFL",
+      "conference": "NFC West",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Arizona Cardinals",
+      "nameZh": "紅雀",
+      "stadiumId": "nfl-std-state-farm-stadium"
+    },
+    {
+      "id": "nfl-los-angeles-rams",
+      "league": "NFL",
+      "conference": "NFC West",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Los Angeles Rams",
+      "nameZh": "公羊",
+      "stadiumId": "nfl-std-sofi-stadium"
+    },
+    {
+      "id": "nfl-san-francisco-49ers",
+      "league": "NFL",
+      "conference": "NFC West",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "San Francisco 49ers",
+      "nameZh": "49人",
+      "stadiumId": "nfl-std-levis-stadium"
+    },
+    {
+      "id": "nfl-seattle-seahawks",
+      "league": "NFL",
+      "conference": "NFC West",
+      "filterTags": [
+        "NFC"
+      ],
+      "name": "Seattle Seahawks",
+      "nameZh": "海鷹",
+      "stadiumId": "nfl-std-lumen-field"
+    }
+  ],
+  "stadiums": [
+    {
+      "id": "nfl-std-att-stadium",
+      "league": "NFL",
+      "name": "AT&T Stadium",
+      "nameZh": "AT&T體育場",
+      "city": "Arlington",
+      "cityZh": "阿靈頓",
+      "country": "US",
+      "lat": 32.7473,
+      "lng": -97.0945,
+      "opened": 2009,
+      "capacity": 80000,
+      "surface": "artificial",
+      "roof": "retractable",
+      "introEn": "AT&T Stadium's monumental retractable roof and center-hung video board define the Cowboys' home in Arlington between Dallas and Fort Worth. The building opened in 2009, replacing the long-standing Texas Stadium.",
+      "introZh": "AT&T體育場以巨型開合屋頂與中央吊掛大螢幕聞名，牛仔主場位於達拉斯與沃斯堡之間的阿靈頓。2009 年啟用，接替德州體育場。",
+      "wiki": "AT&T Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/AT%26T_Stadium",
+      "teamIds": [
+        "nfl-dallas-cowboys"
+      ]
+    },
+    {
+      "id": "nfl-std-acrisure-stadium",
+      "league": "NFL",
+      "name": "Acrisure Stadium",
+      "nameZh": "Acrisure體育場",
+      "city": "Pittsburgh",
+      "cityZh": "匹茲堡",
+      "country": "US",
+      "lat": 40.4468,
+      "lng": -80.0158,
+      "opened": 2001,
+      "capacity": 68984,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Acrisure Stadium overlooks the Allegheny River on Pittsburgh's North Shore, with steep stands that amplify crowd noise for Steelers home games. The venue opened in 2001 as Heinz Field, replacing Three Rivers Stadium.",
+      "introZh": "Acrisure體育場坐落匹茲堡北岸俯瞰阿勒格尼河，陡峭看台讓鋼人主場的歡呼聲格外響亮。2001 年啟用，接替三河體育場成為 Steelers 新主場。",
+      "wiki": "Acrisure Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Acrisure_Stadium",
+      "teamIds": [
+        "nfl-pittsburgh-steelers"
+      ]
+    },
+    {
+      "id": "nfl-std-allegiant-stadium",
+      "league": "NFL",
+      "name": "Allegiant Stadium",
+      "nameZh": "Allegiant體育場",
+      "city": "Paradise",
+      "cityZh": "天堂市",
+      "country": "US",
+      "lat": 36.0909,
+      "lng": -115.1833,
+      "opened": 2020,
+      "capacity": 66000,
+      "surface": "grass",
+      "roof": "dome",
+      "introEn": "Allegiant Stadium's translucent roof and chrome facade anchor the Las Vegas Strip area, with a natural-grass field that retracts for events. The Raiders moved here when the stadium opened in 2020 after leaving Oakland.",
+      "introZh": "Allegiant體育場以透明天幕與鍍鉻外觀聳立拉斯維加斯大道區，草皮可移動以舉辦其他活動。2020 年落成後突襲者自奧克蘭遷入此處。",
+      "wiki": "Allegiant Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Allegiant_Stadium",
+      "teamIds": [
+        "nfl-las-vegas-raiders"
+      ]
+    },
+    {
+      "id": "nfl-std-arrowhead-stadium",
+      "league": "NFL",
+      "name": "Arrowhead Stadium",
+      "nameZh": "箭頭體育場",
+      "city": "Kansas City",
+      "cityZh": "堪薩斯城",
+      "country": "US",
+      "lat": 39.0489,
+      "lng": -94.4839,
+      "opened": 1972,
+      "capacity": 73426,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Arrowhead Stadium is famed for record crowd noise and a sea of red on the Truman Sports Complex east of downtown Kansas City. It opened in 1972 and remains one of the NFL's largest open-air venues.",
+      "introZh": "箭頭體育場以破紀錄的看台噪音與紅海聞名，位於堪薩斯城市中心東側的杜魯門體育園區。1972 年啟用，至今仍是聯盟最大露天場館之一。",
+      "wiki": "Arrowhead Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arrowhead_Stadium",
+      "teamIds": [
+        "nfl-kansas-city-chiefs"
+      ]
+    },
+    {
+      "id": "nfl-std-bank-of-america-stadium",
+      "league": "NFL",
+      "name": "Bank of America Stadium",
+      "nameZh": "美國銀行體育場",
+      "city": "Charlotte",
+      "cityZh": "夏洛特",
+      "country": "US",
+      "lat": 35.2258,
+      "lng": -80.8528,
+      "opened": 1996,
+      "capacity": 75037,
+      "surface": "artificial",
+      "roof": "open",
+      "introEn": "Bank of America Stadium sits uptown in Charlotte with distinctive upper-deck arch architecture and a Carolina blue accent. It opened in 1996 as the Panthers' inaugural home.",
+      "introZh": "美國銀行體育場位於夏洛特市中心，上層看台拱門與卡羅來納藍配色極具辨識度。1996 年啟用，自黑豹隊創立起即為主場。",
+      "wiki": "Bank of America Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium",
+      "teamIds": [
+        "nfl-carolina-panthers"
+      ]
+    },
+    {
+      "id": "nfl-std-caesars-superdome",
+      "league": "NFL",
+      "name": "Caesars Superdome",
+      "nameZh": "凱薩超圓頂體育場",
+      "city": "New Orleans",
+      "cityZh": "紐奧良",
+      "country": "US",
+      "lat": 29.9511,
+      "lng": -90.0812,
+      "opened": 1975,
+      "capacity": 73208,
+      "surface": "artificial",
+      "roof": "dome",
+      "introEn": "The Caesars Superdome's fixed lamella roof has hosted seven Super Bowls and countless Saints games in the Central Business District. The arena opened in 1975 as the Louisiana Superdome.",
+      "introZh": "凱薩超圓頂體育場的固定殼形屋頂曾承辦七屆超級盃，聖徒主場位於紐奧良中央商務區。1975 年以路易斯安那超圓頂之名落成。",
+      "wiki": "Caesars Superdome",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Caesars_Superdome",
+      "teamIds": [
+        "nfl-new-orleans-saints"
+      ]
+    },
+    {
+      "id": "nfl-std-empower-field-at-mile-high",
+      "league": "NFL",
+      "name": "Empower Field at Mile High",
+      "nameZh": "海拔哩高球場",
+      "city": "Denver",
+      "cityZh": "丹佛",
+      "country": "US",
+      "lat": 39.7439,
+      "lng": -105.02,
+      "opened": 2001,
+      "capacity": 76125,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Empower Field at Mile High keeps the thin-air advantage of Denver one mile above sea level, with Rocky Mountain views beyond the south stands. The stadium opened in 2001 on the site of the original Mile High Stadium.",
+      "introZh": "海拔哩高球場延續丹佛一哩高空優勢，南看台外可眺望洛磯山脈。2001 年在舊哩高體育場原址啟用。",
+      "wiki": "Empower Field at Mile High",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Empower_Field_at_Mile_High",
+      "teamIds": [
+        "nfl-denver-broncos"
+      ]
+    },
+    {
+      "id": "nfl-std-everbank-stadium",
+      "league": "NFL",
+      "name": "EverBank Stadium",
+      "nameZh": "EverBank體育場",
+      "city": "Jacksonville",
+      "cityZh": "傑克遜維爾",
+      "country": "US",
+      "lat": 30.3239,
+      "lng": -81.6373,
+      "opened": 1995,
+      "capacity": 69132,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "EverBank Stadium's two intersecting upper decks hug the St. Johns River downtown, giving Jaguars fans shaded seating in northeast Florida heat. It opened in 1995 when Jacksonville joined the NFL.",
+      "introZh": "EverBank體育場雙層看台沿聖若翰斯河交會，為美洲虎球迷在佛州炎熱中提供遮蔭座位。1995 年傑克遜維爾入盟時同步啟用。",
+      "wiki": "EverBank Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/EverBank_Stadium",
+      "teamIds": [
+        "nfl-jacksonville-jaguars"
+      ]
+    },
+    {
+      "id": "nfl-std-ford-field",
+      "league": "NFL",
+      "name": "Ford Field",
+      "nameZh": "福特球場",
+      "city": "Detroit",
+      "cityZh": "底特律",
+      "country": "US",
+      "lat": 42.34,
+      "lng": -83.0456,
+      "opened": 2002,
+      "capacity": 65000,
+      "surface": "artificial",
+      "roof": "dome",
+      "introEn": "Ford Field is a downtown Detroit dome that incorporates the restored Hudson's warehouse facade alongside modern sightlines. The Lions moved indoors here when the stadium opened in 2002.",
+      "introZh": "福特球場是位於底特律市中心的封閉式館場，保留哈德遜倉庫立面與現代看台視野。2002 年啟用後雄獅告別露天主場。",
+      "wiki": "Ford Field",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Field",
+      "teamIds": [
+        "nfl-detroit-lions"
+      ]
+    },
+    {
+      "id": "nfl-std-gillette-stadium",
+      "league": "NFL",
+      "name": "Gillette Stadium",
+      "nameZh": "吉列體育場",
+      "city": "Foxborough",
+      "cityZh": "福克斯堡",
+      "country": "US",
+      "lat": 42.0909,
+      "lng": -71.2643,
+      "opened": 2002,
+      "capacity": 66829,
+      "surface": "artificial",
+      "roof": "open",
+      "introEn": "Gillette Stadium crowns the Patriot Place complex in Foxborough with lighthouse and bridge motifs honoring New England's coast. It opened in 2002, replacing Foxboro Stadium as the Patriots' home.",
+      "introZh": "吉列體育場位於福克斯堡 Patriot Place，燈塔與橋梁意象呼應新英格蘭海岸。2002 年啟用，接替福克斯堡體育場成為愛國者主場。",
+      "wiki": "Gillette Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gillette_Stadium",
+      "teamIds": [
+        "nfl-new-england-patriots"
+      ]
+    },
+    {
+      "id": "nfl-std-hard-rock-stadium",
+      "league": "NFL",
+      "name": "Hard Rock Stadium",
+      "nameZh": "Hard Rock體育場",
+      "city": "Miami Gardens",
+      "cityZh": "邁阿密花園市",
+      "country": "US",
+      "lat": 25.958,
+      "lng": -80.2389,
+      "opened": 1987,
+      "capacity": 65326,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Hard Rock Stadium underwent a sweeping shade-canopy renovation while hosting Dolphins home games and the Miami Open tennis event in Miami Gardens. The venue opened in 1987 as Joe Robbie Stadium.",
+      "introZh": "Hard Rock體育場在邁阿密花園市歷經大規模遮陽翻修，同時承辦海豚主場與邁阿密網球賽。1987 年以 Joe Robbie 體育場之名啟用。",
+      "wiki": "Hard Rock Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hard_Rock_Stadium",
+      "teamIds": [
+        "nfl-miami-dolphins"
+      ]
+    },
+    {
+      "id": "nfl-std-highmark-stadium",
+      "league": "NFL",
+      "name": "Highmark Stadium",
+      "nameZh": "Highmark體育場",
+      "city": "Orchard Park",
+      "cityZh": "奧查德帕克",
+      "country": "US",
+      "lat": 42.7738,
+      "lng": -78.7869,
+      "opened": 2026,
+      "capacity": 60108,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "The Buffalo Bills' new Highmark Stadium rises beside the Erie County fairgrounds in Orchard Park with open-air sightlines tuned for Western New York winters. It opened in 2026 as the league's newest full-time NFL stadium.",
+      "introZh": "比爾隊新 Highmark體育場坐落奧查德帕克伊利郡博覽會旁，露天看台針對紐約州西部寒冬調校。2026 年啟用，為當時聯盟最新正規主場館。",
+      "wiki": "Highmark Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Highmark_Stadium",
+      "teamIds": [
+        "nfl-buffalo-bills"
+      ]
+    },
+    {
+      "id": "nfl-std-huntington-bank-field",
+      "league": "NFL",
+      "name": "Huntington Bank Field",
+      "nameZh": "亨廷頓銀行球場",
+      "city": "Cleveland",
+      "cityZh": "克里夫蘭",
+      "country": "US",
+      "lat": 41.5061,
+      "lng": -81.6996,
+      "opened": 1999,
+      "capacity": 67895,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Huntington Bank Field hugs Lake Erie on Cleveland's lakefront with the skyline behind the east end zone. The Browns returned to this stadium when it opened in 1999 after the franchise rejoined the NFL.",
+      "introZh": "亨廷頓銀行球場緊貼伊利湖岸，東端區後方可望克里夫蘭天際線。1999 年啟用，布朗復隊後以此為主場。",
+      "wiki": "Huntington Bank Field",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Huntington_Bank_Field",
+      "teamIds": [
+        "nfl-cleveland-browns"
+      ]
+    },
+    {
+      "id": "nfl-std-lambeau-field",
+      "league": "NFL",
+      "name": "Lambeau Field",
+      "nameZh": "藍博球場",
+      "city": "Green Bay",
+      "cityZh": "格林貝",
+      "country": "US",
+      "lat": 44.5013,
+      "lng": -88.0622,
+      "opened": 1957,
+      "capacity": 81441,
+      "surface": "hybrid",
+      "roof": "open",
+      "introEn": "Lambeau Field's frozen tundra and south-end bowl are the NFL's longest continuously used stadium site, steeped in Packers championship lore. The venue opened in 1957, replacing City Stadium.",
+      "introZh": "藍博球場的「冰封坦途」與南端看台，是聯盟歷史最悠久的連續使用主場，充滿包裝工冠軍傳奇。1957 年啟用，接替 City Stadium。",
+      "wiki": "Lambeau Field",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lambeau_Field",
+      "teamIds": [
+        "nfl-green-bay-packers"
+      ]
+    },
+    {
+      "id": "nfl-std-levis-stadium",
+      "league": "NFL",
+      "name": "Levi's Stadium",
+      "nameZh": "Levi's體育場",
+      "city": "Santa Clara",
+      "cityZh": "聖克拉拉",
+      "country": "US",
+      "lat": 37.403,
+      "lng": -121.9694,
+      "opened": 2014,
+      "capacity": 68500,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Levi's Stadium anchors Silicon Valley in Santa Clara with a green roof, solar canopy, and fast Wi-Fi for 49ers crowds. It opened in 2014, moving the team from San Francisco's Candlestick Park.",
+      "introZh": "Levi's體育場位於聖克拉拉，綠屋頂、太陽能遮棚與高速 Wi-Fi 服務 49人球迷。2014 年啟用，球隊自舊金山燭臺球場遷入。",
+      "wiki": "Levi's Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Levi%27s_Stadium",
+      "teamIds": [
+        "nfl-san-francisco-49ers"
+      ]
+    },
+    {
+      "id": "nfl-std-lincoln-financial-field",
+      "league": "NFL",
+      "name": "Lincoln Financial Field",
+      "nameZh": "林肯金融球場",
+      "city": "Philadelphia",
+      "cityZh": "費城",
+      "country": "US",
+      "lat": 39.9008,
+      "lng": -75.1675,
+      "opened": 2003,
+      "capacity": 69596,
+      "surface": "hybrid",
+      "roof": "open",
+      "introEn": "Lincoln Financial Field stands in the South Philadelphia Sports Complex with close sightlines and infamous bleacher passion. It opened in 2003, replacing Veterans Stadium for Eagles games.",
+      "introZh": "林肯金融球場位於費城南費城體育園區，視野緊湊、看台狂熱聞名。2003 年啟用，老鷹自此離開退伍軍人體育場。",
+      "wiki": "Lincoln Financial Field",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lincoln_Financial_Field",
+      "teamIds": [
+        "nfl-philadelphia-eagles"
+      ]
+    },
+    {
+      "id": "nfl-std-lucas-oil-stadium",
+      "league": "NFL",
+      "name": "Lucas Oil Stadium",
+      "nameZh": "Lucas Oil體育場",
+      "city": "Indianapolis",
+      "cityZh": "印第安納波利斯",
+      "country": "US",
+      "lat": 39.7601,
+      "lng": -86.1639,
+      "opened": 2008,
+      "capacity": 67000,
+      "surface": "artificial",
+      "roof": "retractable",
+      "introEn": "Lucas Oil Stadium's retractable roof and huge north windows frame the Indianapolis skyline downtown. The Colts moved here when the stadium opened in 2008, leaving the RCA Dome.",
+      "introZh": "Lucas Oil體育場開合屋頂與北側大窗框出市中心的印第安納波利斯天際線。2008 年啟用，小馬自 RCA Dome 遷入。",
+      "wiki": "Lucas Oil Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lucas_Oil_Stadium",
+      "teamIds": [
+        "nfl-indianapolis-colts"
+      ]
+    },
+    {
+      "id": "nfl-std-lumen-field",
+      "league": "NFL",
+      "name": "Lumen Field",
+      "nameZh": "Lumen球場",
+      "city": "Seattle",
+      "cityZh": "西雅圖",
+      "country": "US",
+      "lat": 47.5952,
+      "lng": -122.3316,
+      "opened": 2002,
+      "capacity": 69000,
+      "surface": "artificial",
+      "roof": "open",
+      "introEn": "Lumen Field's partial roof traps Pacific Northwest noise for Seahawks fans while preserving views of downtown Seattle and Puget Sound. The stadium opened in 2002 on the former Kingdome site.",
+      "introZh": "Lumen球場的局部屋頂凝聚海鷹球迷的聲浪，同時保留西雅圖市中心與普吉灣景色。2002 年在 Kingdome 舊址啟用。",
+      "wiki": "Lumen Field",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lumen_Field",
+      "teamIds": [
+        "nfl-seattle-seahawks"
+      ]
+    },
+    {
+      "id": "nfl-std-mt-bank-stadium",
+      "league": "NFL",
+      "name": "M&T Bank Stadium",
+      "nameZh": "M&T銀行體育場",
+      "city": "Baltimore",
+      "cityZh": "巴爾的摩",
+      "country": "US",
+      "lat": 39.278,
+      "lng": -76.6227,
+      "opened": 1998,
+      "capacity": 71008,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "M&T Bank Stadium rises beside Oriole Park in Baltimore's Camden Yards sports district with steep lower bowls and Ravens purple trim. It opened in 1998 after the Browns' relocation created the Ravens franchise.",
+      "introZh": "M&T銀行體育場與金鶯球場並立於巴爾的摩 Camden Yards 體育區，下層看台陡峭、紫色調鮮明。1998 年啟用，烏鴉隊自克利夫蘭遷移後以此為家。",
+      "wiki": "M&T Bank Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/M%26T_Bank_Stadium",
+      "teamIds": [
+        "nfl-baltimore-ravens"
+      ]
+    },
+    {
+      "id": "nfl-std-mercedes-benz-stadium",
+      "league": "NFL",
+      "name": "Mercedes-Benz Stadium",
+      "nameZh": "賓士體育場",
+      "city": "Atlanta",
+      "cityZh": "亞特蘭大",
+      "country": "US",
+      "lat": 33.7553,
+      "lng": -84.4006,
+      "opened": 2017,
+      "capacity": 71000,
+      "surface": "artificial",
+      "roof": "retractable",
+      "introEn": "Mercedes-Benz Stadium's pinwheel retractable roof and halo board anchor downtown Atlanta next to the Georgia World Congress Center. It opened in 2017 for the Falcons and Atlanta United.",
+      "introZh": "賓士體育場的旋轉開合屋頂與環形大螢幕矗立亞特蘭大市中心會展中心旁。2017 年啟用，服務獵鷹與亞特蘭大聯足球隊。",
+      "wiki": "Mercedes-Benz Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium",
+      "teamIds": [
+        "nfl-atlanta-falcons"
+      ]
+    },
+    {
+      "id": "nfl-std-metlife-stadium",
+      "league": "NFL",
+      "name": "MetLife Stadium",
+      "nameZh": "MetLife體育場",
+      "city": "East Rutherford",
+      "cityZh": "東盧瑟福",
+      "country": "US",
+      "lat": 40.8128,
+      "lng": -74.0742,
+      "opened": 2010,
+      "capacity": 82500,
+      "surface": "artificial",
+      "roof": "open",
+      "introEn": "MetLife Stadium in the New Jersey Meadowlands hosts both the Giants and Jets with the NFL's largest listed seating capacity. It opened in 2010, replacing Giants Stadium as a two-team home.",
+      "introZh": "MetLife體育場位於紐澤西草甸蘭，巨人與噴氣機共用，列座席數居聯盟之冠。2010 年啟用，接替巨人體育場成為雙主場。",
+      "wiki": "MetLife Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/MetLife_Stadium",
+      "teamIds": [
+        "nfl-new-york-jets",
+        "nfl-new-york-giants"
+      ],
+      "sharedVenue": true
+    },
+    {
+      "id": "nfl-std-nrg-stadium",
+      "league": "NFL",
+      "name": "NRG Stadium",
+      "nameZh": "NRG體育場",
+      "city": "Houston",
+      "cityZh": "休士頓",
+      "country": "US",
+      "lat": 29.6847,
+      "lng": -95.4107,
+      "opened": 2002,
+      "capacity": 72220,
+      "surface": "artificial",
+      "roof": "retractable",
+      "introEn": "NRG Stadium's retractable roof lets the Houston Texans play in air conditioning beside the Astrodome at NRG Park. The stadium opened in 2002 when Houston rejoined the NFL with the Texans.",
+      "introZh": "NRG體育場開合屋頂讓德州人在 NRG 園區 ASTRODOME 旁於空調下作賽。2002 年啟用，休士頓復盟時迎接德州人。",
+      "wiki": "NRG Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/NRG_Stadium",
+      "teamIds": [
+        "nfl-houston-texans"
+      ]
+    },
+    {
+      "id": "nfl-std-nissan-stadium",
+      "league": "NFL",
+      "name": "Nissan Stadium",
+      "nameZh": "Nissan體育場",
+      "city": "Nashville",
+      "cityZh": "納許維爾",
+      "country": "US",
+      "lat": 36.1664,
+      "lng": -86.7713,
+      "opened": 1999,
+      "capacity": 69143,
+      "surface": "artificial",
+      "roof": "open",
+      "introEn": "Nissan Stadium spans the Cumberland River east of downtown Nashville with the city skyline framing Titans kickoffs. The stadium opened in 1999 when the Oilers/Titans settled in Tennessee.",
+      "introZh": "Nissan體育場橫跨坎伯蘭河東岸，納許維爾天際線襯託泰坦開球。1999 年啟用，油人／泰坦落戶田納西後以此為主場。",
+      "wiki": "Nissan Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Stadium",
+      "teamIds": [
+        "nfl-tennessee-titans"
+      ]
+    },
+    {
+      "id": "nfl-std-northwest-stadium",
+      "league": "NFL",
+      "name": "Northwest Stadium",
+      "nameZh": "Northwest體育場",
+      "city": "Landover",
+      "cityZh": "蘭德弗",
+      "country": "US",
+      "lat": 38.9076,
+      "lng": -76.8645,
+      "opened": 1997,
+      "capacity": 64000,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Northwest Stadium sits in Prince George's County with the Washington Monument visible from upper decks on clear days. It opened in 1997 as Jack Kent Cooke Stadium for the Commanders franchise.",
+      "introZh": "Northwest體育場位於喬治王子郡，晴空時上層看台可望見華盛頓紀念碑。1997 年以 Jack Kent Cooke 體育場之名啟用，作為指揮官主場。",
+      "wiki": "Northwest Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Northwest_Stadium",
+      "teamIds": [
+        "nfl-washington-commanders"
+      ]
+    },
+    {
+      "id": "nfl-std-paycor-stadium",
+      "league": "NFL",
+      "name": "Paycor Stadium",
+      "nameZh": "Paycor體育場",
+      "city": "Cincinnati",
+      "cityZh": "辛辛那提",
+      "country": "US",
+      "lat": 39.0954,
+      "lng": -84.516,
+      "opened": 2000,
+      "capacity": 65515,
+      "surface": "artificial",
+      "roof": "open",
+      "introEn": "Paycor Stadium hugs the Ohio River west of downtown Cincinnati with two sideline decks that channel noise toward the field. It opened in 2000 as Paul Brown Stadium for Bengals home games.",
+      "introZh": "Paycor體育場緊貼俄亥俄河西岸，雙側看台把歡呼聲導向場內。2000 年以 Paul Brown 體育場之名啟用，成為猛虎主場。",
+      "wiki": "Paycor Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Paycor_Stadium",
+      "teamIds": [
+        "nfl-cincinnati-bengals"
+      ]
+    },
+    {
+      "id": "nfl-std-raymond-james-stadium",
+      "league": "NFL",
+      "name": "Raymond James Stadium",
+      "nameZh": "雷蒙德詹姆斯體育場",
+      "city": "Tampa",
+      "cityZh": "坦帕",
+      "country": "US",
+      "lat": 27.9759,
+      "lng": -82.5033,
+      "opened": 1998,
+      "capacity": 65890,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Raymond James Stadium's pirate ship and warm-weather open bowl make it a signature Buccaneers stage on Tampa's west coast. The stadium opened in 1998, replacing Tampa Stadium.",
+      "introZh": "雷蒙德詹姆斯體育場的海盜船與暖陽露天看台，是海盜隊在坦帕西岸的標誌舞台。1998 年啟用，接替坦帕體育場。",
+      "wiki": "Raymond James Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Raymond_James_Stadium",
+      "teamIds": [
+        "nfl-tampa-bay-buccaneers"
+      ]
+    },
+    {
+      "id": "nfl-std-sofi-stadium",
+      "league": "NFL",
+      "name": "SoFi Stadium",
+      "nameZh": "SoFi體育場",
+      "city": "Inglewood",
+      "cityZh": "英格伍德",
+      "country": "US",
+      "lat": 33.9533,
+      "lng": -118.3387,
+      "opened": 2020,
+      "capacity": 70000,
+      "surface": "artificial",
+      "roof": "dome",
+      "introEn": "SoFi Stadium's translucent canopy covers Inglewood's Hollywood Park complex for both the Rams and Chargers under one roof. The venue opened in 2020 as the most expensive stadium in NFL history.",
+      "introZh": "SoFi體育場透明天幕覆蓋英格伍德 Hollywood Park，公羊與閃電共用同一主場。2020 年啟用，為當時造價最高的 NFL 場館。",
+      "wiki": "SoFi Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SoFi_Stadium",
+      "teamIds": [
+        "nfl-los-angeles-chargers",
+        "nfl-los-angeles-rams"
+      ],
+      "sharedVenue": true
+    },
+    {
+      "id": "nfl-std-soldier-field",
+      "league": "NFL",
+      "name": "Soldier Field",
+      "nameZh": "軍人球場",
+      "city": "Chicago",
+      "cityZh": "芝加哥",
+      "country": "US",
+      "lat": 41.8623,
+      "lng": -87.6167,
+      "opened": 1924,
+      "capacity": 62500,
+      "surface": "grass",
+      "roof": "open",
+      "introEn": "Soldier Field's colonnades on Chicago's lakefront survived a 2003 seating-bowl rebuild that nestled the Bears inside a modern shell. The stadium first opened in 1924 as a memorial venue.",
+      "introZh": "軍人球場的立柱矗立芝加哥湖畔，2003 年座位碗重建後熊隊在現代外殼內比賽。1924 年作為紀念場館首次開放。",
+      "wiki": "Soldier Field",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Soldier_Field",
+      "teamIds": [
+        "nfl-chicago-bears"
+      ]
+    },
+    {
+      "id": "nfl-std-state-farm-stadium",
+      "league": "NFL",
+      "name": "State Farm Stadium",
+      "nameZh": "State Farm體育場",
+      "city": "Glendale",
+      "cityZh": "格蘭岱",
+      "country": "US",
+      "lat": 33.5276,
+      "lng": -112.2626,
+      "opened": 2006,
+      "capacity": 63400,
+      "surface": "grass",
+      "roof": "retractable",
+      "introEn": "State Farm Stadium features a roll-out natural grass tray and retractable roof in the Phoenix suburb of Glendale for Cardinals home games. It opened in 2006 as University of Phoenix Stadium.",
+      "introZh": "State Farm體育場在鳳凰城衛星城格蘭岱以可滑出天然草皮盤與開合屋頂服務紅雀主場。2006 年以鳳凰城大學體育場之名啟用。",
+      "wiki": "State Farm Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/State_Farm_Stadium",
+      "teamIds": [
+        "nfl-arizona-cardinals"
+      ]
+    },
+    {
+      "id": "nfl-std-us-bank-stadium",
+      "league": "NFL",
+      "name": "U.S. Bank Stadium",
+      "nameZh": "美國銀行體育場",
+      "city": "Minneapolis",
+      "cityZh": "明尼亞波利斯",
+      "country": "US",
+      "lat": 44.9745,
+      "lng": -93.2581,
+      "opened": 2016,
+      "capacity": 66655,
+      "surface": "artificial",
+      "roof": "dome",
+      "introEn": "U.S. Bank Stadium's angular Nordic-inspired roof blocks Minnesota winters while preserving downtown Minneapolis views. It opened in 2016, replacing the Metrodome for Vikings games.",
+      "introZh": "美國銀行體育場的北歐稜角屋頂擋住明尼蘇達寒冬，同時保留市中心景色。2016 年啟用，維京人告別 Dome 後遷入。",
+      "wiki": "U.S. Bank Stadium",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/U.S._Bank_Stadium",
+      "teamIds": [
+        "nfl-minnesota-vikings"
+      ]
+    }
+  ]
+}
