@@ -1900,6 +1900,12 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
   background: #fffdf8;
 }
 .city-guide-card-title { margin: 0 0 6px; font-size: 15px; color: #14202b; }
+.city-guide-card-photos { display: grid; gap: 8px; margin: 0 0 10px; }
+.city-guide-card-photos.is-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.city-guide-card-photo { margin: 0; }
+.city-guide-card-photo .city-guide-img-btn img { aspect-ratio: 4 / 3; object-fit: cover; }
+.city-guide-card-photo figcaption p { margin: 5px 0 0; font-size: 12px; line-height: 1.4; color: #14202b; }
+.city-guide-card-photo .city-guide-img-credit { margin-top: 2px; }
 .city-guide-card-body { margin: 0; font-size: 14px; line-height: 1.5; color: #14202b; }
 @media (min-width: 640px) {
   .city-guide-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

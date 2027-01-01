@@ -106,6 +106,29 @@ function renderImage(block) {
     </figure>`;
 }
 
+function renderCardPhotos(photos) {
+  if (!photos?.length) return "";
+  const figs = photos
+    .map((ph) => {
+      const src = asset(ph.src);
+      const cap = zh() ? ph.captionZh || ph.captionEn : ph.captionEn || ph.captionZh;
+      const href = safeHttps(ph.sourceUrl);
+      const sourceTitle = zh() ? ph.sourceTitleZh || ph.sourceTitleEn : ph.sourceTitleEn || ph.sourceTitleZh;
+      return `
+        <figure class="city-guide-card-photo">
+          <button type="button" class="city-guide-img-btn" data-zoom="${escapeHtml(src)}">
+            <img src="${escapeHtml(src)}" alt="${escapeHtml(cap || "")}" loading="lazy" />
+          </button>
+          <figcaption>
+            <p>${escapeHtml(cap || "")}</p>
+            ${href ? `<p class="city-guide-img-credit"><a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sourceTitle || href)}</a></p>` : ""}
+          </figcaption>
+        </figure>`;
+    })
+    .join("");
+  return `<div class="city-guide-card-photos${photos.length > 1 ? " is-pair" : ""}">${figs}</div>`;
+}
+
 function renderSection(section, guide) {
   const title = zh() ? section.titleZh : section.titleEn;
   const rendered = [];
@@ -123,6 +146,7 @@ function renderSection(section, guide) {
         : "";
       cardRun.push(`
     <article class="city-guide-card"${pinAttr}>
+      ${renderCardPhotos(block.photos)}
       <h4 class="city-guide-card-title">${escapeHtml(cardTitle || "")}</h4>
       <p class="city-guide-card-body">${renderSegments(block.segments, zh() ? "zh" : "en")}</p>
       ${renderMapLink(block.pinId)}

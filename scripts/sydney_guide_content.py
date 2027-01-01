@@ -26,8 +26,8 @@ GUIDE = {
         "titleZh": "3 分鐘看懂雪梨",
         "titleEn": "Sydney in 3 minutes",
         "durationSec": 192,
-        "creditsZh": "旁白：繁體中文語音合成。照片來自 Wikimedia Commons：雪梨歌劇院與港灣大橋 Benh LIEU SONG（CC BY-SA 4.0）、雪梨機場第一航廈與邦迪海灘 Maksym Kozlenko（CC BY-SA 4.0／CC BY-SA 3.0）、岩石區 Franklin Heijnen（CC BY-SA 2.0）、Manly 渡輪 Diliff（CC BY-SA 3.0）、藍山三姐妹岩 Cqui（CC BY-SA 3.0）、萊明頓蛋糕 jules（CC BY 2.0）。截圖來源：各官方網站。",
-        "creditsEn": "Narration: Traditional Chinese text-to-speech. Photos from Wikimedia Commons: Sydney Opera House and Harbour Bridge by Benh LIEU SONG (CC BY-SA 4.0), Sydney Airport T1 and Bondi Beach by Maksym Kozlenko (CC BY-SA 4.0 / CC BY-SA 3.0), The Rocks by Franklin Heijnen (CC BY-SA 2.0), Manly ferry by Diliff (CC BY-SA 3.0), Three Sisters by Cqui (CC BY-SA 3.0), lamingtons by jules (CC BY 2.0). Screenshots: official websites.",
+        "creditsZh": "旁白：繁體中文語音合成。照片來自 Wikimedia Commons：雪梨歌劇院與港灣大橋 Benh LIEU SONG（CC BY-SA 4.0）、雪梨機場第一航廈與邦迪海灘 Maksym Kozlenko（CC BY-SA 4.0／CC BY-SA 3.0）、岩石區 Franklin Heijnen（CC BY-SA 2.0）、Manly 渡輪 Diliff（CC BY-SA 3.0）、藍山三姐妹岩 Cqui（CC BY-SA 3.0）、萊明頓蛋糕 jules（CC BY 2.0）、肉派 Finbar.concaig（CC BY-SA 4.0）、馥列白 Andy Li（CC0）、雪梨岩蠔與港式點心 Maksym Kozlenko（CC BY-SA 4.0）、炸魚薯條 Chris Olszewski（CC BY-SA 4.0）、帕芙洛娃 Leonie Bourke（CC BY-SA 2.0）、Tim Tam Bilby（CC BY-SA 3.0）、越南河粉 Yamato Shiya（CC BY-SA 4.0）。截圖來源：各官方網站。",
+        "creditsEn": "Narration: Traditional Chinese text-to-speech. Photos from Wikimedia Commons: Sydney Opera House and Harbour Bridge by Benh LIEU SONG (CC BY-SA 4.0), Sydney Airport T1 and Bondi Beach by Maksym Kozlenko (CC BY-SA 4.0 / CC BY-SA 3.0), The Rocks by Franklin Heijnen (CC BY-SA 2.0), Manly ferry by Diliff (CC BY-SA 3.0), Three Sisters by Cqui (CC BY-SA 3.0), lamingtons by jules (CC BY 2.0), meat pie by Finbar.concaig (CC BY-SA 4.0), flat white by Andy Li (CC0), Sydney rock oysters and dim sum by Maksym Kozlenko (CC BY-SA 4.0), fish and chips by Chris Olszewski (CC BY-SA 4.0), pavlova by Leonie Bourke (CC BY-SA 2.0), Tim Tam by Bilby (CC BY-SA 3.0), pho by Yamato Shiya (CC BY-SA 4.0). Screenshots: official websites.",
     },
     "sections": [
         {
@@ -709,6 +709,17 @@ GUIDE = {
                     "pinId": "harrys-pie",
                     "titleEn": "Meat pie",
                     "titleZh": "肉派",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-meat-pie.webp",
+                            "captionZh": "澳洲肉派（咬一口露出肉餡，淋上番茄醬）。",
+                            "captionEn": "Australian meat pie, bitten open, with tomato sauce.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aussie_meat_pie.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Finbar.concaig（CC BY-SA 4.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Finbar.concaig (CC BY-SA 4.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Grab a hot pie with mushy peas at Harry’s Cafe de Wheels in Woolloomooloo—open late near the naval wharf."},
@@ -724,6 +735,17 @@ GUIDE = {
                     "type": "card",
                     "titleEn": "Flat white",
                     "titleZh": "馥列白",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-flat-white.webp",
+                            "captionZh": "馥列白咖啡：濃縮咖啡加上綿密奶泡。",
+                            "captionEn": "Flat white: espresso with velvety microfoam milk.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flat_white_-_Si_Signore_2024-01-15.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Andy Li（CC0）",
+                            "sourceTitleEn": "Wikimedia Commons: Andy Li (CC0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Australian café culture runs on espresso-based drinks; order a flat white for a velvety milk texture."},
@@ -739,6 +761,17 @@ GUIDE = {
                     "type": "card",
                     "titleEn": "Smashed-avocado brunch",
                     "titleZh": "牛油果早午餐",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-avo-toast.webp",
+                            "captionZh": "酸種麵包上的酪梨泥，搭配水波蛋與芽菜。",
+                            "captionEn": "Smashed avocado on sourdough with a poached egg and sprouts.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avo_toast_melbourne.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Finbar.concaig（CC BY-SA 4.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Finbar.concaig (CC BY-SA 4.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Weekend brunch plates with avocado on sourdough are a Sydney CBD and beach-suburb ritual."},
@@ -755,6 +788,26 @@ GUIDE = {
                     "pinId": "fish-market",
                     "titleEn": "Barramundi & Sydney rock oyster",
                     "titleZh": "尖吻鱸與雪梨岩蠔",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-barramundi.webp",
+                            "captionZh": "香煎尖吻鱸魚排，搭配馬鈴薯泥與蔬菜。",
+                            "captionEn": "Pan-fried barramundi fillet with mashed potato and vegetables.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barramundi_at_the_Dirran_Pub_Hotel,_Dirranbandi,_Queensland,_2021.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Kgbo（CC BY-SA 4.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Kgbo (CC BY-SA 4.0)",
+                            "captured": CHECKED,
+                        },
+                        {
+                            "src": "img/cities/sydney/food-rock-oysters.webp",
+                            "captionZh": "雪梨魚市場的生蠔，標示「今日特價」。",
+                            "captionEn": "Oysters at Sydney Fish Market, with a “Today’s special” sign.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oysters_at_Sydney_Fish_Market.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Maksym Kozlenko（CC BY-SA 4.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Maksym Kozlenko (CC BY-SA 4.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Try grilled barramundi and briny Sydney rock oysters at harbourside restaurants or the fish market."},
@@ -770,6 +823,17 @@ GUIDE = {
                     "type": "card",
                     "titleEn": "Fish and chips",
                     "titleZh": "炸魚薯條",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-fish-and-chips.webp",
+                            "captionZh": "炸魚薯條：酥炸魚排配薯條、檸檬與塔塔醬。",
+                            "captionEn": "Fish and chips with lemon and tartare sauce.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_at_Boardwalk_Bistro_on_Hastings,_Noosa_Heads,_2021.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Chris Olszewski（CC BY-SA 4.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Chris Olszewski (CC BY-SA 4.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Paper-wrapped fish and chips taste best at seaside suburbs such as Bondi or Coogee."},
@@ -785,6 +849,17 @@ GUIDE = {
                     "type": "card",
                     "titleEn": "Lamington",
                     "titleZh": "萊明頓蛋糕",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-lamington.webp",
+                            "captionZh": "萊明頓蛋糕：巧克力外層裹椰絲的海綿蛋糕。",
+                            "captionEn": "Lamingtons: sponge cake coated in chocolate and desiccated coconut.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamingtons.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：jules（CC BY 2.0）",
+                            "sourceTitleEn": "Wikimedia Commons: jules (CC BY 2.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Sponge cake coated in chocolate icing and coconut—a classic bakery counter sweet."},
@@ -800,6 +875,17 @@ GUIDE = {
                     "type": "card",
                     "titleEn": "Pavlova",
                     "titleZh": "帕芙洛娃",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-pavlova.webp",
+                            "captionZh": "帕芙洛娃：蛋白霜鋪鮮奶油、草莓與黑莓。",
+                            "captionEn": "Pavlova: meringue topped with cream, strawberries and blackberries.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_pavlova.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Leonie Bourke（CC BY-SA 2.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Leonie Bourke (CC BY-SA 2.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Meringue dessert topped with cream and fruit—shared after Sunday lunch."},
@@ -815,6 +901,17 @@ GUIDE = {
                     "type": "card",
                     "titleEn": "Tim Tam",
                     "titleZh": "Tim Tam",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-tim-tam.webp",
+                            "captionZh": "Tim Tam 巧克力餅乾，其中一塊掰開露出內餡。",
+                            "captionEn": "Tim Tam chocolate biscuits, one broken open to show the filling.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Tams.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Bilby（CC BY-SA 3.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Bilby (CC BY-SA 3.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Arnott’s chocolate biscuit stack—buy boxes at supermarkets for souvenirs."},
@@ -830,6 +927,17 @@ GUIDE = {
                     "type": "card",
                     "titleEn": "Vegemite on toast",
                     "titleZh": "Vegemite 吐司",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-vegemite.webp",
+                            "captionZh": "Vegemite 抹醬罐與抹了 Vegemite 的奶油吐司。",
+                            "captionEn": "A jar of Vegemite beside Vegemite on buttered toast.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegemite_on_toast_and_a_cup_of_coffee.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：s2art（CC BY-SA 2.0）",
+                            "sourceTitleEn": "Wikimedia Commons: s2art (CC BY-SA 2.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Thin scrape of Vegemite on buttered toast—salty yeast spread unique to Australia."},
@@ -845,6 +953,17 @@ GUIDE = {
                     "type": "card",
                     "titleEn": "Sausage sizzle",
                     "titleZh": "香腸燒烤",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-sausage-sizzle.webp",
+                            "captionZh": "香腸堡：烤香腸夾白吐司，擠上黃芥末醬，洋蔥在下方。",
+                            "captionEn": "Sausage sizzle: grilled sausage in white bread with mustard and onion.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunnings_Sausage_sizzle,_Oxley,_2026,_01.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Chris Olszewski（CC BY-SA 4.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Chris Olszewski (CC BY-SA 4.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Charity barbecues selling snag in bread with onion and sauce—often outside hardware stores on weekends."},
@@ -861,6 +980,17 @@ GUIDE = {
                     "pinId": "haymarket",
                     "titleEn": "Haymarket Chinatown",
                     "titleZh": "中國城 Haymarket",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-dim-sum.webp",
+                            "captionZh": "港式點心：竹蒸籠裡的蝦餃。",
+                            "captionEn": "Dim sum: har gow prawn dumplings in a bamboo steamer.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steamed_prawn_dumplings.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Maksym Kozlenko（CC BY-SA 4.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Maksym Kozlenko (CC BY-SA 4.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "Dumpling houses, late-night noodles and Asian groceries south of Town Hall in Haymarket."},
@@ -877,6 +1007,17 @@ GUIDE = {
                     "pinId": "cabramatta",
                     "titleEn": "Cabramatta",
                     "titleZh": "卡布拉馬達",
+                    "photos": [
+                        {
+                            "src": "img/cities/sydney/food-pho.webp",
+                            "captionZh": "越南河粉：牛肉河粉配九層塔、豆芽與檸檬。",
+                            "captionEn": "Vietnamese pho with beef, Thai basil, bean sprouts and lime.",
+                            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260518_-_A_Bowl_of_Pho_-_Hanoi.jpg",
+                            "sourceTitleZh": "Wikimedia Commons：Yamato Shiya（CC BY-SA 4.0）",
+                            "sourceTitleEn": "Wikimedia Commons: Yamato Shiya (CC BY-SA 4.0)",
+                            "captured": CHECKED,
+                        },
+                    ],
                     "segments": {
                         "en": [
                             {"t": "text", "v": "South-west station precinct famous for Vietnamese pho, bakeries and fresh produce."},
@@ -900,6 +1041,16 @@ GUIDE = {
                             {"t": "link", "v": "Infrastructure NSW 新魚市場", "url": "https://www.infrastructure.nsw.gov.au/projects-nsw/completed/new-sydney-fish-market/", "checked": CHECKED},
                         ],
                     },
+                },
+                {
+                    "type": "image",
+                    "src": "img/cities/sydney/food-fish-market-photo.webp",
+                    "captionEn": "The new Sydney Fish Market at Blackwattle Bay, opened January 2026.",
+                    "captionZh": "Blackwattle Bay 新雪梨魚市場（2026 年 1 月開幕）。",
+                    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SydneyFishMarket2026.jpg",
+                    "sourceTitleEn": "Wikimedia Commons: ColonelLight (CC0)",
+                    "sourceTitleZh": "Wikimedia Commons：ColonelLight（CC0）",
+                    "captured": CHECKED,
                 },
                 {
                     "type": "image",

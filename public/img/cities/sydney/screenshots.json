@@ -103,6 +103,118 @@
       "file": "food-sydney.webp",
       "sourceUrl": "https://www.sydney.com/things-to-do/food-and-drink",
       "captured": "2027-01-01"
+    },
+    {
+      "id": "food-meat-pie",
+      "file": "food-meat-pie.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aussie_meat_pie.jpg",
+      "credit": "Wikimedia Commons: Finbar.concaig (CC BY-SA 4.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-flat-white",
+      "file": "food-flat-white.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flat_white_-_Si_Signore_2024-01-15.jpg",
+      "credit": "Wikimedia Commons: Andy Li (CC0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-avo-toast",
+      "file": "food-avo-toast.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avo_toast_melbourne.jpg",
+      "credit": "Wikimedia Commons: Finbar.concaig (CC BY-SA 4.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-barramundi",
+      "file": "food-barramundi.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barramundi_at_the_Dirran_Pub_Hotel,_Dirranbandi,_Queensland,_2021.jpg",
+      "credit": "Wikimedia Commons: Kgbo (CC BY-SA 4.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-rock-oysters",
+      "file": "food-rock-oysters.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oysters_at_Sydney_Fish_Market.jpg",
+      "credit": "Wikimedia Commons: Maksym Kozlenko (CC BY-SA 4.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-fish-and-chips",
+      "file": "food-fish-and-chips.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_at_Boardwalk_Bistro_on_Hastings,_Noosa_Heads,_2021.jpg",
+      "credit": "Wikimedia Commons: Chris Olszewski (CC BY-SA 4.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-lamington",
+      "file": "food-lamington.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamingtons.jpg",
+      "credit": "Wikimedia Commons: jules (CC BY 2.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-pavlova",
+      "file": "food-pavlova.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_pavlova.jpg",
+      "credit": "Wikimedia Commons: Leonie Bourke (CC BY-SA 2.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-tim-tam",
+      "file": "food-tim-tam.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Tams.jpg",
+      "credit": "Wikimedia Commons: Bilby (CC BY-SA 3.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-vegemite",
+      "file": "food-vegemite.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegemite_on_toast_and_a_cup_of_coffee.jpg",
+      "credit": "Wikimedia Commons: s2art (CC BY-SA 2.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-sausage-sizzle",
+      "file": "food-sausage-sizzle.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunnings_Sausage_sizzle,_Oxley,_2026,_01.jpg",
+      "credit": "Wikimedia Commons: Chris Olszewski (CC BY-SA 4.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-dim-sum",
+      "file": "food-dim-sum.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steamed_prawn_dumplings.jpg",
+      "credit": "Wikimedia Commons: Maksym Kozlenko (CC BY-SA 4.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-pho",
+      "file": "food-pho.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260518_-_A_Bowl_of_Pho_-_Hanoi.jpg",
+      "credit": "Wikimedia Commons: Yamato Shiya (CC BY-SA 4.0)",
+      "captured": "2027-01-01"
+    },
+    {
+      "id": "food-fish-market-photo",
+      "file": "food-fish-market-photo.webp",
+      "kind": "photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SydneyFishMarket2026.jpg",
+      "credit": "Wikimedia Commons: ColonelLight (CC0)",
+      "captured": "2027-01-01"
     }
   ]
 }
