@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-arun-jaitley",
+  "nameZh": "阿倫·傑特利球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arun_Jaitley_Cricket_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The stadium opened in 1883 as Feroz Shah Kotla",
+      "url": "https://en.wikipedia.org/wiki/Arun_Jaitley_Cricket_Stadium"
+    },
+    {
+      "text": "It was renamed after Arun Jaitley in September 2019",
+      "url": "https://en.wikipedia.org/wiki/Arun_Jaitley_Cricket_Stadium"
+    },
+    {
+      "text": "The first Test here was in November 1948",
+      "url": "https://en.wikipedia.org/wiki/Arun_Jaitley_Cricket_Stadium"
+    },
+    {
+      "text": "Delhi Capitals have used the ground since 2008",
+      "url": "https://en.wikipedia.org/wiki/Arun_Jaitley_Cricket_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Arun Jaitley Stadium opened in 1883 as Feroz Shah Kotla, named after the nearby Tughlaq-era fort. It is India's second-oldest functional international cricket stadium after Eden Gardens. The DDCA renamed the stadium on 12 September 2019 after Arun Jaitley.",
+      "zh": "阿倫·傑特利球場於1883年以費羅茲·沙·科特拉之名啟用，名稱來自附近的圖格魯克時期堡壘。它是繼伊甸花園之後印度第二古老、仍在使用的國際板球場。德里與區板球協會於2019年9月12日將球場改為現名。"
+    },
+    "architecture": {
+      "en": "The ground stands on Bahadur Shah Zafar Marg in central Delhi, on land historically part of Ferozabad. The stadium was renovated in 2023.",
+      "zh": "球場位於德里市中心巴哈杜爾·沙·扎法爾大道，土地在歷史上屬於費羅扎巴德。球場於2023年整修。"
+    },
+    "moments": {
+      "en": "The first Test here was India versus West Indies in November 1948. In 1999 Anil Kumble took all ten wickets in an innings against Pakistan. In December 2005 Sachin Tendulkar scored his 35th Test century here.",
+      "zh": "1948年11月印度對西印度群島，是此地首場測試賽。1999年阿尼爾·坎布爾對巴基斯坦單局拿下十個三柱門。2005年12月薩欽·坦都卡在此擊出第35個測試賽百分，超越蘇尼爾·加瓦斯科的紀錄。"
+    },
+    "homeTeam": {
+      "en": "Delhi Capitals, formerly Delhi Daredevils, have played Indian Premier League home matches here since 2008. Wikipedia lists Delhi as a 2027 IPL venue.",
+      "zh": "德里首都前身為德里腳踏車手，自2008年起在此進行印度超級聯賽主場賽事。維基百科將德里列為2027年印度超級聯賽場地。"
+    },
+    "visiting": {
+      "en": "Delhi Gate metro station is the nearest rapid-transit stop. Tilak Bridge railway station and Bahadur Shah Zafar Marg buses also serve the ground.",
+      "zh": "德里門地鐵站是最近的捷運站。蒂拉克橋火車站與巴哈杜爾·沙·扎法爾大道的公車也可抵達球場。"
+    }
+  }
+}

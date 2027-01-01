@@ -367,6 +367,23 @@ export const SPORTS = {
     showCountryForLeagues: ["MensMajor", "WomensMajor", "Players", "RyderCup"],
     sharedVenueLeagues: [],
   },
+  cricket: {
+    id: "cricket",
+    dataPath: "data/cricket.json",
+    leagues: ["IPL", "Test"],
+    conferences: {},
+    filters: ["IPL", "Test"],
+    markerColors: {
+      IPL: "#1a237e",
+      Test: "#b71c1c",
+    },
+    filterChipColors: {
+      IPL: "#1a237e",
+      Test: "#b71c1c",
+    },
+    showCountryForLeagues: ["IPL", "Test"],
+    sharedVenueLeagues: [],
+  },
 };
 
 /** Sports tab switcher / hash route order */
@@ -380,6 +397,7 @@ export const SPORT_IDS = [
   "nhl",
   "volleyball",
   "golf",
+  "cricket",
 ];
 
 const SHARED_TEXT = {
@@ -479,6 +497,12 @@ const SHARED_TEXT = {
     loadingGolf: "Loading golf courses…",
     failGolf: "Golf data could not be loaded.",
     pickGolf: "Choose a tournament or course from the list or the map.",
+    cricket: "Cricket",
+    IPL: "IPL",
+    Test: "Test grounds",
+    loadingCricket: "Loading cricket grounds…",
+    failCricket: "Cricket data could not be loaded.",
+    pickCricket: "Choose an IPL team or cricket ground from the list or the map.",
     venueFullStory: "Full story",
     venueHistory: "History",
     venueArchitecture: "Architecture & features",
@@ -668,6 +692,12 @@ const SHARED_TEXT = {
     loadingGolf: "正在載入高爾夫球場資料…",
     failGolf: "無法載入高爾夫資料。",
     pickGolf: "從清單或地圖選一項賽事或一座球場。",
+    cricket: "板球",
+    IPL: "印度超級聯賽",
+    Test: "測試賽場地",
+    loadingCricket: "正在載入板球場資料…",
+    failCricket: "無法載入板球資料。",
+    pickCricket: "從清單或地圖選一支印度超級聯賽球隊或一座板球場。",
     venueFullStory: "詳細介紹",
     venueHistory: "歷史",
     venueArchitecture: "建築與特色",
@@ -802,6 +832,15 @@ const COUNTRY_NAMES = {
     CH: "Switzerland",
     IE: "Ireland",
     PL: "Poland",
+    IN: "India",
+    ZA: "South Africa",
+    BB: "Barbados",
+    JM: "Jamaica",
+    TT: "Trinidad and Tobago",
+    LK: "Sri Lanka",
+    PK: "Pakistan",
+    BD: "Bangladesh",
+    ZW: "Zimbabwe",
   },
   "zh-TW": {
     US: "美國",
@@ -841,6 +880,15 @@ const COUNTRY_NAMES = {
     CH: "瑞士",
     IE: "愛爾蘭",
     PL: "波蘭",
+    IN: "印度",
+    ZA: "南非",
+    BB: "巴貝多",
+    JM: "牙買加",
+    TT: "千里達及托巴哥",
+    LK: "斯里蘭卡",
+    PK: "巴基斯坦",
+    BD: "孟加拉",
+    ZW: "辛巴威",
   },
 };
 

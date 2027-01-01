@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-eden-gardens",
+  "nameZh": "伊甸花園",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eden_Gardens",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "Eden Gardens was established in 1864",
+      "url": "https://en.wikipedia.org/wiki/Eden_Gardens"
+    },
+    {
+      "text": "Current capacity is 68,000",
+      "url": "https://en.wikipedia.org/wiki/Eden_Gardens"
+    },
+    {
+      "text": "Eden Gardens is the home of Kolkata Knight Riders",
+      "url": "https://en.wikipedia.org/wiki/Eden_Gardens"
+    },
+    {
+      "text": "The first Test here was in January 1934",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Eden Gardens in Kolkata was established in 1864 and is the oldest cricket stadium in India still used for Tests. The Cricket Association of Bengal operates the ground and keeps its headquarters here. The first Test at Eden Gardens was played in January 1934.",
+      "zh": "加爾各答伊甸花園於1864年設立，是印度仍舉辦測試賽、歷史最久的球場。孟加拉板球協會營運此地，總部也設於此。1934年1月此地舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "The Cricket Association of Bengal operates Eden Gardens and keeps its headquarters at the ground. Covered stands and a clubhouse were part of the 2011 World Cup renovation.",
+      "zh": "孟加拉板球協會營運伊甸花園，總部也設在球場內。2011年世界盃整修包含加蓋看台與俱樂部會所。"
+    },
+    "moments": {
+      "en": "Eden Gardens hosted a World Cup final in 1987 and the 2016 World Twenty20 final, when West Indies beat England. A 1996 World Cup semi-final against Sri Lanka drew a recorded crowd of 110,564.",
+      "zh": "伊甸花園舉辦過1987年世界盃決賽，以及2016年世界T20決賽，該役西印度群島擊敗英格蘭。1996年世界盃對斯里蘭卡的準決賽，紀錄觀眾達110,564人。"
+    },
+    "homeTeam": {
+      "en": "Kolkata Knight Riders play Indian Premier League home matches at Eden Gardens. Wikipedia lists Eden Gardens as the Kolkata venue for the 2027 IPL.",
+      "zh": "加爾各答騎士在伊甸花園進行印度超級聯賽主場賽事。維基百科將伊甸花園列為2027年印度超級聯賽的加爾各答場地。"
+    },
+    "visiting": {
+      "en": "The ground lies near the Maidan and B.B.D. Bagh in central Kolkata. Eden Gardens metro station on the Blue Line is the closest rapid-transit stop.",
+      "zh": "球場靠近加爾各答市中心的邁丹與B.B.D.巴格。藍線伊甸花園地鐵站是最近的捷運站。"
+    }
+  }
+}

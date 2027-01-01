@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-chinnaswamy",
+  "nameZh": "欽納斯瓦米球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/M._Chinnaswamy_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The foundation stone was laid in 1969",
+      "url": "https://en.wikipedia.org/wiki/M._Chinnaswamy_Stadium"
+    },
+    {
+      "text": "The first Test was in November 1974",
+      "url": "https://en.wikipedia.org/wiki/M._Chinnaswamy_Stadium"
+    },
+    {
+      "text": "Capacity is 40,000",
+      "url": "https://en.wikipedia.org/wiki/M._Chinnaswamy_Stadium"
+    },
+    {
+      "text": "RCB play home matches here",
+      "url": "https://en.wikipedia.org/wiki/M._Chinnaswamy_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The foundation stone of M. Chinnaswamy Stadium was laid in 1969, and construction began in 1970. The ground was first used for first-class cricket in the 1972–73 season. It was later renamed for M. Chinnaswamy, BCCI president from 1977 to 1980.",
+      "zh": "欽納斯瓦米球場於1969年奠基，1970年開工。1972–73球季首次用於一級板球賽。其後以1977至1980年擔任印度板球控制委員會主席的M·欽納斯瓦米命名。"
+    },
+    "architecture": {
+      "en": "The stadium sits beside Cubbon Park and MG Road in central Bengaluru. The Government of Karnataka owns the ground, which KSCA operates on a long lease.",
+      "zh": "球場位於班加羅爾市中心，鄰近卡本公園與MG路。卡納塔克邦政府擁有球場，卡納塔克邦板球協會以長期租約營運。"
+    },
+    "moments": {
+      "en": "The first Test was on 22–27 November 1974, West Indies versus India, and was the debut Test for Viv Richards and Gordon Greenidge. India's first Test win here came against England in 1976–77.",
+      "zh": "首場測試賽是1974年11月22日至27日西印度群島對印度，也是維夫·理查茲與戈登·格林尼治的測試賽初登場。1976–77年印度在此首次贏得測試賽，對手是英格蘭。"
+    },
+    "homeTeam": {
+      "en": "Royal Challengers Bengaluru play IPL home matches at Chinnaswamy. Wikipedia lists Raipur as a second 2027 venue for the franchise.",
+      "zh": "班加羅爾皇家挑戰者在欽納斯瓦米進行印度超級聯賽主場賽事。維基百科將賴布爾列為該隊2027年第二場地。"
+    },
+    "visiting": {
+      "en": "MG Road and Cubbon Road border the ground. Cubbon Park and MG Road metro stations on the Purple Line are the closest rail stops.",
+      "zh": "MG路與卡本路鄰接球場。紫線卡本公園站與MG路站是最近的地鐵站。"
+    }
+  }
+}

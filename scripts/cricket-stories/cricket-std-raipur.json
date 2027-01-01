@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-raipur",
+  "nameZh": "維爾·納拉揚·辛格國際球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was inaugurated in 2008",
+      "url": "https://en.wikipedia.org/wiki/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium"
+    },
+    {
+      "text": "Capacity is 65,000",
+      "url": "https://en.wikipedia.org/wiki/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium"
+    },
+    {
+      "text": "The first ODI was India v New Zealand on 21 January 2023",
+      "url": "https://en.wikipedia.org/wiki/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium"
+    },
+    {
+      "text": "RCB used Raipur as a second home in 2026",
+      "url": "https://en.wikipedia.org/wiki/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Shaheed Veer Narayan Singh International Cricket Stadium in Nava Raipur was inaugurated in 2008. Construction ran from 2006 to 2008. The first international match was an ODI between India and New Zealand on 21 January 2023.",
+      "zh": "新賴布爾維爾·納拉揚·辛格國際球場於2008年揭幕。工程從2006年進行到2008年。2023年1月21日印度對紐西蘭，是首場國際賽。"
+    },
+    "architecture": {
+      "en": "The field measures about 180 yards by 160 yards.",
+      "zh": "場地約為180碼乘160碼。"
+    },
+    "moments": {
+      "en": "Delhi Daredevils used Raipur as a second IPL home in 2013, 2015 and 2016. In 2026 Royal Challengers Bengaluru played two home matches here.",
+      "zh": "德里腳踏車手在2013、2015與2016年以賴布爾為印度超級聯賽第二主場。2026年班加羅爾皇家挑戰者在此進行兩場主場賽。"
+    },
+    "homeTeam": {
+      "en": "Chhattisgarh's state team has used the ground since 2009. Wikipedia lists Raipur as a 2027 IPL venue for Royal Challengers Bengaluru.",
+      "zh": "恰蒂斯加爾邦隊自2009年起使用此地。維基百科將賴布爾列為班加羅爾皇家挑戰者2027年印度超級聯賽場地。"
+    },
+    "visiting": {
+      "en": "The stadium is in Sector 3 of Nava Raipur, about 21 kilometres from Raipur and close to Swami Vivekananda Airport.",
+      "zh": "球場位於新賴布爾第三區，距賴布爾約21公里，靠近斯瓦米·維韋卡南達機場。"
+    }
+  }
+}

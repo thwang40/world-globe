@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-uppal",
+  "nameZh": "拉吉夫·甘地球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rajiv_Gandhi_International_Cricket_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was established in 2003",
+      "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_International_Cricket_Stadium"
+    },
+    {
+      "text": "Match capacity is listed as 39,200",
+      "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_International_Cricket_Stadium"
+    },
+    {
+      "text": "First Test was India v New Zealand in November 2010",
+      "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_International_Cricket_Stadium"
+    },
+    {
+      "text": "Sunrisers Hyderabad play home matches here",
+      "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_International_Cricket_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Rajiv Gandhi International Cricket Stadium in Uppal was established in 2003 after HCA sought a ground of its own. The first ODI was India versus South Africa on 16 November 2005. The first Test was India versus New Zealand in November 2010.",
+      "zh": "烏帕爾的拉吉夫·甘地球場於2003年設立，起因是海得拉巴板球協會希望擁有自己的場地。2005年11月16日印度對南非，是首場一日國際賽。2010年11月印度對紐西蘭，是首場測試賽。"
+    },
+    "architecture": {
+      "en": "Floodlights arrived in 2008. Ahead of the 2023 World Cup the ground received new canopies, seats and LED lights.",
+      "zh": "2008年裝設泛光燈。2023年世界盃前，球場更換遮棚、座椅與LED燈。"
+    },
+    "moments": {
+      "en": "The stadium hosted IPL finals in 2017 and 2019. Alzarri Joseph took 6 for 12 here for Mumbai Indians against Sunrisers Hyderabad on 6 April 2019.",
+      "zh": "球場於2017與2019年舉辦印度超級聯賽決賽。2019年4月6日阿爾扎里·約瑟夫代表孟買印度人對海得拉巴，拿下6失12分。"
+    },
+    "homeTeam": {
+      "en": "Sunrisers Hyderabad have used Uppal since 2013. Deccan Chargers played here from 2008 to 2012.",
+      "zh": "海得拉巴太陽升起自2013年起使用烏帕爾。德干衝鋒者則在2008至2012年間在此比賽。"
+    },
+    "visiting": {
+      "en": "The ground is in Uppal, east Hyderabad. Hyderabad Metro and TSRTC buses serve the Uppal ring-road area.",
+      "zh": "球場位於海得拉巴東部烏帕爾。海得拉巴地鐵與邦營公車可達烏帕爾環道一帶。"
+    }
+  }
+}

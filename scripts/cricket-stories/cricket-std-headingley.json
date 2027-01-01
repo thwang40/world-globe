@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-headingley",
+  "nameZh": "海德利球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Headingley_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Headingley opened in 1890",
+      "url": "https://en.wikipedia.org/wiki/Headingley_Cricket_Ground"
+    },
+    {
+      "text": "Tests have been played here since 1899",
+      "url": "https://en.wikipedia.org/wiki/Headingley_Cricket_Ground"
+    },
+    {
+      "text": "Capacity is 18,350",
+      "url": "https://en.wikipedia.org/wiki/Headingley_Cricket_Ground"
+    },
+    {
+      "text": "Yorkshire own the ground",
+      "url": "https://en.wikipedia.org/wiki/Headingley_Cricket_Ground"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Headingley Cricket Ground in Leeds opened in 1890. It has hosted Test cricket since 1899. Yorkshire County Cricket Club owns the ground.",
+      "zh": "里茲海德利球場於1890年啟用。1899年起舉辦測試賽。約克郡板球俱樂部擁有此地。"
+    },
+    "architecture": {
+      "en": "The cricket ground adjoins Headingley Rugby Stadium through a shared main stand. The main cricket entrance is at the Kirkstall Lane end.",
+      "zh": "板球場與海德利橄欖球場共用一座主看台。板球主入口在柯克斯托爾巷一端。"
+    },
+    "moments": {
+      "en": "Headingley has been a regular Ashes venue. Wikipedia's Test-ground list records the first Test here on 29 June 1899.",
+      "zh": "海德利是常見的灰燼盃場地。維基百科測試賽場地列表記載，此地首場測試賽是1899年6月29日。"
+    },
+    "homeTeam": {
+      "en": "Yorkshire play county cricket at Headingley. England uses the ground for Tests and limited-overs internationals.",
+      "zh": "約克郡在海德利進行郡級賽事。英格蘭在此進行測試賽與限制輪數國際賽。"
+    },
+    "visiting": {
+      "en": "Headingley is a Leeds suburb north-west of the city centre. Local buses on Kirkstall Road and the nearby Headingley railway station serve the stadium.",
+      "zh": "海德利是里茲市中心西北的郊區。柯克斯托爾路公車與鄰近的海德利火車站可達球場。"
+    }
+  }
+}

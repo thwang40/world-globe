@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-perth",
+  "nameZh": "伯斯球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Perth_Stadium",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Perth Stadium officially opened on 21 January 2018",
+      "url": "https://en.wikipedia.org/wiki/Perth_Stadium"
+    },
+    {
+      "text": "Cricket capacity is 61,266",
+      "url": "https://en.wikipedia.org/wiki/Perth_Stadium"
+    },
+    {
+      "text": "The first Test here was in December 2018",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    },
+    {
+      "text": "West Coast, Fremantle and Perth Scorchers use the ground",
+      "url": "https://en.wikipedia.org/wiki/Perth_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Perth Stadium in Burswood had a soft opening on 11 December 2017 and officially opened on 21 January 2018. It has hosted Tests since December 2018, succeeding the WACA Ground as Perth's main Test venue.",
+      "zh": "伯斯伍德的伯斯球場於2017年12月11日試營運，2018年1月21日正式啟用。2018年12月起舉辦測試賽，取代WACA球場成為伯斯主要測試賽場地。"
+    },
+    "architecture": {
+      "en": "The Government of Western Australia owns the stadium, which VenuesWest manages. The surface is listed as stabilized turf.",
+      "zh": "西澳州政府擁有球場，由VenuesWest管理。場地登錄為穩定草皮。"
+    },
+    "moments": {
+      "en": "Wikipedia's Test-ground list records the first Test at Perth Stadium on 14 December 2018. The WACA Ground had hosted Perth Tests from 1970 to 2017.",
+      "zh": "維基百科測試賽場地列表記載，伯斯球場首場測試賽是2018年12月14日。WACA球場則在1970至2017年間舉辦伯斯的測試賽。"
+    },
+    "homeTeam": {
+      "en": "West Coast Eagles, Fremantle and the Perth Scorchers use the stadium. The Australian men's team plays Tests here.",
+      "zh": "西岸鷹、費利曼圖與伯斯蠍子使用這座球場。澳洲男子隊在此進行測試賽。"
+    },
+    "visiting": {
+      "en": "The stadium is in Burswood, east of the Swan River. Perth Stadium railway station opened with the ground and is the main match-day rail stop.",
+      "zh": "球場位於天鵝河以東的伯斯伍德。伯斯球場火車站與場館同時啟用，是比賽日主要鐵路站。"
+    }
+  }
+}

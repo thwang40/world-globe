@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-narendra-modi",
+  "nameZh": "納倫德拉·莫迪球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Narendra_Modi_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The stadium opened on 24 February 2020",
+      "url": "https://en.wikipedia.org/wiki/Narendra_Modi_Stadium"
+    },
+    {
+      "text": "Capacity is 132,000",
+      "url": "https://en.wikipedia.org/wiki/Narendra_Modi_Stadium"
+    },
+    {
+      "text": "It hosted the 2023 World Cup final",
+      "url": "https://en.wikipedia.org/wiki/Narendra_Modi_Stadium"
+    },
+    {
+      "text": "Gujarat Titans have played here since 2022",
+      "url": "https://en.wikipedia.org/wiki/Narendra_Modi_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Narendra Modi Stadium in Motera replaced Sardar Patel Stadium, which was demolished in 2015. The rebuilt ground first opened to the public on 24 February 2020 for the Namaste Trump event. President Ram Nath Kovind inaugurated the stadium on 24 February 2021, hours before its first Test, a day-night match against England.",
+      "zh": "艾哈邁達巴德莫特拉的納倫德拉·莫迪球場取代2015年拆除的薩達爾·帕特爾球場。重建後的場館於2020年2月24日因「向川普致敬」活動首次對公眾開放。2021年2月24日總統拉姆·納特·科溫德主持揭幕，數小時後進行對英格蘭的首場日夜測試賽。"
+    },
+    "architecture": {
+      "en": "The Gujarat Cricket Association owns the ground, which sits near the Sabarmati River. The stadium is named after Prime Minister Narendra Modi.",
+      "zh": "古吉拉特板球協會擁有此地，場館靠近薩巴爾馬蒂河。球場以總理納倫德拉·莫迪命名。"
+    },
+    "moments": {
+      "en": "The stadium hosted the 2023 Cricket World Cup final and the 2026 Men's T20 World Cup final. It is also scheduled for use at the 2030 Commonwealth Games.",
+      "zh": "球場舉辦過2023年世界盃決賽與2026年男子T20世界盃決賽。2030年大英國協運動會也預計使用此地。"
+    },
+    "homeTeam": {
+      "en": "Gujarat Titans have played Indian Premier League home matches here since 2022. Wikipedia lists Ahmedabad as a 2027 IPL venue for Gujarat Titans.",
+      "zh": "古吉拉特泰坦自2022年起在此進行印度超級聯賽主場賽事。維基百科將艾哈邁達巴德列為古吉拉特泰坦2027年場地。"
+    },
+    "visiting": {
+      "en": "The ground is in Motera, north of central Ahmedabad, beside the Sabarmati. Local buses and Ahmedabad Metro's Motera Stadium station serve the precinct.",
+      "zh": "球場位於艾哈邁達巴德市中心以北的莫特拉，靠近薩巴爾馬蒂河。當地公車與阿默達巴德地鐵莫特拉球場站可達園區。"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-gaddafi",
+  "nameZh": "卡扎菲球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gaddafi_Stadium",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Gaddafi Stadium was constructed in 1959",
+      "url": "https://en.wikipedia.org/wiki/Gaddafi_Stadium"
+    },
+    {
+      "text": "Capacity is 35,000",
+      "url": "https://en.wikipedia.org/wiki/Gaddafi_Stadium"
+    },
+    {
+      "text": "The 1996 World Cup final was played here",
+      "url": "https://en.wikipedia.org/wiki/Gaddafi_Stadium"
+    },
+    {
+      "text": "PCB headquarters are at the stadium",
+      "url": "https://en.wikipedia.org/wiki/Gaddafi_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Gaddafi Stadium in Lahore, formerly Lahore Stadium, was constructed in 1959. Nasreddin Murat-Khan designed the ground. The first Test here was in November 1959.",
+      "zh": "拉合爾卡扎菲球場舊稱拉合爾球場，於1959年建成。納斯雷丁·穆拉特汗設計此地。1959年11月舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "The Pakistan Cricket Board headquarters are at the stadium. Lahore Qalandars use the ground in the Pakistan Super League.",
+      "zh": "巴基斯坦板球委員會總部位於球場。拉合爾卡拉達在巴基斯坦超級聯賽使用此地。"
+    },
+    "moments": {
+      "en": "The stadium was renovated for the 1996 Cricket World Cup and hosted the final, Australia versus Sri Lanka. It had also staged matches at the 1987 World Cup.",
+      "zh": "球場為1996年世界盃整修，並舉辦澳洲對斯里蘭卡的決賽。1987年世界盃也曾在此比賽。"
+    },
+    "homeTeam": {
+      "en": "Pakistan's national team treats Gaddafi Stadium as a home base because the PCB is housed here. Lahore Qalandars play PSL matches at the ground.",
+      "zh": "巴基斯坦男子隊常把卡扎菲球場當作主場基地。國內賽方面，拉合爾卡拉達也在此進行巴基斯坦超級聯賽。"
+    },
+    "visiting": {
+      "en": "The stadium is in Lahore, Punjab. Local buses and rickshaws from Lahore Junction serve the Ferozepur Road stadium area.",
+      "zh": "球場位於旁遮普省拉合爾。從拉合爾交會站可搭當地公車或人力車前往費羅澤普爾路球場一帶。"
+    }
+  }
+}

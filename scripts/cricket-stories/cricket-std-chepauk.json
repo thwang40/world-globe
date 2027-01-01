@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-chepauk",
+  "nameZh": "奇丹巴拉姆球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/M._A._Chidambaram_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "Chepauk was established in 1916",
+      "url": "https://en.wikipedia.org/wiki/M._A._Chidambaram_Stadium"
+    },
+    {
+      "text": "India's first Test win came here in 1952",
+      "url": "https://en.wikipedia.org/wiki/M._A._Chidambaram_Stadium"
+    },
+    {
+      "text": "Chennai Super Kings play home matches here",
+      "url": "https://en.wikipedia.org/wiki/M._A._Chidambaram_Stadium"
+    },
+    {
+      "text": "The 1986 Test against Australia was the second tied Test",
+      "url": "https://en.wikipedia.org/wiki/M._A._Chidambaram_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "M. A. Chidambaram Stadium in Chepauk was established in 1916 and is India's second-oldest international cricket stadium still used for Tests, after Eden Gardens. The Tamil Nadu Cricket Association manages the ground. The first Test here was India versus England in February 1934.",
+      "zh": "奇帕克的奇丹巴拉姆球場於1916年設立，是繼伊甸花園之後印度仍舉辦測試賽的第二古老國際板球場。泰米爾納德板球協會管理此地。1934年2月印度對英格蘭，是球場首場測試賽。"
+    },
+    "architecture": {
+      "en": "The stadium is named after former BCCI president M. A. Chidambaram. Tamil Nadu Premier League matches are also staged here.",
+      "zh": "球場以印度板球控制委員會前主席M·A·奇丹巴拉姆命名。泰米爾納德超級聯賽也在此舉行。"
+    },
+    "moments": {
+      "en": "India recorded its first Test win here, against England in 1952. The 1986 Test against Australia was only the second tied Test. Chepauk hosted IPL finals in 2011, 2012 and 2024.",
+      "zh": "1952年印度在此首次贏得測試賽，對手是英格蘭。1986年對澳洲之戰是史上第二場平手測試賽。奇帕克並於2011、2012與2024年舉辦印度超級聯賽決賽。"
+    },
+    "homeTeam": {
+      "en": "Chennai Super Kings play Indian Premier League home matches at Chepauk. Tamil Nadu's men's and women's teams also use the stadium for domestic cricket.",
+      "zh": "清奈超級國王在奇帕克進行印度超級聯賽主場賽事。泰米爾納德男女隊也在此進行國內賽事。"
+    },
+    "visiting": {
+      "en": "The ground is in Chepauk, Chennai, near the Marina beachfront. Suburban trains and city buses serve the Chepauk and Wallajah Road area.",
+      "zh": "球場位於清奈奇帕克，靠近瑪麗娜海灘。郊區鐵路與市區公車可達奇帕克與瓦拉賈路一帶。"
+    }
+  }
+}

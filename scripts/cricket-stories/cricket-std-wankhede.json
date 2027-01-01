@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-wankhede",
+  "nameZh": "萬克赫德球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wankhede_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "Wankhede Stadium opened in 1974",
+      "url": "https://en.wikipedia.org/wiki/Wankhede_Stadium"
+    },
+    {
+      "text": "Current capacity is 33,100",
+      "url": "https://en.wikipedia.org/wiki/Wankhede_Stadium"
+    },
+    {
+      "text": "Wankhede is the home of Mumbai Indians",
+      "url": "https://en.wikipedia.org/wiki/Wankhede_Stadium"
+    },
+    {
+      "text": "India won the 2011 World Cup final at Wankhede",
+      "url": "https://en.wikipedia.org/wiki/Wankhede_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Wankhede Stadium was built after a ticket dispute between the Cricket Club of India and the Mumbai Cricket Association. The Mumbai Cricket Association opened the Churchgate ground in 1974, and it staged its first Test in January 1975 against West Indies. The stadium is named after former BCCI president S. K. Wankhede.",
+      "zh": "萬克赫德球場起因於印度板球俱樂部與孟買板球協會的門票爭議。孟買板球協會於1974年啟用這座位於教堂門的球場，1975年1月對西印度群島舉辦首場測試賽。球場以印度板球控制委員會前主席S·K·萬克赫德命名。"
+    },
+    "architecture": {
+      "en": "The ground sits near Marine Drive, close to Hindu Gymkhana, Parsi Gymkhana and the Cricket Club of India. BCCI, the Mumbai Cricket Association and the IPL keep headquarters at the stadium.",
+      "zh": "球場靠近濱海大道，鄰近印度教體育俱樂部、帕西體育俱樂部與印度板球俱樂部。印度板球控制委員會、孟買板球協會與印度超級聯賽總部都設在此。"
+    },
+    "moments": {
+      "en": "India beat Sri Lanka in the 2011 Cricket World Cup final at Wankhede, becoming the first country to win the World Cup on home soil. The ground also hosted the last match of Sachin Tendulkar's international career.",
+      "zh": "2011年世界盃決賽印度在萬克赫德擊敗斯里蘭卡，成為首個在主場奪冠的國家。薩欽·坦都卡國際賽生涯最後一戰也在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Mumbai Indians play Indian Premier League home matches at Wankhede Stadium. Wikipedia lists Wankhede as the Mumbai venue for the 2027 IPL.",
+      "zh": "孟買印度人在萬克赫德球場進行印度超級聯賽主場賽事。維基百科將萬克赫德列為2027年印度超級聯賽的孟買場地。"
+    },
+    "visiting": {
+      "en": "Churchgate railway station on the Western Line is the nearest suburban rail stop. Marine Drive and Netaji Subhash Chandra Bose Road run beside the stadium.",
+      "zh": "西線教堂門火車站是最近的郊區鐵路站。濱海大道與內塔吉·蘇巴斯·錢德拉·鮑斯路就在球場旁。"
+    }
+  }
+}

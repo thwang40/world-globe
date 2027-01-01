@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-hpca",
+  "nameZh": "達蘭薩拉HPCA球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Himachal_Pradesh_Cricket_Association_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was established in 2003",
+      "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh_Cricket_Association_Stadium"
+    },
+    {
+      "text": "Capacity is 21,200",
+      "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh_Cricket_Association_Stadium"
+    },
+    {
+      "text": "The first ODI was India v England on 27 January 2013",
+      "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh_Cricket_Association_Stadium"
+    },
+    {
+      "text": "The first Test was India v Australia in March 2017",
+      "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh_Cricket_Association_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "HPCA Stadium in Dharamshala was established in 2003 after a proposed Shimla ground at Annadale was refused by the Army. The first ODI was India versus England on 27 January 2013. The first Test was India versus Australia in March 2017.",
+      "zh": "達蘭薩拉HPCA球場於2003年設立，此前軍方不同意在西姆拉安納代爾興建國際球場。2013年1月27日印度對英格蘭，是首場一日國際賽。2017年3月印度對澳洲，是首場測試賽。"
+    },
+    "architecture": {
+      "en": "The ground sits at 1,457 metres with the Dhauladhar range behind the stands. The ends are named River End and College End.",
+      "zh": "球場海拔1,457公尺，看台後方是道拉達爾山脈。兩端分別稱為河端與學院端。"
+    },
+    "moments": {
+      "en": "Adam Gilchrist scored the first IPL century here in 2011. The stadium hosted five matches at the 2023 World Cup, including New Zealand versus India.",
+      "zh": "2011年亞當·吉爾克里斯在此擊出印度超級聯賽史上首個百分。2023年世界盃在此舉行五場比賽，其中包括紐西蘭對印度。"
+    },
+    "homeTeam": {
+      "en": "HPCA Stadium is the home of Himachal Pradesh. Wikipedia lists Dharamshala as a 2027 IPL venue for Punjab Kings.",
+      "zh": "HPCA球場是喜馬偕爾邦的主場。維基百科將達蘭薩拉列為旁遮普國王2027年印度超級聯賽場地。"
+    },
+    "visiting": {
+      "en": "The stadium is about 8 kilometres from Kangra Airport. Match-day travel uses the hill roads between Kangra, Dharamshala and the ground.",
+      "zh": "球場距坎格拉機場約8公里。比賽日多半走坎格拉、達蘭薩拉與球場之間的山路。"
+    }
+  }
+}

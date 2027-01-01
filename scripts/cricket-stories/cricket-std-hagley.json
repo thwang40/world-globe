@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-hagley",
+  "nameZh": "哈格利橢圓球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hagley_Oval",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "The first recorded match was in 1867",
+      "url": "https://en.wikipedia.org/wiki/Hagley_Oval"
+    },
+    {
+      "text": "The first Test here was in December 2014",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    },
+    {
+      "text": "Wikipedia lists capacity of 9,000",
+      "url": "https://en.wikipedia.org/wiki/Hagley_Oval"
+    },
+    {
+      "text": "Canterbury play at Hagley Oval",
+      "url": "https://en.wikipedia.org/wiki/Hagley_Oval"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Hagley Oval in Hagley Park staged its first recorded match in 1867, when Canterbury hosted Otago. Canterbury returned more regularly from 1979. The first Test was in December 2014.",
+      "zh": "哈格利公園的哈格利橢圓球場於1867年舉行有紀錄的首場比賽，當時坎特伯雷主場迎戰奧塔哥。1979年起坎特伯雷較常回到此地。2014年12月舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "The ground sits in central Christchurch.",
+      "zh": "球場位於基督城市中心。"
+    },
+    "moments": {
+      "en": "The first Plunket Shield match here was Canterbury versus Auckland in December 1907. Wikipedia's Test-ground list records 16 men's Tests through November 2026.",
+      "zh": "此地首場普倫基特盾賽是1907年12月坎特伯雷對奧克蘭。維基百科測試賽場地列表記載，截至2026年11月已舉辦16場男子測試賽。"
+    },
+    "homeTeam": {
+      "en": "Canterbury's first-class side uses Hagley Oval. New Zealand has staged Tests here since 2014.",
+      "zh": "坎特伯雷一級板球隊使用哈格利橢圓球場。紐西蘭自2014年起在此舉辦測試賽。"
+    },
+    "visiting": {
+      "en": "Hagley Park is west of Christchurch city centre. Walking and local buses from the central city reach the oval.",
+      "zh": "哈格利公園位於基督城市中心以西。從市中心步行或搭當地公車可達球場。"
+    }
+  }
+}

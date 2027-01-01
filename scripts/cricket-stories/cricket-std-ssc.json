@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-ssc",
+  "nameZh": "可倫坡SSC球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sinhalese_Sports_Club_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "SSC is the headquarters of Sri Lanka Cricket",
+      "url": "https://en.wikipedia.org/wiki/Sinhalese_Sports_Club_Cricket_Ground"
+    },
+    {
+      "text": "The first Test was in 1984 against New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Sinhalese_Sports_Club_Cricket_Ground"
+    },
+    {
+      "text": "The first ODI was in 1982 against England",
+      "url": "https://en.wikipedia.org/wiki/Sinhalese_Sports_Club_Cricket_Ground"
+    },
+    {
+      "text": "Capacity is 10,000",
+      "url": "https://en.wikipedia.org/wiki/Sinhalese_Sports_Club_Cricket_Ground"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sinhalese Sports Club Ground in Cinnamon Gardens is the headquarters of Sri Lanka Cricket. It staged its first ODI in 1982 against England and its first Test in 1984 against New Zealand. The ground is sometimes called the Lord's of Sri Lanka.",
+      "zh": "肉桂花園的可倫坡SSC球場是斯里蘭卡板球總部所在。1982年對英格蘭舉辦首場一日國際賽，1984年對紐西蘭舉辦首場測試賽。此地有時被稱為斯里蘭卡的羅德球場。"
+    },
+    "architecture": {
+      "en": "The Sinhalese Sports Club owns the ground. It hosts many domestic finals as well as internationals.",
+      "zh": "可倫坡SSC擁有球場。許多國內決賽與國際賽都在此舉行。"
+    },
+    "moments": {
+      "en": "Wikipedia's Test-ground list records 47 men's Tests at the SSC through August 2026. Sri Lanka has a strong home record at the ground.",
+      "zh": "維基百科測試賽場地列表記載，截至2026年8月可倫坡SSC球場已舉辦47場男子測試賽。斯里蘭卡在此主場戰績出色。"
+    },
+    "homeTeam": {
+      "en": "Sri Lanka Cricket administers the national teams from this Colombo ground. Domestic finals are often scheduled here.",
+      "zh": "斯里蘭卡板球總會在這座可倫坡球場管理國家隊。國內決賽也常安排在此。"
+    },
+    "visiting": {
+      "en": "Cinnamon Gardens is south of central Colombo. Local buses and tuk-tuks from Colombo Fort serve the SSC area.",
+      "zh": "肉桂花園位於可倫坡市中心以南。從可倫坡堡可搭當地公車或嘟嘟車前往可倫坡SSC一帶。"
+    }
+  }
+}

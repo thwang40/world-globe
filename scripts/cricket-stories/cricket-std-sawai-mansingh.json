@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-sawai-mansingh",
+  "nameZh": "薩瓦伊·曼辛格球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sawai_Mansingh_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was built in 1969",
+      "url": "https://en.wikipedia.org/wiki/Sawai_Mansingh_Stadium"
+    },
+    {
+      "text": "Capacity is about 30,000",
+      "url": "https://en.wikipedia.org/wiki/Sawai_Mansingh_Stadium"
+    },
+    {
+      "text": "Rajasthan Royals use it as home",
+      "url": "https://en.wikipedia.org/wiki/Sawai_Mansingh_Stadium"
+    },
+    {
+      "text": "The only Test here was on 21 February 1987",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sawai Mansingh Stadium in Jaipur was built in 1969 during the reign of Sawai Man Singh II. The Government of Rajasthan owns the ground and the Rajasthan Cricket Association operates it.",
+      "zh": "齋浦爾薩瓦伊·曼辛格球場建於1969年，當時仍是薩瓦伊·曼·辛格二世在位。拉賈斯坦邦政府擁有球場，拉賈斯坦板球協會負責營運。"
+    },
+    "architecture": {
+      "en": "Wikipedia's lead says the stadium seats about 30,000 spectators. The ground is popularly called SMS Stadium.",
+      "zh": "維基百科導言寫道球場約可容納三萬名觀眾。此地俗稱SMS球場。"
+    },
+    "moments": {
+      "en": "Wikipedia's Test-ground list records a single men's Test at Sawai Mansingh Stadium, on 21 February 1987.",
+      "zh": "維基百科測試賽場地列表記載，薩瓦伊·曼辛格球場只舉辦過一場男子測試賽，日期是1987年2月21日。"
+    },
+    "homeTeam": {
+      "en": "Rajasthan Royals use Jaipur as their principal IPL home. Wikipedia lists Guwahati as a second 2027 venue for the franchise.",
+      "zh": "拉賈斯坦皇家以齋浦爾為印度超級聯賽主要主場。維基百科將古瓦哈提列為該隊2027年第二場地。"
+    },
+    "visiting": {
+      "en": "The stadium is in Jaipur, Rajasthan. City buses and auto-rickshaws from Jaipur Junction serve the SMS Stadium area.",
+      "zh": "球場位於拉賈斯坦邦齋浦爾。從齋浦爾交會站可搭市區公車或三輪車前往SMS球場一帶。"
+    }
+  }
+}

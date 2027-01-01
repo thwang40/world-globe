@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-queens-park",
+  "nameZh": "女王公園橢圓球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Queen's_Park_Oval",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Queen's Park Oval opened in 1896",
+      "url": "https://en.wikipedia.org/wiki/Queen's_Park_Oval"
+    },
+    {
+      "text": "Capacity is about 20,000",
+      "url": "https://en.wikipedia.org/wiki/Queen's_Park_Oval"
+    },
+    {
+      "text": "The first Test was in February 1930",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    },
+    {
+      "text": "Queen's Park Cricket Club owns the ground",
+      "url": "https://en.wikipedia.org/wiki/Queen's_Park_Oval"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Queen's Park Oval in Port of Spain opened in 1896. Queen's Park Cricket Club owns the ground. The first Test here was in February 1930.",
+      "zh": "西班牙港女王公園橢圓球場於1896年啟用。女王公園板球俱樂部擁有此地。1930年2月舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "Wikipedia says the Oval seats about 20,000 and is the second-largest cricket ground in the West Indies. The ground is used mostly for cricket.",
+      "zh": "維基百科寫道球場約可容納兩萬人，是西印度群島第二大板球場。此地主要用於板球。"
+    },
+    "moments": {
+      "en": "Wikipedia's Test-ground list records 64 men's Tests at Queen's Park Oval through August 2026. The first Test was on 1 February 1930.",
+      "zh": "維基百科測試賽場地列表記載，截至2026年8月女王公園橢圓球場已舉辦64場男子測試賽。首場測試賽是1930年2月1日。"
+    },
+    "homeTeam": {
+      "en": "Trinidad and Tobago's first-class side plays at Queen's Park Oval. West Indies regularly stage internationals here.",
+      "zh": "千里達及托巴哥一級板球隊在女王公園橢圓球場比賽。西印度群島經常在此進行國際賽。"
+    },
+    "visiting": {
+      "en": "The Oval is in Port of Spain, Trinidad. Local taxis and buses from downtown Port of Spain serve the Queen's Park Savannah area.",
+      "zh": "球場位於千里達西班牙港。從西班牙港市中心可搭當地計程車或公車前往女王公園草原一帶。"
+    }
+  }
+}

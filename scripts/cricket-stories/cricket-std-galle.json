@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-galle",
+  "nameZh": "加勒國際球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Galle_International_Stadium",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "The ground was built in 1876 as a race course",
+      "url": "https://en.wikipedia.org/wiki/Galle_International_Stadium"
+    },
+    {
+      "text": "The first Test was on 3 June 1998",
+      "url": "https://en.wikipedia.org/wiki/Galle_International_Stadium"
+    },
+    {
+      "text": "Capacity is 35,000",
+      "url": "https://en.wikipedia.org/wiki/Galle_International_Stadium"
+    },
+    {
+      "text": "The 2004 tsunami damaged the stadium",
+      "url": "https://en.wikipedia.org/wiki/Galle_International_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Galle International Stadium was built in 1876 as a race course and later became a cricket ground known as the Esplanade. It hosted its first Test on 3 June 1998, Sri Lanka versus New Zealand. Galle Cricket Club is the home club.",
+      "zh": "加勒國際球場於1876年建成，起初是賽馬場，後來成為稱為閱兵場的板球場。1998年6月3日斯里蘭卡對紐西蘭，是首場測試賽。加勒板球俱樂部是主場俱樂部。"
+    },
+    "architecture": {
+      "en": "The ground sits near Galle Fort and is fringed on two sides by the Indian Ocean. The ends are City End and Fort End.",
+      "zh": "球場鄰近加勒堡，兩側臨印度洋。兩端分別稱為城市端與堡壘端。"
+    },
+    "moments": {
+      "en": "The 2004 tsunami flooded the ground. Reconstruction began on 8 May 2006, and the rebuilt stadium reopened on 17 December 2007. Muttiah Muralitharan took his 800th Test wicket here in 2010.",
+      "zh": "2004年海嘯淹沒球場。2006年5月8日開始重建，2007年12月17日重新開放。2010年穆蒂亞·穆拉利達蘭在此取得第800個測試賽三柱門。"
+    },
+    "homeTeam": {
+      "en": "Sri Lanka regularly plays Tests at Galle, a ground that generally favours spin. Wikipedia's Test-ground list records 50 men's Tests through August 2026.",
+      "zh": "斯里蘭卡經常在加勒進行測試賽，此地通常有利於旋轉投手。維基百科測試賽場地列表記載，截至2026年8月已舉辦50場男子測試賽。"
+    },
+    "visiting": {
+      "en": "The stadium is a short walk from Galle Fort and Galle railway station. Coastal roads from Colombo reach Galle along the south-west shore.",
+      "zh": "球場距加勒堡與加勒火車站不遠。從可倫坡沿西南海岸公路可達加勒。"
+    }
+  }
+}
