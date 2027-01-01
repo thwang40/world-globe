@@ -11,226 +11,221 @@ TOURNAMENTS = [
     {
         "id": "tennis-gs-australian-open",
         "league": "GrandSlam",
+        "filterTags": ["GrandSlam"],
         "name": "Australian Open",
-        "nameZh": "澳網（硬地）",
+        "nameZh": "澳洲公開賽",
         "venueId": "tennis-ven-melbourne-park",
         "surface": "hard",
+        "eventStart": "2027-01-18",
         "eventEnd": "2027-02-01",
     },
     {
         "id": "tennis-gs-roland-garros",
         "league": "GrandSlam",
+        "filterTags": ["GrandSlam"],
         "name": "Roland Garros",
-        "nameZh": "羅蘭加洛斯（紅土）",
+        "nameZh": "羅蘭加洛斯",
         "venueId": "tennis-ven-roland-garros",
         "surface": "clay",
+        "eventStart": "2027-05-24",
         "eventEnd": "2027-06-06",
     },
     {
         "id": "tennis-gs-wimbledon",
         "league": "GrandSlam",
+        "filterTags": ["GrandSlam"],
         "name": "The Championships, Wimbledon",
-        "nameZh": "溫布頓（草地）",
+        "nameZh": "溫布頓錦標賽",
         "venueId": "tennis-ven-wimbledon",
         "surface": "grass",
+        "eventStart": "2027-06-28",
         "eventEnd": "2027-07-11",
     },
     {
         "id": "tennis-gs-us-open",
         "league": "GrandSlam",
+        "filterTags": ["GrandSlam"],
         "name": "US Open",
-        "nameZh": "美網（硬地）",
+        "nameZh": "美國公開賽",
         "venueId": "tennis-ven-flushing-meadows",
         "surface": "hard",
+        "eventStart": "2027-08-30",
         "eventEnd": "2027-09-12",
     },
     {
         "id": "tennis-finals-atp",
         "league": "Finals",
+        "filterTags": ["Finals"],
         "name": "Nitto ATP Finals",
-        "nameZh": "ATP年終總決賽（室內硬地）",
+        "nameZh": "ATP 年終總決賽",
         "venueId": "tennis-ven-pala-alpitour",
         "surface": "indoorHard",
+        "eventStart": "2027-11-15",
         "eventEnd": "2027-11-21",
     },
     {
         "id": "tennis-finals-wta",
         "league": "Finals",
+        "filterTags": ["Finals"],
         "name": "WTA Finals",
-        "nameZh": "WTA年終總決賽（室內硬地）",
+        "nameZh": "WTA 年終總決賽",
         "venueId": "tennis-ven-spectrum-center",
         "surface": "indoorHard",
+        "eventStart": "2027-11-08",
         "eventEnd": "2027-11-14",
     },
     {
-        "id": "tennis-m1000-doha-wta",
-        "league": "Masters1000",
-        "name": "Qatar Ladies Open",
-        "nameZh": "多哈公開賽（硬地）",
+        "id": "tennis-wta1000-doha",
+        "league": "Tour1000",
+        "filterTags": ["Wta1000"],
+        "name": "Qatar Ladies Open (WTA 1000)",
+        "nameZh": "多哈公開賽（WTA）",
         "venueId": "tennis-ven-khalifa-tennis-complex",
         "surface": "hard",
+        "eventStart": "2027-02-07",
         "eventEnd": "2027-02-14",
     },
     {
-        "id": "tennis-m1000-dubai-wta",
-        "league": "Masters1000",
-        "name": "Dubai Duty Free Tennis Championships",
-        "nameZh": "杜拜網球錦標賽（硬地）",
+        "id": "tennis-wta1000-dubai",
+        "league": "Tour1000",
+        "filterTags": ["Wta1000"],
+        "name": "Dubai Duty Free Tennis Championships (WTA 1000)",
+        "nameZh": "杜拜網球錦標賽（WTA）",
         "venueId": "tennis-ven-dubai-duty-free-stadium",
         "surface": "hard",
+        "eventStart": "2027-02-14",
         "eventEnd": "2027-02-21",
     },
     {
-        "id": "tennis-m1000-indian-wells-atp",
-        "league": "Masters1000",
-        "name": "BNP Paribas Open",
-        "nameZh": "印第安威爾斯（硬地）",
+        "id": "tennis-m1000-indian-wells",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000", "Wta1000"],
+        "name": "BNP Paribas Open (ATP + WTA)",
+        "nameZh": "印第安威爾斯（ATP＋WTA）",
         "venueId": "tennis-ven-indian-wells-tennis-garden",
         "surface": "hard",
+        "eventStart": "2027-03-01",
         "eventEnd": "2027-03-15",
     },
     {
-        "id": "tennis-m1000-indian-wells-wta",
-        "league": "Masters1000",
-        "name": "BNP Paribas Open",
-        "nameZh": "印第安威爾斯（硬地）",
-        "venueId": "tennis-ven-indian-wells-tennis-garden",
-        "surface": "hard",
-        "eventEnd": "2027-03-15",
-    },
-    {
-        "id": "tennis-m1000-miami-atp",
-        "league": "Masters1000",
-        "name": "Miami Open presented by Itaú",
-        "nameZh": "邁阿密公開賽（硬地）",
+        "id": "tennis-m1000-miami",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000", "Wta1000"],
+        "name": "Miami Open presented by Itaú (ATP + WTA)",
+        "nameZh": "邁阿密公開賽（ATP＋WTA）",
         "venueId": "tennis-ven-hard-rock-stadium",
         "surface": "hard",
+        "eventStart": "2027-03-15",
         "eventEnd": "2027-03-28",
     },
     {
-        "id": "tennis-m1000-miami-wta",
-        "league": "Masters1000",
-        "name": "Miami Open presented by Itaú",
-        "nameZh": "邁阿密公開賽（硬地）",
-        "venueId": "tennis-ven-hard-rock-stadium",
-        "surface": "hard",
-        "eventEnd": "2027-03-28",
-    },
-    {
-        "id": "tennis-m1000-monte-carlo-atp",
-        "league": "Masters1000",
+        "id": "tennis-atp-m1000-monte-carlo",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000"],
         "name": "Rolex Monte-Carlo Masters",
-        "nameZh": "蒙地卡羅大師賽（紅土）",
+        "nameZh": "蒙地卡羅大師賽（ATP）",
         "venueId": "tennis-ven-monte-carlo-country-club",
         "surface": "clay",
+        "eventStart": "2027-04-04",
         "eventEnd": "2027-04-11",
     },
     {
-        "id": "tennis-m1000-madrid-atp",
-        "league": "Masters1000",
-        "name": "Mutua Madrid Open",
-        "nameZh": "馬德里公開賽（紅土）",
+        "id": "tennis-m1000-madrid",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000", "Wta1000"],
+        "name": "Mutua Madrid Open (ATP + WTA)",
+        "nameZh": "馬德里公開賽（ATP＋WTA）",
         "venueId": "tennis-ven-caja-magica",
         "surface": "clay",
+        "eventStart": "2027-04-19",
         "eventEnd": "2027-05-02",
     },
     {
-        "id": "tennis-m1000-madrid-wta",
-        "league": "Masters1000",
-        "name": "Mutua Madrid Open",
-        "nameZh": "馬德里公開賽（紅土）",
-        "venueId": "tennis-ven-caja-magica",
-        "surface": "clay",
-        "eventEnd": "2027-05-02",
-    },
-    {
-        "id": "tennis-m1000-rome-atp",
-        "league": "Masters1000",
-        "name": "Internazionali BNL d'Italia",
-        "nameZh": "羅馬大師賽（紅土）",
+        "id": "tennis-m1000-rome",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000", "Wta1000"],
+        "name": "Internazionali BNL d'Italia (ATP + WTA)",
+        "nameZh": "羅馬大師賽（ATP＋WTA）",
         "venueId": "tennis-ven-foro-italico",
         "surface": "clay",
+        "eventStart": "2027-05-03",
         "eventEnd": "2027-05-16",
     },
     {
-        "id": "tennis-m1000-rome-wta",
-        "league": "Masters1000",
-        "name": "Internazionali BNL d'Italia",
-        "nameZh": "羅馬大師賽（紅土）",
-        "venueId": "tennis-ven-foro-italico",
-        "surface": "clay",
-        "eventEnd": "2027-05-16",
-    },
-    {
-        "id": "tennis-m1000-toronto-atp",
-        "league": "Masters1000",
-        "name": "National Bank Open Presented by Rogers",
-        "nameZh": "多倫多大師賽（硬地）",
+        "id": "tennis-atp-m1000-toronto",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000"],
+        "name": "National Bank Open Presented by Rogers (ATP)",
+        "nameZh": "多倫多大師賽（ATP）",
         "venueId": "tennis-ven-sobeys-stadium",
         "surface": "hard",
+        "eventStart": "2027-08-01",
         "eventEnd": "2027-08-12",
     },
     {
-        "id": "tennis-m1000-montreal-wta",
-        "league": "Masters1000",
-        "name": "Omnium Banque Nationale présenté par Rogers",
-        "nameZh": "蒙特婁大師賽（硬地）",
+        "id": "tennis-wta1000-montreal",
+        "league": "Tour1000",
+        "filterTags": ["Wta1000"],
+        "name": "Omnium Banque Nationale présenté par Rogers (WTA 1000)",
+        "nameZh": "蒙特婁公開賽（WTA）",
         "venueId": "tennis-ven-iga-stadium",
         "surface": "hard",
+        "eventStart": "2027-08-02",
         "eventEnd": "2027-08-15",
     },
     {
-        "id": "tennis-m1000-cincinnati-atp",
-        "league": "Masters1000",
-        "name": "Cincinnati Open",
-        "nameZh": "辛辛那提大師賽（硬地）",
+        "id": "tennis-m1000-cincinnati",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000", "Wta1000"],
+        "name": "Cincinnati Open (ATP + WTA)",
+        "nameZh": "辛辛那提公開賽（ATP＋WTA）",
         "venueId": "tennis-ven-lindner-family-tennis-center",
         "surface": "hard",
+        "eventStart": "2027-08-09",
         "eventEnd": "2027-08-23",
     },
     {
-        "id": "tennis-m1000-cincinnati-wta",
-        "league": "Masters1000",
-        "name": "Cincinnati Open",
-        "nameZh": "辛辛那提大師賽（硬地）",
-        "venueId": "tennis-ven-lindner-family-tennis-center",
-        "surface": "hard",
-        "eventEnd": "2027-08-22",
-    },
-    {
-        "id": "tennis-m1000-beijing-wta",
-        "league": "Masters1000",
-        "name": "China Open",
-        "nameZh": "中國公開賽（硬地）",
+        "id": "tennis-wta1000-beijing",
+        "league": "Tour1000",
+        "filterTags": ["Wta1000"],
+        "name": "China Open (WTA 1000)",
+        "nameZh": "中國公開賽（WTA）",
         "venueId": "tennis-ven-national-tennis-center-beijing",
         "surface": "hard",
+        "eventStart": "2027-09-27",
         "eventEnd": "2027-10-04",
     },
     {
-        "id": "tennis-m1000-shanghai-atp",
-        "league": "Masters1000",
+        "id": "tennis-atp-m1000-shanghai",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000"],
         "name": "Rolex Shanghai Masters",
-        "nameZh": "上海大師賽（硬地）",
+        "nameZh": "上海大師賽（ATP）",
         "venueId": "tennis-ven-qizhong-forest-sports-city",
         "surface": "hard",
+        "eventStart": "2027-10-06",
         "eventEnd": "2027-10-18",
     },
     {
-        "id": "tennis-m1000-wuhan-wta",
-        "league": "Masters1000",
-        "name": "Wuhan Open",
-        "nameZh": "武漢公開賽（硬地）",
+        "id": "tennis-wta1000-wuhan",
+        "league": "Tour1000",
+        "filterTags": ["Wta1000"],
+        "name": "Wuhan Open (WTA 1000)",
+        "nameZh": "武漢公開賽（WTA）",
         "venueId": "tennis-ven-optics-valley-tennis-center",
         "surface": "hard",
+        "eventStart": "2027-10-11",
         "eventEnd": "2027-10-17",
     },
     {
-        "id": "tennis-m1000-paris-atp",
-        "league": "Masters1000",
+        "id": "tennis-atp-m1000-paris",
+        "league": "Tour1000",
+        "filterTags": ["AtpMasters1000"],
         "name": "Rolex Paris Masters",
-        "nameZh": "巴黎大師賽（室內硬地）",
+        "nameZh": "巴黎大師賽（ATP）",
         "venueId": "tennis-ven-plenitude-arena",
         "surface": "indoorHard",
+        "eventStart": "2027-11-01",
         "eventEnd": "2027-11-08",
     },
 ]
@@ -248,7 +243,8 @@ VENUES = {
         "mainCourt": "Rod Laver Arena",
         "mainCourtZh": "羅德·拉沃球場",
         "capacity": 14820,
-        "firstHeld": 1988,
+        "venueOpened": 1988,
+        "eventHereSince": 1988,
         "introEn": (
             "Melbourne Park is the Australian Open home, where Rod Laver Arena's retractable roof "
             "and the surrounding show courts create a summer festival atmosphere beside the Yarra. "
@@ -273,7 +269,8 @@ VENUES = {
         "mainCourt": "Court Philippe-Chatrier",
         "mainCourtZh": "菲利普·夏特里耶球場",
         "capacity": 15225,
-        "firstHeld": 1928,
+        "venueOpened": 1928,
+        "eventHereSince": 1928,
         "introEn": (
             "Roland Garros is the world's premier clay showcase, with Philippe-Chatrier's sunken "
             "bowl and the red dust that rewards sliding and heavy topspin. The modern stadium complex "
@@ -297,15 +294,17 @@ VENUES = {
         "mainCourt": "Centre Court",
         "mainCourtZh": "中央球場",
         "capacity": 14979,
-        "firstHeld": 1877,
+        "venueOpened": 1922,
+        "eventHereSince": 1922,
         "introEn": (
             "Wimbledon is grass-court tradition distilled: ivy, strawberries, and Centre Court's "
-            "retractable roof over the sport's oldest major. The Championships began here in 1877, "
-            "and the club still enforces all-white dress and a distinctly English summer rhythm."
+            "retractable roof on the Church Road grounds the club opened in 1922. The Championships "
+            "date to 1877, but the modern All England site and Centre Court era began with this move "
+            "from Worple Road."
         ),
         "introZh": (
-            "溫布頓象徵草地網球傳統，常春藤、草莓奶油與可開頂的中央球場包覆歷史最悠久的大滿貫。"
-            "1877 年起在此舉辦錦標賽，全白著裝與夏日儀式感仍是標誌。"
+            "溫布頓象徵草地網球傳統，常春藤、草莓奶油與可開頂中央球場坐落於 1922 年啟用的教堂路園區。"
+            "錦標賽在搬至教堂路前曾於沃普爾路舉行，全白著裝與夏日儀式感至今不變。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/All_England_Lawn_Tennis_and_Croquet_Club",
     },
@@ -321,7 +320,8 @@ VENUES = {
         "mainCourt": "Arthur Ashe Stadium",
         "mainCourtZh": "亞瑟·艾許球場",
         "capacity": 23771,
-        "firstHeld": 1978,
+        "venueOpened": 1978,
+        "eventHereSince": 1978,
         "introEn": (
             "Flushing Meadows hosts the US Open on DecoTurf under Arthur Ashe Stadium's vast shell, "
             "the largest main draw stage in tennis with rowdy night sessions and September heat. "
@@ -346,7 +346,8 @@ VENUES = {
         "mainCourt": "Center Court",
         "mainCourtZh": "中央場地",
         "capacity": 12572,
-        "firstHeld": 2021,
+        "venueOpened": 2021,
+        "eventHereSince": 2021,
         "introEn": (
             "Turin's Pala Alpitour packs a steep indoor bowl for the Nitto ATP Finals, where the "
             "tour's top eight split round-robin groups before knockout semis and a final. "
@@ -371,7 +372,8 @@ VENUES = {
         "mainCourt": "Center Court",
         "mainCourtZh": "中央場地",
         "capacity": 19077,
-        "firstHeld": 2027,
+        "venueOpened": 2027,
+        "eventHereSince": 2027,
         "introEn": (
             "Charlotte's Spectrum Center brings the WTA Finals to an NBA arena in Uptown, with "
             "practice and fan zones at the convention center nearby. "
@@ -396,7 +398,8 @@ VENUES = {
         "mainCourt": "Center Court",
         "mainCourtZh": "中央球場",
         "capacity": 7038,
-        "firstHeld": 1993,
+        "venueOpened": 1993,
+        "eventHereSince": 1993,
         "introEn": (
             "Doha's Khalifa complex stages WTA 1000 tennis with a compact center court and desert "
             "evenings that cool hard-court play in February. "
@@ -421,7 +424,8 @@ VENUES = {
         "mainCourt": "Center Court",
         "mainCourtZh": "中央球場",
         "capacity": 5000,
-        "firstHeld": 2001,
+        "venueOpened": 2001,
+        "eventHereSince": 2001,
         "introEn": (
             "The Dubai Duty Free Stadium sits inside the Aviation Club, giving fans close views of "
             "WTA 1000 night matches under the Gulf skyline. "
@@ -446,7 +450,8 @@ VENUES = {
         "mainCourt": "Stadium 1",
         "mainCourtZh": "一號球場",
         "capacity": 16100,
-        "firstHeld": 2000,
+        "venueOpened": 2000,
+        "eventHereSince": 2000,
         "introEn": (
             "Indian Wells Tennis Garden is a desert cathedral for the combined ATP and WTA BNP Paribas "
             "Open, with Stadium 1's steep sightlines and row after row of practice courts. "
@@ -471,16 +476,16 @@ VENUES = {
         "mainCourt": "Stadium Court",
         "mainCourtZh": "主場地",
         "capacity": 14316,
-        "firstHeld": 2019,
+        "venueOpened": 1987,
+        "eventHereSince": 2019,
         "introEn": (
-            "The Miami Open installs a temporary stadium court inside Hard Rock Stadium, bringing "
-            "Masters 1000 tennis to an NFL venue with expansive parking and South Florida spring heat. "
-            "The move here in 2019 replaced the old Crandon Park premises with a larger-capacity stage "
-            "for both ATP and WTA draws."
+            "Hard Rock Stadium opened in 1987 as the Miami Dolphins' home, and the Miami Open moved its "
+            "Masters 1000 centre court inside the NFL venue in 2019. Temporary grandstands turn the "
+            "gridiron into a spring hard-court stage for combined ATP and WTA draws."
         ),
         "introZh": (
-            "邁阿密公開賽在硬石體育場架起臨時中央球場，春季度假氣息與 NFL 級場館規模共存。"
-            "2019 年起自克蘭登公園遷址，為男女雙圈大師賽提供更大看台。"
+            "硬石體育場 1987 年啟用，為邁阿密海豚隊主場；邁阿密公開賽 2019 年起在場內架起臨時中央球場。"
+            "春季硬地週結合 NFL 級看台規模，承辦男女合辦大師賽。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Hard_Rock_Stadium",
     },
@@ -496,7 +501,8 @@ VENUES = {
         "mainCourt": "Court Rainier III",
         "mainCourtZh": "雷尼爾三世球場",
         "capacity": 10012,
-        "firstHeld": 1897,
+        "venueOpened": 1928,
+        "eventHereSince": 1928,
         "introEn": (
             "Clinging to the Mediterranean, Monte Carlo Country Club hosts the first clay Masters of "
             "spring with sea breezes and a hillside fan village. "
@@ -521,7 +527,8 @@ VENUES = {
         "mainCourt": "Manolo Santana Stadium",
         "mainCourtZh": "曼努埃爾·桑塔納球場",
         "capacity": 12500,
-        "firstHeld": 2009,
+        "venueOpened": 2009,
+        "eventHereSince": 2009,
         "introEn": (
             "Madrid's Caja Mágica stacks show courts in a colorful steel shell, with clay that plays "
             "high-bouncing under the Castilian sun for combined ATP and WTA Mutua Madrid Open weeks. "
@@ -546,7 +553,8 @@ VENUES = {
         "mainCourt": "Campo Centrale",
         "mainCourtZh": "中央球場",
         "capacity": 10900,
-        "firstHeld": 1930,
+        "venueOpened": 1930,
+        "eventHereSince": 1930,
         "introEn": (
             "Rome's Foro Italico marbles its Stadio del Tennis with fascist-era statuary and spring "
             "clay that slows rallies on the Masters 1000 Italian fortnight. "
@@ -571,7 +579,8 @@ VENUES = {
         "mainCourt": "Centre Court",
         "mainCourtZh": "中央球場",
         "capacity": 12345,
-        "firstHeld": 2004,
+        "venueOpened": 2004,
+        "eventHereSince": 2004,
         "introEn": (
             "Sobeys Stadium at York University hosts the ATP Canadian Masters in Toronto years, with "
             "a canopied center court and hard courts that reward summer serving. "
@@ -596,7 +605,8 @@ VENUES = {
         "mainCourt": "Stade IGA",
         "mainCourtZh": "IGA中央球場",
         "capacity": 11215,
-        "firstHeld": 1996,
+        "venueOpened": 1996,
+        "eventHereSince": 1996,
         "introEn": (
             "Montreal's IGA Stadium anchors the WTA 1000 Canadian Open in Quebec years, a hard-court "
             "week at Jarry Park wrapped in bilingual summer crowds. "
@@ -621,7 +631,8 @@ VENUES = {
         "mainCourt": "Center Court",
         "mainCourtZh": "中央球場",
         "capacity": 11400,
-        "firstHeld": 1979,
+        "venueOpened": 1979,
+        "eventHereSince": 1979,
         "introEn": (
             "Mason, Ohio's Lindner Family Tennis Center sprawls with side courts feeding a core "
             "stadium for the Cincinnati Open, a Masters 1000 hard-court bridge into the US Open. "
@@ -646,7 +657,8 @@ VENUES = {
         "mainCourt": "Lotus Court",
         "mainCourtZh": "蓮花球場",
         "capacity": 10000,
-        "firstHeld": 2004,
+        "venueOpened": 2004,
+        "eventHereSince": 2004,
         "introEn": (
             "Beijing's National Tennis Center built its lotus-roof show court for Olympic tennis and "
             "now hosts the WTA 1000 China Open on outdoor hard courts in autumn. "
@@ -671,7 +683,8 @@ VENUES = {
         "mainCourt": "Center Court",
         "mainCourtZh": "中央球場",
         "capacity": 15000,
-        "firstHeld": 2009,
+        "venueOpened": 2009,
+        "eventHereSince": 2009,
         "introEn": (
             "Shanghai's Qizhong Arena unfurls a sliding magnolia roof over Masters 1000 hard courts "
             "in October, when the Rolex Shanghai Masters closes the Asian autumn swing. "
@@ -696,7 +709,8 @@ VENUES = {
         "mainCourt": "Center Court",
         "mainCourtZh": "中央球場",
         "capacity": 15000,
-        "firstHeld": 2014,
+        "venueOpened": 2014,
+        "eventHereSince": 2014,
         "introEn": (
             "Wuhan's Optics Valley center supplies a modern hard-court bowl for the WTA 1000 Wuhan "
             "Open, linking the Yangtze hub to the sport's post-US Open Asian swing. "
@@ -721,16 +735,17 @@ VENUES = {
         "mainCourt": "Center Court",
         "mainCourtZh": "中央球場",
         "capacity": 16500,
-        "firstHeld": 2025,
+        "venueOpened": 2017,
+        "eventHereSince": 2025,
         "introEn": (
-            "Plenitude Arena in Nanterre is Europe's largest indoor tennis bowl for the Rolex Paris "
-            "Masters, where late-autumn indoor hard courts crown the last Masters 1000 before Turin. "
-            "The tournament relocated from Paris Bercy to this La Défense venue in 2025, with a "
-            "16,500-seat show court built for multisport concerts and tennis."
+            "Paris La Défense Arena opened in Nanterre in 2017 as a multipurpose bowl, and the Rolex Paris "
+            "Masters moved its indoor Masters 1000 centre court here in 2025. "
+            "Plenitude branding now names the show court where late-autumn hard courts crown the last "
+            "ATP 1000 before Turin."
         ),
         "introZh": (
-            "南泰爾 Plenitude 競技場是歐洲最大室內網球主場，深秋硬地承辦巴黎大師賽、銜接年終賽。"
-            "2025 年賽事自貝西遷至拉德芳斯區，16500 席中央場可轉換演唱會與網球。"
+            "巴黎拉德芳斯競技場 2017 年於南泰爾啟用，多用途巨蛋 2025 年起承接巴黎大師賽中央場。"
+            "深秋室內硬地為年終賽前最後一站大師賽，Plenitude 冠名中央場可轉換演唱會與網球。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Paris_La_Défense_Arena",
     },

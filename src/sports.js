@@ -98,7 +98,8 @@ function filterLabel(id) {
 
 function teamMatches(team, filter = state.leagueFilter) {
   if (!filter) return true;
-  return team.league === filter || team.conference === filter;
+  const tags = team.filterTags || [];
+  return team.league === filter || team.conference === filter || tags.includes(filter);
 }
 
 function teamsFor(stadium) {
@@ -182,7 +183,12 @@ function teamBlock(team) {
           ? `<button type="button">${escapeHtml(teamName(team))}</button>
              <p class="sports-park sports-park-muted">${escapeHtml(tx("pbaNoHome"))}</p>`
           : `<button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamLabel(team))}</button>
-             ${primary ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>` : ""}`
+             ${primary ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>` : ""}
+             ${
+               state.sportId === "tennis" && team.eventStart
+                 ? `<p class="sports-park sports-park-muted">${escapeHtml(formatEventRange(team.eventStart, team.eventEnd))}</p>`
+                 : ""
+             }`
       }
       ${extras
         .map((stadium) => `<button type="button" class="sports-park is-secondary" data-stadium="${escapeHtml(stadium.id)}">${escapeHtml(stadiumName(stadium))}</button>`)
@@ -250,8 +256,14 @@ function leagueSection(league, leagueTeams) {
         })
         .join("")
     : ordered.map(teamBlock).join("");
-  const countLabel =
-    state.sportId === "f1" && league === "Calendar" ? (zh() ? "場大獎賽" : "Grands Prix") : tx("teams");
+  let countLabel = tx("teams");
+  if (state.sportId === "f1" && league === "Calendar") {
+    countLabel = zh() ? "場大獎賽" : "Grands Prix";
+  } else if (state.sportId === "f1" && league === "Constructors") {
+    countLabel = tx("constructorsCount");
+  } else if (state.sportId === "tennis") {
+    countLabel = tx("events");
+  }
   return `
     <section class="sports-league">
       <h3>${escapeHtml(filterLabel(league))} <span>${ordered.length} ${escapeHtml(countLabel)}</span></h3>
@@ -274,18 +286,34 @@ function formatRaceDate(iso) {
   }
 }
 
+function formatEventRange(start, end) {
+  if (!start && !end) return "";
+  if (start && end && start !== end) {
+    return `${formatRaceDate(start)} – ${formatRaceDate(end)}`;
+  }
+  return formatRaceDate(end || start);
+}
+
 function tennisFactsHtml(stadium, teams) {
   const t = teams[0];
   const surface = t?.surface || stadium.surface;
+  const venueYear = stadium.venueOpened ?? stadium.opened;
+  const eventSince = stadium.eventHereSince ?? venueYear;
+  const showEventSince = eventSince != null && eventSince !== venueYear;
   return `
     <div><dt>${escapeHtml(tx("country"))}</dt><dd>${escapeHtml(countryLabel(stadium.country, getLocale()))}</dd></div>
     <div><dt>${escapeHtml(tx("surface"))}</dt><dd>${escapeHtml(label("surface", surface))}</dd></div>
     <div><dt>${escapeHtml(tx("mainCourt"))}</dt><dd>${escapeHtml(zh() ? stadium.mainCourtZh || stadium.mainCourt : stadium.mainCourt)}</dd></div>
     <div><dt>${escapeHtml(tx("capacity"))}</dt><dd>${escapeHtml(stadium.capacity ? stadium.capacity.toLocaleString(zh() ? "zh-Hant-TW" : "en") : tx("unknown"))}</dd></div>
-    <div><dt>${escapeHtml(tx("firstHeld"))}</dt><dd>${escapeHtml(String(stadium.opened))}</dd></div>
+    <div><dt>${escapeHtml(tx("venueOpened"))}</dt><dd>${escapeHtml(String(venueYear))}</dd></div>
     ${
-      t?.eventEnd
-        ? `<div><dt>${escapeHtml(tx("eventDate"))}</dt><dd>${escapeHtml(formatRaceDate(t.eventEnd))}</dd></div>`
+      showEventSince
+        ? `<div><dt>${escapeHtml(tx("eventHereSince"))}</dt><dd>${escapeHtml(String(eventSince))}</dd></div>`
+        : ""
+    }
+    ${
+      t?.eventStart
+        ? `<div><dt>${escapeHtml(tx("eventDates"))}</dt><dd>${escapeHtml(formatEventRange(t.eventStart, t.eventEnd))}</dd></div>`
         : ""
     }
   `;
