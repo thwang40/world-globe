@@ -216,6 +216,18 @@ LABELS_BY_ID = {
     },
     "std-london-stadium": {"name": "London Stadium", "nameZh": "倫敦球場", "city": "London", "cityZh": "倫敦"},
     "std-san-siro": {"name": "San Siro", "nameZh": "聖西羅球場", "city": "Milan", "cityZh": "米蘭"},
+    "std-brentford-community-stadium": {
+        "name": "Brentford Community Stadium",
+        "nameZh": "布倫特福德社群球場",
+        "city": "London",
+        "cityZh": "倫敦",
+    },
+    "std-nubank-parque": {
+        "name": "Allianz Parque",
+        "nameZh": "安聯公園",
+        "city": "São Paulo",
+        "cityZh": "聖保羅",
+    },
     "std-allianz-arena": {"name": "Allianz Arena", "nameZh": "安聯球場", "city": "Munich", "cityZh": "慕尼黑"},
     "std-bernab-u-stadium": {
         "name": "Santiago Bernabéu Stadium",

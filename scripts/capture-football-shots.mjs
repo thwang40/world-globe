@@ -20,6 +20,8 @@ async function main() {
   await snap(page, "football-epl-filter.png");
   await page.click('button[data-lang="zh-TW"]');
   await snap(page, "football-epl-list-zh.png");
+  await page.click('button[data-league="Serie A"]');
+  await snap(page, "football-serie-a-list-zh.png");
   await page.click('button[data-lang="en"]');
   await page.goto(`${BASE}/#/sports/football/std-san-siro`, { waitUntil: "networkidle" });
   await snap(page, "football-san-siro-shared.png");

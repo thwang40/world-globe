@@ -1,7 +1,7 @@
 {
   "std-anfield": {
     "introEn": "Anfield has been Liverpool FC's home since 1892. The Spion Kop stand became legendary for its atmosphere; the stadium was expanded across the 2010s while keeping the tight, four-sided layout that defines matchday in Merseyside.",
-    "introZh": "安菲爾德自1892年起為利物浦主場，Kop看台以球迷氣勢聞名；2010年代多次擴建仍維持四面圍繞、距離球場極近的英式足球館印象。"
+    "introZh": "安菲爾德自1892年起為利物浦主場，Kop看臺以球迷氣勢聞名；2010年代多次擴建仍維持四面圍繞、距離球場極近的英式足球館印象。"
   },
   "std-estadi-ol-mpic-llu-s-companys": {
     "introEn": "Camp Nou is FC Barcelona's home and Europe's largest club stadium. A major reconstruction project has reshaped the bowl while the club played at Estadi Olímpic Lluís Companys; the venue's history is tied to Johan Cruyff, the 1992 Olympics, and Catalonia's football identity.",
@@ -9,11 +9,11 @@
   },
   "std-san-siro": {
     "introEn": "San Siro (Stadio Giuseppe Meazza) is the shared home of AC Milan and Inter Milan. Its distinctive concrete ring of spiral ramps opened in 1926 and grew across the 20th century; both Milanese clubs list it as their primary Serie A ground.",
-    "introZh": "聖西羅球場（梅阿查球場）為AC米蘭與國際米蘭共用主場，1926年啟用的螺旋坡道外觀极具辨識度；兩隊均以此作為意甲主要主場。"
+    "introZh": "聖西羅球場（梅阿查球場）為AC米蘭與國際米蘭共用主場，1926年啟用的螺旋坡道外觀極具辨識度；兩隊均以此作為意甲主要主場。"
   },
   "std-xitun-football-field": {
     "introEn": "Xitun Football Field is a small municipal football ground in Xitun District, Taichung, Taiwan. Opened in 2024, it has retractable bleachers for about 200 spectators and artificial turf used by several TFPL clubs.",
-    "introZh": "西屯足球場位於台中市西屯區，2024年啟用，設有可收合看台約200席與人工草皮，為台企甲多支球隊共用場地。"
+    "introZh": "西屯足球場位於臺中市西屯區，2024年啟用，設有可收合看台約200席與人工草皮，為台企甲多支球隊共用場地。"
   },
   "std-complexo-desportivo-fc-alverca": {
     "introEn": "Complexo Desportivo FC Alverca is the training and match venue built for FC Alverca near Lisbon. The complex opened in 2023 and hosts the club's Primeira Liga home matches.",
@@ -21,7 +21,7 @@
   },
   "std-tainan-municipal-football-field": {
     "introEn": "Tainan Municipal Football Field is a city-run football ground in Tainan, Taiwan, used for TFPL matches with roughly 2,000 seats.",
-    "introZh": "台南市立足球場為台南市的市立足球場，約有2000席，供台企甲等賽事使用。"
+    "introZh": "臺南市立足球場為臺南市的市立足球場，約有2000席，供台企甲等賽事使用。"
   },
   "std-westfalenstadion": {
     "introEn": "Signal Iduna Park (Westfalenstadion) is Borussia Dortmund's Westfalenstadion, famed for the Südtribüne Yellow Wall—among the largest safe-standing terraces in European football—and for some of the continent's loudest Champions League nights.",
