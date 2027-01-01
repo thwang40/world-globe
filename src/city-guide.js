@@ -92,15 +92,32 @@ function renderImage(block) {
 
 function renderSection(section, guide) {
   const title = zh() ? section.titleZh : section.titleEn;
-  const blocks = (section.blocks || [])
-    .map((block) => {
-      if (block.type === "p") {
-        return `<p class="city-guide-p">${renderSegments(block.segments, zh() ? "zh" : "en")}</p>`;
-      }
-      if (block.type === "image") return renderImage(block);
-      return "";
-    })
-    .join("");
+  const rendered = [];
+  let cardRun = [];
+  const flushCards = () => {
+    if (!cardRun.length) return;
+    rendered.push(`<div class="city-guide-card-grid">${cardRun.join("")}</div>`);
+    cardRun = [];
+  };
+  for (const block of section.blocks || []) {
+    if (block.type === "card") {
+      const cardTitle = zh() ? block.titleZh || block.titleEn : block.titleEn || block.titleZh;
+      cardRun.push(`
+    <article class="city-guide-card">
+      <h4 class="city-guide-card-title">${escapeHtml(cardTitle || "")}</h4>
+      <p class="city-guide-card-body">${renderSegments(block.segments, zh() ? "zh" : "en")}</p>
+    </article>`);
+      continue;
+    }
+    flushCards();
+    if (block.type === "p") {
+      rendered.push(`<p class="city-guide-p">${renderSegments(block.segments, zh() ? "zh" : "en")}</p>`);
+    } else if (block.type === "image") {
+      rendered.push(renderImage(block));
+    }
+  }
+  flushCards();
+  const blocks = rendered.join("");
   return `
     <section class="city-guide-section" id="guide-${escapeHtml(section.id)}">
       <h3>${escapeHtml(title)}</h3>

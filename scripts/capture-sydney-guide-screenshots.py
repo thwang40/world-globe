@@ -15,17 +15,32 @@ CAPTURE_DATE = date.today().isoformat()
 # id -> capture spec
 SHOTS = [
     {
-        "id": "flights-china-airlines",
-        "file": "flights-china-airlines.webp",
-        "url": "https://www.china-airlines.com/tw/zh/fly/routes-map",
-        "wait_ms": 8000,
+        "id": "flights-china-airlines-ci51",
+        "file": "flights-china-airlines-ci51.webp",
+        "url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-sydney",
+        "wait_ms": 10000,
         "full_page": False,
     },
     {
-        "id": "flights-eva-air",
-        "file": "flights-eva-air.webp",
-        "url": "https://www.evaair.com/zh-tw/plan-and-book/network/",
-        "wait_ms": 8000,
+        "id": "flights-ci051-schedule",
+        "file": "flights-ci051-schedule.webp",
+        "url": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+        "wait_ms": 10000,
+        "full_page": False,
+        "anchor_text": "CI051",
+    },
+    {
+        "id": "flights-starlux-sydney",
+        "file": "flights-starlux-sydney.webp",
+        "url": "https://www.starlux-airlines.com/flights/en-tw/flights-from-taipei-to-sydney",
+        "wait_ms": 10000,
+        "full_page": False,
+    },
+    {
+        "id": "flights-eva-brisbane",
+        "file": "flights-eva-brisbane.webp",
+        "url": "https://flights.evaair.com/en-au/flights-from-brisbane-to-taipei",
+        "wait_ms": 10000,
         "full_page": False,
     },
     {
@@ -80,10 +95,19 @@ SHOTS = [
         "full_page": False,
     },
     {
-        "id": "opal-fares",
-        "file": "opal-fares.webp",
-        "url": "https://transportnsw.info/tickets-opal/opal-fares",
-        "wait_ms": 7000,
+        "id": "opal-fare-caps",
+        "file": "opal-fare-caps.webp",
+        "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+        "wait_ms": 12000,
+        "full_page": False,
+        "scroll_y": 900,
+    },
+    {
+        "id": "opal-airport-access-fee",
+        "file": "opal-airport-access-fee.webp",
+        "url": "https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport",
+        "wait_ms": 12000,
+        "expand_all": True,
         "full_page": False,
     },
     {
@@ -145,6 +169,7 @@ COOKIE_SELECTORS = [
     "button:has-text('OK')",
     "button:has-text('Got it')",
     "button:has-text('Allow all')",
+    "button:has-text('我同意')",
     "#onetrust-accept-btn-handler",
     "[data-testid='uc-accept-all-button']",
 ]
@@ -246,6 +271,15 @@ def capture_one(page, spec: dict) -> dict:
         page.goto(url, wait_until="domcontentloaded", timeout=90000)
         dismiss_cookies(page)
         page.wait_for_timeout(spec.get("wait_ms", 5000))
+        if spec.get("expand_all"):
+            try:
+                page.get_by_role("button", name="Expand all").click(timeout=3000)
+                page.wait_for_timeout(1500)
+            except Exception:
+                pass
+        if spec.get("scroll_y"):
+            page.evaluate(f"window.scrollTo(0, {int(spec['scroll_y'])})")
+            page.wait_for_timeout(800)
         anchor = spec.get("anchor_text")
         if anchor:
             try:

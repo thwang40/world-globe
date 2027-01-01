@@ -17,7 +17,15 @@
             "en": [
               {
                 "t": "text",
-                "v": "Taiwan Taoyuan International Airport "
+                "v": "Yes—"
+              },
+              {
+                "t": "text",
+                "v": "China Airlines"
+              },
+              {
+                "t": "text",
+                "v": " flies nonstop Taipei Taoyuan "
               },
               {
                 "t": "text",
@@ -25,7 +33,7 @@
               },
               {
                 "t": "text",
-                "v": " and Sydney Kingsford Smith "
+                "v": " to Sydney "
               },
               {
                 "t": "text",
@@ -33,13 +41,209 @@
               },
               {
                 "t": "text",
-                "v": " are linked by nonstop flights on Taiwanese carriers and by one-stop itineraries via hubs such as Hong Kong, Singapore, Tokyo, Brisbane and Melbourne."
+                "v": " as flight "
+              },
+              {
+                "t": "text",
+                "v": "CI051"
+              },
+              {
+                "t": "text",
+                "v": ". From 25 October 2026 through 27 March 2027 the carrier schedules "
+              },
+              {
+                "t": "text",
+                "v": "CI051"
+              },
+              {
+                "t": "text",
+                "v": " daily on this pair "
+              },
+              {
+                "t": "link",
+                "v": "Oceania expansion",
+                "url": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": ". In local times, a typical operation departs Terminal 2 at "
+              },
+              {
+                "t": "text",
+                "v": "23:50"
+              },
+              {
+                "t": "text",
+                "v": " and arrives Terminal 1 the next day around "
+              },
+              {
+                "t": "text",
+                "v": "12:15"
+              },
+              {
+                "t": "text",
+                "v": " per the airline’s published schedule table "
+              },
+              {
+                "t": "link",
+                "v": "CI051 status",
+                "url": "https://e-comm.china-airlines.com/typhoon_status/SchChg.html",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": ". The airline assigns "
+              },
+              {
+                "t": "text",
+                "v": "Airbus A350-900"
+              },
+              {
+                "t": "text",
+                "v": " aircraft to Sydney "
+              },
+              {
+                "t": "link",
+                "v": "fleet news",
+                "url": "https://www.china-airlines.com/cn/en/about-china-airlines/media/news/20241209.html",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "; the Taipei–Sydney booking page quotes about "
+              },
+              {
+                "t": "text",
+                "v": "9 hours"
+              },
+              {
+                "t": "text",
+                "v": " block time "
+              },
+              {
+                "t": "link",
+                "v": "CI TPE–SYD",
+                "url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-sydney",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": ". Later seasonal timetables can shift departure to "
+              },
+              {
+                "t": "text",
+                "v": "23:30"
+              },
+              {
+                "t": "text",
+                "v": "—always confirm in the booking or e-timetable tools before you fly."
               }
             ],
             "zh": [
               {
                 "t": "text",
-                "v": "桃園國際機場（TPE）與雪梨金斯福德·史密斯機場（SYD）之間，有台灣航司直飛，也可經香港、新加坡、東京、布里斯本或墨爾本等地轉機。"
+                "v": "有。中華航空由桃園 "
+              },
+              {
+                "t": "text",
+                "v": "TPE"
+              },
+              {
+                "t": "text",
+                "v": " 直飛雪梨 "
+              },
+              {
+                "t": "text",
+                "v": "SYD"
+              },
+              {
+                "t": "text",
+                "v": "，去程班機 "
+              },
+              {
+                "t": "text",
+                "v": "CI051"
+              },
+              {
+                "t": "text",
+                "v": "；2026 年 10 月 25 日至 2027 年 3 月 27 日調整為每日一班 "
+              },
+              {
+                "t": "link",
+                "v": "華航大洋洲增班",
+                "url": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "。航空公司表定為第二航廈 "
+              },
+              {
+                "t": "text",
+                "v": "23:50"
+              },
+              {
+                "t": "text",
+                "v": " 出發、翌日第一航廈約 "
+              },
+              {
+                "t": "text",
+                "v": "12:15"
+              },
+              {
+                "t": "text",
+                "v": " 抵達 "
+              },
+              {
+                "t": "link",
+                "v": "CI051 表定時刻",
+                "url": "https://e-comm.china-airlines.com/typhoon_status/SchChg.html",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "；機隊含 "
+              },
+              {
+                "t": "text",
+                "v": "A350-900"
+              },
+              {
+                "t": "text",
+                "v": " 執飛雪梨航線 "
+              },
+              {
+                "t": "link",
+                "v": "華航 A350 航線說明",
+                "url": "https://www.china-airlines.com/cn/en/about-china-airlines/media/news/20241209.html",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "，官網訂位頁標示飛行約 "
+              },
+              {
+                "t": "text",
+                "v": "9 小時"
+              },
+              {
+                "t": "link",
+                "v": "華航台北—雪梨",
+                "url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-sydney",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "。不同航季表定可能改為 "
+              },
+              {
+                "t": "text",
+                "v": "23:30"
+              },
+              {
+                "t": "text",
+                "v": " 出發，出發前請於訂位或電子班表再核對。"
               }
             ]
           }
@@ -50,13 +254,57 @@
             "en": [
               {
                 "t": "text",
-                "v": "China Airlines and EVA Air both list Sydney among passenger destinations; use each airline’s timetable or booking flow for current nonstop days and block times rather than relying on third-party summaries."
+                "v": "STARLUX Airlines "
+              },
+              {
+                "t": "text",
+                "v": "(JX)"
+              },
+              {
+                "t": "text",
+                "v": " is "
+              },
+              {
+                "t": "text",
+                "v": "not"
+              },
+              {
+                "t": "text",
+                "v": " flying TPE–SYD nonstop yet. It opens Taipei–Sydney–Auckland service on 23 March 2027, initially four flights per week then daily from 1 May 2027 on "
+              },
+              {
+                "t": "text",
+                "v": "A330-900neo"
+              },
+              {
+                "t": "text",
+                "v": " aircraft "
+              },
+              {
+                "t": "link",
+                "v": "STARLUX media release",
+                "url": "https://www.starlux-airlines.com/en-Global/about-us/media-center/news/2026/202611171",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": ". Until then only China Airlines offers a nonstop on this city pair for Taiwanese carriers."
               }
             ],
             "zh": [
               {
                 "t": "text",
-                "v": "中華航空與長榮航空的航點表均列雪梨；直飛班次與飛行時間請以各航空公司網站時刻表或訂位結果為準。"
+                "v": "星宇航空（JX）目前尚無桃園—雪梨直飛；2027 年 3 月 23 日起開航桃園—雪梨—奧克蘭，初期每週 4 班，5 月 1 日起改每日，機型為 A330-900neo "
+              },
+              {
+                "t": "link",
+                "v": "星宇新聞稿",
+                "url": "https://www.starlux-airlines.com/en-Global/about-us/media-center/news/2026/202611171",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "。在星宇開航前，台灣籍航司直飛雪梨目前由中華航空執飛。"
               }
             ]
           }
@@ -67,7 +315,233 @@
             "en": [
               {
                 "t": "text",
-                "v": "When Sydney is on Australian Eastern Daylight Time "
+                "v": "EVA Air does not operate a nonstop TPE–SYD service. It does fly "
+              },
+              {
+                "t": "text",
+                "v": "Brisbane"
+              },
+              {
+                "t": "text",
+                "v": " "
+              },
+              {
+                "t": "text",
+                "v": "(BNE)"
+              },
+              {
+                "t": "text",
+                "v": "–"
+              },
+              {
+                "t": "text",
+                "v": "Taipei"
+              },
+              {
+                "t": "text",
+                "v": ", where you can connect onward to Sydney on Qantas or Virgin Australia domestic flights "
+              },
+              {
+                "t": "link",
+                "v": "EVA BNE–TPE",
+                "url": "https://flights.evaair.com/en-au/flights-from-brisbane-to-taipei",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "長榮航空沒有桃園—雪梨直飛，但有布里斯本 "
+              },
+              {
+                "t": "text",
+                "v": "BNE"
+              },
+              {
+                "t": "text",
+                "v": "—台北航線，可轉搭澳洲國內線前往雪梨 "
+              },
+              {
+                "t": "link",
+                "v": "長榮布里斯本—台北",
+                "url": "https://flights.evaair.com/en-au/flights-from-brisbane-to-taipei",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Common one-stop itineraries: "
+              },
+              {
+                "t": "link",
+                "v": "Cathay Pacific",
+                "url": "https://www.cathaypacific.com/cx/en_HK/book-a-trip.html",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " via Hong Kong; "
+              },
+              {
+                "t": "link",
+                "v": "Singapore Airlines",
+                "url": "https://www.singaporeair.com/en_UK/plan-travel/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " or "
+              },
+              {
+                "t": "link",
+                "v": "Scoot",
+                "url": "https://www.flyscoot.com/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " via Singapore; "
+              },
+              {
+                "t": "link",
+                "v": "Qantas",
+                "url": "https://www.qantas.com/au/en/book-a-trip/flights.html",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " or "
+              },
+              {
+                "t": "link",
+                "v": "Virgin Australia",
+                "url": "https://www.virginaustralia.com/au/en/bookings/flights/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " via Brisbane or Melbourne; "
+              },
+              {
+                "t": "link",
+                "v": "Japan Airlines",
+                "url": "https://www.jal.co.jp/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " or "
+              },
+              {
+                "t": "link",
+                "v": "ANA",
+                "url": "https://www.ana.co.jp/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " via Tokyo. Schedules change—check each airline before you book."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "常見一次轉機：經香港搭 "
+              },
+              {
+                "t": "link",
+                "v": "國泰航空",
+                "url": "https://www.cathaypacific.com/cx/zh_HK/book-a-trip.html",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "；經新加坡搭 "
+              },
+              {
+                "t": "link",
+                "v": "新加坡航空",
+                "url": "https://www.singaporeair.com/zh_TW/tw/plan-travel/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " 或 "
+              },
+              {
+                "t": "link",
+                "v": "酷航",
+                "url": "https://www.flyscoot.com/zh",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "；經布里斯本或墨爾本轉 "
+              },
+              {
+                "t": "link",
+                "v": "澳洲航空",
+                "url": "https://www.qantas.com/au/zh-tw/book-a-trip/flights.html",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "／"
+              },
+              {
+                "t": "link",
+                "v": "維珍澳洲",
+                "url": "https://www.virginaustralia.com/au/zh-tw/bookings/flights/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " 國內線；經東京搭 "
+              },
+              {
+                "t": "link",
+                "v": "日本航空",
+                "url": "https://www.jal.co.jp/zh/tw/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " 或 "
+              },
+              {
+                "t": "link",
+                "v": "全日空",
+                "url": "https://www.ana.co.jp/zh/tw/",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "。班次隨季調整，訂票前請至各航空官網確認。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "When Sydney runs Australian Eastern Daylight Time "
               },
               {
                 "t": "text",
@@ -75,79 +549,135 @@
               },
               {
                 "t": "text",
-                "v": ", clocks run three hours ahead of Taiwan (UTC+8). Daylight-saving dates shift each year—check before you fly."
+                "v": ", local clocks are three hours ahead of Taiwan (UTC+8). Daylight-saving switch dates vary each year "
               },
               {
                 "t": "link",
-                "v": "Time zone: Sydney",
+                "v": "Sydney time zone",
                 "url": "https://www.timeanddate.com/time/zone/australia/sydney",
                 "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "."
               }
             ],
             "zh": [
               {
                 "t": "text",
-                "v": "雪梨實施東部夏令時間（AEDT，UTC+11）時，比台灣（UTC+8）快三小時；夏令切換日期每年不同，出發前請再確認。"
+                "v": "雪梨實施東部夏令時間（AEDT，UTC+11）時，比台灣（UTC+8）快三小時；切換日期每年不同 "
               },
               {
                 "t": "link",
                 "v": "雪梨時區",
                 "url": "https://www.timeanddate.com/time/zone/australia/sydney",
                 "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "。"
               }
             ]
           }
         },
         {
           "type": "image",
-          "src": "img/cities/sydney/flights-china-airlines.webp",
-          "captionEn": "China Airlines route map (Taiwan–Sydney appears on the carrier site).",
-          "captionZh": "中華航空航線圖（官網可查台灣至雪梨航線）。",
-          "sourceUrl": "https://www.china-airlines.com/tw/zh/fly/routes-map",
-          "sourceTitleEn": "China Airlines — routes map",
-          "sourceTitleZh": "中華航空 — 航線圖",
+          "src": "img/cities/sydney/flights-ci051-timetable.webp",
+          "captionEn": "China Airlines CI051 scheduled TPE Terminal 2 to SYD Terminal 1 times.",
+          "captionZh": "中華航空 CI051 桃園第二航廈至雪梨第一航廈表定時刻。",
+          "sourceUrl": "https://e-comm.china-airlines.com/typhoon_status/SchChg.html",
+          "sourceTitleEn": "China Airlines — flight status table",
+          "sourceTitleZh": "中華航空 — 航班異動表",
           "captured": "2027-01-01"
         },
         {
           "type": "image",
-          "src": "img/cities/sydney/flights-eva-air.webp",
-          "captionEn": "EVA Air network page for planning Taiwan–Australia flights.",
-          "captionZh": "長榮航空航網頁面，供規劃台灣至澳洲航班。",
-          "sourceUrl": "https://www.evaair.com/zh-tw/plan-and-book/network/",
-          "sourceTitleEn": "EVA Air — network",
-          "sourceTitleZh": "長榮航空 — 航網",
+          "src": "img/cities/sydney/flights-china-airlines-ci51.webp",
+          "captionEn": "China Airlines official Taipei–Sydney booking page showing nonstop offers.",
+          "captionZh": "中華航空官網台北—雪梨直飛訂位頁。",
+          "sourceUrl": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-sydney",
+          "sourceTitleEn": "China Airlines — TPE–SYD",
+          "sourceTitleZh": "中華航空 — 台北至雪梨",
+          "captured": "2027-01-01"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/sydney/flights-ci051-schedule.webp",
+          "captionEn": "China Airlines Oceania timetable: CI051 daily Taipei–Sydney in the 2026/27 winter season.",
+          "captionZh": "華航大洋洲班表：CI051 台北—雪梨每日一班。",
+          "sourceUrl": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+          "sourceTitleEn": "China Airlines — Oceania expansion",
+          "sourceTitleZh": "中華航空 — 大洋洲增班",
+          "captured": "2027-01-01"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/sydney/flights-starlux-sydney.webp",
+          "captionEn": "STARLUX Taipei–Sydney sales page — service starts March 2027.",
+          "captionZh": "星宇航空台北—雪梨頁面 — 2027 年 3 月起開航。",
+          "sourceUrl": "https://www.starlux-airlines.com/flights/en-tw/flights-from-taipei-to-sydney",
+          "sourceTitleEn": "STARLUX — TPE to Sydney",
+          "sourceTitleZh": "星宇航空 — 台北至雪梨",
+          "captured": "2027-01-01"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/sydney/flights-eva-brisbane.webp",
+          "captionEn": "EVA Air Brisbane–Taipei route — connect to Sydney in Australia.",
+          "captionZh": "長榮航空布里斯本—台北航線，可再轉澳洲國內線至雪梨。",
+          "sourceUrl": "https://flights.evaair.com/en-au/flights-from-brisbane-to-taipei",
+          "sourceTitleEn": "EVA Air — BNE–TPE",
+          "sourceTitleZh": "長榮航空 — 布里斯本至台北",
           "captured": "2027-01-01"
         }
       ],
       "sources": [
         {
-          "titleEn": "China Airlines routes map",
-          "titleZh": "中華航空航線圖",
-          "url": "https://www.china-airlines.com/tw/zh/fly/routes-map",
+          "titleEn": "China Airlines TPE–SYD booking",
+          "titleZh": "華航台北—雪梨訂位",
+          "url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-sydney",
           "checked": "2027-01-01"
         },
         {
-          "titleEn": "EVA Air network",
-          "titleZh": "長榮航空航網",
-          "url": "https://www.evaair.com/zh-tw/plan-and-book/network/",
+          "titleEn": "China Airlines Oceania CI051 frequency",
+          "titleZh": "華航 CI051 班次",
+          "url": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+          "checked": "2027-01-01"
+        },
+        {
+          "titleEn": "China Airlines CI051 published schedule",
+          "titleZh": "華航 CI051 表定",
+          "url": "https://e-comm.china-airlines.com/typhoon_status/SchChg.html",
+          "checked": "2027-01-01"
+        },
+        {
+          "titleEn": "China Airlines A350 on Sydney",
+          "titleZh": "華航 A350 雪梨航線",
+          "url": "https://www.china-airlines.com/cn/en/about-china-airlines/media/news/20241209.html",
+          "checked": "2027-01-01"
+        },
+        {
+          "titleEn": "China Airlines Sydney daily from Australia",
+          "titleZh": "華航雪梨每日班次",
+          "url": "https://traveldeals.china-airlines.com/additional-flights.html",
+          "checked": "2027-01-01"
+        },
+        {
+          "titleEn": "STARLUX Oceania launch",
+          "titleZh": "星宇大洋洲開航",
+          "url": "https://www.starlux-airlines.com/en-Global/about-us/media-center/news/2026/202611171",
+          "checked": "2027-01-01"
+        },
+        {
+          "titleEn": "EVA Air Brisbane–Taipei",
+          "titleZh": "長榮布里斯本—台北",
+          "url": "https://flights.evaair.com/en-au/flights-from-brisbane-to-taipei",
           "checked": "2027-01-01"
         },
         {
           "titleEn": "Time zone — Sydney",
           "titleZh": "雪梨時區",
           "url": "https://www.timeanddate.com/time/zone/australia/sydney",
-          "checked": "2027-01-01"
-        },
-        {
-          "titleEn": "China Airlines destinations list",
-          "titleZh": "中華航空航點對照",
-          "url": "https://en.wikipedia.org/wiki/China_Airlines_destinations",
-          "checked": "2027-01-01"
-        },
-        {
-          "titleEn": "EVA Air destinations list",
-          "titleZh": "長榮航空航點對照",
-          "url": "https://en.wikipedia.org/wiki/EVA_Air_destinations",
           "checked": "2027-01-01"
         }
       ]
@@ -377,37 +907,53 @@
             "en": [
               {
                 "t": "text",
-                "v": "Pay with an Opal card or contactless card/device. Trips through Domestic or International Airport stations include a station access fee on top of the normal train fare—Transport for NSW publishes the access-fee table effective 14 July 2025 "
-              },
-              {
-                "t": "text",
-                "v": "(adult card Sydney Airport to/from other stations: "
+                "v": "Pay with an Opal card or contactless card/device. Trips through Domestic or International Airport stations add a station access fee on top of the train fare—currently "
               },
               {
                 "t": "link",
-                "v": "AUD $17.92",
-                "url": "https://en.wikipedia.org/wiki/Opal_card",
+                "v": "AUD $18.61",
+                "url": "https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport",
                 "checked": "2027-01-01"
               },
               {
                 "t": "text",
-                "v": ")."
+                "v": " each way for adults using Opal or contactless "
+              },
+              {
+                "t": "link",
+                "v": "Sydney Airport train fees",
+                "url": "https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "."
               }
             ],
             "zh": [
               {
                 "t": "text",
-                "v": "可刷 Opal 卡或感應式金融卡／手機。進出國內或國際機場車站須另付機場車站附加費，疊加一般鐵路票價；新南威爾斯交通局自 2025 年 7 月 14 日起成人卡往返機場與其他車站為 "
+                "v": "可刷 Opal 卡或感應式金融卡／手機。進出國內或國際機場車站須另付機場車站附加費，疊加一般鐵路票價；目前成人以 Opal 或感應付費為 "
               },
               {
                 "t": "link",
-                "v": "AUD 17.92 元",
-                "url": "https://en.wikipedia.org/wiki/Opal_card",
+                "v": "AUD 18.61 元",
+                "url": "https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport",
                 "checked": "2027-01-01"
               },
               {
                 "t": "text",
-                "v": "（請以官網票價表為準）。"
+                "v": "／程 "
+              },
+              {
+                "t": "link",
+                "v": "雪梨機場鐵路附加費",
+                "url": "https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "。"
               }
             ]
           }
@@ -484,9 +1030,9 @@
           "checked": "2027-01-01"
         },
         {
-          "titleEn": "Opal airport station access fee table",
-          "titleZh": "Opal 機場車站附加費表",
-          "url": "https://en.wikipedia.org/wiki/Opal_card",
+          "titleEn": "Sydney Airport station access fees",
+          "titleZh": "雪梨機場車站附加費",
+          "url": "https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport",
           "checked": "2027-01-01"
         },
         {
@@ -621,7 +1167,7 @@
               {
                 "t": "link",
                 "v": "Opal — ways to pay",
-                "url": "https://transportnsw.info/tickets-opal/opal-fares",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
                 "checked": "2027-01-01"
               }
             ],
@@ -633,7 +1179,7 @@
               {
                 "t": "link",
                 "v": "Opal 售票與付款",
-                "url": "https://transportnsw.info/tickets-opal/opal-fares",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
                 "checked": "2027-01-01"
               }
             ]
@@ -645,32 +1191,60 @@
             "en": [
               {
                 "t": "text",
-                "v": "Fare caps limit what you pay per day or week; Sunday caps are lower for all-day travel. Published adult caps (14 July 2025 revision) include weekday daily "
+                "v": "Fare caps limit what you pay per day or week. Adult Opal caps are "
               },
               {
                 "t": "link",
                 "v": "AUD $19.30",
-                "url": "https://en.wikipedia.org/wiki/Opal_card",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
                 "checked": "2027-01-01"
               },
               {
                 "t": "text",
-                "v": ", Fri–Sun daily "
+                "v": " Monday–Thursday, "
               },
               {
                 "t": "link",
                 "v": "AUD $9.65",
-                "url": "https://en.wikipedia.org/wiki/Opal_card",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
                 "checked": "2027-01-01"
               },
               {
                 "t": "text",
-                "v": ", and weekly "
+                "v": " Friday–Sunday and public holidays, and "
               },
               {
                 "t": "link",
-                "v": "AUD $50.00",
-                "url": "https://en.wikipedia.org/wiki/Opal_card",
+                "v": "AUD $50",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": " per Opal week "
+              },
+              {
+                "t": "link",
+                "v": "adult fare caps",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": ". Airport station access fees are "
+              },
+              {
+                "t": "text",
+                "v": "not"
+              },
+              {
+                "t": "text",
+                "v": " counted inside these caps "
+              },
+              {
+                "t": "link",
+                "v": "airport fee note",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
                 "checked": "2027-01-01"
               },
               {
@@ -681,22 +1255,22 @@
             "zh": [
               {
                 "t": "text",
-                "v": "票價設有每日與每週上限，週日另有優惠。2025 年 7 月 14 日起成人卡平日日上限 "
+                "v": "票價設有每日與每週上限。成人 Opal 週一至四日上限 "
               },
               {
                 "t": "link",
                 "v": "19.30 澳元",
-                "url": "https://en.wikipedia.org/wiki/Opal_card",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
                 "checked": "2027-01-01"
               },
               {
                 "t": "text",
-                "v": "、週五至週日 "
+                "v": "、週五至週日與國定假日 "
               },
               {
                 "t": "link",
                 "v": "9.65 澳元",
-                "url": "https://en.wikipedia.org/wiki/Opal_card",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
                 "checked": "2027-01-01"
               },
               {
@@ -705,13 +1279,29 @@
               },
               {
                 "t": "link",
-                "v": "50.00 澳元",
-                "url": "https://en.wikipedia.org/wiki/Opal_card",
+                "v": "50 澳元",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "link",
+                "v": "成人上限表",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
                 "checked": "2027-01-01"
               },
               {
                 "t": "text",
-                "v": "（請以官網為準）。"
+                "v": "；機場車站附加費不計入上述日週上限 "
+              },
+              {
+                "t": "link",
+                "v": "官網說明",
+                "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+                "checked": "2027-01-01"
+              },
+              {
+                "t": "text",
+                "v": "。"
               }
             ]
           }
@@ -735,12 +1325,22 @@
         },
         {
           "type": "image",
-          "src": "img/cities/sydney/opal-fares.webp",
-          "captionEn": "Transport for NSW — tickets and Opal fares hub.",
-          "captionZh": "新南威爾斯交通 — Opal 票價入口。",
-          "sourceUrl": "https://transportnsw.info/tickets-opal/opal-fares",
-          "sourceTitleEn": "Opal fares",
-          "sourceTitleZh": "Opal 票價",
+          "src": "img/cities/sydney/opal-fare-caps.webp",
+          "captionEn": "Transport for NSW adult Opal daily and weekly caps table.",
+          "captionZh": "新南威爾斯交通成人 Opal 日週上限表。",
+          "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+          "sourceTitleEn": "Adult Opal fares",
+          "sourceTitleZh": "成人 Opal 票價",
+          "captured": "2027-01-01"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/sydney/opal-airport-access-fee.webp",
+          "captionEn": "Sydney Airport station access fee table.",
+          "captionZh": "雪梨機場車站附加費表。",
+          "sourceUrl": "https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport",
+          "sourceTitleEn": "Getting to and from Sydney Airport",
+          "sourceTitleZh": "往返雪梨機場",
           "captured": "2027-01-01"
         },
         {
@@ -756,21 +1356,21 @@
       ],
       "sources": [
         {
-          "titleEn": "Opal fares",
-          "titleZh": "Opal 票價",
-          "url": "https://transportnsw.info/tickets-opal/opal-fares",
+          "titleEn": "Adult Opal fares and caps",
+          "titleZh": "成人 Opal 票價與上限",
+          "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+          "checked": "2027-01-01"
+        },
+        {
+          "titleEn": "Sydney Airport station access fees",
+          "titleZh": "雪梨機場車站附加費",
+          "url": "https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport",
           "checked": "2027-01-01"
         },
         {
           "titleEn": "Opal network map PDF",
           "titleZh": "Opal 路網圖 PDF",
           "url": "https://transportnsw.info/document/6027/opal-network-map-2026.pdf",
-          "checked": "2027-01-01"
-        },
-        {
-          "titleEn": "Opal fare caps reference",
-          "titleZh": "Opal 上限對照",
-          "url": "https://en.wikipedia.org/wiki/Opal_card",
           "checked": "2027-01-01"
         }
       ]
@@ -786,13 +1386,385 @@
             "en": [
               {
                 "t": "text",
-                "v": "Australian classics to try: meat pie (Harry’s Cafe de Wheels, Woolloomooloo), flat white coffee, smashed-avocado brunch, barramundi and Sydney rock oysters, fish and chips at seaside suburbs, lamington, pavlova, Tim Tam, Vegemite on toast, sausage sizzle BBQ, plus Haymarket Chinatown and Cabramatta for pan-Asian choices."
+                "v": "Short stops for Sydney staples and where to find them—each card links to an official or tourism source where possible."
               }
             ],
             "zh": [
               {
                 "t": "text",
-                "v": "不妨嘗試：肉派（Woolloomooloo 的 Harry’s Cafe de Wheels）、平白咖啡、牛油果早午餐、澳洲肺魚與雪梨岩蠔、海濱魚薯、拉明頓、帕芙洛娃、Tim Tam、Vegemite 吐司、香腸燒烤，以及車士活 Haymarket 中國城與卡布拉馬達的多元亞洲味。"
+                "v": "雪梨經典味與去哪裡找，下列卡片盡量附上官方或觀光來源。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Meat pie",
+          "titleZh": "肉派",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Grab a hot pie with mushy peas at Harry’s Cafe de Wheels in Woolloomooloo—open late near the naval wharf."
+              },
+              {
+                "t": "link",
+                "v": "Harry’s Cafe de Wheels",
+                "url": "https://www.harryscafedewheels.com.au/",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "Woolloomooloo 的 Harry’s Cafe de Wheels 以熱肉派配豌豆泥聞名，軍港旁營業到深夜。"
+              },
+              {
+                "t": "link",
+                "v": "Harry’s Cafe de Wheels",
+                "url": "https://www.harryscafedewheels.com.au/",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Flat white",
+          "titleZh": "馥列白",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Australian café culture runs on espresso-based drinks; order a flat white for a velvety milk texture."
+              },
+              {
+                "t": "link",
+                "v": "Destination NSW — food",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "澳式咖啡館文化以濃縮咖啡為基底；點一杯馥列白（flat white）喝綿密奶泡。"
+              },
+              {
+                "t": "link",
+                "v": "新州觀光美食",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Smashed-avocado brunch",
+          "titleZh": "牛油果早午餐",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Weekend brunch plates with avocado on sourdough are a Sydney CBD and beach-suburb ritual."
+              },
+              {
+                "t": "link",
+                "v": "Sydney.com — food",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "週末以酸種麵包配牛油果的早午餐，在 CBD 與海濱郊區都很常見。"
+              },
+              {
+                "t": "link",
+                "v": "Sydney.com 美食",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Barramundi & Sydney rock oyster",
+          "titleZh": "尖吻鱸與雪梨岩蠔",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Try grilled barramundi and briny Sydney rock oysters at harbourside restaurants or the fish market."
+              },
+              {
+                "t": "link",
+                "v": "Sydney Fish Market",
+                "url": "https://www.sydneyfishmarket.com.au/",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "尖吻鱸（澳洲鱸魚、Barramundi）與鹹鮮的雪梨岩蠔，適合港邊餐廳或魚市場品嚐。"
+              },
+              {
+                "t": "link",
+                "v": "雪梨魚市場",
+                "url": "https://www.sydneyfishmarket.com.au/",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Fish and chips",
+          "titleZh": "炸魚薯條",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Paper-wrapped fish and chips taste best at seaside suburbs such as Bondi or Coogee."
+              },
+              {
+                "t": "link",
+                "v": "Bondi–Coogee walk",
+                "url": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "炸魚薯條適合在邦迪、庫吉等海濱區外帶，邊走邊吃。"
+              },
+              {
+                "t": "link",
+                "v": "邦迪—庫吉步道",
+                "url": "https://www.waverley.nsw.gov.au/our-city/walks/bondi-to-coogee-coastal-walk",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Lamington",
+          "titleZh": "萊明頓蛋糕",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Sponge cake coated in chocolate icing and coconut—a classic bakery counter sweet."
+              },
+              {
+                "t": "link",
+                "v": "Destination NSW — food",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "萊明頓蛋糕是巧克力醬裹海綿蛋糕再滾椰絲的經典甜點。"
+              },
+              {
+                "t": "link",
+                "v": "新州觀光美食",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Pavlova",
+          "titleZh": "帕芙洛娃",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Meringue dessert topped with cream and fruit—shared after Sunday lunch."
+              },
+              {
+                "t": "link",
+                "v": "Destination NSW — food",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "蛋白霜配上鮮奶油與水果的帕芙洛娃，常作週日聚餐共享甜點。"
+              },
+              {
+                "t": "link",
+                "v": "新州觀光美食",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Tim Tam",
+          "titleZh": "Tim Tam",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Arnott’s chocolate biscuit stack—buy boxes at supermarkets for souvenirs."
+              },
+              {
+                "t": "link",
+                "v": "Arnott’s Tim Tam",
+                "url": "https://www.arnotts.com/products/tim-tam",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "Arnott’s 巧克力夾心餅 Tim Tam，超市可買整盒當伴手禮。"
+              },
+              {
+                "t": "link",
+                "v": "Arnott’s Tim Tam",
+                "url": "https://www.arnotts.com/products/tim-tam",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Vegemite on toast",
+          "titleZh": "Vegemite 吐司",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Thin scrape of Vegemite on buttered toast—salty yeast spread unique to Australia."
+              },
+              {
+                "t": "link",
+                "v": "Vegemite",
+                "url": "https://www.vegemite.com.au/",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "在抹奶油吐司上薄薄塗一層 Vegemite 酵母醬，是澳洲獨特鹹香滋味。"
+              },
+              {
+                "t": "link",
+                "v": "Vegemite 官網",
+                "url": "https://www.vegemite.com.au/",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Sausage sizzle",
+          "titleZh": "香腸燒烤",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Charity barbecues selling snag in bread with onion and sauce—often outside hardware stores on weekends."
+              },
+              {
+                "t": "link",
+                "v": "Destination NSW — food",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "週末常見募款香腸堡：烤香腸夾麵包配洋蔥與醬料。"
+              },
+              {
+                "t": "link",
+                "v": "新州觀光美食",
+                "url": "https://www.sydney.com/things-to-do/food-and-drink",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Haymarket Chinatown",
+          "titleZh": "中國城 Haymarket",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Dumpling houses, late-night noodles and Asian groceries south of Town Hall in Haymarket."
+              },
+              {
+                "t": "link",
+                "v": "Sydney.com — Haymarket",
+                "url": "https://www.sydney.com/destinations/sydney/sydney-city/haymarket",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "市政廳以南 Haymarket 中國城／唐人街，有點心、宵夜麵食與亞洲食材店。"
+              },
+              {
+                "t": "link",
+                "v": "Sydney.com Haymarket",
+                "url": "https://www.sydney.com/destinations/sydney/sydney-city/haymarket",
+                "checked": "2027-01-01"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "titleEn": "Cabramatta",
+          "titleZh": "卡布拉馬達",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "South-west station precinct famous for Vietnamese pho, bakeries and fresh produce."
+              },
+              {
+                "t": "link",
+                "v": "Destination NSW — Cabramatta",
+                "url": "https://www.sydney.com/destinations/sydney/sydney-west/cabramatta",
+                "checked": "2027-01-01"
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "西南區卡布拉馬達以越南河粉、烘焙與市集聞名。"
+              },
+              {
+                "t": "link",
+                "v": "新州觀光 Cabramatta",
+                "url": "https://www.sydney.com/destinations/sydney/sydney-west/cabramatta",
+                "checked": "2027-01-01"
               }
             ]
           }
@@ -1005,7 +1977,7 @@
     {
       "id": "haymarket",
       "nameEn": "Chinatown Haymarket",
-      "nameZh": "唐人街 Haymarket",
+      "nameZh": "中國城 Haymarket",
       "lat": -33.8795,
       "lng": 151.2053,
       "summaryEn": "Dumplings, late-night noodles and Asian groceries south of Town Hall.",

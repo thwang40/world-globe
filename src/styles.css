@@ -1768,6 +1768,18 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
 .city-guide-section { margin-bottom: 28px; }
 .city-guide-section h3 { margin: 0 0 10px; font-size: 18px; }
 .city-guide-p { margin: 0 0 10px; line-height: 1.55; }
+.city-guide-card-grid { display: grid; gap: 12px; margin: 12px 0 4px; }
+.city-guide-card {
+  padding: 12px 14px;
+  border: 1px solid #e4d9c8;
+  border-radius: 10px;
+  background: #fffdf8;
+}
+.city-guide-card-title { margin: 0 0 6px; font-size: 15px; }
+.city-guide-card-body { margin: 0; font-size: 14px; line-height: 1.5; }
+@media (min-width: 640px) {
+  .city-guide-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .city-guide-inline-link { color: #0f5c62; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .city-guide-link-date { color: #6e6256; font-size: 11px; margin-left: 2px; }
 .city-guide-figure { margin: 12px 0 0; }
