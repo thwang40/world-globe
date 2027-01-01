@@ -312,8 +312,8 @@ CIRCUITS = {
         "US",
         5.513,
         20,
-        "2:02.037 (Ai Ogura, 2026)",
-        "2:02.037（2026年 Ai Ogura）",
+        "—",
+        "—",
         2013,
         2012,
         "Circuit of the Americas in Austin opened on 21 October 2012 as the first purpose-built Formula One track in the United States. MotoGP first raced the Motorcycle Grand Prix of the Americas here in 2013.",
@@ -626,6 +626,25 @@ CIRCUITS = {
         "切斯特里卡多托爾莫賽道於1999年9月19日啟用，以兩屆世界冠軍里卡多·托爾莫命名。此地自1999年起舉辦瓦倫西亞自治區摩托車大獎賽，通常作為賽季最終站。",
     ),
 }
+
+from motogp_lap_records import VERIFIED_RACE_LAPS  # noqa: E402
+
+
+def _apply_verified_lap_records():
+    keep_literal = {"motogp-circ-buenos-aires", "motogp-circ-adelaide"}
+    for cid, circ in CIRCUITS.items():
+        if cid in VERIFIED_RACE_LAPS:
+            lr, lr_zh, url = VERIFIED_RACE_LAPS[cid]
+            circ["lapRecord"] = lr
+            circ["lapRecordZh"] = lr_zh
+            circ["lapRecordSource"] = url
+        elif cid not in keep_literal:
+            circ["lapRecord"] = "—"
+            circ["lapRecordZh"] = "—"
+            circ.pop("lapRecordSource", None)
+
+
+_apply_verified_lap_records()
 
 BASES = {
     "motogp-base-ducati": {

@@ -21,11 +21,15 @@
     {
       "text": "2027 French Grand Prix is Round 7 on 16 May",
       "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    },
+    {
+      "text": "MotoGP best race lap 1:31.107 Enea Bastianini, 2024",
+      "url": "https://www.motogp.com/en/news/2024/02/11/grand-prix-de-france/489642"
     }
   ],
   "sections": {
     "history": {
-      "en": "The Bugatti Circuit at Le Mans was constructed in 1965 as a permanent short course beside the Circuit de la Sarthe. It is named after Ettore Bugatti, whose factory stood in nearby Molsheim. The French motorcycle Grand Prix first ran here in 1969 and has been a continuous MotoGP fixture since 2000. Round 7 of 2027 is dated 16 May.",
+      "en": "The Bugatti Circuit at Le Mans was constructed in 1965 as a permanent short course beside the Circuit de la Sarthe. It is named after Ettore Bugatti, whose factory stood in nearby Molsheim. The French motorcycle Grand Prix first ran here in 1969 and has been a continuous MotoGP fixture since 2000.",
       "zh": "利曼布加迪賽道於1965年建成，是薩爾特賽道旁的永久短道。名稱來自工廠位於鄰近莫爾塞姆的埃託雷·布加迪。法國摩托車大獎賽於1969年首次在此舉行，自2000年起成為MotoGP連續分站"
     },
     "architecture": {
@@ -33,8 +37,8 @@
       "zh": "摩托車配置列為全長4.185公里、14個彎道。布加迪賽道與利曼24小時耐力賽共用維修區、圍場與登祿普橋，場地在五月摩托車人潮與六月耐力賽週之間切換。"
     },
     "moments": {
-      "en": "Enea Bastianini set a MotoGP race lap of 1:31.107 in 2024. French riders and manufacturers treat Le Mans as a home crowd round even though the premier class now starts the European swing after Jerez.",
-      "zh": "埃內亞·巴斯蒂亞尼尼在2024年寫下1:31.107的MotoGP單圈。即使頂級組現在於赫雷斯之後才進入歐洲賽段，法國車手與廠隊仍把利曼視為主場觀眾分站。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
       "en": "The Automobile Club de l'Ouest owns the Le Mans site. MotoGP uses only the Bugatti loop; the public-road sections of the Sarthe circuit stay closed except for the June endurance classic.",

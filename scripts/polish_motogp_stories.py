@@ -17,6 +17,8 @@ ZH_STRIP = [
 ]
 
 EN_STRIP = [
+    re.compile(r" Round \d+ of 2027 is dated [^.]*\.", re.I),
+    re.compile(r" The 2027 [^.]* is Round \d+ on \d+ [A-Za-z]+\.", re.I),
     re.compile(
         r"( stays)? for Round \d+ of 2027 on \d+ [A-Za-z]+\.",
         re.I,

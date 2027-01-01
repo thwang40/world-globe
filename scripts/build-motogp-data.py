@@ -101,6 +101,7 @@ def build_payload():
             "corners": circ["corners"],
             "lapRecord": circ["lapRecord"],
             "lapRecordZh": circ["lapRecordZh"],
+            "lapRecordSource": circ.get("lapRecordSource"),
             "firstGp": circ["firstGp"],
             "teamIds": [],
         }
@@ -137,6 +138,18 @@ def build_payload():
     }
 
 
+def assert_lap_record_sources(cal_stadiums):
+    for rec in cal_stadiums:
+        lr = rec.get("lapRecord") or ""
+        src = rec.get("lapRecordSource")
+        if str(lr).startswith("—") or "Not yet" in lr or "尚未" in str(rec.get("lapRecordZh") or ""):
+            if src:
+                raise SystemExit(f"{rec['id']} must not have lapRecordSource without a published lap time")
+            continue
+        if not src or not str(src).startswith("https://www.motogp.com/"):
+            raise SystemExit(f"{rec['id']} lap record requires motogp.com source URL")
+
+
 def assert_official_calendar(cal_teams):
     for race in cal_teams:
         expected = OFFICIAL_RACE_SUNDAYS.get(race["round"])
@@ -162,6 +175,7 @@ def assert_counts(payload):
         raise SystemExit(f"expected {EXPECTED_TEAMS} teams, got {len(team_entries)}")
     if len(cal_stadiums) != EXPECTED_CIRCUITS:
         raise SystemExit(f"expected {EXPECTED_CIRCUITS} circuits, got {len(cal_stadiums)}")
+    assert_lap_record_sources(cal_stadiums)
     if len(bases) != EXPECTED_BASES:
         raise SystemExit(f"expected {EXPECTED_BASES} team bases, got {len(bases)}")
     rounds = sorted(t["round"] for t in cal_teams)

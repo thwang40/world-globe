@@ -532,10 +532,14 @@ function f1FactsHtml(stadium, teams) {
     }
   }
   if (stadium.league === "Calendar") {
+    const lapLabel = zh() ? stadium.lapRecordZh || stadium.lapRecord : stadium.lapRecord;
+    const lapSrc = stadium.lapRecordSource
+      ? ` <a href="${escapeHtml(stadium.lapRecordSource)}" target="_blank" rel="noopener noreferrer">${escapeHtml(tx("source"))}</a>`
+      : "";
     rows.push(
       `<div><dt>${escapeHtml(tx("length"))}</dt><dd>${escapeHtml(`${stadium.lengthKm} ${tx("km")}`)}</dd></div>`,
       `<div><dt>${escapeHtml(tx("corners"))}</dt><dd>${escapeHtml(String(stadium.corners))}</dd></div>`,
-      `<div><dt>${escapeHtml(tx("lapRecord"))}</dt><dd>${escapeHtml(zh() ? stadium.lapRecordZh || stadium.lapRecord : stadium.lapRecord)}</dd></div>`,
+      `<div><dt>${escapeHtml(tx("lapRecord"))}</dt><dd>${escapeHtml(lapLabel)}${lapSrc}</dd></div>`,
       `<div><dt>${escapeHtml(tx("firstGp"))}</dt><dd>${escapeHtml(String(stadium.firstGp || stadium.opened))}</dd></div>`,
     );
   } else {
