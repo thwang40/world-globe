@@ -1,0 +1,1099 @@
+{
+  "season": "2026–27",
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_National_Hockey_League_arenas"
+  ],
+  "teams": [
+    {
+      "id": "nhl-boston-bruins",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Boston Bruins",
+      "nameZh": "棕熊",
+      "stadiumId": "nhl-std-td-garden"
+    },
+    {
+      "id": "nhl-buffalo-sabres",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Buffalo Sabres",
+      "nameZh": "軍刀",
+      "stadiumId": "nhl-std-keybank-center"
+    },
+    {
+      "id": "nhl-detroit-red-wings",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Detroit Red Wings",
+      "nameZh": "紅翼",
+      "stadiumId": "nhl-std-little-caesars-arena"
+    },
+    {
+      "id": "nhl-florida-panthers",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Florida Panthers",
+      "nameZh": "美洲豹",
+      "stadiumId": "nhl-std-amerant-bank-arena"
+    },
+    {
+      "id": "nhl-montreal-canadiens",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Montreal Canadiens",
+      "nameZh": "加拿大人",
+      "stadiumId": "nhl-std-bell-centre"
+    },
+    {
+      "id": "nhl-ottawa-senators",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Ottawa Senators",
+      "nameZh": "參議員",
+      "stadiumId": "nhl-std-canadian-tire-centre"
+    },
+    {
+      "id": "nhl-tampa-bay-lightning",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Tampa Bay Lightning",
+      "nameZh": "坦帕灣雷電",
+      "stadiumId": "nhl-std-amalie-arena"
+    },
+    {
+      "id": "nhl-toronto-maple-leafs",
+      "league": "NHL",
+      "conference": "Atlantic",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Toronto Maple Leafs",
+      "nameZh": "楓葉",
+      "stadiumId": "nhl-std-scotiabank-arena"
+    },
+    {
+      "id": "nhl-carolina-hurricanes",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Carolina Hurricanes",
+      "nameZh": "風暴",
+      "stadiumId": "nhl-std-lenovo-center"
+    },
+    {
+      "id": "nhl-columbus-blue-jackets",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Columbus Blue Jackets",
+      "nameZh": "藍衣",
+      "stadiumId": "nhl-std-nationwide-arena"
+    },
+    {
+      "id": "nhl-new-jersey-devils",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "New Jersey Devils",
+      "nameZh": "魔鬼",
+      "stadiumId": "nhl-std-prudential-center"
+    },
+    {
+      "id": "nhl-new-york-islanders",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "New York Islanders",
+      "nameZh": "島人",
+      "stadiumId": "nhl-std-ubs-arena"
+    },
+    {
+      "id": "nhl-new-york-rangers",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "New York Rangers",
+      "nameZh": "遊騎兵",
+      "stadiumId": "nhl-std-madison-square-garden"
+    },
+    {
+      "id": "nhl-philadelphia-flyers",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Philadelphia Flyers",
+      "nameZh": "飛人",
+      "stadiumId": "nhl-std-wells-fargo-center"
+    },
+    {
+      "id": "nhl-pittsburgh-penguins",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Pittsburgh Penguins",
+      "nameZh": "企鵝",
+      "stadiumId": "nhl-std-ppg-paints-arena"
+    },
+    {
+      "id": "nhl-washington-capitals",
+      "league": "NHL",
+      "conference": "Metropolitan",
+      "filterTags": [
+        "Eastern"
+      ],
+      "name": "Washington Capitals",
+      "nameZh": "首都人",
+      "stadiumId": "nhl-std-capital-one-arena"
+    },
+    {
+      "id": "nhl-chicago-blackhawks",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Chicago Blackhawks",
+      "nameZh": "黑鷹",
+      "stadiumId": "nhl-std-united-center"
+    },
+    {
+      "id": "nhl-colorado-avalanche",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Colorado Avalanche",
+      "nameZh": "雪崩",
+      "stadiumId": "nhl-std-ball-arena"
+    },
+    {
+      "id": "nhl-dallas-stars",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Dallas Stars",
+      "nameZh": "星隊",
+      "stadiumId": "nhl-std-american-airlines-center"
+    },
+    {
+      "id": "nhl-minnesota-wild",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Minnesota Wild",
+      "nameZh": "荒野",
+      "stadiumId": "nhl-std-xcel-energy-center"
+    },
+    {
+      "id": "nhl-nashville-predators",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Nashville Predators",
+      "nameZh": "掠奪者",
+      "stadiumId": "nhl-std-bridgestone-arena"
+    },
+    {
+      "id": "nhl-st-louis-blues",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "St. Louis Blues",
+      "nameZh": "藍調",
+      "stadiumId": "nhl-std-enterprise-center"
+    },
+    {
+      "id": "nhl-utah-mammoth",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Utah Mammoth",
+      "nameZh": "猛獁",
+      "stadiumId": "nhl-std-delta-center"
+    },
+    {
+      "id": "nhl-winnipeg-jets",
+      "league": "NHL",
+      "conference": "Central",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Winnipeg Jets",
+      "nameZh": "噴射機",
+      "stadiumId": "nhl-std-canada-life-centre"
+    },
+    {
+      "id": "nhl-anaheim-ducks",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Anaheim Ducks",
+      "nameZh": "鴨",
+      "stadiumId": "nhl-std-honda-center"
+    },
+    {
+      "id": "nhl-calgary-flames",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Calgary Flames",
+      "nameZh": "火焰",
+      "stadiumId": "nhl-std-scotiabank-saddledome"
+    },
+    {
+      "id": "nhl-edmonton-oilers",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Edmonton Oilers",
+      "nameZh": "油人",
+      "stadiumId": "nhl-std-rogers-place"
+    },
+    {
+      "id": "nhl-los-angeles-kings",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Los Angeles Kings",
+      "nameZh": "國王",
+      "stadiumId": "nhl-std-crypto-com-arena"
+    },
+    {
+      "id": "nhl-san-jose-sharks",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "San Jose Sharks",
+      "nameZh": "鯊魚",
+      "stadiumId": "nhl-std-sap-center"
+    },
+    {
+      "id": "nhl-seattle-kraken",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Seattle Kraken",
+      "nameZh": "海怪",
+      "stadiumId": "nhl-std-climate-pledge-arena"
+    },
+    {
+      "id": "nhl-vancouver-canucks",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Vancouver Canucks",
+      "nameZh": "加人",
+      "stadiumId": "nhl-std-rogers-arena"
+    },
+    {
+      "id": "nhl-vegas-golden-knights",
+      "league": "NHL",
+      "conference": "Pacific",
+      "filterTags": [
+        "Western"
+      ],
+      "name": "Vegas Golden Knights",
+      "nameZh": "黃金騎士",
+      "stadiumId": "nhl-std-t-mobile-arena"
+    }
+  ],
+  "stadiums": [
+    {
+      "id": "nhl-std-amerant-bank-arena",
+      "league": "NHL",
+      "name": "Amerant Bank Arena",
+      "nameZh": "Amerant Bank體育館",
+      "city": "Sunrise",
+      "cityZh": "日出市",
+      "country": "US",
+      "lat": 26.1584,
+      "lng": -80.3256,
+      "opened": 1998,
+      "capacity": 19250,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Amerant Bank Arena sits in Sunrise west of Fort Lauderdale with steep bowl seating that keeps Florida Panthers crowds loud. The arena opened in 1998 as the National Car Rental Center.",
+      "introZh": "Amerant Bank體育館坐落勞德代爾堡西側日出市，陡峭碗型看台讓美洲豹主場氣勢逼人。1998 年以 National Car Rental Center 之名啟用。",
+      "wiki": "Amerant Bank Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amerant_Bank_Arena",
+      "teamIds": [
+        "nhl-florida-panthers"
+      ]
+    },
+    {
+      "id": "nhl-std-amalie-arena",
+      "league": "NHL",
+      "name": "Amalie Arena",
+      "nameZh": "Amalie體育館",
+      "city": "Tampa",
+      "cityZh": "坦帕",
+      "country": "US",
+      "lat": 27.9425,
+      "lng": -82.4519,
+      "opened": 1996,
+      "capacity": 19092,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Amalie Arena anchors Tampa's Channelside district with lightning-bolt motifs and one of the NHL's loudest home atmospheres. It opened in 1996 as the Ice Palace for the Lightning.",
+      "introZh": "Amalie體育館位於坦帕 Channelside 區，閃電意象與聯盟最吵的主場氛圍之一聞名。1996 年以 Ice Palace 之名為閃電隊啟用。",
+      "wiki": "Amalie Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amalie_Arena",
+      "teamIds": [
+        "nhl-tampa-bay-lightning"
+      ]
+    },
+    {
+      "id": "nhl-std-american-airlines-center",
+      "league": "NHL",
+      "name": "American Airlines Center",
+      "nameZh": "美國航空中心",
+      "city": "Dallas",
+      "cityZh": "達拉斯",
+      "country": "US",
+      "lat": 32.7905,
+      "lng": -96.8103,
+      "opened": 2001,
+      "capacity": 18532,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "American Airlines Center pairs the Stars with the NBA Mavericks in Dallas's Victory Park arena district. The building opened in 2001 as a downtown replacement for older suburban rinks.",
+      "introZh": "美國航空中心讓星隊與 NBA 獨行俠共用達拉斯 Victory Park 館區。2001 年啟用，取代市郊舊冰場成為市中心主場。",
+      "wiki": "American Airlines Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Airlines_Center",
+      "teamIds": [
+        "nhl-dallas-stars"
+      ]
+    },
+    {
+      "id": "nhl-std-ball-arena",
+      "league": "NHL",
+      "name": "Ball Arena",
+      "nameZh": "Ball體育館",
+      "city": "Denver",
+      "cityZh": "丹佛",
+      "country": "US",
+      "lat": 39.7487,
+      "lng": -105.0077,
+      "opened": 1999,
+      "capacity": 18075,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Ball Arena crowns Denver's Pepsi Center site with Rocky Mountain views from upper tiers and a steep lower bowl for Avalanche games. The venue opened in 1999 as Pepsi Center.",
+      "introZh": "Ball體育館聳立丹佛，上層看台可望洛磯山脈，下層碗型看台讓雪崩主場視野緊湊。1999 年以 Pepsi Center 之名啟用。",
+      "wiki": "Ball Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ball_Arena",
+      "teamIds": [
+        "nhl-colorado-avalanche"
+      ]
+    },
+    {
+      "id": "nhl-std-bell-centre",
+      "league": "NHL",
+      "name": "Bell Centre",
+      "nameZh": "貝爾中心",
+      "city": "Montreal",
+      "cityZh": "蒙特婁",
+      "country": "CA",
+      "lat": 45.4961,
+      "lng": -73.5694,
+      "opened": 1996,
+      "capacity": 21302,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Bell Centre is the NHL's largest-capacity rink, ringing downtown Montreal with Canadiens banners and bilingual crowds. It opened in 1996 as the Molson Centre.",
+      "introZh": "貝爾中心是聯盟容量最大的冰場，環繞蒙特婁市中心，加拿大人隊旗幟與雙語球迷聲勢浩大。1996 年以 Molson Centre 之名啟用。",
+      "wiki": "Bell Centre",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bell_Centre",
+      "teamIds": [
+        "nhl-montreal-canadiens"
+      ]
+    },
+    {
+      "id": "nhl-std-bridgestone-arena",
+      "league": "NHL",
+      "name": "Bridgestone Arena",
+      "nameZh": "Bridgestone體育館",
+      "city": "Nashville",
+      "cityZh": "納什維爾",
+      "country": "US",
+      "lat": 36.1592,
+      "lng": -86.7785,
+      "opened": 1996,
+      "capacity": 17113,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Bridgestone Arena sits on Broadway in downtown Nashville, where Predators fans turn hockey nights into live-music block parties. It opened in 1996 as the Nashville Arena.",
+      "introZh": "Bridgestone體育館位於納什維爾市中心百老匯，掠奪者球迷把冰球夜變成音樂派對。1996 年以 Nashville Arena 之名啟用。",
+      "wiki": "Bridgestone Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bridgestone_Arena",
+      "teamIds": [
+        "nhl-nashville-predators"
+      ]
+    },
+    {
+      "id": "nhl-std-canada-life-centre",
+      "league": "NHL",
+      "name": "Canada Life Centre",
+      "nameZh": "Canada Life中心",
+      "city": "Winnipeg",
+      "cityZh": "溫尼伯",
+      "country": "CA",
+      "lat": 49.8928,
+      "lng": -97.1436,
+      "opened": 2004,
+      "capacity": 15294,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Canada Life Centre returned the Jets to Winnipeg with a compact downtown bowl steps from the Forks. The arena opened in 2004 as the MTS Centre.",
+      "introZh": "Canada Life中心以緊湊的市中心碗型館讓噴射機回到溫尼伯，距 Forks 市場僅幾步。2004 年以 MTS Centre 之名啟用。",
+      "wiki": "Canada Life Centre",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Canada_Life_Centre",
+      "teamIds": [
+        "nhl-winnipeg-jets"
+      ]
+    },
+    {
+      "id": "nhl-std-canadian-tire-centre",
+      "league": "NHL",
+      "name": "Canadian Tire Centre",
+      "nameZh": "Canadian Tire中心",
+      "city": "Ottawa",
+      "cityZh": "渥太華",
+      "country": "CA",
+      "lat": 45.2969,
+      "lng": -75.9272,
+      "opened": 1996,
+      "capacity": 18652,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Canadian Tire Centre spans Kanata west of Ottawa with wide concourses built for Senators playoff runs. It opened in 1996 as the Palladium.",
+      "introZh": "Canadian Tire中心位於渥太華西側卡納塔，寬敞環廊為參議員季後賽人潮而建。1996 年以 Palladium 之名啟用。",
+      "wiki": "Canadian Tire Centre",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Canadian_Tire_Centre",
+      "teamIds": [
+        "nhl-ottawa-senators"
+      ]
+    },
+    {
+      "id": "nhl-std-capital-one-arena",
+      "league": "NHL",
+      "name": "Capital One Arena",
+      "nameZh": "Capital One體育館",
+      "city": "Washington",
+      "cityZh": "華盛頓",
+      "country": "US",
+      "lat": 38.8981,
+      "lng": -77.0209,
+      "opened": 1997,
+      "capacity": 18573,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Capital One Arena anchors Washington's Gallery Place with the Capitals and Wizards sharing a Chinatown rink. The venue opened in 1997 as the MCI Center.",
+      "introZh": "Capital One體育館是華盛頓 Gallery Place 核心，首都人與巫師共用中國城冰球館。1997 年以 MCI Center 之名啟用。",
+      "wiki": "Capital One Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Capital_One_Arena",
+      "teamIds": [
+        "nhl-washington-capitals"
+      ]
+    },
+    {
+      "id": "nhl-std-climate-pledge-arena",
+      "league": "NHL",
+      "name": "Climate Pledge Arena",
+      "nameZh": "氣候宣言體育館",
+      "city": "Seattle",
+      "cityZh": "西雅圖",
+      "country": "US",
+      "lat": 47.622,
+      "lng": -122.354,
+      "opened": 2021,
+      "capacity": 17100,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Climate Pledge Arena preserves the Seattle Center Coliseum roof while rebuilding the bowl beneath for the Kraken's NHL debut. The arena opened in 2021 after a sweeping renovation.",
+      "introZh": "氣候宣言體育館保留西雅圖中心 Coliseum 屋頂，在下方重建看台迎接海怪入盟。2021 年經大翻新後啟用。",
+      "wiki": "Climate Pledge Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Climate_Pledge_Arena",
+      "teamIds": [
+        "nhl-seattle-kraken"
+      ]
+    },
+    {
+      "id": "nhl-std-crypto-com-arena",
+      "league": "NHL",
+      "name": "Crypto.com Arena",
+      "nameZh": "Crypto.com體育館",
+      "city": "Los Angeles",
+      "cityZh": "洛杉磯",
+      "country": "US",
+      "lat": 34.043,
+      "lng": -118.2673,
+      "opened": 1999,
+      "capacity": 18230,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Crypto.com Arena packs LA Live with Kings banners beside Lakers and Clippers basketball in downtown Los Angeles. It opened in 1999 as Staples Center.",
+      "introZh": "Crypto.com體育館位於洛杉磯市中心 LA Live，國王旗幟與湖人、快艇籃球共館。1999 年以 Staples Center 之名啟用。",
+      "wiki": "Crypto.com Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Crypto.com_Arena",
+      "teamIds": [
+        "nhl-los-angeles-kings"
+      ]
+    },
+    {
+      "id": "nhl-std-delta-center",
+      "league": "NHL",
+      "name": "Delta Center",
+      "nameZh": "Delta中心",
+      "city": "Salt Lake City",
+      "cityZh": "鹽湖城",
+      "country": "US",
+      "lat": 40.7683,
+      "lng": -111.9011,
+      "opened": 1991,
+      "capacity": 16400,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Delta Center is a downtown Salt Lake City arena renovated for NHL-sized ice after years as an NBA-only home. NHL hockey arrived here in 2024 when Utah's club relocated from Arizona.",
+      "introZh": "Delta中心是鹽湖城市中心體育館，在多年僅辦 NBA 後改裝成 NHL 冰面。2024 年猶他球隊自亞利桑那遷入後開始承辦冰球。",
+      "wiki": "Delta Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Delta_Center",
+      "teamIds": [
+        "nhl-utah-mammoth"
+      ],
+      "eventHereSince": 2024
+    },
+    {
+      "id": "nhl-std-enterprise-center",
+      "league": "NHL",
+      "name": "Enterprise Center",
+      "nameZh": "Enterprise中心",
+      "city": "St. Louis",
+      "cityZh": "聖路易",
+      "country": "US",
+      "lat": 38.6268,
+      "lng": -90.2026,
+      "opened": 1994,
+      "capacity": 18096,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Enterprise Center overlooks downtown St. Louis with a steep lower bowl that amplifies Blues goal horns. It opened in 1994 as the Kiel Center.",
+      "introZh": "Enterprise中心俯瞰聖路易市中心，陡峭下層看台讓藍調進球喇叭格外震耳。1994 年以 Kiel Center 之名啟用。",
+      "wiki": "Enterprise Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Enterprise_Center",
+      "teamIds": [
+        "nhl-st-louis-blues"
+      ]
+    },
+    {
+      "id": "nhl-std-honda-center",
+      "league": "NHL",
+      "name": "Honda Center",
+      "nameZh": "Honda中心",
+      "city": "Anaheim",
+      "cityZh": "安那罕",
+      "country": "US",
+      "lat": 33.8078,
+      "lng": -117.8765,
+      "opened": 1993,
+      "capacity": 17174,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Honda Center anchors Orange County with the Ducks' nesting-duck logo on the exterior and a compact NHL bowl. The arena opened in 1993 as the Arrowhead Pond.",
+      "introZh": "Honda中心是橙縣地標，外牆鴨巢標誌與緊湊冰球看台辨識度高。1993 年以 Arrowhead Pond 之名啟用。",
+      "wiki": "Honda Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honda_Center",
+      "teamIds": [
+        "nhl-anaheim-ducks"
+      ]
+    },
+    {
+      "id": "nhl-std-keybank-center",
+      "league": "NHL",
+      "name": "KeyBank Center",
+      "nameZh": "KeyBank中心",
+      "city": "Buffalo",
+      "cityZh": "水牛城",
+      "country": "US",
+      "lat": 42.875,
+      "lng": -78.8764,
+      "opened": 1996,
+      "capacity": 19070,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "KeyBank Center fills Buffalo's waterfront district with passionate Sabres crowds in a loud lakeside bowl. The venue opened in 1996 as Marine Midland Arena.",
+      "introZh": "KeyBank中心坐落水牛城水濱，軍刀球迷的聲浪在湖畔碗型館迴盪。1996 年以 Marine Midland Arena 之名啟用。",
+      "wiki": "KeyBank Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/KeyBank_Center",
+      "teamIds": [
+        "nhl-buffalo-sabres"
+      ]
+    },
+    {
+      "id": "nhl-std-lenovo-center",
+      "league": "NHL",
+      "name": "Lenovo Center",
+      "nameZh": "Lenovo中心",
+      "city": "Raleigh",
+      "cityZh": "羅里",
+      "country": "US",
+      "lat": 35.8033,
+      "lng": -78.7222,
+      "opened": 1999,
+      "capacity": 18680,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Lenovo Center brings Hurricanes crowds into Research Triangle Park with a loud north-end student section. It opened in 1999 as Raleigh Entertainment and Sports Arena.",
+      "introZh": "Lenovo中心位於研究三角園區，北端學生看台讓風暴主場聲浪驚人。1999 年以 Raleigh Entertainment and Sports Arena 之名啟用。",
+      "wiki": "Lenovo Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lenovo_Center",
+      "teamIds": [
+        "nhl-carolina-hurricanes"
+      ]
+    },
+    {
+      "id": "nhl-std-little-caesars-arena",
+      "league": "NHL",
+      "name": "Little Caesars Arena",
+      "nameZh": "Little Caesars體育館",
+      "city": "Detroit",
+      "cityZh": "底特律",
+      "country": "US",
+      "lat": 42.3411,
+      "lng": -83.0553,
+      "opened": 2017,
+      "capacity": 19515,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Little Caesars Arena pairs the Red Wings with the Pistons in Detroit's redeveloped Midtown arena district. The building opened in 2017, ending decades at the previous downtown rink.",
+      "introZh": "Little Caesars體育館讓紅翼與活塞共用底特律中城新館區。2017 年啟用，結束在前一座市中心冰場的長年主場歲月。",
+      "wiki": "Little Caesars Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Little_Caesars_Arena",
+      "teamIds": [
+        "nhl-detroit-red-wings"
+      ]
+    },
+    {
+      "id": "nhl-std-madison-square-garden",
+      "league": "NHL",
+      "name": "Madison Square Garden",
+      "nameZh": "麥迪遜廣場花園",
+      "city": "New York",
+      "cityZh": "紐約",
+      "country": "US",
+      "lat": 40.7505,
+      "lng": -73.9934,
+      "opened": 1968,
+      "capacity": 18006,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Madison Square Garden sits above Penn Station in Midtown Manhattan, the Rangers' cathedral with championship banners circling the ice. The current arena opened in 1968 as the fourth Garden on the site.",
+      "introZh": "麥迪遜廣場花園位於曼哈頓中城賓州車站上方，遊騎兵冠軍旗幟環繞冰面如大教堂。現址第四座花園於 1968 年啟用。",
+      "wiki": "Madison Square Garden",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+      "teamIds": [
+        "nhl-new-york-rangers"
+      ]
+    },
+    {
+      "id": "nhl-std-nationwide-arena",
+      "league": "NHL",
+      "name": "Nationwide Arena",
+      "nameZh": "Nationwide體育館",
+      "city": "Columbus",
+      "cityZh": "哥倫布",
+      "country": "US",
+      "lat": 39.9692,
+      "lng": -83.0061,
+      "opened": 2000,
+      "capacity": 18144,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Nationwide Arena anchors Columbus's Arena District with the Blue Jackets and concert traffic spilling onto brick streets. It opened in 2000 as the club's first permanent home.",
+      "introZh": "Nationwide體育館是哥倫布 Arena 區核心，藍衣主場與演唱會人潮湧上街磚路。2000 年啟用作為球隊首座永久主場。",
+      "wiki": "Nationwide Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nationwide_Arena",
+      "teamIds": [
+        "nhl-columbus-blue-jackets"
+      ]
+    },
+    {
+      "id": "nhl-std-ppg-paints-arena",
+      "league": "NHL",
+      "name": "PPG Paints Arena",
+      "nameZh": "PPG Paints體育館",
+      "city": "Pittsburgh",
+      "cityZh": "匹茲堡",
+      "country": "US",
+      "lat": 40.4395,
+      "lng": -79.9892,
+      "opened": 2010,
+      "capacity": 18387,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "PPG Paints Arena replaced the Igloo on Pittsburgh's Golden Triangle with a glass facade reflecting the three rivers. It opened in 2010 as the Penguins' new downtown home.",
+      "introZh": "PPG Paints體育館以玻璃外牆倒映匹茲堡三河，接替圓頂球場成為企鵝新址。2010 年啟用。",
+      "wiki": "PPG Paints Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/PPG_Paints_Arena",
+      "teamIds": [
+        "nhl-pittsburgh-penguins"
+      ]
+    },
+    {
+      "id": "nhl-std-prudential-center",
+      "league": "NHL",
+      "name": "Prudential Center",
+      "nameZh": "Prudential中心",
+      "city": "Newark",
+      "cityZh": "紐瓦克",
+      "country": "US",
+      "lat": 40.7336,
+      "lng": -74.1711,
+      "opened": 2007,
+      "capacity": 16514,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Prudential Center brought the Devils back to Newark with a rock-themed exterior and a rail-linked downtown site. The arena opened in 2007 after the club left the Meadowlands.",
+      "introZh": "Prudential中心以搖滾外觀把魔鬼帶回紐瓦克市中心，緊鄰鐵路交通。2007 年啟用，球隊告別 Meadowlands。",
+      "wiki": "Prudential Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Prudential_Center",
+      "teamIds": [
+        "nhl-new-jersey-devils"
+      ]
+    },
+    {
+      "id": "nhl-std-rogers-arena",
+      "league": "NHL",
+      "name": "Rogers Arena",
+      "nameZh": "Rogers體育館",
+      "city": "Vancouver",
+      "cityZh": "溫哥華",
+      "country": "CA",
+      "lat": 49.2778,
+      "lng": -123.1089,
+      "opened": 1995,
+      "capacity": 18910,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Rogers Arena crowns False Creek with retractable seating and Canucks crowds spilling to the seawall. It opened in 1995 as General Motors Place.",
+      "introZh": "Rogers體育館俯瞰福溪，可動看台與加人球迷人潮直達海堤。1995 年以 General Motors Place 之名啟用。",
+      "wiki": "Rogers Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rogers_Arena",
+      "teamIds": [
+        "nhl-vancouver-canucks"
+      ]
+    },
+    {
+      "id": "nhl-std-rogers-place",
+      "league": "NHL",
+      "name": "Rogers Place",
+      "nameZh": "Rogers Place體育館",
+      "city": "Edmonton",
+      "cityZh": "艾德蒙頓",
+      "country": "CA",
+      "lat": 53.5469,
+      "lng": -113.4964,
+      "opened": 2016,
+      "capacity": 18347,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Rogers Place anchors Edmonton's Ice District with a metallic canopy and the Oilers' orange wave inside. It opened in 2016 downtown, replacing the Oilers' former north-side arena.",
+      "introZh": "Rogers Place 以金屬天棚聳立艾德蒙頓 Ice District，館內橘色人浪為油人標誌。2016 年在市中心啟用，取代城北舊館。",
+      "wiki": "Rogers Place",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rogers_Place",
+      "teamIds": [
+        "nhl-edmonton-oilers"
+      ]
+    },
+    {
+      "id": "nhl-std-sap-center",
+      "league": "NHL",
+      "name": "SAP Center",
+      "nameZh": "SAP中心",
+      "city": "San Jose",
+      "cityZh": "聖荷西",
+      "country": "US",
+      "lat": 37.3326,
+      "lng": -121.901,
+      "opened": 1993,
+      "capacity": 17562,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "SAP Center is nicknamed the Shark Tank for its steep bowl and San Jose Sharks crowd noise south of the Bay. It opened in 1993 as San Jose Arena.",
+      "introZh": "SAP中心因陡峭看台與鯊魚球迷噪音被暱稱鯊魚缸，位於南灣聖荷西。1993 年以 San Jose Arena 之名啟用。",
+      "wiki": "SAP Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SAP_Center",
+      "teamIds": [
+        "nhl-san-jose-sharks"
+      ]
+    },
+    {
+      "id": "nhl-std-scotiabank-arena",
+      "league": "NHL",
+      "name": "Scotiabank Arena",
+      "nameZh": "豐銀行體育館",
+      "city": "Toronto",
+      "cityZh": "多倫多",
+      "country": "CA",
+      "lat": 43.6435,
+      "lng": -79.3791,
+      "opened": 1999,
+      "capacity": 18819,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Scotiabank Arena sits beside Union Station with Maple Leafs and Raptors banners over Lake Ontario breezes. It opened in 1999 as the Air Canada Centre.",
+      "introZh": "豐銀行體育館緊鄰聯合車站，楓葉與暴龍旗幟在安大略湖風中飄揚。1999 年以 Air Canada Centre 之名啟用。",
+      "wiki": "Scotiabank Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Scotiabank_Arena",
+      "teamIds": [
+        "nhl-toronto-maple-leafs"
+      ]
+    },
+    {
+      "id": "nhl-std-scotiabank-saddledome",
+      "league": "NHL",
+      "name": "Scotiabank Saddledome",
+      "nameZh": "豐銀行鞍形館",
+      "city": "Calgary",
+      "cityZh": "卡加利",
+      "country": "CA",
+      "lat": 51.0374,
+      "lng": -114.0519,
+      "opened": 1983,
+      "capacity": 19289,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Scotiabank Saddledome's saddle-shaped roof defines Calgary's Stampede grounds beside the Bow River. The arena opened in 1983 for the Flames and Olympic hockey.",
+      "introZh": "豐銀行鞍形館的鞍型屋頂是卡加利 Stampede 園區地標，鄰 Bow 河。1983 年為火焰與奧運冰球啟用。",
+      "wiki": "Scotiabank Saddledome",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome",
+      "teamIds": [
+        "nhl-calgary-flames"
+      ]
+    },
+    {
+      "id": "nhl-std-td-garden",
+      "league": "NHL",
+      "name": "TD Garden",
+      "nameZh": "TD花園",
+      "city": "Boston",
+      "cityZh": "波士頓",
+      "country": "US",
+      "lat": 42.3662,
+      "lng": -71.0621,
+      "opened": 1995,
+      "capacity": 17565,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "TD Garden spans the railroad tracks above Boston's North End with Bruins banners and Celtics parquet sharing the arena. It opened in 1995, replacing the Boston Garden nearby.",
+      "introZh": "TD花園橫跨波士頓北端鐵軌上方，棕熊與塞爾提克共用館內。1995 年啟用，接替附近的 Boston Garden。",
+      "wiki": "TD Garden",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/TD_Garden",
+      "teamIds": [
+        "nhl-boston-bruins"
+      ]
+    },
+    {
+      "id": "nhl-std-t-mobile-arena",
+      "league": "NHL",
+      "name": "T-Mobile Arena",
+      "nameZh": "T-Mobile體育館",
+      "city": "Las Vegas",
+      "cityZh": "拉斯維加斯",
+      "country": "US",
+      "lat": 36.1028,
+      "lng": -115.1783,
+      "opened": 2016,
+      "capacity": 17500,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "T-Mobile Arena brought NHL hockey to the Las Vegas Strip with gold-knight theming and a loud expansion crowd. It opened in 2016 as the Golden Knights' founding home.",
+      "introZh": "T-Mobile體育館把 NHL 帶上拉斯維加斯大道，黃金騎士主題與擴軍球迷聲勢驚人。2016 年啟用，成為黃金騎士創隊主場。",
+      "wiki": "T-Mobile Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/T-Mobile_Arena",
+      "teamIds": [
+        "nhl-vegas-golden-knights"
+      ]
+    },
+    {
+      "id": "nhl-std-ubs-arena",
+      "league": "NHL",
+      "name": "UBS Arena",
+      "nameZh": "UBS體育館",
+      "city": "Elmont",
+      "cityZh": "埃爾蒙特",
+      "country": "US",
+      "lat": 40.7115,
+      "lng": -73.726,
+      "opened": 2021,
+      "capacity": 17113,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "UBS Arena gave the Islanders a Belmont Park home with a rail link to New York City and a dedicated hockey bowl. It opened in 2021 as the club's long-term Long Island home.",
+      "introZh": "UBS體育館讓島人在 Belmont Park 擁有鐵路直達紐約的冰球專館。2021 年啟用，成為球隊長期主場。",
+      "wiki": "UBS Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/UBS_Arena",
+      "teamIds": [
+        "nhl-new-york-islanders"
+      ]
+    },
+    {
+      "id": "nhl-std-united-center",
+      "league": "NHL",
+      "name": "United Center",
+      "nameZh": "United Center",
+      "city": "Chicago",
+      "cityZh": "芝加哥",
+      "country": "US",
+      "lat": 41.8807,
+      "lng": -87.6742,
+      "opened": 1994,
+      "capacity": 19717,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "United Center's exterior statue overlooks a joint NHL and NBA bowl on Chicago's Near West Side. It opened in 1994 as home to the Blackhawks and Bulls.",
+      "introZh": "United Center 外側雕像俯瞰芝加哥西區，黑鷹與公牛共用碗型館。1994 年啟用作為兩隊主場。",
+      "wiki": "United Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/United_Center",
+      "teamIds": [
+        "nhl-chicago-blackhawks"
+      ]
+    },
+    {
+      "id": "nhl-std-wells-fargo-center",
+      "league": "NHL",
+      "name": "Wells Fargo Center",
+      "nameZh": "富國銀行中心",
+      "city": "Philadelphia",
+      "cityZh": "費城",
+      "country": "US",
+      "lat": 39.9012,
+      "lng": -75.172,
+      "opened": 1996,
+      "capacity": 19537,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Wells Fargo Center packs South Philadelphia sports complex with Flyers and 76ers crowds under one roof. It opened in 1996 as the CoreStates Center.",
+      "introZh": "富國銀行中心在南費城體育園區匯聚飛人與七六人球迷。1996 年以 CoreStates Center 之名啟用。",
+      "wiki": "Wells Fargo Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wells_Fargo_Center",
+      "teamIds": [
+        "nhl-philadelphia-flyers"
+      ]
+    },
+    {
+      "id": "nhl-std-xcel-energy-center",
+      "league": "NHL",
+      "name": "Xcel Energy Center",
+      "nameZh": "Xcel Energy中心",
+      "city": "Saint Paul",
+      "cityZh": "聖保羅",
+      "country": "US",
+      "lat": 44.9448,
+      "lng": -93.1011,
+      "opened": 2000,
+      "capacity": 17954,
+      "surface": "ice",
+      "roof": "dome",
+      "introEn": "Xcel Energy Center anchors downtown Saint Paul across the river from Minneapolis with Wild green jerseys filling the seats. It opened in 2000 as Minnesota's first modern NHL barn.",
+      "introZh": "Xcel Energy中心聳立聖保羅市中心，對岸即明尼阿波利斯，荒野綠色球衣座無虛席。2000 年啟用，成為明尼蘇達首座現代 NHL 冰場。",
+      "wiki": "Xcel Energy Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xcel_Energy_Center",
+      "teamIds": [
+        "nhl-minnesota-wild"
+      ]
+    }
+  ]
+}
