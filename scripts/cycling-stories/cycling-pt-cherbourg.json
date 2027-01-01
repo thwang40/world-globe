@@ -1,0 +1,47 @@
+{
+  "stadiumId": "cycling-pt-cherbourg",
+  "nameZh": "瑟堡",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Cherbourg-en-Cotentin hosts rest day 1 on 5 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 4 is 171 km and starts and finishes in Cherbourg",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 4 is listed as hilly",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The 2027 Tour has three rest days",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Cherbourg-en-Cotentin is the first French host of the 2027 Tour after the British start. The official route places rest day 1 here on Monday 5 July, then stage 4 on Tuesday 6 July. Cherbourg-en-Cotentin hosts the first rest day on 5 July 2027, then stage 4 on 6 July. Stage 4 is a 171 km hilly loop that starts and finishes in the city. Stage 4 is a 171 km hilly loop that starts and finishes in Cherbourg-en-Cotentin. ASO's 2027 route visits nine French regions. Cherbourg is the transfer point that brings the race back to Normandy after Wales. The Cotentin loop is the first road stage on French soil in 2027. It follows three British stages and precedes the Pontorson–Plumelec stage on 7 July.",
+      "zh": "瑟堡是2027年環法在英國出發後的第一個法國地主。賽段第一個休息日排在7月5日星期一，第四站則在7月6日星期二。瑟堡於2027年7月5日舉辦第一個休息日，7月6日再舉行第四站。第四站是丘陵賽段，171公里，起終點都在本市。第四站是171公里丘陵繞圈，起終點都在瑟堡。主辦單位的2027路線走訪法國九個大區。瑟堡是賽事離開威爾斯後回到諾曼第的轉場點。科唐坦繞圈是2027年在法國本土的第一個公路賽段。它接在三個英國賽段之後，下一站是7月7日的蓬托松至普呂梅萊克。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

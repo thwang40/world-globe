@@ -1,0 +1,49 @@
+{
+  "stadiumId": "cycling-pt-madrid",
+  "nameZh": "馬德里",
+  "sources": [
+    "https://www.marca.com/ciclismo/vuelta-espana/2026/09/13/guillen-confirma-avanzado-marca-lavuelta-27-saldra-galicia.html",
+    "https://www.cyclingnews.com/pro-cycling/racing/vuelta-a-espana-grand-depart-returns-to-home-soil-with-start-in-galicia-in-2027/",
+    "https://www.lavuelta.es/en/news/2026/la-vuelta-27-route-presentation/72090"
+  ],
+  "claims": [
+    {
+      "text": "La Vuelta 2027 finishes on 26 September",
+      "url": "https://www.lavuelta.es/en/news/2026/la-vuelta-27-route-presentation/72090"
+    },
+    {
+      "text": "Javier Guillén said the race will finish in Madrid",
+      "url": "https://www.marca.com/ciclismo/vuelta-espana/2026/09/13/guillen-confirma-avanzado-marca-lavuelta-27-saldra-galicia.html"
+    },
+    {
+      "text": "Cyclingnews also reported a Madrid finish",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/vuelta-a-espana-grand-depart-returns-to-home-soil-with-start-in-galicia-in-2027/"
+    },
+    {
+      "text": "The full stage list is due on 14 January 2027",
+      "url": "https://www.lavuelta.es/en/news/2026/la-vuelta-27-route-presentation/72090"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Madrid is the announced finish city of La Vuelta 2027 on Sunday 26 September. Javier Guillén confirmed that the race would start in Galicia and finish in Madrid. Route not yet announced: the stages between Santiago and Madrid remain unpublished until 14 January 2027. Race director Javier Guillén confirmed the race will start in Galicia and finish in Madrid. Route not yet announced: intermediate stages remain unpublished until 14 January 2027. The official Vuelta notice confirms the closing date, 26 September, without naming Madrid. The Madrid finish comes from Guillén's 13 September 2026 remarks, reported by Marca and Cyclingnews. Madrid's role on this map is the announced finish, not a full route. Climbs such as the Angliru cannot be plotted until Unipublic publishes the stage towns. The 2026 race finished in Granada. Reports of the 2027 plan say Madrid returns as the usual closing city after that one-year change. No 2027 Madrid stage distance has been published.",
+      "zh": "馬德里是已宣佈的2027年環西班牙終點城市，日期為9月26日星期日。哈維爾·吉倫確認賽事從加利西亞出發、在馬德里結束。路線尚未公佈：聖地牙哥與馬德里之間的賽段要到2027年1月14日才會公開。賽事總監哈維爾·吉倫確認賽事從加利西亞出發、在馬德里結束。路線尚未公佈：中間賽段要到2027年1月14日才會公開。環西班牙官方通知確認結束日是9月26日，但沒有點名馬德里。馬德里終點來自吉倫2026年9月13日的談話，由馬卡報與自行車新聞網報導。馬德里在這張地圖上的角色是已宣佈的終點，而非完整路線。安格利魯這類登山，要等主辦單位公佈賽段城市後才能標示。2026年賽事在格拉納達結束。2027年計畫的報導指出，馬德里在那一年變化之後，回到慣常的收官城市。2027年馬德里賽段距離尚未公佈。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "stadiumId": "cycling-pt-colombier",
+  "nameZh": "大科隆比耶山",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general",
+    "https://www.letour.fr/en/news/2027/stage-9/villars-les-dombes-parc-des-oiseaux-grand-colombier-2/1356728",
+    "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+  ],
+  "claims": [
+    {
+      "text": "Stage 9 finishes on Grand Colombier on 11 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The stage is 162 km from Villars-les-Dombes Parc des Oiseaux",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The final ascent begins in Culoz",
+      "url": "https://www.letour.fr/en/news/2027/stage-9/villars-les-dombes-parc-des-oiseaux-grand-colombier-2/1356728"
+    },
+    {
+      "text": "Col du Berthiand and Col de Richemond come before the summit",
+      "url": "https://www.letour.fr/en/news/2027/stage-9/villars-les-dombes-parc-des-oiseaux-grand-colombier-2/1356728"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Grand Colombier is the first summit finish of the 2027 Tour, on Sunday 11 July. The stage covers stage 9 as a 162 km mountain stage from Villars-les-Dombes Parc des Oiseaux. Grand Colombier is the summit finish of Tour de France 2027 stage 9 on 11 July. The 162 km mountain stage starts at Villars-les-Dombes Parc des Oiseaux. The final ascent begins in Culoz after the Col du Berthiand and Col de Richemond. ASO says five categorised climbs lead to the summit. After the Col du Berthiand and Col de Richemond, the last ascent starts in Culoz on the mountain's most scenic flank. The official mountains note lists the Jura among the ranges of this Tour, in the order Massif Central, Jura, Alps and Pyrenees. Grand Colombier is the Jura summit finish. The stage closes the opening week before a rest day in Haute-Savoie on 12 July. Climbers get their first high finish before the Alps continue toward Sallanches and Les Saisies. The Grand Colombier hosted its first Tour summit finish in 2012. It opens the 2027 race's high-mountain phase on stage 9.",
+      "zh": "大科隆比耶山是2027年環法第一個山頂終點，日期為7月11日星期日。賽段第九站列為從維拉爾萊棟布鳥類公園出發的162公里登山賽段。大科隆比耶山是2027年環法第九站山頂終點，日期為7月11日。這條162公里登山賽段從維拉爾萊棟布鳥類公園出發。車隊越過貝蒂昂山口與里什蒙山口後，從屈洛茲開始最後爬坡。主辦單位指出，通往山頂前有五座計分登山。越過貝蒂昂山口與里什蒙山口後，最後爬坡從屈洛茲開始，走這座山最富景觀的一側。官方登山說明把侏羅山列入本屆山系，順序是中央高原、侏羅、阿爾卑斯與庇里牛斯。大科隆比耶山就是侏羅山的山頂終點。該站結束第一週，7月12日在上薩瓦休息。登山好手在阿爾卑斯續往薩朗什與萊薩濟之前，先迎來第一個高點終點。大科隆比耶山在2012年首次舉辦環法山頂終點。2027年環法第九站在此揭開本屆高山賽段序幕。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "The Grand Colombier hosted its first Tour summit finish in 2012. It opens the 2027 race's high-mountain phase on stage 9.",
+      "zh": "大科隆比耶山在2012年首次舉辦環法山頂終點。2027年環法第九站在此揭開本屆高山賽段序幕。"
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

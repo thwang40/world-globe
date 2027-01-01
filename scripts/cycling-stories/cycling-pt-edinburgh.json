@@ -1,0 +1,52 @@
+{
+  "stadiumId": "cycling-pt-edinburgh",
+  "nameZh": "愛丁堡",
+  "sources": [
+    "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027",
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Stage 1 of the 2027 Tour starts in Edinburgh on 2 July",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    },
+    {
+      "text": "Stage 1 is 185 km from Edinburgh to Carlisle",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    },
+    {
+      "text": "Teams are presented at Edinburgh Castle on 30 June 2027",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    },
+    {
+      "text": "Edinburgh is a first-time Tour stage town",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The 2027 Grand Départ is the first to visit three nations",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Edinburgh opens the 114th Tour de France on Friday 2 July 2027. The Grand Départ plan calls this the first start to involve Scotland, England and Wales in one opening weekend. The Tour first visited Great Britain in 1974 and later held Grand Départs in London in 2007 and Yorkshire in 2014. Edinburgh hosts the 2027 Tour de France Grand Départ. Stage 1 starts here on Friday 2 July and runs 185 km to Carlisle. Teams are presented at Edinburgh Castle on 30 June. The permanence and press centre open on 29 June at the Edinburgh International Conference Centre. Team presentation is set for 30 June on the esplanade of Edinburgh Castle, the same setting used by the Royal Edinburgh Military Tattoo. ASO lists Edinburgh among nine first-time stage towns in 2027. Race director Christian Prudhomme presents the Scottish capital as the northernmost host of a Tour start, alongside Copenhagen as a comparison. Stage 1 runs 185 km from Edinburgh to Carlisle. The official notes describe a rural, undulating road that reaches about 400 metres, with one categorised climb, then a short finishing straight in Carlisle.",
+      "zh": "愛丁堡在2027年7月2日星期五揭開第114屆環法序幕。大出發安排指出，這是首次在同一個開幕週末走訪蘇格蘭、英格蘭與威爾斯。環法1974年首次造訪英國，其後於2007年在倫敦、2014年在約克郡舉辦大出發。愛丁堡主辦2027年環法自行車賽大出發。第一站於7月2日星期五由此出發，185公里抵達卡萊爾。車隊於6月30日在愛丁堡城堡亮相。大會與新聞中心於6月29日在愛丁堡國際會議中心啟用。車隊亮相訂於6月30日在愛丁堡城堡前廣場舉行，此地也是皇家愛丁堡軍樂節的場地。主辦單位把愛丁堡列為2027年九座首次登場的賽段城市之一。賽事總監克里斯蒂安·普魯多姆把這座蘇格蘭首府與哥本哈根並列，視為最北的環法出發地主。第一站從愛丁堡到卡萊爾，全程185公里。官方說明形容路線鄉野起伏，最高約400公尺，只有一座計分登山，最後在卡萊爾以短直路衝刺。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

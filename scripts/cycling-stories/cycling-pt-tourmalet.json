@@ -1,0 +1,49 @@
+{
+  "stadiumId": "cycling-pt-tourmalet",
+  "nameZh": "圖爾馬萊山口",
+  "sources": [
+    "https://www.letour.fr/en/news/2027/stage-18/pau-saint-lary-soulan-col-du-portet-1/1356746",
+    "https://www.letour.fr/en/news/2027/the-wonder-road/1356684",
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Tourmalet is on stage 18 on 22 July 2027",
+      "url": "https://www.letour.fr/en/news/2027/stage-18/pau-saint-lary-soulan-col-du-portet-1/1356746"
+    },
+    {
+      "text": "Tourmalet peaks at 2,115 m",
+      "url": "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+    },
+    {
+      "text": "The 2027 Tour pairs Tourmalet and Portet for the first time",
+      "url": "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+    },
+    {
+      "text": "Stage 18 runs from Pau to Col du Portet",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Col du Tourmalet returns on stage 18 of the 2027 Tour, Thursday 22 July. ASO says the gargantuan climb, peaking at 2,115 m, is paired with Col du Portet for the first time. Col du Tourmalet is on Tour de France 2027 stage 18 on 22 July, from Pau to Saint-Lary-Soulan Col du Portet. ASO says the 2027 Tour pairs Tourmalet, peaking at 2,115 m, with Col du Portet for the first time, after the Soulor and before the Hourquette d'Ancizan. More than 5,000 metres of vertical gain are on the menu. Tourmalet is not the highest point of the 2027 Tour: that title belongs to Portet at 2,215 m. Tourmalet remains the better-known Pyrenean giant on the same day. ASO calls stage 18 the queen stage, three days before the Paris finish. The stage covers 174 km from Pau and 5,400 m of climbing on the stage page. The Tour first crossed the Tourmalet in 1910. The col has been used more than 90 times in the race and remains one of the Pyrenees' defining climbs.",
+      "zh": "圖爾馬萊山口在2027年環法第十八站回歸，日期為7月22日星期四。主辦單位表示，這座海拔2115公尺的巨大爬坡首次與波爾泰山口排在同一站。圖爾馬萊山口位於2027年7月22日環法第十八站，路線從波城到聖拉里蘇蘭的波爾泰山口。主辦單位表示2027年首次把海拔2115公尺的圖爾馬萊與波爾泰山口排在同一站，順序在蘇洛之後、昂西贊隘口之前。當天爬升超過5000公尺。圖爾馬萊並非2027年環法最高點，最高點是海拔2215公尺的波爾泰。圖爾馬萊仍是同一天較知名的庇里牛斯巨山。主辦單位把第十八站稱為皇后站，距離巴黎終點還有三天。環法於1910年首次翻越圖爾馬萊山口。此後圖爾馬萊成為庇里牛斯山系的標誌性爬坡，賽事造訪次數已超過九十次。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "The Tour first crossed the Tourmalet in 1910. The col has been used more than 90 times in the race and remains one of the Pyrenees' defining climbs.",
+      "zh": "環法於1910年首次翻越圖爾馬萊山口。此後圖爾馬萊成為庇里牛斯山系的標誌性爬坡，賽事造訪次數已超過九十次。"
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "cycling-pt-santiago",
+  "nameZh": "聖地牙哥–德孔波斯特拉",
+  "sources": [
+    "https://www.cyclingnews.com/pro-cycling/racing/vuelta-a-espana-grand-depart-returns-to-home-soil-with-start-in-galicia-in-2027/",
+    "https://www.xunta.gal/es/notas-de-prensa/-/nova/028339/xunta-celebra-que-galicia-sea-sede-salida-oficial-proxima-edicion-vuelta-marco",
+    "https://www.lavuelta.es/en/news/2026/la-vuelta-27-route-presentation/72090",
+    "https://www.marca.com/ciclismo/vuelta-espana/2026/09/13/guillen-confirma-avanzado-marca-lavuelta-27-saldra-galicia.html"
+  ],
+  "claims": [
+    {
+      "text": "La Vuelta 2027 starts on 4 September",
+      "url": "https://www.lavuelta.es/en/news/2026/la-vuelta-27-route-presentation/72090"
+    },
+    {
+      "text": "The official start host region is Galicia",
+      "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/028339/xunta-celebra-que-galicia-sea-sede-salida-oficial-proxima-edicion-vuelta-marco"
+    },
+    {
+      "text": "The opening stage is a road stage from Santiago de Compostela",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/vuelta-a-espana-grand-depart-returns-to-home-soil-with-start-in-galicia-in-2027/"
+    },
+    {
+      "text": "The full 21-stage route is due on 14 January 2027",
+      "url": "https://www.lavuelta.es/en/news/2026/la-vuelta-27-route-presentation/72090"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Santiago de Compostela is the announced start of La Vuelta 2027 on Saturday 4 September. The Xunta de Galicia confirmed on 13 September 2026 that Galicia would host the official start, as part of Xacobeo 2027. Route not yet announced: Unipublic presents the 21 stage towns on 14 January 2027. Race director Javier Guillén said the opening day will be a road stage, with at least four stages in Galicia. Route not yet announced: the 21 stage towns are due on 14 January 2027. Alpe d'Huez, Stelvio and Angliru are not confirmed for these 2027 maps. Race director Javier Guillén said the opening day will be a road stage inspired by the Camino de Santiago, not a time trial. He also said Galicia will host at least four stages and that all four Galician provinces will appear. Galicia has hosted 93 stage starts and 82 stage finishes through 2025, and eight previous official starts, according to the Xunta note. The 2027 start is the ninth Galician Grande Départ if those counts hold. Cyclingnews reported the Santiago start after the ceremony before the 2026 finale in Granada. The same report says the race returns to Madrid on 26 September. Intermediate 2027 stages remain unpublished as of 1 January 2027.",
+      "zh": "聖地牙哥–德孔波斯特拉是已宣佈的2027年環西班牙出發點，日期為9月4日星期六。加利西亞自治政府於2026年9月13日確認，加利西亞將主辦大出發，並納入2027年聖雅各年活動。路線尚未公佈：主辦單位將於2027年1月14日公佈21個賽段城市。聖地牙哥–德孔波斯特拉是已宣佈的2027年環西班牙自行車賽出發點，日期為9月4日星期六。賽事總監哈維爾·吉倫表示首日為公路賽，加利西亞至少四個賽段。路線尚未公佈：21個賽段城市預定於2027年1月14日揭曉。阿爾普迪埃、斯泰爾維奧與安格利魯尚未列入這些2027地圖。賽事總監哈維爾·吉倫表示，首日是受聖雅各之路啟發的公路賽，而非計時賽。他也說加利西亞至少有四個賽段，四個省份都會出現。根據自治政府新聞稿，截至2025年，加利西亞已舉辦93次賽段出發、82次賽段終點，以及八次大出發。若這些統計成立，2027年出發將是加利西亞第九次大出發。自行車新聞網在2026年格拉納達終點前的儀式後，報導聖地牙哥出發。同一報導指出，賽事將於9月26日回到馬德里。截至2027年1月1日，中間賽段仍未公佈。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

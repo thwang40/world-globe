@@ -1,0 +1,47 @@
+{
+  "stadiumId": "cycling-pt-chambord",
+  "nameZh": "香波堡",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Stage 7 is a 38 km time trial from Blois to Chambord",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The time trial is on Friday 9 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The two time trials total 71 km, the longest since 2012",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 16 is a 33 km time trial in Toulouse",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Chambord hosts the finish of stage 7 on Friday 9 July 2027. The stage covers a 38 km individual time trial from Blois to Chambord, the first of two time trials. Stage 7 of the 2027 Tour is a 38 km individual time trial from Blois to Chambord on 9 July. Together with the Toulouse time trial it makes 71 km against the clock, the longest total since 2012. The Loire time trial is paired with a 33 km test around Toulouse on 20 July. ASO says the 71 km total is the longest time-trial distance since 2012. The château finish gives the 2027 Tour a heritage time trial after the hilly stages through Brittany. Stage 6 the day before runs from Vannes to Angers. Time bonuses are not the main prize here: the stage is raced against the clock.",
+      "zh": "香波堡在2027年7月9日星期五迎接第七站終點。賽段為從布盧瓦到香波堡的38公里個人計時賽，這是兩場計時賽中的第一場。2027年環法第七站是7月9日從布盧瓦到香波堡的38公里個人計時賽。加上土魯斯計時賽，全程計時共71公里，是2012年以來最長的一次。羅亞爾河計時賽與7月20日土魯斯33公里計時賽配成一對。主辦單位表示合計71公里，是2012年以來最長的計時距離。城堡終點讓2027年環法在布列塔尼丘陵賽段之後，安排一場帶有歷史場景的計時賽。前一天的第六站從瓦訥到昂熱。這一站的重點是個人計時，而非終點秒差獎勵。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

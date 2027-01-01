@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-napoli",
+  "nameZh": "拿坡里",
+  "sources": [
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/",
+    "https://www.giroditalia.it/en/the-route/"
+  ],
+  "claims": [
+    {
+      "text": "Napoli finishes stage 8 on 15 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Stage 8 is 219 km from Trasacco",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Napoli hosts its 48th Giro stage finish",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "The city hosts a finish for the sixth consecutive year",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Napoli finishes stage 8 on Saturday 15 May 2027 after 219 km from Trasacco. RCS says this is Napoli's 48th Giro stage finish and the sixth consecutive year with a finish in the city. Napoli finishes Giro 2027 stage 8 on 15 May after 219 km from Trasacco. It is Napoli's 48th Giro stage finish and the sixth consecutive year the city hosts a finish. The official note calls it one of the longest stages, crossing the Apennines from Abruzzo to Campania. The 2026 Paestum–Napoli stage was won by Davide Ballerini. Stage 8 is the last day before the Monte Livata mountain finish on 16 May. The first rest day follows on 17 May. The last time Napoli hosted finishes for at least six consecutive years was 1946–1955, a run of ten editions. The 2027 visit extends the current streak to six.",
+      "zh": "拿坡里在2027年5月15日星期六迎接第八站終點，賽段從特拉薩科出發、全程219公里。主辦單位表示，這是拿坡里第48次舉辦環義終點，也是連續第六年有終點。拿坡里是2027年環義第八站終點，5月15日承接從特拉薩科出發的219公里。這是拿坡里第48次舉辦環義終點，也是連續第六年有終點設在本市。官方說明稱之為最長賽段之一，從阿布魯佐越過亞平寧進入坎帕尼亞。2026年帕埃斯圖姆至拿坡里站由達維德·巴萊里尼奪勝。第八站是5月16日利瓦塔山登山終點前的最後一天。第一個休息日則在5月17日。拿坡里上一次連續至少六年舉辦終點，是1946至1955年，共十屆。2027年的造訪把目前連續紀錄延長到六年。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-saisies",
+  "nameZh": "萊薩濟",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general",
+    "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+  ],
+  "claims": [
+    {
+      "text": "Les Saisies finishes stage 11 on 14 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 11 is 150 km from Cluses",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Les Saisies is a first-time Tour stage town",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Col du Pré and Montée de Bisanne precede the finish",
+      "url": "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Les Saisies is a first-time Tour finish on Wednesday 14 July 2027. The stage covers stage 11 as 150 km from Cluses, a mountain stage on Bastille Day. Les Saisies is the summit finish of Tour de France 2027 stage 11 on 14 July. The 150 km mountain stage starts in Cluses. Official notes list the Col du Pré and Montée de Bisanne before the resort finish, a first-time Tour stage town. ASO says pure climbers will use the Col du Pré and the Montée de Bisanne as a springboard toward the resort. L'Étape du Tour uses the same stage 11 route on 11 July, listed at 154 km for amateurs. The resort's debut comes one day after the Domancy stage to Sallanches. Stage 12 the next day is a flat run from Chambéry to Valence. The official stage list names three summit finishes in 2027: Grand Colombier, Les Saisies and Col du Portet. Les Saisies is the Alpine one of those three.",
+      "zh": "萊薩濟在2027年7月14日星期三首次舉辦環法終點。賽段第十一站列為從克呂斯出發的150公里，並在巴士底日舉行登山賽段。萊薩濟是2027年環法第十一站山頂終點，日期為7月14日。這條150公里登山賽段從克呂斯出發。萊薩濟首次成為環法賽段城市。主辦單位指出，純登山手會把普雷山口與比薩訥爬坡當作通往滑雪站的跳板。這座滑雪站首次登場，時間在多芒西前往薩朗什的隔天。翌日第十二站是從尚貝里到瓦朗斯的平路。官方賽段清單列出2027年三個山頂終點：大科隆比耶山、萊薩濟與波爾泰山口。萊薩濟是其中的阿爾卑斯站。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-keswick",
+  "nameZh": "凱西克",
+  "sources": [
+    "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027",
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Keswick starts stage 2 on 3 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 2 is 223 km from Keswick to Liverpool",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Keswick is a first-time Tour stage town",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The Lake District provides the opening backdrop",
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Keswick starts stage 2 on Saturday 3 July 2027. The stage covers a 223 km hilly stage to Liverpool. ASO names Keswick among the nine first-time stage towns of this Tour. Keswick starts Tour de France 2027 stage 2 on 3 July. The hilly stage covers 223 km to Liverpool through the Lake District. Keswick is a first-time Tour stage town. The Grand Départ page says the Lake District National Park frames the opening kilometres. After Lancaster, around kilometre 75, the road becomes more rolling toward Liverpool. Keswick sits in Cumberland, with a listed population of about 4,300 on the Grand Départ page. The town's first Tour start comes one day after the Edinburgh–Carlisle opener. Five climbs count toward the mountains classification on stage 2. The official note still leaves a chance for resilient sprinters on the flatter run-in to Liverpool.",
+      "zh": "凱西克在2027年7月3日星期六作為第二站出發點。賽段為前往利物浦的223公里丘陵賽段。主辦單位把凱西克列入本屆九座首次登場城市。凱西克是2027年環法第二站出發點，日期為7月3日。這條丘陵賽段經湖區，223公里抵達利物浦。凱西克首次成為環法賽段城市。大出發頁面指出，湖區國家公園構成開賽前段的背景。過了約75公里處的蘭開斯特之後，道路變得更加起伏，一路朝利物浦前進。這座小鎮首次舉辦環法出發，時間在愛丁堡至卡萊爾揭幕戰的隔天。第二站有五座登山計入登山王積分。官方說明仍認為耐力較佳的衝刺手，有機會在利物浦前較平坦的路段回來爭勝。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

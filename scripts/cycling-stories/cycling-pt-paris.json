@@ -1,0 +1,47 @@
+{
+  "stadiumId": "cycling-pt-paris",
+  "nameZh": "巴黎香榭麗舍",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general"
+  ],
+  "claims": [
+    {
+      "text": "Stage 21 finishes on the Champs-Élysées on 25 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Stage 21 is 116 km from Saint-Quentin-en-Yvelines",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The 2027 Tour covers 3,479 km before homologation",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The race has 21 stages and three rest days",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Paris hosts the finish of the 114th Tour on Sunday 25 July 2027. The stage covers stage 21 as 116 km from Saint-Quentin-en-Yvelines to the Champs-Élysées. Stage 21 of the 2027 Tour finishes on the Champs-Élysées on Sunday 25 July. The stage covers 116 km from Saint-Quentin-en-Yvelines. The 114th Tour covers 3,479 km before homologation. The final stage is classified as flat. It follows a 198 km stage from Maubourguet to Libourne on 24 July, the last day before the Paris procession. The 2027 Tour starts in Edinburgh on 2 July and ends in Paris 23 days later. Nine regions and 31 departments are visited inside France. ASO lists 3,479 km before homologation, 53,450 m of climbing, and 21 stages. The Champs-Élysées finish remains the ceremonial close of the race.",
+      "zh": "巴黎香榭麗舍在2027年7月25日星期日主辦第114屆環法終點。賽段第二十一站列為從伊夫林聖康坦到香榭麗舍的116公里。本屆從愛丁堡出發，經過英國大出發與法國各地後，才回到這條大道收官。2027年環法第二十一站於7月25日星期日在香榭麗舍大道結束。賽程從伊夫林聖康坦出發、全程116公里。第114屆環法在認證前全程3479公里。最終站被列為平路。前一天7月24日是從莫布爾蓋到利布爾訥的198公里，之後才進入巴黎遊行終點。2027年環法7月2日從愛丁堡出發，23天後在巴黎結束。法國境內走訪九個大區與31個省。主辦單位列出認證前全程3479公里、爬升53450公尺、共21站。香榭麗舍終點仍是這場賽事的儀式性收束。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

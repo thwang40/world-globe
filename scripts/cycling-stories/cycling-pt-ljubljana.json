@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-ljubljana",
+  "nameZh": "盧比安納",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Ljubljana starts stage 2 on 9 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Stage 2 runs entirely in Slovenia to Koper",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "It is the fourth Giro stage start in Slovenia",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "The stage has about 2,200 m of climbing",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ljubljana starts stage 2 on Sunday 9 May 2027. The official route sends the race entirely across Slovenia to Koper. RCS says this is the fourth Giro stage start in Slovenia. Ljubljana starts Giro d'Italia 2027 stage 2 on 9 May. The stage runs entirely in Slovenia to Koper. It is the fourth time a Giro stage has started in Slovenia. The stage note describes rolling terrain with about 2,200 m of climbing. Sprinters who can handle the climbs may still contest the Adriatic finish in Koper. Stage 2 follows the Trieste opener and precedes Cervignano–Possagno on 10 May. The Slovenian day is the only fully foreign stage on the published 2027 route. Previous Slovenian starts cited by RCS are Ljubljana–Tarvisio in 1971, Kranj–Lienz in 1994 and Bled–Gorizia in 2001. The 2027 stage is the first of those four to stay entirely in Slovenia.",
+      "zh": "盧比安納在2027年5月9日星期日作為第二站出發點。賽程讓賽事全程在斯洛維尼亞境內前往科佩爾。主辦單位表示，這是環義第四次有賽段從斯洛維尼亞出發。盧比安納是2027年環義第二站出發點，日期為5月9日。該站全程在斯洛維尼亞境內，終點在科佩爾。這是環義第四次有賽段從斯洛維尼亞出發。賽段說明形容地形起伏，爬升約2200公尺。能應付爬坡的衝刺手，仍可能在科佩爾的亞得里亞海終點爭勝。第二站接在的里雅斯特揭幕戰之後，下一站是5月10日的切爾維尼亞諾至波薩諾。斯洛維尼亞這天是已公佈2027路線上唯一完整的外國賽段。主辦單位提到的先前斯洛維尼亞出發，是1971年盧比安納至塔爾維西奧、1994年克拉尼至利恩茨、2001年布萊德至戈里齊亞。2027年這站是四次裡第一次全程留在斯洛維尼亞。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

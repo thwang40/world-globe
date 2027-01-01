@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-sassotetto",
+  "nameZh": "薩爾納諾–薩索泰托",
+  "sources": [
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/",
+    "https://www.giroditalia.it/en/the-route/"
+  ],
+  "claims": [
+    {
+      "text": "Stage 5 finishes at Sarnano-Sassotetto on 12 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The stage starts in Filottrano",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "The stage is 139 km with about 3,300 m of climbing",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "The start pays tribute to Michele Scarponi",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sassotetto is the first summit finish of the 2027 Giro, on Wednesday 12 May. The stage covers stage 5 from Filottrano to Sarnano-Sassotetto, 139 km with about 3,300 m of climbing. Sassotetto is the summit finish of Giro 2027 stage 5 on 12 May. The 139 km stage starts in Filottrano, Michele Scarponi's hometown, on the tenth anniversary of his death, with about 3,300 m of climbing. The final ascent in the Sibillini Mountains includes several kilometres of steady climbing. RCS says the stage could already produce significant gaps among general-classification riders. Stage 5 follows the Argenta–Misano sprint stage and precedes Alba Adriatica–Lanciano. It is the first of seven uphill finishes listed for the 2027 Giro. The start in Filottrano pays tribute to Michele Scarponi on the tenth anniversary of his death. Scarponi's hometown therefore opens the first mountain test of the race.",
+      "zh": "薩索泰托是2027年環義第一個山頂終點，日期為5月12日星期三。賽段為從菲洛特拉諾到薩爾納諾–薩索泰托的第五站，139公里、爬升約3300公尺。薩索泰托是2027年環義第五站山頂終點，日期為5月12日。這條139公里賽段從米歇爾·斯卡波尼的家鄉菲洛特拉諾出發，適逢他逝世十週年，爬升約3300公尺。西比利尼山脈的最後爬坡包含數公里穩定上坡。主辦單位表示，這一站已可能讓總成績車手拉開明顯差距。第五站接在阿爾真塔至米薩諾的衝刺站之後，下一站是阿爾巴亞德里亞蒂卡至蘭恰諾。這是2027年環義列出的七個上坡終點中的第一個。菲洛特拉諾出發是為了在米歇爾·斯卡波尼逝世十週年向他致敬。這位車手的家鄉因此揭開本屆第一場山地考驗。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

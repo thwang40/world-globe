@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-mugello",
+  "nameZh": "穆傑洛賽道",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Mugello Circuit finishes stage 11 on 19 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Stage 11 is 220 km from Gualdo Tadino",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "It is the longest stage of the 2027 Giro",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "The finish is at the motor-racing circuit",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mugello Circuit finishes stage 11 on Wednesday 19 May 2027. The stage covers 220 km from Gualdo Tadino, the longest stage of the race. Mugello Circuit finishes Giro 2027 stage 11 on 19 May. The stage covers 220 km from Gualdo Tadino, the longest stage of the race, with a finish at the motor-racing circuit. The stage crosses the Umbrian and Tuscan Apennines, then finishes inside the motor-racing venue. RCS presents the circuit finishes as a way to draw attention to rider safety. The 2027 Giro also uses Misano and Monza as motor-racing venues. The day is listed as another chance for sprinters after the Norcia stage. Stage 12 then heads to the Passo Due Santi summit finish.",
+      "zh": "穆傑洛賽道在2027年5月19日星期三迎接第十一站終點。賽段為從瓜爾多塔迪諾出發的220公里，是本屆最長賽段。穆傑洛賽道是2027年環義第十一站終點，日期為5月19日。賽程從瓜爾多塔迪諾出發、全程220公里，是本屆最長賽段，終點設在賽車場。該站穿越翁布里亞與托斯卡尼亞平寧，最後在賽車場內結束。主辦單位把賽道終點視為提醒車手安全的方式。2027年環義也使用米薩諾與蒙紮作為賽車場地。在諾爾恰站之後，這天被列為衝刺手的另一次機會。第十二站接著前往雙聖山口山頂終點。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

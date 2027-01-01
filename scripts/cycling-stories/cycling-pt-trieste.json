@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-trieste",
+  "nameZh": "的里雅斯特",
+  "sources": [
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/",
+    "https://www.giroditalia.it/en/the-route/"
+  ],
+  "claims": [
+    {
+      "text": "Giro 2027 starts in Trieste on 8 May",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "Stage 1 starts and finishes in Trieste",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Stage 1 is 172 km",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Friuli-Venezia Giulia last hosted a Grande Partenza in 1981",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Trieste opens the 110th Giro d'Italia on Saturday 8 May 2027. RCS unveiled the route in Rome on 3 November 2026. Friuli-Venezia Giulia last hosted a Grande Partenza in 1981, when Trieste staged a 6.6 km prologue. Trieste hosts the Giro d'Italia 2027 Grande Partenza on Saturday 8 May. Stage 1 starts and finishes in the city, covers 172 km, and briefly crosses into Slovenia. Friuli-Venezia Giulia last hosted a Grande Partenza in 1981. Stage 1 starts and finishes in Trieste, covers 172 km, and briefly crosses into Slovenia. The stage covers about 2,400 m of climbing and three climbs in the last 40 km. The race then leaves Italy for a Slovenian stage from Ljubljana to Koper on 9 May. The Giro covers 3,418.9 km and finishes in Rome on 30 May. Trieste previously hosted a Giro Grand Finale in 2014. The 2027 notes say the city has hosted a stage start 19 times and a stage finish 23 times.",
+      "zh": "的里雅斯特在2027年5月8日星期六揭開第110屆環義序幕。主辦單位於2026年11月3日在羅馬公佈路線。弗留利-威尼斯朱利亞上次舉辦大出發是1981年，當時的里雅斯特舉行6.6公里序幕賽。的里雅斯特於2027年5月8日星期六主辦環義大利自行車賽大出發。第一站在本市起訖，全程172公里，並短暫進入斯洛維尼亞。弗留利-威尼斯朱利亞上次舉辦大出發是1981年。第一站在的里雅斯特起訖，全程172公里，並短暫進入斯洛維尼亞。賽程爬升約2400公尺，最後40公里有三座登山。賽事接著在5月9日離開義大利，舉行盧比安納至科佩爾的斯洛維尼亞賽段。本屆環義全程3418.9公里，5月30日在羅馬結束。的里雅斯特曾在2014年舉辦環義終點。2027年說明指出，該市已舉辦19次賽段出發、23次賽段終點。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

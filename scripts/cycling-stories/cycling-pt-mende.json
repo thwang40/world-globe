@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-mende",
+  "nameZh": "芒德十字新坡",
+  "sources": [
+    "https://www.letour.fr/en/parcours-general",
+    "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+  ],
+  "claims": [
+    {
+      "text": "Stage 14 is 199 km from Montpellier to Mende on 17 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "The stage is listed as mountain",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "ASO cites 4,300 m of climbing and the Cirque de Navacelles",
+      "url": "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+    },
+    {
+      "text": "Côte de La Croix Neuve is the sting in the tail",
+      "url": "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mende finishes stage 14 on Saturday 17 July 2027. The stage covers 199 km from Montpellier and classifies the day as a mountain stage. Stage 14 on 17 July 2027 runs 199 km from Montpellier to Mende. The The stage lists it as a mountain stage. ASO notes 4,300 m of climbing, a first visit to the Cirque de Navacelles, and a sting on the Côte de La Croix Neuve. ASO describes an unexpected Cévennes sequence with 4,300 metres of climbing and a first visit to the Cirque de Navacelles. The Côte de La Croix Neuve is the final sting. Mende's Croix Neuve finish is a known Tour setting, and the 2027 notes reuse that climb after the Navacelles passage. The Massif Central is the first range named in the race's mountain sequence. Race organisers expect a determined attacker need not wait for the high mountains. Stage 14 sits after the Aubenas–Montpellier stage and before Rodez–Albi.",
+      "zh": "芒德在2027年7月17日星期六迎接第十四站終點。賽段為從蒙彼利埃出發的199公里，並把當天列為登山賽段。2027年7月17日第十四站從蒙彼利埃到芒德，全程199公里。賽程頁將其列為登山賽段。主辦單位指出爬升4300公尺，首次造訪納瓦塞勒圓谷，並以十字新坡作為最後難關。主辦單位形容這是一段出人意料的塞文山脈路線，爬升4300公尺，並首次造訪納瓦塞勒圓谷。十字新坡是最後的難關。芒德十字新坡終點是環法熟悉場景，2027年說明在納瓦塞勒之後再次使用這段爬坡。中央高原是官方登山順序中第一個被點名的山系。第十四站排在奧伯納至蒙彼利埃之後、羅德茲至阿爾比之前。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

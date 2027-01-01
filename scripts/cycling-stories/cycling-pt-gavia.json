@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-gavia",
+  "nameZh": "加維亞山口",
+  "sources": [
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/",
+    "https://www.giroditalia.it/en/the-route/"
+  ],
+  "claims": [
+    {
+      "text": "Gavia is the Cima Coppi of the 2027 Giro",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "Gavia is on stage 16 from Sondrio to Aprica",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Gavia has been tackled ten times",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "The first Gavia crossing was in 1960",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Passo Gavia is the Cima Coppi of the 110th Giro, on stage 16 from Sondrio to Aprica. RCS says the pass has been tackled ten times, first in 1960 and last in 2014. Passo Gavia is the Cima Coppi of the 2027 Giro, on stage 16 from Sondrio to Aprica. The official notes list the sequence Mortirolo–Gavia–Mortirolo. Gavia has been tackled ten times, first in 1960 and last in 2014. The 2027 sequence is Mortirolo, Gavia, then Mortirolo again, before the Aprica finish. The stage is 192 km with about 5,700 m of climbing. Gavia is the highest point of the 2027 Giro route as Cima Coppi. The Stelvio is not on the published 2027 men's route. Imerio Massignan was first over Gavia in 1960. Robinson Chalapud led over the top in 2014, the most recent Giro crossing before 2027. Passo di Gavia reached minus-14 °C on the 1988 Giro when Johan van der Velde struggled to the summit in shorts. The 2027 Giro climbs it twice on stage 19 in honour of Marco Pantani.",
+      "zh": "加維亞山口是第110屆環義的科皮峯，位於從松德里奧到阿普里卡的第十六站。主辦單位表示，此山口至今出現十次，首次在1960年，最近一次在2014年。加維亞山口是2027年環義的科皮峯，位於從松德里奧到阿普里卡的第十六站。官方說明列出莫蒂羅洛–加維亞–莫蒂羅洛的順序。加維亞至今已出現十次，首次在1960年，最近一次在2014年。2027年的順序是莫蒂羅洛、加維亞，再爬一次莫蒂羅洛，最後抵達阿普里卡。該站192公里、爬升約5700公尺。加維亞作為科皮峯，是2027年環義路線最高點。已公佈的2027年男子路線沒有斯泰爾維奧。1960年伊梅里奧·馬西尼揚第一個越過加維亞。2014年羅賓森·查拉普德領先過頂，是2027年前最近一次環義翻越。1988年環義翻越加維亞山口時氣溫低至攝氏零下14度，范德維爾穿著短褲艱苦登頂。2027年環義第十九站兩次攀登加維亞，並紀念潘塔尼。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "Passo di Gavia reached minus-14 °C on the 1988 Giro when Johan van der Velde struggled to the summit in shorts. The 2027 Giro climbs it twice on stage 19 in honour of Marco Pantani.",
+      "zh": "1988年環義翻越加維亞山口時氣溫低至攝氏零下14度，范德維爾穿著短褲艱苦登頂。2027年環義第十九站兩次攀登加維亞，並紀念潘塔尼。"
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

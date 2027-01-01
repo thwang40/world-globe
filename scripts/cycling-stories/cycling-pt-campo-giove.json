@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-campo-giove",
+  "nameZh": "坎波迪喬韋",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/",
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+  ],
+  "claims": [
+    {
+      "text": "Stage 7 is a 19.6 km time trial to Campo di Giove",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The time trial is on 14 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The start is in Sulmona",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The second half climbs at about 5 percent",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Campo di Giove finishes stage 7 on Friday 14 May 2027. The stage covers a 19.6 km individual time trial from Sulmona, branded as a TUDOR ITT. Stage 7 on 14 May 2027 is a 19.6 km individual time trial from Sulmona to Campo di Giove. The official route says the second half climbs toward Campo di Giove at about 5 percent. The second half of the course climbs toward Campo di Giove at gradients of about 5 percent. RCS calls it a demanding test of pacing rather than a flat power trial. Campo di Giove is in Abruzzo, the same region as the previous day's Alba Adriatica–Lanciano stage. The Giro then heads toward Napoli on 15 May. The uphill time trial sits between the Lanciano stage and the long Trasacco–Napoli stage. It is the first of two time trials, the second being Monza–Milano.",
+      "zh": "坎波迪喬韋在2027年5月14日星期五迎接第七站終點。賽段為從蘇爾莫納出發的19.6公里個人計時賽，並標示為TUDOR計時賽。2027年5月14日第七站是從蘇爾莫納到坎波迪喬韋的19.6公里個人計時賽。賽程指出後半段以約5%坡度爬向坎波迪喬韋。路線後半段以約5%坡度爬向坎波迪喬韋。主辦單位稱之為考驗配速的艱難測驗，而非平路功率較勁。坎波迪喬韋位於阿布魯佐，與前一天阿爾巴亞德里亞蒂卡至蘭恰諾同屬一區。環義接著在5月15日前往拿坡里。這場上坡計時賽排在蘭恰諾站之後、漫長的特拉薩科至拿坡里之前。它是兩場計時賽的第一場，第二場是蒙紮至米蘭。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

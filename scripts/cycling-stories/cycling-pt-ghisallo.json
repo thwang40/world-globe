@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cycling-pt-ghisallo",
+  "nameZh": "吉薩洛聖母",
+  "sources": [
+    "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/",
+    "https://www.giroditalia.it/en/the-route/"
+  ],
+  "claims": [
+    {
+      "text": "Ghisallo is climbed on stage 14 on 22 May 2027",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "Stage 14 starts at Cantù Arena",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The stage later climbs Culmine di San Pietro, Miragolo and Alino",
+      "url": "https://www.giroditalia.it/en/news/from-trieste-to-rome-giro-ditalia-2027-route-unveiled/"
+    },
+    {
+      "text": "Stage 14 finishes at Piani di Bobbio",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Madonna del Ghisallo is the first named climb of stage 14 on Saturday 22 May 2027. RCS lists Ghisallo, Culmine di San Pietro, Miragolo San Salvatore and Alino, in that order. Madonna del Ghisallo is the first listed climb of Giro 2027 stage 14 on 22 May. The 187 km stage starts at Cantù Arena and later climbs Culmine di San Pietro, Miragolo San Salvatore and Alino before Piani di Bobbio. The sanctuary climb is a historic Lombardy pass on the road toward the Piani di Bobbio finish. The official stage is 187 km from Cantù Arena with 4,900 m of climbing. The Ghisallo chapel is a cyclists' shrine, and the 2027 route uses the climb as the first of four named ascents. The finish itself is at Piani di Bobbio/Valtorta. Stage 14 is the first of the second-weekend tests, followed the next day by the Monza–Milano time trial. Ghisallo opens the climbing before the ski-lift finish.",
+      "zh": "吉薩洛聖母是2027年5月22日星期六第十四站第一座具名登山。主辦單位依序列出吉薩洛、聖彼得羅峯、米拉戈洛聖薩爾瓦託雷與阿里諾。吉薩洛聖母是2027年5月22日環義第十四站列出的第一座登山。這條187公里賽段從坎圖競技場出發，之後再爬聖彼得羅峯、米拉戈洛聖薩爾瓦託雷與阿里諾，最後抵達博比奧高原。這座聖堂山口是通往博比奧高原終點的倫巴底歷史山口。官方賽段從坎圖競技場出發，187公里、爬升4900公尺。吉薩洛小堂是車手朝聖地，2027年路線把這段爬坡當作四座具名登山的第一座。終點本身在博比奧高原／瓦爾托爾塔。第十四站是第二個週末考驗的第一天，隔天是蒙紮至米蘭計時賽。吉薩洛在滑雪纜車終點之前先揭開爬坡。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

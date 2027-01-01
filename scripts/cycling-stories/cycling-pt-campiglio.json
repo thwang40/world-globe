@@ -1,0 +1,47 @@
+{
+  "stadiumId": "cycling-pt-campiglio",
+  "nameZh": "坎皮利奧聖母",
+  "sources": [
+    "https://www.giroditalia.it/en/the-route/"
+  ],
+  "claims": [
+    {
+      "text": "Madonna di Campiglio finishes stage 18 on 27 May 2027",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "Stage 18 is 154 km from Rovereto",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The stage stays entirely in Trentino",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    },
+    {
+      "text": "The route includes two ascents of Passo Durone",
+      "url": "https://www.giroditalia.it/en/the-route/"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Madonna di Campiglio finishes stage 18 on Thursday 27 May 2027. The stage covers 154 km from Rovereto and a summit finish at the resort. Madonna di Campiglio is the summit finish of Giro 2027 stage 18 on 27 May. The 154 km stage starts in Rovereto and stays in Trentino. The route includes two ascents of Passo Durone and one of Passo Daone. The stage is held entirely in Trentino. Between Ponte Arche and Spiazzo the riders tackle a circuit of about 50 km, with two ascents of Passo Durone and one of Passo Daone. Stage 18 follows the Chiari–Vo' day and precedes Rovereto–Sacile. Campiglio is the last summit finish before Monte Zoncolan. RCS lists this as the seventh uphill finish of the edition. The final climb could give general-classification riders a chance to attack.",
+      "zh": "坎皮利奧聖母在2027年5月27日星期四迎接第十八站終點。賽段為從羅韋雷托出發的154公里，並在度假地山頂結束。坎皮利奧聖母是2027年環義第十八站山頂終點，日期為5月27日。這條154公里賽段從羅韋雷托出發，全程在特倫蒂諾。路線包含兩次杜羅內山口與一次達奧內山口。該站全程在特倫蒂諾舉行。車隊在蓬泰阿爾凱與斯皮亞佐之間跑約50公里繞圈，包含兩次杜羅內山口與一次達奧內山口。第十八站接在基亞里至沃之後，下一站是羅韋雷托至薩奇萊。坎皮利奧是宗科蘭山之前最後一個山頂終點。主辦單位把這站列為本屆第七個上坡終點。最後爬坡可能讓總成績車手有機會進攻。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

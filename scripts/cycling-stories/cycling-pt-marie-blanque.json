@@ -1,0 +1,49 @@
+{
+  "stadiumId": "cycling-pt-marie-blanque",
+  "nameZh": "瑪麗布朗克山口",
+  "sources": [
+    "https://www.letour.fr/en/news/2027/stage-19/hasparren-laruns-1/1356748",
+    "https://www.letour.fr/en/parcours-general",
+    "https://www.letour.fr/en/news/2027/the-wonder-road/1356684"
+  ],
+  "claims": [
+    {
+      "text": "Stage 19 is 160 km from Hasparren to Laruns on 23 July 2027",
+      "url": "https://www.letour.fr/en/parcours-general"
+    },
+    {
+      "text": "Marie-Blanque is the last big climb before Laruns",
+      "url": "https://www.letour.fr/en/news/2027/stage-19/hasparren-laruns-1/1356748"
+    },
+    {
+      "text": "Burdincurutcheta is 8.7 km at 9.3 percent",
+      "url": "https://www.letour.fr/en/news/2027/stage-19/hasparren-laruns-1/1356748"
+    },
+    {
+      "text": "Hasparren is a first-time Tour stage town",
+      "url": "https://www.letour.fr/en/parcours-general"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Col de Marie-Blanque is the last major climb of stage 19 on Friday 23 July 2027. The stage covers 160 km from Hasparren to Laruns, with Hasparren as a first-time stage town. Col de Marie-Blanque is the last major climb of Tour de France 2027 stage 19 on 23 July, from Hasparren to Laruns. ASO lists Burdincurutcheta at 8.7 km and 9.3 percent, Bagargui, Soudet and Marie-Blanque before the drop into Laruns. ASO names four climbs: Burdincurutcheta at 8.7 km and 9.3 percent, Bagargui at 4.8 km and 6.4 percent, then Soudet and Marie-Blanque before the drop into Laruns. The stage page lists 4,300 m of climbing. Basque roads open the day, then the race crosses Soudet and Marie-Blanque before Laruns. The official wonder-road note calls this the final mountain battle of the Tour, building to Marie-Blanque. Stage 20 the next day is a flat run from Maubourguet to Libourne.",
+      "zh": "瑪麗布朗克山口是2027年7月23日星期五第十九站最後一座大山。賽段為從阿斯帕倫到拉倫斯的160公里，並指出阿斯帕倫首次成為賽段城市。瑪麗布朗克山口是2027年7月23日環法第十九站最後一座大山，路線從阿斯帕倫到拉倫斯。主辦單位列出比爾丹庫魯切塔8.7公里、坡度9.3%，以及巴加吉、蘇德與瑪麗布朗克，之後下坡進入拉倫斯。主辦單位點名四座登山：比爾丹庫魯切塔長8.7公里、坡度9.3%，巴加吉長4.8公里、坡度6.4%，接著是蘇德與瑪麗布朗克，之後下坡進入拉倫斯。當天先走巴斯克道路，再越過蘇德與瑪麗布朗克，最後抵達拉倫斯。賽程新聞把這站稱為本屆最後一場山地戰，高潮在瑪麗布朗克。隔天第二十站是從莫布爾蓋到利布爾訥的平路。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}
