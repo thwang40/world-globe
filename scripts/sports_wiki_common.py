@@ -63,12 +63,33 @@ def opencc_s2t():
     return _S2T
 
 
+# Proper nouns that OpenCC s2t rewrites character by character although the
+# original spelling is standard Traditional Chinese: (rewritten, standard).
+_ZH_PROPER_NOUN_PAIRS = (
+    ("特倫託", "特倫托"),
+    ("卡託維", "卡托維"),
+    ("羅韋雷託", "羅韋雷托"),
+    ("安納託利亞", "安納托利亞"),
+    ("於斯屈達爾", "于斯屈達爾"),
+    ("佈雷西亞", "布雷西亞"),
+    ("波利採", "波利采"),
+    ("正官莊", "正官庄"),
+    ("秋田莊內", "秋田庄內"),
+    ("鳥棲", "鳥栖"),
+    ("拉茨瓦維採", "拉茨瓦維采"),
+)
+
+
 def _zh_norm_variant_pairs(text):
+    text = str(text)
+    for rewritten, standard in _ZH_PROPER_NOUN_PAIRS:
+        text = text.replace(rewritten, standard)
     return (
-        str(text)
+        text
         .replace("裡", "里")
         .replace("裏", "里")
         .replace("臺", "台")
+        .replace("巖", "岩")
         .replace("牀", "床")
         .replace("羣", "群")
         .replace("喫", "吃")
