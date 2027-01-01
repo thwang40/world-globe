@@ -63,11 +63,29 @@ def opencc_s2t():
     return _S2T
 
 
+def _zh_norm_variant_pairs(text):
+    return (
+        str(text)
+        .replace("裡", "里")
+        .replace("裏", "里")
+        .replace("臺", "台")
+        .replace("牀", "床")
+        .replace("羣", "群")
+        .replace("喫", "吃")
+    )
+
+
 def zh_contains_simplified(text):
     """True when OpenCC s2t would still change the string (mainland simplified glyphs present)."""
     if not text or not re.search(r"[\u4e00-\u9fff]", str(text)):
         return False
-    return opencc_s2t().convert(str(text)) != str(text)
+    raw = str(text)
+    converted = opencc_s2t().convert(raw)
+    if converted == raw:
+        return False
+    if _zh_norm_variant_pairs(converted) == _zh_norm_variant_pairs(raw):
+        return False
+    return True
 
 
 def polish_football_intro_zh(text):
