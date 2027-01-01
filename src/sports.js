@@ -1175,6 +1175,7 @@ function bind(root) {
     const button = event.currentTarget;
     const img = button.querySelector("img");
     openPhotoLightbox(button.dataset.photoEnlarge, img?.alt || "");
+  });
   root.querySelector("[data-video-play]")?.addEventListener("click", (event) => {
     const button = event.currentTarget;
     const videoId = button.dataset.videoPlay;
