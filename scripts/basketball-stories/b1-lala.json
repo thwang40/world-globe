@@ -1,46 +1,51 @@
 {
   "stadiumId": "b1-lala",
   "sources": [
-    "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+    "https://ja.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY",
+    "https://en.wikipedia.org/wiki/Chiba_Jets_Funabashi"
   ],
   "claims": [
     {
-      "text": "LaLa arena TOKYO-BAY (https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY)",
-      "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+      "text": "LaLa arena TOKYO-BAY was completed on 17 April 2024 and is the Chiba Jets' home arena",
+      "url": "https://ja.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
     },
     {
-      "text": "B.PREMIER venue",
-      "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+      "text": "Mitsui Fudosan and mixi developed it, Shimizu built it and HKS designed the exterior",
+      "url": "https://ja.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
     },
     {
-      "text": "Capacity 11000",
-      "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+      "text": "The Jets' first B.League game there was on 5 October 2024 against Brex and it hosted the 2025 All-Star Weekend",
+      "url": "https://ja.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
     },
     {
-      "text": "Home: Chiba Jets",
-      "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+      "text": "It is about six minutes on foot from Minami-Funabashi station",
+      "url": "https://ja.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+    },
+    {
+      "text": "The Jets won the East Asia Super League in 2024",
+      "url": "https://en.wikipedia.org/wiki/Chiba_Jets_Funabashi"
     }
   ],
   "sections": {
     "history": {
-      "en": "LaLa arena TOKYO-BAY hosts B.PREMIER basketball in Funabashi.",
-      "zh": "LaLa arena TOKYO-BAY位於船橋，舉辦B.PREMIER賽事。"
+      "en": "The Jets announced a “dream arena” project in 2019, and Mitsui Fudosan and mixi carried it forward on a LaLaport parking lot in Funabashi. The building was completed in April 2024 and opened with Mr.Children concerts that July.",
+      "zh": "千葉噴射機2019年宣布「夢想球館」計畫，由三井不動產與mixi在船橋LaLaport停車場用地推動。2024年4月完工，7月以Mr.Children演唱會揭幕。"
     },
     "architecture": {
-      "en": "LaLa arena TOKYO-BAY seats about 11,000 for basketball.",
-      "zh": "LaLa arena TOKYO-BAY籃球賽事座位約11,000席。"
+      "en": "Shimizu Corporation designed and built the arena, with HKS shaping the exterior. At about 11,000 it is the largest arena in Chiba Prefecture, a big step up from the club's old Funabashi Arena.",
+      "zh": "清水建設負責設計施工，外觀由HKS操刀。約11,000人的容量是千葉縣內最大球館，比球隊舊主場船橋體育館大幅升級。"
     },
     "moments": {
-      "en": "LaLa arena TOKYO-BAY hosts B.League regular-season games per the league schedule.",
-      "zh": "LaLa arena TOKYO-BAY依聯盟賽程舉行B.League例行賽。"
+      "en": "The first league game here, against Utsunomiya Brex, tipped off on 5 October 2024. The building then hosted the B.League All-Star Weekend in January 2025 and Japan national team games that summer.",
+      "zh": "2024年10月5日對宇都宮Brex是館內首場聯盟賽事。2025年1月承辦B聯盟全明星週末，同年夏天再舉行日本男籃代表隊比賽。"
     },
     "homeTeam": {
-      "en": "Chiba Jets list LaLa arena TOKYO-BAY as a home venue in the B.PREMIER.",
-      "zh": "千葉噴射機在B.PREMIER以此為主場。"
+      "en": "The Chiba Jets have played full time here since 2024–25. The move followed a trophy-rich spell that included the 2024 East Asia Super League title.",
+      "zh": "千葉噴射機自2024–25季起以此為主場。遷館前球隊戰績輝煌，包括2024年東亞超級聯賽冠軍。"
     },
     "visiting": {
-      "en": "The building is in Funabashi.",
-      "zh": "館址在船橋。"
+      "en": "Walk about six minutes from JR Minami-Funabashi station. The arena has no dedicated car or bicycle parking, so rail or the buses from Tsudanuma are the sensible choices.",
+      "zh": "JR南船橋站步行約6分鐘。球館不設專用汽車與自行車停車場，搭電車或津田沼出發的公車最實際。"
     }
   }
 }

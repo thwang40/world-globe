@@ -1,46 +1,52 @@
 {
   "stadiumId": "el-ldlc",
   "sources": [
-    "https://en.wikipedia.org/wiki/LDLC_Arena"
+    "https://en.wikipedia.org/wiki/LDLC_Arena",
+    "https://en.wikipedia.org/wiki/ASVEL_Basket",
+    "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
   ],
   "claims": [
     {
-      "text": "LDLC Arena (https://en.wikipedia.org/wiki/LDLC_Arena)",
+      "text": "LDLC Arena in Décines-Charpieu was inaugurated in November 2023, owned by OL Groupe",
       "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
     },
     {
-      "text": "EuroLeague venue",
+      "text": "Populous and Citinea designed and built it with a 1,200 tonne roof structure spanning 70 metres and less concrete than first planned",
       "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
     },
     {
-      "text": "Capacity 16000",
+      "text": "Capacity is 16,000 for concerts and 12,523 for basketball, reached by tram T7 at Décines-OL Vallée",
       "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
     },
     {
-      "text": "Home: LDLC ASVEL",
-      "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
+      "text": "ASVEL have 21 French championships and play at both this arena and the Astroballe",
+      "url": "https://en.wikipedia.org/wiki/ASVEL_Basket"
+    },
+    {
+      "text": "ASVEL list LDLC Arena and Astroballe for the 2026-27 EuroLeague",
+      "url": "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
     }
   ],
   "sections": {
     "history": {
-      "en": "LDLC Arena hosts EuroLeague basketball in Décines-Charpieu.",
-      "zh": "LDLC Arena位於里昂，舉辦EuroLeague賽事。"
+      "en": "ASVEL announced an arena plan in 2018 because the 5,556-seat Astroballe fell short of EuroLeague needs. Olympique Lyonnais took over the project and opened the hall beside its football stadium in November 2023.",
+      "zh": "5,556席的Astroballe達不到歐洲聯賽標準，ASVEL 2018年宣布建館計畫。之後由里昂足球俱樂部集團接手，2023年11月在足球場旁啟用。"
     },
     "architecture": {
-      "en": "LDLC Arena seats about 16,000 for basketball.",
-      "zh": "LDLC Arena籃球賽事座位約16,000席。"
+      "en": "A roof structure of about 1,200 tonnes spans 70 metres, and the builders cut concrete use by a quarter against early plans. The arena reaches 16,000 for concerts and about 12,500 for basketball.",
+      "zh": "約1,200公噸的屋頂結構跨越70公尺，混凝土用量較原案減少四分之一。演唱會容量可達16,000人，籃球約12,500席。"
     },
     "moments": {
-      "en": "LDLC Arena hosts EuroLeague regular-season games per the league schedule.",
-      "zh": "LDLC Arena依聯盟賽程舉行EuroLeague例行賽。"
+      "en": "The opening made this the largest event hall in France outside Paris. It gave a club long associated with Villeurbanne a big-stage setting for EuroLeague visits from Europe's giants.",
+      "zh": "啟用後它成為巴黎以外法國最大的活動場館。長年扎根維勒班的球隊，從此有了迎戰歐洲豪門的大舞台。"
     },
     "homeTeam": {
-      "en": "LDLC ASVEL list LDLC Arena as a home venue in the EuroLeague.",
-      "zh": "ASVEL在EuroLeague以此為主場。"
+      "en": "LDLC ASVEL, with Tony Parker as its best-known owner, hold 21 French league titles. For 2026–27 they divide EuroLeague home dates between this arena and the Astroballe.",
+      "zh": "以Tony Parker為招牌老闆的LDLC ASVEL握有21座法國聯賽冠軍。2026–27季歐洲聯賽主場分在本館與Astroballe兩地。"
     },
     "visiting": {
-      "en": "The building is in Décines-Charpieu.",
-      "zh": "館址在里昂。"
+      "en": "Take tram T7 or bus line 85 to Décines–OL Vallée, east of Lyon. Confirm the venue on your ticket, since an ASVEL date may be in Villeurbanne instead.",
+      "zh": "搭T7電車或85路公車至里昂東郊的Décines–OL Vallée站。ASVEL部分場次在維勒班進行，請先核對票面場館。"
     }
   }
 }

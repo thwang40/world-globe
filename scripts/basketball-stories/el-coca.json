@@ -1,46 +1,51 @@
 {
   "stadiumId": "el-coca",
   "sources": [
-    "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
+    "https://en.wikipedia.org/wiki/Coca-Cola_Arena",
+    "https://en.wikipedia.org/wiki/Dubai_Basketball"
   ],
   "claims": [
     {
-      "text": "Coca-Cola Arena (https://en.wikipedia.org/wiki/Coca-Cola_Arena)",
+      "text": "Coca-Cola Arena in City Walk opened on 6 June 2019 with a capacity of 17,000",
       "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
     },
     {
-      "text": "EuroLeague venue",
+      "text": "The roof supports 190 tonnes and the façade has 4,600 LEDs",
       "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
     },
     {
-      "text": "Capacity 17000",
+      "text": "It staged the 2024 EuroLeague Next Generation Tournament and a San Miguel v Barangay Ginebra game on 26 October 2025",
       "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
     },
     {
-      "text": "Home: Dubai Basketball",
+      "text": "Dubai Basketball was founded in 2023 and entered the EuroLeague in 2025",
+      "url": "https://en.wikipedia.org/wiki/Dubai_Basketball"
+    },
+    {
+      "text": "It is near Financial Centre Road and Sheikh Zayed Road",
       "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Coca-Cola Arena hosts EuroLeague basketball in Dubai.",
-      "zh": "可口可樂體育館位於杜拜，舉辦EuroLeague賽事。"
+      "en": "Dubai opened the arena in June 2019 as a year-round indoor stage for the City Walk district. Top-level European club basketball arrived when Dubai Basketball entered the EuroLeague in 2025.",
+      "zh": "杜拜2019年6月在City Walk啟用這座全年可用的室內舞台。2025年杜拜籃球隊加入歐洲聯賽，歐洲頂級俱樂部籃球正式進駐。"
     },
     "architecture": {
-      "en": "Coca-Cola Arena seats about 17,000 for basketball.",
-      "zh": "可口可樂體育館籃球賽事座位約17,000席。"
+      "en": "Populous designed a 17,000-capacity house with 17 elevators, 26 escalators and a roof able to carry 190 tonnes of show rigging. The front wall is lit by 4,600 LEDs.",
+      "zh": "Populous設計的17,000人場館配有17部電梯、26座手扶梯，屋頂可吊掛190公噸設備。正面立面由4,600顆LED點亮。"
     },
     "moments": {
-      "en": "Coca-Cola Arena hosts EuroLeague regular-season games per the league schedule.",
-      "zh": "可口可樂體育館依聯盟賽程舉行EuroLeague例行賽。"
+      "en": "The 2024 EuroLeague Next Generation youth tournament was played here. In October 2025, Manila rivals San Miguel and Barangay Ginebra met in the arena to mark the PBA's golden season.",
+      "zh": "2024年歐洲聯賽青年次世代賽在此舉行。2025年10月，菲律賓勁旅生力啤酒與金銳又在館內對戰，慶祝PBA金季。"
     },
     "homeTeam": {
-      "en": "Dubai Basketball list Coca-Cola Arena as a home venue in the EuroLeague.",
-      "zh": "杜拜籃球在EuroLeague以此為主場。"
+      "en": "Dubai Basketball, founded in 2023, plays both EuroLeague and Adriatic League home games here. The club beat Red Star Belgrade in its very first ABA League outing in September 2024.",
+      "zh": "2023年成立的杜拜籃球隊在此打歐洲聯賽與亞得里亞聯賽主場。2024年9月的ABA聯盟首戰就擊敗貝爾格勒紅星。"
     },
     "visiting": {
-      "en": "The building is in Dubai.",
-      "zh": "館址在杜拜。"
+      "en": "The arena is in City Walk in central Dubai, close to Financial Centre Road and Sheikh Zayed Road. A taxi is the simplest door-to-door option, especially in the hot months.",
+      "zh": "球館位於杜拜市中心City Walk，鄰近Financial Centre Road與Sheikh Zayed Road。搭計程車直達最省事，炎熱月份尤其如此。"
     }
   }
 }

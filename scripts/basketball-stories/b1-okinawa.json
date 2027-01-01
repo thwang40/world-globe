@@ -1,46 +1,53 @@
 {
   "stadiumId": "b1-okinawa",
   "sources": [
-    "https://en.wikipedia.org/wiki/Okinawa_Arena"
+    "https://en.wikipedia.org/wiki/Okinawa_Arena",
+    "https://ja.wikipedia.org/wiki/沖縄アリーナ",
+    "https://en.wikipedia.org/wiki/Ryukyu_Golden_Kings",
+    "https://ja.wikipedia.org/wiki/琉球ゴールデンキングス"
   ],
   "claims": [
     {
-      "text": "Okinawa Arena (https://en.wikipedia.org/wiki/Okinawa_Arena)",
+      "text": "Okinawa Arena opened in 2021 on the former Okinawa City bullfighting ring site and was Japan's venue for the 2023 FIBA World Cup",
       "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
     },
     {
-      "text": "B.PREMIER venue",
+      "text": "The plan was for 10,000 people with parking for 1,000 vehicles",
       "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
     },
     {
-      "text": "Capacity 10000",
-      "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
+      "text": "It has been called Okinawa Suntory Arena since 1 February 2025 and hosted the 2024 B.League All-Star Weekend",
+      "url": "https://ja.wikipedia.org/wiki/沖縄アリーナ"
     },
     {
-      "text": "Home: Ryukyu Golden Kings",
-      "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
+      "text": "The Golden Kings won the 2022-23 B.League title",
+      "url": "https://en.wikipedia.org/wiki/Ryukyu_Golden_Kings"
+    },
+    {
+      "text": "The Golden Kings won their first Emperor's Cup in the 2024-25 season",
+      "url": "https://ja.wikipedia.org/wiki/琉球ゴールデンキングス"
     }
   ],
   "sections": {
     "history": {
-      "en": "Okinawa Arena hosts B.PREMIER basketball in Okinawa.",
-      "zh": "沖繩體育館位於沖繩，舉辦B.PREMIER賽事。"
+      "en": "Okinawa City replaced its bullfighting ring in Koza Sports Park with an arena that opened in 2021. A naming deal turned it into Okinawa Suntory Arena from February 2025.",
+      "zh": "沖繩市在胡差運動公園的舊鬥牛場原址興建球館，2021年啟用。2025年2月起依命名權合約改稱沖繩三得利體育館。"
     },
     "architecture": {
-      "en": "Okinawa Arena seats about 10,000 for basketball.",
-      "zh": "沖繩體育館籃球賽事座位約10,000席。"
+      "en": "The five-storey building was planned around 10,000 people, with about 26,000 square metres of floor space. It was designed for basketball as a show, with spectators wrapped around the court and a long roof truss clearing the view.",
+      "zh": "地上五層建築以容納10,000人規劃，總樓地板面積約2.6萬平方公尺。設計以籃球觀賽體驗為核心，看台環繞球場，大跨度屋架讓視線無柱遮擋。"
     },
     "moments": {
-      "en": "Okinawa Arena hosts B.League regular-season games per the league schedule.",
-      "zh": "沖繩體育館依聯盟賽程舉行B.League例行賽。"
+      "en": "It was Japan's only venue for the 2023 FIBA Basketball World Cup, co-hosted with the Philippines and Indonesia. The B.League All-Star Weekend followed in January 2024.",
+      "zh": "2023年FIBA籃球世界盃由日本、菲律賓與印尼合辦，本館是日本唯一賽場。2024年1月再舉行B聯盟全明星週末。"
     },
     "homeTeam": {
-      "en": "Ryukyu Golden Kings list Okinawa Arena as a home venue in the B.PREMIER.",
-      "zh": "琉球黃金國王在B.PREMIER以此為主場。"
+      "en": "The Ryukyu Golden Kings won the B.League title in 2022–23 after four championships in the old bj-league. They added their first Emperor's Cup in the 2024–25 season.",
+      "zh": "琉球黃金國王在舊bj聯盟四度奪冠後，2022–23季拿下B聯盟總冠軍。2024–25季又首次捧起天皇盃。"
     },
     "visiting": {
-      "en": "The building is in Okinawa.",
-      "zh": "館址在沖繩。"
+      "en": "The arena is in Koza Sports Park in Okinawa City, in the middle of the main island, well north of Naha and beyond the monorail. Plan on a bus, taxi or car and allow for post-game traffic from the 1,000-space parking area.",
+      "zh": "球館位於沖繩本島中部沖繩市的胡差運動公園，距那霸有一段路，單軌電車到不了。請規劃公車、計程車或自駕，並預留千車位停車場散場時間。"
     }
   }
 }

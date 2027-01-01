@@ -1,46 +1,54 @@
 {
   "stadiumId": "cba-shanghai",
   "sources": [
-    "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
+    "https://zh.wikipedia.org/wiki/上海体育馆",
+    "https://zh.wikipedia.org/wiki/上海久事大鲨鱼篮球俱乐部",
+    "https://zh.wikipedia.org/wiki/2025年至2026年中国男子篮球职业联赛",
+    "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium",
+    "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium_station"
   ],
   "claims": [
     {
-      "text": "Shanghai Indoor Stadium (https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium)",
+      "text": "Construction restarted in 1973, finished in 1975 and the stadium entered use in 1976; it was remodelled in 1999 and 2004",
+      "url": "https://zh.wikipedia.org/wiki/上海体育馆"
+    },
+    {
+      "text": "The Sharks moved into Shanghai Indoor Stadium in 2023",
+      "url": "https://zh.wikipedia.org/wiki/上海久事大鲨鱼篮球俱乐部"
+    },
+    {
+      "text": "Shanghai were 2025-26 regular season and finals champions",
+      "url": "https://zh.wikipedia.org/wiki/2025年至2026年中国男子篮球职业联赛"
+    },
+    {
+      "text": "The stadium hosts the Shanghai Masters snooker event",
       "url": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
     },
     {
-      "text": "CBA venue",
-      "url": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
-    },
-    {
-      "text": "Capacity 10000",
-      "url": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
-    },
-    {
-      "text": "Home: Shanghai Sharks",
-      "url": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
+      "text": "Shanghai Indoor Stadium station connects Metro Lines 1 and 4",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Shanghai Indoor Stadium hosts CBA basketball in Shanghai.",
-      "zh": "上海體育館位於上海，舉辦CBA賽事。"
+      "en": "First proposed for People's Square in 1958 and delayed by hardship years, the “ten-thousand-person hall” finally entered use in Xuhui in 1976. It was remodelled in 1999 and refreshed again for 2004, before the Sharks moved in during 2023.",
+      "zh": "這座「萬體館」1958年原擬建於人民廣場，歷經困難時期延宕，1976年才在徐匯投入使用。1999年改建、2004年翻新，2023年大鯊魚遷入。"
     },
     "architecture": {
-      "en": "Shanghai Indoor Stadium seats about 10,000 for basketball.",
-      "zh": "上海體育館籃球賽事座位約10,000席。"
+      "en": "The round hall doubles as the Shanghai Grand Stage for concerts. The current basketball configuration is about 10,000 seats, and it sits beside the city's swimming hall and big outdoor stadium.",
+      "zh": "圓形主館兼作「上海大舞台」舉辦演出。目前籃球配置約10,000席，旁邊就是上海游泳館與上海體育場。"
     },
     "moments": {
-      "en": "Shanghai Indoor Stadium hosts CBA regular-season games per the league schedule.",
-      "zh": "上海體育館依聯盟賽程舉行CBA例行賽。"
+      "en": "The 2005 World Table Tennis Championships and the 2007 Special Olympics held events here. It is also the annual stage of the Shanghai Masters snooker tournament, and in 2025–26 its basketball tenants swept both the regular-season and finals crowns.",
+      "zh": "2005年世界桌球錦標賽與2007年特殊奧運都在此舉行，年度上海大師賽撞球賽也以此為舞台。2025–26季進駐的大鯊魚更包辦例行賽與總決賽雙冠。"
     },
     "homeTeam": {
-      "en": "Shanghai Sharks list Shanghai Indoor Stadium as a home venue in the CBA.",
-      "zh": "上海大鯊魚在CBA以此為主場。"
+      "en": "Shanghai Jiushi Sharks, the club that developed Yao Ming, beat Zhejiang Guangsha in the 2026 finals after going 38–4 in the regular season. It was their first championship since the Yao-led title of 2001–02.",
+      "zh": "培育出姚明的上海久事大鯊魚，例行賽38勝4負，並在2026年總決賽擊敗浙江廣廈。這是自2001–02季姚明率隊奪冠後的首座總冠軍。"
     },
     "visiting": {
-      "en": "The building is in Shanghai.",
-      "zh": "館址在上海。"
+      "en": "Take Metro Line 1 or 4 to Shanghai Indoor Stadium station. The similarly named Shanghai Stadium is next door, so follow signs for the 體育館 indoor hall rather than the football ground.",
+      "zh": "搭地鐵1號或4號線至上海體育館站。隔壁是名稱相近的上海體育場，進場時認明「體育館」指標，別走到足球場。"
     }
   }
 }

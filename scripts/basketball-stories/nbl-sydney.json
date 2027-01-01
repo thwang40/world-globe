@@ -1,46 +1,56 @@
 {
   "stadiumId": "nbl-sydney",
   "sources": [
-    "https://en.wikipedia.org/wiki/Sydney_SuperDome"
+    "https://en.wikipedia.org/wiki/Sydney_SuperDome",
+    "https://en.wikipedia.org/wiki/Sydney_Kings",
+    "https://en.wikipedia.org/wiki/Olympic_Park_railway_station,_Sydney"
   ],
   "claims": [
     {
-      "text": "Sydney SuperDome (https://en.wikipedia.org/wiki/Sydney_SuperDome)",
+      "text": "The Sydney SuperDome was opened by Premier Bob Carr in November 1999 with Luciano Pavarotti",
       "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
     },
     {
-      "text": "NBL venue",
+      "text": "Designed by Cox Architecture and Yaeger Architecture with 18 steel masts supporting the roof",
       "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
     },
     {
-      "text": "Capacity 21000",
+      "text": "It hosted the 2000 Olympic basketball finals",
       "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
     },
     {
-      "text": "Home: Sydney Kings",
+      "text": "The Kings set an NBL record of 18,589 on 5 April 2026 and it was renamed Afterpay Arena in July 2026",
       "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
+    },
+    {
+      "text": "The Kings have six NBL championships including 2026",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Kings"
+    },
+    {
+      "text": "Olympic Park station is served by T7 Olympic Park Line trains",
+      "url": "https://en.wikipedia.org/wiki/Olympic_Park_railway_station,_Sydney"
     }
   ],
   "sections": {
     "history": {
-      "en": "Sydney SuperDome hosts NBL basketball in Sydney.",
-      "zh": "雪梨超級巨蛋位於雪梨，舉辦NBL賽事。"
+      "en": "Built for the 2000 Games, the SuperDome opened in November 1999 with a Luciano Pavarotti concert. It has since worn the Acer, Allphones and Qudos Bank names and became Afterpay Arena in July 2026.",
+      "zh": "超級巨蛋為2000年奧運而建，1999年11月以帕華洛帝演唱會揭幕。其後歷經Acer、Allphones、Qudos Bank等冠名，2026年7月更名Afterpay Arena。"
     },
     "architecture": {
-      "en": "Sydney SuperDome seats about 21,000 for basketball.",
-      "zh": "雪梨超級巨蛋籃球賽事座位約21,000席。"
+      "en": "Eighteen steel masts rising 42 metres hold up the cable-tensioned roof. The arena is rated at 21,000, with an exact maximum of 21,032, while the seated sporting bowl runs nearer eighteen thousand, and rooftop solar panels supply part of the power.",
+      "zh": "18根高42公尺的鋼桅以纜索吊起屋頂。場館容量以21,000人計，精確上限21,032人，一般體育座位配置約一萬八千，屋頂太陽能板供應部分用電。"
     },
     "moments": {
-      "en": "Sydney SuperDome hosts NBL regular-season games per the league schedule.",
-      "zh": "雪梨超級巨蛋依聯盟賽程舉行NBL例行賽。"
+      "en": "The United States beat France 85–75 here for Olympic men's basketball gold in 2000. In April 2026 the fifth game of the Kings–36ers championship series drew 18,589, the NBL's single-game record.",
+      "zh": "2000年奧運男籃金牌戰，美國在此以85比75擊敗法國。2026年4月國王與36人的總冠軍第五戰湧入18,589人，寫下NBL單場紀錄。"
     },
     "homeTeam": {
-      "en": "Sydney Kings list Sydney SuperDome as a home venue in the NBL.",
-      "zh": "雪梨國王在NBL以此為主場。"
+      "en": "The Sydney Kings play all their home games here and fans call it the “King-Dome”. Their six championships came in 2003, 2004, 2005, 2022, 2023 and 2026.",
+      "zh": "雪梨國王所有主場賽事都在此進行，球迷暱稱「國王巨蛋」。六座冠軍分別在2003、2004、2005、2022、2023與2026年。"
     },
     "visiting": {
-      "en": "The building is in Sydney.",
-      "zh": "館址在雪梨。"
+      "en": "Take the T7 Olympic Park Line to Olympic Park station in Sydney Olympic Park. Shuttle trains run from Lidcombe and major events bring extra services, so check the timetable before you set out.",
+      "zh": "搭T7奧林匹克公園線至雪梨奧林匹克公園的Olympic Park站。平日由Lidcombe接駁，大型活動另有加班車，出發前先查時刻表。"
     }
   }
 }

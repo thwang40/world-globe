@@ -1,46 +1,51 @@
 {
   "stadiumId": "nbl-wollongong",
   "sources": [
-    "https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre"
+    "https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre",
+    "https://en.wikipedia.org/wiki/Illawarra_Hawks"
   ],
   "claims": [
     {
-      "text": "Wollongong Entertainment Centre (https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre)",
+      "text": "The Wollongong Entertainment Centre opened on 5 September 1998 with Bob Dylan and Patti Smith",
       "url": "https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre"
     },
     {
-      "text": "NBL venue",
+      "text": "It was designed by the New South Wales Government Architect and is a three-minute walk from the city centre",
       "url": "https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre"
     },
     {
-      "text": "Capacity 6000",
+      "text": "The record attendance is 5,839 on 18 February 2005",
       "url": "https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre"
     },
     {
-      "text": "Home: Illawarra Hawks",
+      "text": "A January 2026 state funding announcement began planning for a new 9,500-seat WIN Arena on the site",
       "url": "https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre"
+    },
+    {
+      "text": "The Hawks won NBL titles in 2001 and 2025",
+      "url": "https://en.wikipedia.org/wiki/Illawarra_Hawks"
     }
   ],
   "sections": {
     "history": {
-      "en": "Wollongong Entertainment Centre hosts NBL basketball in Wollongong.",
-      "zh": "臥龍崗娛樂中心位於臥龍崗，舉辦NBL賽事。"
+      "en": "The beachside centre opened in September 1998 with Bob Dylan and Patti Smith on the bill. It gave the Hawks, NBL members since 1979, a modern home they nickname “The Sandpit”.",
+      "zh": "這座濱海場館1998年9月啟用，首場演出由Bob Dylan與Patti Smith擔綱。1979年就加入NBL的老鷹隊從此有了現代化主場，暱稱「沙坑」。"
     },
     "architecture": {
-      "en": "Wollongong Entertainment Centre seats about 6,000 for basketball.",
-      "zh": "臥龍崗娛樂中心籃球賽事座位約6,000席。"
+      "en": "The New South Wales Government Architect designed the building, which is quoted at about 6,000 for big occasions. A much larger replacement WIN Arena is being planned for the same site after state funding announced in January 2026.",
+      "zh": "建築由新南威爾斯州政府建築師事務單位設計，大型場合約可容納6,000人。州政府2026年1月宣布撥款後，原址正規劃規模大得多的新WIN Arena。"
     },
     "moments": {
-      "en": "Wollongong Entertainment Centre hosts NBL regular-season games per the league schedule.",
-      "zh": "臥龍崗娛樂中心依聯盟賽程舉行NBL例行賽。"
+      "en": "The building's record crowd of 5,839 came on 18 February 2005, when the Hawks closed the regular season against Sydney. Beyond basketball, it was chosen to stage every match of the 2026 Wheelchair Rugby League World Cup.",
+      "zh": "館內觀眾紀錄5,839人創於2005年2月18日老鷹對雪梨國王的例行賽收官戰。籃球之外，它也獲選承辦2026年輪椅橄欖球聯盟世界盃全部賽事。"
     },
     "homeTeam": {
-      "en": "Illawarra Hawks list Wollongong Entertainment Centre as a home venue in the NBL.",
-      "zh": "伊拉瓦拉鷹在NBL以此為主場。"
+      "en": "The Illawarra Hawks are the only club to have played every NBL season since 1979. They won championships in 2001 and 2025.",
+      "zh": "伊拉瓦拉老鷹是唯一從1979年聯盟創立起每季都參賽的球隊。兩座總冠軍分別在2001年與2025年到手。"
     },
     "visiting": {
-      "en": "The building is in Wollongong.",
-      "zh": "館址在臥龍崗。"
+      "en": "The arena is about three minutes on foot from Wollongong's city centre and close to the beach. Arrive early enough for a walk along the foreshore before tip-off.",
+      "zh": "球館距臥龍崗市中心步行約三分鐘，緊鄰海灘。提早抵達，開賽前還能沿海岸散步。"
     }
   }
 }

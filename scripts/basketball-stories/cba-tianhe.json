@@ -1,46 +1,53 @@
 {
   "stadiumId": "cba-tianhe",
   "sources": [
-    "https://en.wikipedia.org/wiki/Tianhe_Gymnasium"
+    "https://en.wikipedia.org/wiki/Tianhe_Gymnasium",
+    "https://zh.wikipedia.org/wiki/广州天河体育中心",
+    "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛",
+    "https://en.wikipedia.org/wiki/Tianhe_Sports_Center_station"
   ],
   "claims": [
     {
-      "text": "Tianhe Gymnasium (https://en.wikipedia.org/wiki/Tianhe_Gymnasium)",
+      "text": "Tianhe Gymnasium is part of Tianhe Sports Center and hosted badminton at the 2010 Asian Games",
       "url": "https://en.wikipedia.org/wiki/Tianhe_Gymnasium"
     },
     {
-      "text": "CBA venue",
+      "text": "Loong Lions took over operation of the gymnasium from 1 May 2019",
       "url": "https://en.wikipedia.org/wiki/Tianhe_Gymnasium"
     },
     {
-      "text": "Capacity 8000",
-      "url": "https://en.wikipedia.org/wiki/Tianhe_Gymnasium"
+      "text": "The sports center was inaugurated on 30 August 1987; the hexagonal gym has a 126 metre roof span and 7,600 seats and became the Loong Lions home in 2016",
+      "url": "https://zh.wikipedia.org/wiki/广州天河体育中心"
     },
     {
-      "text": "Home: Guangzhou Loong Lions",
-      "url": "https://en.wikipedia.org/wiki/Tianhe_Gymnasium"
+      "text": "Guangzhou list Nansha, Tianhe and Huadu gymnasiums as 2026-27 homes",
+      "url": "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛"
+    },
+    {
+      "text": "Tianhe Sports Center station is on Guangzhou Metro Line 1",
+      "url": "https://en.wikipedia.org/wiki/Tianhe_Sports_Center_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Tianhe Gymnasium hosts CBA basketball in Guangzhou.",
-      "zh": "天河體育館位於廣州，舉辦CBA賽事。"
+      "en": "The gymnasium belongs to Tianhe Sports Center, laid out on a disused airfield and unveiled in August 1987 for China's Sixth National Games. It received a full refurbishment ahead of the 2001 National Games.",
+      "zh": "天河體育館屬於天河體育中心，該中心利用舊天河機場空地興建，1987年8月為第六屆全運會揭幕。2001年九運會前曾全面翻修。"
     },
     "architecture": {
-      "en": "Tianhe Gymnasium seats about 8,000 for basketball.",
-      "zh": "天河體育館籃球賽事座位約8,000席。"
+      "en": "A hexagonal shell spans 126 metres of roof without interior supports. Seating is counted at 8,000 for big nights, with the fixed house listed nearer 7,600.",
+      "zh": "六角形外觀的屋頂跨度達126公尺，館內沒有支柱。熱門賽事以8,000人計，固定座位約7,600席。"
     },
     "moments": {
-      "en": "Tianhe Gymnasium hosts CBA regular-season games per the league schedule.",
-      "zh": "天河體育館依聯盟賽程舉行CBA例行賽。"
+      "en": "Badminton at the 2010 Guangzhou Asian Games was played here. The Loong Lions made it their main home in 2016 and took over running the building in May 2019.",
+      "zh": "2010年廣州亞運羽球賽在此舉行。龍獅自2016年起以本館為主要主場，2019年5月接手營運。"
     },
     "homeTeam": {
-      "en": "Guangzhou Loong Lions list Tianhe Gymnasium as a home venue in the CBA.",
-      "zh": "廣州龍獅在CBA以此為主場。"
+      "en": "Guangzhou Loong Lions split their 2026–27 home schedule among Tianhe, Nansha and Huadu gymnasiums. The franchise traces back to a Shaanxi side formed in 2000 that later moved south to Guangdong.",
+      "zh": "廣州龍獅2026–27季主場分配在天河、南沙與花都三座體育館。球團源自2000年組建的陝西球隊，日後南遷廣東。"
     },
     "visiting": {
-      "en": "The building is in Guangzhou.",
-      "zh": "館址在廣州。"
+      "en": "Guangzhou Metro Line 1 stops at Tianhe Sports Center beside the grounds, and the APM line's south station is about 200 metres away. Check which of the three home arenas your game is in before travelling.",
+      "zh": "搭廣州地鐵1號線至體育中心站即達園區，APM線天河體育中心南站也僅約200公尺。出發前先確認比賽排在三座主場中的哪一座。"
     }
   }
 }

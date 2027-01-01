@@ -1,46 +1,56 @@
 {
   "stadiumId": "el-oaka",
   "sources": [
-    "https://en.wikipedia.org/wiki/Telekom_Center_Athens"
+    "https://en.wikipedia.org/wiki/Telekom_Center_Athens",
+    "https://en.wikipedia.org/wiki/Panathinaikos_B.C.",
+    "https://en.wikipedia.org/wiki/Eirini_metro_station"
   ],
   "claims": [
     {
-      "text": "Telekom Center Athens (https://en.wikipedia.org/wiki/Telekom_Center_Athens)",
+      "text": "The Olympic Indoor Hall in Marousi was completed in 1994 and is Greece's largest indoor venue",
       "url": "https://en.wikipedia.org/wiki/Telekom_Center_Athens"
     },
     {
-      "text": "EuroLeague venue",
+      "text": "Its A-frame roof uses four 35 metre pylons set 108 metres apart",
       "url": "https://en.wikipedia.org/wiki/Telekom_Center_Athens"
     },
     {
-      "text": "Capacity 17600",
+      "text": "Panathinaikos signed a 49-year concession in 2023 and the Telekom name was announced in August 2025",
       "url": "https://en.wikipedia.org/wiki/Telekom_Center_Athens"
     },
     {
-      "text": "Home: Panathinaikos",
+      "text": "Panathinaikos won the 2007 Final Four here and Olympiacos won the 2026 Final Four here",
       "url": "https://en.wikipedia.org/wiki/Telekom_Center_Athens"
+    },
+    {
+      "text": "Panathinaikos have seven EuroLeague titles",
+      "url": "https://en.wikipedia.org/wiki/Panathinaikos_B.C."
+    },
+    {
+      "text": "Eirini station on Line 1 is adjacent to the Olympic complex",
+      "url": "https://en.wikipedia.org/wiki/Eirini_metro_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Telekom Center Athens hosts EuroLeague basketball in Athens.",
-      "zh": "雅典奧體位於雅典，舉辦EuroLeague賽事。"
+      "en": "The hall went up in the Spyros Louis Olympic complex in the mid-1990s and was renovated for the 2004 Games. Panathinaikos secured a 49-year concession in 2023, and the venue became Telekom Center Athens in 2025.",
+      "zh": "本館1990年代中期建於Spyros Louis奧林匹克園區，並為2004年奧運翻修。帕納辛奈克斯2023年取得49年經營權，2025年更名Telekom Center Athens。"
     },
     "architecture": {
-      "en": "Telekom Center Athens seats about 17,600 for basketball.",
-      "zh": "雅典奧體籃球賽事座位約17,600席。"
+      "en": "Four 35-metre pylons standing 108 metres apart carry the distinctive A-frame roof, which lets in plenty of daylight. The gymnastics figure is 17,600, and basketball layouts can go beyond 19,000.",
+      "zh": "四根35公尺高、相距108公尺的支柱撐起獨特的A字形屋頂，引入充足自然光。體操配置17,600席，籃球配置可超過19,000人。"
     },
     "moments": {
-      "en": "Telekom Center Athens hosts EuroLeague regular-season games per the league schedule.",
-      "zh": "雅典奧體依聯盟賽程舉行EuroLeague例行賽。"
+      "en": "The 2004 Olympic basketball finals were played here, and in 2007 Panathinaikos won a EuroLeague title on their own court. The 2026 Final Four returned, and this time arch-rivals Olympiacos beat Real Madrid for the crown.",
+      "zh": "2004年奧運籃球決賽在此舉行，2007年帕納辛奈克斯在主場拿下歐洲聯賽冠軍。2026年四強重返，這次是死敵奧林匹亞科斯擊敗皇馬登頂。"
     },
     "homeTeam": {
-      "en": "Panathinaikos list Telekom Center Athens as a home venue in the EuroLeague.",
-      "zh": "帕納辛奈克斯在EuroLeague以此為主場。"
+      "en": "Panathinaikos hold seven EuroLeague championships, the most recent in 2024. The floor is also the main home of the Greek national team.",
+      "zh": "帕納辛奈克斯握有七座歐洲聯賽冠軍，最近一次在2024年。這裡同時是希臘國家男籃的主要主場。"
     },
     "visiting": {
-      "en": "The building is in Athens.",
-      "zh": "館址在雅典。"
+      "en": "Take Athens Metro Line 1 to Eirini, beside the Olympic complex in Marousi. Trains run from central Athens and Piraeus on the same line, and the platforms get crowded after big games.",
+      "zh": "搭雅典地鐵1號線至瑪魯西奧運園區旁的Eirini站。同一路線串連市中心與比雷埃夫斯，大賽散場後月台很擁擠。"
     }
   }
 }

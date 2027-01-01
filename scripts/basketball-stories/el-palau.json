@@ -1,46 +1,52 @@
 {
   "stadiumId": "el-palau",
   "sources": [
-    "https://en.wikipedia.org/wiki/Palau_Blaugrana"
+    "https://en.wikipedia.org/wiki/Palau_Blaugrana",
+    "https://en.wikipedia.org/wiki/FC_Barcelona_Bàsquet",
+    "https://en.wikipedia.org/wiki/Les_Corts_station"
   ],
   "claims": [
     {
-      "text": "Palau Blaugrana (https://en.wikipedia.org/wiki/Palau_Blaugrana)",
+      "text": "Palau Blaugrana was built in 1971 for 5,696 spectators and remodelled in 1994 to 7,585",
       "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
     },
     {
-      "text": "EuroLeague venue",
+      "text": "It hosted roller hockey, taekwondo and judo at the 1992 Olympics and the court area was renovated in 2016",
       "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
     },
     {
-      "text": "Capacity 7585",
+      "text": "It is in the Camp Nou complex and a new Palau of about 12,500 is planned",
       "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
     },
     {
-      "text": "Home: FC Barcelona",
-      "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
+      "text": "Barcelona won the 2003 EuroLeague at Palau Sant Jordi and used Palau Blaugrana from 1971",
+      "url": "https://en.wikipedia.org/wiki/FC_Barcelona_Bàsquet"
+    },
+    {
+      "text": "Les Corts station on Line 3 is about 800 metres from Camp Nou",
+      "url": "https://en.wikipedia.org/wiki/Les_Corts_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Palau Blaugrana hosts EuroLeague basketball in Barcelona.",
-      "zh": "帕勞聖喬治宮位於巴塞隆納，舉辦EuroLeague賽事。"
+      "en": "FC Barcelona opened the Blaugrana hall in 1971 next to the Camp Nou as home for its indoor sections. A 1994 remodel enlarged it from 5,696 places, and the court area was renewed in 2016.",
+      "zh": "巴塞隆納俱樂部1971年在諾坎普旁啟用藍紅宮，作為各室內運動隊的家。1994年改建擴大原本的5,696席，2016年再更新球場區。"
     },
     "architecture": {
-      "en": "Palau Blaugrana seats about 7,585 for basketball.",
-      "zh": "帕勞聖喬治宮籃球賽事座位約7,585席。"
+      "en": "The 7,585-seat house is compact by EuroLeague standards, with stands rising steeply around the floor. The Espai Barça project foresees a much larger successor with a smaller second court.",
+      "zh": "7,585席在歐洲聯賽中屬緊湊型，看台圍繞球場陡升。Espai Barça計畫預定興建規模大得多、附小型副場的接班球館。"
     },
     "moments": {
-      "en": "Palau Blaugrana hosts EuroLeague regular-season games per the league schedule.",
-      "zh": "帕勞聖喬治宮依聯盟賽程舉行EuroLeague例行賽。"
+      "en": "Olympic roller hockey, judo and taekwondo visited in 1992. Banners and retired numbers, among them Juan Carlos Navarro's 11 and Epi's 15, mark the club's own basketball history.",
+      "zh": "1992年奧運直排輪曲棍球、柔道與跆拳道在此舉行。館內退休球衣包括Juan Carlos Navarro的11號與Epi的15號，記錄球隊籃球史。"
     },
     "homeTeam": {
-      "en": "FC Barcelona list Palau Blaugrana as a home venue in the EuroLeague.",
-      "zh": "巴塞隆納籃球隊歐洲聯賽主場設在帕勞聖喬治宮。"
+      "en": "Barça's basketball team shares the hall with the club's handball, roller hockey and futsal sides. Its first EuroLeague title, in 2003, was sealed across town at Palau Sant Jordi.",
+      "zh": "巴薩籃球隊與手球、直排輪曲棍球、室內足球隊共用本館。2003年隊史首座歐洲聯賽冠軍，是在城市另一頭的聖喬迪宮拿下。"
     },
     "visiting": {
-      "en": "The building is in Barcelona.",
-      "zh": "館址在巴塞隆納。"
+      "en": "Les Corts on Metro Line 3 is about 800 metres from the Camp Nou grounds, and Collblanc on Lines 5, 9 and 10 is another close option. Football match days at the complex add heavy crowds.",
+      "zh": "地鐵3號線Les Corts站距諾坎普園區約800公尺，5、9、10號線的Collblanc站也很近。遇足球比賽日，園區人潮會暴增。"
     }
   }
 }

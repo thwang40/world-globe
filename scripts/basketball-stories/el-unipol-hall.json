@@ -1,46 +1,52 @@
 {
   "stadiumId": "el-unipol-hall",
   "sources": [
-    "https://en.wikipedia.org/wiki/Unipol_Hall"
+    "https://en.wikipedia.org/wiki/Unipol_Hall",
+    "https://en.wikipedia.org/wiki/Virtus_Bologna",
+    "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
   ],
   "claims": [
     {
-      "text": "Unipol Hall (https://en.wikipedia.org/wiki/Unipol_Hall)",
+      "text": "Unipol Hall in Bologna's Fiera district opened in November 2026 as Virtus Bologna's home",
       "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
     },
     {
-      "text": "EuroLeague venue",
+      "text": "Designed by Mario Cucinella for about 11,000 sporting spectators and developed by BolognaFiere",
       "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
     },
     {
-      "text": "Capacity 11000",
+      "text": "It hosted EIMA International on 10 November 2026, the Davis Cup Finals two weeks later and its first basketball game on 11 December 2026",
       "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
     },
     {
-      "text": "Home: Virtus Bologna",
-      "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
+      "text": "Virtus have won 17 Italian championships and two EuroLeagues",
+      "url": "https://en.wikipedia.org/wiki/Virtus_Bologna"
+    },
+    {
+      "text": "Virtus list Unipol Hall and PalaDozza for 2026-27",
+      "url": "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
     }
   ],
   "sections": {
     "history": {
-      "en": "Unipol Hall hosts EuroLeague basketball in Bologna.",
-      "zh": "Unipol Hall位於博洛尼亞，舉辦EuroLeague賽事。"
+      "en": "Virtus spent 2019 to 2026 in temporary quarters before BolognaFiere delivered a permanent arena in the exhibition district. It went up in under seventeen months and opened in November 2026.",
+      "zh": "Virtus在2019至2026年間棲身臨時場地，直到BolognaFiere在展覽區交出永久球館。工程不到17個月，2026年11月啟用。"
     },
     "architecture": {
-      "en": "Unipol Hall seats about 11,000 for basketball.",
-      "zh": "Unipol Hall籃球賽事座位約11,000席。"
+      "en": "Architect Mario Cucinella designed a multi-use hall for about 11,000 at sporting events, with training space, hospitality, restaurants and shops. It can also serve conventions and trade fairs.",
+      "zh": "建築師Mario Cucinella設計的多功能館，體育賽事約容納11,000人，附訓練場、接待區、餐飲與商店。亦可舉辦會議與展覽。"
     },
     "moments": {
-      "en": "Unipol Hall hosts EuroLeague regular-season games per the league schedule.",
-      "zh": "Unipol Hall依聯盟賽程舉行EuroLeague例行賽。"
+      "en": "The building's first month was packed: an agricultural machinery fair, then tennis's 2026 Davis Cup Finals. Basketball debuted on 11 December with Virtus beating Maccabi Tel Aviv.",
+      "zh": "啟用首月行程緊湊：先辦農機展，接著是2026年台維斯盃決賽週。12月11日籃球首秀，Virtus擊敗特拉維夫馬卡比。"
     },
     "homeTeam": {
-      "en": "Virtus Bologna list Unipol Hall as a home venue in the EuroLeague.",
-      "zh": "維圖斯博洛尼亞在EuroLeague以此為主場。"
+      "en": "Virtus Bologna, founded in 1927, count 17 Italian championships and two European crowns from the top club competition. Some 2026–27 dates are also listed at the historic PalaDozza.",
+      "zh": "1927年成立的博洛尼亞Virtus擁有17座義大利冠軍與兩座歐洲頂級俱樂部冠軍。2026–27季部分場次仍列在歷史悠久的PalaDozza。"
     },
     "visiting": {
-      "en": "The building is in Bologna.",
-      "zh": "館址在博洛尼亞。"
+      "en": "The hall is on Viale della Fiera in Bologna's exhibition district, north-east of the old town. Check whether your ticket says Unipol Hall or PalaDozza, which is near the centre.",
+      "zh": "球館位於老城東北側展覽區的Viale della Fiera。購票時看清楚是Unipol Hall，還是靠近市中心的PalaDozza。"
     }
   }
 }

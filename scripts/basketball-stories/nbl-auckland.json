@@ -1,46 +1,51 @@
 {
   "stadiumId": "nbl-auckland",
   "sources": [
-    "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+    "https://en.wikipedia.org/wiki/Spark_Arena",
+    "https://en.wikipedia.org/wiki/New_Zealand_Breakers"
   ],
   "claims": [
     {
-      "text": "Auckland City Arena (https://en.wikipedia.org/wiki/Auckland_City_Arena)",
-      "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+      "text": "Spark Arena in Quay Park is very close to Waitematā and The Strand stations and held its first concert on 24 March 2007",
+      "url": "https://en.wikipedia.org/wiki/Spark_Arena"
     },
     {
-      "text": "NBL venue",
-      "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+      "text": "It cost about NZ$94 million as a public-private partnership running 40 years",
+      "url": "https://en.wikipedia.org/wiki/Spark_Arena"
     },
     {
-      "text": "Capacity 9000",
-      "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+      "text": "It was called Vector Arena until April 2017",
+      "url": "https://en.wikipedia.org/wiki/Spark_Arena"
     },
     {
-      "text": "Home: New Zealand Breakers",
-      "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+      "text": "A basketball record of 9,742 was set at the 2023 NBL Grand Final",
+      "url": "https://en.wikipedia.org/wiki/Spark_Arena"
+    },
+    {
+      "text": "The Breakers won NBL titles in 2011, 2012, 2013 and 2015",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Breakers"
     }
   ],
   "sections": {
     "history": {
-      "en": "Auckland City Arena hosts NBL basketball in Auckland.",
-      "zh": "奧克蘭體育館位於奧克蘭，舉辦NBL賽事。"
+      "en": "Auckland's downtown arena was delivered through one of New Zealand's first large public-private partnerships and staged its first concert in March 2007. It traded as Vector Arena for a decade before Spark took the naming rights in April 2017.",
+      "zh": "這座奧克蘭市區球館是紐西蘭早期大型公私合夥案之一，2007年3月舉行首場演唱會。它以Vector Arena之名營運十年，2017年4月由Spark取得冠名權。"
     },
     "architecture": {
-      "en": "Auckland City Arena seats about 9,000 for basketball.",
-      "zh": "奧克蘭體育館籃球賽事座位約9,000席。"
+      "en": "The project cost about NZ$94 million, most of it from ratepayers, with ownership passing to the city after 40 years. Basketball layouts run to roughly 9,000 seats, with extra seating able to push big finals higher.",
+      "zh": "工程耗資約9,400萬紐元，多數來自地方納稅人，營運滿40年後產權移交市府。籃球配置約9,000席，重大決賽可加開座位。"
     },
     "moments": {
-      "en": "Auckland City Arena hosts NBL regular-season games per the league schedule.",
-      "zh": "奧克蘭體育館依聯盟賽程舉行NBL例行賽。"
+      "en": "The first NBL game here in October 2011 set a national basketball crowd record of 6,900. The mark kept climbing through the championship years and reached 9,742 at the 2023 Grand Final series.",
+      "zh": "2011年10月館內首場NBL賽事以6,900人刷新紐西蘭籃球觀眾紀錄。紀錄隨冠軍年代一路攀升，2023年總冠軍系列賽達到9,742人。"
     },
     "homeTeam": {
-      "en": "New Zealand Breakers list Auckland City Arena as a home venue in the NBL.",
-      "zh": "紐西蘭破壞者在NBL以此為主場。"
+      "en": "The New Zealand Breakers are the NBL's only non-Australian club and use Spark Arena as their main home. Their titles in 2011, 2012, 2013 and 2015 gave the building its biggest basketball nights.",
+      "zh": "紐西蘭破壞者是NBL唯一的非澳洲球隊，以Spark Arena為主要主場。2011、2012、2013與2015年的冠軍賽事，造就館內最熱鬧的籃球之夜。"
     },
     "visiting": {
-      "en": "The building is in Auckland.",
-      "zh": "館址在奧克蘭。"
+      "en": "The arena is at Quay Park on the eastern edge of the city centre, a short walk from Waitematā station and also close to The Strand station. Arriving by train avoids competing for parking along the waterfront.",
+      "zh": "場館位於市中心東側的Quay Park，距Waitematā車站步行不遠，也鄰近The Strand車站。搭火車可避開海濱一帶的停車難題。"
     }
   }
 }

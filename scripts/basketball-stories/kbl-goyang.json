@@ -1,46 +1,53 @@
 {
   "stadiumId": "kbl-goyang",
   "sources": [
-    "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
+    "https://en.wikipedia.org/wiki/Goyang_Gymnasium",
+    "https://ko.wikipedia.org/wiki/고양체육관",
+    "https://ko.wikipedia.org/wiki/고양_소노_스카이거너스",
+    "https://en.wikipedia.org/wiki/Daehwa_station"
   ],
   "claims": [
     {
-      "text": "Goyang Gymnasium (https://en.wikipedia.org/wiki/Goyang_Gymnasium)",
+      "text": "Goyang Gymnasium is part of Goyang Sports Complex, with a basketball capacity of 6,216, and is also known as Goyang Sono Arena",
       "url": "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
     },
     {
-      "text": "KBL venue",
+      "text": "It hosted fencing at the 2014 Asian Games",
       "url": "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
     },
     {
-      "text": "Capacity 6216",
-      "url": "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
+      "text": "The gymnasium opened in July 2011 and held events at that year's National Sports Festival",
+      "url": "https://ko.wikipedia.org/wiki/고양체육관"
     },
     {
-      "text": "Home: Goyang Sono Skygunners",
-      "url": "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
+      "text": "Sono Skygunners have championships in 2001-02 and 2015-16 and were runners-up in 2025-26",
+      "url": "https://ko.wikipedia.org/wiki/고양_소노_스카이거너스"
+    },
+    {
+      "text": "Daehwa station is the northern terminus of Seoul Subway Line 3",
+      "url": "https://en.wikipedia.org/wiki/Daehwa_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Goyang Gymnasium hosts KBL basketball in Goyang.",
-      "zh": "高陽體育館位於高陽，舉辦KBL賽事。"
+      "en": "Goyang Gymnasium opened in July 2011 as the indoor piece of the Goyang Sports Complex, in time for that year's National Sports Festival. Professional basketball moved in the same year and has stayed through changes of club ownership.",
+      "zh": "高陽體育館2011年7月啟用，是高陽綜合運動場的室內場館，趕上當年的全國體育大會。職業籃球同年進駐，歷經球團易主仍持續以此為家。"
     },
     "architecture": {
-      "en": "Goyang Gymnasium seats about 6,216 for basketball.",
-      "zh": "高陽體育館籃球賽事座位約6,216席。"
+      "en": "The arena seats 6,216 for basketball and shares its building complex with diving and swimming pools. Sono's naming deal means it also appears on schedules as Goyang Sono Arena.",
+      "zh": "籃球賽事座位6,216席，同一建築群還有跳水池與游泳池。因冠名合作，賽程上也常寫作「高陽索諾體育館」。"
     },
     "moments": {
-      "en": "Goyang Gymnasium hosts KBL regular-season games per the league schedule.",
-      "zh": "高陽體育館依聯盟賽程舉行KBL例行賽。"
+      "en": "Fencing at the 2014 Incheon Asian Games was contested here, and parts of Psy's music video for “Gentleman” were filmed inside. On the basketball side, the franchise made the 2025–26 championship series.",
+      "zh": "2014年仁川亞運擊劍賽在此舉行，PSY歌曲《Gentleman》的音樂錄影帶也有畫面在館內拍攝。籃球方面，主隊在2025–26季打進總冠軍賽。"
     },
     "homeTeam": {
-      "en": "Goyang Sono Skygunners list Goyang Gymnasium as a home venue in the KBL.",
-      "zh": "高陽索諾在KBL以此為主場。"
+      "en": "The Goyang Sono Skygunners carry a lineage that includes KBL titles in 2001–02 and 2015–16. Their run to the 2025–26 final ended with a second-place finish.",
+      "zh": "高陽索諾天空砲手承接的球團血脈，包含2001–02與2015–16兩座KBL總冠軍。2025–26季挺進總冠軍賽，最終獲得亞軍。"
     },
     "visiting": {
-      "en": "The building is in Goyang.",
-      "zh": "館址在高陽。"
+      "en": "Ride Seoul Subway Line 3 to Daehwa, the northern end of the line in Ilsanseo District. The sports complex is in the Daehwa neighbourhood, close to the KINTEX exhibition centre, so allow for crowds on big trade-show weekends.",
+      "zh": "搭首爾地鐵3號線到一山西區的北端終點大化站。運動園區位於大化洞，鄰近KINTEX展覽中心，遇大型展覽的週末要預留人潮時間。"
     }
   }
 }

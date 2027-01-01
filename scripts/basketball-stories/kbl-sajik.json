@@ -1,46 +1,57 @@
 {
   "stadiumId": "kbl-sajik",
   "sources": [
-    "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
+    "https://en.wikipedia.org/wiki/Sajik_Arena",
+    "https://ko.wikipedia.org/wiki/부산_KCC_이지스",
+    "https://ko.wikipedia.org/wiki/부산실내체육관",
+    "https://ko.wikipedia.org/wiki/사직역"
   ],
   "claims": [
     {
-      "text": "Busan Sajik Gymnasium (https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium)",
-      "url": "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
+      "text": "Sajik Arena was built in 1985 with a seating capacity of 14,099",
+      "url": "https://en.wikipedia.org/wiki/Sajik_Arena"
     },
     {
-      "text": "KBL venue",
-      "url": "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
+      "text": "The arena hosted the 2023 League of Legends World Championship quarterfinals and semifinals",
+      "url": "https://en.wikipedia.org/wiki/Sajik_Arena"
     },
     {
-      "text": "Capacity 14099",
-      "url": "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
+      "text": "Busan KCC Egis moved to Busan in August 2023 after 22 years in Jeonju",
+      "url": "https://ko.wikipedia.org/wiki/부산_KCC_이지스"
     },
     {
-      "text": "Home: Busan KCC Egis",
-      "url": "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
+      "text": "KCC won KBL championships in 2023-24 and 2025-26",
+      "url": "https://ko.wikipedia.org/wiki/부산_KCC_이지스"
+    },
+    {
+      "text": "Busan Sonicboom used Sajik until 2021",
+      "url": "https://ko.wikipedia.org/wiki/부산실내체육관"
+    },
+    {
+      "text": "Sajik station on Busan Metro Line 3 serves the sports complex including the indoor arena",
+      "url": "https://ko.wikipedia.org/wiki/사직역"
     }
   ],
   "sections": {
     "history": {
-      "en": "Busan Sajik Gymnasium hosts KBL basketball in Busan.",
-      "zh": "釜山社稷體育館位於釜山，舉辦KBL賽事。"
+      "en": "Busan's indoor arena opened at Sajik in August 1985 and became the city's main professional basketball address. Kia Enterprise and later the KT Sonicboom played here, before KT left for Suwon in 2021 and KCC arrived in 2023.",
+      "zh": "釜山室內體育館1985年8月在社稷啟用，成為當地職業籃球的主要據點。起亞與KT音爆先後以此為家，2021年KT遷往水原，2023年KCC接手進駐。"
     },
     "architecture": {
-      "en": "Busan Sajik Gymnasium seats about 14,099 for basketball.",
-      "zh": "釜山社稷體育館籃球賽事座位約14,099席。"
+      "en": "With 14,099 seats across four above-ground floors, it is a far bigger bowl than most KBL halls. The floor area of about 25,900 square metres also lets it turn over to concerts and esports finals.",
+      "zh": "全館地上4層、共14,099席，規模遠大於多數KBL球館。約25,900平方公尺的樓地板面積，也讓它能轉作演唱會與電競決賽場地。"
     },
     "moments": {
-      "en": "Busan Sajik Gymnasium hosts KBL regular-season games per the league schedule.",
-      "zh": "釜山社稷體育館依聯盟賽程舉行KBL例行賽。"
+      "en": "The arena staged basketball at the 2002 Busan Asian Games and the quarterfinals and semifinals of the 2023 League of Legends World Championship. Resident KCC then added KBL titles in 2023–24 and 2025–26.",
+      "zh": "這裡舉行過2002年釜山亞運籃球賽，以及2023年英雄聯盟世界賽的八強與四強。進駐後的KCC更在2023–24與2025–26季拿下KBL總冠軍。"
     },
     "homeTeam": {
-      "en": "Busan KCC Egis list Busan Sajik Gymnasium as a home venue in the KBL.",
-      "zh": "釜山KCC在KBL以此為主場。"
+      "en": "Busan KCC Egis, previously based in Jeonju from 2001, now play their home games here. Their seven championship-series wins stretch back to the club's Hyundai days in 1997–98. The women's side Busan BNK Sum also uses the floor.",
+      "zh": "釜山KCC自2001年起原以全州為基地，如今以社稷為主場。球團七座總冠軍可回溯至1997–98季的現代時期。女子職籃釜山BNK Sum也使用同一座球場。"
     },
     "visiting": {
-      "en": "The building is in Busan.",
-      "zh": "館址在釜山。"
+      "en": "Take Busan Metro Line 3 to Sajik station in Dongnae District. The arena shares the Sajik sports complex with the Lotte Giants' ballpark, so trains and streets fill up when baseball and basketball calendars overlap.",
+      "zh": "搭釜山都市鐵道3號線至東萊區的社稷站。體育館與樂天巨人的社稷棒球場同在一個運動園區，棒球與籃球賽期重疊時，車廂和周邊道路會特別擁擠。"
     }
   }
 }

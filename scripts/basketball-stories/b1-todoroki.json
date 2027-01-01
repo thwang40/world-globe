@@ -1,46 +1,52 @@
 {
   "stadiumId": "b1-todoroki",
   "sources": [
-    "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
+    "https://en.wikipedia.org/wiki/Kawasaki_City_Todoroki_Arena",
+    "https://ja.wikipedia.org/wiki/川崎市とどろきアリーナ",
+    "https://ja.wikipedia.org/wiki/川崎ブレイブサンダース"
   ],
   "claims": [
     {
-      "text": "Kawasaki Todoroki Arena (https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena)",
-      "url": "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
+      "text": "Kawasaki City Todoroki Arena opened in 1995 in Todoroki Park with a capacity of 6,500",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_City_Todoroki_Arena"
     },
     {
-      "text": "B.PREMIER venue",
-      "url": "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
+      "text": "It sheltered up to 112 evacuees between March and July 2011",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_City_Todoroki_Arena"
     },
     {
-      "text": "Capacity 6500",
-      "url": "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
+      "text": "Musashi-Nakahara and Shin-Maruko are the closest stations",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_City_Todoroki_Arena"
     },
     {
-      "text": "Home: Kawasaki Brave Thunders",
-      "url": "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
+      "text": "It has carried the Tokyu Dresser Todoroki Arena name since 1 June 2025",
+      "url": "https://ja.wikipedia.org/wiki/川崎市とどろきアリーナ"
+    },
+    {
+      "text": "The Brave Thunders won their first B.League home game there on 30 September 2016",
+      "url": "https://ja.wikipedia.org/wiki/川崎ブレイブサンダース"
     }
   ],
   "sections": {
     "history": {
-      "en": "Kawasaki Todoroki Arena hosts B.PREMIER basketball in Kawasaki.",
-      "zh": "川崎市立等々力體育館位於川崎，舉辦B.PREMIER賽事。"
+      "en": "Kawasaki opened the arena in 1995 to widen lifelong sport and civic culture in Todoroki Park. In June 2025 Tokyu took the naming rights, so schedules now read Tokyu Dresser Todoroki Arena.",
+      "zh": "川崎市1995年在等等力綠地啟用本館，推廣終身運動與市民文化。2025年6月起由東急冠名，賽程上寫作「東急Dresser等等力體育館」。"
     },
     "architecture": {
-      "en": "Kawasaki Todoroki Arena seats about 6,500 for basketball.",
-      "zh": "川崎市立等々力體育館籃球賽事座位約6,500席。"
+      "en": "A main arena holds 6,500 for games and concerts, while a separate sub-arena is open to residents for practice. Volleyball's NEC Red Rockets and basketball's Fujitsu Red Wave share the facility.",
+      "zh": "主場館可容納6,500人舉行賽事與演唱會，副場館另開放市民練習。排球NEC Red Rockets與女籃富士通Red Wave共用設施。"
     },
     "moments": {
-      "en": "Kawasaki Todoroki Arena hosts B.League regular-season games per the league schedule.",
-      "zh": "川崎市立等々力體育館依聯盟賽程舉行B.League例行賽。"
+      "en": "After the March 2011 earthquake and tsunami, the arena sheltered as many as 112 evacuees until July. Five years later, on 30 September 2016, the Thunders beat Yokohama here for their first B.League home win.",
+      "zh": "2011年3月震災海嘯後，球館收容最多112名避難者直到7月。五年後的2016年9月30日，雷霆在此擊敗橫濱，拿下B聯盟首場主場勝利。"
     },
     "homeTeam": {
-      "en": "Kawasaki Brave Thunders list Kawasaki Todoroki Arena as a home venue in the B.PREMIER.",
-      "zh": "川崎勇者雷霆在B.PREMIER以此為主場。"
+      "en": "The Kawasaki Brave Thunders grew out of the Toshiba company team founded in 1950. They won NBL titles in 2013–14 and 2015–16 before entering the B.League.",
+      "zh": "川崎勇者雷霆前身是1950年創立的東芝實業隊。加入B聯盟前，曾拿下2013–14與2015–16季NBL冠軍。"
     },
     "visiting": {
-      "en": "The building is in Kawasaki.",
-      "zh": "館址在川崎。"
+      "en": "Walk about 15 minutes from Musashi-Nakahara on the JR Nambu Line or Shin-Maruko on the Tokyu lines. The arena adjoins Todoroki Athletics Stadium, home of Kawasaki Frontale, so football match days make the park much busier.",
+      "zh": "JR南武線武藏中原站或東急線新丸子站步行約15分鐘。球館緊鄰川崎前鋒的主場等等力陸上競技場，遇足球賽日公園會格外熱鬧。"
     }
   }
 }

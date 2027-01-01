@@ -1,46 +1,53 @@
 {
   "stadiumId": "cba-dongguan",
   "sources": [
-    "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
+    "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center",
+    "https://zh.wikipedia.org/wiki/东莞篮球中心",
+    "https://en.wikipedia.org/wiki/Guangdong_Southern_Tigers",
+    "https://en.wikipedia.org/wiki/Liaobu_railway_station"
   ],
   "claims": [
     {
-      "text": "Bank of Dongguan Basketball Center (https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center)",
+      "text": "Dongguan Basketball Center opened on 31 August 2014 with a Yao Foundation charity game",
       "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
     },
     {
-      "text": "CBA venue",
+      "text": "It hosted the 2015 Sudirman Cup",
       "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
     },
     {
-      "text": "Capacity 16000",
-      "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
+      "text": "The centre in Liaobu town was built to NBA standards, hosted the 2019 FIBA World Cup and took the Bank of Dongguan name after November 2019",
+      "url": "https://zh.wikipedia.org/wiki/东莞篮球中心"
     },
     {
-      "text": "Home: Guangdong Southern Tigers",
-      "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
+      "text": "Guangdong have won eleven CBA titles, more than any other club",
+      "url": "https://en.wikipedia.org/wiki/Guangdong_Southern_Tigers"
+    },
+    {
+      "text": "Liaobu railway station serves Liaobu town on the Dongguan-Huizhou intercity line",
+      "url": "https://en.wikipedia.org/wiki/Liaobu_railway_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Bank of Dongguan Basketball Center hosts CBA basketball in Dongguan.",
-      "zh": "東莞籃球中心位於東莞，舉辦CBA賽事。"
+      "en": "The centre opened in August 2014 with a Yao Foundation charity game featuring Tony Parker and Shane Battier. Guangdong moved in that season, and the sponsor name passed from Dongfeng Nissan to Bank of Dongguan in 2019.",
+      "zh": "東莞籃球中心2014年8月以姚基金慈善賽啟用，Tony Parker與Shane Battier受邀出賽。廣東隊當季遷入，冠名於2019年由東風日產改為東莞銀行。"
     },
     "architecture": {
-      "en": "Bank of Dongguan Basketball Center seats about 16,000 for basketball.",
-      "zh": "東莞籃球中心籃球賽事座位約16,000席。"
+      "en": "It was designed to NBA specifications, with a basketball figure of about 16,000. The scale matches Dongguan's standing as one of China's most devoted basketball cities.",
+      "zh": "場館依NBA標準設計建造，籃球容量約16,000人。這樣的規模呼應東莞作為中國籃球熱度最高城市之一的地位。"
     },
     "moments": {
-      "en": "Bank of Dongguan Basketball Center hosts CBA regular-season games per the league schedule.",
-      "zh": "東莞籃球中心依聯盟賽程舉行CBA例行賽。"
+      "en": "Badminton's 2015 Sudirman Cup was played here, and the hall was one of China's venues for the 2019 FIBA Basketball World Cup. Each brought an international crowd to Liaobu.",
+      "zh": "2015年蘇迪曼盃羽球賽在此舉行，2019年FIBA籃球世界盃也將本館列為中國賽區之一。兩項大賽把國際觀眾帶進寮步。"
     },
     "homeTeam": {
-      "en": "Guangdong Southern Tigers list Bank of Dongguan Basketball Center as a home venue in the CBA.",
-      "zh": "廣東宏遠在CBA以此為主場。"
+      "en": "Guangdong Southern Tigers hold eleven CBA championships, the most in league history. Their run included titles in 2018–19, 2019–20 and 2020–21 while based at this center.",
+      "zh": "廣東華南虎握有11座CBA總冠軍，居聯盟史上之首。進駐本館後，2018–19至2020–21季再添三連霸。"
     },
     "visiting": {
-      "en": "The building is in Dongguan.",
-      "zh": "館址在東莞。"
+      "en": "The center is in Liaobu town, which is served by Liaobu station on the Dongguan–Huizhou intercity railway. Allow a short onward ride from the platform and plan your return before the final buzzer.",
+      "zh": "場館位於東莞市寮步鎮，可搭莞惠城際鐵路至寮步站。出站後還需短程接駁，終場前先想好回程方式。"
     }
   }
 }

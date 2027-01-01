@@ -1,46 +1,58 @@
 {
   "stadiumId": "kbl-anyang",
   "sources": [
-    "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+    "https://en.wikipedia.org/wiki/Anyang_Gymnasium",
+    "https://ko.wikipedia.org/wiki/안양체육관",
+    "https://ko.wikipedia.org/wiki/안양_정관장_레드부스터스",
+    "https://ko.wikipedia.org/wiki/안양종합운동장",
+    "https://ko.wikipedia.org/wiki/창원_LG_세이커스"
   ],
   "claims": [
     {
-      "text": "Anyang Gymnasium (https://en.wikipedia.org/wiki/Anyang_Gymnasium)",
+      "text": "Anyang Gymnasium is the home arena of the Anyang Jung Kwan Jang Red Boosters",
       "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
     },
     {
-      "text": "KBL venue",
-      "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+      "text": "The hall stands at 389 Pyeongchon-daero inside Anyang Sports Complex, with about 15,300 square metres of floor area",
+      "url": "https://ko.wikipedia.org/wiki/안양체육관"
     },
     {
-      "text": "Capacity 6690",
-      "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+      "text": "The Anyang Jung Kwan Jang Arena name has been used alongside the original since March 2024",
+      "url": "https://ko.wikipedia.org/wiki/안양체육관"
     },
     {
-      "text": "Home: Anyang Jung Kwan Jang Red Boosters",
-      "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+      "text": "The Red Boosters won KBL championship finals in 2011-12, 2016-17, 2020-21 and 2022-23",
+      "url": "https://ko.wikipedia.org/wiki/안양_정관장_레드부스터스"
+    },
+    {
+      "text": "Anyang Sports Complex opened on 30 June 1986 and includes an ice rink",
+      "url": "https://ko.wikipedia.org/wiki/안양종합운동장"
+    },
+    {
+      "text": "Anyang Jung Kwan Jang, LG and DB are the clubs that have never moved home city",
+      "url": "https://ko.wikipedia.org/wiki/창원_LG_세이커스"
     }
   ],
   "sections": {
     "history": {
-      "en": "Anyang Gymnasium hosts KBL basketball in Anyang.",
-      "zh": "安養體育館位於安養，舉辦KBL賽事。"
+      "en": "Anyang Gymnasium dates from 2000 and sits inside Anyang Sports Complex, a civic campus that has been in use since 1986. Since March 2024 it has also carried the name Anyang Jung Kwan Jang Arena for the club that fills it.",
+      "zh": "安養體育館2000年啟用，位於1986年就投入使用的安養綜合運動場園區內。自2024年3月起，館名併用「安養正官庄體育館」，冠上主隊企業名稱。"
     },
     "architecture": {
-      "en": "Anyang Gymnasium seats about 6,690 for basketball.",
-      "zh": "安養體育館籃球賽事座位約6,690席。"
+      "en": "The building rises from two basement levels to four floors and covers about 15,300 square metres. Basketball seating is counted at 6,690, while the hall's broader spectator figure is put at roughly 7,000.",
+      "zh": "館體地下2層、地上4層，總樓地板面積約15,300平方公尺。籃球配置以6,690席計，全館觀眾席規模約7,000席。"
     },
     "moments": {
-      "en": "Anyang Gymnasium hosts KBL regular-season games per the league schedule.",
-      "zh": "安養體育館依聯盟賽程舉行KBL例行賽。"
+      "en": "The Red Boosters have taken the KBL championship series four times, in 2011–12, 2016–17, 2020–21 and 2022–23. The 2016–17 and 2022–23 teams also finished first in the regular season, completing league doubles.",
+      "zh": "紅助推者隊四度贏得KBL總冠軍賽，分別在2011–12、2016–17、2020–21與2022–23季。其中2016–17與2022–23季同時拿下例行賽第一，完成雙冠。"
     },
     "homeTeam": {
-      "en": "Anyang Jung Kwan Jang Red Boosters list Anyang Gymnasium as a home venue in the KBL.",
-      "zh": "安養正官庄在KBL以此為主場。"
+      "en": "Anyang Jung Kwan Jang Red Boosters are the resident KBL club. They are one of the few sides in the league that has never moved its home city.",
+      "zh": "安養正官庄是本館的KBL主隊。這支球隊也是聯盟少數從未更換連高地的球團之一。"
     },
     "visiting": {
-      "en": "The building is in Anyang.",
-      "zh": "館址在安養。"
+      "en": "Head for the Anyang Sports Complex on Pyeongchon-daero in Dongan District, south of Seoul. The gymnasium shares the grounds with the main stadium and an ice rink, so check which entrance serves basketball before joining a queue.",
+      "zh": "目的地是安養市東安區坪村大路上的安養綜合運動場，位在首爾南側。園區內另有主運動場與冰上場館，排隊前先確認籃球賽事的入口。"
     }
   }
 }

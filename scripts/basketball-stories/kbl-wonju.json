@@ -1,46 +1,48 @@
 {
   "stadiumId": "kbl-wonju",
   "sources": [
-    "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
+    "https://en.wikipedia.org/wiki/Wonju_Gymnasium",
+    "https://ko.wikipedia.org/wiki/원주종합체육관",
+    "https://ko.wikipedia.org/wiki/원주_DB_프로미"
   ],
   "claims": [
     {
-      "text": "Wonju Gymnasium (https://en.wikipedia.org/wiki/Wonju_Gymnasium)",
+      "text": "Wonju Gymnasium opened for the 2013-14 season with ₩5 billion of city investment, replacing Chiak Gymnasium",
       "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
     },
     {
-      "text": "KBL venue",
+      "text": "The complex includes a training facility and clubhouse linked to the arena by an underground walkway",
       "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
     },
     {
-      "text": "Capacity 4600",
-      "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
+      "text": "It stands in Myeongnyun-dong on the site of an old baseball ground, has a six-sided scoreboard, and has also been called Wonju DB Promy Arena since September 2025",
+      "url": "https://ko.wikipedia.org/wiki/원주종합체육관"
     },
     {
-      "text": "Home: Wonju DB Promy",
-      "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
+      "text": "DB won championships in 2002-03, 2004-05 and 2007-08 and the 2023-24 regular season",
+      "url": "https://ko.wikipedia.org/wiki/원주_DB_프로미"
     }
   ],
   "sections": {
     "history": {
-      "en": "Wonju Gymnasium hosts KBL basketball in Wonju.",
-      "zh": "原州體育館位於原州，舉辦KBL賽事。"
+      "en": "Wonju Gymnasium was built so DB could leave the ageing Chiak Gymnasium, where players had lacked a dedicated practice base. The city put ₩5 billion into the project, and the new hall was ready for the 2013–14 season on the site of an old ballpark.",
+      "zh": "原州體育館的興建，是為了讓DB告別老舊且缺乏專屬訓練場的雉岳體育館。市府投入50億韓元，在舊棒球場原址蓋起新館，趕上2013–14季啟用。"
     },
     "architecture": {
-      "en": "Wonju Gymnasium seats about 4,600 for basketball.",
-      "zh": "原州體育館籃球賽事座位約4,600席。"
+      "en": "The 4,600-seat arena is paired with a training gym and player lodging, linked underground so the squad can walk from practice to court. Overhead hangs a six-sided video board billed as the largest of its kind in Korea.",
+      "zh": "4,600席的主館搭配訓練館與球員宿舍，以地下通道相連，球員可從練球場直接走到比賽場。上方懸掛號稱全韓最大的六面電子螢幕。"
     },
     "moments": {
-      "en": "Wonju Gymnasium hosts KBL regular-season games per the league schedule.",
-      "zh": "原州體育館依聯盟賽程舉行KBL例行賽。"
+      "en": "Off the basketball calendar the hall has staged the 4th APAN Star Awards, Road FC fight cards and the 2026 LCK Road to MSI tournament. It also served as a COVID-19 testing site for residents during the pandemic.",
+      "zh": "籃球休賽期間，這裡辦過第四屆APAN Star Awards、Road FC格鬥賽與2026年LCK Road to MSI電競賽。疫情期間也充當居民的新冠篩檢站。"
     },
     "homeTeam": {
-      "en": "Wonju DB Promy list Wonju Gymnasium as a home venue in the KBL.",
-      "zh": "原州DB在KBL以此為主場。"
+      "en": "Wonju DB Promy won the championship series in 2002–03, 2004–05 and 2007–08 under earlier names, and topped the 2023–24 regular season in this building. The club name also appears on the venue as Wonju DB Promy Arena since September 2025.",
+      "zh": "原州DB在舊隊名時期拿下2002–03、2004–05與2007–08季總冠軍，2023–24季則以本館為基地奪下例行賽第一。2025年9月起，場館併用「原州DB Promy體育館」之名。"
     },
     "visiting": {
-      "en": "The building is in Wonju.",
-      "zh": "館址在原州。"
+      "en": "The arena is in Myeongnyun-dong, Wonju, Gangwon State, with both surface and basement parking. Driving is straightforward, but arrive early for high-profile opponents because popular games fill the lots first.",
+      "zh": "場館位於江原特別自治道原州市明倫洞，設有地面與地下停車場。開車前往方便，但遇強敵來訪請提早到，熱門場次停車位會先滿。"
     }
   }
 }

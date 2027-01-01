@@ -1,46 +1,52 @@
 {
   "stadiumId": "el-menora",
   "sources": [
-    "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
+    "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena",
+    "https://en.wikipedia.org/wiki/2004_Euroleague_Final_Four",
+    "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
   ],
   "claims": [
     {
-      "text": "Menora Mivtachim Arena (https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena)",
+      "text": "Yad Eliyahu Arena opened on 17 September 1963 with an Israel v Yugoslavia game",
       "url": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
     },
     {
-      "text": "EuroLeague venue",
+      "text": "A second tier in 1972 took capacity to 10,000 and 2005-07 work brought it to 10,383 permanent seats",
       "url": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
     },
     {
-      "text": "Capacity 10383",
+      "text": "It hosted the EuroLeague Final Four in 1994 and 2004",
       "url": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
     },
     {
-      "text": "Home: Hapoel Tel Aviv",
-      "url": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
+      "text": "Maccabi won the 2004 title on this floor",
+      "url": "https://en.wikipedia.org/wiki/2004_Euroleague_Final_Four"
+    },
+    {
+      "text": "For 2026-27 Maccabi list Belgrade and Cyprus venues and Hapoel list Sofia and Botevgrad",
+      "url": "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
     }
   ],
   "sections": {
     "history": {
-      "en": "Menora Mivtachim Arena hosts EuroLeague basketball in Tel Aviv.",
-      "zh": "梅諾拉體育館位於特拉維夫，舉辦EuroLeague賽事。"
+      "en": "The arena opened in September 1963 as a bare concrete ground for 5,000, with Yugoslavia beating Israel 69–64 on the first night. It gained a second tier in 1972 and took the Menora Mivtachim sponsor name in 2015.",
+      "zh": "本館1963年9月啟用時只是可容5,000人的水泥看台，揭幕戰南斯拉夫69比64勝以色列。1972年增建第二層，2015年起冠名Menora Mivtachim。"
     },
     "architecture": {
-      "en": "Menora Mivtachim Arena seats about 10,383 for basketball.",
-      "zh": "梅諾拉體育館籃球賽事座位約10,383席。"
+      "en": "Renovations between 2005 and 2007 left 10,383 permanent seats, with a few hundred more possible for basketball. The city of Tel Aviv owns the building through its sports venues company.",
+      "zh": "2005至2007年整修後固定座位為10,383席，籃球賽可再加開數百席。場館屬特拉維夫市政府，由市有運動場館公司管理。"
     },
     "moments": {
-      "en": "Menora Mivtachim Arena hosts EuroLeague regular-season games per the league schedule.",
-      "zh": "梅諾拉體育館依聯盟賽程舉行EuroLeague例行賽。"
+      "en": "EuroLeague Final Fours were held here in 1994 and 2004, with Joventut Badalona winning the first. A decade later Maccabi crushed Skipper Bologna to lift the trophy at home.",
+      "zh": "這裡舉辦過1994年與2004年歐洲聯賽四強。1994年由巴達隆納青年隊奪冠，2004年馬卡比大勝博洛尼亞Skipper，在主場捧盃。"
     },
     "homeTeam": {
-      "en": "Hapoel Tel Aviv, Maccabi Tel Aviv list Menora Mivtachim Arena as a home venue in the EuroLeague.",
-      "zh": "特拉維夫哈波爾、特拉維夫馬卡比在EuroLeague以此為主場之一。"
+      "en": "Maccabi Tel Aviv, six-time EuroLeague winners, have called Yad Eliyahu home since 1963, and Hapoel Tel Aviv also use it. In 2026–27, however, both clubs' EuroLeague home games are listed abroad, in Serbia, Cyprus and Bulgaria.",
+      "zh": "六度奪得歐洲聯賽的特拉維夫馬卡比自1963年起以此為家，特拉維夫哈波爾也使用本館。不過2026–27季兩隊歐洲聯賽主場改列塞爾維亞、賽普勒斯與保加利亞。"
     },
     "visiting": {
-      "en": "The building is in Tel Aviv.",
-      "zh": "館址在特拉維夫。"
+      "en": "The arena is in the Yad Eliyahu neighbourhood in south-eastern Tel Aviv. Check the latest fixture notice before travelling, because European games have been moved more than once in recent seasons.",
+      "zh": "球館位於特拉維夫東南部的Yad Eliyahu社區。近幾季歐戰場地多次異動，出發前請先看最新賽事公告。"
     }
   }
 }

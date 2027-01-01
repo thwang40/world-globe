@@ -1,46 +1,48 @@
 {
   "stadiumId": "cba-liaoning",
   "sources": [
-    "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+    "https://en.wikipedia.org/wiki/Liaoning_Gymnasium",
+    "https://zh.wikipedia.org/wiki/辽宁体育馆",
+    "https://en.wikipedia.org/wiki/Liaoning_Flying_Leopards"
   ],
   "claims": [
     {
-      "text": "Liaoning Gymnasium (https://en.wikipedia.org/wiki/Liaoning_Gymnasium)",
+      "text": "Liaoning Gymnasium in Shenyang stands beside the Olympic Sports Centre stadium",
       "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
     },
     {
-      "text": "CBA venue",
-      "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+      "text": "The new gym at 32 Hunnan Middle Road holds about 12,000 and was refitted in 2018 for the CBA; it replaced the 1975 hall demolished in April 2007",
+      "url": "https://zh.wikipedia.org/wiki/辽宁体育馆"
     },
     {
-      "text": "Capacity 12000",
-      "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+      "text": "The Flying Leopards moved from Benxi to Shenyang during the 2017-18 playoffs and won that title",
+      "url": "https://en.wikipedia.org/wiki/Liaoning_Flying_Leopards"
     },
     {
-      "text": "Home: Liaoning Flying Leopards",
-      "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+      "text": "Liaoning won three straight titles from 2021-22 to 2023-24",
+      "url": "https://en.wikipedia.org/wiki/Liaoning_Flying_Leopards"
     }
   ],
   "sections": {
     "history": {
-      "en": "Liaoning Gymnasium hosts CBA basketball in Shenyang.",
-      "zh": "遼寧體育館位於瀋陽，舉辦CBA賽事。"
+      "en": "Shenyang's old “big hall”, in service since 1975, was demolished in 2007 and its successor rose in Hunnan as part of the Olympic Sports Centre project. Top-level basketball arrived when the Flying Leopards moved up from Benxi in 2018.",
+      "zh": "瀋陽服役三十餘年的舊「大館」於2007年拆除，接替的新館以奧體中心配套工程在渾南興建。2018年遼寧飛豹自本溪遷入，頂級籃球正式進駐。"
     },
     "architecture": {
-      "en": "Liaoning Gymnasium seats about 12,000 for basketball.",
-      "zh": "遼寧體育館籃球賽事座位約12,000席。"
+      "en": "The complex covers about 68,000 square metres and pairs a 12,000-seat main hall with a warm-up training building. The 2018 refit brought it up to CBA match standards.",
+      "zh": "園區占地約6.8萬平方公尺，12,000席主館搭配熱身訓練館。2018年的大規模改造使其符合CBA比賽要求。"
     },
     "moments": {
-      "en": "Liaoning Gymnasium hosts CBA regular-season games per the league schedule.",
-      "zh": "遼寧體育館依聯盟賽程舉行CBA例行賽。"
+      "en": "The club moved in during the 2017–18 semifinals and went on to sweep Zhejiang 4–0 for its first CBA title. Further championships followed in 2021–22, 2022–23 and 2023–24.",
+      "zh": "球隊在2017–18季四強賽期間遷入，隨後4比0橫掃浙江廣廈，拿下隊史首座CBA總冠軍。2021–22至2023–24季更完成三連霸。"
     },
     "homeTeam": {
-      "en": "Liaoning Flying Leopards list Liaoning Gymnasium as a home venue in the CBA.",
-      "zh": "遼寧飛豹在CBA以此為主場。"
+      "en": "Liaoning Bengang, the Flying Leopards, are the resident club and one of China's traditional powers. Their lineage goes back to a regional training squad formed in 1953.",
+      "zh": "遼寧本鋼飛豹是本館主隊，也是中國籃壇傳統勁旅。球隊淵源可追溯至1953年成立的東北體訓班籃球隊。"
     },
     "visiting": {
-      "en": "The building is in Shenyang.",
-      "zh": "館址在瀋陽。"
+      "en": "The gymnasium is at 32 Hunnan Middle Road in Hunnan District, next to the Shenyang Olympic Sports Centre stadium. Use the stadium as your landmark and expect heavy traffic when the champions host a rival.",
+      "zh": "地址為瀋陽市渾南區渾南中路32號，緊鄰瀋陽奧體中心體育場。以體育場當地標最好找，強強對話時周邊車流很大。"
     }
   }
 }

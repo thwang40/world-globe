@@ -1,46 +1,48 @@
 {
   "stadiumId": "cba-binjiang",
   "sources": [
-    "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
+    "https://zh.wikipedia.org/wiki/滨江体育馆",
+    "https://zh.wikipedia.org/wiki/浙江稠州金牛篮球俱乐部",
+    "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛"
   ],
   "claims": [
     {
-      "text": "Binjiang Gymnasium (https://en.wikipedia.org/wiki/Binjiang_Gymnasium)",
-      "url": "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
+      "text": "Binjiang Gymnasium in Hangzhou was built from September 2014 and entered use in October 2017, with 4,000 fixed seats",
+      "url": "https://zh.wikipedia.org/wiki/滨江体育馆"
     },
     {
-      "text": "CBA venue",
-      "url": "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
+      "text": "It was adapted from 2020 to 2022 for Asian Games badminton and opened to the public on 1 July 2022",
+      "url": "https://zh.wikipedia.org/wiki/滨江体育馆"
     },
     {
-      "text": "Capacity 6000",
-      "url": "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
+      "text": "The Golden Bulls moved home games to Binjiang in 2017-18 and later to Shaoxing Keqiao because of Asian Games works",
+      "url": "https://zh.wikipedia.org/wiki/浙江稠州金牛篮球俱乐部"
     },
     {
-      "text": "Home: Zhejiang Golden Bulls",
-      "url": "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
+      "text": "The Golden Bulls' 2026-27 home is Yiwu Meihu Sports Center Gymnasium",
+      "url": "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛"
     }
   ],
   "sections": {
     "history": {
-      "en": "Binjiang Gymnasium hosts CBA basketball in Hangzhou.",
-      "zh": "濱江體育館位於杭州，舉辦CBA賽事。"
+      "en": "Construction began in September 2014 and the riverside-district hall, nicknamed the “little white bowl”, entered use in October 2017. The Zhejiang Golden Bulls played CBA home games there in its first years before Asian Games works sent them to Shaoxing.",
+      "zh": "濱江體育館2014年9月開建，2017年10月投入使用，暱稱「小白碗」。啟用初期浙江金牛在此打CBA主場，後因亞運改造轉往紹興。"
     },
     "architecture": {
-      "en": "Binjiang Gymnasium seats about 6,000 for basketball.",
-      "zh": "濱江體育館籃球賽事座位約6,000席。"
+      "en": "The main hall has 4,000 fixed seats on three sides with a centre-hung display, and temporary seating lifts a full setup to about 6,000. A 400-metre running track and outdoor courts surround the building.",
+      "zh": "主館東、西、北三面看台設4,000個固定座位並配中央懸掛螢幕，加上活動座位約可達6,000人。館外另有400公尺跑道與戶外籃球場。"
     },
     "moments": {
-      "en": "Binjiang Gymnasium hosts CBA regular-season games per the league schedule.",
-      "zh": "濱江體育館依聯盟賽程舉行CBA例行賽。"
+      "en": "The biggest occasion was the Hangzhou Asian Games, when the remodelled hall hosted badminton competition and training. It had added media and security centres for that role between 2020 and 2022.",
+      "zh": "最盛大的時刻是杭州亞運，改造後的場館承辦羽球比賽與訓練。為此2020至2022年間增建了媒體中心與安保中心。"
     },
     "homeTeam": {
-      "en": "Zhejiang Golden Bulls list Binjiang Gymnasium as a home venue in the CBA.",
-      "zh": "浙江金牛在CBA以此為主場。"
+      "en": "The Golden Bulls, a club with roots in 1995, are based at Meihu Gymnasium in Yiwu for 2026–27. Binjiang remains a chapter from their Hangzhou period.",
+      "zh": "淵源可追溯至1995年的浙江金牛，2026–27季以義烏梅湖體育館為主場。濱江是球隊杭州時期的一段篇章。"
     },
     "visiting": {
-      "en": "The building is in Hangzhou.",
-      "zh": "館址在杭州。"
+      "en": "The hall is at the south-east corner of Jianghong Road and Binhe Road in Binjiang District, and has been open for public booking since July 2022. Golden Bulls ticket holders should travel to Yiwu instead.",
+      "zh": "場館位於濱江區江虹路與濱和路口東南側，2022年7月起開放民眾預約使用。持金牛主場門票的球迷應改往義烏。"
     }
   }
 }

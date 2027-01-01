@@ -1,46 +1,51 @@
 {
   "stadiumId": "nbl-hobart",
   "sources": [
-    "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
+    "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre",
+    "https://en.wikipedia.org/wiki/Tasmania_JackJumpers"
   ],
   "claims": [
     {
-      "text": "Derwent Entertainment Centre (https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre)",
+      "text": "The Derwent Entertainment Centre was handed over on 14 March 1989 and officially opened on 28 April 1989",
       "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
     },
     {
-      "text": "NBL venue",
+      "text": "It was reopened on 10 November 2021 with 4,340 basketball capacity",
       "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
     },
     {
-      "text": "Capacity 7500",
+      "text": "The state government bought it in 2020 for the new Tasmania NBL licence and it has traded as MyState Bank Arena since 2021",
       "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
     },
     {
-      "text": "Home: Tasmania JackJumpers",
+      "text": "Special Metro buses run from Glenorchy and Hobart City interchanges",
       "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
+    },
+    {
+      "text": "The JackJumpers won their first NBL championship in 2024",
+      "url": "https://en.wikipedia.org/wiki/Tasmania_JackJumpers"
     }
   ],
   "sections": {
     "history": {
-      "en": "Derwent Entertainment Centre hosts NBL basketball in Hobart.",
-      "zh": "德文特娛樂中心位於荷巴特，舉辦NBL賽事。"
+      "en": "The Glenorchy hall opened in April 1989 as the home of the Hobart Devils, who lost their NBL licence in 1996. The state bought the fading building in 2020, rebuilt it and brought professional basketball back with the JackJumpers in 2021.",
+      "zh": "這座格倫諾基球館1989年4月啟用，是荷巴特魔鬼隊的主場，該隊1996年失去NBL資格。州政府2020年買下漸趨沒落的場館重新整修，2021年迎來跳蟻隊，職業籃球重返。"
     },
     "architecture": {
-      "en": "Derwent Entertainment Centre seats about 7,500 for basketball.",
-      "zh": "德文特娛樂中心籃球賽事座位約7,500席。"
+      "en": "The venue is rated at about 7,500, while the refurbished basketball layout is set at 4,340 places. It remains Tasmania's largest indoor arena and now trades as MyState Bank Arena.",
+      "zh": "場館名目容量約7,500人，翻修後的籃球配置為4,340個位置。它仍是塔斯馬尼亞最大的室內場館，現以MyState Bank Arena名義營運。"
     },
     "moments": {
-      "en": "Derwent Entertainment Centre hosts NBL regular-season games per the league schedule.",
-      "zh": "德文特娛樂中心依聯盟賽程舉行NBL例行賽。"
+      "en": "The Devils played their last game here against the South East Melbourne Magic in September 1996. A quarter-century later the rebuilt arena began selling out, and in 2024 the JackJumpers won the state's first NBL title of the modern era.",
+      "zh": "魔鬼隊1996年9月在此以對東南墨爾本魔術的比賽告別。二十五年後整修過的球館場場熱賣，2024年跳蟻隊拿下隊史首座NBL冠軍。"
     },
     "homeTeam": {
-      "en": "Tasmania JackJumpers list Derwent Entertainment Centre as a home venue in the NBL.",
-      "zh": "塔斯馬尼亞跳跳虎在NBL以此為主場。"
+      "en": "The Tasmania JackJumpers use this as their southern home and also play at the Silverdome in Launceston. Named after a fierce local ant, the club entered the league in 2021–22.",
+      "zh": "塔斯馬尼亞跳蟻隊以本館為南部主場，另在朗塞斯頓的Silverdome出賽。隊名取自當地兇悍的跳蟻，2021–22季加入聯盟。"
     },
     "visiting": {
-      "en": "The building is in Hobart.",
-      "zh": "館址在荷巴特。"
+      "en": "The arena is on Wilkinsons Point beside the River Derwent, reached by car via Loyd Road from the Brooker Highway. Special buses run for major games from the Glenorchy and Hobart City interchanges, and the walk from Glenorchy is about 1.8 km.",
+      "zh": "球館位於德文特河畔的Wilkinsons Point，開車由Brooker公路轉Loyd Road。重要賽事有專車自Glenorchy與荷巴特市區轉運站發車，從Glenorchy步行約1.8公里。"
     }
   }
 }

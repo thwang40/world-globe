@@ -1,46 +1,52 @@
 {
   "stadiumId": "cba-national",
   "sources": [
-    "https://en.wikipedia.org/wiki/Beijing_Olympic_Sports_Center_Gymnasium"
+    "https://en.wikipedia.org/wiki/National_Indoor_Stadium",
+    "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛",
+    "https://en.wikipedia.org/wiki/Olympic_Green_station"
   ],
   "claims": [
     {
-      "text": "Beijing Olympic Sports Center Gymnasium (https://en.wikipedia.org/wiki/Beijing_Olympic_Sports_Center_Gymnasium)",
-      "url": "https://en.wikipedia.org/wiki/Beijing_Olympic_Sports_Center_Gymnasium"
+      "text": "The National Indoor Stadium at Olympic Green, nicknamed the Fan, opened on 26 November 2007",
+      "url": "https://en.wikipedia.org/wiki/National_Indoor_Stadium"
     },
     {
-      "text": "CBA venue",
-      "url": "https://en.wikipedia.org/wiki/Beijing_Olympic_Sports_Center_Gymnasium"
+      "text": "Glöckner designed it with the Beijing Institute of Architectural Design",
+      "url": "https://en.wikipedia.org/wiki/National_Indoor_Stadium"
     },
     {
-      "text": "Capacity 18000",
-      "url": "https://en.wikipedia.org/wiki/Beijing_Olympic_Sports_Center_Gymnasium"
+      "text": "It hosted 2008 gymnastics and handball, 2015 women's ice hockey worlds and 2022 Olympic ice hockey",
+      "url": "https://en.wikipedia.org/wiki/National_Indoor_Stadium"
     },
     {
-      "text": "Home: Beijing Royal Fighters",
-      "url": "https://en.wikipedia.org/wiki/Beijing_Olympic_Sports_Center_Gymnasium"
+      "text": "Beijing Royal Fighters list the National Indoor Stadium as their 2026-27 home",
+      "url": "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛"
+    },
+    {
+      "text": "Olympic Park station is an interchange on Beijing Subway Lines 8 and 15",
+      "url": "https://en.wikipedia.org/wiki/Olympic_Green_station"
     }
   ],
   "sections": {
     "history": {
-      "en": "Beijing Olympic Sports Center Gymnasium hosts CBA basketball in Beijing.",
-      "zh": "國家體育館位於北京，舉辦CBA賽事。"
+      "en": "The stadium opened its doors in November 2007 with an artistic gymnastics test event ahead of the Beijing Olympics. It is one of the few halls to have served both the Summer Games of 2008 and the Winter Games of 2022.",
+      "zh": "國家體育館2007年11月以奧運體操測試賽開門啟用。它是少數先後服務2008年夏奧與2022年冬奧的場館。"
     },
     "architecture": {
-      "en": "Beijing Olympic Sports Center Gymnasium seats about 18,000 for basketball.",
-      "zh": "國家體育館籃球賽事座位約18,000席。"
+      "en": "Its roofline unfolds like a traditional Chinese folding fan, which gives the building its nickname. Glöckner worked with the Beijing Institute of Architectural Design, and the basketball layout is counted at 18,000 of a roughly 20,000 maximum.",
+      "zh": "屋頂線條宛如展開的中國摺扇，「折扇」別名由此而來。設計由Glöckner與北京市建築設計研究院合作，籃球配置以18,000席計，最大約20,000人。"
     },
     "moments": {
-      "en": "Beijing Olympic Sports Center Gymnasium hosts CBA regular-season games per the league schedule.",
-      "zh": "國家體育館依聯盟賽程舉行CBA例行賽。"
+      "en": "Olympic gymnastics, trampoline and handball were contested here in 2008. It switched to ice for the 2015 women's world hockey tournament in Beijing and again for the 2022 Winter Olympics and Paralympics.",
+      "zh": "2008年奧運體操、彈翻床與手球在此進行。2015年女子冰球世錦賽與2022年冬奧、冬殘奧時，場地又改鋪冰面。"
     },
     "homeTeam": {
-      "en": "Beijing Royal Fighters list Beijing Olympic Sports Center Gymnasium as a home venue in the CBA.",
-      "zh": "北京紫禁勇士在CBA以此為主場。"
+      "en": "Beijing Royal Fighters, known in China as Beijing Holdings, list this as their CBA home for 2026–27. The franchise began in Guangzhou in 2009, moved to Chongqing and joined the CBA for 2014–15 before becoming a Beijing club.",
+      "zh": "北京控股紫禁勇士2026–27季以國家體育館為CBA主場。球團2009年在廣州成立，遷往重慶後於2014–15季升入CBA，之後落腳北京。"
     },
     "visiting": {
-      "en": "The building is in Beijing.",
-      "zh": "館址在北京。"
+      "en": "Use the Olympic Park station interchange on Subway Lines 8 and 15. The Olympic Green is large and security lines form at its venues, so allow walking time from the station to the fan-shaped roof.",
+      "zh": "搭地鐵8號線或15號線至奧林匹克公園站。奧林匹克公園腹地寬廣且場館有安檢隊伍，出站走到摺扇屋頂下請多預留時間。"
     }
   }
 }

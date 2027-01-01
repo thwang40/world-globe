@@ -1,46 +1,47 @@
 {
   "stadiumId": "kbl-daegu",
   "sources": [
-    "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+    "https://ko.wikipedia.org/wiki/대구실내체육관",
+    "https://ko.wikipedia.org/wiki/대구_한국가스공사_페가수스"
   ],
   "claims": [
     {
-      "text": "Daegu Gymnasium (https://en.wikipedia.org/wiki/Daegu_Gymnasium)",
-      "url": "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+      "text": "Daegu Indoor Gymnasium stands in Sangyeok 4-dong, Buk District, beside the Daegu city government's Sangyeok office",
+      "url": "https://ko.wikipedia.org/wiki/대구실내체육관"
     },
     {
-      "text": "KBL venue",
-      "url": "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+      "text": "The hall was built in April 1971 as the Gyeongbuk Gymnasium and renamed Daegu Gymnasium in September 1984",
+      "url": "https://ko.wikipedia.org/wiki/대구실내체육관"
     },
     {
-      "text": "Capacity 3867",
-      "url": "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+      "text": "Its court zone measures 48 by 41 metres with a height of 36 metres, and published spectator capacity is 5,558",
+      "url": "https://ko.wikipedia.org/wiki/대구실내체육관"
     },
     {
-      "text": "Home: Daegu KOGAS Pegasus",
-      "url": "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+      "text": "Korea Gas Corporation took over the Incheon ET Land club in June 2021 and moved it to Daegu",
+      "url": "https://ko.wikipedia.org/wiki/대구_한국가스공사_페가수스"
     }
   ],
   "sections": {
     "history": {
-      "en": "Daegu Gymnasium hosts KBL basketball in Daegu.",
-      "zh": "大邱體育館位於大邱，舉辦KBL賽事。"
+      "en": "The hall went up in April 1971 as the Gyeongbuk Gymnasium, passed to the city in 1975 and took the Daegu name in 1984. Professional basketball returned to it in 2021, when Korea Gas Corporation relocated the former Incheon ET Land franchise.",
+      "zh": "本館1971年4月以慶北體育館之名落成，1975年移交大邱市，1984年改稱大邱體育館。2021年韓國瓦斯公社接手原仁川電子樂園球團並遷入，職業籃球重返此地。"
     },
     "architecture": {
-      "en": "Daegu Gymnasium seats about 3,867 for basketball.",
-      "zh": "大邱體育館籃球賽事座位約3,867席。"
+      "en": "The playing hall is 48 metres long, 41 metres wide and 36 metres high. A basketball setup is counted at about 3,867 seats, below the 5,558 spectator figure published for the building as a whole.",
+      "zh": "場館內部長48公尺、寬41公尺、高36公尺。籃球配置約3,867席，低於全館公布的5,558人觀眾容量。"
     },
     "moments": {
-      "en": "Daegu Gymnasium hosts KBL regular-season games per the league schedule.",
-      "zh": "大邱體育館依聯盟賽程舉行KBL例行賽。"
+      "en": "Besides basketball, the floor has served volleyball, boxing, ssireum wrestling, badminton and taekwondo over half a century. The franchise it now houses reached the 2018–19 championship series while still based in Incheon.",
+      "zh": "半世紀以來，這裡辦過籃球、排球、拳擊、韓式摔跤、羽球與跆拳道賽事。現在進駐的球隊，早在仁川時期的2018–19季就打進過總冠軍賽。"
     },
     "homeTeam": {
-      "en": "Daegu KOGAS Pegasus list Daegu Gymnasium as a home venue in the KBL.",
-      "zh": "大邱KOGAS在KBL以此為主場。"
+      "en": "Daegu KOGAS Pegasus play their KBL home schedule here. The state gas company, headquartered in Daegu, confirmed the move in September 2021, three months after buying the Incheon club.",
+      "zh": "大邱KOGAS飛馬以本館進行KBL主場賽事。總部位於大邱的韓國瓦斯公社，在收購仁川球團三個月後的2021年9月確定遷入。"
     },
     "visiting": {
-      "en": "The building is in Daegu.",
-      "zh": "館址在大邱。"
+      "en": "Aim for Sangyeok-dong in Buk District, next to the city government's Sangyeok office complex. The gymnasium is an older municipal building, so arrive with time to find your gate and seat block.",
+      "zh": "前往北區山格洞，體育館就在大邱市政府山格辦公園區旁。這是一座有年紀的市立場館，建議提早抵達找入口與座位區。"
     }
   }
 }
