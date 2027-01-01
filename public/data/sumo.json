@@ -1,0 +1,270 @@
+{
+  "season": "2027",
+  "sources": [
+    "https://www.sumo.or.jp/EnTicket/year_schedule",
+    "https://www.sumo.or.jp/Admission/schedule",
+    "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku_Kokugikan",
+    "https://en.wikipedia.org/wiki/EDION_Arena_Osaka",
+    "https://en.wikipedia.org/wiki/Aichi_International_Arena",
+    "https://en.wikipedia.org/wiki/Fukuoka_Kokusai_Center"
+  ],
+  "teams": [
+    {
+      "id": "sumo-evt-hatsu-2027",
+      "league": "Honbasho",
+      "filterTags": [
+        "Hatsu",
+        "RegionTokyo"
+      ],
+      "bashoLeague": "Hatsu",
+      "name": "January Tournament 2027",
+      "nameZh": "2027年一月場所",
+      "stadiumId": "sumo-std-kokugikan",
+      "eventStart": "2027-01-10",
+      "eventEnd": "2027-01-24"
+    },
+    {
+      "id": "sumo-evt-haru-2027",
+      "league": "Honbasho",
+      "filterTags": [
+        "Haru",
+        "RegionOsaka"
+      ],
+      "bashoLeague": "Haru",
+      "name": "March Tournament 2027",
+      "nameZh": "2027年三月場所",
+      "stadiumId": "sumo-std-edion-osaka",
+      "eventStart": "2027-03-14",
+      "eventEnd": "2027-03-28"
+    },
+    {
+      "id": "sumo-evt-natsu-2027",
+      "league": "Honbasho",
+      "filterTags": [
+        "Natsu",
+        "RegionTokyo"
+      ],
+      "bashoLeague": "Natsu",
+      "name": "May Tournament 2027",
+      "nameZh": "2027年五月場所",
+      "stadiumId": "sumo-std-kokugikan",
+      "eventStart": "2027-05-09",
+      "eventEnd": "2027-05-23"
+    },
+    {
+      "id": "sumo-evt-nagoya-2027",
+      "league": "Honbasho",
+      "filterTags": [
+        "Nagoya",
+        "RegionNagoya"
+      ],
+      "bashoLeague": "Nagoya",
+      "name": "July Tournament 2027",
+      "nameZh": "2027年七月場所",
+      "stadiumId": "sumo-std-ig-arena",
+      "eventStart": "2027-07-11",
+      "eventEnd": "2027-07-25"
+    },
+    {
+      "id": "sumo-evt-aki-2027",
+      "league": "Honbasho",
+      "filterTags": [
+        "Aki",
+        "RegionTokyo"
+      ],
+      "bashoLeague": "Aki",
+      "name": "September Tournament 2027",
+      "nameZh": "2027年九月場所",
+      "stadiumId": "sumo-std-kokugikan",
+      "eventStart": "2027-09-12",
+      "eventEnd": "2027-09-26"
+    },
+    {
+      "id": "sumo-evt-kyushu-2027",
+      "league": "Honbasho",
+      "filterTags": [
+        "Kyushu",
+        "RegionFukuoka"
+      ],
+      "bashoLeague": "Kyushu",
+      "name": "November Tournament 2027",
+      "nameZh": "2027年十一月場所",
+      "stadiumId": "sumo-std-fukuoka-kokusai",
+      "eventStart": "2027-11-14",
+      "eventEnd": "2027-11-28"
+    }
+  ],
+  "stadiums": [
+    {
+      "id": "sumo-std-kokugikan",
+      "league": "Honbasho",
+      "name": "Ryogoku Kokugikan",
+      "nameZh": "兩國國技館",
+      "city": "Tokyo",
+      "cityZh": "東京",
+      "country": "JP",
+      "lat": 35.69694,
+      "lng": 139.79338,
+      "opened": 1985,
+      "eventHereSince": 1985,
+      "capacity": 11098,
+      "mainCourt": "Dohyo",
+      "mainCourtZh": "土俵",
+      "introEn": "Ryogoku Kokugikan in Sumida, Tokyo is the home of professional sumo and hosts the January, May and September honbasho. The current arena opened on 9 January 1985 and seats about 11,098 fans. The Japan Sumo Association has its offices inside the building beside the Edo-Tokyo Museum.",
+      "introZh": "東京墨田區的兩國國技館是大相撲本部，每年一月、五月與九月本場所都在此舉行。現館於一九八五年一月九日啟用，可容納約一萬一千九十八名觀眾。日本相撲協會總部設在江戶東京博物館旁的這座館內。",
+      "wiki": "Ryōgoku Kokugikan",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku_Kokugikan",
+      "teamIds": [
+        "sumo-evt-hatsu-2027",
+        "sumo-evt-natsu-2027",
+        "sumo-evt-aki-2027"
+      ],
+      "sharedVenue": true,
+      "detail": {
+        "historyEn": "The current Ryogoku Kokugikan opened on 9 January 1985, replacing the Kuramae Kokugikan. Ground was broken on 27 April 1983. Emperor Showa attended the opening day of the first January tournament in the new hall, the first honbasho held in the new hall.",
+        "historyZh": "現在的兩國國技館於一九八五年一月九日啟用，取代原來的藏前國技館。新館於一九八三年四月二十七日動工。昭和天皇出席了新館首場一月場所的初日，這是新館舉行的第一場本場所。",
+        "architectureEn": "The hall has three floors above ground and two below, with a total floor area of about 35,700 square metres and a capacity of 11,098. It stands next to the Edo-Tokyo Museum in Sumida, Tokyo.",
+        "architectureZh": "兩國國技館地上三層、地下二層，總樓地板面積約三萬五千七百平方公尺，可容納一萬一千零九十八人。館址位於東京都墨田區，毗鄰江戶東京博物館。",
+        "momentsEn": "Chiyonofuji won the first January tournament in the new hall with a perfect 15-0 record. The January, May and September honbasho are held here every year.",
+        "momentsZh": "橫綱千代富士在新館首屆一月場所以十五戰全勝奪得優勝。每年一月、五月與九月的本場所都在兩國國技館舉行。",
+        "teamEn": "The Japan Sumo Association owns Ryogoku Kokugikan, and three of the six annual honbasho are held here. The association headquarters is in the building.",
+        "teamZh": "兩國國技館由日本相撲協會所有，每年六場本場所中有三場在此舉行。日本相撲協會本部也設在館內。",
+        "visitEn": "Ryogoku Station on the JR Sobu Line and the Toei Oedo Line is a short walk from the hall. The Sumo Museum is inside the building.",
+        "visitZh": "從JR總武線與都營大江戶線的兩國站步行即可抵達兩國國技館。館內設有相撲博物館。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku_Kokugikan",
+          "https://ja.wikipedia.org/wiki/1985%E5%B9%B4%E3%81%AE%E7%9B%B8%E6%92%B2",
+          "https://www.o-sumo.site/osaka/honbasyo_2027/"
+        ]
+      }
+    },
+    {
+      "id": "sumo-std-edion-osaka",
+      "league": "Honbasho",
+      "name": "EDION Arena Osaka",
+      "nameZh": "愛迪恩競技場大阪",
+      "city": "Osaka",
+      "cityZh": "大阪",
+      "country": "JP",
+      "lat": 34.66111,
+      "lng": 135.50194,
+      "opened": 1987,
+      "eventHereSince": 1987,
+      "capacity": 8000,
+      "mainCourt": "Dohyo",
+      "mainCourtZh": "土俵",
+      "introEn": "EDION Arena Osaka in Namba hosts the March honbasho every year for the Japan Sumo Association. The present building opened on 31 January 1987 and holds about 8,000 spectators. The arena also stages concerts and combat sports between sumo meets.",
+      "introZh": "難波一帶的愛迪恩競技場大阪每年為日本相撲協會舉辦三月本場所。現行建築於一九八七年一月三十一日啟用，約可坐滿八千名觀眾。本場所以外也常承辦演唱會與格鬥賽事。",
+      "wiki": "EDION Arena Osaka",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/EDION_Arena_Osaka",
+      "teamIds": [
+        "sumo-evt-haru-2027"
+      ],
+      "detail": {
+        "historyEn": "Osaka Prefectural Gymnasium first opened in 1952, and the current building opened on 31 January 1987. EDION acquired the naming rights in June 2015, giving the arena its current name. In April 2008 the Japan Sumo Association expressed surprise at prefectural plans to demolish the gymnasium.",
+        "historyZh": "大阪府立體育會館於一九五二年首次啟用，現有建築於一九八七年一月三十一日啟用。愛迪恩於二〇一五年六月取得命名權，場館改為現名。二〇〇八年四月，日本相撲協會對大阪府拆除體育館的計畫表示驚訝。",
+        "architectureEn": "The arena holds about 8,000 people and is operated by Nankai Building Service. It stands in Namba, Osaka.",
+        "architectureZh": "愛迪恩競技場大阪可容納約八千人，由南海建物管理營運，位於大阪難波。",
+        "momentsEn": "The March honbasho is held here every year. The 2027 March tournament runs from 14 to 28 March.",
+        "momentsZh": "每年三月的本場所都在愛迪恩競技場大阪舉行。二〇二七年三月場所的日期是三月十四日至二十八日。",
+        "teamEn": "The arena is owned by Osaka Prefecture. It also hosts concerts and combat sports events outside the sumo tournament.",
+        "teamZh": "愛迪恩競技場大阪由大阪府所有，三月場所以外也用於演唱會與格鬥賽事。",
+        "visitEn": "Namba Station on the Osaka Metro is about 350 metres from the arena, and Nankai Namba Station is about 250 metres away.",
+        "visitZh": "大阪地鐵難波站距愛迪恩競技場大阪約三百五十公尺，南海難波站約二百五十公尺。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/EDION_Arena_Osaka",
+          "https://www.o-sumo.site/osaka/honbasyo_2027/"
+        ]
+      }
+    },
+    {
+      "id": "sumo-std-ig-arena",
+      "league": "Honbasho",
+      "name": "IG Arena",
+      "nameZh": "IG競技場",
+      "nameZhAliases": [
+        "愛知國際競技場"
+      ],
+      "city": "Nagoya",
+      "cityZh": "名古屋",
+      "country": "JP",
+      "lat": 35.18583,
+      "lng": 136.90056,
+      "opened": 2025,
+      "eventHereSince": 2025,
+      "capacity": 7800,
+      "capacityNoteEn": "sumo tournament seating per Japan Sumo Association",
+      "capacityNoteZh": "日本相撲協會公布的相撲賽事座位數",
+      "mainCourt": "Dohyo",
+      "mainCourtZh": "土俵",
+      "introEn": "IG Arena in Meijo Park, Nagoya replaced the aging Aichi Prefectural Gymnasium for July honbasho. Architect Kengo Kuma designed the venue, which opened on 13 July 2025 with about 7,800 sumo seats. The July honbasho remains on the Japan Sumo Association annual calendar at this arena.",
+      "introZh": "名古屋名城公園內的 IG競技場取代老舊的愛知縣體育館，承接七月本場所。建築由隈研吾設計，於二〇二五年七月十三日啟用，相撲賽事約提供七千八百席。七月場所持續列入日本相撲協會年度本場所賽程。",
+      "wiki": "Aichi International Arena",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aichi_International_Arena",
+      "teamIds": [
+        "sumo-evt-nagoya-2027"
+      ],
+      "detail": {
+        "historyEn": "IG Arena, officially Aichi International Arena, opened on 13 July 2025 as the replacement for the Aichi Prefectural Gymnasium built in 1964. IG Group took ten-year naming rights in February 2024. The Nagoya tournament that July was the arena's first official event.",
+        "historyZh": "IG競技場正式名稱為愛知國際競技場，於二〇二五年七月十三日啟用，取代一九六四年落成的愛知縣體育館。IG集團於二〇二四年二月取得十年命名權。啟用當月的名古屋場所是新館的第一場正式活動。",
+        "architectureEn": "The arena was designed by architect Kengo Kuma and has a maximum capacity of about 17,000. For the first Nagoya tournament there, the Japan Sumo Association limited sumo seating to around 7,800.",
+        "architectureZh": "IG競技場由建築師隈研吾設計，最大可容納約一萬七千人。日本相撲協會將新館首屆名古屋場所的相撲座位限制在約七千八百席。",
+        "momentsEn": "Kotoshoho won the inaugural sumo tournament at IG Arena. The 2027 Nagoya tournament runs from 11 to 25 July.",
+        "momentsZh": "琴勝峯在新館首屆名古屋場所奪得優勝。二〇二七年名古屋場所的日期是七月十一日至二十五日。",
+        "teamEn": "The July honbasho is held in Nagoya every year, and since the arena opened it has been staged at IG Arena.",
+        "teamZh": "每年七月的本場所都在名古屋舉行，新館啟用後改在IG競技場舉行。",
+        "visitEn": "Meijo Koen Station on the Nagoya Municipal Subway Meijo Line is next to the arena in Meijo Park, Kita-ku, Nagoya.",
+        "visitZh": "名古屋市營地下鐵名城線的名城公園站就在IG競技場旁，場館位於名古屋市北區的名城公園內。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Aichi_International_Arena",
+          "https://www.o-sumo.site/osaka/honbasyo_2027/"
+        ]
+      }
+    },
+    {
+      "id": "sumo-std-fukuoka-kokusai",
+      "league": "Honbasho",
+      "name": "Fukuoka Kokusai Center",
+      "nameZh": "福岡國際中心",
+      "city": "Fukuoka",
+      "cityZh": "福岡",
+      "country": "JP",
+      "lat": 33.58917,
+      "lng": 130.42028,
+      "opened": 1981,
+      "eventHereSince": 1981,
+      "capacity": 10000,
+      "capacityNoteEn": "listed capacity for multi-purpose hall use",
+      "capacityNoteZh": "多功能會館常用座位容量",
+      "mainCourt": "Dohyo",
+      "mainCourtZh": "土俵",
+      "introEn": "Fukuoka Kokusai Center in Hakata hosts the November Kyushu honbasho on the Japan Sumo Association calendar. The hall opened in 1981 and brings six weeks of grand tournament action to western Japan each autumn. It sits within the Fukuoka Convention Center complex beside Marine Messe Fukuoka.",
+      "introZh": "博多區的福岡國際中心在日本相撲協會賽曆上承辦十一月九州本場所。會館於一九八一年十月開業，九州場所自此在此舉行。它隸屬福岡會議中心園區，與馬林海訊福岡相鄰。",
+      "wiki": "Fukuoka Kokusai Center",
+      "wikiHost": "en.wikipedia.org",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fukuoka_Kokusai_Center",
+      "teamIds": [
+        "sumo-evt-kyushu-2027"
+      ],
+      "detail": {
+        "historyEn": "Fukuoka Kokusai Center opened in 1981 in the Fukuoka Convention Center complex in Hakata ward. A sumo tournament is held here every November.",
+        "historyZh": "福岡國際中心於一九八一年在博多區的福岡會議中心園區啟用。每年十一月的相撲本場所都在這裡舉行。",
+        "architectureEn": "The hall is an exhibition hall where the sumo ring is set up for the November tournament. Marine Messe Fukuoka stands in the same convention complex.",
+        "architectureZh": "福岡國際中心是展覽廳，每年十一月架設土俵舉行九州場所。同一會議中心園區內還有馬林麥瑟福岡。場館官方資料所列的最大容納人數為一萬人。",
+        "momentsEn": "The November tournament is the last of the six honbasho each year. The 2027 Kyushu tournament runs from 14 to 28 November.",
+        "momentsZh": "十一月場所是每年六場本場所的最後一場。二〇二七年九州場所的日期是十一月十四日至二十八日。",
+        "teamEn": "The Japan Sumo Association holds the Kyushu honbasho at Fukuoka Kokusai Center.",
+        "teamZh": "日本相撲協會在福岡國際中心舉行九州本場所。",
+        "visitEn": "Gofukumachi Station on the Fukuoka subway is about a 13-minute walk from the hall.",
+        "visitZh": "福岡市地下鐵吳服町站步行約十三分鐘可達福岡國際中心。",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fukuoka_Kokusai_Center",
+          "https://www.o-sumo.site/osaka/honbasyo_2027/"
+        ]
+      }
+    }
+  ]
+}
