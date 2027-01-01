@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "scripts/basketball-catalog.json"
-LIONEERS_ZH = "新竹御\u5dbf攻城獅"
+LIONEERS_ZH = "新竹御\u5d7f攻城獅"
 
 teams = []
 arena_defs = {}
@@ -169,7 +169,7 @@ arena(
     "Kaohsiung",
     "高雄",
     "TW",
-    1999,
+    2008,
     15000,
     intro_en="Kaohsiung Arena is an indoor sports complex and the Kaohsiung Aquas’ TPBL home in the 2026–27 season.",
     intro_zh="高雄巨蛋是室內體育館，2026–27 季為 TPBL 高雄全家海神主場。",
