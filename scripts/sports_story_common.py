@@ -175,6 +175,12 @@ def assert_detail_shape(stadiums, *, sport_label="stadium"):
         )
 
 
+def _stadiums_with_detail(stadiums, only_with_detail):
+    if not only_with_detail:
+        return stadiums
+    return [rec for rec in stadiums if stadium_detail(rec)]
+
+
 def assert_detail_zh_traditional(stadiums):
     errors = []
     for rec in stadiums:
@@ -218,6 +224,8 @@ def assert_detail_zh_length(
     errors = []
     iconic_set = ICONIC | set(extra_iconic_ids or [])
     for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
         zh_all = detail_section_text(rec, "zh")
         n = len(re.sub(r"\s", "", zh_all))
         if min_chars_for_id:
@@ -239,6 +247,8 @@ def assert_detail_zh_length(
 def assert_detail_opened_years(stadiums):
     errors = []
     for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
         opened = rec.get("opened")
         if opened is None or rec.get("openedUnknown"):
             continue
@@ -280,6 +290,8 @@ def assert_detail_opened_years(stadiums):
 def assert_detail_capacity(stadiums):
     errors = []
     for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
         errors.extend(find_intro_capacity_mismatches(pseudo_stadium_for_intro_checks(rec)))
     if errors:
         raise SystemExit(
@@ -290,6 +302,8 @@ def assert_detail_capacity(stadiums):
 def assert_no_wiki_artifacts(stadiums):
     errors = []
     for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
         detail = stadium_detail(rec)
         sections = normalized_story_sections(detail)
         for key in STORY_SECTION_IDS:
@@ -306,6 +320,8 @@ def assert_no_wiki_artifacts(stadiums):
 def assert_section_distinct_within_venue(stadiums, threshold=0.6):
     errors = []
     for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
         detail = stadium_detail(rec)
         sections = normalized_story_sections(detail)
         for lang in ("en", "zh"):
@@ -341,6 +357,8 @@ def _normalize_sentence(s):
 def assert_no_repeated_detail_sentences(stadiums, min_len=30, min_venues=3):
     counter = Counter()
     for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
         seen = set()
         for lang in ("en", "zh"):
             text = detail_section_text(rec, lang)
@@ -375,21 +393,26 @@ def validate_stadium_stories(
     repeated_sentence_min_venues=3,
     extra_iconic_ids=None,
     min_chars_for_id=None,
+    only_with_detail=False,
 ):
-    assert_detail_shape(stadiums, sport_label=sport_label)
-    assert_no_wiki_artifacts(stadiums)
-    assert_detail_zh_traditional(stadiums)
+    targets = _stadiums_with_detail(stadiums, only_with_detail) if only_with_detail else stadiums
+    if only_with_detail:
+        assert_detail_shape(targets, sport_label=sport_label)
+    else:
+        assert_detail_shape(stadiums, sport_label=sport_label)
+    assert_no_wiki_artifacts(targets)
+    assert_detail_zh_traditional(targets)
     assert_detail_zh_length(
-        stadiums,
+        targets,
         zh_min_chars=zh_min_chars,
         iconic_min_chars=iconic_min_chars,
         extra_iconic_ids=extra_iconic_ids,
         min_chars_for_id=min_chars_for_id,
     )
-    assert_section_distinct_within_venue(stadiums, threshold=section_similarity_threshold)
-    assert_detail_opened_years(stadiums)
-    assert_detail_capacity(stadiums)
-    assert_no_repeated_detail_sentences(stadiums, min_venues=repeated_sentence_min_venues)
+    assert_section_distinct_within_venue(targets, threshold=section_similarity_threshold)
+    assert_detail_opened_years(targets)
+    assert_detail_capacity(targets)
+    assert_no_repeated_detail_sentences(targets, min_venues=repeated_sentence_min_venues)
 
 
 # Back-compat alias
