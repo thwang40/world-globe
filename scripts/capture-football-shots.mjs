@@ -18,10 +18,15 @@ async function main() {
   await snap(page, "football-world-all.png");
   await page.click('button[data-league="EPL"]');
   await snap(page, "football-epl-filter.png");
+  await page.click('button[data-lang="zh-TW"]');
+  await snap(page, "football-epl-list-zh.png");
+  await page.click('button[data-lang="en"]');
   await page.goto(`${BASE}/#/sports/football/std-san-siro`, { waitUntil: "networkidle" });
   await snap(page, "football-san-siro-shared.png");
   await page.goto(`${BASE}/#/sports/football/std-westfalenstadion`, { waitUntil: "networkidle" });
   await snap(page, "football-bundesliga-card-en.png");
+  await page.goto(`${BASE}/#/sports/football/std-anfield`, { waitUntil: "networkidle" });
+  await snap(page, "football-anfield-card-en.png");
   await page.goto(`${BASE}/#/sports/football`, { waitUntil: "networkidle" });
   await page.click('button[data-league="East"]');
   await snap(page, "football-mls-east.png");

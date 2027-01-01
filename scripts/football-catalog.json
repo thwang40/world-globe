@@ -13,12 +13,12 @@
     "Série A": "2026",
     "Liga Profesional": "2026",
     "MLS": "2026",
-    "Liga MX": "2025–26",
-    "Saudi Pro League": "2025–26",
-    "J1 League": "2026",
+    "Liga MX": "2026–27",
+    "Saudi Pro League": "2026–27",
+    "J1 League": "2026–27",
     "K League 1": "2026",
     "Chinese Super League": "2026",
-    "A-League Men": "2025–26",
+    "A-League Men": "2026–27",
     "TFPL": "2026"
   },
   "teams": [
@@ -27,7 +27,7 @@
       "league": "EPL",
       "season": "2026–27",
       "name": "Arsenal",
-      "nameZh": "阿森納",
+      "nameZh": "兵工廠",
       "stadiumId": "std-emirates-stadium",
       "country": "GB"
     },
@@ -82,7 +82,7 @@
       "season": "2026–27",
       "name": "Chelsea",
       "nameZh": "切爾西",
-      "stadiumId": "std-stamford-bridge-stadium",
+      "stadiumId": "std-stamford-bridge",
       "country": "GB"
     },
     {
@@ -127,7 +127,7 @@
       "season": "2026–27",
       "name": "Liverpool",
       "nameZh": "利物浦",
-      "stadiumId": "std-anfield-suburb",
+      "stadiumId": "std-anfield",
       "country": "GB"
     },
     {
@@ -136,7 +136,7 @@
       "season": "2026–27",
       "name": "Manchester City",
       "nameZh": "曼城",
-      "stadiumId": "std-city-of-manchester-stadium",
+      "stadiumId": "std-etihad-stadium",
       "country": "GB"
     },
     {
@@ -153,7 +153,7 @@
       "league": "EPL",
       "season": "2026–27",
       "name": "Newcastle United",
-      "nameZh": "紐卡斯爾聯",
+      "nameZh": "紐卡索聯",
       "stadiumId": "std-st-james-park",
       "country": "GB"
     },
@@ -217,7 +217,7 @@
       "season": "2026–27",
       "name": "Athletic Bilbao",
       "nameZh": "毕尔巴鄂竞技",
-      "stadiumId": "std-san-mam-s-stadium-2013",
+      "stadiumId": "std-san-mam-s-stadium",
       "country": "ES"
     },
     {
@@ -230,12 +230,12 @@
       "country": "ES"
     },
     {
-      "id": "laliga-estadi-johan-cruyff",
+      "id": "laliga-fc-barcelona",
       "league": "LaLiga",
       "season": "2026–27",
-      "name": "Estadi Johan Cruyff",
-      "nameZh": "Estadi Johan Cruyff",
-      "stadiumId": "std-metropolitano-stadium",
+      "name": "Barcelona",
+      "nameZh": "巴塞隆納",
+      "stadiumId": "std-sant-joan-desp",
       "country": "ES"
     },
     {
@@ -326,15 +326,6 @@
       "name": "Rayo Vallecano",
       "nameZh": "巴列卡诺闪电",
       "stadiumId": "std-campo-de-f-tbol-de-vallecas",
-      "country": "ES"
-    },
-    {
-      "id": "laliga-legan-s",
-      "league": "LaLiga",
-      "season": "2026–27",
-      "name": "Leganés",
-      "nameZh": "萊加內斯",
-      "stadiumId": "std-butarque-stadium",
       "country": "ES"
     },
     {
@@ -635,6 +626,15 @@
       "country": "IT"
     },
     {
+      "id": "serie-a-inter-milan",
+      "league": "Serie A",
+      "season": "2026–27",
+      "name": "Inter Milan",
+      "nameZh": "國際米蘭",
+      "stadiumId": "std-san-siro",
+      "country": "IT"
+    },
+    {
       "id": "serie-a-juventus-fc",
       "league": "Serie A",
       "season": "2026–27",
@@ -649,6 +649,15 @@
       "season": "2026–27",
       "name": "Lazio",
       "nameZh": "拉齊奧",
+      "stadiumId": "std-stadio-olimpico",
+      "country": "IT"
+    },
+    {
+      "id": "serie-a-as-roma",
+      "league": "Serie A",
+      "season": "2026–27",
+      "name": "Roma",
+      "nameZh": "羅馬",
       "stadiumId": "std-stadio-olimpico",
       "country": "IT"
     },
@@ -1697,12 +1706,30 @@
       "country": "BR"
     },
     {
+      "id": "s-rie-a-fluminense-fc",
+      "league": "Série A",
+      "season": "2026",
+      "name": "Fluminense",
+      "nameZh": "富明尼斯",
+      "stadiumId": "std-maracan-stadium",
+      "country": "BR"
+    },
+    {
       "id": "s-rie-a-gr-mio-fbpa",
       "league": "Série A",
       "season": "2026",
       "name": "Grêmio",
       "nameZh": "甘美奧阿雷格里港",
       "stadiumId": "std-arena-do-gr-mio",
+      "country": "BR"
+    },
+    {
+      "id": "s-rie-a-sc-internacional",
+      "league": "Série A",
+      "season": "2026",
+      "name": "Internacional",
+      "nameZh": "國際體育會 (巴西)",
+      "stadiumId": "std-est-dio-beira-rio",
       "country": "BR"
     },
     {
@@ -2048,6 +2075,16 @@
       "country": "AR"
     },
     {
+      "id": "mls-atlanta-united-fc",
+      "league": "MLS",
+      "season": "2026",
+      "name": "Atlanta United FC",
+      "nameZh": "阿特蘭大聯",
+      "stadiumId": "std-mercedes-benz-stadium",
+      "country": "US",
+      "conference": "East"
+    },
+    {
       "id": "mls-austin-fc",
       "league": "MLS",
       "season": "2026",
@@ -2064,25 +2101,28 @@
       "name": "CF Montréal",
       "nameZh": "蒙特利爾",
       "stadiumId": "std-saputo-stadium",
-      "country": "US"
+      "country": "US",
+      "conference": "East"
     },
     {
-      "id": "mls-bank-of-america-stadium",
+      "id": "mls-charlotte-fc",
       "league": "MLS",
       "season": "2026",
-      "name": "Bank of America Stadium",
-      "nameZh": "美國銀行體育場",
-      "stadiumId": "std-saputo-stadium",
-      "country": "US"
+      "name": "Charlotte FC",
+      "nameZh": "夏洛特",
+      "stadiumId": "std-bank-of-america-stadium",
+      "country": "US",
+      "conference": "East"
     },
     {
-      "id": "mls-soldier-field",
+      "id": "mls-chicago-fire-fc",
       "league": "MLS",
       "season": "2026",
-      "name": "Soldier Field",
-      "nameZh": "军人球场",
-      "stadiumId": "std-saputo-stadium",
-      "country": "US"
+      "name": "Chicago Fire FC",
+      "nameZh": "芝加哥火焰",
+      "stadiumId": "std-soldier-field",
+      "country": "US",
+      "conference": "East"
     },
     {
       "id": "mls-colorado-rapids",
@@ -2091,7 +2131,8 @@
       "name": "Colorado Rapids",
       "nameZh": "科罗拉多急流",
       "stadiumId": "std-dick-s-sporting-goods-park",
-      "country": "US"
+      "country": "US",
+      "conference": "West"
     },
     {
       "id": "mls-columbus-crew",
@@ -2120,7 +2161,8 @@
       "name": "FC Cincinnati",
       "nameZh": "辛辛那提",
       "stadiumId": "std-tql-stadium",
-      "country": "US"
+      "country": "US",
+      "conference": "East"
     },
     {
       "id": "mls-fc-dallas",
@@ -2129,7 +2171,8 @@
       "name": "FC Dallas",
       "nameZh": "達拉斯",
       "stadiumId": "std-toyota-stadium-texas",
-      "country": "US"
+      "country": "US",
+      "conference": "West"
     },
     {
       "id": "mls-houston-dynamo-fc",
@@ -2189,25 +2232,27 @@
       "nameZh": "拿舒維爾",
       "stadiumId": "std-geodis-park",
       "country": "US",
-      "conference": "West"
+      "conference": "East"
     },
     {
-      "id": "mls-gillette-stadium",
+      "id": "mls-new-england-revolution",
       "league": "MLS",
       "season": "2026",
-      "name": "Gillette Stadium",
-      "nameZh": "吉列体育场",
-      "stadiumId": "std-geodis-park",
-      "country": "US"
+      "name": "New England Revolution",
+      "nameZh": "新英格蘭革命",
+      "stadiumId": "std-gillette-stadium",
+      "country": "US",
+      "conference": "East"
     },
     {
-      "id": "mls-yankee-stadium",
+      "id": "mls-new-york-city-fc",
       "league": "MLS",
       "season": "2026",
-      "name": "Yankee Stadium",
-      "nameZh": "洋基體育場",
-      "stadiumId": "std-citi-field",
-      "country": "US"
+      "name": "New York City FC",
+      "nameZh": "紐約城",
+      "stadiumId": "std-yankee-stadium",
+      "country": "US",
+      "conference": "East"
     },
     {
       "id": "mls-new-york-red-bulls",
@@ -2216,7 +2261,8 @@
       "name": "New York Red Bulls",
       "nameZh": "紐約紅牛",
       "stadiumId": "std-sports-illustrated-stadium",
-      "country": "US"
+      "country": "US",
+      "conference": "East"
     },
     {
       "id": "mls-orlando-city-sc",
@@ -2235,7 +2281,8 @@
       "name": "Philadelphia Union",
       "nameZh": "費城聯",
       "stadiumId": "std-subaru-park",
-      "country": "US"
+      "country": "US",
+      "conference": "East"
     },
     {
       "id": "mls-portland-timbers",
@@ -2244,7 +2291,8 @@
       "name": "Portland Timbers",
       "nameZh": "波特蘭伐木者",
       "stadiumId": "std-providence-park",
-      "country": "US"
+      "country": "US",
+      "conference": "West"
     },
     {
       "id": "mls-real-salt-lake",
@@ -2253,7 +2301,8 @@
       "name": "Real Salt Lake",
       "nameZh": "皇家盐湖城",
       "stadiumId": "std-america-first-field",
-      "country": "US"
+      "country": "US",
+      "conference": "West"
     },
     {
       "id": "mls-san-diego-fc",
@@ -2272,16 +2321,18 @@
       "name": "San Jose Earthquakes",
       "nameZh": "圣何塞地震",
       "stadiumId": "std-paypal-park",
-      "country": "US"
+      "country": "US",
+      "conference": "West"
     },
     {
-      "id": "mls-lumen-field",
+      "id": "mls-seattle-sounders-fc",
       "league": "MLS",
       "season": "2026",
-      "name": "Lumen Field",
-      "nameZh": "流明球場",
-      "stadiumId": "std-paypal-park",
-      "country": "US"
+      "name": "Seattle Sounders FC",
+      "nameZh": "西雅圖海灣者",
+      "stadiumId": "std-lumen-field",
+      "country": "US",
+      "conference": "West"
     },
     {
       "id": "mls-sporting-kansas-city",
@@ -2290,7 +2341,8 @@
       "name": "Sporting Kansas City",
       "nameZh": "堪薩斯城",
       "stadiumId": "std-sporting-park",
-      "country": "US"
+      "country": "US",
+      "conference": "West"
     },
     {
       "id": "mls-st-louis-city-sc",
@@ -2313,27 +2365,37 @@
       "conference": "East"
     },
     {
-      "id": "mls-bc-place",
+      "id": "mls-vancouver-whitecaps-fc",
       "league": "MLS",
       "season": "2026",
-      "name": "BC Place",
-      "nameZh": "卑詩體育館",
-      "stadiumId": "std-bmo-field",
-      "country": "US"
+      "name": "Vancouver Whitecaps FC",
+      "nameZh": "溫哥華白浪",
+      "stadiumId": "std-bc-place",
+      "country": "US",
+      "conference": "West"
     },
     {
       "id": "liga-mx-club-am-rica",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "América",
       "nameZh": "美洲",
-      "stadiumId": "std-estadio-ciudad-de-los-deportes",
+      "stadiumId": "std-estadio-azteca",
+      "country": "MX"
+    },
+    {
+      "id": "liga-mx-atlante-f-c",
+      "league": "Liga MX",
+      "season": "2026–27",
+      "name": "Atlante",
+      "nameZh": "亚特兰特",
+      "stadiumId": "std-estadio-azteca",
       "country": "MX"
     },
     {
       "id": "liga-mx-atlas-f-c",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Atlas",
       "nameZh": "阿特拉斯",
       "stadiumId": "std-estadio-jalisco",
@@ -2342,7 +2404,7 @@
     {
       "id": "liga-mx-atl-tico-san-luis",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Atlético San Luis",
       "nameZh": "聖路易斯競技",
       "stadiumId": "std-estadio-libertad-financiera",
@@ -2351,16 +2413,16 @@
     {
       "id": "liga-mx-cruz-azul",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Cruz Azul",
       "nameZh": "藍十字",
-      "stadiumId": "std-estadio-cuauht-moc",
+      "stadiumId": "std-estadio-azteca",
       "country": "MX"
     },
     {
       "id": "liga-mx-c-d-guadalajara",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Guadalajara",
       "nameZh": "瓜達拉哈拉",
       "stadiumId": "std-estadio-akron",
@@ -2369,7 +2431,7 @@
     {
       "id": "liga-mx-fc-ju-rez",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Juárez",
       "nameZh": "Juárez",
       "stadiumId": "std-estadio-ol-mpico-benito-ju-rez",
@@ -2378,25 +2440,16 @@
     {
       "id": "liga-mx-club-le-n",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "León",
       "nameZh": "萊昂",
       "stadiumId": "std-estadio-le-n",
       "country": "MX"
     },
     {
-      "id": "liga-mx-mazatl-n-futbol-club",
-      "league": "Liga MX",
-      "season": "2025–26",
-      "name": "Mazatlán",
-      "nameZh": "Mazatlán",
-      "stadiumId": "std-estadio-el-encanto",
-      "country": "MX"
-    },
-    {
       "id": "liga-mx-c-f-monterrey",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Monterrey",
       "nameZh": "蒙特雷",
       "stadiumId": "std-estadio-bbva",
@@ -2405,7 +2458,7 @@
     {
       "id": "liga-mx-club-necaxa",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Necaxa",
       "nameZh": "内卡哈",
       "stadiumId": "std-estadio-victoria",
@@ -2414,7 +2467,7 @@
     {
       "id": "liga-mx-c-f-pachuca",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Pachuca",
       "nameZh": "帕丘卡",
       "stadiumId": "std-estadio-hidalgo",
@@ -2423,16 +2476,25 @@
     {
       "id": "liga-mx-club-puebla",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Puebla",
       "nameZh": "普埃布拉",
       "stadiumId": "std-estadio-cuauht-moc",
       "country": "MX"
     },
     {
+      "id": "liga-mx-pumas-unam",
+      "league": "Liga MX",
+      "season": "2026–27",
+      "name": "Pumas UNAM",
+      "nameZh": "普馬斯UNAM",
+      "stadiumId": "std-estadio-ol-mpico-universitario",
+      "country": "MX"
+    },
+    {
       "id": "liga-mx-quer-taro-f-c",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Querétaro",
       "nameZh": "克雷塔羅",
       "stadiumId": "std-estadio-corregidora",
@@ -2441,16 +2503,25 @@
     {
       "id": "liga-mx-santos-laguna",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Santos Laguna",
       "nameZh": "桑托斯拉古纳",
       "stadiumId": "std-estadio-corona",
       "country": "MX"
     },
     {
+      "id": "liga-mx-tigres-uanl",
+      "league": "Liga MX",
+      "season": "2026–27",
+      "name": "Tigres UANL",
+      "nameZh": "堤格雷斯UANL",
+      "stadiumId": "std-estadio-universitario-uanl",
+      "country": "MX"
+    },
+    {
       "id": "liga-mx-club-tijuana",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Tijuana",
       "nameZh": "迪祖亞拿",
       "stadiumId": "std-estadio-caliente",
@@ -2459,34 +2530,25 @@
     {
       "id": "liga-mx-toluca-fc",
       "league": "Liga MX",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Toluca",
       "nameZh": "托卢卡",
-      "stadiumId": "std-estadio-nemesio-d-ez",
+      "stadiumId": "std-nemesio-diez-stadium",
       "country": "MX"
     },
     {
-      "id": "liga-mx-tigres-uanl",
-      "league": "Liga MX",
-      "season": "2025–26",
-      "name": "Tigres UANL",
-      "nameZh": "堤格雷斯UANL",
-      "stadiumId": "std-estadio-universitario-uanl",
-      "country": "MX"
-    },
-    {
-      "id": "liga-mx-pumas-unam",
-      "league": "Liga MX",
-      "season": "2025–26",
-      "name": "Pumas UNAM",
-      "nameZh": "普馬斯UNAM",
-      "stadiumId": "std-estadio-ol-mpico-universitario",
-      "country": "MX"
+      "id": "saudi-pro-league-abha-club",
+      "league": "Saudi Pro League",
+      "season": "2026–27",
+      "name": "Abha",
+      "nameZh": "艾伯哈",
+      "stadiumId": "std-prince-sultan-bin-abdulaziz-sports-city-stadium",
+      "country": "SA"
     },
     {
       "id": "saudi-pro-league-al-ahli-saudi-fc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Ahli",
       "nameZh": "沙特艾阿里",
       "stadiumId": "std-king-abdullah-sports-city-stadium",
@@ -2495,25 +2557,34 @@
     {
       "id": "saudi-pro-league-al-ettifaq-club",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Ettifaq",
       "nameZh": "伊蒂法克",
-      "stadiumId": "std-stadion-klub-al-ettifaq",
+      "stadiumId": "std-al-ettifaq-club-stadium",
+      "country": "SA"
+    },
+    {
+      "id": "saudi-pro-league-al-faisaly-fc",
+      "league": "Saudi Pro League",
+      "season": "2026–27",
+      "name": "Al-Faisaly",
+      "nameZh": "費薩里",
+      "stadiumId": "std-al-majma-ah-sports-city-stadium",
       "country": "SA"
     },
     {
       "id": "saudi-pro-league-al-fateh-sc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Fateh",
       "nameZh": "艾法特",
-      "stadiumId": "std-stadion-klub-al-ettifaq",
+      "stadiumId": "std-al-majma-ah-sports-city-stadium",
       "country": "SA"
     },
     {
       "id": "saudi-pro-league-al-fayha-club",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Fayha",
       "nameZh": "艾費哈",
       "stadiumId": "std-majmaah-sports-city-stadium",
@@ -2522,7 +2593,7 @@
     {
       "id": "saudi-pro-league-al-hazem-fc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Hazem",
       "nameZh": "艾哈森",
       "stadiumId": "std-al-hazem-club-stadium",
@@ -2531,7 +2602,7 @@
     {
       "id": "saudi-pro-league-al-hilal-sfc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Hilal",
       "nameZh": "希拉爾",
       "stadiumId": "std-kingdom-arena",
@@ -2540,16 +2611,16 @@
     {
       "id": "saudi-pro-league-al-ittihad-club-jeddah",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Ittihad",
       "nameZh": "吉达联合",
-      "stadiumId": "std-kingdom-arena",
+      "stadiumId": "std-king-abdullah-sports-city-stadium",
       "country": "SA"
     },
     {
       "id": "saudi-pro-league-al-khaleej-fc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Khaleej",
       "nameZh": "艾卡赫利",
       "stadiumId": "std-prince-mohamed-bin-fahd-stadium",
@@ -2558,88 +2629,70 @@
     {
       "id": "saudi-pro-league-al-kholood-club",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Kholood",
       "nameZh": "艾科魯特球會",
       "stadiumId": "std-al-hazem-club-stadium",
       "country": "SA"
     },
     {
-      "id": "saudi-pro-league-al-najma-sc-saudi-arabia",
-      "league": "Saudi Pro League",
-      "season": "2025–26",
-      "name": "Al-Najma",
-      "nameZh": "艾拿積馬體育會 (沙特阿拉伯)",
-      "stadiumId": "std-king-abdullah-sports-city-stadium-buraidah",
-      "country": "SA"
-    },
-    {
       "id": "saudi-pro-league-al-nassr-fc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Nassr",
       "nameZh": "艾納斯",
-      "stadiumId": "std-king-saud-university-stadium",
-      "country": "SA"
-    },
-    {
-      "id": "saudi-pro-league-al-okhdood-club",
-      "league": "Saudi Pro League",
-      "season": "2025–26",
-      "name": "Al-Okhdood",
-      "nameZh": "艾科多球會",
-      "stadiumId": "std-prince-hathloul-bin-abdulaziz-sports-city-stadium",
+      "stadiumId": "std-al-hazem-club-stadium",
       "country": "SA"
     },
     {
       "id": "saudi-pro-league-al-qadsiah-fc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Qadsiah",
       "nameZh": "艾卡迪沙",
-      "stadiumId": "std-prince-hathloul-bin-abdulaziz-sports-city-stadium",
+      "stadiumId": "std-prince-mohamed-bin-fahd-stadium",
       "country": "SA"
     },
     {
       "id": "saudi-pro-league-al-riyadh-sc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Riyadh",
       "nameZh": "利雅得体育",
-      "stadiumId": "std-prince-hathloul-bin-abdulaziz-sports-city-stadium",
+      "stadiumId": "std-prince-mohamed-bin-fahd-stadium",
       "country": "SA"
     },
     {
       "id": "saudi-pro-league-al-shabab-club",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Shabab",
       "nameZh": "利雅得青年",
-      "stadiumId": "std-al-shabab-club-stadium",
+      "stadiumId": "std-prince-mohamed-bin-fahd-stadium",
       "country": "SA"
     },
     {
       "id": "saudi-pro-league-al-taawoun-fc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Al-Taawoun",
       "nameZh": "塔亞文",
-      "stadiumId": "std-al-shabab-club-stadium",
+      "stadiumId": "std-prince-mohamed-bin-fahd-stadium",
       "country": "SA"
     },
     {
-      "id": "saudi-pro-league-damac-club",
+      "id": "saudi-pro-league-diriyah-club",
       "league": "Saudi Pro League",
-      "season": "2025–26",
-      "name": "Damac",
-      "nameZh": "達馬克",
-      "stadiumId": "std-damac-club-stadium",
+      "season": "2026–27",
+      "name": "Diriyah",
+      "nameZh": "迪里耶會",
+      "stadiumId": "std-al-shabab-club-stadium",
       "country": "SA"
     },
     {
       "id": "saudi-pro-league-neom-sc",
       "league": "Saudi Pro League",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Neom",
       "nameZh": "尼奧姆",
       "stadiumId": "std-king-khalid-sport-city-stadium",
@@ -2648,7 +2701,7 @@
     {
       "id": "j1-league-kashima-antlers",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Kashima Antlers",
       "nameZh": "鹿島鹿角",
       "stadiumId": "std-kashima-soccer-stadium",
@@ -2657,16 +2710,16 @@
     {
       "id": "j1-league-mito-hollyhock",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Mito HollyHock",
       "nameZh": "水戶蜀葵",
-      "stadiumId": "std-k-s-denki-stadium-mito",
+      "stadiumId": "std-mito-shinkin-bank-stadium",
       "country": "JP"
     },
     {
       "id": "j1-league-urawa-red-diamonds",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Urawa Red Diamonds",
       "nameZh": "浦和紅鑽",
       "stadiumId": "std-saitama-stadium-2002",
@@ -2675,7 +2728,7 @@
     {
       "id": "j1-league-jef-united-chiba",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "JEF United Chiba",
       "nameZh": "市原千葉JEF聯",
       "stadiumId": "std-fukuda-denshi-arena",
@@ -2684,7 +2737,7 @@
     {
       "id": "j1-league-kashiwa-reysol",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Kashiwa Reysol",
       "nameZh": "柏雷素爾",
       "stadiumId": "std-sankyo-frontier-kashiwa-stadium",
@@ -2693,16 +2746,25 @@
     {
       "id": "j1-league-fc-tokyo",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "FC Tokyo",
       "nameZh": "東京",
       "stadiumId": "std-ajinomoto-stadium",
       "country": "JP"
     },
     {
+      "id": "j1-league-tokyo-verdy",
+      "league": "J1 League",
+      "season": "2026–27",
+      "name": "Tokyo Verdy",
+      "nameZh": "東京綠茵",
+      "stadiumId": "std-ajinomoto-stadium",
+      "country": "JP"
+    },
+    {
       "id": "j1-league-fc-machida-zelvia",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Machida Zelvia",
       "nameZh": "町田澤維亞",
       "stadiumId": "std-machida-gion-stadium",
@@ -2711,7 +2773,7 @@
     {
       "id": "j1-league-kawasaki-frontale",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Kawasaki Frontale",
       "nameZh": "川崎前鋒",
       "stadiumId": "std-uvance-todoroki-stadium-by-fujitsu",
@@ -2720,7 +2782,7 @@
     {
       "id": "j1-league-yokohama-f-marinos",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Yokohama F. Marinos",
       "nameZh": "橫濱水手",
       "stadiumId": "std-nissan-stadium-yokohama",
@@ -2729,7 +2791,7 @@
     {
       "id": "j1-league-shimizu-s-pulse",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Shimizu S-Pulse",
       "nameZh": "清水心跳",
       "stadiumId": "std-iai-stadium-nihondaira",
@@ -2738,7 +2800,7 @@
     {
       "id": "j1-league-nagoya-grampus",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Nagoya Grampus",
       "nameZh": "名古屋鯨魚",
       "stadiumId": "std-toyota-stadium-japan",
@@ -2747,7 +2809,7 @@
     {
       "id": "j1-league-kyoto-sanga-fc",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Kyoto Sanga",
       "nameZh": "京都不死鳥",
       "stadiumId": "std-sanga-stadium-by-kyocera",
@@ -2756,7 +2818,7 @@
     {
       "id": "j1-league-gamba-osaka",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Gamba Osaka",
       "nameZh": "大阪飛腳",
       "stadiumId": "std-suita-city-football-stadium",
@@ -2765,7 +2827,7 @@
     {
       "id": "j1-league-cerezo-osaka",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Cerezo Osaka",
       "nameZh": "大阪櫻花",
       "stadiumId": "std-yodoko-sakura-stadium",
@@ -2774,7 +2836,7 @@
     {
       "id": "j1-league-vissel-kobe",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Vissel Kobe",
       "nameZh": "神戶勝利船",
       "stadiumId": "std-noevir-stadium-kobe",
@@ -2783,7 +2845,7 @@
     {
       "id": "j1-league-fagiano-okayama",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Fagiano Okayama",
       "nameZh": "岡山綠雉",
       "stadiumId": "std-jfe-harenokuni-stadium",
@@ -2792,7 +2854,7 @@
     {
       "id": "j1-league-sanfrecce-hiroshima",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Sanfrecce Hiroshima",
       "nameZh": "廣島三箭",
       "stadiumId": "std-edion-peace-wing-hiroshima",
@@ -2801,7 +2863,7 @@
     {
       "id": "j1-league-avispa-fukuoka",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "Avispa Fukuoka",
       "nameZh": "福岡黃蜂",
       "stadiumId": "std-best-denki-stadium",
@@ -2810,7 +2872,7 @@
     {
       "id": "j1-league-v-varen-nagasaki",
       "league": "J1 League",
-      "season": "2026",
+      "season": "2026–27",
       "name": "V-Varen Nagasaki",
       "nameZh": "長崎成功丸",
       "stadiumId": "std-peace-stadium-connected-by-softbank",
@@ -2822,7 +2884,7 @@
       "season": "2026",
       "name": "FC Anyang",
       "nameZh": "安養",
-      "stadiumId": "std-anyang-sports-complex",
+      "stadiumId": "std-anyang-stadium",
       "country": "KR"
     },
     {
@@ -3071,7 +3133,7 @@
     {
       "id": "a-league-men-adelaide-united-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Adelaide United",
       "nameZh": "阿德莱德联",
       "stadiumId": "std-hindmarsh-stadium",
@@ -3080,7 +3142,7 @@
     {
       "id": "a-league-men-auckland-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Auckland FC",
       "nameZh": "奧克蘭FC",
       "stadiumId": "std-mount-smart-stadium",
@@ -3089,34 +3151,16 @@
     {
       "id": "a-league-men-brisbane-roar-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Brisbane Roar",
       "nameZh": "布里斯班獅吼",
       "stadiumId": "std-lang-park",
       "country": "AU"
     },
     {
-      "id": "a-league-men-city-of-moreton-bay",
-      "league": "A-League Men",
-      "season": "2025–26",
-      "name": "City of Moreton Bay",
-      "nameZh": "City of Moreton Bay",
-      "stadiumId": "std-kayo-stadium",
-      "country": "AU"
-    },
-    {
-      "id": "a-league-men-sunshine-coast-queensland",
-      "league": "A-League Men",
-      "season": "2025–26",
-      "name": "Sunshine Coast",
-      "nameZh": "陽光海岸 (澳大利亞)",
-      "stadiumId": "std-sunshine-coast-stadium",
-      "country": "AU"
-    },
-    {
       "id": "a-league-men-central-coast-mariners-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Central Coast Mariners",
       "nameZh": "中岸水手",
       "stadiumId": "std-central-coast-stadium",
@@ -3125,7 +3169,7 @@
     {
       "id": "a-league-men-macarthur-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Macarthur FC",
       "nameZh": "麥克阿瑟",
       "stadiumId": "std-campbelltown-sports-stadium",
@@ -3134,7 +3178,7 @@
     {
       "id": "a-league-men-melbourne-city-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Melbourne City",
       "nameZh": "墨爾本城",
       "stadiumId": "std-melbourne-rectangular-stadium",
@@ -3143,7 +3187,7 @@
     {
       "id": "a-league-men-melbourne-victory-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Melbourne Victory",
       "nameZh": "墨尔本胜利",
       "stadiumId": "std-melbourne-rectangular-stadium",
@@ -3152,7 +3196,7 @@
     {
       "id": "a-league-men-newcastle-jets-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Newcastle Jets",
       "nameZh": "纽卡斯尔喷气机",
       "stadiumId": "std-newcastle-international-sports-centre",
@@ -3161,7 +3205,7 @@
     {
       "id": "a-league-men-perth-glory-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Perth Glory",
       "nameZh": "珀斯光荣",
       "stadiumId": "std-perth-rectangular-stadium",
@@ -3170,7 +3214,7 @@
     {
       "id": "a-league-men-sydney-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Sydney FC",
       "nameZh": "雪梨FC",
       "stadiumId": "std-sydney-football-stadium-2022",
@@ -3179,7 +3223,7 @@
     {
       "id": "a-league-men-wellington-phoenix-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Wellington Phoenix",
       "nameZh": "威靈頓鳳凰",
       "stadiumId": "std-wellington-regional-stadium",
@@ -3188,16 +3232,16 @@
     {
       "id": "a-league-men-christchurch",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Christchurch",
       "nameZh": "基督城",
-      "stadiumId": "std-rugby-league-park",
+      "stadiumId": "std-te-kaha-stadium",
       "country": "AU"
     },
     {
       "id": "a-league-men-western-sydney-wanderers-fc",
       "league": "A-League Men",
-      "season": "2025–26",
+      "season": "2026–27",
       "name": "Western Sydney Wanderers",
       "nameZh": "西悉尼流浪者",
       "stadiumId": "std-western-sydney-stadium",
@@ -3396,9 +3440,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-stamford-bridge-stadium",
+      "id": "std-stamford-bridge",
       "league": "EPL",
-      "wiki": "Stamford Bridge (stadium)",
+      "wiki": "Stamford Bridge",
       "name": "Stamford Bridge",
       "nameZh": "Stamford Bridge",
       "city": "data-sort-value=\"London Fulham\" |London",
@@ -3471,9 +3515,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-anfield-suburb",
+      "id": "std-anfield",
       "league": "EPL",
-      "wiki": "Anfield (suburb)",
+      "wiki": "Anfield",
       "name": "Anfield",
       "nameZh": "Anfield",
       "city": "",
@@ -3486,9 +3530,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-city-of-manchester-stadium",
+      "id": "std-etihad-stadium",
       "league": "EPL",
-      "wiki": "City of Manchester Stadium",
+      "wiki": "Etihad Stadium",
       "name": "City of Manchester Stadium",
       "nameZh": "City of Manchester Stadium",
       "city": "data-sort-value=\"Manchester Bradford\" |Manchester",
@@ -3621,9 +3665,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-san-mam-s-stadium-2013",
+      "id": "std-san-mam-s-stadium",
       "league": "LaLiga",
-      "wiki": "San Mamés Stadium (2013)",
+      "wiki": "San Mamés Stadium",
       "name": "Estadio San Mamés",
       "nameZh": "Estadio San Mamés",
       "city": "Bilbao",
@@ -3648,7 +3692,22 @@
       "capacity": null,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": true
+      "sharedVenue": false
+    },
+    {
+      "id": "std-sant-joan-desp",
+      "league": "LaLiga",
+      "wiki": "Sant Joan Despí",
+      "name": "Sant Joan Despí",
+      "nameZh": "Sant Joan Despí",
+      "city": "",
+      "cityZh": "",
+      "country": "ES",
+      "opened": null,
+      "capacity": null,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
     },
     {
       "id": "std-bala-dos-stadium",
@@ -3793,21 +3852,6 @@
       "nameZh": "El Campo de Fútbol de Vallecas",
       "city": "Madrid",
       "cityZh": "Madrid",
-      "country": "ES",
-      "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-butarque-stadium",
-      "league": "LaLiga",
-      "wiki": "Butarque Stadium",
-      "name": "Estadio Ontime Butarque",
-      "nameZh": "Estadio Ontime Butarque",
-      "city": "",
-      "cityZh": "",
       "country": "ES",
       "opened": null,
       "capacity": null,
@@ -4308,7 +4352,7 @@
       "capacity": null,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": false
+      "sharedVenue": true
     },
     {
       "id": "std-juventus-stadium",
@@ -4338,7 +4382,7 @@
       "capacity": null,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": false
+      "sharedVenue": true
     },
     {
       "id": "std-stadio-via-del-mare",
@@ -5490,7 +5534,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 19274,
+      "capacity": 2015,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5505,7 +5549,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 60411,
+      "capacity": 200,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5520,7 +5564,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 11775,
+      "capacity": 200,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5535,7 +5579,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 14223,
+      "capacity": 200,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5550,7 +5594,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 7937,
+      "capacity": 200,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5565,7 +5609,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 19852,
+      "capacity": 2018,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": true
@@ -5576,11 +5620,11 @@
       "wiki": "Rugby Park",
       "name": "Rugby Park",
       "nameZh": "Rugby Park",
-      "city": "",
-      "cityZh": "",
+      "city": "Easter Road",
+      "cityZh": "Easter Road",
       "country": "GB",
       "opened": null,
-      "capacity": 15003,
+      "capacity": 200,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5591,11 +5635,11 @@
       "wiki": "Almondvale Stadium",
       "name": "Almondvale Stadium",
       "nameZh": "Almondvale Stadium",
-      "city": "",
-      "cityZh": "",
+      "city": "Easter Road",
+      "cityZh": "Easter Road",
       "country": "GB",
       "opened": null,
-      "capacity": 9713,
+      "capacity": 200,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5606,11 +5650,11 @@
       "wiki": "Fir Park",
       "name": "Fir Park",
       "nameZh": "Fir Park",
-      "city": "",
-      "cityZh": "",
+      "city": "Easter Road",
+      "cityZh": "Easter Road",
       "country": "GB",
       "opened": null,
-      "capacity": 13677,
+      "capacity": 219204,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5621,11 +5665,11 @@
       "wiki": "Ibrox Stadium",
       "name": "Ibrox Stadium",
       "nameZh": "Ibrox Stadium",
-      "city": "",
-      "cityZh": "",
+      "city": "Easter Road",
+      "cityZh": "Easter Road",
       "country": "GB",
       "opened": null,
-      "capacity": 51700,
+      "capacity": 200,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5636,11 +5680,11 @@
       "wiki": "St Mirren Park",
       "name": "St Mirren Park",
       "nameZh": "St Mirren Park",
-      "city": "",
-      "cityZh": "",
+      "city": "Easter Road",
+      "cityZh": "Easter Road",
       "country": "GB",
       "opened": null,
-      "capacity": 8000,
+      "capacity": 200,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5988,7 +6032,7 @@
       "capacity": 78838,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": false
+      "sharedVenue": true
     },
     {
       "id": "std-arena-do-gr-mio",
@@ -6004,6 +6048,21 @@
       "surface": "grass",
       "roof": "open",
       "sharedVenue": true
+    },
+    {
+      "id": "std-est-dio-beira-rio",
+      "league": "Série A",
+      "wiki": "Estádio Beira-Rio",
+      "name": "Beira-Rio",
+      "nameZh": "Beira-Rio",
+      "city": "rowspan=\"2\"|Porto Alegre",
+      "cityZh": "rowspan=\"2\"|Porto Alegre",
+      "country": "BR",
+      "opened": null,
+      "capacity": 49055,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
     },
     {
       "id": "std-nubank-parque",
@@ -6101,11 +6160,11 @@
       "wiki": "Banfield, Buenos Aires",
       "name": "Banfield",
       "nameZh": "Banfield",
-      "city": "",
-      "cityZh": "",
+      "city": "San Miguel de Tucumán",
+      "cityZh": "San Miguel de Tucumán",
       "country": "AR",
       "opened": null,
-      "capacity": null,
+      "capacity": 21820,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -6501,6 +6560,21 @@
       "sharedVenue": false
     },
     {
+      "id": "std-mercedes-benz-stadium",
+      "league": "MLS",
+      "wiki": "Mercedes-Benz Stadium",
+      "name": "Mercedes-Benz Stadium",
+      "nameZh": "Mercedes-Benz Stadium",
+      "city": "",
+      "cityZh": "",
+      "country": "US",
+      "opened": null,
+      "capacity": 42500,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
       "id": "std-q2-stadium",
       "league": "MLS",
       "wiki": "Q2 Stadium",
@@ -6528,7 +6602,37 @@
       "capacity": 19619,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": true
+      "sharedVenue": false
+    },
+    {
+      "id": "std-bank-of-america-stadium",
+      "league": "MLS",
+      "wiki": "Bank of America Stadium",
+      "name": "Bank of America Stadium",
+      "nameZh": "Bank of America Stadium",
+      "city": "",
+      "cityZh": "",
+      "country": "US",
+      "opened": null,
+      "capacity": 38000,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-soldier-field",
+      "league": "MLS",
+      "wiki": "Soldier Field",
+      "name": "Soldier Field",
+      "nameZh": "Soldier Field",
+      "city": "",
+      "cityZh": "",
+      "country": "US",
+      "opened": null,
+      "capacity": 24955,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
     },
     {
       "id": "std-dick-s-sporting-goods-park",
@@ -6693,19 +6797,34 @@
       "capacity": 30000,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": true
+      "sharedVenue": false
     },
     {
-      "id": "std-citi-field",
+      "id": "std-gillette-stadium",
       "league": "MLS",
-      "wiki": "Citi Field",
-      "name": "Citi Field",
-      "nameZh": "Citi Field",
-      "city": "A",
-      "cityZh": "A",
+      "wiki": "Gillette Stadium",
+      "name": "Gillette Stadium",
+      "nameZh": "Gillette Stadium",
+      "city": "",
+      "cityZh": "",
       "country": "US",
       "opened": null,
-      "capacity": null,
+      "capacity": 20000,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-yankee-stadium",
+      "league": "MLS",
+      "wiki": "Yankee Stadium",
+      "name": "Yankee Stadium",
+      "nameZh": "Yankee Stadium",
+      "city": "",
+      "cityZh": "",
+      "country": "US",
+      "opened": null,
+      "capacity": 28743,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -6813,7 +6932,22 @@
       "capacity": 18000,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": true
+      "sharedVenue": false
+    },
+    {
+      "id": "std-lumen-field",
+      "league": "MLS",
+      "wiki": "Lumen Field",
+      "name": "Lumen Field",
+      "nameZh": "Lumen Field",
+      "city": "",
+      "cityZh": "",
+      "country": "US",
+      "opened": null,
+      "capacity": 37722,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
     },
     {
       "id": "std-sporting-park",
@@ -6858,22 +6992,37 @@
       "capacity": 28351,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": true
+      "sharedVenue": false
     },
     {
-      "id": "std-estadio-ciudad-de-los-deportes",
-      "league": "Liga MX",
-      "wiki": "Estadio Ciudad de los Deportes",
-      "name": "Estadio Ciudad de los Deportes",
-      "nameZh": "Estadio Ciudad de los Deportes",
-      "city": "Mexico City",
-      "cityZh": "Mexico City",
-      "country": "MX",
+      "id": "std-bc-place",
+      "league": "MLS",
+      "wiki": "BC Place",
+      "name": "BC Place",
+      "nameZh": "BC Place",
+      "city": "",
+      "cityZh": "",
+      "country": "US",
       "opened": null,
-      "capacity": 34253,
+      "capacity": 22120,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
+    },
+    {
+      "id": "std-estadio-azteca",
+      "league": "Liga MX",
+      "wiki": "Estadio Azteca",
+      "name": "Azteca",
+      "nameZh": "Azteca",
+      "city": "rowspan=2|Mexico City",
+      "cityZh": "rowspan=2|Mexico City",
+      "country": "MX",
+      "opened": null,
+      "capacity": 87523,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": true
     },
     {
       "id": "std-estadio-jalisco",
@@ -6904,21 +7053,6 @@
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
-    },
-    {
-      "id": "std-estadio-cuauht-moc",
-      "league": "Liga MX",
-      "wiki": "Estadio Cuauhtémoc",
-      "name": "Cuauhtémoc",
-      "nameZh": "Cuauhtémoc",
-      "city": "Puebla",
-      "cityZh": "Puebla",
-      "country": "MX",
-      "opened": null,
-      "capacity": 51726,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": true
     },
     {
       "id": "std-estadio-akron",
@@ -6961,21 +7095,6 @@
       "country": "MX",
       "opened": null,
       "capacity": 31297,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-estadio-el-encanto",
-      "league": "Liga MX",
-      "wiki": "Estadio El Encanto",
-      "name": "El Encanto",
-      "nameZh": "El Encanto",
-      "city": "Mazatlán, Sinaloa",
-      "cityZh": "Mazatlán, Sinaloa",
-      "country": "MX",
-      "opened": null,
-      "capacity": 20195,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7026,6 +7145,36 @@
       "sharedVenue": false
     },
     {
+      "id": "std-estadio-cuauht-moc",
+      "league": "Liga MX",
+      "wiki": "Estadio Cuauhtémoc",
+      "name": "Cuauhtémoc",
+      "nameZh": "Cuauhtémoc",
+      "city": "Puebla (city), Puebla",
+      "cityZh": "Puebla (city), Puebla",
+      "country": "MX",
+      "opened": null,
+      "capacity": 51726,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-estadio-ol-mpico-universitario",
+      "league": "Liga MX",
+      "wiki": "Estadio Olímpico Universitario",
+      "name": "Olímpico Universitario",
+      "nameZh": "Olímpico Universitario",
+      "city": "Mexico City",
+      "cityZh": "Mexico City",
+      "country": "MX",
+      "opened": null,
+      "capacity": 58445,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
       "id": "std-estadio-corregidora",
       "league": "Liga MX",
       "wiki": "Estadio Corregidora",
@@ -7056,36 +7205,6 @@
       "sharedVenue": false
     },
     {
-      "id": "std-estadio-caliente",
-      "league": "Liga MX",
-      "wiki": "Estadio Caliente",
-      "name": "Caliente",
-      "nameZh": "Caliente",
-      "city": "Tijuana, Baja California",
-      "cityZh": "Tijuana, Baja California",
-      "country": "MX",
-      "opened": null,
-      "capacity": 31158,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-estadio-nemesio-d-ez",
-      "league": "Liga MX",
-      "wiki": "Estadio Nemesio Díez",
-      "name": "Nemesio Díez",
-      "nameZh": "Nemesio Díez",
-      "city": "Toluca, State of Mexico",
-      "cityZh": "Toluca, State of Mexico",
-      "country": "MX",
-      "opened": null,
-      "capacity": 27273,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
       "id": "std-estadio-universitario-uanl",
       "league": "Liga MX",
       "wiki": "Estadio Universitario (UANL)",
@@ -7101,16 +7220,46 @@
       "sharedVenue": false
     },
     {
-      "id": "std-estadio-ol-mpico-universitario",
+      "id": "std-estadio-caliente",
       "league": "Liga MX",
-      "wiki": "Estadio Olímpico Universitario",
-      "name": "Olímpico Universitario",
-      "nameZh": "Olímpico Universitario",
-      "city": "Mexico City",
-      "cityZh": "Mexico City",
+      "wiki": "Estadio Caliente",
+      "name": "Caliente",
+      "nameZh": "Caliente",
+      "city": "Tijuana, Baja California",
+      "cityZh": "Tijuana, Baja California",
       "country": "MX",
       "opened": null,
-      "capacity": 58445,
+      "capacity": 31158,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-nemesio-diez-stadium",
+      "league": "Liga MX",
+      "wiki": "Nemesio Diez Stadium",
+      "name": "Nemesio Diez",
+      "nameZh": "Nemesio Diez",
+      "city": "Toluca, State of Mexico",
+      "cityZh": "Toluca, State of Mexico",
+      "country": "MX",
+      "opened": null,
+      "capacity": 27273,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-prince-sultan-bin-abdulaziz-sports-city-stadium",
+      "league": "Saudi Pro League",
+      "wiki": "Prince Sultan bin Abdulaziz Sports City Stadium",
+      "name": "Al-Mahalah Stadium",
+      "nameZh": "Al-Mahalah Stadium",
+      "city": "Abha",
+      "cityZh": "Abha",
+      "country": "SA",
+      "opened": null,
+      "capacity": null,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7128,16 +7277,31 @@
       "capacity": null,
       "surface": "grass",
       "roof": "open",
+      "sharedVenue": true
+    },
+    {
+      "id": "std-al-ettifaq-club-stadium",
+      "league": "Saudi Pro League",
+      "wiki": "Al-Ettifaq Club Stadium",
+      "name": "EGO Stadium",
+      "nameZh": "EGO Stadium",
+      "city": "Dammam",
+      "cityZh": "Dammam",
+      "country": "SA",
+      "opened": null,
+      "capacity": null,
+      "surface": "grass",
+      "roof": "open",
       "sharedVenue": false
     },
     {
-      "id": "std-stadion-klub-al-ettifaq",
+      "id": "std-al-majma-ah-sports-city-stadium",
       "league": "Saudi Pro League",
-      "wiki": "Stadion Klub Al-Ettifaq",
-      "name": "Stadion EGO",
-      "nameZh": "Stadion EGO",
-      "city": "Dammam",
-      "cityZh": "Dammam",
+      "wiki": "Al-Majma'ah Sports City Stadium",
+      "name": "Al-Majma'ah Sports City Stadium",
+      "nameZh": "Al-Majma'ah Sports City Stadium",
+      "city": "Harmah",
+      "cityZh": "Harmah",
       "country": "SA",
       "opened": null,
       "capacity": null,
@@ -7188,7 +7352,7 @@
       "capacity": null,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": true
+      "sharedVenue": false
     },
     {
       "id": "std-prince-mohamed-bin-fahd-stadium",
@@ -7203,51 +7367,6 @@
       "capacity": null,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-king-abdullah-sports-city-stadium-buraidah",
-      "league": "Saudi Pro League",
-      "wiki": "King Abdullah Sports City Stadium Buraidah",
-      "name": "King Abdullah Sports City Stadium Buraidah",
-      "nameZh": "King Abdullah Sports City Stadium Buraidah",
-      "city": "Unaizah",
-      "cityZh": "Unaizah",
-      "country": "SA",
-      "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-king-saud-university-stadium",
-      "league": "Saudi Pro League",
-      "wiki": "King Saud University Stadium",
-      "name": "Al-Awwal Park",
-      "nameZh": "Al-Awwal Park",
-      "city": "Riyadh",
-      "cityZh": "Riyadh",
-      "country": "SA",
-      "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-prince-hathloul-bin-abdulaziz-sports-city-stadium",
-      "league": "Saudi Pro League",
-      "wiki": "Prince Hathloul bin Abdulaziz Sports City Stadium",
-      "name": "Prince Hathloul bin Abdulaziz Sports City Stadium",
-      "nameZh": "Prince Hathloul bin Abdulaziz Sports City Stadium",
-      "city": "Najran",
-      "cityZh": "Najran",
-      "country": "SA",
-      "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
       "sharedVenue": true
     },
     {
@@ -7256,23 +7375,8 @@
       "wiki": "Al-Shabab Club Stadium",
       "name": "SHG Arena",
       "nameZh": "SHG Arena",
-      "city": "Riyadh",
-      "cityZh": "Riyadh",
-      "country": "SA",
-      "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": true
-    },
-    {
-      "id": "std-damac-club-stadium",
-      "league": "Saudi Pro League",
-      "wiki": "Damac Club Stadium",
-      "name": "Damac Club Stadium",
-      "nameZh": "Damac Club Stadium",
-      "city": "Khamis Mushait",
-      "cityZh": "Khamis Mushait",
+      "city": "Diriyah",
+      "cityZh": "Diriyah",
       "country": "SA",
       "opened": null,
       "capacity": null,
@@ -7299,8 +7403,8 @@
       "id": "std-kashima-soccer-stadium",
       "league": "J1 League",
       "wiki": "Kashima Soccer Stadium",
-      "name": "Kashima Soccer Stadium",
-      "nameZh": "Kashima Soccer Stadium",
+      "name": "Mercari Stadium",
+      "nameZh": "Mercari Stadium",
       "city": "rowspan=\"2\"|Ibaraki Prefecture",
       "cityZh": "rowspan=\"2\"|Ibaraki Prefecture",
       "country": "JP",
@@ -7311,16 +7415,16 @@
       "sharedVenue": false
     },
     {
-      "id": "std-k-s-denki-stadium-mito",
+      "id": "std-mito-shinkin-bank-stadium",
       "league": "J1 League",
-      "wiki": "K's denki Stadium Mito",
-      "name": "K's denki Stadium Mito",
-      "nameZh": "K's denki Stadium Mito",
+      "wiki": "Mito Shinkin Bank Stadium",
+      "name": "Mito Shinkin Bank Stadium",
+      "nameZh": "Mito Shinkin Bank Stadium",
       "city": "",
       "cityZh": "",
       "country": "JP",
       "opened": null,
-      "capacity": 10152,
+      "capacity": 17034,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7383,7 +7487,7 @@
       "capacity": 47851,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": false
+      "sharedVenue": true
     },
     {
       "id": "std-machida-gion-stadium",
@@ -7581,9 +7685,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-anyang-sports-complex",
+      "id": "std-anyang-stadium",
       "league": "K League 1",
-      "wiki": "Anyang Sports Complex",
+      "wiki": "Anyang Stadium",
       "name": "Anyang Sports Complex",
       "nameZh": "Anyang Sports Complex",
       "city": "",
@@ -8036,41 +8140,11 @@
       "wiki": "Lang Park",
       "name": "Suncorp Stadium",
       "nameZh": "Suncorp Stadium",
-      "city": "rowspan=\"1\"| Brisbane",
-      "cityZh": "rowspan=\"1\"| Brisbane",
+      "city": "rowspan=\"2\"|Brisbane",
+      "cityZh": "rowspan=\"2\"|Brisbane",
       "country": "AU",
       "opened": null,
       "capacity": 52500,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-kayo-stadium",
-      "league": "A-League Men",
-      "wiki": "Kayo Stadium",
-      "name": "Kayo Stadium",
-      "nameZh": "Kayo Stadium",
-      "city": "",
-      "cityZh": "",
-      "country": "AU",
-      "opened": null,
-      "capacity": 10000,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-sunshine-coast-stadium",
-      "league": "A-League Men",
-      "wiki": "Sunshine Coast Stadium",
-      "name": "Sunshine Coast Stadium",
-      "nameZh": "Sunshine Coast Stadium",
-      "city": "",
-      "cityZh": "",
-      "country": "AU",
-      "opened": null,
-      "capacity": 20000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -8156,8 +8230,8 @@
       "wiki": "Sydney Football Stadium (2022)",
       "name": "Allianz Stadium",
       "nameZh": "Allianz Stadium",
-      "city": "rowspan=\"2\"| Sydney",
-      "cityZh": "rowspan=\"2\"| Sydney",
+      "city": "Sydney",
+      "cityZh": "Sydney",
       "country": "AU",
       "opened": null,
       "capacity": 42500,
@@ -8181,16 +8255,16 @@
       "sharedVenue": false
     },
     {
-      "id": "std-rugby-league-park",
+      "id": "std-te-kaha-stadium",
       "league": "A-League Men",
-      "wiki": "Rugby League Park",
-      "name": "Apollo Projects Stadium",
-      "nameZh": "Apollo Projects Stadium",
+      "wiki": "Te Kaha (stadium)",
+      "name": "One New Zealand Stadium",
+      "nameZh": "One New Zealand Stadium",
       "city": "",
       "cityZh": "",
       "country": "AU",
       "opened": null,
-      "capacity": 17104,
+      "capacity": 25000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -8366,7 +8440,7 @@
     "std-turf-moor": [
       "epl-burnley-f-c"
     ],
-    "std-stamford-bridge-stadium": [
+    "std-stamford-bridge": [
       "epl-chelsea-f-c"
     ],
     "std-selhurst-park": [
@@ -8381,10 +8455,10 @@
     "std-elland-road": [
       "epl-leeds-united-f-c"
     ],
-    "std-anfield-suburb": [
+    "std-anfield": [
       "epl-liverpool-f-c"
     ],
-    "std-city-of-manchester-stadium": [
+    "std-etihad-stadium": [
       "epl-manchester-city-f-c"
     ],
     "std-old-trafford": [
@@ -8411,12 +8485,14 @@
     "std-mendizorrotza-stadium": [
       "laliga-deportivo-alav-s"
     ],
-    "std-san-mam-s-stadium-2013": [
+    "std-san-mam-s-stadium": [
       "laliga-athletic-bilbao"
     ],
     "std-metropolitano-stadium": [
-      "laliga-atl-tico-madrid",
-      "laliga-estadi-johan-cruyff"
+      "laliga-atl-tico-madrid"
+    ],
+    "std-sant-joan-desp": [
+      "laliga-fc-barcelona"
     ],
     "std-bala-dos-stadium": [
       "laliga-rc-celta-de-vigo"
@@ -8447,9 +8523,6 @@
     ],
     "std-campo-de-f-tbol-de-vallecas": [
       "laliga-rayo-vallecano"
-    ],
-    "std-butarque-stadium": [
-      "laliga-legan-s"
     ],
     "std-estadio-de-la-cartuja": [
       "laliga-real-betis"
@@ -8548,13 +8621,15 @@
       "serie-a-hellas-verona-fc"
     ],
     "std-san-siro": [
-      "serie-a-ac-milan"
+      "serie-a-ac-milan",
+      "serie-a-inter-milan"
     ],
     "std-juventus-stadium": [
       "serie-a-juventus-fc"
     ],
     "std-stadio-olimpico": [
-      "serie-a-ss-lazio"
+      "serie-a-ss-lazio",
+      "serie-a-as-roma"
     ],
     "std-stadio-via-del-mare": [
       "serie-a-us-lecce"
@@ -8890,11 +8965,15 @@
       "s-rie-a-cruzeiro-ec"
     ],
     "std-maracan-stadium": [
-      "s-rie-a-cr-flamengo"
+      "s-rie-a-cr-flamengo",
+      "s-rie-a-fluminense-fc"
     ],
     "std-arena-do-gr-mio": [
       "s-rie-a-gr-mio-fbpa",
       "s-rie-a-mirassol-futebol-clube"
+    ],
+    "std-est-dio-beira-rio": [
+      "s-rie-a-sc-internacional"
     ],
     "std-nubank-parque": [
       "s-rie-a-se-palmeiras"
@@ -8999,13 +9078,20 @@
     "std-jos-amalfitani-stadium": [
       "liga-profesional-club-atl-tico-v-lez-sarsfield"
     ],
+    "std-mercedes-benz-stadium": [
+      "mls-atlanta-united-fc"
+    ],
     "std-q2-stadium": [
       "mls-austin-fc"
     ],
     "std-saputo-stadium": [
-      "mls-cf-montr-al",
-      "mls-bank-of-america-stadium",
-      "mls-soldier-field"
+      "mls-cf-montr-al"
+    ],
+    "std-bank-of-america-stadium": [
+      "mls-charlotte-fc"
+    ],
+    "std-soldier-field": [
+      "mls-chicago-fire-fc"
     ],
     "std-dick-s-sporting-goods-park": [
       "mls-colorado-rapids"
@@ -9038,11 +9124,13 @@
       "mls-minnesota-united-fc"
     ],
     "std-geodis-park": [
-      "mls-nashville-sc",
-      "mls-gillette-stadium"
+      "mls-nashville-sc"
     ],
-    "std-citi-field": [
-      "mls-yankee-stadium"
+    "std-gillette-stadium": [
+      "mls-new-england-revolution"
+    ],
+    "std-yankee-stadium": [
+      "mls-new-york-city-fc"
     ],
     "std-sports-illustrated-stadium": [
       "mls-new-york-red-bulls"
@@ -9063,8 +9151,10 @@
       "mls-san-diego-fc"
     ],
     "std-paypal-park": [
-      "mls-san-jose-earthquakes",
-      "mls-lumen-field"
+      "mls-san-jose-earthquakes"
+    ],
+    "std-lumen-field": [
+      "mls-seattle-sounders-fc"
     ],
     "std-sporting-park": [
       "mls-sporting-kansas-city"
@@ -9073,21 +9163,21 @@
       "mls-st-louis-city-sc"
     ],
     "std-bmo-field": [
-      "mls-toronto-fc",
-      "mls-bc-place"
+      "mls-toronto-fc"
     ],
-    "std-estadio-ciudad-de-los-deportes": [
-      "liga-mx-club-am-rica"
+    "std-bc-place": [
+      "mls-vancouver-whitecaps-fc"
+    ],
+    "std-estadio-azteca": [
+      "liga-mx-club-am-rica",
+      "liga-mx-atlante-f-c",
+      "liga-mx-cruz-azul"
     ],
     "std-estadio-jalisco": [
       "liga-mx-atlas-f-c"
     ],
     "std-estadio-libertad-financiera": [
       "liga-mx-atl-tico-san-luis"
-    ],
-    "std-estadio-cuauht-moc": [
-      "liga-mx-cruz-azul",
-      "liga-mx-club-puebla"
     ],
     "std-estadio-akron": [
       "liga-mx-c-d-guadalajara"
@@ -9098,9 +9188,6 @@
     "std-estadio-le-n": [
       "liga-mx-club-le-n"
     ],
-    "std-estadio-el-encanto": [
-      "liga-mx-mazatl-n-futbol-club"
-    ],
     "std-estadio-bbva": [
       "liga-mx-c-f-monterrey"
     ],
@@ -9110,29 +9197,39 @@
     "std-estadio-hidalgo": [
       "liga-mx-c-f-pachuca"
     ],
+    "std-estadio-cuauht-moc": [
+      "liga-mx-club-puebla"
+    ],
+    "std-estadio-ol-mpico-universitario": [
+      "liga-mx-pumas-unam"
+    ],
     "std-estadio-corregidora": [
       "liga-mx-quer-taro-f-c"
     ],
     "std-estadio-corona": [
       "liga-mx-santos-laguna"
     ],
-    "std-estadio-caliente": [
-      "liga-mx-club-tijuana"
-    ],
-    "std-estadio-nemesio-d-ez": [
-      "liga-mx-toluca-fc"
-    ],
     "std-estadio-universitario-uanl": [
       "liga-mx-tigres-uanl"
     ],
-    "std-estadio-ol-mpico-universitario": [
-      "liga-mx-pumas-unam"
+    "std-estadio-caliente": [
+      "liga-mx-club-tijuana"
+    ],
+    "std-nemesio-diez-stadium": [
+      "liga-mx-toluca-fc"
+    ],
+    "std-prince-sultan-bin-abdulaziz-sports-city-stadium": [
+      "saudi-pro-league-abha-club"
     ],
     "std-king-abdullah-sports-city-stadium": [
-      "saudi-pro-league-al-ahli-saudi-fc"
+      "saudi-pro-league-al-ahli-saudi-fc",
+      "saudi-pro-league-al-ittihad-club-jeddah"
     ],
-    "std-stadion-klub-al-ettifaq": [
-      "saudi-pro-league-al-ettifaq-club",
+    "std-al-ettifaq-club-stadium": [
+      "saudi-pro-league-al-ettifaq-club"
+    ],
+    "std-al-majma-ah-sports-city-stadium": [
+      "saudi-pro-league-al-faisaly-fc",
       "saudi-pro-league-al-fateh-sc"
     ],
     "std-majmaah-sports-city-stadium": [
@@ -9140,32 +9237,21 @@
     ],
     "std-al-hazem-club-stadium": [
       "saudi-pro-league-al-hazem-fc",
-      "saudi-pro-league-al-kholood-club"
-    ],
-    "std-kingdom-arena": [
-      "saudi-pro-league-al-hilal-sfc",
-      "saudi-pro-league-al-ittihad-club-jeddah"
-    ],
-    "std-prince-mohamed-bin-fahd-stadium": [
-      "saudi-pro-league-al-khaleej-fc"
-    ],
-    "std-king-abdullah-sports-city-stadium-buraidah": [
-      "saudi-pro-league-al-najma-sc-saudi-arabia"
-    ],
-    "std-king-saud-university-stadium": [
+      "saudi-pro-league-al-kholood-club",
       "saudi-pro-league-al-nassr-fc"
     ],
-    "std-prince-hathloul-bin-abdulaziz-sports-city-stadium": [
-      "saudi-pro-league-al-okhdood-club",
-      "saudi-pro-league-al-qadsiah-fc",
-      "saudi-pro-league-al-riyadh-sc"
+    "std-kingdom-arena": [
+      "saudi-pro-league-al-hilal-sfc"
     ],
-    "std-al-shabab-club-stadium": [
+    "std-prince-mohamed-bin-fahd-stadium": [
+      "saudi-pro-league-al-khaleej-fc",
+      "saudi-pro-league-al-qadsiah-fc",
+      "saudi-pro-league-al-riyadh-sc",
       "saudi-pro-league-al-shabab-club",
       "saudi-pro-league-al-taawoun-fc"
     ],
-    "std-damac-club-stadium": [
-      "saudi-pro-league-damac-club"
+    "std-al-shabab-club-stadium": [
+      "saudi-pro-league-diriyah-club"
     ],
     "std-king-khalid-sport-city-stadium": [
       "saudi-pro-league-neom-sc"
@@ -9173,7 +9259,7 @@
     "std-kashima-soccer-stadium": [
       "j1-league-kashima-antlers"
     ],
-    "std-k-s-denki-stadium-mito": [
+    "std-mito-shinkin-bank-stadium": [
       "j1-league-mito-hollyhock"
     ],
     "std-saitama-stadium-2002": [
@@ -9186,7 +9272,8 @@
       "j1-league-kashiwa-reysol"
     ],
     "std-ajinomoto-stadium": [
-      "j1-league-fc-tokyo"
+      "j1-league-fc-tokyo",
+      "j1-league-tokyo-verdy"
     ],
     "std-machida-gion-stadium": [
       "j1-league-fc-machida-zelvia"
@@ -9227,7 +9314,7 @@
     "std-peace-stadium-connected-by-softbank": [
       "j1-league-v-varen-nagasaki"
     ],
-    "std-anyang-sports-complex": [
+    "std-anyang-stadium": [
       "k-league-1-fc-anyang"
     ],
     "std-bucheon-stadium": [
@@ -9320,12 +9407,6 @@
     "std-lang-park": [
       "a-league-men-brisbane-roar-fc"
     ],
-    "std-kayo-stadium": [
-      "a-league-men-city-of-moreton-bay"
-    ],
-    "std-sunshine-coast-stadium": [
-      "a-league-men-sunshine-coast-queensland"
-    ],
     "std-central-coast-stadium": [
       "a-league-men-central-coast-mariners-fc"
     ],
@@ -9348,7 +9429,7 @@
     "std-wellington-regional-stadium": [
       "a-league-men-wellington-phoenix-fc"
     ],
-    "std-rugby-league-park": [
+    "std-te-kaha-stadium": [
       "a-league-men-christchurch"
     ],
     "std-western-sydney-stadium": [

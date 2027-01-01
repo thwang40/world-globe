@@ -25,11 +25,14 @@ from sports_wiki_common import (  # noqa: E402
     opening_override_ok,
     scrub_intro_capacity,
     scrub_intro_years,
+    scrub_wiki_lead_artifacts,
     should_apply_capacity,
     should_apply_opened,
     to_traditional_zh,
     zh_has_cjk,
 )
+
+EXPECTATIONS_PATH = ROOT / "scripts/football-league-expectations.json"
 
 ALIASES = load_json(ALIASES_PATH, {})
 EXTRA_COORDS = {
@@ -139,6 +142,66 @@ def place(wiki_title):
     }
 
 
+def assert_league_team_counts(teams, expectations):
+    by_league = Counter(t["league"] for t in teams)
+    errors = []
+    for league, expected in expectations.items():
+        got = by_league.get(league, 0)
+        if got != expected:
+            errors.append(f"{league}: expected {expected} clubs, got {got}")
+    for league, got in by_league.items():
+        if league not in expectations:
+            errors.append(f"{league}: {got} clubs but no expectation entry")
+    if errors:
+        raise SystemExit("league club count assertions failed:\n" + "\n".join(errors))
+
+
+def assert_mls_conferences(teams):
+    mls = [t for t in teams if t["league"] == "MLS"]
+    if len(mls) != 30:
+        raise SystemExit(f"MLS: expected 30 clubs, got {len(mls)}")
+    missing = [t["name"] for t in mls if t.get("conference") not in ("East", "West")]
+    if missing:
+        raise SystemExit(f"MLS clubs without conference: {missing}")
+    east = sum(1 for t in mls if t.get("conference") == "East")
+    west = sum(1 for t in mls if t.get("conference") == "West")
+    if east != 15 or west != 15:
+        raise SystemExit(f"MLS conference split: East={east} West={west} (expected 15/15)")
+
+
+def assert_stadium_opened_capacity(stadiums, facts_all):
+    gaps = []
+    for rec in stadiums:
+        wiki = rec.get("wiki")
+        alias = ALIASES.get(wiki, wiki)
+        info = facts_all.get(wiki) or facts_all.get(alias) or {}
+        if rec.get("opened") is None and info.get("opened") is not None:
+            gaps.append(
+                {
+                    "stadium": rec["id"],
+                    "field": "opened",
+                    "wiki": wiki,
+                    "wikidata": info.get("opened"),
+                }
+            )
+        if rec.get("capacity") is None and info.get("capacity") is not None:
+            if should_apply_capacity(None, info.get("capacity"), info.get("capacitySource")):
+                gaps.append(
+                    {
+                        "stadium": rec["id"],
+                        "field": "capacity",
+                        "wiki": wiki,
+                        "wikidata": info.get("capacity"),
+                    }
+                )
+    if gaps:
+        raise SystemExit(
+            "stadiums missing opened/capacity though Wikidata has values:\n"
+            + json.dumps(gaps[:40], ensure_ascii=False, indent=2)
+            + (f"\n... and {len(gaps) - 40} more" if len(gaps) > 40 else "")
+        )
+
+
 def default_intro_en(raw, rec):
     name = raw.get("name") or raw.get("wiki")
     city = raw.get("city") or ""
@@ -208,13 +271,17 @@ def main():
                     "wiki": raw["wiki"],
                 }
             )
-        rec["introEn"] = intro_en
-        rec["introZh"] = intro_zh
+        rec["introEn"] = scrub_wiki_lead_artifacts(intro_en)
+        rec["introZh"] = scrub_wiki_lead_artifacts(intro_zh)
         if rec.get("surface") not in ("grass", "hybrid", "artificial"):
             rec["surface"] = "grass"
         stadiums.append(rec)
 
     teams = list(blob["teams"])
+    expectations = load_json(EXPECTATIONS_PATH, {})
+    assert_league_team_counts(teams, expectations)
+    assert_mls_conferences(teams)
+    assert_stadium_opened_capacity(stadiums, facts_all)
     payload = {
         "leagueSeasons": blob.get("leagueSeasons", {}),
         "sources": ["https://en.wikipedia.org/wiki/2025–26_Premier_League"],

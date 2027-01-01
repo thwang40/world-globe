@@ -12,6 +12,10 @@ LEAGUES_PATH = ROOT / "scripts/football-leagues.json"
 ZH_OVERRIDES = json.loads(
     (ROOT / "scripts/football-team-zh-overrides.json").read_text(encoding="utf-8")
 )
+WIKI_ALIASES = json.loads(
+    (ROOT / "scripts/football-wiki-aliases.json").read_text(encoding="utf-8")
+)
+MLS_CONF_PATH = ROOT / "scripts/football-mls-conferences.json"
 OUT = ROOT / "scripts/football-catalog.json"
 UA = "WorldGlobeLearn/1.0 (educational football stadium dataset)"
 
@@ -42,6 +46,116 @@ def wiki_wikitext(title):
 def slug(s, max_len=64):
     s = re.sub(r"[^a-zA-Z0-9]+", "-", s.strip().lower()).strip("-")
     return s[:max_len] or "x"
+
+
+def normalize_stadium_wiki(title):
+    return WIKI_ALIASES.get(title, title)
+
+
+VENUE_TITLE_HINTS = (
+    "stadium",
+    "park",
+    "arena",
+    "field",
+    "ground",
+    "stade",
+    "estádio",
+    "estadio",
+    "stadion",
+)
+
+
+def looks_like_venue_title(title):
+    t = (title or "").lower()
+    return any(h in t for h in VENUE_TITLE_HINTS)
+
+
+def is_probable_football_club(team_w, team_n):
+    tw = (team_w or "").strip()
+    tn = (team_n or tw).strip()
+    if tw.startswith(("Estadio ", "Estadi ", "El Gigante de ")):
+        return False
+    if "camp nou" in tw.lower() or tw in (
+        "Estadi Johan Cruyff",
+        "BC Place",
+        "BMO Field",
+        "BMO Stadium",
+    ):
+        return False
+    if re.match(r"^Stade ", tw):
+        return True
+    low = f"{tw} {tn}".lower()
+    if re.match(r"^(club|clube)\s", low):
+        return True
+    club_markers = (
+        " f.c.",
+        " fc",
+        " cf",
+        " sc",
+        " afc",
+        " united",
+        " city",
+        " club",
+        " atlético",
+        " atletico",
+        " calcio",
+        " sport",
+        " athletic",
+        " wanderers",
+        " rovers",
+        " hotspur",
+        " albion",
+        " deportivo",
+        " chivas",
+        " galaxy",
+        " dynamo",
+        " timbers",
+        " sounders",
+        " whitecaps",
+        " antlers",
+        " verdy",
+        " grampus",
+        " sanga",
+        " marinos",
+    )
+    if any(m in low for m in club_markers):
+        return True
+    if looks_like_venue_title(tw) and not tw.endswith(" FC"):
+        return False
+    if tw.endswith(" Stadium") or tn.endswith(" Stadium"):
+        return False
+    return True
+
+
+def filter_by_team_order(wt, rows):
+    """Drop footnote venues when the season page lists participating clubs via team_order."""
+    m = re.search(r"\|team_order\s*=\s*([^|\n]+)", wt)
+    if not m:
+        return rows
+    codes = [c.strip() for c in m.group(1).split(",") if c.strip()]
+    allowed = set()
+    for code in codes:
+        mm = re.search(rf"\|name_{re.escape(code)}=\[\[([^\]|]+)", wt)
+        if mm:
+            allowed.add(mm.group(1).strip())
+    if len(allowed) < 12:
+        return rows
+    filtered = [r for r in rows if r["team_wiki"] in allowed]
+    return filtered if len(filtered) == len(allowed) else rows
+
+
+def dedupe_club_rows(rows):
+    """One row per team_wiki; keep the venue with the largest listed capacity."""
+    best = {}
+    for row in rows:
+        tw = row["team_wiki"]
+        if not is_probable_football_club(tw, row.get("team_name")):
+            continue
+        cap = row.get("capacity") or 0
+        prev = best.get(tw)
+        if prev is None or cap > (prev.get("capacity") or 0):
+            best[tw] = row
+    return list(best.values())
 
 
 def clean_wiki_cell(raw):
@@ -196,10 +310,82 @@ def _collect_team_stadium_rows(wt):
         cells_row = []
         carry_stadium = None
         carry_capacity = None
+        carry_loc = None
+
+        def append_club_row(team_w, team_n, stadium_w, stadium_n, cap, location):
+            if not team_w or not stadium_w:
+                return
+            if not is_probable_football_club(team_w, team_n):
+                return
+            stadium_w = normalize_stadium_wiki(stadium_w)
+            if stadium_w.lower() in {
+                "grass",
+                "natural",
+                "artificial",
+                "artificial turf",
+                "hybrid",
+                "hybrid grass",
+            }:
+                return
+            rows.append(
+                {
+                    "team_wiki": team_w,
+                    "team_name": team_n or team_w,
+                    "location": location or carry_loc or "",
+                    "stadium_wiki": stadium_w,
+                    "stadium_name": stadium_n or stadium_w,
+                    "capacity": cap,
+                }
+            )
 
         def flush_cells():
-            nonlocal carry_stadium, carry_capacity
+            nonlocal carry_stadium, carry_capacity, carry_loc
+            if len(cells_row) == 4:
+                tw0, tn0 = wiki_link_title(cells_row[0])
+                sw, sn = wiki_link_title(cells_row[1])
+                tw2, _ = wiki_link_title(cells_row[2])
+                tw2_l = (tw2 or "").lower()
+                if (
+                    tw0
+                    and sw
+                    and looks_like_venue_title(sw)
+                    and tw2_l
+                    in {
+                        "grass",
+                        "natural",
+                        "artificial",
+                        "artificial turf",
+                        "hybrid",
+                        "hybrid grass",
+                    }
+                ):
+                    cap = parse_capacity(cells_row[3])
+                    append_club_row(tw0, tn0, sw, sn, cap, carry_loc)
+                    cells_row.clear()
+                    return
             if len(cells_row) < 3:
+                if len(cells_row) == 1 and carry_stadium:
+                    team_w, team_n = wiki_link_title(cells_row[0])
+                    stadium_w, stadium_n = carry_stadium
+                    append_club_row(
+                        team_w, team_n, stadium_w, stadium_n, carry_capacity, carry_loc
+                    )
+                elif len(cells_row) == 2:
+                    team_w, team_n = wiki_link_title(cells_row[0])
+                    stadium_w, stadium_n = wiki_link_title(cells_row[1])
+                    if team_w and stadium_w and looks_like_venue_title(stadium_w):
+                        append_club_row(
+                            team_w, team_n, stadium_w, stadium_n, None, carry_loc
+                        )
+                elif len(cells_row) == 3:
+                    team_w, team_n = wiki_link_title(cells_row[0])
+                    stadium_w, stadium_n = wiki_link_title(cells_row[1])
+                    cap = parse_capacity(cells_row[2])
+                    if team_w and stadium_w and looks_like_venue_title(stadium_w):
+                        append_club_row(
+                            team_w, team_n, stadium_w, stadium_n, cap, carry_loc
+                        )
+                cells_row.clear()
                 return
             off = 1 if cells_row and re.match(r"^\d+$", cells_row[0]) else 0
             team_w, team_n = wiki_link_title(cells_row[off])
@@ -230,7 +416,25 @@ def _collect_team_stadium_rows(wt):
                 cap_cell = cells[4]
             elif len(cells) == 4:
                 tw1, t1 = wiki_link_title(cells[1])
-                if looks_like_venue(tw1 or t1):
+                tw2, t2 = wiki_link_title(cells[2])
+                tw2_l = (tw2 or t2 or "").lower()
+                surf = tw2_l in {
+                    "grass",
+                    "natural",
+                    "artificial",
+                    "artificial turf",
+                    "hybrid",
+                    "hybrid grass",
+                }
+                if looks_like_venue(tw1 or t1) and surf:
+                    loc_cell = carry_loc or ""
+                    stadium_cell = cells[1]
+                    cap_cell = cells[3]
+                elif looks_like_venue(tw1 or t1) and not looks_like_venue(tw2 or t2):
+                    loc_cell = carry_loc or ""
+                    stadium_cell = cells[1]
+                    cap_cell = cells[3]
+                elif looks_like_venue(tw1 or t1):
                     loc_cell = ""
                     stadium_cell = cells[1]
                     cap_cell = cells[2]
@@ -266,6 +470,12 @@ def _collect_team_stadium_rows(wt):
                     cap = carry_capacity
             if not stadium_w:
                 return
+            if not is_probable_football_club(team_w, team_n):
+                return
+            location = clean_wiki_cell(loc_cell)
+            location = re.sub(r"\[\[([^|\]]+)(?:\|[^\]]+)?\]\]", r"\1", location)
+            carry_loc = location
+            stadium_w = normalize_stadium_wiki(stadium_w)
             if stadium_w.lower() in {
                 "grass",
                 "natural",
@@ -277,18 +487,7 @@ def _collect_team_stadium_rows(wt):
                 return
             carry_stadium = (stadium_w, stadium_n)
             carry_capacity = cap
-            location = clean_wiki_cell(loc_cell)
-            location = re.sub(r"\[\[([^|\]]+)(?:\|[^\]]+)?\]\]", r"\1", location)
-            rows.append(
-                {
-                    "team_wiki": team_w,
-                    "team_name": team_n or team_w,
-                    "location": location,
-                    "stadium_wiki": stadium_w,
-                    "stadium_name": stadium_n or stadium_w,
-                    "capacity": cap,
-                }
-            )
+            append_club_row(team_w, team_n, stadium_w, stadium_n, cap, location)
 
         for line in block.split("\n"):
             line = line.strip()
@@ -318,22 +517,20 @@ def _collect_team_stadium_rows(wt):
                 cells_row = []
                 continue
             if line.startswith("|") and not line.startswith("|}"):
-                parts = [c.strip() for c in line.split("|")[1:]]
-                first_wiki = wiki_link_title(parts[0])[0] if parts else None
-                if len(parts) >= 4 and (
-                    first_wiki or (parts and re.match(r"^\d+$", parts[0]))
-                ):
-                    flush_cells()
-                    cells_row = parts
-                    flush_cells()
-                    cells_row = []
-                else:
-                    cell = line[1:].strip()
-                    if cell and cell != "-":
-                        cells_row.append(cell)
+                if "||" in line[1:]:
+                    parts = [c.strip() for c in line[1:].split("||") if c.strip()]
+                    if len(parts) >= 3:
+                        flush_cells()
+                        cells_row = parts
+                        flush_cells()
+                        cells_row = []
+                        continue
+                cell = line[1:].strip()
+                if cell and cell != "-":
+                    cells_row.append(cell)
         flush_cells()
         if rows:
-            candidates.append(rows)
+            candidates.append(dedupe_club_rows(rows))
     if not candidates:
         return []
     return max(candidates, key=len)
@@ -358,26 +555,7 @@ def parse_team_stadium_table(wt):
 
 
 def mls_conferences():
-    conf = {}
-    for page, label in [
-        ("Eastern Conference (MLS)", "East"),
-        ("Western Conference (MLS)", "West"),
-    ]:
-        wt = wiki_wikitext(page)
-        idx = wt.find("Current teams")
-        chunk = wt[idx : idx + 8000] if idx >= 0 else wt
-        for line in chunk.split("\n"):
-            if "[[" not in line:
-                continue
-            tw, tn = wiki_link_title(line)
-            if tw and (
-                tw.endswith(" FC")
-                or "United" in tw
-                or tw.endswith(" SC")
-                or tw in ("Columbus Crew", "D.C. United", "LA Galaxy", "Inter Miami CF")
-            ):
-                conf[tw] = label
-    return conf
+    return json.loads(MLS_CONF_PATH.read_text(encoding="utf-8"))
 
 
 def short_zh_title(zh_title):
@@ -611,13 +789,27 @@ def main():
                     rows = parse_team_stadium_table(wt[si:])
         if not rows:
             raise RuntimeError(f"No team/stadium table for {lid} ({title})")
-        seen_clubs = set()
+        rows = dedupe_club_rows(rows)
+        if lid == "LaLiga":
+            rows = filter_by_team_order(wt, rows)
+            rows = [
+                r
+                for r in rows
+                if r["team_wiki"] not in ("Leganés", "CD Leganés")
+                and r.get("team_name") != "Leganés"
+            ]
+        elif lid in ("Série A", "Liga Profesional"):
+            season_wikis = {
+                m.group(1).strip()
+                for m in re.finditer(r"\|name_\w+=\[\[([^\]|]+)", wt)
+            }
+            if len(season_wikis) >= 18:
+                filtered = [r for r in rows if r["team_wiki"] in season_wikis]
+                if len(filtered) >= len(season_wikis):
+                    rows = filtered
         for row in rows:
             tw = row["team_wiki"]
-            if tw in seen_clubs:
-                continue
-            seen_clubs.add(tw)
-            sw = row["stadium_wiki"]
+            sw = normalize_stadium_wiki(row["stadium_wiki"])
             sid = f"std-{slug(sw)}"
             if sid not in stadium_defs:
                 city = row["location"] or ""

@@ -42,6 +42,29 @@ def to_traditional_zh(text):
     return cc.convert(text) if cc else text
 
 
+def scrub_wiki_lead_artifacts(text):
+    """Remove empty parens, IPA brackets, and Chinese/pinyin glosses from wiki leads."""
+    if not text:
+        return text
+    text = re.sub(r"\(\s*\)", "", text)
+    text = re.sub(
+        r"\(Chinese:[^)]*;?\s*pinyin:[^)]*\)",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = re.sub(
+        r"\(traditional Chinese:[^)]*\)",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = re.sub(r"\[[^\]]*?ʔˈˌ̯\u0259\u0251\u026a\u026a\u028a\u0254\u025b[\w\s·\.-]*\]", "", text)
+    text = re.sub(r"\s{2,}", " ", text).strip()
+    text = re.sub(r"\s+([,.!?;:])", r"\1", text)
+    return text
+
+
 def trim_sentences(text, max_n=4, min_n=2):
     if not text:
         return ""
@@ -198,12 +221,12 @@ def should_apply_capacity(current, wiki_cap, source):
 
 
 def intro_from_wiki(info):
-    return trim_sentences(info.get("extract") or "", 4, 2)
+    return trim_sentences(scrub_wiki_lead_artifacts(info.get("extract") or ""), 4, 2)
 
 
 def intro_zh_from_wiki(info):
     raw = info.get("extractZh") or ""
-    return trim_sentences(to_traditional_zh(raw), 4, 2)
+    return trim_sentences(scrub_wiki_lead_artifacts(to_traditional_zh(raw)), 4, 2)
 
 
 def load_json(path, default=None):
