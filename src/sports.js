@@ -50,6 +50,7 @@ function venueCountWord() {
 function pickMessage() {
   if (state.sportId === "f1") return tx("pickCircuit");
   if (state.sportId === "tennis") return tx("pickVenue");
+  if (state.sportId === "nfl") return tx("pickNfl");
   return state.sportId === "basketball" ? tx("pickArena") : tx("pickStadium");
 }
 
@@ -58,6 +59,7 @@ function loadingMessage() {
   if (state.sportId === "football") return tx("loadingFootball");
   if (state.sportId === "f1") return tx("loadingF1");
   if (state.sportId === "tennis") return tx("loadingTennis");
+  if (state.sportId === "nfl") return tx("loadingNfl");
   return tx("loadingBaseball");
 }
 
@@ -66,6 +68,7 @@ function failMessage() {
   if (state.sportId === "football") return tx("failFootball");
   if (state.sportId === "f1") return tx("failF1");
   if (state.sportId === "tennis") return tx("failTennis");
+  if (state.sportId === "nfl") return tx("failNfl");
   return tx("failBaseball");
 }
 
@@ -240,6 +243,8 @@ function leagueSection(league, leagueTeams) {
     ordered = [...leagueTeams].sort((a, b) => a.name.localeCompare(b.name));
   } else if (state.sportId === "tennis") {
     ordered = [...leagueTeams].sort((a, b) => (a.eventEnd || "").localeCompare(b.eventEnd || ""));
+  } else if (state.sportId === "nfl" && league === "NFL") {
+    ordered = [...leagueTeams].sort((a, b) => teamName(a).localeCompare(teamName(b)));
   }
   const conferences = config.conferences[league] || [];
   const body = conferences.length
@@ -349,6 +354,40 @@ function f1FactsHtml(stadium, teams) {
   return rows.join("");
 }
 
+const VENUE_DETAIL_SECTIONS = [
+  ["venueHistory", "history"],
+  ["venueArchitecture", "architecture"],
+  ["venueMoments", "moments"],
+  ["venueTeamStory", "team"],
+  ["venueVisitTips", "visit"],
+];
+
+function venueFullStoryHtml(stadium) {
+  const detail = stadium?.detail;
+  if (!detail) return "";
+  const blocks = VENUE_DETAIL_SECTIONS.map(([labelKey, field]) => {
+    const text = zh() ? detail[`${field}Zh`] : detail[`${field}En`];
+    if (!text?.trim()) return "";
+    return `<section class="sports-venue-story-section"><h3>${escapeHtml(tx(labelKey))}</h3><p>${sentenceHtml(text)}</p></section>`;
+  }).filter(Boolean);
+  if (!blocks.length) return "";
+  const sources = (detail.sources || []).filter(Boolean);
+  const sourceList = sources.length
+    ? `<p class="sports-venue-story-sources"><strong>${escapeHtml(tx("venueStorySources"))}</strong> ${sources
+        .map((url) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(url.replace(/^https?:\/\//, ""))}</a>`)
+        .join(zh() ? "、" : ", ")}</p>`
+    : "";
+  return `
+    <details class="sports-venue-story">
+      <summary>${escapeHtml(tx("venueFullStory"))}</summary>
+      <div class="sports-venue-story-body">
+        ${blocks.join("")}
+        ${sourceList}
+      </div>
+    </details>
+  `;
+}
+
 function detailHtml(stadium) {
   if (!stadium) return `<p class="sports-empty">${escapeHtml(pickMessage())}</p>`;
   const homeTeams = teamsFor(stadium);
@@ -414,6 +453,7 @@ function detailHtml(stadium) {
       </dl>
       ${note ? `<p class="sports-note">${escapeHtml(note)}</p>` : ""}
       <p>${sentenceHtml(intro)}</p>
+      ${venueFullStoryHtml(stadium)}
       <div class="learn-listen-bar" data-listen-bar hidden>
         <button type="button" data-listen-pause data-pause-label="${escapeHtml(tx("pause"))}" data-resume-label="${escapeHtml(tx("resume"))}">${escapeHtml(tx("pause"))}</button>
         <button type="button" data-listen-stop>${escapeHtml(tx("stop"))}</button>
@@ -572,6 +612,7 @@ export async function mountSports(options = {}) {
               <button type="button" data-sport="football"></button>
               <button type="button" data-sport="f1"></button>
               <button type="button" data-sport="tennis"></button>
+              <button type="button" data-sport="nfl"></button>
             </div>
             <h2 data-sports-title></h2>
             <p data-sports-later hidden></p>
