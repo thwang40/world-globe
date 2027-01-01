@@ -1,59 +1,52 @@
 {
   "stadiumId": "std-estadio-libertadores-de-am-rica",
+  "nameZh": "美洲解放者球場",
+  "nameZhAliases": [
+    "美洲解放者",
+    "里卡多·恩里克·博奇尼球場",
+    "獨立競技場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica",
     "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
   ],
   "claims": [
     {
-      "text": "The Estadio Libertadores de América – Ricardo Enrique Bochini (Spanish pronunciation: [estaðjo lˌiβeɾtaðˈoɾes dˈe ˌameɾˈika ɾɾikˈaɾðo enrˈike bot͡ʃˈini]; lit.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      "text": "Opened October 2009 on the former Doble Visera site in Avellaneda",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
     },
     {
-      "text": "'Liberators of the Americas – Ricardo Enrique Bochini Stadium', named after the Copa Libertadores tournament and footballer Ricardo Bochini) is an association football stadium in Avellaneda, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      "text": "Honors Copa Libertadores and midfielder Ricardo Enrique Bochini",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
     },
     {
-      "text": "It is the home of Independiente, located on the same site as the historic La Doble Visera stadium.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      "text": "Replaced Independiente’s historic La Doble Visera ground",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
     },
     {
-      "text": "Opened 2009",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
-    },
-    {
-      "text": "Capacity 43364",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
-    },
-    {
-      "text": "Home: Independiente",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      "text": "Listed capacity about 43,364 for Liga Profesional fixtures",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
     }
   ],
   "sections": {
     "history": {
-      "en": "'Liberators of the Americas – Ricardo Enrique Bochini Stadium', named after the Copa Libertadores tournament and footballer Ricardo Bochini) is an association football stadium in Avellaneda, Argentina. Inaugurated in October 2009, the stadium was reopened after having been refurbished.",
-      "zh": "美洲解放者球場位於阿韋利亞內達 (阿根廷)，是阿根廷甲級足球聯賽獨立足球俱樂部使用的主場。建成年份可追溯到2009年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約43,364席，數字會因座椅用途與賽事等級略為變動。美洲解放者球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "Independiente inaugurated Estadio Libertadores de América in October 2009 beside the site of the old La Doble Visera. The Ricardo Enrique Bochini name celebrates the Libertadores trophy and the club’s midfield icon.",
+      "zh": "獨立競技2009年10月在舊雙面看台原址啟用美洲解放者球場，副名紀念里卡多·恩里克·博奇尼與解放者盃榮耀。"
     },
     "architecture": {
-      "en": "The current capacity of the venue is 42,069.",
-      "zh": "美洲解放者球場足球賽事登錄約43,364席。"
+      "en": "The modern bowl seats about 43,000 under cover a few streets from Racing’s El Cilindro in Avellaneda.",
+      "zh": "美洲解放者球場全覆蓋看台約四萬三席，與競賽會柱體球場僅距數街。"
     },
     "moments": {
-      "en": "It is the home of Independiente, located on the same site as the historic La Doble Visera stadium.",
-      "zh": "解放者盃淘汰賽曾在此上演。"
+      "en": "Since reopening, the stadium has staged Copa Libertadores nights for Independiente after the cramped Doble Visera era.",
+      "zh": "啟用後承辦多場解放者盃賽事，延續獨立隊離開狹小舊場後的國際主場傳統。"
     },
     "homeTeam": {
-      "en": "Independiente play home matches at Estadio Libertadores de América – Ricardo Enrique Bochini in the Liga Profesional.",
-      "zh": "獨立等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Club Atlético Independiente play Liga Profesional home matches at Libertadores de América.",
+      "zh": "獨立競技在阿根廷甲級聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "Spectators reach Estadio Libertadores de América – Ricardo Enrique Bochini in Avellaneda; matchday buses and taxis concentrate on streets around the ground.",
-      "zh": "美洲解放者球場位於阿韋利亞內達 (阿根廷)都會區，賽日宜提早出發並留意封街。"
+      "en": "The venue lies in Avellaneda near Mozart and Corbatta streets, walking distance from Racing’s stadium.",
+      "zh": "場館在阿韋亞內達莫札特街一帶，步行可達競賽會主場。"
     }
-  },
-  "nameZh": "美洲解放者球場",
-  "nameZhAliases": [
-    "美洲解放者"
-  ]
+  }
 }

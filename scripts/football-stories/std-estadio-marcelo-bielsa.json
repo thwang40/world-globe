@@ -1,59 +1,51 @@
 {
   "stadiumId": "std-estadio-marcelo-bielsa",
+  "nameZh": "馬塞洛·貝爾薩球場",
+  "nameZhAliases": [
+    "馬塞洛·貝爾薩",
+    "馬塞洛"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
   ],
   "claims": [
     {
-      "text": "Bielsa is a football stadium located within Parque de la Independencia in the city of Rosario, Argentina.",
+      "text": "Opened 1911 inside Parque de la Independencia, Rosario",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     },
     {
-      "text": "Inaugurated in 1911, it is the home ground of club Newell's Old Boys.",
+      "text": "Renamed 22 December 2009 for former coach Marcelo Bielsa",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     },
     {
-      "text": "The venue did not have any official name until December 22, 2009, when it was named after the former coach of the club Marcelo Bielsa.",
+      "text": "Nicknamed El Coloso del Parque before the official Bielsa title",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     },
     {
-      "text": "Opened 1911",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
-    },
-    {
-      "text": "Capacity 49000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
-    },
-    {
-      "text": "Home: Newell's Old Boys",
+      "text": "Home of Newell's Old Boys; capacity about 49,000",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     }
   ],
   "sections": {
     "history": {
-      "en": "Inaugurated in 1911, it is the home ground of club Newell's Old Boys. The venue did not have any official name until December 22, 2009, when it was named after the former coach of the club Marcelo Bielsa.",
-      "zh": "馬塞洛·貝爾薩球場位於羅薩裡奧，是阿根廷甲級足球聯賽紐維爾老男孩足球俱樂部使用的主場。建成年份可追溯到1911年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約49,000席，數字會因座椅用途與賽事等級略為變動。歷年曾進行容量或設施升級馬塞洛·貝爾薩球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "Newell’s Old Boys have played in Parque de la Independencia since 1911. Supporters still say El Coloso del Parque, though the city formally renamed it for Marcelo Bielsa on 22 December 2009.",
+      "zh": "紐維爾舊生自1911年在獨立公園主場比賽；2009年12月22日官方改名馬塞洛·貝爾薩球場，球迷仍稱「公園巨像」。"
     },
     "architecture": {
-      "en": "Since its opening in 1911, the stadium has been refurbished and expanded several times since. It currently has a capacity of 49,000.",
-      "zh": "馬塞洛·貝爾薩球場足球賽事登錄約49,000席，曾歷經擴建或改建工程。"
+      "en": "Repeated expansions raised capacity to roughly 49,000 on a tight urban site in central Rosario.",
+      "zh": "馬塞洛·貝爾薩球場歷次擴建至今約四萬九席，位於羅薩里奧市中心。"
     },
     "moments": {
-      "en": "Inaugurated in 1911, it is the home ground of club Newell's Old Boys.",
-      "zh": "馬塞洛·貝爾薩球場累積多場阿根廷甲級足球聯賽經典對戰。"
+      "en": "Bielsa coached Newell’s here before his European fame, and clásico rosarino dates against Rosario Central still fill the colossus.",
+      "zh": "貝爾薩曾在此執教紐維爾，與中央隊的羅薩里奧德比仍常坐滿看台。"
     },
     "homeTeam": {
-      "en": "Newell's Old Boys play home matches at Estadio Marcelo Bielsa in the Liga Profesional.",
-      "zh": "紐維爾老男孩等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Newell's Old Boys list Estadio Marcelo Bielsa as their Liga Profesional home.",
+      "zh": "紐維爾舊生在阿根廷甲級聯賽以此為主場。"
     },
     "visiting": {
-      "en": "Bielsa is a football stadium located within Parque de la Independencia in the city of Rosario, Argentina.",
-      "zh": "馬塞洛·貝爾薩球場位於羅薩裡奧，比賽日宜提早出發。"
+      "en": "The ground sits inside Parque de la Independencia in Rosario, Santa Fe province.",
+      "zh": "球場位於聖菲省羅薩里奧獨立公園內。"
     }
-  },
-  "nameZh": "馬塞洛·貝爾薩球場",
-  "nameZhAliases": [
-    "馬塞洛·貝爾薩",
-    "馬塞洛"
-  ]
+  }
 }

@@ -1,59 +1,50 @@
 {
   "stadiumId": "std-est-dio-beira-rio",
+  "nameZh": "河岸球場",
+  "nameZhAliases": [
+    "河岸"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio",
     "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
   ],
   "claims": [
     {
-      "text": "Estádio José Pinheiro Borda, better known as Estádio Beira-Rio (Brazilian Portuguese pronunciation: [esˈtadʒi.u ˈbejɾɐ ˈʁi.u]; \"Riverside Stadium\"), Gigante da Beira-Rio or simply Beira-Rio, due to its location beside the Guaíba River, is a",
-      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
+      "text": "Opened 6 April 1969 beside Guaíba River, Porto Alegre",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "It serves as the home stadium for Sport Club Internacional, replacing their previous stadium, the Estádio dos Eucaliptos.",
-      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
+      "text": "Named for engineer José Pinheiro Borda",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "It is named after José Pinheiro Borda (1897–1965), an elderly Portuguese engineer who supervised the building of the stadium but died before seeing its completion.",
-      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
+      "text": "Hosted five 2014 FIFA World Cup matches",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "Opened 1969",
-      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
-    },
-    {
-      "text": "Capacity 49055",
-      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
-    },
-    {
-      "text": "Home: Internacional",
-      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
+      "text": "Capacity about 49,055 after 2013 renovation",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     }
   ],
   "sections": {
     "history": {
-      "en": "It is named after José Pinheiro Borda (1897–1965), an elderly Portuguese engineer who supervised the building of the stadium but died before seeing its completion.",
-      "zh": "河岸球場位於阿雷格里港，是巴西甲級足球聯賽國際足球俱樂部使用的主場。建成年份可追溯到1969年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約49,055席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區河岸球場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
+      "en": "Internacional inaugurated Estádio Beira-Rio on 6 April 1969 on Guaíba landfill after supporters donated materials to honor engineer José Pinheiro Borda.",
+      "zh": "國際隊1969年4月6日在瓜伊巴河填海地啟用河岸球場，球迷捐磚多年紀念工程師博爾達。"
     },
     "architecture": {
-      "en": "The stadium lists about 49,055 seats for football.",
-      "zh": "河岸球場足球賽事登錄約49,055席。"
+      "en": "Hype Studio’s 2013 remodel lists about 49,055 seats with TifGrand grass and 125 suites in Praia de Belas.",
+      "zh": "2013年翻新後提夫格蘭草皮、125間包廂，巴西甲登錄約49,055席。"
     },
     "moments": {
-      "en": "Estádio Beira-Rio was one of the 12 venues used for the 2014 FIFA World Cup, hosting five of the matches in the tournament.",
-      "zh": "2014年世界盃賽事曾在此進行。"
+      "en": "Five 2014 World Cup matches came to Porto Alegre, and a 1972 friendly set a record attendance of 106,554.",
+      "zh": "2014年世界盃五場比賽在此進行；1972年友誼賽創10萬6,554人上座紀錄。"
     },
     "homeTeam": {
-      "en": "Internacional play home matches at Estádio Beira-Rio in the Série A.",
-      "zh": "國際等球隊在巴西甲級足球聯賽以此為主場出賽。"
+      "en": "Sport Club Internacional play Série A home matches at Beira-Rio.",
+      "zh": "國際體育會在河岸球場主場出賽。"
     },
     "visiting": {
-      "en": "Estádio José Pinheiro Borda, better known as Estádio Beira-Rio (Brazilian Portuguese pronunciation: [esˈtadʒi.u ˈbejɾɐ ˈʁi.u]; \"Riverside Stadium\"), Gigante da Beira-Rio or simply Beira-Rio, due to its location beside the Guaíba River, is a football stadium in Porto Alegre, Rio Grande do Sul, Brazil.",
-      "zh": "河岸球場位於阿雷格里港，比賽日宜提早出發。"
+      "en": "Padre Cacique avenue runs along Praia de Belas with views across the Guaíba.",
+      "zh": "卡基克神父大道沿貝拉斯海灘，可眺望瓜伊巴河。"
     }
-  },
-  "nameZh": "河岸球場",
-  "nameZhAliases": [
-    "河岸"
-  ]
+  }
 }

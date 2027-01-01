@@ -1,58 +1,50 @@
 {
   "stadiumId": "std-estadio-victoria",
+  "nameZh": "阿瓜斯卡維多利亞體育場",
+  "nameZhAliases": [
+    "阿瓜斯卡維多利亞"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Victoria"
   ],
   "claims": [
     {
-      "text": "Estadio Victoria is sports stadium in the Mexican city of Aguascalientes, Aguascalientes.",
+      "text": "Opened 26 July 2003 in Aguascalientes for Necaxa",
       "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
     },
     {
-      "text": "The stadium opened in 2003 and has a capacity of 23,000 seats.",
+      "text": "State-owned; built for about MXN 1.6 billion",
       "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
     },
     {
-      "text": "Although the stadium is capable of multi-use, its main use is for football games.",
+      "text": "Opening weekend: Necaxa vs Guadalajara and Mexico 8–0 Dominica",
       "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
     },
     {
-      "text": "Opened 2003",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
-    },
-    {
-      "text": "Capacity 35000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
-    },
-    {
-      "text": "Home: Necaxa",
+      "text": "Capacity about 35,000; Victoria beer brand name",
       "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium is named after a leading brand of beer brewed by Grupo Modelo.",
-      "zh": "阿瓜斯卡維多利亞體育場位於阿瓜斯卡連特斯，是墨西哥足球超級聯賽內卡沙足球俱樂部使用的主場。建成年份可追溯到2003年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約35,000席，數字會因座椅用途與賽事等級略為變動。阿瓜斯卡維多利亞體育場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
+      "en": "Necaxa relocated from Mexico City and opened Estadio Victoria on 26 July 2003 with Grupo Modelo’s Victoria beer branding.",
+      "zh": "內卡沙2003年7月26日遷至阿瓜斯卡連特斯啟用阿瓜斯卡維多利亞體育場，名稱來自維多利亞啤酒。"
     },
     "architecture": {
-      "en": "The listed football capacity is about 35,000.",
-      "zh": "阿瓜斯卡維多利亞體育場足球賽事登錄約35,000席。"
+      "en": "The state-funded grass bowl on Manuel Madrigal street lists about 35,000 seats after a MXN 1.6 billion build.",
+      "zh": "州政府出資16億比索建成天然草看台，曼努埃爾·馬德里加爾街旁約35,000席。"
     },
     "moments": {
-      "en": "Estadio Victoria has hosted major tournaments and league finals.",
-      "zh": "阿瓜斯卡維多利亞體育場曾舉辦聯賽盃賽與國際足總賽事。"
+      "en": "Opening weekend paired Necaxa against Guadalajara with a Mexico 8–0 rout of Dominica on the same pitch.",
+      "zh": "開幕週末內卡沙對瓜達拉哈拉，墨西哥國家隊同場八比零勝多米尼克。"
     },
     "homeTeam": {
-      "en": "Necaxa play home matches at Estadio Victoria in the Liga MX.",
-      "zh": "內卡沙等球隊在墨西哥足球超級聯賽以此為主場出賽。"
+      "en": "Club Necaxa list Estadio Victoria as their Liga MX home since 2003.",
+      "zh": "內卡沙自2003年起以此為墨超主場。"
     },
     "visiting": {
-      "en": "Estadio Victoria is sports stadium in the Mexican city of Aguascalientes, Aguascalientes.",
-      "zh": "阿瓜斯卡維多利亞體育場位於阿瓜斯卡連特斯，比賽日宜提早出發。"
+      "en": "The stadium sits in Aguascalientes city in the Bajío between León and Mexico City.",
+      "zh": "球場在萊昂與墨西哥城之間的巴希奧地區阿瓜斯卡連特斯市。"
     }
-  },
-  "nameZh": "阿瓜斯卡維多利亞體育場",
-  "nameZhAliases": [
-    "阿瓜斯卡維多利亞"
-  ]
+  }
 }

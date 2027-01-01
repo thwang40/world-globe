@@ -1,58 +1,46 @@
 {
   "stadiumId": "std-estadio-monumental-buenos-aires",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
-  ],
+  "nameZh": "紀念碑球場",
+  "nameZhAliases": ["紀念碑"],
+  "sources": ["https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"],
   "claims": [
     {
-      "text": "The Estadio Monumental (Spanish pronunciation: [esˈtaðjo mˌonumentˈal]; lit.",
+      "text": "Opened 26 May 1938 in Belgrano, Buenos Aires",
       "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
     },
     {
-      "text": "'Monumental Stadium', named after its monumental structure) also known as Estadio River Plate, is an association football stadium located in the Belgrano neighbourhood in Buenos Aires, Argentina.",
+      "text": "Largest stadium in Argentina and South America at about 84,567 seats",
       "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
     },
     {
-      "text": "It is the home of River Plate and also the main home of the Argentina national football team.",
+      "text": "Hosted 1978 World Cup final and four Copa América finals",
       "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
     },
     {
-      "text": "Opened 1938",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
-    },
-    {
-      "text": "Capacity 84567",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
-    },
-    {
-      "text": "Home: River Plate",
+      "text": "Home of River Plate and main venue for Argentina national team",
       "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
     }
   ],
   "sections": {
     "history": {
-      "en": "'Monumental Stadium', named after its monumental structure) also known as Estadio River Plate, is an association football stadium located in the Belgrano neighbourhood in Buenos Aires, Argentina. It was opened on 26 May 1938 and was previously (1986–2022) named after former club president Antonio Vespucio Liberti (1900–1978).",
-      "zh": "紀念碑球場位於布宜諾斯艾利斯，是阿根廷甲級足球聯賽河床足球俱樂部使用的主場。建成年份可追溯到1938年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約84,567席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區紀念碑球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "River Plate opened Estadio Monumental on 26 May 1938 on reclaimed land in Belgrano. It carried Antonio Vespucio Liberti’s name from 1986 until recent Mâs Monumental sponsorship branding.",
+      "zh": "河床1938年5月26日在貝爾格拉諾啟用紀念碑球場，1986至2022年間曾冠以利博蒂總主席之名，近年再有商業冠名版本。"
     },
     "architecture": {
-      "en": "Furthermore is the largest stadium in both Argentina and all of South America with a capacity of 85,018.",
-      "zh": "紀念碑球場足球賽事登錄約84,567席。"
+      "en": "Architects José Aslan and Héctor Ezcurra designed a horseshoe that grew into South America’s biggest club bowl, now listing about 84,567 seats after the 2020s pitch-lowering remodel.",
+      "zh": "阿斯蘭與埃斯庫拉設計的馬蹄形看台擴建成南美最大俱樂部場館之一，近年降坪後足球容量約84,567席。"
     },
     "moments": {
-      "en": "It hosted the 1978 FIFA World Cup final between Argentina and the Netherlands. It has also hosted four finals of the Copa América, most recently in 2011, as well as many finals of the Copa Libertadores.",
-      "zh": "1978年世界盃賽事曾在此進行，解放者盃淘汰賽曾在此上演。"
+      "en": "Argentina beat the Netherlands in the 1978 World Cup final here, and the ground has held four Copa América finals plus countless Copa Libertadores deciders.",
+      "zh": "1978年世界盃決賽阿根廷在此勝荷蘭；另曾四次承辦美洲盃決賽與多場解放者盃決戰。"
     },
     "homeTeam": {
-      "en": "River Plate play home matches at Estadio Mas Monumental in the Liga Profesional.",
-      "zh": "河床等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Club Atlético River Plate and the Argentina national team list the Monumental as their primary Buenos Aires base.",
+      "zh": "河床與阿根廷國家隊都以紀念碑球場為布宜諾斯艾利斯主要舞台。"
     },
     "visiting": {
-      "en": "'Monumental Stadium', named after its monumental structure) also known as Estadio River Plate, is an association football stadium located in the Belgrano neighbourhood in Buenos Aires, Argentina.",
-      "zh": "紀念碑球場座落於the Belgrano neighbourhood in Buenos Aires, Argentina一帶，比賽日宜提早出發。"
+      "en": "Belgrano Norte trains stop at Ciudad Universitaria beside Figueroa Alcorta 7597, with buses linking to Mitre Line stations in Núñez.",
+      "zh": "貝爾格拉諾北線大學城站鄰近菲古羅阿爾柯達大道7597號，另有多條公車接努涅斯米特線車站。"
     }
-  },
-  "nameZh": "紀念碑球場",
-  "nameZhAliases": [
-    "紀念碑"
-  ]
+  }
 }

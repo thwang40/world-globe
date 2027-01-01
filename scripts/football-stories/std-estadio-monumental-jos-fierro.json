@@ -1,60 +1,46 @@
 {
   "stadiumId": "std-estadio-monumental-jos-fierro",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro",
-    "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
-  ],
+  "nameZh": "荷西·菲爾羅紀念球場",
+  "nameZhAliases": ["荷西·菲爾羅紀念", "荷西", "菲爾羅紀念球場"],
+  "sources": ["https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"],
   "claims": [
     {
-      "text": "The Estadio José Fierro (nicknamed Monumental) is a football stadium in the city of San Miguel de Tucumán in Tucumán Province, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
+      "text": "Opened 21 May 1922; first roofed stadium in Tucumán",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
     },
     {
-      "text": "It is the home ground for Club Atlético Tucumán.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
+      "text": "Architect José Graña; original name Grand Stadium",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
     },
     {
-      "text": "The stadium's capacity is now 35,200 due to extensive remodeling of the stadium.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
+      "text": "Hosted Argentina rugby tests including Scotland 2010 and France",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
     },
     {
-      "text": "Opened 1922",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
-    },
-    {
-      "text": "Capacity 40000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
-    },
-    {
-      "text": "Home: Atlético Tucumán",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
+      "text": "Capacity about 35,200 after 2019 refurbishments",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
     }
   ],
   "sections": {
     "history": {
-      "en": "The Estadio José Fierro (nicknamed Monumental) is a football stadium in the city of San Miguel de Tucumán in Tucumán Province, Argentina.",
-      "zh": "荷西·菲爾羅紀念球場位於聖米格爾-德相簿曼，是阿根廷甲級足球聯賽圖庫曼競技足球俱樂部使用的主場。建成年份可追溯到1922年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約40,000席，數字會因座椅用途與賽事等級略為變動。荷西·菲爾羅紀念球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "Atlético Tucumán opened the Grand Stadium on 21 May 1922 and later renamed it for founding president José Fierro. It was northern Argentina’s first covered football ground.",
+      "zh": "圖庫曼競技1922年5月21日啟用「大球場」，後改紀念創辦人荷西·菲爾羅，為北部首座有屋頂的足球場。"
     },
     "architecture": {
-      "en": "The stadium's capacity is now 35,200 due to extensive remodeling of the stadium.",
-      "zh": "荷西·菲爾羅紀念球場足球賽事登錄約40,000席。"
+      "en": "Spanish architect José Graña set concrete stands on a 105 by 70 metre pitch; VIP boxes added in 2009 and 2016 pushed capacity to about 35,200.",
+      "zh": "建築師格拉尼亞設計混凝土看台，球場105乘70公尺，2009與2016年增建包廂後約35,200席。"
     },
     "moments": {
-      "en": "The stadium also hosted games of the Argentina national rugby union team.",
-      "zh": "荷西·菲爾羅紀念球場曾舉辦聯賽盃賽與國際足總賽事。"
+      "en": "Los Pumas lost their first Test at home here when Scotland won 24–16 in June 2010, ending a long winning run on the Monumental turf.",
+      "zh": "2010年6月蘇格蘭在此24比16擊敗阿根廷橄欖球隊，終結主場長勝紀錄。"
     },
     "homeTeam": {
-      "en": "Atlético Tucumán play home matches at Estadio Monumental José Fierro in the Liga Profesional.",
-      "zh": "圖庫曼競技等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Club Atlético Tucumán have played in San Miguel de Tucumán at the Monumental since 1922.",
+      "zh": "圖庫曼競技自1922年起在聖米格爾-德-圖庫曼的荷西·菲爾羅紀念球場主場出賽。"
     },
     "visiting": {
-      "en": "Spectators reach Estadio Monumental José Fierro in San Miguel de Tucumán; matchday buses and taxis concentrate on streets around the ground.",
-      "zh": "荷西·菲爾羅紀念球場位於聖米格爾-德相簿曼都會區，賽日宜提早出發並留意封街。"
+      "en": "The ground stands at 25 de Mayo 1351 in San Miguel de Tucumán, Tucumán Province.",
+      "zh": "球場位於圖庫曼省聖米格爾-德-圖庫曼五月二十五日大道1351號。"
     }
-  },
-  "nameZh": "荷西·菲爾羅紀念球場",
-  "nameZhAliases": [
-    "荷西·菲爾羅紀念",
-    "荷西"
-  ]
+  }
 }

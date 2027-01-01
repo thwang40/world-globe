@@ -1,58 +1,50 @@
 {
   "stadiumId": "std-estadio-libertad-financiera",
+  "nameZh": "金融自由球場",
+  "nameZhAliases": [
+    "金融自由"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
   ],
   "claims": [
     {
-      "text": "Estadio Alfonso Lastras, officially known as Estadio Libertad Financiera for sponsorship reasons, is a multi-use stadium in San Luis Potosí, Mexico.",
+      "text": "Opened 2002 in San Luis Potosí; sponsored name Libertad Financiera",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "It is currently used mostly for football matches, and also music concerts.",
+      "text": "Formerly Alfonso Lastras Ramírez; nickname El Coloso de Valle Dorado",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "It used to be the home stadium of San Luis F.C.",
+      "text": "Hosted Mexico vs Trinidad and Tobago in 2018 World Cup qualifying",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "Opened 2002",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
-    },
-    {
-      "text": "Capacity 25709",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
-    },
-    {
-      "text": "Home: Atlético San Luis",
+      "text": "Home of Atlético San Luis; capacity about 25,709",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium holds 25,709 people and was built in 2002. It is named after the late Alfonso Lastras Ramírez, who was co-founder of an early football club called Cachorros de San Luis. The stadium hosted a 2018 World Cup qualifying match against Trinidad and Tobago.",
-      "zh": "金融自由球場位於聖路易斯波託西，是墨西哥足球超級聯賽聖路易斯足球俱樂部使用的主場。建成年份可追溯到2002年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約25,709席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區金融自由球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。金融自由球場在聖路易斯波託西的看臺分區與動線，配合2002年落成後的規模調整到約25709席規模，皆載於公開賽事檔案。"
+      "en": "Estadio Alfonso Lastras opened in 2002 for San Luis F.C. and now carries the Libertad Financiera sponsorship while Atlético San Luis plays Liga MX here.",
+      "zh": "金融自由球場2002年啟用，原名阿方索·拉斯特拉斯，現因贊助稱金融自由，聖路易斯競技為現任墨超事主。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Supporters call the Valle Dorado colossus a grass stadium holding about 25,709 seats.",
+      "zh": "球迷稱「黃金谷巨像」，天然草皮約25,709席。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "Mexico faced Trinidad and Tobago in a 2018 World Cup qualifier at the Coloso.",
+      "zh": "2018年世預賽墨西哥對千里達及多巴哥在此進行。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Atlético San Luis list Estadio Libertad Financiera as their Liga MX home.",
+      "zh": "聖路易斯競技以金融自由球場為墨超主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The ground sits in San Luis Potosí city in north-central Mexico.",
+      "zh": "球場在墨西哥中北部聖路易斯波托西市。"
     }
-  },
-  "nameZh": "金融自由球場",
-  "nameZhAliases": [
-    "金融自由"
-  ]
+  }
 }

@@ -1,60 +1,52 @@
 {
   "stadiumId": "std-estadio-norberto-tito-tomaghello",
+  "nameZh": "蒂託·馬蓋洛球場",
+  "nameZhAliases": [
+    "蒂託·馬蓋洛",
+    "蒂託",
+    "馬蓋洛球場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Norberto_%22Tito%22_Tomaghello",
     "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
   ],
   "claims": [
     {
-      "text": "Estadio Norberto \"Tito\" Tomaghello is a stadium located in the Gobernador Costa district of Florencio Varela Partido in Greater Buenos Aires, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_%22Tito%22_Tomaghello"
+      "text": "Opened 26 February 1978 in Florencio Varela",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
     },
     {
-      "text": "It is the home ground for club Defensa y Justicia.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_%22Tito%22_Tomaghello"
+      "text": "Originally Estadio General José de San Martín; renamed December 1990",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
     },
     {
-      "text": "The stadium, inaugurated in 1978, has a current capacity for 13,559 spectators.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_%22Tito%22_Tomaghello"
+      "text": "Home of Defensa y Justicia; capacity about 18,700",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
     },
     {
-      "text": "Opened 1978",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_%22Tito%22_Tomaghello"
-    },
-    {
-      "text": "Capacity 18700",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_%22Tito%22_Tomaghello"
-    },
-    {
-      "text": "Home: Defensa y Justicia",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_%22Tito%22_Tomaghello"
+      "text": "LED lights installed 2020 for Copa Libertadores requirements",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
     }
   ],
   "sections": {
     "history": {
-      "en": "Originally named \"Estadio General José de San Martín, in December 1990 the venue was renamed \"Norberto Tito Tomaghello\" to honor a longtime president of the club.",
-      "zh": "蒂託·馬蓋洛球場位於弗洛倫西奧·巴雷拉，是阿根廷甲級足球聯賽防衛與司法足球俱樂部使用的主場。建成年份可追溯到1978年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約18,700席，數字會因座椅用途與賽事等級略為變動。蒂託·馬蓋洛球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。蒂託·馬蓋洛球場在弗洛倫西奧·巴雷拉的看臺分區與動線，配合1978年落成後的規模調整到約18700席規模，皆載於公開賽事檔案。"
+      "en": "Defensa y Justicia moved into Norberto Tito Tomaghello on 26 February 1978 in Florencio Varela’s Gobernador Costa district, renaming it in 1990 for a long-serving club president.",
+      "zh": "防衛與正義1978年2月26日在弗洛倫西奧·巴雷拉啟用蒂託·馬蓋洛球場，1990年改名紀念長任主席托馬蓋洛。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Concrete stands replaced wooden terraces after promotion pushes, lifting capacity to about 18,700 with 26 press boxes and 15 suites.",
+      "zh": "蒂託·馬蓋洛球場以混凝土看台取代木構，現約18,700席並設26間媒體席與15間包廂。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "Copa Libertadores eligibility led to new LED floodlights in January 2020 before Talleres visited the refurbished Tomaghello.",
+      "zh": "為符合解放者盃照明標準，2020年1月裝設LED燈塔後迎戰塔勒雷斯。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Defensa y Justicia have listed Tomaghello as their Liga Profesional home since inauguration.",
+      "zh": "防衛與正義自啟用以來以此為阿根廷甲級主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium sits on Humahuaca avenue in southern Greater Buenos Aires near President Perón motorway exits.",
+      "zh": "球場在大布宜諾斯艾利斯南側胡馬瓦卡大道，鄰近貝隆總統高速公路出口。"
     }
-  },
-  "nameZh": "蒂託·馬蓋洛球場",
-  "nameZhAliases": [
-    "蒂託·馬蓋洛",
-    "蒂託"
-  ]
+  }
 }

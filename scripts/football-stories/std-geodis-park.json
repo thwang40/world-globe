@@ -1,59 +1,50 @@
 {
   "stadiumId": "std-geodis-park",
+  "nameZh": "喬達公園",
+  "nameZhAliases": [
+    "喬達"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Geodis_Park"
   ],
   "claims": [
     {
-      "text": "Geodis Park, known during development and construction as Nashville SC Stadium and Nashville Fairgrounds Stadium, is a 30,109-seat soccer-specific stadium at the historic Nashville Fairgrounds in Nashville, Tennessee, United States.",
+      "text": "Opened 1 May 2022 at Nashville Fairgrounds",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "It is the home of Major League Soccer club Nashville SC.",
+      "text": "30,109-seat soccer-specific stadium by Populous",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "The stadium opened on May 1, 2022, with Nashville SC hosting the Philadelphia Union in the stadium's inaugural match.",
+      "text": "Geodis naming rights March 2022",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "Opened 2022",
-      "url": "https://en.wikipedia.org/wiki/Geodis_Park"
-    },
-    {
-      "text": "Capacity 30109",
-      "url": "https://en.wikipedia.org/wiki/Geodis_Park"
-    },
-    {
-      "text": "Home: Nashville SC",
+      "text": "Hosted 2025 FIFA Club World Cup; nine 2028 Olympic soccer matches planned",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Geodis Park, known during development and construction as Nashville SC Stadium and Nashville Fairgrounds Stadium, is a 30,109-seat soccer-specific stadium at the historic Nashville Fairgrounds in Nashville, Tennessee, United States. It is the home of Major League Soccer club Nashville SC. The stadium was one of twelve venues to host the 2025 FIFA Club World Cup.",
-      "zh": "喬達公園位於納什維爾，是美國職業足球大聯盟拿舒維爾足球俱樂部使用的主場。建成年份可追溯到2022年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,109席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計世界盃期間曾調整媒體與安全分區喬達公園主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。喬達公園。喬達公園在納什維爾的看臺分區與動線，配合2022年落成後的規模調整到約30109席規模，皆載於公開賽事檔案。"
+      "en": "Nashville SC opened Geodis Park on 1 May 2022 at the historic fairgrounds after Metro financing talks and a 2020 deal for the club to fund construction.",
+      "zh": "納什維爾2022年5月1日在博覽會舊址啟用喬達公園，經多年市政融資談判後由球隊承擔新球場造價。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Populous designed the largest U.S. soccer-specific stadium at 30,109 seats with six lounges and a grass surface.",
+      "zh": "Populous設計的美加最大足球專用場約30,109席、六間貴賓廳與天然草皮。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The 2025 FIFA Club World Cup visited Nashville, and nine Olympic soccer matches are scheduled for 2028.",
+      "zh": "2025年世俱盃多組賽事在此舉行，2028年奧運足球亦預定九場比賽。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Nashville SC list Geodis Park as their MLS home since the 1 May 2022 opener against Philadelphia Union.",
+      "zh": "納什維爾自2022年5月1日對費城聯隊首戰起以喬達公園為美職主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "WeGo transit stops on Benton Avenue serve the fairgrounds about three miles south of downtown Nashville.",
+      "zh": "本頓大道有WeGo公車站，博覽會場距納什維爾市中心約三英里。"
     }
-  },
-  "nameZh": "喬達公園",
-  "nameZhAliases": [
-    "喬達",
-    "喬達公園位於納什維爾"
-  ]
+  }
 }

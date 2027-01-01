@@ -1,61 +1,51 @@
 {
   "stadiumId": "std-estadio-tom-s-adolfo-duc",
+  "nameZh": "湯瑪斯·阿道夫·杜科球場",
+  "nameZhAliases": [
+    "阿道夫",
+    "杜科球場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3",
     "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
   ],
   "claims": [
     {
-      "text": "Ducó is a football stadium in Argentina, located in the Parque Patricios neighborhood of Buenos Aires.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
+      "text": "Opened 7 September 1947; Huracán beat Boca 4–3",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
     },
     {
-      "text": "The stadium is the home ground of Club Atlético Huracán and has a capacity of 48,340 spectators.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
+      "text": "CGO architects built Palacio Ducó 1941–47",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
     },
     {
-      "text": "Built between 1941 and 1947, the stadium was named after lieutenant colonel Tomás Adolfo Ducó, president of Club Huracán in three periods (1938–45, 1949, 1952–54) and regarded as the most notable chairman in the history of the institution, ",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
+      "text": "Named 1967 for president Tomás Adolfo Ducó",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
     },
     {
-      "text": "Opened 1949",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
-    },
-    {
-      "text": "Capacity 48314",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
-    },
-    {
-      "text": "Home: Huracán",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
+      "text": "Capacity about 48,314",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Tomás_Adolfo_Ducó"
     }
   ],
   "sections": {
     "history": {
-      "en": "Built between 1941 and 1947, the stadium was named after lieutenant colonel Tomás Adolfo Ducó, president of Club Huracán in three periods (1938–45, 1949, 1952–54) and regarded as the most notable chairman in the history of the institution, as he was the promoter of the stadium's reconstruction in the 1940s.",
-      "zh": "湯瑪斯·阿道夫·杜科球場位於布宜諾斯艾利斯，是阿根廷甲級足球聯賽颶風足球俱樂部使用的主場。建成年份可追溯到1949年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約48,314席，數字會因座椅用途與賽事等級略為變動。湯瑪斯·阿道夫·杜科球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "Huracán opened the concrete Palacio Ducó on 7 September 1947 with a 4–3 win over Boca and renamed it for Tomás Adolfo Ducó in 1967.",
+      "zh": "颶風1947年9月7日以四比三勝博卡揭幕混凝土宮殿杜科，1967年更名湯瑪斯·阿道夫·杜科球場紀念推動重建的主席。"
     },
     "architecture": {
-      "en": "The stadium is the home ground of Club Atlético Huracán and has a capacity of 48,340 spectators.",
-      "zh": "湯瑪斯·阿道夫·杜科球場足球賽事登錄約48,314席。"
+      "en": "Curutchet, Giraldez and Olivera’s firm lists about 48,314 seats on a 105 by 70 metre grass pitch in Parque Patricios.",
+      "zh": "庫魯切特事務所設計之看台約48,314席，帕特里西奧斯公園內球場105乘70公尺。"
     },
     "moments": {
-      "en": "Estadio Tomás Adolfo Ducó has hosted major tournaments and league finals.",
-      "zh": "湯瑪斯·阿道夫·杜科球場曾舉辦聯賽盃賽與國際足總賽事。"
+      "en": "The Secret in Their Eyes filmed a Huracán–Racing scene here, and Iron Maiden sold out the Palacio Ducó in December 2024.",
+      "zh": "電影《謎情眼底》在此拍攝颶風對競賽會段落；2024年鐵娘子樂隊亦在此售罄演唱會。"
     },
     "homeTeam": {
-      "en": "Huracán play home matches at Estadio Tomás Adolfo Ducó in the Liga Profesional.",
-      "zh": "颶風等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Club Atlético Huracán play Liga Profesional home matches at Tomás Adolfo Ducó.",
+      "zh": "競技颶風隊阿根廷甲級主場固定於杜科球場。"
     },
     "visiting": {
-      "en": "Ducó is a football stadium in Argentina, located in the Parque Patricios neighborhood of Buenos Aires.",
-      "zh": "湯瑪斯·阿道夫·杜科球場座落於the Parque Patricios neighborhood of Buenos Aires一帶，比賽日宜提早出發。"
+      "en": "Parque Patricios hugs Amancio Alcorta avenue in southern Buenos Aires.",
+      "zh": "球場在布宜諾斯艾利斯南帕特里西奧斯公園，臨阿曼西奧·阿爾科塔大道。"
     }
-  },
-  "nameZh": "湯瑪斯·阿道夫·杜科球場",
-  "nameZhAliases": [
-    "湯瑪斯·阿道夫·杜科",
-    "湯瑪斯",
-    "阿道夫"
-  ]
+  }
 }

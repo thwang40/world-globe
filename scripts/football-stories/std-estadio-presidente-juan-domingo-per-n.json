@@ -1,51 +1,50 @@
 {
   "stadiumId": "std-estadio-presidente-juan-domingo-per-n",
+  "nameZh": "貝隆總統紀念球場",
+  "nameZhAliases": [
+    "貝隆總統紀念"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n",
-    "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Perón"
+    "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
   ],
   "claims": [
     {
-      "text": "Estadio Monumental Presidente Perón",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
+      "text": "Opened 15 August 1951 in Alta Córdoba for Instituto",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
     },
     {
-      "text": "Opened 1951",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
+      "text": "Perón-era loan financed construction; debt cancelled 1959",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
     },
     {
-      "text": "Capacity 32535",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
+      "text": "Capacity about 32,535; renamed Monumental Presidente Perón 2024",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
     },
     {
-      "text": "Home: Instituto",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Per%C3%B3n"
+      "text": "1951 inauguration friendly vs Racing Club",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Monumental Presidente Perón opened in 1951 in Córdoba.",
-      "zh": "貝隆總統紀念球場位於科爾多巴，是阿根廷甲級足球聯賽學院足球俱樂部使用的主場。建成年份可追溯到1951年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約32,535席，數字會因座椅用途與賽事等級略為變動。貝隆總統紀念球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。貝隆總統紀念球場。貝隆總統紀念球場在科爾多巴的看臺分區與動線，配合1951年落成後的規模調整到約32535席規模，皆載於公開賽事檔案。"
+      "en": "Instituto opened the Monumental on 15 August 1951 in Alta Córdoba after a Perón government loan; Arturo Frondizi later cancelled the remaining debt in 1959.",
+      "zh": "競技學院1951年8月15日在阿爾塔科爾多瓦啟用貝隆總統紀念球場，當年貝隆政府貸款建造，1959年債務獲免。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Morchio and Souberan’s high stand on Jujuy Street anchors a grass bowl holding about 32,535 fans for Instituto’s hillside barrio.",
+      "zh": "貝隆總統紀念球場以胡胡伊街高看台為標誌，草地球場約32,535席服務山坡社區。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "Night football arrived in 1957 with lights tested against Vélez, and 2022 projects added LED flooding advertised as Córdoba’s first smart stadium.",
+      "zh": "1957年對維勒斯測試照明開啟夜賽；2022年更換LED燈並推動智慧場館計畫。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Instituto Atlético Central Córdoba have played Liga Profesional home games here since 1951.",
+      "zh": "科爾多瓦競技學院自1951年起以此為甲級主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The ground stands at 2750 Jujuy Street in Alta Córdoba, north-central Córdoba city.",
+      "zh": "球場位於科爾多瓦市阿爾塔區胡胡伊街2750號。"
     }
-  },
-  "nameZh": "貝隆總統紀念球場",
-  "nameZhAliases": [
-    "貝隆總統紀念"
-  ]
+  }
 }

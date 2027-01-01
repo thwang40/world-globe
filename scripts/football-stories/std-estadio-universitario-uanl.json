@@ -1,51 +1,51 @@
 {
   "stadiumId": "std-estadio-universitario-uanl",
+  "nameZh": "蒙特雷大學體育場",
+  "nameZhAliases": [
+    "大學體育場",
+    "蒙特雷大學"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
   ],
   "claims": [
     {
-      "text": "Estadio Universitario (\"University Stadium\"), nicknamed El Volcán (Spanish for \"The Volcano\"), is a football stadium located on the campus of the Universidad Autónoma de Nuevo León (UANL) in San Nicolás de los Garza, Nuevo León, Mexico, a m",
+      "text": "Opened 30 May 1967 on UANL campus; nickname El Volcán",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Opened 1967",
+      "text": "Hosted five 1986 FIFA World Cup matches",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Capacity 45257",
+      "text": "Queen drew more than 150,000 fans in 1981",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Home: Tigres UANL",
+      "text": "Capacity about 45,257 for Tigres UANL",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Universitario (\"University Stadium\"), nicknamed El Volcán (Spanish for \"The Volcano\"), is a football stadium located on the campus of the Universidad Autónoma de Nuevo León (UANL) in San Nicolás de los Garza, Nuevo León, Mexico, a municipality in the Monterrey metropolitan area.",
-      "zh": "蒙特雷大學體育場位於聖尼古拉斯-德洛斯加爾薩，是墨西哥足球超級聯賽堤格雷斯UANL足球俱樂部使用的主場。建成年份可追溯到1967年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約45,257席，數字會因座椅用途與賽事等級略為變動。蒙特雷大學體育場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
+      "en": "UANL dedicated Estadio Universitario on 30 May 1967 in San Nicolás de los Garza, scaling back an original 90,000-seat plan.",
+      "zh": "自治大學1967年5月30日在聖尼古拉斯啟用蒙特雷大學體育場，原九萬席計畫縮減後落成。"
     },
     "architecture": {
-      "en": "The stadium lists about 45,257 seats for football.",
-      "zh": "蒙特雷大學體育場足球賽事登錄約45,257席。"
+      "en": "Fans call the sunken bowl El Volcán at about 45,257 seats on natural grass within the Monterrey campus.",
+      "zh": "球迷稱「火山」碗型看台，校園天然草皮約45,257席。"
     },
     "moments": {
-      "en": "Estadio Universitario has hosted major tournaments and league finals.",
-      "zh": "蒙特雷大學體育場曾舉辦聯賽盃賽與國際足總賽事。"
+      "en": "West Germany eliminated Mexico on penalties here in the 1986 World Cup quarter-finals; Queen played to more than 150,000 in 1981.",
+      "zh": "1986年世界盃八強西德在此點球淘汰墨西哥；1981年皇后樂團演唱會人潮超十五萬。"
     },
     "homeTeam": {
-      "en": "Tigres UANL play home matches at Estadio Universitario in the Liga MX.",
-      "zh": "堤格雷斯UANL等球隊在墨西哥足球超級聯賽以此為主場出賽。"
+      "en": "Tigres UANL have played Liga MX home fixtures at El Volcán since 1967.",
+      "zh": "老虎大學自1967年起以蒙特雷大學體育場為墨超主場。"
     },
     "visiting": {
-      "en": "Spectators reach Estadio Universitario in San Nicolás de los Garza; matchday buses and taxis concentrate on streets around the ground.",
-      "zh": "蒙特雷大學體育場位於聖尼古拉斯-德洛斯加爾薩都會區，賽日宜提早出發並留意封街。"
+      "en": "Metrorrey’s Universidad station serves the UANL campus in San Nicolás de los Garza.",
+      "zh": "蒙特雷捷運大學站服務聖尼古拉斯校園。"
     }
-  },
-  "nameZh": "蒙特雷大學體育場",
-  "nameZhAliases": [
-    "大學體育場",
-    "蒙特雷大學"
-  ]
+  }
 }

@@ -1,59 +1,46 @@
 {
   "stadiumId": "std-estadio-nico-madre-de-ciudades",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_%C3%9Anico_Madre_de_Ciudades",
-    "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
-  ],
+  "nameZh": "城市之母球場",
+  "nameZhAliases": ["城市之母"],
+  "sources": ["https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"],
   "claims": [
     {
-      "text": "The Estadio Único Madre de Ciudades is a football stadium located in the city of Santiago del Estero in the homonymous province of Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_%C3%9Anico_Madre_de_Ciudades"
+      "text": "Inaugurated 4 March 2021 in Santiago del Estero",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
     },
     {
-      "text": "The stadium was inaugurated on 4 March 2021, before the 2019 Supercopa Argentina match contested by River Plate and Racing Club.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_%C3%9Anico_Madre_de_Ciudades"
+      "text": "Province-owned; about 30,000 seats expandable to 42,000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
     },
     {
-      "text": "The President of Argentina Alberto Fernández attended the ceremony.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_%C3%9Anico_Madre_de_Ciudades"
+      "text": "Hosted 2019 Supercopa Argentina and Argentina vs Chile qualifier",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
     },
     {
-      "text": "Opened 2021",
-      "url": "https://en.wikipedia.org/wiki/Estadio_%C3%9Anico_Madre_de_Ciudades"
-    },
-    {
-      "text": "Capacity 30000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_%C3%9Anico_Madre_de_Ciudades"
-    },
-    {
-      "text": "Home: Central Córdoba (SdE)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_%C3%9Anico_Madre_de_Ciudades"
+      "text": "Held 2023 FIFA U-20 World Cup matches including Argentina group games",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium was inaugurated on 4 March 2021, before the 2019 Supercopa Argentina match contested by River Plate and Racing Club. The stadium was inaugurated on 4 March 2021, before the 2019 Supercopa Argentina match contested by River Plate and Racing Club.",
-      "zh": "城市之母球場位於聖地亞哥-德爾埃斯特羅，是阿根廷甲級足球聯賽Central Córdoba (SdE)足球俱樂部使用的主場。建成年份可追溯到2021年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,000席，數字會因座椅用途與賽事等級略為變動。城市之母球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。城市之母球場在聖地亞哥-德爾埃斯特羅的看臺分區與動線，配合2021年落成後的規模調整到約30000席規模，皆載於公開賽事檔案。"
+      "en": "Santiago del Estero’s government opened Estadio Único Madre de Ciudades on 4 March 2021, honoring the province’s nickname as Argentina’s oldest city.",
+      "zh": "聖地亞哥-德爾埃斯特羅省政府2021年3月4日啟用城市之母球場，名稱致敬該省「城市之母」歷史暱稱。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Enrique Lombardi’s cylindrical design seats about 30,000 under full cover beside the Dulce River with museum and restaurant spaces.",
+      "zh": "隆巴迪設計的圓柱形全覆蓋看台約三萬席，毗鄰杜爾塞河並附博物館與餐廳。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "River Plate routed Racing 5–0 in the pandemic-era 2019 Supercopa here, and the ground later staged 2023 U-20 World Cup ties for Argentina.",
+      "zh": "2019年超級盃河床五比零大勝競賽會在此上演；2023年U20世界盃阿根廷隊多場小組賽亦在此進行。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Central Córdoba (SdE) and provincial selections use the stadium when Liga Profesional fixtures rotate through Santiago del Estero.",
+      "zh": "科爾多瓦中央隊等球隊在甲級賽事輪値時以此為聖地亞哥主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "Belgrano Avenue north of the city links the ground to the Tren al Desarrollo station by the botanical garden.",
+      "zh": "貝爾格拉諾大道北段連接火車至發展線車站，鄰近植物園。"
     }
-  },
-  "nameZh": "城市之母球場",
-  "nameZhAliases": [
-    "城市之母"
-  ]
+  }
 }

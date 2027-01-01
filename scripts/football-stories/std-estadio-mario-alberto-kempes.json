@@ -1,60 +1,52 @@
 {
   "stadiumId": "std-estadio-mario-alberto-kempes",
+  "nameZh": "馬里奧·阿爾韋託·肯佩斯體育場",
+  "nameZhAliases": [
+    "馬里奧·阿爾韋託·肯佩斯",
+    "馬里奧",
+    "阿爾韋託"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
   ],
   "claims": [
     {
-      "text": "The Estadio Mario Alberto Kempes, formerly known as Chateau Carreras and Estadio Córdoba, is a stadium in the Chateau Carreras neighborhood of Córdoba, Argentina.",
+      "text": "Opened 1978 for the FIFA World Cup in Chateau Carreras, Córdoba",
       "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
     },
     {
-      "text": "Owned by the Córdoba Province, the venue is used mostly for association football and rugby union matches and also sometimes for athletics.",
+      "text": "Renamed October 2010 for 1978 World Cup top scorer Mario Kempes",
       "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
     },
     {
-      "text": "The stadium was inaugurated in 1978 for the 1978 FIFA World Cup, with a capacity for 37,851 spectators although it does not provide seating for all of them, like many Argentine stadiums.",
+      "text": "Province-owned; used by Talleres and Argentina national team",
       "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
     },
     {
-      "text": "Opened 1978",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
-    },
-    {
-      "text": "Capacity 60000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
-    },
-    {
-      "text": "Home: Talleres (C)",
+      "text": "Re-inaugurated 26 July 2011 after 2011 Copa América refurbishment",
       "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
     }
   ],
   "sections": {
     "history": {
-      "en": "The Estadio Mario Alberto Kempes, formerly known as Chateau Carreras and Estadio Córdoba, is a stadium in the Chateau Carreras neighborhood of Córdoba, Argentina. The Mario Kempes stadium was later refurbished in preparation for the 2011 Copa América, and re-inaugurated on 26 July 2011.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場位於科爾多巴，是阿根廷甲級足球聯賽泰拿尼斯足球俱樂部使用的主場。建成年份可追溯到1978年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約60,000席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區馬里奧·阿爾韋託·肯佩斯體育場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
+      "en": "Córdoba Province opened Estadio Chateau Carreras for the 1978 World Cup and later took Kempes’s name in October 2010 to honor the Córdoba-born hero of that tournament.",
+      "zh": "科爾多瓦為1978年世界盃建成沙托卡雷拉斯體育場，2010年10月改名馬里奧·阿爾韋託·肯佩斯體育場紀念本土世界盃金靴。"
     },
     "architecture": {
-      "en": "The listed football capacity is about 60,000.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場足球賽事登錄約60,000席。"
+      "en": "The multi-sport bowl lists about 60,000 seats for football on provincial land in Chateau Carreras.",
+      "zh": "馬里奧·阿爾韋託·肯佩斯體育場足球登錄約六萬席，座落省立沙托卡雷拉斯園區。"
     },
     "moments": {
-      "en": "In October 2010 the name was changed to honour Mario Kempes, former Argentina national team player and top goal scorer of the 1978 FIFA World Cup, who was also a native of Córdoba. The Mario Kempes stadium was later refurbished in preparation for the 2011 Copa América, and re-inaugurated on 26 July 2011.",
-      "zh": "1978年世界盃賽事曾在此進行，1978年世界盃賽事曾在此進行。"
+      "en": "World Cup group games arrived in 1978, and the stadium reopened on 26 July 2011 after renovations ahead of the Copa América.",
+      "zh": "1978年世界盃小組賽在此上演；2011年7月26日美洲盃前整修後重新啟用。"
     },
     "homeTeam": {
-      "en": "Talleres (C) play home matches at Estadio Mario Alberto Kempes in the Liga Profesional.",
-      "zh": "泰拿尼斯等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
+      "en": "Talleres and other Córdoba clubs rent the provincial stadium for big Liga Profesional fixtures.",
+      "zh": "塔勒雷斯等科爾多瓦球隊在重要甲級賽事常租用這座省立場館。"
     },
     "visiting": {
-      "en": "The Estadio Mario Alberto Kempes, formerly known as Chateau Carreras and Estadio Córdoba, is a stadium in the Chateau Carreras neighborhood of Córdoba, Argentina.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場位於科爾多巴，比賽日宜提早出發。"
+      "en": "The complex lies in Córdoba’s Chateau Carreras district southwest of the city centre.",
+      "zh": "場館在科爾多瓦市西南沙托卡雷拉斯區。"
     }
-  },
-  "nameZh": "馬里奧·阿爾韋託·肯佩斯體育場",
-  "nameZhAliases": [
-    "馬里奧·阿爾韋託·肯佩斯",
-    "阿爾韋託",
-    "馬里奧"
-  ]
+  }
 }

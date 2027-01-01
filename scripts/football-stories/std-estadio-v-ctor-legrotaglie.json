@@ -1,60 +1,50 @@
 {
   "stadiumId": "std-estadio-v-ctor-legrotaglie",
+  "nameZh": "維克多·萊格羅塔列球場",
+  "nameZhAliases": [
+    "萊格羅塔列球場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie",
     "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
   ],
   "claims": [
     {
-      "text": "Estadio Víctor Antonio Legrotaglie is a football stadium located at the General San Martín Park in the city of Mendoza of the homonymous province, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
+      "text": "Opened 25 March 1934 in General San Martín Park, Mendoza",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
     },
     {
-      "text": "Inaugurated in 1934, the stadium is owned and operated by club Club Gimnasia y Esgrima and has a capacity of 11,000 spectators being one of the largest stadiums in the province after Estadio Malvinas Argentinas (42,000), Estadio Bautista Ga",
-      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
+      "text": "Renamed 1975 for Víctor Legrotaglie",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
     },
     {
-      "text": "The venue was named after Víctor Legrotaglie, former player and manager of Gimnasia y Esgrima and largely regarded as the greatest idol in club's history.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
+      "text": "Hosted Grape Harvest festival in 1936–37",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
     },
     {
-      "text": "Opened 1934",
-      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
-    },
-    {
-      "text": "Capacity 11500",
-      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
-    },
-    {
-      "text": "Home: Gimnasia y Esgrima (M)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
+      "text": "Capacity about 11,500",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
     }
   ],
   "sections": {
     "history": {
-      "en": "The venue was named after Víctor Legrotaglie, former player and manager of Gimnasia y Esgrima and largely regarded as the greatest idol in club's history.",
-      "zh": "維克多·萊格羅塔列球場位於門多薩，是阿根廷甲級足球聯賽Gimnasia y Esgrima (M)足球俱樂部使用的主場。建成年份可追溯到1934年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約11,500席，數字會因座椅用途與賽事等級略為變動。維克多·萊格羅塔列球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。維克多·萊格羅塔列球場在門多薩的看臺分區與動線，配合1934年落成後的規模調整到約11500席規模，皆載於公開賽事檔案。"
+      "en": "Gimnasia y Esgrima (Mendoza) opened the park stadium on 25 March 1934 and renamed it for Víctor Legrotaglie in 1975.",
+      "zh": "門多薩體操擊劍1934年3月25日啟用聖馬丁公園球場，1975年更名維克多·萊格羅塔列球場。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "A 2011 remodel added a pitch moat and artificial training turf while keeping about 11,500 seats on 100 by 68 metre grass.",
+      "zh": "2011年整修增護城河與人工草訓練場，主場約11,500席、草地100乘68公尺。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The Grape Harvest festival used the ground in 1936 and 1937 before football reclaimed San Martín Park.",
+      "zh": "1936與1937年葡萄收穫節曾在此舉行，之後回歸足球聯賽用途。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Gimnasia y Esgrima (M) play Liga Profesional home matches at Víctor Legrotaglie.",
+      "zh": "門多薩體操擊劍以維克多·萊格羅塔列球場為甲級主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "General San Martín Park lies west of Mendoza city centre beneath the Andes foothills.",
+      "zh": "球場在門多薩市西側聖馬丁公園，背靠安第斯山麓。"
     }
-  },
-  "nameZh": "維克多·萊格羅塔列球場",
-  "nameZhAliases": [
-    "維克多·萊格羅塔列",
-    "維克多"
-  ]
+  }
 }

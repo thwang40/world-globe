@@ -1,58 +1,50 @@
 {
   "stadiumId": "std-estadio-ol-mpico-universitario",
+  "nameZh": "大學奧林匹克體育場",
+  "nameZhAliases": [
+    "大學奧林匹克"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
+    "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
   ],
   "claims": [
     {
-      "text": "University Olympic Stadium (Spanish: Estadio Olímpico Universitario) is a multi-purpose stadium in Mexico, located inside Ciudad Universitaria in Mexico City.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
+      "text": "Opened 20 November 1952 inside Ciudad Universitaria, Mexico City",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
     },
     {
-      "text": "Opened in 1952 as the nation's largest stadium, it has a capacity of 69,000, and its first major event was the 1955 Pan American Games.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
+      "text": "Main stadium for 1968 Summer Olympics track and ceremonies",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
     },
     {
-      "text": "During the 1950s and 1960s, this stadium was used mostly for college American football games between the largest Mexican public universities at the time: National Autonomous University of Mexico (UNAM) and National Polytechnic Institute (IP",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
+      "text": "Diego Rivera mural on east facade",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
     },
     {
-      "text": "Opened 1952",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
-    },
-    {
-      "text": "Capacity 83954",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
-    },
-    {
-      "text": "Home: Pumas UNAM",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
+      "text": "Home of Pumas UNAM; capacity about 83,954 for football",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
     }
   ],
   "sections": {
     "history": {
-      "en": "The listed football capacity is about 83,954.",
-      "zh": "大學奧林匹克體育場位於墨西哥城，是墨西哥足球超級聯賽普馬斯UNAM足球俱樂部使用的主場。建成年份可追溯到1952年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約83,954席，數字會因座椅用途與賽事等級略為變動。大學奧林匹克體育場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
+      "en": "UNAM opened Estadio Olímpico Universitario on 20 November 1952 in Coyoacán’s Ciudad Universitaria. It later became the centrepiece of the 1968 Mexico City Olympics.",
+      "zh": "墨西哥國立自治大學1952年11月20日在科約阿坎啟用大學奧林匹克體育場，後成1968年墨西哥奧運主場館。"
     },
     "architecture": {
-      "en": "Built inside UNAM's Ciudad Universitaria campus in Mexico City, the bowl is a multi-sport arena that was Mexico's largest stadium when it opened.",
-      "zh": "大學奧林匹克體育場位於墨西哥城大學城校園內，1952年啟用時是全國最大場館，足球賽事登錄約83,954席。"
+      "en": "Augusto Pérez Palacios and colleagues wrapped asymmetric stands around one of Mexico’s first tartan tracks, with Diego Rivera’s stone mural facing Insurgentes Sur.",
+      "zh": "佩雷斯·帕拉西奧斯團隊以不對稱看台環繞早期膠道，因蘇爾大道側有迪亞哥·里維拉石砌浮雕。"
     },
     "moments": {
-      "en": "The 1955 Pan American Games opened here, and the stadium later anchored the 1968 Mexico City Olympics, including Olympic football and athletics.",
-      "zh": "1955年泛美運動會在此起跑，1968年墨西哥城奧運的足球與田徑賽事也以本場為中心。"
+      "en": "Tommie Smith and John Carlos raised black-power fists on the 200-metre podium here in 1968, and the stadium hosted four 1986 World Cup matches.",
+      "zh": "1968年200公尺頒獎台出現史密斯與卡洛斯黑人權益抗議；1986年世界盃亦在此進行四場比賽。"
     },
     "homeTeam": {
-      "en": "Pumas UNAM play home matches at Estadio Olímpico Universitario in the Liga MX.",
-      "zh": "普馬斯UNAM等球隊在墨西哥足球超級聯賽以此為主場出賽。"
+      "en": "Pumas UNAM and the university’s ONEFA American football program call the Olympic stadium home since 1952.",
+      "zh": "普馬斯與大學美式足球隊自1952年起以此為主場。"
     },
     "visiting": {
-      "en": "Spectators reach Estadio Olímpico Universitario in Mexico City; matchday buses and taxis concentrate on streets around the ground.",
-      "zh": "大學奧林匹克體育場位於墨西哥城都會區，賽日宜提早出發並留意封街。"
+      "en": "Metro Copilco and Metrobús Dr. Gálvez stops serve Insurgentes Sur beside the UNAM campus.",
+      "zh": "地鐵科皮爾科站與博士加爾維斯公車快速路在大學園區旁設站。"
     }
-  },
-  "nameZh": "大學奧林匹克體育場",
-  "nameZhAliases": [
-    "大學奧林匹克"
-  ]
+  }
 }
