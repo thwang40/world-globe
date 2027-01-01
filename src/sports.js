@@ -23,7 +23,6 @@ const state = {
   mounted: false,
   onExplore: null,
 };
-const photoCache = new Map();
 
 function cfg() {
   return getSportConfig(state.sportId);
@@ -312,29 +311,49 @@ function speechPartsForStadium(stadium, includeStory) {
   return parts;
 }
 
-async function loadPhoto(stadium) {
-  if (photoCache.has(stadium.id)) return photoCache.get(stadium.id);
-  if (!stadium.wiki) return "";
-  let src = "";
-  try {
-    const params = new URLSearchParams({
-      action: "query",
-      format: "json",
-      origin: "*",
-      redirects: "1",
-      titles: stadium.wiki,
-      prop: "pageimages",
-      pithumbsize: "640",
-    });
-    const response = await fetch(`https://${stadium.wikiHost || "en.wikipedia.org"}/w/api.php?${params}`);
-    const payload = await response.json();
-    const page = Object.values(payload?.query?.pages || {})[0];
-    src = page?.thumbnail?.source || "";
-  } catch {
-    src = "";
+function photoCreditLine(photo) {
+  const author = photo?.author || tx("unknown");
+  const license = photo?.license || tx("unknown");
+  return zh()
+    ? `照片：${author} / ${license}，維基共享資源`
+    : `Photo: ${author} / ${license}, Wikimedia Commons`;
+}
+
+function venuePhotoHtml(stadium) {
+  if (!stadium?.wiki) return "";
+  const photo = stadium.photo;
+  if (!photo?.thumbUrl) {
+    return `<div class="sports-photo is-placeholder" data-stadium-photo="${escapeHtml(stadium.id)}"><span>${escapeHtml(tx("photoMissing"))}</span></div>`;
   }
-  photoCache.set(stadium.id, src);
-  return src;
+  return `
+    <figure class="sports-photo" data-stadium-photo="${escapeHtml(stadium.id)}">
+      <button type="button" class="sports-photo-open" data-photo-enlarge="${escapeHtml(photo.thumbUrl)}" aria-label="${escapeHtml(tx("photoEnlarge"))}">
+        <img src="${escapeHtml(photo.thumbUrl)}" alt="${escapeHtml(stadiumName(stadium))}" loading="lazy" decoding="async" />
+      </button>
+      <figcaption>
+        <a href="${escapeHtml(photo.filePage)}" target="_blank" rel="noopener noreferrer">${escapeHtml(photoCreditLine(photo))}</a>
+      </figcaption>
+    </figure>
+  `;
+}
+
+function closePhotoLightbox() {
+  document.querySelector("[data-photo-lightbox]")?.remove();
+}
+
+function openPhotoLightbox(src, alt) {
+  closePhotoLightbox();
+  const overlay = document.createElement("div");
+  overlay.className = "sports-photo-lightbox";
+  overlay.dataset.photoLightbox = "1";
+  overlay.innerHTML = `
+    <button type="button" class="sports-photo-lightbox-close" data-photo-close>${escapeHtml(tx("photoClose"))}</button>
+    <img src="${escapeHtml(src)}" alt="${escapeHtml(alt || "")}" />
+  `;
+  overlay.addEventListener("click", (event) => {
+    if (event.target === overlay || event.target.closest("[data-photo-close]")) closePhotoLightbox();
+  });
+  document.body.appendChild(overlay);
 }
 
 function teamLabel(team) {
@@ -936,10 +955,10 @@ function detailHtml(stadium) {
       `;
   return `
     <article class="sports-card" data-listen-section="stadium">
+      ${venuePhotoHtml(stadium)}
       <p class="sports-kicker">${escapeHtml(stadiumLeagueLabel(stadium))} · ${escapeHtml(kickerKind)}</p>
       <h2>${escapeHtml(stadiumName(stadium))}</h2>
       <p class="sports-teams">${escapeHtml(teams)}</p>
-      <div class="sports-photo" data-stadium-photo="${escapeHtml(stadium.id)}" hidden></div>
       <dl class="sports-facts">
         ${["f1", "motogp", "tennis", "tabletennis", "golf", "hosts", "cycling", "marathon", "sumo", "horseracing", "winter", "esports"].includes(state.sportId) ? `<div><dt>${escapeHtml(tx("city"))}</dt><dd>${escapeHtml(zh() ? stadium.cityZh || stadium.city : stadium.city)}</dd></div>` : ""}
         ${factsBlock}
@@ -1024,17 +1043,7 @@ function render() {
   paintSportsMarkers(visibleStadiums(), state.selectedId);
   bind(root);
   paintSpeechChrome();
-  if (stadium) void paintPhoto(stadium);
-  else fitSportsStadiums(visibleStadiums());
-}
-
-async function paintPhoto(stadium) {
-  const host = document.querySelector(`[data-stadium-photo="${stadium.id}"]`);
-  if (!host) return;
-  const src = await loadPhoto(stadium);
-  if (!src || !document.querySelector(`[data-stadium-photo="${stadium.id}"]`)) return;
-  host.hidden = false;
-  host.innerHTML = `<img src="${escapeHtml(src)}" alt="" /><span>${escapeHtml(tx("photoCredit"))}</span>`;
+  if (!stadium) fitSportsStadiums(visibleStadiums());
 }
 
 function sportsHash(stadiumId = state.selectedId) {
@@ -1162,6 +1171,10 @@ function bind(root) {
     stopLearnSpeech();
     state.onExplore?.(stadium);
   });
+  root.querySelector("[data-photo-enlarge]")?.addEventListener("click", (event) => {
+    const button = event.currentTarget;
+    const img = button.querySelector("img");
+    openPhotoLightbox(button.dataset.photoEnlarge, img?.alt || "");
   root.querySelector("[data-video-play]")?.addEventListener("click", (event) => {
     const button = event.currentTarget;
     const videoId = button.dataset.videoPlay;
