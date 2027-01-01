@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "scripts/basketball-catalog.json"
+LIONEERS_ZH = "新竹御\u5dbf攻城獅"
 
 teams = []
 arena_defs = {}
@@ -157,7 +158,7 @@ arena(
     1993,
     10000,
     intro_en="Hsinchu County Stadium is the home arena of the Hsinchu Toplus Lioneers in the Taiwan Professional Basketball League.",
-    intro_zh="新竹縣體育館是 TPBL 新竹御嶿攻城獅的主場。",
+    intro_zh=f"新竹縣體育館是 TPBL {LIONEERS_ZH} 的主場。",
 )
 arena(
     "tpbl-kaohsiung",
@@ -216,7 +217,7 @@ arena(
     intro_zh="桃園體育館列為 TPBL 桃園台啤永豐雲豹 2026–27 季主場。",
 )
 team("tpbl-dreamers", "TPBL", "Formosa Dreamers", "福爾摩沙夢想家", "tpbl-taichung")
-team("tpbl-lioneers", "TPBL", "Hsinchu Toplus Lioneers", "新竹御嶿攻城獅", "tpbl-hsinchu")
+team("tpbl-lioneers", "TPBL", "Hsinchu Toplus Lioneers", LIONEERS_ZH, "tpbl-hsinchu")
 team("tpbl-aquas", "TPBL", "Kaohsiung Aquas", "高雄全家海神", "tpbl-kaohsiung")
 team("tpbl-dea", "TPBL", "New Taipei CTBC DEA", "新北中信特攻", "tpbl-xinzhuang")
 team("tpbl-kings", "TPBL", "New Taipei Kings", "新北國王", "tpbl-xinzhuang")

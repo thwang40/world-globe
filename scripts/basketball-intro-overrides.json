@@ -1,0 +1,102 @@
+{
+  "nba-td": {
+    "introEn": "TD Garden opened in 1995 above Boston’s North Station, replacing the original Boston Garden. The Boston Celtics play on the arena’s trademark parquet floor beneath rafters lined with 18 NBA championship banners.",
+    "introZh": "TD Garden 1995 年在波士頓北車站上方開幕，取代舊波士頓花園。塞爾提克在招牌拼花木地板上出賽，館頂懸掛 18 面 NBA 總冠軍旗。"
+  },
+  "nba-msg": {
+    "introEn": "Madison Square Garden sits atop Penn Station in Midtown Manhattan and is often billed as “The World’s Most Famous Arena.” The current building, opened in 1968, is the fourth arena to carry the Garden name and hosts Knicks games on its familiar round bowl.",
+    "introZh": "麥迪遜廣場花園橫跨曼哈頓中城賓州車站上方，常被稱為「世界最著名競技場」。1968 年啟用的現館是第四代花園館，尼克在其圓形碗狀看台出賽。"
+  },
+  "tpbl-kaohsiung": {
+    "introEn": "Kaohsiung Arena—the “Kaohsiung Dome”—is a white geodesic indoor venue that opened in 2013 in Zuoying. Besides TPBL games for the Kaohsiung Aquas, it regularly hosts concerts and major exhibitions in southern Taiwan.",
+    "introZh": "高雄巨蛋 2013 年在左營啟用，白色網格圓頂是地標。除 TPBL 高雄全家海神主場外，也常承辦演唱會與大型展覽。"
+  },
+  "el-palau": {
+    "introEn": "Palau Blaugrana is FC Barcelona’s 7,585-seat indoor hall beside Camp Nou, home to the club’s storied basketball section. The blaugrana colors and cantilevered roof make it one of EuroLeague’s most intimate elite arenas.",
+    "introZh": "帕勞聖喬治宮緊鄰諾坎普，為巴塞隆納俱樂部 7,585 席室內館，經典紅藍配色與懸挑屋頂讓歐籃專屬氛圍格外濃厚。"
+  },
+  "tpbl-taichung": {
+    "introEn": "Taichung Intercontinental Basketball Stadium opened in 2021 as a dedicated professional basketball arena in the Wuri Fenglong Park area. Its elongated oval shell seats about 3,172 spectators and is the Formosa Dreamers’ TPBL home.",
+    "introZh": "臺中洲際籃球館 2021 年在烏日鳳龍運動園區啟用，橢圓形主體為 TPBL 職籃專用場館，可容納約 3,172 人，是福爾摩沙夢想家的主場。"
+  },
+  "tpbl-hsinchu": {
+    "introEn": "Hsinchu County Stadium (Hsinchu County Second Stadium) is the primary indoor arena in Zhubei for the Hsinchu Toplus Lioneers. The main floor hosts TPBL games with fan sections close to the hardwood.",
+    "introZh": "新竹縣體育館（新竹縣第二運動場館）位於竹北，是新竹御嶿攻城獅在 TPBL 的常規主場，看球席緊貼硬木地板、喊聲集中。"
+  },
+  "tpbl-xinzhuang": {
+    "introEn": "Xinzhuang Gymnasium is a 4,500-seat indoor venue in New Taipei’s Xinzhuang District. In the 2026–27 TPBL season it is shared by New Taipei Kings and New Taipei CTBC DEA, with both clubs branding their home games there.",
+    "introZh": "新莊體育館位於新北市新莊區，室內約 4,500 席；2026–27 季為 TPBL 新北國王與新北中信特攻共用主場，雙隊皆在此舉辦主場賽事。"
+  },
+  "tpbl-heping-tpbl": {
+    "introEn": "Taipei Heping Basketball Gymnasium opened in 2017 on Taipei’s Heping East Road, replacing older university courts as the city’s flagship indoor basketball hall. The Taipei Taishin Mars use it as their TPBL home.",
+    "introZh": "臺北和平籃球館 2017 年在臺北市和平東路啟用，取代舊有室內場成為市區旗艦籃球館；臺北台新戰神以此為 TPBL 主場。"
+  },
+  "plg-heping": {
+    "introEn": "Taipei Heping Basketball Gymnasium opened in 2017 and seats roughly 7,000 for P. LEAGUE+ games. The Taipei Fubon Braves have played the bulk of their home schedule here since the league began.",
+    "introZh": "臺北和平籃球館 2017 年啟用，P. LEAGUE+ 賽事可容納約 7,000 人；臺北富邦勇士自聯盟元年起多在此出賽。"
+  },
+  "plg-hsinchu": {
+    "introEn": "Hsinchu Municipal Gymnasium is the listed home base for PLG’s Yankey Ark, with selected games also shifted to Miaoli Dome when the schedule requires a larger floor.",
+    "introZh": "新竹市立體育館為 PLG 洋基工程方舟登記主場，部分賽程亦改至苗栗巨蛋進行。"
+  },
+  "plg-ncku": {
+    "introEn": "National Cheng Kung University’s Chung Cheng Gym is a compact campus arena in Tainan used by the TSG GhostHawks for P. LEAGUE+ home games, with some dates in Kaohsiung’s Fengshan Gymnasium.",
+    "introZh": "國立成功大學中正堂是台南校園室內場，台鋼獵鷹以此作為 PLG 主場據點，部分賽事亦於高雄鳳山體育館舉行。"
+  },
+  "kbl-sajik": {
+    "introEn": "Sajik Arena in Busan opened in 1985 beside Sajik Baseball Stadium and hosts professional basketball for Busan KCC Egis in the Korean Basketball League. Its 14,099-seat bowl also stages major concerts and martial-arts events.",
+    "introZh": "釜山社稷體育館 1985 年於社稷棒球場旁啟用，為 KBL 釜山 KCC 的主場，可容納 14,099 人，亦常舉辦大型演唱會與格鬥賽事。"
+  },
+  "kbl-daegu": {
+    "introEn": "Daegu Gymnasium is the long-time KBL home floor for Daegu KOGAS Pegasus in downtown Daegu. The indoor arena is a regular stop on Korea’s winter basketball circuit.",
+    "introZh": "大邱體育館位於大邱市中心，為 KBL 大邱 KOGAS 飛馬的常設主場館，是韓國室內籃球賽季的重要據點。"
+  },
+  "cba-national": {
+    "introEn": "The National Indoor Stadium at Beijing’s Olympic Green—often called the Folding Fan—was built for the 2008 Summer Olympics. Its 18,000-seat arena hosts Beijing Ducks CBA games under its distinctive lattice roof.",
+    "introZh": "北京奧體中心國家體育館（折扇）位於奧林匹克公園，為 2008 北京奧運興建，約 18,000 席；北京紫禁勇士 CBA 主場即在此進行。"
+  },
+  "cba-binjiang": {
+    "introEn": "Binjiang Gymnasium in Hangzhou’s Binjiang district is the home arena for the Zhejiang Golden Bulls in the CBA. The riverfront venue anchors the club’s sell-out crowds in east China.",
+    "introZh": "杭州濱江體育館為 CBA 浙江金牛主場，濱江區臨江地點常吸引滿座票房。"
+  },
+  "cba-shanxi": {
+    "introEn": "Shanxi Sports Centre’s indoor gymnasium in Taiyuan stages Shanxi Loongs CBA games in a complex built for regional multi-sport events. Fans pack the lower bowl when the Loongs push for playoff seeds.",
+    "introZh": "山西體育中心體育館位於太原，為 CBA 山西猛龍主場；季後季卡位戰時下層看台常座無虛席。"
+  },
+  "cba-shenzhen": {
+    "introEn": "Shenzhen Universiade Sports Centre—Longgang’s main indoor arena—opened for the 2011 Universiade and now hosts Shenzhen Leopards CBA games under a ribbed silver roof visible from the expressway.",
+    "introZh": "深圳大運中心體育館（龍崗）為 2011 世大運興建，銀色屋頂從快速道路即可辨識；深圳烈豹 CBA 主場設於此。"
+  },
+  "cba-suzhou": {
+    "introEn": "Suzhou Olympic Sports Centre’s gymnasium in Jiangsu seats professional crowds for Jiangsu Dragons CBA games inside the newer Olympic Park cluster east of ancient Suzhou.",
+    "introZh": "蘇州奧林匹克體育中心體育館為江蘇龍 CBA 主場，落在蘇州工業園區東側的奧體園區內。"
+  },
+  "cba-nanjing": {
+    "introEn": "Nanjing Youth Olympic Sports Park’s arena in Pukou hosted the 2014 Youth Olympic basketball draws and remains the home floor for Nanjing Monkey King in the CBA.",
+    "introZh": "南京青奧體育公園體育館位於浦口，曾辦 2014 青奧籃球賽事，現為 CBA 南京同曦主場。"
+  },
+  "kbl-suwon": {
+    "introEn": "Suwon Gymnasium opened in 1984 for the Olympics handball competition and now holds Suwon KT Sonicboom home games in the KBL. The downtown venue seats about 5,145 for basketball configurations.",
+    "introZh": "水原體育館 1984 年為奧運手球賽興建，現為 KBL 水原 KT 索尼姆主場，籃球配置約 5,145 席。"
+  },
+  "b1-lala": {
+    "introEn": "LaLa arena TOKYO-BAY is Chiba Jets’ waterfront home in the Makuhari Messe district, opened as part of a broader bay-area sports and entertainment complex serving greater Tokyo.",
+    "introZh": "LaLa arena TOKYO-BAY 位於千葉幕張海濱，為 B 聯賽千葉噴射機的主場，屬東京灣岸體育娛樂園區的一環。"
+  },
+  "b1-shiga": {
+    "introEn": "Shiga Daihatsu Arena in Ōtsu is the B.League home of Shiga Lakes, distinguished by a bright upper concourse and lakeside branding tied to Lake Biwa.",
+    "introZh": "滋賀大和艇場館位於大津，為 B 聯賽滋賀湖主場，上層環廊與琵琶湖意象是場館特色。"
+  },
+  "b1-velca": {
+    "introEn": "Huis Ten Bosch’s Ocean Dome near Nagasaki is a fixed steel dome that once housed a retractable-roof water park; B.League games for Nagasaki Velca bring basketball into the theme-park skyline.",
+    "introZh": "長崎豪斯登堡海洋巨蛋為鋼構固定巨蛋，B 聯賽長崎 Velca 在此舉辦主場，場館位於主題樂園天際線內。"
+  },
+  "b1-shinshu": {
+    "introEn": "The White Ring—Nagano City Mashima General Sports Arena—opened in 1995 along the Sai River with a bright teal-and-white interior. Shinshu Brave Warriors bring B.League Premier basketball to Japan’s alpine gateway.",
+    "introZh": "白環（長野市馬島綜合體育館）1995 年沿犀川開幕，青白內裝明亮；信州勇士在此舉辦 B 普雷米亞主場，呼應長野山城門戶地位。"
+  },
+  "el-buesa": {
+    "introEn": "Fernando Buesa Arena in Vitoria-Gasteiz is the stone-and-glass home of Baskonia in Spain’s Basque Country. EuroLeague nights bring the club’s green-and-white support against the northern mountains.",
+    "introZh": "費爾南多·布埃薩球館位於巴斯克維多利亞，為巴斯克尼亞歐籃主場，綠白球迷與北邊山景是賽事記憶點。"
+  }
+}

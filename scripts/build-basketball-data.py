@@ -1,13 +1,101 @@
 #!/usr/bin/env python3
 """Write public/data/basketball.json from catalog + Wikipedia coordinates."""
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "scripts/basketball-catalog.json"
+ALIASES_PATH = ROOT / "scripts/basketball-wiki-aliases.json"
+OVERRIDES_PATH = ROOT / "scripts/basketball-intro-overrides.json"
+ZH_SUPPLEMENT_PATH = ROOT / "scripts/basketball-intro-zh-supplement.json"
 WIKI_PATH = Path("/tmp/basketball-wiki.json")
+
+LIONEERS_ZH = "新竹御\u5dbf攻城獅"
+
+_CC = None  # lazy OpenCC instance
+
+
+def opencc():
+    global _CC
+    if _CC is not None:
+        return _CC
+    try:
+        from opencc import OpenCC
+
+        _CC = OpenCC("s2twp")
+    except ImportError:
+        subprocess.check_call(
+            [sys.executable, "-m", "pip", "install", "opencc-python-reimplemented", "-q"]
+        )
+        from opencc import OpenCC
+
+        _CC = OpenCC("s2twp")
+    return _CC
+
+
+def to_traditional_zh(text):
+    if not text:
+        return ""
+    cc = opencc()
+    return cc.convert(text) if cc else text
+
+
+def trim_sentences(text, max_n=4, min_n=2):
+    if not text:
+        return ""
+    text = re.sub(r"\s+", " ", text.strip())
+    parts = re.split(r"(?<=[.!?。！？])\s+", text)
+    parts = [p.strip() for p in parts if p.strip() and len(p) > 12]
+    if not parts:
+        return text[:600]
+    chosen = []
+    for p in parts:
+        if len(chosen) >= max_n:
+            break
+        if p[-1] in ".!?。！？" or len(chosen) < max_n - 1:
+            chosen.append(p)
+    while len(chosen) < min_n and len(chosen) < len(parts):
+        nxt = parts[len(chosen)]
+        if nxt not in chosen:
+            chosen.append(nxt)
+    return " ".join(chosen[:max_n])
+
+
+def zh_has_cjk(text, min_chars=8):
+    return sum(1 for c in text if "\u4e00" <= c <= "\u9fff") >= min_chars
+
+
+def is_generic_intro(text):
+    if not text:
+        return True
+    generic_bits = (
+        "hosts professional basketball on a hardwood",
+        "is listed as a EuroLeague home venue",
+        "hosts CBA games in",
+        "is a Korean Basketball League arena",
+        "hosts NBL games",
+        "B.League Premier (2026–27 season)",
+        "B 普雷米亞聯賽（2026–27 季）",
+        "may refer to:",
+    )
+    return any(g in text for g in generic_bits)
+
+
+def intro_from_wiki(info):
+    return trim_sentences(info.get("extract") or "", 4, 2)
+
+
+def intro_zh_from_wiki(info):
+    raw = info.get("extractZh") or ""
+    if not raw and info.get("zhTitle"):
+        raw = info.get("extractZh") or ""
+    return trim_sentences(to_traditional_zh(raw), 4, 2)
+
+
+ALIASES = json.loads(ALIASES_PATH.read_text()) if ALIASES_PATH.exists() else {}
 
 EXTRA_COORDS = {
     "Adastria Mito Arena": (36.317222, 140.446389),
@@ -99,12 +187,15 @@ def main():
         subprocess.check_call([sys.executable, str(ROOT / "scripts/write_basketball_supplement.py")])
         subprocess.check_call([sys.executable, str(ROOT / "scripts/gen_basketball_catalog.py")])
     ensure_wiki()
+    intro_overrides = json.loads(OVERRIDES_PATH.read_text()) if OVERRIDES_PATH.exists() else {}
+    zh_supplement = json.loads(ZH_SUPPLEMENT_PATH.read_text()) if ZH_SUPPLEMENT_PATH.exists() else {}
     blob = json.loads(CATALOG.read_text())
+    wiki_all = json.loads(WIKI_PATH.read_text()) if WIKI_PATH.exists() else {}
     stadiums = []
     for raw in blob["stadiums"]:
         rec = {k: v for k, v in raw.items() if k != "intro_en"}
-        rec["introEn"] = raw.get("introEn") or raw.get("intro_en", "")
-        rec["introZh"] = raw.get("introZh") or raw.get("intro_zh", "")
+        catalog_en = raw.get("introEn") or raw.get("intro_en", "")
+        catalog_zh = raw.get("introZh") or raw.get("intro_zh", "")
         rec["noteEn"] = raw.get("noteEn") or raw.get("note_en", "")
         rec["noteZh"] = raw.get("noteZh") or raw.get("note_zh", "")
         rec.pop("intro_en", None)
@@ -114,7 +205,41 @@ def main():
         rec.update(place(raw["wiki"]))
         if rec["lat"] is None:
             raise SystemExit(f"missing coordinates for {raw['id']} {raw['wiki']}")
+        wiki_info = wiki_all.get(raw["wiki"]) or {}
+        override = intro_overrides.get(raw["id"]) or {}
+        wiki_en = intro_from_wiki(wiki_info)
+        wiki_zh = intro_zh_from_wiki(wiki_info)
+        intro_en = override.get("introEn") or wiki_en or catalog_en
+        if is_generic_intro(intro_en) and catalog_en and not is_generic_intro(catalog_en):
+            intro_en = catalog_en
+        if override.get("introZh"):
+            intro_zh = override["introZh"]
+        elif raw["id"] in zh_supplement:
+            intro_zh = zh_supplement[raw["id"]]
+        elif wiki_zh and zh_has_cjk(wiki_zh) and not is_generic_intro(wiki_zh):
+            intro_zh = wiki_zh
+        elif catalog_zh and zh_has_cjk(catalog_zh) and not is_generic_intro(catalog_zh):
+            intro_zh = catalog_zh
+        elif wiki_en and zh_has_cjk(to_traditional_zh(wiki_en)) and not is_generic_intro(wiki_en):
+            intro_zh = to_traditional_zh(wiki_en)
+        else:
+            intro_zh = zh_supplement.get(raw["id"], catalog_zh or to_traditional_zh(intro_en))
+        rec["introEn"] = intro_en.replace("御頂攻城獅", LIONEERS_ZH[2:]).replace("御嵿攻城獅", LIONEERS_ZH[2:])
+        rec["introZh"] = intro_zh.replace("御頂攻城獅", LIONEERS_ZH[2:]).replace("御嵿攻城獅", LIONEERS_ZH[2:])
         stadiums.append(rec)
+
+    teams = []
+    for t in blob["teams"]:
+        team = dict(t)
+        if team.get("id") == "tpbl-lioneers":
+            team["nameZh"] = LIONEERS_ZH
+        elif team.get("nameZh"):
+            team["nameZh"] = (
+                team["nameZh"]
+                .replace("新竹御頂攻城獅", LIONEERS_ZH)
+                .replace("新竹御嵿攻城獅", LIONEERS_ZH)
+            )
+        teams.append(team)
 
     payload = {
         "season": "2026–27",
@@ -129,7 +254,7 @@ def main():
             "https://en.wikipedia.org/wiki/National_Basketball_League_(Australia)",
             "https://en.wikipedia.org/wiki/Philippine_Basketball_Association",
         ],
-        "teams": blob["teams"],
+        "teams": teams,
         "stadiums": stadiums,
     }
     out = ROOT / "public/data/basketball.json"
