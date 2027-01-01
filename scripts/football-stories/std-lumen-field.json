@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Lumen Field (https://en.wikipedia.org/wiki/Lumen_Field)",
+      "text": "Built 2000–2002 on the site of the Kingdome after a June 1997 statewide vote",
       "url": "https://en.wikipedia.org/wiki/Lumen_Field"
     },
     {
-      "text": "Opened 2002",
+      "text": "Designed by Ellerbe Becket with LMN Architects",
       "url": "https://en.wikipedia.org/wiki/Lumen_Field"
     },
     {
-      "text": "Capacity 67000",
+      "text": "Sounders began MLS play there in 2009",
       "url": "https://en.wikipedia.org/wiki/Lumen_Field"
     },
     {
-      "text": "Home: Seattle Sounders FC",
+      "text": "Renamed Lumen Field in November 2020",
+      "url": "https://en.wikipedia.org/wiki/Lumen_Field"
+    },
+    {
+      "text": "Hosted six 2026 FIFA World Cup matches as Seattle Stadium",
       "url": "https://en.wikipedia.org/wiki/Lumen_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "Lumen Field opened in 2002 in Seattle.",
-      "zh": "流明球場於2002年在西雅圖啟用，是MLS常用比賽場地。公開資料登錄足球容量約67,000席。"
+      "en": "Approved by a statewide vote in June 1997, construction on the Kingdome site ran from 2000 to 2002. After earlier names including Qwest Field and CenturyLink Field it became Lumen Field in November 2020. The Sounders began their MLS life here in 2009.",
+      "zh": "1997年6月華盛頓州公投通過建場經費，球場於2000至2002年間在拆除後的 Kingdome 舊址興建。先後以 Seahawks Stadium、Qwest Field、CenturyLink Field 為名，2020年11月改稱 Lumen Field。西雅圖海灣者於2009年在此展開 MLS 首季。"
     },
     "architecture": {
-      "en": "Lumen Field lists about 67,000 seats for football.",
-      "zh": "流明球場設有足球用草皮與環繞看台，登錄容量約67,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Ellerbe Becket designed it with Seattle's LMN Architects, alongside an event centre, garage and plaza. The NFL uses the whole bowl, while most MLS matches open only part of the seating.",
+      "zh": "Ellerbe Becket 與西雅圖的 LMN Architects 合作設計，園區包含活動中心、停車場與公共廣場。NFL 賽事使用整座看臺，多數 MLS 賽事只開放部分座位。"
     },
     "moments": {
-      "en": "Lumen Field hosts MLS fixtures per the league schedule.",
-      "zh": "流明球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The Sounders have won finals here including the 2022 CONCACAF Champions League, setting attendance records each time. As Seattle Stadium it hosted six matches of the 2026 World Cup.",
+      "zh": "海灣者在此贏得多座公開盃，2022年中北美冠軍聯賽決賽次回合也在本場舉行並奪冠，各次決賽都刷新該賽事觀眾紀錄。2026年世界盃以 Seattle Stadium 名義舉行六場比賽。"
     },
     "homeTeam": {
-      "en": "Seattle Sounders FC list Lumen Field as a home venue in the MLS.",
-      "zh": "西雅圖海灣者在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The Sounders share it with Seattle Reign and the NFL's Seahawks. The stadium is famous for noise, with Seahawks crowds having set a Guinness record.",
+      "zh": "這裡是 Seattle Sounders FC、女足 Seattle Reign 與 NFL 海鷹隊的共同主場。球場以聲浪驚人聞名，NFL 賽事的球迷噪音曾創下金氏世界紀錄。"
     },
     "visiting": {
-      "en": "The ground is in Seattle.",
-      "zh": "球場位於西雅圖，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "In the SoDo district, within a mile of downtown, it is reached by several freeways and forms of public transit.",
+      "zh": "流明球場位於西雅圖 SoDo 區，距市中心不到1.6公里，多條高速公路與多種大眾運輸可達。賽事日建議利用大眾運輸避開車潮。"
     }
   },
   "nameZh": "流明球場",
-  "nameZhAliases": [
-    "流明"
-  ]
+  "nameZhAliases": []
 }

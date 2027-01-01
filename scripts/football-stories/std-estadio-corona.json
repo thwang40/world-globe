@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-corona",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Corona"
+    "https://en.wikipedia.org/wiki/Estadio_Corona",
+    "https://es.wikipedia.org/wiki/Estadio_Corona_(TSM)"
   ],
   "claims": [
     {
-      "text": "Estadio Corona (https://en.wikipedia.org/wiki/Estadio_Corona)",
+      "text": "Inaugurated 11 November 2009 with Santos Laguna against Santos FC; Pelé took part",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     },
     {
-      "text": "Opened 2009",
+      "text": "Replaced the original Estadio Corona of 1970; cost US$100 million",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     },
     {
-      "text": "Capacity 30000",
+      "text": "Part of the Territorio Santos Modelo complex",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     },
     {
-      "text": "Home: Santos Laguna",
+      "text": "Nickname changed in 2016 to El Templo del Desierto",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Corona_(TSM)"
+    },
+    {
+      "text": "Matías Vuoso scored the first goal",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Corona opened in 2009 in Torreón.",
-      "zh": "科羅娜球場——Estadio Corona於2009年在託雷翁啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
+      "en": "Replacing the small 1970 original at a cost of US$100 million, it was inaugurated on 11 November 2009 with Santos Laguna facing Brazil's Santos, Pelé and President Calderón attending.",
+      "zh": "新 Corona 球場取代1970年啟用、僅容約18,000人的舊場，造價約1億美元。2009年11月11日桑托斯拉古納邀請巴西桑托斯揭幕，球王貝利開球，總統 Calderón 出席。"
     },
     "architecture": {
-      "en": "Estadio Corona lists about 30,000 seats for football.",
-      "zh": "Estadio Corona設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Five levels hold 30,000, with more than a hundred suites and room for a later expansion. It anchors the Territorio Santos Modelo sports and leisure complex.",
+      "zh": "球場分五層看臺，容納30,000人並預留擴至四萬的第二期，設有一百多間包廂。它是 Territorio Santos Modelo 運動、教育與娛樂園區的核心。"
     },
     "moments": {
-      "en": "Estadio Corona hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Corona依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Matías Vuoso scored the first goal after six minutes. Mexico beat Germany 3–2 here in a 2011 U-17 World Cup semi-final sealed by Julio Gómez's overhead kick.",
+      "zh": "開幕戰首球由 Matías Vuoso 在第6分鐘踢進。2011年世界少年錦標賽準決賽墨西哥3比2逆轉德國，Julio Gómez 的倒掛金鉤至今為人津津樂道。"
     },
     "homeTeam": {
-      "en": "Santos Laguna list Estadio Corona as a home venue in the Liga MX.",
-      "zh": "桑托斯拉古納在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Santos Laguna's home inherited the House of Others' Pain nickname before adopting the Temple of the Desert in 2016.",
+      "zh": "這是桑托斯拉古納的主場，早年沿用舊場外號「他人的痛苦之屋」，2016年改稱「沙漠聖殿」。"
     },
     "visiting": {
-      "en": "The ground is in Torreón.",
-      "zh": "球場位於託雷翁，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in Torreón in the desert Laguna region, so summer matches can be hot.",
+      "zh": "科羅娜球場位於科阿韋拉州的托雷翁，屬沙漠氣候的 Laguna 地區，夏季賽事請注意防曬與補水。"
     }
   },
   "nameZh": "科羅娜球場",
-  "nameZhAliases": [
-    "科羅娜"
-  ]
+  "nameZhAliases": []
 }

@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Providence Park (https://en.wikipedia.org/wiki/Providence_Park)",
+      "text": "Used in rudimentary form since 1893; complete stadium since 1926",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     },
     {
-      "text": "Opened 1926",
+      "text": "Timbers have played there since 1975",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     },
     {
-      "text": "Capacity 25218",
+      "text": "Renamed PGE Park in 2001, Jeld-Wen Field in 2012 and Providence Park in 2014",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     },
     {
-      "text": "Home: Portland Timbers",
+      "text": "Allied Works Architecture designed the east-side expansion completed in 2019",
+      "url": "https://en.wikipedia.org/wiki/Providence_Park"
+    },
+    {
+      "text": "MAX light rail station across the street; Goose Hollow neighbourhood",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Providence Park opened in 1926 in Portland.",
-      "zh": "普羅維登斯公園於1926年在波特蘭啟用，是MLS常用比賽場地。公開資料登錄足球容量約25,218席。"
+      "en": "The site has been in use since 1893 and became a full stadium in 1926, among the most historic in US professional soccer. The Timbers have played here since 1975, and it became Providence Park in 2014.",
+      "zh": "球場場地自1893年起就以簡易形式使用，1926年建成完整體育場，是美國職業足球仍在使用的最具歷史場地之一。伐木者自1975年起以此為家，歷經多次冠名更迭，2014年定名 Providence Park。"
     },
     "architecture": {
-      "en": "Providence Park lists about 25,218 seats for football.",
-      "zh": "普羅維登斯公園設有足球用草皮與環繞看台，登錄容量約25,218席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Allied Works designed the 2019 east-side expansion, the largest in the ground's history. Its stacked stands resemble an unbuilt two-storey design from 1926.",
+      "zh": "2019年 Allied Works 設計的東側擴建完成，是球場史上最大的座位擴增。多層看臺的樣貌呼應1926年一份未實現的雙層看臺設計圖。"
     },
     "moments": {
-      "en": "Providence Park hosts MLS fixtures per the league schedule.",
-      "zh": "普羅維登斯公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It has staged Soccer Bowl '77, the 1999 and 2003 Women's World Cups, the 2013 Gold Cup and MLS Cup 2021.",
+      "zh": "這裡舉辦過1977年 Soccer Bowl、1999與2003年女子世界盃、2013年金盃以及2021年 MLS 盃決賽。"
     },
     "homeTeam": {
-      "en": "Portland Timbers list Providence Park as a home venue in the MLS.",
-      "zh": "波特蘭伐木者在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The Timbers and Thorns share the oldest facility configured for soccer used by an MLS side.",
+      "zh": "MLS 的 Portland Timbers 與女足 Portland Thorns 共用。它是 MLS 球隊所用足球配置場地中最古老的一座。"
     },
     "visiting": {
-      "en": "The ground is in Portland.",
-      "zh": "球場位於波特蘭，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "In Goose Hollow, the Providence Park MAX light rail station is across the street.",
+      "zh": "普羅維登斯公園位於波特蘭市中心西側的 Goose Hollow 社區，MAX 輕軌 Providence Park 站就在街道對面。"
     }
   },
   "nameZh": "普羅維登斯公園",
-  "nameZhAliases": [
-    "普羅維登斯"
-  ]
+  "nameZhAliases": []
 }

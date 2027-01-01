@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-jalisco",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Jalisco",
     "https://en.wikipedia.org/wiki/Estadio_Jalisco"
   ],
   "claims": [
     {
-      "text": "Estadio Jalisco (https://en.wikipedia.org/wiki/Estadio_Jalisco)",
+      "text": "First match 31 January 1960, Atlas v San Lorenzo",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Jalisco"
+    },
+    {
+      "text": "1970 remodel directed by architect José Manuel Gómez Vázquez Aldana added a second tier",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Jalisco"
+    },
+    {
+      "text": "Hosted eight matches at the 1970 World Cup including Brazil 3–1 Uruguay, and six in 1986",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
     },
     {
-      "text": "Opened 1960",
+      "text": "Brazil used it as their temporary home in both tournaments",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
     },
     {
-      "text": "Capacity 63200",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
-    },
-    {
-      "text": "Home: Atlas",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+      "text": "Located at Calle 7 Colinas 1772, Colonia Independencia",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Jalisco"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Jalisco opened in 1960 in Guadalajara.",
-      "zh": "哈利斯科體育場於1960年在瓜達拉哈拉 (墨西哥)啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約63,200席。"
+      "en": "Its first match, on 31 January 1960, brought San Lorenzo to face Atlas, with Norberto Boggio scoring first. The association Clubes Unidos de Jalisco, formed by local clubs, owns and runs it.",
+      "zh": "哈利斯科體育場的首場比賽在1960年1月31日舉行，Atlas 迎戰阿根廷聖羅倫素，客隊 Norberto Boggio 踢進第一球。球場由哈利斯科各球會組成的 Clubes Unidos de Jalisco 持有營運。"
     },
     "architecture": {
-      "en": "Estadio Jalisco lists about 63,200 seats for football.",
-      "zh": "哈利斯科體育場設有足球用草皮與環繞看台，登錄容量約63,200席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "For 1970 architect José Manuel Gómez Vázquez Aldana added a second tier and extended the roof all round. It was modernised again for 1986, and new seating and roofing were proposed in 2017.",
+      "zh": "為1970年世界盃，建築師 José Manuel Gómez Vázquez Aldana 主持改建，加蓋第二層看臺並把頂棚延伸至各面。1986年再次全面現代化，2017年又提出更新座椅與屋頂的計畫。"
     },
     "moments": {
-      "en": "Estadio Jalisco hosts Liga MX fixtures per the league schedule.",
-      "zh": "哈利斯科體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Eight 1970 World Cup games were played here, including Brazil's 3–1 semi-final over Uruguay, and six more in 1986. Brazil based themselves here both times, a bond the city still remembers.",
+      "zh": "1970年世界盃在此踢八場，包括巴西3比1擊敗烏拉圭的準決賽；1986年再辦六場。兩屆賽事巴西都以這裡為臨時主場，瓜達拉哈拉與巴西隊的情誼延續至今。"
     },
     "homeTeam": {
-      "en": "Atlas list Estadio Jalisco as a home venue in the Liga MX.",
-      "zh": "阿特拉斯在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlas share it with second-tier Leones Negros of the University of Guadalajara. Rivals Guadalajara played here until moving out in 2010.",
+      "zh": "Atlas 以此為主場，丁級聯賽的瓜達拉哈拉大學黑獅隊也在此比賽。死敵 Guadalajara 曾長年共用，直到2010年遷往新球場。"
     },
     "visiting": {
-      "en": "The ground is in Guadalajara.",
-      "zh": "球場位於瓜達拉哈拉 (墨西哥)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at 7 Colinas 1772 in Colonia Independencia, opposite the Nuevo Progreso bullring and a block from Calzada Independencia.",
+      "zh": "球場位於瓜達拉哈拉 Colonia Independencia 社區的7 Colinas 街1772號，對面是 Nuevo Progreso 鬥牛場，距 Calzada Independencia 一個街區。"
     }
   },
   "nameZh": "哈利斯科體育場",
-  "nameZhAliases": [
-    "哈利斯科"
-  ]
+  "nameZhAliases": []
 }

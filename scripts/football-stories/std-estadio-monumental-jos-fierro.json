@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-estadio-monumental-jos-fierro",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro",
+    "https://es.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
   ],
   "claims": [
     {
-      "text": "Estadio Monumental José Fierro (https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro)",
+      "text": "Designed by Spanish architect José Graña; inaugurated 21 May 1922",
       "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
     },
     {
-      "text": "Opened 1922",
+      "text": "Opening friendly against Racing Club ended 1–1",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    },
+    {
+      "text": "First roofed stadium in Tucumán and first with a high grandstand",
       "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
     },
     {
-      "text": "Capacity 40000",
+      "text": "Named for José Fierro, founding member and former president",
       "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
     },
     {
-      "text": "Home: Atlético Tucumán",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+      "text": "Located at 25 de Mayo and Chile streets in Villa 9 de Julio",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Monumental José Fierro opened in 1922 in San Miguel de Tucumán.",
-      "zh": "荷西·菲爾羅紀念球場——Estadio Monumental José Fierro於1922年在聖米格爾-德相簿曼啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約40,000席。"
+      "en": "It was inaugurated on 21 May 1922 with a 1–1 friendly against Racing Club. First called the Grand Stadium as the largest in northern Argentina, it was later named for founding member and former president José Fierro.",
+      "zh": "球場於1922年5月21日啟用，首場友誼賽 Atlético Tucumán 與 Racing Club 以1比1握手言和。因規模在阿根廷北部首屈一指，最初被稱為 Grand Stadium，後改以創會成員兼前會長 José Fierro 命名。"
     },
     "architecture": {
-      "en": "Estadio Monumental José Fierro lists about 40,000 seats for football.",
-      "zh": "Estadio Monumental José Fierro設有足球用草皮與環繞看台，登錄容量約40,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Spanish architect José Graña designed it with concrete stands and roof. It was the first roofed ground and the first with a high grandstand in Tucumán, and a local builder added new seated stands in 2019.",
+      "zh": "西班牙建築師 José Graña 負責設計，看臺與頂棚以混凝土建造，是圖庫曼第一座有頂棚、也第一座擁有高層看臺的球場。2019年又由當地營造商增建新的座席看臺。"
     },
     "moments": {
-      "en": "Estadio Monumental José Fierro hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Monumental José Fierro依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Argentina's national rugby team has played here, as has the Tucumán representative side against touring nations. It was proposed as a venue in Argentina's bids for the 1938 and 1942 World Cups.",
+      "zh": "阿根廷國家橄欖球隊曾在此出賽，圖庫曼橄欖球代表隊也在這裡迎戰來訪的國家隊。阿根廷爭辦1938年與1942年世界盃時，本場地曾被列為候選分會場。"
     },
     "homeTeam": {
-      "en": "Atlético Tucumán list Estadio Monumental José Fierro as a home venue in the Liga Profesional.",
-      "zh": "圖庫曼競技在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlético Tucumán have been based here from the start, expanding it in stages, including more boxes under the new stand in 2016.",
+      "zh": "Atlético Tucumán 自啟用以來以此為主場。球場與俱樂部一同經歷多次擴建，2016年再於新看臺下方增設包廂。"
     },
     "visiting": {
-      "en": "The ground is in San Miguel de Tucumán.",
-      "zh": "球場位於聖米格爾-德相簿曼，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It sits at the corner of 25 de Mayo and Chile streets in the Villa 9 de Julio district of San Miguel de Tucumán.",
+      "zh": "荷西·菲爾羅紀念球場位於聖米格爾-德圖庫曼的 Villa 9 de Julio 區，25 de Mayo 街與 Chile 街交會處。俱樂部暱稱它為 Monumental。"
     }
   },
   "nameZh": "荷西·菲爾羅紀念球場",
-  "nameZhAliases": [
-    "荷西·菲爾羅紀念",
-    "荷西",
-    "菲爾羅紀念球場"
-  ]
+  "nameZhAliases": []
 }

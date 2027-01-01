@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Estadio BBVA (https://en.wikipedia.org/wiki/Estadio_BBVA)",
+      "text": "Inaugurated 2 August 2015 with Monterrey 3–0 Benfica in the Eusébio Cup",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     },
     {
-      "text": "Opened 2015",
+      "text": "Replaced the Estadio Tecnológico after 63 years",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     },
     {
-      "text": "Capacity 53500",
+      "text": "Developed by FEMSA; designed by Populous with VFO",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     },
     {
-      "text": "Home: Monterrey",
+      "text": "Capacity raised to 53,500 in 2016; stands inclined 34 degrees; LEED silver",
+      "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
+    },
+    {
+      "text": "Hosted four 2026 World Cup matches as Estadio Monterrey",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio BBVA opened in 2015 in Guadalupe.",
-      "zh": "BBVA體育場於2015年在瓜達盧佩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約53,500席。"
+      "en": "After 63 years at the Tecnológico, Monterrey moved into a ground developed by owner FEMSA. Opened on 2 August 2015 with a 3–0 Eusébio Cup win over Benfica, it is nicknamed the Steel Giant.",
+      "zh": "蒙特雷在科技大學球場落腳63年後搬遷，由母企業 FEMSA 主導興建。球場2015年8月2日啟用，首戰在 Eusébio 盃以3比0擊敗本菲卡，暱稱「鋼鐵巨人」。"
     },
     "architecture": {
-      "en": "Estadio BBVA lists about 53,500 seats for football.",
-      "zh": "BBVA體育場設有足球用草皮與環繞看台，登錄容量約53,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Populous designed it with Mexico's VFO, with 34-degree stands as close to the pitch as FIFA allows. Capacity grew from 51,000 to 53,500 in 2016, and it holds LEED silver certification.",
+      "zh": "Populous 與墨西哥 VFO 事務所合作設計，看臺傾角34度，場邊距離依國際足總最低標準，視野貼近。啟用時容量約5.1萬，2016年增至53,500人，並取得 LEED 銀級永續認證。"
     },
     "moments": {
-      "en": "Estadio BBVA hosts Liga MX fixtures per the league schedule.",
-      "zh": "BBVA體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "As Estadio Monterrey it held four 2026 World Cup matches and an intercontinental play-off semi-final that March.",
+      "zh": "2026年世界盃期間以 Estadio Monterrey 之名舉行四場比賽，並在同年3月承辦洲際附加賽。"
     },
     "homeTeam": {
-      "en": "Monterrey list Estadio BBVA as a home venue in the Liga MX.",
-      "zh": "蒙特雷在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "C.F. Monterrey, the Rayados, play here; the name comes from sponsor BBVA Mexico.",
+      "zh": "這是 C.F. Monterrey（Rayados）的主場，名稱來自贊助商 BBVA 墨西哥分行。"
     },
     "visiting": {
-      "en": "The ground is in Guadalupe.",
-      "zh": "球場位於瓜達盧佩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "In Guadalupe, east of Monterrey, a wooded trail along the La Silla river links it to an ecological park.",
+      "zh": "BBVA體育場位於蒙特雷東郊的瓜達盧佩市，北側沿 La Silla 河有林蔭步道連接生態公園。"
     }
   },
   "nameZh": "BBVA體育場",
-  "nameZhAliases": [
-    "BBVA"
-  ]
+  "nameZhAliases": []
 }

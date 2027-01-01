@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-estadio-bautista-gargantini",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini",
     "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
   ],
   "claims": [
     {
-      "text": "Estadio Bautista Gargantini (https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini)",
+      "text": "Land granted to the club by Governor Lencinas in 1923",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
+    },
+    {
+      "text": "Inaugurated 5 April 1925, Peñarol winning 2–0",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
+    },
+    {
+      "text": "West stand was the first concrete grandstand in Argentina",
       "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
     },
     {
-      "text": "Opened 1925",
+      "text": "Named after founder and five-time president Bautista Gargantini",
       "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
     },
     {
-      "text": "Capacity 14000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
-    },
-    {
-      "text": "Home: Independiente Rivadavia",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
+      "text": "Renovated reopening in October 2008; north terrace added in 2011",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Bautista Gargantini opened in 1925 in Mendoza.",
-      "zh": "包蒂斯塔·加甘提尼球場——Estadio Bautista Gargantini於1925年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約14,000席。"
+      "en": "The governor granted the parkland to the club in 1923, and the ground was inaugurated on 5 April 1925 with a 2–0 Peñarol win. The aim was also to open football to poorer residents through the popular club.",
+      "zh": "門多薩州長在1923年把公園內土地撥給獨立里瓦達維亞，球場於1925年4月5日啟用，揭幕戰烏拉圭 Peñarol 以2比0取勝。球場藉球會的高人氣，讓一般民眾也能走進看臺。"
     },
     "architecture": {
-      "en": "Estadio Bautista Gargantini lists about 14,000 seats for football.",
-      "zh": "Estadio Bautista Gargantini設有足球用草皮與環繞看台，登錄容量約14,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The west stand, Argentina's first concrete grandstand, is its emblem, and the look of the ground earned it the name Cathedral of the Park. The large Salvador Iúdica stand was added in 1965.",
+      "zh": "西看臺是阿根廷第一座水泥看臺，也是球場的標誌，整體外觀為它贏得「公園大教堂」的別名。1965年增建大型的 Salvador Iúdica 看臺。"
     },
     "moments": {
-      "en": "Estadio Bautista Gargantini hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Bautista Gargantini依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "An October 2008 renovation removed fencing by the seats, rebuilt dressing rooms and added a separating moat. A north terrace for visitors followed in 2011.",
+      "zh": "2008年10月翻修重啟，拆除座席區圍欄、重建更衣室與替補席，並以護溝區隔觀眾。2011年再增建北側客隊站席。"
     },
     "homeTeam": {
-      "en": "Independiente Rivadavia list Estadio Bautista Gargantini as a home venue in the Liga Profesional.",
-      "zh": "里瓦達維亞獨立在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Independiente Rivadavia honour Bautista Gargantini, a founder, five-time president and architect of the merger that created the club.",
+      "zh": "這是獨立里瓦達維亞的主場，名稱紀念創會成員、五度出任會長的 Bautista Gargantini，他也是兩支前身球會合併的推手。"
     },
     "visiting": {
-      "en": "The ground is in Mendoza.",
-      "zh": "球場位於門多薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in General San Martín Park in Mendoza, which is also home to other grounds, so check the venue on your ticket.",
+      "zh": "包蒂斯塔·加甘提尼球場位於門多薩市的 General San Martín 公園內。同一公園一帶還有其他球場，請以球票上的場館名稱為準。"
     }
   },
   "nameZh": "包蒂斯塔·加甘提尼球場",
-  "nameZhAliases": [
-    "包蒂斯塔·加甘提尼",
-    "包蒂斯塔",
-    "加甘提尼球場"
-  ]
+  "nameZhAliases": []
 }

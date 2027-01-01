@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-estadio-mario-alberto-kempes",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes",
+    "https://es.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
   ],
   "claims": [
     {
-      "text": "Estadio Mario Alberto Kempes (https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes)",
+      "text": "Inaugurated 16 May 1978 for the World Cup; formerly Chateau Carreras",
       "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
     },
     {
-      "text": "Opened 1978",
+      "text": "Designed by Sánchez Elía–Peralta Ramos with Córdoba architects Hugo Oviedo and Alberto Ponce",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    },
+    {
+      "text": "Hosted 1987 Copa América, 2001 World Youth Championship and 2011 Copa América matches",
       "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
     },
     {
-      "text": "Capacity 60000",
+      "text": "Refurbished and reopened on 26 July 2011; renamed for Kempes in October 2010",
       "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
     },
     {
-      "text": "Home: Talleres (C)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+      "text": "About 10 km from the city centre on Avenida Ramón Cárcano",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Mario Alberto Kempes opened in 1978 in Córdoba.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場於1978年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約60,000席。"
+      "en": "The state built it for the 1978 World Cup and inaugurated it on 16 May 1978 with Argentina against a Córdoba selection. Long known as Chateau Carreras, it took the name of Mario Kempes in October 2010.",
+      "zh": "阿根廷政府為1978年世界盃興建本場，1978年5月16日以國家隊對科爾多巴聯隊之戰啟用，原稱 Chateau Carreras。2010年10月改名紀念世界盃冠軍功臣 Mario Kempes。"
     },
     "architecture": {
-      "en": "Estadio Mario Alberto Kempes lists about 60,000 seats for football.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場設有足球用草皮與環繞看台，登錄容量約60,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Sánchez Elía–Peralta Ramos of Buenos Aires designed it with Córdoba architects Hugo Oviedo and Alberto Ponce. A refit for the 2011 Copa América roofed the stands and enlarged capacity.",
+      "zh": "布宜諾斯艾利斯的 Sánchez Elía–Peralta Ramos 事務所與當地建築師 Hugo Oviedo、Alberto Ponce 合作設計。為2011年美洲盃翻修時加裝看臺頂棚並擴增容量。"
     },
     "moments": {
-      "en": "Estadio Mario Alberto Kempes hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Beyond 1978 it hosted the 1987 Copa América, 2001 World Youth Championship and 2011 Copa América, plus the 2015 and 2016 Copa Argentina finals.",
+      "zh": "除1978年世界盃外，也舉辦1987年美洲盃、2001年世界青年錦標賽與2011年美洲盃賽事。2015與2016年阿根廷盃決賽同樣在此舉行。"
     },
     "homeTeam": {
-      "en": "Talleres (C) list Estadio Mario Alberto Kempes as a home venue in the Liga Profesional.",
-      "zh": "泰拿尼斯在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The province owns it. Talleres are the main users, and other Córdoba clubs borrow it for big games. Its stands are named after local football greats.",
+      "zh": "球場屬科爾多巴省政府所有，Talleres 常在此舉行主場比賽，同城的 Belgrano、學院等隊遇大場面也會借用。各看臺以當地足球名將命名。"
     },
     "visiting": {
-      "en": "The ground is in Córdoba.",
-      "zh": "球場位於科爾多巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is about 10 km from the centre on Avenida Ramón Cárcano near the ring road, at the heart of the 40-hectare Polo Deportivo Kempes.",
+      "zh": "馬里奧·阿爾韋託·肯佩斯體育場位於距市中心約10公里的 Chateau Carreras 區，Ramón Cárcano 大道旁、鄰近環城公路，周邊是占地約40公頃的 Kempes 體育園區。"
     }
   },
   "nameZh": "馬里奧·阿爾韋託·肯佩斯體育場",
-  "nameZhAliases": [
-    "馬里奧·阿爾韋託·肯佩斯",
-    "馬里奧",
-    "阿爾韋託"
-  ]
+  "nameZhAliases": []
 }

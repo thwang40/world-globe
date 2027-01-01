@@ -5,46 +5,44 @@
   ],
   "claims": [
     {
-      "text": "Arena Fonte Nova (https://en.wikipedia.org/wiki/Arena_Fonte_Nova)",
+      "text": "Replaced the old Estádio Fonte Nova, demolished in August 2010 after a partial collapse that killed seven",
       "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
     },
     {
-      "text": "Opened 2013",
+      "text": "Inaugurated 5 April 2013; first match Vitória 5–1 Bahia on 7 April 2013",
       "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
     },
     {
-      "text": "Capacity 47915",
+      "text": "Hosted 2013 Confederations Cup, 2014 World Cup including Netherlands 5–1 Spain, 2016 Olympics football and 2019 Copa América",
       "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
     },
     {
-      "text": "Home: Bahia",
+      "text": "Horseshoe design open toward the Dique do Tororó; accessible from Campo da Pólvora metro station",
       "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena Fonte Nova opened in 2013 in Salvador.",
-      "zh": "新水源體育場於2013年在薩爾瓦多 (消歧義)啟用，是Série A常用比賽場地。公開資料登錄足球容量約47,915席。"
+      "en": "After a partial collapse at the old Fonte Nova killed seven people, the state chose to replace it and demolished it in August 2010. The new arena was inaugurated on 5 April 2013, and Vitória beat Bahia 5–1 in the first match two days later.",
+      "zh": "原址的舊新水源球場曾發生看臺局部坍塌，造成七人死亡，州政府決定拆除重建，2010年8月完成爆破拆除。新球場於2013年4月5日啟用，兩天後的首戰由 Vitória 以5比1大勝巴希亞。"
     },
     "architecture": {
-      "en": "Arena Fonte Nova lists about 47,915 seats for football.",
-      "zh": "新水源體育場設有足球用草皮與環繞看台，登錄容量約47,915席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The new design kept the horseshoe shape of the original, open toward the Dique do Tororó lake, and reused some of the old concrete. It holds about 47,915 and was planned for concerts and business events as well.",
+      "zh": "新球場沿用舊場的馬蹄形配置，開口朝向 Dique do Tororó 湖，部分拆除的混凝土也再利用於新建工程。除足球外，設計上亦可舉辦演唱會與商務活動，容量約47,915人。"
     },
     "moments": {
-      "en": "Arena Fonte Nova hosts Série A fixtures per the league schedule.",
-      "zh": "新水源體育場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged the 2013 Confederations Cup and the 2014 World Cup, where the Netherlands beat holders Spain 5–1, followed by 2016 Olympic football and the 2019 Copa América.",
+      "zh": "球場舉辦2013年洲際國家盃與2014年世界盃，衛冕冠軍西班牙在此以1比5不敵荷蘭。之後又承辦2016年里約奧運足球賽事與2019年美洲盃。"
     },
     "homeTeam": {
-      "en": "Bahia, Botafogo list Arena Fonte Nova as a home venue in the Série A.",
-      "zh": "巴希亞、保地花高足球競賽會在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "Esporte Clube Bahia are the primary tenant. The complex is formally named for Octávio Mangabeira, while the everyday name Fonte Nova carries over from the old ground.",
+      "zh": "巴希亞是這座球場的主要使用球隊。球場官方全名沿用巴伊亞州的 Octávio Mangabeira 綜合體名稱，日常稱呼 Fonte Nova 則繼承自舊球場。"
     },
     "visiting": {
-      "en": "The ground is in Salvador.",
-      "zh": "球場位於薩爾瓦多 (消歧義)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Campo da Pólvora station on the Salvador Metro serves the ground. Sponsor names have changed several times, so Arena Fonte Nova is the safest name to search for.",
+      "zh": "新水源體育場位於薩爾瓦多市區，可搭捷運至 Campo da Pólvora 站步行前往。贊助冠名多次更換，查票或導航時用 Arena Fonte Nova 這個名稱最不易混淆。"
     }
   },
   "nameZh": "新水源體育場",
-  "nameZhAliases": [
-    "新水源"
-  ]
+  "nameZhAliases": []
 }

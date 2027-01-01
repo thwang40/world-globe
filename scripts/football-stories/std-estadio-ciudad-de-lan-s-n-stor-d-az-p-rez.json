@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-ciudad-de-lan-s-n-stor-d-az-p-rez",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús-Néstor_Díaz_Pérez",
     "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
   ],
   "claims": [
     {
-      "text": "Estadio Ciudad de Lanús – Néstor Díaz Pérez (https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez)",
+      "text": "Inaugurated 24 February 1929 with a 1–0 friendly win over Boca Juniors",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús-Néstor_Díaz_Pérez"
+    },
+    {
+      "text": "Named after Néstor Díaz Pérez, president when it was built",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
     },
     {
-      "text": "Opened 1929",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+      "text": "Wooden stands replaced by concrete, completed in 2003",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús-Néstor_Díaz_Pérez"
     },
     {
-      "text": "Capacity 49584",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+      "text": "Hosted finals including the 2013 Copa Sudamericana and 2017 Copa Libertadores",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús-Néstor_Díaz_Pérez"
     },
     {
-      "text": "Home: Lanús",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+      "text": "Located at Calle Ramón Cabrero 2007; nicknamed La Fortaleza",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús-Néstor_Díaz_Pérez"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez opened in 1929 in Lanús.",
-      "zh": "拉努斯市球場——Estadio Ciudad de Lanús – Néstor Díaz Pérez於1929年在拉努斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,584席。"
+      "en": "Lanús built a new ground some 650 metres from their first and inaugurated it on 24 February 1929 with a 1–0 friendly win over Boca Juniors. Concrete replaced the wooden stands in works finished in 2003.",
+      "zh": "拉努斯在舊場地約650公尺外興建新球場，1929年2月24日啟用，友誼賽以1比0擊敗博卡青年。1990年代起俱樂部逐步把木看臺換成混凝土，2003年完成。"
     },
     "architecture": {
-      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez lists about 49,584 seats for football.",
-      "zh": "Estadio Ciudad de Lanús – Néstor Díaz Pérez設有足球用草皮與環繞看台，登錄容量約49,584席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The compact concrete ground gained a roof over the home stand in 2010. A secondary school operates under the north stand and a youth players' residence under the away end.",
+      "zh": "球場是緊湊的水泥結構，主隊看臺頂棚在2010年9月落成。北看臺下方設有一所中等學校，客隊看臺下方則有青年球員宿舍。"
     },
     "moments": {
-      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Ciudad de Lanús – Néstor Díaz Pérez依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It has staged finals including the 1996 and 1997 Copa Conmebol, the 2013 Copa Sudamericana and the 2017 Copa Libertadores. Lanús won their Libertadores debut 3–1 against Danubio in 2008.",
+      "zh": "這裡舉辦過1996與1997年南美南方聯合會盃、2013年南美盃及2017年南美解放者盃等決賽。2008年解放者盃首戰主場以3比1擊敗烏拉圭 Danubio。"
     },
     "homeTeam": {
-      "en": "Lanús list Estadio Ciudad de Lanús – Néstor Díaz Pérez as a home venue in the Liga Profesional.",
-      "zh": "拉努斯在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Lanús call it La Fortaleza, the fortress, for how hard it is on visitors. It honours Néstor Díaz Pérez, president when it was built.",
+      "zh": "這是拉努斯的主場，暱稱 La Fortaleza（堡壘），形容客隊在此難以取勝。名稱紀念建場時期的會長 Néstor Díaz Pérez。"
     },
     "visiting": {
-      "en": "The ground is in Lanús.",
-      "zh": "球場位於拉努斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The address is Ramón Cabrero 2007 in Lanús, in the southern suburbs of Buenos Aires.",
+      "zh": "拉努斯市球場位於大布宜諾斯艾利斯南區拉努斯市的 Ramón Cabrero 街2007號。"
     }
   },
   "nameZh": "拉努斯市球場",
-  "nameZhAliases": [
-    "拉努斯市"
-  ]
+  "nameZhAliases": []
 }

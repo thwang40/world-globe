@@ -1,51 +1,53 @@
 {
   "stadiumId": "std-estadio-florencio-sola",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Florencio_Sola",
     "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
   ],
   "claims": [
     {
-      "text": "Estadio Florencio Sola (https://en.wikipedia.org/wiki/Estadio_Florencio_Sola)",
+      "text": "Inaugurated 6 October 1940, Independiente winning 1–0 with a goal by Arsenio Erico",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Florencio_Sola"
+    },
+    {
+      "text": "Named after club president Florencio Sola",
       "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
     },
     {
-      "text": "Opened 1940",
+      "text": "Banfield went 49 home matches unbeaten from May 1950 to June 1953",
       "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
     },
     {
-      "text": "Capacity 23101",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
+      "text": "First of the smaller clubs to have concrete stands",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Florencio_Sola"
     },
     {
-      "text": "Home: Banfield",
+      "text": "Located on Arenales Street in Banfield",
       "url": "https://en.wikipedia.org/wiki/Estadio_Florencio_Sola"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Florencio Sola opened in 1940 in Banfield.",
-      "zh": "弗洛倫西奧·索拉球場於1940年在班菲爾德啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約23,101席。"
+      "en": "After a fire destroyed a wooden stand at the old ground in 1929, Banfield planned a new home. It was inaugurated on 6 October 1940, Independiente winning 1–0 through Arsenio Erico.",
+      "zh": "班菲爾德的舊球場曾在1929年發生木造看臺火災，俱樂部隨後重建並籌劃新家。1940年10月6日新球場啟用，Independiente 憑 Arsenio Erico 的進球以1比0拿下揭幕戰。"
     },
     "architecture": {
-      "en": "Estadio Florencio Sola lists about 23,101 seats for football.",
-      "zh": "弗洛倫西奧·索拉球場設有足球用草皮與環繞看台，登錄容量約23,101席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Its all-concrete stands put it ahead of clubs outside Argentina's big five. Sections are named for figures including Valentín Suárez, Eliseo Mouriño and José Luis Sánchez.",
+      "zh": "球場看臺全部以水泥建造，在非五大豪門的阿根廷俱樂部中走在最前面。各看臺分別以 Valentín Suárez、Eliseo Mouriño 與 José Luis Sánchez 等人命名。"
     },
     "moments": {
-      "en": "Estadio Florencio Sola hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "弗洛倫西奧·索拉球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Between May 1950 and June 1953 Banfield went 49 matches unbeaten here. In 2011 it also hosted two concerts.",
+      "zh": "1950年5月至1953年6月間，班菲爾德在這裡寫下49場不敗紀錄。2011年球場舉行兩場演唱會，觀眾約三萬人。"
     },
     "homeTeam": {
-      "en": "Banfield list Estadio Florencio Sola as a home venue in the Liga Profesional.",
-      "zh": "班菲爾德在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Banfield own and run the ground, named after two-time president Florencio Sola. In 2019 the side-stand fence was removed and seats were added.",
+      "zh": "班菲爾德擁有並營運球場，名稱紀念兩度出任會長的 Florencio Sola。2019年拆除側看臺圍欄並加裝座椅。"
     },
     "visiting": {
-      "en": "The ground is in Banfield.",
-      "zh": "球場位於班菲爾德，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Arenales 900 in the centre of Banfield, surrounded by cobbled streets and tile-roofed houses south of Buenos Aires.",
+      "zh": "弗洛倫西奧·索拉球場位於 Banfield 市中心的 Arenales 街900號一帶，四周是石板街道與紅瓦住宅，屬布宜諾斯艾利斯都會區南部。"
     }
   },
   "nameZh": "弗洛倫西奧·索拉球場",
-  "nameZhAliases": [
-    "弗洛倫西奧·索拉",
-    "弗洛倫西奧"
-  ]
+  "nameZhAliases": []
 }

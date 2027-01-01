@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-victoria",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)",
     "https://en.wikipedia.org/wiki/Estadio_Victoria"
   ],
   "claims": [
     {
-      "text": "Estadio Victoria (https://en.wikipedia.org/wiki/Estadio_Victoria)",
+      "text": "Inaugurated July 2003 with a friendly against Guadalajara; Jorge Barrera scored a penalty",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
+    },
+    {
+      "text": "Necaxa moved from Estadio Azteca in Mexico City",
       "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
     },
     {
-      "text": "Opened 2003",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+      "text": "Naming rights granted to Grupo Modelo for its Victoria beer brand",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
     },
     {
-      "text": "Capacity 35000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+      "text": "Built on the former municipal stadium site in colonia Héroes",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Victoria_(Aguascalientes)"
     },
     {
-      "text": "Home: Necaxa",
+      "text": "Necaxa won the Copa MX against Toluca there",
       "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Victoria opened in 2003 in Aguascalientes City.",
-      "zh": "阿瓜斯卡維多利亞體育場——維多利亞運動場 (墨西哥)於2003年在阿瓜斯卡連特斯啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約35,000席。"
+      "en": "Struggling for crowds at the Azteca, Necaxa moved to Aguascalientes in 2003 to a new ground on the old municipal stadium site. Guadalajara won the July opening friendly 1–0, Jorge Barrera scoring a penalty.",
+      "zh": "Necaxa 過去在墨西哥城阿茲特克球場難以聚集人氣，2003年遷至阿瓜斯卡連特斯，新球場建在舊市立球場原址。7月的開幕友誼賽 Guadalajara 以1比0勝出，Jorge Barrera 以12碼球攻下首球。"
     },
     "architecture": {
-      "en": "Estadio Victoria lists about 35,000 seats for football.",
-      "zh": "維多利亞運動場 (墨西哥)設有足球用草皮與環繞看台，登錄容量約35,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The mid-sized football ground has its own eating area and 11 emergency exits, within a sports precinct with ballpark, gym, velodrome and pool.",
+      "zh": "足球用途為主的中型球場，內有餐飲區並設11處緊急出口。所在的體育園區另有棒球場、體育館、自行車場與游泳池。"
     },
     "moments": {
-      "en": "Estadio Victoria hosts Liga MX fixtures per the league schedule.",
-      "zh": "維多利亞運動場 (墨西哥)依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Roma drew 1–1 in the first international friendly in 2003, and Libertadores games came in 2007. Necaxa beat Toluca here to win the Copa MX.",
+      "zh": "2003年首場國際友誼賽迎來羅馬，1比1踢平；2007年舉行解放者盃賽事。Necaxa 也在此擊敗 Toluca 贏得墨西哥盃。"
     },
     "homeTeam": {
-      "en": "Necaxa list Estadio Victoria as a home venue in the Liga MX.",
-      "zh": "內卡沙在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Necaxa's home saw them win second-tier titles on the way back to the top flight.",
+      "zh": "這是 Necaxa 的主場。球隊在次級聯賽期間也在此升級奪冠，球場見證了重返頂級的過程。"
     },
     "visiting": {
-      "en": "The ground is in Aguascalientes City.",
-      "zh": "球場位於阿瓜斯卡連特斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the central Héroes neighbourhood facing the Alberto Romo Chávez ballpark; Victoria is a beer brand naming.",
+      "zh": "阿瓜斯卡維多利亞體育場位於阿瓜斯卡連特斯市中心的 Héroes 社區，對面是歷史悠久的 Alberto Romo Chávez 棒球場。名稱來自啤酒品牌 Victoria 的冠名。"
     }
   },
   "nameZh": "阿瓜斯卡維多利亞體育場",
-  "nameZhAliases": [
-    "阿瓜斯卡維多利亞"
-  ]
+  "nameZhAliases": []
 }

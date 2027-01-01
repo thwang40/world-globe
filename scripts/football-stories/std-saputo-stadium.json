@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Saputo Stadium (https://en.wikipedia.org/wiki/Saputo_Stadium)",
+      "text": "Opened 21 May 2008 on the former practice track site of the 1976 Olympics",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
-      "text": "Opened 2008",
+      "text": "Cost CA$17 million, with CA$7.5 million from the Saputo family",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
-      "text": "Capacity 19619",
+      "text": "Expanded from 13,034 to about 20,000; first match after expansion 16 June 2012 against Seattle",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
-      "text": "Home: CF Montréal",
+      "text": "Rocco Placentino scored the Impact's first goal there on 13 June 2008",
+      "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
+    },
+    {
+      "text": "Hosted two Canada World Cup qualifiers in the 2010 cycle",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Saputo Stadium opened in 2008 in Mercier–Hochelaga-Maisonneuve.",
-      "zh": "薩普託體育場於2008年在蒙特利爾啟用，是MLS常用比賽場地。公開資料登錄足球容量約19,619席。"
+      "en": "It opened on 21 May 2008 on the former practice track of the 1976 Olympics. Of the CA$17 million cost, the Saputo family paid CA$7.5 million and the rest was financed over 25 years.",
+      "zh": "薩普託體育場2008年5月21日啟用，建在1976年蒙特婁奧運的練習田徑場舊址。興建費1,700萬加幣，其中750萬由 Saputo 家族出資，其餘以25年期融資。"
     },
     "architecture": {
-      "en": "Saputo Stadium lists about 19,619 seats for football.",
-      "zh": "薩普託體育場設有足球用草皮與環繞看台，登錄容量約19,619席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The open soccer-specific ground first held 13,034. Provincial funding expanded it to 19,619 for MLS, and its east side looks toward the inclined tower of the Olympic Stadium.",
+      "zh": "專為足球設計的開放式球場，最初容納13,034人。為迎接球隊升上 MLS，在魁北克省政府資助下擴建至約19,619人，東側可望見奧林匹克體育場的傾斜塔。"
     },
     "moments": {
-      "en": "Saputo Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "薩普託體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Rocco Placentino scored the club's first goal here against Charleston on 13 June 2008. The first match in the enlarged ground was against Seattle on 16 June 2012.",
+      "zh": "2008年6月13日 Rocco Placentino 對 Charleston Battery 踢進球隊在此的首球。擴建後首戰是2012年6月16日迎戰西雅圖海灣者。"
     },
     "homeTeam": {
-      "en": "CF Montréal list Saputo Stadium as a home venue in the MLS.",
-      "zh": "蒙特利爾在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "CF Montréal, formerly the Impact, play and base their administration here. Canada also played two 2010 World Cup qualifiers at the ground.",
+      "zh": "CF Montréal（前身 Montreal Impact）以此為主場，球場也是俱樂部的行政據點。加拿大男足曾在此舉行兩場2010年世界盃資格賽。"
     },
     "visiting": {
-      "en": "The ground is in Mercier–Hochelaga-Maisonneuve.",
-      "zh": "球場位於蒙特利爾，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is inside Olympic Park in Mercier–Hochelaga-Maisonneuve. Some competitions call it Stade de Montréal because of advertising rules, so you may see either name.",
+      "zh": "球場位於蒙特婁 Mercier–Hochelaga-Maisonneuve 區的奧林匹克公園內。北美賽事因廣告規定有時改稱 Stade de Montréal，查票時兩個名稱都可能出現。"
     }
   },
   "nameZh": "薩普託體育場",
-  "nameZhAliases": [
-    "薩普託"
-  ]
+  "nameZhAliases": []
 }

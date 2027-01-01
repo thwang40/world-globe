@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Bank of America Stadium (https://en.wikipedia.org/wiki/Bank_of_America_Stadium)",
+      "text": "Opened in 1996 as Ericsson Stadium; renamed after Bank of America bought naming rights in 2004",
       "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
     },
     {
-      "text": "Opened 1996",
+      "text": "Home of the Carolina Panthers and Charlotte FC, which began MLS play in 2022",
       "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
     },
     {
-      "text": "Capacity 73778",
+      "text": "Located in Uptown Charlotte",
       "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
     },
     {
-      "text": "Home: Charlotte FC",
+      "text": "Renovations were completed before Charlotte FC's first season in 2022",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
+    },
+    {
+      "text": "A 2025 Club World Cup match between Benfica and Chelsea was suspended for storms",
       "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Bank of America Stadium opened in 1996 in Charlotte.",
-      "zh": "美國銀行體育場於1996年在夏洛特啟用，是MLS常用比賽場地。公開資料登錄足球容量約73,778席。"
+      "en": "It opened in 1996 as Ericsson Stadium, built for the NFL's Carolina Panthers, and took its current name when Bank of America bought the rights in 2004. Charlotte's MLS franchise, awarded in 2019, chose to play here.",
+      "zh": "球場1996年啟用，原名 Ericsson Stadium，最初是為 NFL 的 Carolina Panthers 打造。2004年美國銀行取得冠名權後改用現名；夏洛特2019年獲得 MLS 擴充球隊資格，決定沿用本場。"
     },
     "architecture": {
-      "en": "Bank of America Stadium lists about 73,778 seats for football.",
-      "zh": "美國銀行體育場設有足球用草皮與環繞看台，登錄容量約73,778席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The open bowl has been compared with the Los Angeles Coliseum and Soldier Field, and its three main entrances use Panthers black, blue and silver. It lacks a retractable roof and open concourses.",
+      "zh": "開放式碗型結構常被拿來與洛杉磯紀念體育場和軍人球場比較，三座主要入口融入 Panthers 的黑、藍、銀配色。缺點是沒有開合屋頂與開放式迴廊。"
     },
     "moments": {
-      "en": "Bank of America Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "美國銀行體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "A 2025 Club World Cup last-16 tie between Benfica and Chelsea was halted in the 86th minute as storms approached. As an open-air ground it is exposed to severe weather.",
+      "zh": "2025年世界俱樂部盃16強賽，本菲卡對切爾西在第86分鐘因雷暴逼近暫停。作為露天球場，極端天氣不時影響賽事。"
     },
     "homeTeam": {
-      "en": "Charlotte FC list Bank of America Stadium as a home venue in the MLS.",
-      "zh": "夏洛特在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Charlotte FC have played here since their first MLS season in 2022, after renovations for soccer. The Panthers use it as home and headquarters.",
+      "zh": "Charlotte FC 自2022年首個 MLS 球季起在此比賽，球季前球場已完成配合足球的整修。NFL 黑豹隊同時以此為主場與總部。"
     },
     "visiting": {
-      "en": "The ground is in Charlotte.",
-      "zh": "球場位於夏洛特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in Uptown Charlotte, the city's central business district.",
+      "zh": "美國銀行體育場位於夏洛特市中心的 Uptown 區。比賽日市中心人潮集中，建議事先確認入口與停車或大眾運輸安排。"
     }
   },
   "nameZh": "美國銀行體育場",
-  "nameZhAliases": [
-    "美國銀行"
-  ]
+  "nameZhAliases": []
 }

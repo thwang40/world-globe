@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Inter.co Stadium (https://en.wikipedia.org/wiki/Inter&Co_Stadium)",
+      "text": "Opened 5 March 2017 with Orlando City beating New York City FC 1–0, goal by Cyle Larin",
       "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
     },
     {
-      "text": "Opened 2017",
+      "text": "Located on West Church Street in Parramore",
       "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
     },
     {
-      "text": "Capacity 25500",
+      "text": "Designed with Populous from 2014",
       "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
     },
     {
-      "text": "Home: Orlando City SC",
+      "text": "Safe-standing supporters section known as The Wall",
+      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+    },
+    {
+      "text": "Home of Orlando City SC and Orlando Pride",
       "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Inter.co Stadium opened in 2017 in Orlando.",
-      "zh": "Inter&Co體育場於2017年在奧蘭多啟用，是MLS常用比賽場地。公開資料登錄足球容量約25,500席。"
+      "en": "Orlando City joined MLS in 2015, with a 2013 tourism-tax vote completing stadium funding. On 5 March 2017 Cyle Larin scored the first goal in a 1–0 win over New York City before 25,550.",
+      "zh": "奧蘭多城2015年加入 MLS，球場部分經費來自市府2013年通過的觀光稅。2017年3月5日啟用戰以1比0擊敗紐約城，Cyle Larin 踢進球場首球，觀眾25,550人。"
     },
     "architecture": {
-      "en": "Inter.co Stadium lists about 25,500 seats for football.",
-      "zh": "Inter&Co體育場設有足球用草皮與環繞看台，登錄容量約25,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Design with Populous began in 2014 for a ground of about 25,500. The south supporters' end has rails instead of seats and is known as The Wall.",
+      "zh": "與 Populous 自2014年展開設計，容量約25,500人。南端球迷區不設座椅，僅以欄杆提供安全站席，被稱為 The Wall。"
     },
     "moments": {
-      "en": "Inter.co Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "Inter&Co體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "In an Open Cup semi-final NYCFC chose the end away from the home fans for penalties, and The Wall ran around the ground to follow, a moment dubbed the Running of The Wall.",
+      "zh": "一場公開盃準決賽中，紐約城贏得擲幣後選擇在遠離主隊球迷的空看臺前踢點球，主隊球迷整區奔往另一端，這一幕被稱為「The Running of The Wall」。"
     },
     "homeTeam": {
-      "en": "Orlando City SC list Inter.co Stadium as a home venue in the MLS.",
-      "zh": "奧蘭多城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Orlando City and the Pride play here, and both US national teams have visited.",
+      "zh": "這是 Orlando City SC 與女足 Orlando Pride 的主場，美國男女足國家隊也曾在此比賽。"
     },
     "visiting": {
-      "en": "The ground is in Orlando.",
-      "zh": "球場位於奧蘭多，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is on West Church Street in Parramore, just west of downtown Orlando.",
+      "zh": "Inter&Co體育場位於奧蘭多市中心西側 Parramore 社區的 West Church Street。部分資料仍用舊冠名，請以現名 Inter&Co 查詢。"
     }
   },
   "nameZh": "Inter&Co體育場",
-  "nameZhAliases": [
-    "Inter&Co"
-  ]
+  "nameZhAliases": []
 }

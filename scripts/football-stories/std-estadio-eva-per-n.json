@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-estadio-eva-per-n",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
+    "https://en.wikipedia.org/wiki/Estadio_Eva_Perón",
+    "https://es.wikipedia.org/wiki/Estadio_Eva_Perón"
   ],
   "claims": [
     {
-      "text": "Estadio Eva Perón (https://en.wikipedia.org/wiki/Estadio_Eva_Perón)",
+      "text": "Inaugurated 9 July 1951 after three years of construction",
       "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
     },
     {
-      "text": "Opened 1951",
+      "text": "Eva Duarte lived in Junín from 1930 to 1934",
       "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
     },
     {
-      "text": "Capacity 23000",
+      "text": "Use of political names was banned after 1955; Eva Perón name restored in 2009",
       "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
     },
     {
-      "text": "Home: Sarmiento (J)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Eva_Perón"
+      "text": "South end stand opened 2016, bringing capacity to about 23,000",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Eva_Perón"
+    },
+    {
+      "text": "Located at Arias and Necochea streets",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Eva_Perón"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Eva Perón opened in 1951 in Junín.",
-      "zh": "伊娃·貝隆球場——Estadio Eva Perón於1951年在胡寧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約23,000席。"
+      "en": "Built over three years, it was inaugurated on 9 July 1951 and named for Eva Perón, who had lived in Junín. After 1955 political names were banned and her bust and lettering removed, until the name returned in 2009.",
+      "zh": "球場歷時三年興建，1951年7月9日啟用，命名紀念曾在胡寧生活的裴隆夫人 Eva Perón。1955年政變後禁止使用政治人物名稱，半身像與題字遭移除，直到2009年才恢復原名。"
     },
     "architecture": {
-      "en": "Estadio Eva Perón lists about 23,000 seats for football.",
-      "zh": "Estadio Eva Perón設有足球用草皮與環繞看台，登錄容量約23,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "It opened with a covered stand, side stands and a terrace on Paso street. Open seating followed, a stand on Arias street came in 2009 and the south end in 2016 took capacity to about 23,000.",
+      "zh": "啟用時設有頂座席、兩側看臺與 Paso 街站席。其後陸續加設露天座席，2009年在 Arias 街增建新看臺，2016年南端看臺落成後容量約23,000人。"
     },
     "moments": {
-      "en": "Estadio Eva Perón hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Eva Perón依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Uruguay played here in 1980 while preparing for the Mundialito, which they went on to win. The original bust of Eva Perón has never been found.",
+      "zh": "1980年烏拉圭國家隊為「世界冠軍金盃」備戰時曾在此出賽，三個月後他們贏得該賽事。當年那座被拆除的半身像至今下落不明。"
     },
     "homeTeam": {
-      "en": "Sarmiento (J) list Estadio Eva Perón as a home venue in the Liga Profesional.",
-      "zh": "沙米恩圖在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Sarmiento own the ground, regarded as the largest club-owned stadium in the interior of Buenos Aires province.",
+      "zh": "Sarmiento 擁有球場。它被俱樂部視為布宜諾斯艾利斯省內陸最大的球會自有球場。"
     },
     "visiting": {
-      "en": "The ground is in Junín.",
-      "zh": "球場位於胡寧，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Arias and Necochea streets in Junín, a city in the north-west of Buenos Aires province.",
+      "zh": "伊娃·貝隆球場位於胡寧市的 Arias 街與 Necochea 街口。胡寧是布宜諾斯艾利斯省西北部城市，從首都前往屬跨城行程。"
     }
   },
   "nameZh": "伊娃·貝隆球場",
-  "nameZhAliases": [
-    "伊娃·貝隆",
-    "伊娃",
-    "貝隆球場"
-  ]
+  "nameZhAliases": []
 }

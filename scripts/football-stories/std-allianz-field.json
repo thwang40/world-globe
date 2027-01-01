@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Allianz Field (https://en.wikipedia.org/wiki/Allianz_Field)",
+      "text": "Opened 13 April 2019 with Minnesota United hosting New York City FC",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     },
     {
-      "text": "Opened 2019",
+      "text": "Designed by Populous and built by Mortenson; privately financed at $200 million",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     },
     {
-      "text": "Capacity 19400",
+      "text": "Site partly a former Metro Transit bus barn demolished in 2002",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     },
     {
-      "text": "Home: Minnesota United FC",
+      "text": "Safe-standing Wonderwall for 2,920 supporters behind the south goal",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Field"
+    },
+    {
+      "text": "Served by Snelling Avenue station on the Green Line and the A Line",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "Allianz Field opened in 2019 in Saint Paul.",
-      "zh": "明尼蘇達安聯球場——安聯體育場 (美國)於2019年在聖保羅啟用，是MLS常用比賽場地。公開資料登錄足球容量約19,400席。"
+      "en": "In October 2015 Minnesota United announced a ground on a former Saint Paul bus barn site, privately financed at $200 million. It was finished in February 2019 and opened against New York City FC on 13 April.",
+      "zh": "明尼蘇達聯在2015年10月宣布於聖保羅舊公車調度場用地建場，民間出資約2億美元。球場2019年2月完工，4月13日首戰迎戰紐約城。"
     },
     "architecture": {
-      "en": "Allianz Field lists about 19,400 seats for football.",
-      "zh": "安聯體育場 (美國)設有足球用草皮與環繞看台，登錄容量約19,400席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Populous designed and Mortenson built the ground of about 19,400. Behind the south goal is the 2,920-place safe-standing Wonderwall, named for the club's unofficial anthem.",
+      "zh": "Populous 設計、Mortenson 承建，容量約19,400人。南端球門後是可容2,920人的安全站席「Wonderwall」，取名自球隊非官方隊歌。"
     },
     "moments": {
-      "en": "Allianz Field hosts MLS fixtures per the league schedule.",
-      "zh": "安聯體育場 (美國)依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The north end has the Brew Hall brewpub and a manual scoreboard and 90-minute clock modelled on those at the club's old Blaine home.",
+      "zh": "北端設有啤酒餐廳 Brew Hall，以及仿照舊主場樣式的手動計分板與90分鐘時鐘，把球隊在 Blaine 時期的記憶帶進新家。"
     },
     "homeTeam": {
-      "en": "Minnesota United FC list Allianz Field as a home venue in the MLS.",
-      "zh": "明尼蘇達聯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Minnesota United moved in during their third MLS season. With fewer than 1,000 parking spaces, it relies on transit and shuttles.",
+      "zh": "球場是 Minnesota United FC 的主場，球隊在 MLS 第三季搬入。停車位不足一千個，主要仰賴大眾運輸與場外接駁。"
     },
     "visiting": {
-      "en": "The ground is in Saint Paul.",
-      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Near I-94 and Snelling Avenue, it is served by the Green Line's Snelling Avenue station and the A Line rapid bus.",
+      "zh": "明尼蘇達安聯球場位於 I-94 公路與 Snelling 大道附近。可搭 Metro 綠線輕軌至 Snelling Avenue 站，或利用 A 線快速公車。"
     }
   },
   "nameZh": "明尼蘇達安聯球場",
-  "nameZhAliases": [
-    "明尼蘇達安聯"
-  ]
+  "nameZhAliases": []
 }

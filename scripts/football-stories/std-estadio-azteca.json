@@ -1,60 +1,66 @@
 {
   "stadiumId": "std-estadio-azteca",
-  "nameZh": "班諾特球場",
-  "nameZhAliases": [
-    "阿茲特克球場",
-    "班諾特"
-  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Azteca",
-    "https://apnews.com/article/azteca-stadium-banorte-2026-world-cup-d7366075d1e58a40499e5cbdc9f024f8"
+    "https://en.wikipedia.org/wiki/Estadio_Azteca"
   ],
   "claims": [
     {
-      "text": "Opened in 1966 in Mexico City as Estadio Azteca",
+      "text": "Designed by Pedro Ramírez Vázquez and Rafael Mijares Alcérreca; ground broken 1961",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     },
     {
-      "text": "Renamed Estadio Banorte on 14 March 2025 under a naming-rights and modernization deal with Banorte and Grupo Ollamani",
-      "url": "https://apnews.com/article/azteca-stadium-banorte-2026-world-cup-d7366075d1e58a40499e5cbdc9f024f8"
-    },
-    {
-      "text": "Listed football capacity about 87,523",
+      "text": "Inaugurated 29 May 1966, América 2–2 Torino, first goal by Arlindo dos Santos",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     },
     {
-      "text": "Club América list the ground as a Liga MX home venue",
+      "text": "Hosted the 1970 and 1986 World Cup finals and the 1986 England quarter-final with Maradona's two goals",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     },
     {
-      "text": "Hosted men's World Cup finals in 1970 and 1986 and is set to host the 2026 World Cup opener",
+      "text": "Closed May 2024 for renovation and reopened 28 March 2026 against Portugal",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     },
     {
-      "text": "FIFA World Cup matches at the venue are expected to use the Azteca name under FIFA sponsorship rules",
-      "url": "https://www.espn.com/soccer/story/_/id/44253209/estadio-azteca-banorte-new-name-world-cup-2026-remodel"
+      "text": "Opening match of the 2026 World Cup on 11 June 2026: Mexico 2–0 South Africa",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "Officially Estadio Banorte after a March 2025 naming deal; capacity 87,523 at 2,241 m",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "Official home of Club América and the Mexico national team",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "Served by Estadio Azteca light rail station from Tasqueña",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Azteca opened in 1966 in Mexico City. On 14 March 2025 it was rebranded Estadio Banorte after Banorte and Grupo Ollamani agreed naming rights tied to stadium modernization financing.",
-      "zh": "球場1966年在墨西哥城啟用，長期稱為阿茲特克球場。2025年3月14日起因班諾特銀行與奧拉馬尼集團的冠名與融資協議，官方名稱改為班諾特球場。"
+      "en": "Planned around Mexico's 1968 Olympics, it was begun in 1961 and opened on 29 May 1966 with América drawing 2–2 with Torino, President Díaz Ordaz taking the kick-off. It staged the 1968 Olympic football final and the 1970 and 1986 World Cup finals. Closed for major works in May 2024, it reopened on 28 March 2026 against Portugal ahead of a third World Cup.",
+      "zh": "墨西哥取得1968年奧運主辦權前後推動建場，班諾特球場（原名阿茲特克球場）1961年動工，1966年5月29日啟用，美洲隊與義大利都靈以2比2踢平，總統 Díaz Ordaz 主持開球。1968年奧運足球決賽在此舉行，之後1970與1986年兩屆世界盃決賽也落在這裡。球場2024年5月關閉大修，2026年3月28日以墨西哥對葡萄牙的友誼賽重新開放，同年6月再度承辦世界盃。"
     },
     "architecture": {
-      "en": "Estadio Banorte lists about 87,523 seats for football, making it one of the largest club grounds in the Americas.",
-      "zh": "班諾特球場足球賽事登錄約87,523席，是美洲規模最大的足球場之一；現代化工程持續更新設施。"
+      "en": "Pedro Ramírez Vázquez and Rafael Mijares Alcérreca designed the vast bowl nicknamed the Colossus of Santa Úrsula. In Coyoacán at 2,241 metres, it holds 87,523, the most in Latin America. Works before 2026 renewed seats, screens, façade, lighting and dressing rooms and laid hybrid turf.",
+      "zh": "建築師 Pedro Ramírez Vázquez 與 Rafael Mijares Alcérreca 設計，巨大的碗型看臺讓它得到「聖烏蘇拉巨人」的別名。球場位於 Coyoacán 區，海拔約2,241公尺，容量87,523人，是拉丁美洲最大的球場。2026年前的工程更換座椅與螢幕、鋪設混合草皮，並整修立面、照明與更衣室。"
     },
     "moments": {
-      "en": "It hosted the 1970 and 1986 men's World Cup finals and is scheduled for the opening match of the 2026 World Cup. FIFA tournaments are expected to use the historic Azteca branding despite the commercial rename.",
-      "zh": "這裡曾舉行1970與1986年男子世界盃決賽，並將承辦2026年世界盃開幕戰。國際足總賽事期間仍可能沿用阿茲特克球場名稱。"
+      "en": "In 1970 Italy beat West Germany 4–3 in the Game of the Century, and Pelé's Brazil won the final 4–1. In 1986 Maradona scored the Hand of God and Goal of the Century against England before Argentina beat West Germany 3–2 in the final. Mexico's 2–0 win over South Africa on 11 June 2026 made it the first stadium used at three men's World Cups.",
+      "zh": "1970年世界盃義大利以4比3在延長賽擊敗西德，被稱為「世紀之戰」，決賽則由貝利領軍的巴西4比1勝義大利。1986年八強戰馬拉度納連進「上帝之手」與「世紀進球」，阿根廷之後在決賽3比2擊敗西德。2026年6月11日揭幕戰，墨西哥2比0擊敗南非，使它成為首座承辦三屆男子世界盃的球場。"
     },
     "homeTeam": {
-      "en": "Club América and other Liga MX sides have staged home matches here across the stadium's history.",
-      "zh": "美洲足球俱樂部與其他墨超球隊長期在此出賽；賽季主場安排以聯賽與球會公告為準。"
+      "en": "Club América are the principal tenants and Mexico's national team treat it as home; Cruz Azul moved in temporarily from 2018. Televisa owns it, Banorte bought naming rights in 2025, and it was Mexico City Stadium during the 2026 World Cup.",
+      "zh": "美洲隊是球場的主要主隊，墨西哥國家隊也以此為官方主場。藍十字自2018年起因舊球場拆除而暫遷至此。球場由 Televisa 持有，2025年由銀行 Banorte 取得冠名，世界盃期間改稱墨西哥城球場。"
     },
     "visiting": {
-      "en": "The ground is in southern Mexico City on the historic Azteca site.",
-      "zh": "班諾特球場位於墨西哥城南部的阿茲特克園區，建議搭乘大眾運輸前往，賽日宜提早出發。"
+      "en": "Take the light rail from Tasqueña Metro to Estadio Azteca station; buses call at the CETRAM Huipulco hub and a bikeway serves the area.",
+      "zh": "可由地鐵 Tasqueña 站轉乘輕軌至 Estadio Azteca 站下車，附近的 CETRAM Huipulco 轉運站也有市區公車，另有 La Gran Tenochtitlán 自行車道。高海拔地區步行上看臺較費力，建議提早抵達。"
     }
-  }
+  },
+  "nameZh": "班諾特球場",
+  "nameZhAliases": [
+    "阿茲特克球場"
+  ]
 }

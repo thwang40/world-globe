@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Energizer Park (https://en.wikipedia.org/wiki/Energizer_Park)",
+      "text": "Completed in November 2022 ahead of the 2023 MLS season",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     },
     {
-      "text": "Opened 2022",
+      "text": "Soccer-specific stadium next to Union Station in Downtown West, St. Louis",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     },
     {
-      "text": "Capacity 22500",
+      "text": "Names: Centene Stadium, then CityPark, then Energizer Park from 2025",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     },
     {
-      "text": "Home: St. Louis City SC",
+      "text": "Supporters' section holds more than 3,000 standing spectators",
+      "url": "https://en.wikipedia.org/wiki/Energizer_Park"
+    },
+    {
+      "text": "Will host eight matches at the 2028 Summer Olympics",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Energizer Park opened in 2022 in Philadelphia.",
-      "zh": "勁量公園球場於2022年在費城啟用，是MLS常用比賽場地。公開資料登錄足球容量約22,500席。"
+      "en": "St. Louis's MLS bid went through a public-funding fight before the MLS 4 The Lou group proposed this site by Union Station in 2018. It was completed in November 2022 for the 2023 season.",
+      "zh": "聖路易爭取 MLS 球隊歷經公共補助爭議，2018年「MLS 4 The Lou」提出在 Union Station 旁建場的新方案。球場2022年11月完工，2023年球季啟用。"
     },
     "architecture": {
-      "en": "Energizer Park lists about 22,500 seats for football.",
-      "zh": "勁量公園球場設有足球用草皮與環繞看台，登錄容量約22,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The roughly 22,500-capacity ground has standing room for more than 3,000 supporters, three capo stands, a 257-foot tifo rig and a drum platform.",
+      "zh": "專業足球場容量約22,500人，球迷區可容超過3,000名站立觀眾，設有三座帶動席、長約78公尺的大型旗幟懸掛系統與鼓手平臺。"
     },
     "moments": {
-      "en": "Energizer Park hosts MLS fixtures per the league schedule.",
-      "zh": "勁量公園球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Announced as Centene Stadium, it became CityPark that year and Energizer Park from 2025. Eight 2028 Olympic football matches will be the city's first Olympic competition.",
+      "zh": "冠名原為 Centene Stadium，同年解約後改稱 CityPark，2025年起定名 Energizer Park。2028年奧運將在此舉行八場足球賽，是聖路易首次舉辦奧運賽事。"
     },
     "homeTeam": {
-      "en": "St. Louis City SC list Energizer Park as a home venue in the MLS.",
-      "zh": "聖路易城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "St. Louis City SC and their second team play here.",
+      "zh": "St. Louis City SC 是主場球隊，其二隊 City 2 也在此出賽。"
     },
     "visiting": {
-      "en": "The ground is in Philadelphia.",
-      "zh": "球場位於費城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is next to Union Station in the Downtown West neighbourhood.",
+      "zh": "勁量公園球場位於聖路易市中心西側 Downtown West，緊鄰歷史建築 Union Station，從市區前往相當方便。"
     }
   },
   "nameZh": "勁量公園球場",
-  "nameZhAliases": [
-    "勁量公園"
-  ]
+  "nameZhAliases": []
 }

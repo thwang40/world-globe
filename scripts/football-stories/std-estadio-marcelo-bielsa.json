@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-estadio-marcelo-bielsa",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa",
     "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
   ],
   "claims": [
     {
-      "text": "Estadio Marcelo Bielsa (https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa)",
+      "text": "Inaugurated 23 July 1911 in Parque de la Independencia",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+    },
+    {
+      "text": "First expansion with an iron and wood stand on 9 July 1918",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+    },
+    {
+      "text": "First cement, roofed western stand opened 26 May 1929",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     },
     {
-      "text": "Opened 1911",
+      "text": "Officially named for Marcelo Bielsa on 22 December 2009",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     },
     {
-      "text": "Capacity 49000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
-    },
-    {
-      "text": "Home: Newell's Old Boys",
+      "text": "Capacity 49,000; popularly El Coloso del Parque",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Marcelo Bielsa opened in 1911 in Rosario.",
-      "zh": "馬塞洛·貝爾薩球場——Estadio Marcelo Bielsa於1911年在羅薩裡奧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,000席。"
+      "en": "Newell's inaugurated the ground in Parque de la Independencia on 23 July 1911 and added an iron and timber stand in 1918. A roofed cement west stand followed in 1929, and concrete stands completed the bowl in 1971–73.",
+      "zh": "紐維爾老男孩在1911年7月23日啟用獨立公園內的球場，1918年增建第一座鐵木看臺。1929年5月西側有頂水泥看臺落成，1971至1973年間再以水泥看臺完成整體結構。"
     },
     "architecture": {
-      "en": "Estadio Marcelo Bielsa lists about 49,000 seats for football.",
-      "zh": "Estadio Marcelo Bielsa設有足球用草皮與環繞看台，登錄容量約49,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Large new stands in the 1990s earned it the name Coloso del Parque. Capacity is now 49,000, with further work carried out in 2025.",
+      "zh": "1990年代南北側陸續改建為大型雙層看臺，讓球場得到「公園巨人」的稱號。現今容量49,000人，2025年仍持續整修。"
     },
     "moments": {
-      "en": "Estadio Marcelo Bielsa hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Marcelo Bielsa依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It was a venue for the 2001 FIFA World Youth Championship in Argentina. Stands honour figures including Diego Maradona, Gerardo Martino, Maxi Rodríguez and, from 2025, Lionel Messi.",
+      "zh": "球場是2001年阿根廷世界青年足球錦標賽的場地之一。各看臺以球會人物命名，包括馬拉度納、Gerardo Martino、Maxi Rodríguez，2025年又加上梅西。"
     },
     "homeTeam": {
-      "en": "Newell's Old Boys list Estadio Marcelo Bielsa as a home venue in the Liga Profesional.",
-      "zh": "紐維爾老男孩在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Newell's Old Boys went without an official name until 22 December 2009, when they chose former player and coach Marcelo Bielsa.",
+      "zh": "這是紐維爾老男孩的主場。球場長年沒有正式名稱，直到2009年12月22日才以前球員兼教練 Marcelo Bielsa 命名。"
     },
     "visiting": {
-      "en": "The ground is in Rosario.",
-      "zh": "球場位於羅薩裡奧，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It stands inside Parque de la Independencia, one of Rosario's main parks.",
+      "zh": "馬塞洛·貝爾薩球場位於羅薩里奧市中心一帶的獨立公園內，公園本身是城市的重要綠地，可步行穿越前往看臺。"
     }
   },
   "nameZh": "馬塞洛·貝爾薩球場",
-  "nameZhAliases": [
-    "馬塞洛·貝爾薩",
-    "馬塞洛",
-    "貝爾薩球場"
-  ]
+  "nameZhAliases": []
 }

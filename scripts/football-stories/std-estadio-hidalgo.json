@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-hidalgo",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Hidalgo",
     "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
   ],
   "claims": [
     {
-      "text": "Estadio Hidalgo (https://en.wikipedia.org/wiki/Estadio_Hidalgo)",
+      "text": "Inaugurated 14 February 1993 with Pachuca losing 2–0 to Pumas",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Hidalgo"
+    },
+    {
+      "text": "Under Grupo Pachuca administration since 1999",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Hidalgo"
+    },
+    {
+      "text": "Reopened after remodelling on 1 August 2004, with Pelé present",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "Opened 1993",
+      "text": "Hosted nine matches at the 2011 U-17 World Cup",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "Capacity 30000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
-    },
-    {
-      "text": "Home: Pachuca",
+      "text": "Named after Miguel Hidalgo; nicknamed El Huracán",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Hidalgo opened in 1993 in Pachuca.",
-      "zh": "伊達爾戈球場——Estadio Hidalgo於1993年在帕丘卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
+      "en": "Pachuca moved from the old Revolución Mexicana ground for its opening on 14 February 1993, losing 2–0 to Pumas. Grupo Pachuca has run and maintained it under a 1999 agreement.",
+      "zh": "球場1993年2月14日啟用，Pachuca 由舊的 Revolución Mexicana 球場遷入，首戰0比2不敵普馬斯。1999年起以借用契約交由 Grupo Pachuca 管理並負責維護改建。"
     },
     "architecture": {
-      "en": "Estadio Hidalgo lists about 30,000 seats for football.",
-      "zh": "Estadio Hidalgo設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "After modernisation it reopened on 1 August 2004 with a 2–1 win over Pumas, with Pelé attending.",
+      "zh": "經現代化改建後於2004年8月1日重新開放，同樣對普馬斯，Pachuca 以2比1獲勝，球王貝利受邀出席。"
     },
     "moments": {
-      "en": "Estadio Hidalgo hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Hidalgo依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It held nine matches of the 2011 U-17 World Cup, including Mexico's wins over Panama and France, and has seen many Pachuca league and CONCACAF titles.",
+      "zh": "2011年世界少年錦標賽在此踢九場，墨西哥U17在這裡先後擊敗巴拿馬與法國。球場也見證 Pachuca 多座聯賽與中北美冠軍。"
     },
     "homeTeam": {
-      "en": "Pachuca list Estadio Hidalgo as a home venue in the Liga MX.",
-      "zh": "帕丘卡在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Pachuca's men and women play here. Their dominance at home earned the ground the nickname The Hurricane.",
+      "zh": "Pachuca 男女隊以此為主場。球隊黃金時代主場戰力如颶風，球場因此暱稱 El Huracán。"
     },
     "visiting": {
-      "en": "The ground is in Pachuca.",
-      "zh": "球場位於帕丘卡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "In Pachuca, capital of Hidalgo state, it honours independence leader Miguel Hidalgo.",
+      "zh": "伊達爾戈球場位於伊達爾戈州首府帕丘卡，名稱與州名同樣紀念墨西哥獨立之父 Miguel Hidalgo。"
     }
   },
   "nameZh": "伊達爾戈球場",
-  "nameZhAliases": [
-    "伊達爾戈"
-  ]
+  "nameZhAliases": []
 }

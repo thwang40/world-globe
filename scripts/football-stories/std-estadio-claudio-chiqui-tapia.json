@@ -1,53 +1,53 @@
 {
   "stadiumId": "std-estadio-claudio-chiqui-tapia",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia"
+    "https://en.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia",
+    "https://es.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia"
   ],
   "claims": [
     {
-      "text": "Estadio Claudio Chiqui Tapia (https://en.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia)",
+      "text": "Inaugurated in 1916 as Estadio Olavarría y Luna; one of the oldest in Buenos Aires",
       "url": "https://en.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia"
     },
     {
-      "text": "Opened 1916",
+      "text": "Renamed for club president Claudio Fabián Tapia in 2008",
       "url": "https://en.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia"
     },
     {
-      "text": "Capacity 4400",
+      "text": "Wooden stands were replaced by cement around 1970",
       "url": "https://en.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia"
     },
     {
-      "text": "Home: Barracas Central",
+      "text": "Expansion work from mid-2023; ground reopened in July 2025",
       "url": "https://en.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia"
+    },
+    {
+      "text": "Located at Avenida Olavarría and Calle Luna in Barracas",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Claudio_Chiqui_Tapia"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Claudio Chiqui Tapia opened in 1916 in Buenos Aires.",
-      "zh": "克勞迪奧·奇基·塔皮亞球場——Estadio Claudio Chiqui Tapia於1916年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約4,400席。"
+      "en": "Inaugurated in 1916 as Olavarría y Luna, after its street corner, it is among the oldest grounds in Buenos Aires. In 2008 it was renamed for Claudio Tapia, then club president and a former player.",
+      "zh": "球場1916年啟用，原名 Olavarría y Luna，取自所在街口，是布宜諾斯艾利斯市內最古老的球場之一。2008年改名紀念時任會長、曾為球隊球員的 Claudio Tapia。"
     },
     "architecture": {
-      "en": "Estadio Claudio Chiqui Tapia lists about 4,400 seats for football.",
-      "zh": "Estadio Claudio Chiqui Tapia設有足球用草皮與環繞看台，登錄容量約4,400席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Wooden stands lasted until around 1970, when cement replaced them. From mid-2023 old stands were demolished, two side stands built and the pitch renewed with modern drainage.",
+      "zh": "原有的木造看臺一直用到1970年前後才改為水泥結構。2023年中起展開擴建，拆除舊看臺、新建兩座側看臺，並翻新草皮與排水系統。"
     },
     "moments": {
-      "en": "Estadio Claudio Chiqui Tapia hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Claudio Chiqui Tapia依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The enlarged ground reopened in July 2025 with a league match against Independiente Rivadavia, with refurbished dressing rooms.",
+      "zh": "擴建後的球場在2025年7月重新開放，首場為 Barracas Central 對 Independiente Rivadavia 的聯賽。更衣室也在同一階段翻修完成。"
     },
     "homeTeam": {
-      "en": "Barracas Central list Estadio Claudio Chiqui Tapia as a home venue in the Liga Profesional.",
-      "zh": "Barracas Central在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Barracas Central own the ground. Its press and officials' boxes carry the names of former AFA president Julio Grondona and union leader Hugo Moyano.",
+      "zh": "這是 Barracas Central 的自有主場。記者與貴賓包廂分別以前阿根廷足協主席 Julio Grondona 與工會領袖 Hugo Moyano 命名。"
     },
     "visiting": {
-      "en": "The ground is in Buenos Aires.",
-      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It stands where Avenida Olavarría meets Calle Luna in Barracas. A second expansion stage is planned.",
+      "zh": "克勞迪奧·奇基·塔皮亞球場位於布宜諾斯艾利斯 Barracas 區，Olavarría 大道與 Luna 街交會處。俱樂部規劃後續第二階段擴建，看臺配置可能再有變動。"
     }
   },
   "nameZh": "克勞迪奧·奇基·塔皮亞球場",
-  "nameZhAliases": [
-    "克勞迪奧·奇基·塔皮亞",
-    "克勞迪奧",
-    "奇基",
-    "塔皮亞球場"
-  ]
+  "nameZhAliases": []
 }

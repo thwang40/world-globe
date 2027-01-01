@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-arena-do-gr-mio",
   "sources": [
-    "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
+    "https://en.wikipedia.org/wiki/Arena_do_Grêmio",
+    "https://pt.wikipedia.org/wiki/Arena_do_Grêmio"
   ],
   "claims": [
     {
-      "text": "Arena do Grêmio (https://en.wikipedia.org/wiki/Arena_do_Grêmio)",
+      "text": "Inaugurated 8 December 2012, replacing the Estádio Olímpico Monumental",
       "url": "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
     },
     {
-      "text": "Opened 2012",
+      "text": "Design by architecture firm PLARQ; built by OAS",
       "url": "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
     },
     {
-      "text": "Capacity 60540",
+      "text": "Front rows about 10 metres from the pitch, against 40.7 metres at the Olímpico",
+      "url": "https://pt.wikipedia.org/wiki/Arena_do_Grêmio"
+    },
+    {
+      "text": "Hosted five matches of the 2019 Copa América",
       "url": "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
     },
     {
-      "text": "Home: Grêmio",
+      "text": "Capacity 60,540",
       "url": "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena do Grêmio opened in 2012 in Porto Alegre.",
-      "zh": "格雷米奧競技場於2012年在阿雷格里港啟用，是Série A常用比賽場地。公開資料登錄足球容量約60,540席。"
+      "en": "Grêmio concluded that the Estádio Olímpico was costly to maintain, dated and short of parking, and built a new arena with partners. It was inaugurated on 8 December 2012.",
+      "zh": "葛雷米奧評估舊主場 Olímpico Monumental 老舊、維護成本高且停車不足，決定與合作夥伴另建新球場。新球場於2012年12月8日啟用，接替服役多年的舊場。"
     },
     "architecture": {
-      "en": "Arena do Grêmio lists about 60,540 seats for football.",
-      "zh": "格雷米奧競技場設有足球用草皮與環繞看台，登錄容量約60,540席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "PLARQ designed and OAS built the 60,540-capacity stadium. The front seats are about 10 metres from the pitch, compared with 40.7 metres at the old Olímpico.",
+      "zh": "PLARQ 事務所負責設計、OAS 承建，容量60,540人。最靠近場地的看臺距草皮約10公尺，遠近於舊球場的40.7公尺，視野差異十分明顯。"
     },
     "moments": {
-      "en": "Arena do Grêmio hosts Série A fixtures per the league schedule.",
-      "zh": "格雷米奧競技場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Although not a 2014 World Cup venue, it hosted five matches at the 2019 Copa América, including the Chile v Peru semi-final. Brazil's Sisbrace rating system gave it top marks in every category.",
+      "zh": "雖未入選2014年世界盃場地，這裡在2019年美洲盃承辦五場比賽，包括智利對秘魯的準決賽。巴西體育部的球場評鑑系統給予它各項最高評級。"
     },
     "homeTeam": {
-      "en": "Grêmio, Mirassol list Arena do Grêmio as a home venue in the Série A.",
-      "zh": "甘美奧阿雷格里港、米拉索在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "Grêmio are the home side and the arena carries the club's name. It has also become a major concert venue.",
+      "zh": "葛雷米奧在此進行主場賽事，球場名稱直接沿用俱樂部名。啟用後也成為大型演唱會舉辦地。"
     },
     "visiting": {
-      "en": "The ground is in Porto Alegre.",
-      "zh": "球場位於阿雷格里港，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The arena is in the Farrapos and Humaitá area of northern Porto Alegre, well away from the old Olímpico site.",
+      "zh": "格雷米奧競技場位於阿雷格里港北部的 Humaitá、Farrapos 一帶，距舊 Olímpico 球場所在區域有一段距離。第一次造訪的球迷請別依舊地址導航。"
     }
   },
   "nameZh": "格雷米奧競技場",
-  "nameZhAliases": [
-    "格雷米奧"
-  ]
+  "nameZhAliases": []
 }

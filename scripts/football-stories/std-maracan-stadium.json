@@ -1,68 +1,82 @@
 {
   "stadiumId": "std-maracan-stadium",
-  "nameZh": "馬拉卡納球場",
-  "nameZhAliases": [
-    "馬拉卡納",
-    "馬拉卡納球場為",
-    "納社區直呼馬拉卡納"
-  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+    "https://en.wikipedia.org/wiki/Maracanã_Stadium",
+    "https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup)",
+    "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final",
+    "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+    "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Maracan%C3%A3"
   ],
   "claims": [
     {
-      "text": "Built for the 1950 FIFA World Cup and opened on 16 June 1950",
-      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+      "text": "Cornerstone laid 2 August 1948 for the 1950 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Maracanã_Stadium"
     },
     {
-      "text": "Official name honors journalist Mário Filho; widely called Maracanã after the neighbourhood",
-      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+      "text": "Opening match 16 June 1950: Rio all-stars 3–1 São Paulo all-stars, Didi scoring first",
+      "url": "https://en.wikipedia.org/wiki/Maracanã_Stadium"
     },
     {
-      "text": "World Cup final crowd of 199,854 for Brazil v Uruguay on 16 July 1950 is often cited as the stadium's record attendance",
-      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+      "text": "Fully completed in 1965; named in 1966 for journalist Mário Filho",
+      "url": "https://en.wikipedia.org/wiki/Maracanã_Stadium"
     },
     {
-      "text": "Hosted the 2014 FIFA World Cup final and opening of the 2016 Summer Olympics",
-      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+      "text": "16 July 1950: Uruguay beat Brazil 2–1; Friaça, Schiaffino and Ghiggia scored; official crowd 173,850, possibly over 200,000",
+      "url": "https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup)"
     },
     {
-      "text": "Flamengo and Fluminense also play home matches here under the current operating model",
-      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+      "text": "13 July 2014: Germany beat Argentina 1–0, Mario Götze scoring; 74,738 attended",
+      "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final"
     },
     {
-      "text": "MetrôRio Line 2 stops at Maracanã station beside the complex",
-      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+      "text": "Original design team included Waldir Ramos, Raphael Galvão, Oscar Valdetaro and Antônio Dias Carneiro",
+      "url": "https://en.wikipedia.org/wiki/Maracanã_Stadium"
     },
     {
-      "text": "Seating capacity for football was reduced in stages after the 1950 tournament for safety",
-      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+      "text": "2010 rebuild replaced the two-tier bowl with a mainly one-tier bowl and a PTFE-coated membrane roof over 95% of seats",
+      "url": "https://en.wikipedia.org/wiki/Maracanã_Stadium"
     },
     {
-      "text": "The pitch lies in the Maracanã neighbourhood north of central Rio de Janeiro",
-      "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+      "text": "Pelé scored his 1,000th career goal there in 1969; Zico scored 333 goals at the ground",
+      "url": "https://en.wikipedia.org/wiki/Maracanã_Stadium"
+    },
+    {
+      "text": "Brazil won their first men's Olympic football gold there, beating Germany on penalties in 2016",
+      "url": "https://en.wikipedia.org/wiki/Football_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+    },
+    {
+      "text": "Managed by Flamengo and Fluminense; owned by the state of Rio de Janeiro",
+      "url": "https://en.wikipedia.org/wiki/Maracanã_Stadium"
+    },
+    {
+      "text": "Maracanã station (renamed Rei Pelé / Maracanã in March 2026) serves metro Line 2 and suburban trains",
+      "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Maracan%C3%A3"
     }
   ],
   "sections": {
     "history": {
-      "en": "Maracanã was built for the 1950 FIFA World Cup and opened on 16 June 1950. Its formal title honours journalist Mário Filho, but Brazilians usually say Maracanã after the Rio neighbourhood around it.",
-      "zh": "馬拉卡納球場為1950年世界盃而建，1950年6月16日啟用；正式名稱紀念記者馬里奧·菲廖，但人們更常依里約的馬拉卡納社區直呼馬拉卡納。"
+      "en": "Built for the 1950 World Cup, it had its cornerstone laid on 2 August 1948 with under two years to finish, and FIFA sent Italy's Ottorino Barassi to help. Didi scored the first goal in a Rio v São Paulo all-star match on 16 June 1950, while the ground still looked like a building site. On 16 July Brazil needed only a draw for the title and led through Friaça, but Schiaffino and Ghiggia gave Uruguay a 2–1 win remembered as the Maracanazo. The stadium was only finished in full in 1965, and in 1966 it was named for journalist Mário Filho, its great advocate. The World Cup final returned on 13 July 2014, when substitute Mario Götze's extra-time volley gave Germany a 1–0 win over Argentina.",
+      "zh": "馬拉卡納球場為主辦1950年世界盃而建，1948年8月2日奠基，工期不足兩年，國際足總一度派義大利足協主席 Barassi 到場協助。1950年6月16日里約明星隊與聖保羅明星隊的揭幕戰中，Didi 踢進球場首球；當時球場仍像工地，記者席與廁所都尚未備妥。7月16日巴西只需踢平即可奪冠，Friaça 先拔頭籌，烏拉圭卻由 Schiaffino 與 Ghiggia 連進兩球以2比1逆轉，史稱「馬拉卡納打擊」（Maracanazo）。整體工程直到1965年才全部完成，1966年以力主建場的體育記者 Mário Filho 命名。六十四年後的2014年7月13日，世界盃決賽重返此地，替補上場的 Götze 在延長賽破門，德國1比0擊敗阿根廷。"
     },
     "architecture": {
-      "en": "The original bowl was among the largest football venues ever built. Capacity shrank in later rebuilds, but it still towers over the surrounding streets and remains a reference point for Brazilian sport architecture.",
-      "zh": "最初的碗型看台曾是世界最大的足球場之一，多次改建後座位數下降，仍是里約天際線上最醒目的運動建築之一。2014年世界盃前的大修更新了屋頂與媒體設施。"
+      "en": "A team including Waldir Ramos, Raphael Galvão, Oscar Valdetaro and Antônio Dias Carneiro designed the original two-tier bowl, which overtook Hampden Park as the world's largest. A 1992 railing collapse killed three people, all-seating followed, and the stadium was listed as a national landmark in 1998. The rebuild from 2010 replaced the two tiers with a mainly single-tier bowl in yellow, blue and white seats that join the green pitch in Brazil's colours. A PTFE-coated tensioned membrane replaced the concrete roof and covers about 95% of seats.",
+      "zh": "原始方案由 Waldir Ramos、Raphael Galvão、Oscar Valdetaro、Antônio Dias Carneiro 等建築師與工程人員組成的團隊提出，雙層碗型看臺以站席與通用看臺為主，啟用時超越蘇格蘭漢普頓公園成為全球最大足球場。1992年上層看臺欄杆倒塌造成三人死亡，其後球場陸續改為全座席，1998年列為國家級文化資產。2010年起的大改建拆除原有雙層看臺，換成以單層為主的新碗型結構，座椅採黃、藍、白三色，與草皮的綠色組成巴西國旗色系。混凝土舊頂棚則由塗覆鐵氟龍的張拉薄膜屋頂取代，可遮蔽約95%的座位。"
     },
     "moments": {
-      "en": "The 1950 World Cup final between Brazil and Uruguay drew about 199,854 spectators, a figure still quoted as the ground's historic peak. It later held the 2014 World Cup final and the 2016 Olympic opening ceremony.",
-      "zh": "1950年世界盃決賽巴西對烏拉圭約199,854人到場，常被引用為馬拉卡納的歷史高峰。2014年世界盃決賽與2016年奧運開幕式亦在馬拉卡納球場舉行。"
+      "en": "Officially about 174,000 saw the 1950 decider, and possibly more than 200,000, while a 1963 Fla–Flu drew about 194,000. Pelé scored his 1,000th goal here against Vasco da Gama in 1969, and Zico's 333 goals are the ground's record. It staged the 2016 Olympic ceremonies, where Brazil's men won their first football gold by beating Germany on penalties. The 2019 and 2021 Copa América finals and the 2020 and 2023 Libertadores finals were also played here.",
+      "zh": "1950年決勝戰的官方入場人數約17.4萬，實際可能超過二十萬，是足球史上最大規模的觀眾紀錄之一；1963年的 Fla–Flu 德比也吸引約19.4萬人。1969年球王貝利在此踢進生涯第1000球，對手是瓦斯科達伽馬；濟科則在這裡累積333球，是球場進球王。2016年里約奧運開閉幕式在此舉行，巴西男足更經PK大戰擊敗德國，首度奪得奧運金牌。2019與2021年美洲盃決賽，以及2020與2023年南美解放者盃決賽，同樣選在馬拉卡納。"
     },
     "homeTeam": {
-      "en": "Flamengo and Fluminense stage many of their Rio home fixtures at Maracanã under agreements with the stadium operator.",
-      "zh": "弗拉門戈與弗魯米嫩塞在現行營運模式下，多場里約主場賽事都在馬拉卡納球場進行。"
+      "en": "The state of Rio de Janeiro owns the stadium, which Flamengo and Fluminense manage and use as their home. Their Fla–Flu derby is the city's signature fixture, and Botafogo and Vasco da Gama have played major matches here too. Although it honours Mário Filho, everyone calls it the Maracanã, after the local river.",
+      "zh": "球場產權屬里約熱內盧州政府，現由 Flamengo 與 Fluminense 兩家俱樂部共同管理，也是兩隊的主場。兩隊的 Fla–Flu 對決是里約最具代表性的德比，Botafogo 與 Vasco da Gama 的重要比賽亦曾在此舉行。名稱雖紀念記者 Mário Filho，球迷日常仍直接叫它馬拉卡納，這個名字源自流經當地的 Maracanã 河。"
     },
     "visiting": {
-      "en": "MetrôRio Line 2 serves Maracanã station next to the arena. The complex sits in the Maracanã district, a short ride north of Rio's centre.",
-      "zh": "里約捷運2號線馬拉卡納站就在場館旁；馬拉卡納球場位於馬拉卡納區，距市中心僅一段捷運路程。"
+      "en": "In the Maracanã district of Rio's North Zone, the complex also includes the Maracanãzinho arena, used mainly for volleyball. The station now called Rei Pelé / Maracanã, on metro Line 2 and SuperVia suburban rail, is directly opposite. The statue of 1958 World Cup captain Bellini by the entrance ramp is a well-known landmark.",
+      "zh": "球場位於里約北區的 Maracanã 社區，同一園區還有以排球賽事為主的 Maracanãzinho 體育館。地鐵2號線與 SuperVia 通勤鐵路的 Maracanã 站（2026年3月起稱 Rei Pelé / Maracanã）就在球場對面，是賽事日最直接的到達方式。入口坡道旁的1958年世界盃隊長 Bellini 雕像，是球場外著名的地標。"
     }
-  }
+  },
+  "nameZh": "馬拉卡納球場",
+  "nameZhAliases": [
+    "馬拉卡納"
+  ]
 }

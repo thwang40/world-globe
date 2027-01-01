@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-caliente",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Caliente",
     "https://en.wikipedia.org/wiki/Estadio_Caliente"
   ],
   "claims": [
     {
-      "text": "Estadio Caliente (https://en.wikipedia.org/wiki/Estadio_Caliente)",
+      "text": "Inaugurated November 2007 on the former Agua Caliente racetrack",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Caliente"
+    },
+    {
+      "text": "Design led by architect Héctor Troncoso-Parraga",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "Opened 2006",
+      "text": "Owner Jorge Hank Rhon built it to bring professional football to the city",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "Capacity 27333",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
+      "text": "Only Liga MX ground with artificial turf",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "Home: Tijuana",
+      "text": "Located across the Tijuana River from the United States border",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Caliente opened in 2006 in Tijuana.",
-      "zh": "火熱球場——Estadio Caliente於2006年在提華納啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約27,333席。"
+      "en": "Built on the former Agua Caliente racetrack, it was inaugurated in November 2007. Owner Jorge Hank Rhon wanted top-flight football, which required at least 15,000 places.",
+      "zh": "球場建在舊 Agua Caliente 賽馬場，2007年11月啟用。老闆 Jorge Hank Rhon 希望提華納擁有頂級足球隊，而墨西哥足協要求甲級球場至少容納15,000人。"
     },
     "architecture": {
-      "en": "Estadio Caliente lists about 27,333 seats for football.",
-      "zh": "Estadio Caliente設有足球用草皮與環繞看台，登錄容量約27,333席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Héctor Troncoso-Parraga led a phased design that began with about 13,000 places and grew with a north end in 2013. It has artificial turf and a very large screen.",
+      "zh": "建築師 Héctor Troncoso-Parraga 主持設計，分期擴建，初期僅約13,000席，2013年加建北端看臺後持續增加。場地使用人工草皮，並裝有超大型螢幕。"
     },
     "moments": {
-      "en": "Estadio Caliente hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Caliente依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Promotion made it the border city's football focus. It sought U-17 World Cup matches, which went to the Corregidora instead.",
+      "zh": "球隊升上 Liga MX 後，本場成為邊境城市的足球焦點。球場曾爭取承辦世界少年錦標賽，最終由 Corregidora 球場取代。"
     },
     "homeTeam": {
-      "en": "Tijuana list Estadio Caliente as a home venue in the Liga MX.",
-      "zh": "迪祖亞拿在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Club Tijuana, the Xolos, play here, and the Galgos American football team have used it.",
+      "zh": "Club Tijuana（Xolos）以此為主場，球場同時也供美式足球隊 Galgos de Tijuana 使用。"
     },
     "visiting": {
-      "en": "The ground is in Tijuana.",
-      "zh": "球場位於提華納，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is across the Tijuana River from the US border, in the Agua Caliente area.",
+      "zh": "火熱球場位於提華納市區，隔著提華納河就是美墨邊境，Estadio Caliente 名稱來自所在的 Agua Caliente 一帶企業。"
     }
   },
   "nameZh": "火熱球場",
-  "nameZhAliases": [
-    "火熱"
-  ]
+  "nameZhAliases": []
 }

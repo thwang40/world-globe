@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Dick's Sporting Goods Park (https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park)",
+      "text": "Opened in April 2007; Rapids beat D.C. United 2–1 with Herculez Gomez scoring first",
       "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
     },
     {
-      "text": "Opened 2007",
+      "text": "Highest-altitude stadium regularly used in MLS, just over 5,200 feet",
       "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
     },
     {
-      "text": "Capacity 17424",
+      "text": "Hosted the 2007 MLS All-Star Game against Celtic",
       "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
     },
     {
-      "text": "Home: Colorado Rapids",
+      "text": "USA v Costa Rica World Cup qualifier played in a blizzard on 22 March 2013",
+      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    },
+    {
+      "text": "Complex includes youth soccer fields in Commerce City",
       "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Dick's Sporting Goods Park opened in 2007 in Commerce City.",
-      "zh": "迪克體育用品公園於2007年在科默斯城啟用，是MLS常用比賽場地。公開資料登錄足球容量約17,424席。"
+      "en": "The Rapids spent eleven seasons in NFL stadiums before agreeing a project with Commerce City that included youth fields. On 7 April 2007 they opened it with a 2–1 win over D.C. United, Herculez Gomez scoring first.",
+      "zh": "科羅拉多急流前十一季借用 NFL 球場，2004年與 Commerce City 敲定包含青少年球場的開發計畫。2007年4月7日新球場首戰以2比1擊敗華盛頓聯，Herculez Gomez 踢進第一球。"
     },
     "architecture": {
-      "en": "Dick's Sporting Goods Park lists about 17,424 seats for football.",
-      "zh": "迪克體育用品公園設有足球用草皮與環繞看台，登錄容量約17,424席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "At just over 5,200 feet it is the highest ground regularly used in MLS. Surrounding pitches let the complex host crowds well beyond the stadium itself for festivals.",
+      "zh": "專業足球場海拔約1,600公尺，是 MLS 常用場地中最高者。周圍環繞多座開放式足球場，演唱會時整個園區的容納量可遠超過看臺本身。"
     },
     "moments": {
-      "en": "Dick's Sporting Goods Park hosts MLS fixtures per the league schedule.",
-      "zh": "迪克體育用品公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "In its first year the MLS All-Stars beat Celtic here. A United States v Costa Rica World Cup qualifier in March 2013 was played through a blizzard.",
+      "zh": "啟用首年即舉辦 MLS 明星賽，明星隊擊敗蘇格蘭的些爾提克。2013年3月美國對哥斯大黎加的世界盃資格賽在暴風雪中進行，成為經典場面。"
     },
     "homeTeam": {
-      "en": "Colorado Rapids list Dick's Sporting Goods Park as a home venue in the MLS.",
-      "zh": "科羅拉多急流在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "It is the Rapids' third home. Their first playoff match here, on 28 October 2010, was a 1–0 win over Columbus.",
+      "zh": "這是科羅拉多急流的第三個主場。球隊在此的首場季後賽於2010年10月28日舉行，1比0擊敗哥倫布機員。"
     },
     "visiting": {
-      "en": "The ground is in Commerce City.",
-      "zh": "球場位於科默斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The park is in Commerce City, north-east of Denver, and is sometimes called Commerce City Stadium under advertising rules.",
+      "zh": "迪克體育用品公園位於丹佛都會區東北側的 Commerce City。部分北美賽事因廣告規定稱其為 Commerce City Stadium。"
     }
   },
   "nameZh": "迪克體育用品公園",
-  "nameZhAliases": [
-    "迪克體育用品"
-  ]
+  "nameZhAliases": []
 }

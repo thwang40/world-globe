@@ -5,49 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Estadio José María Minella (https://en.wikipedia.org/wiki/Estadio_José_María_Minella)",
+      "text": "Inaugurated 21 May 1978 with a friendly between Mar del Plata and Tandil players",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Opened 1978",
+      "text": "Hosted six 1978 World Cup matches; southernmost stadium to stage a World Cup match",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Capacity 50180",
+      "text": "Venue for the opening and closing ceremonies and football at the 1995 Pan American Games",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Home: Aldosivi",
+      "text": "Named after José María Minella at the suggestion of journalist Mario Trucco; municipally owned",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
+    },
+    {
+      "text": "Hosted Argentina v Denmark for the Artemio Franchi Trophy on 24 February 1993",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio José María Minella opened in 1978 in Mar del Plata.",
-      "zh": "何塞·瑪利亞·米內利亞球場——Estadio José María Minella於1978年在馬德普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,180席。"
+      "en": "Built for the 1978 World Cup from 1975, it was inaugurated on 21 May 1978 with a friendly between sides drawn from Mar del Plata and Tandil. The municipality of General Pueyrredón owns it.",
+      "zh": "球場為1978年阿根廷世界盃而建，工程1975年展開，1978年5月21日以馬德普拉塔與 Tandil 球員組成的兩隊友誼賽揭幕。球場產權屬 General Pueyrredón 市政府。"
     },
     "architecture": {
-      "en": "Estadio José María Minella lists about 50,180 seats for football.",
-      "zh": "Estadio José María Minella設有足球用草皮與環繞看台，登錄容量約50,180席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "It is a large municipal World Cup ground with a roofed grandstand, whose structural condition the city asked the National University of Mar del Plata to assess in 2023.",
+      "zh": "這是為世界盃興建的大型市立球場，其中一側設有頂棚看臺。市政府自2023年起就這座有頂看臺的結構狀況委請大學進行技術評估。"
     },
     "moments": {
-      "en": "Estadio José María Minella hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio José María Minella依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Six matches of the 1978 World Cup were played here, and it remains the southernmost World Cup stadium. It staged Argentina v Denmark for the Artemio Franchi Trophy in 1993 and the ceremonies and football of the 1995 Pan American Games.",
+      "zh": "1978年世界盃在此舉行六場比賽，至今仍是世界盃史上最南端的比賽球場。1993年阿根廷在此與丹麥爭奪 Artemio Franchi 盃，1995年泛美運動會的開閉幕式與足球賽也在這裡。"
     },
     "homeTeam": {
-      "en": "Aldosivi list Estadio José María Minella as a home venue in the Liga Profesional.",
-      "zh": "阿爾多希維在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Aldosivi and local rivals Alvarado use the ground. It honours José María Minella, a Mar del Plata native who played for and coached River Plate, following a proposal by journalist Mario Trucco.",
+      "zh": "Aldosivi 與同城的 Alvarado 使用這座球場舉行主場比賽。球場以出身馬德普拉塔、曾效力河床並執教多年的 José María Minella 命名，提議者是記者 Mario Trucco。"
     },
     "visiting": {
-      "en": "The ground is in Mar del Plata.",
-      "zh": "球場位於馬德普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the seaside city of Mar del Plata. Management passed to Minella Stadium S.A. in August 2025, so check current notices on which stands are open.",
+      "zh": "何塞·瑪利亞·米內利亞球場位於濱海度假城市馬德普拉塔。由於營運管理在2025年8月轉由 Minella Stadium S.A. 負責，觀賽前宜查詢最新的開放看臺與入場公告。"
     }
   },
   "nameZh": "何塞·瑪利亞·米內利亞球場",
-  "nameZhAliases": [
-    "何塞·瑪利亞·米內利亞",
-    "何塞",
-    "瑪利亞",
-    "米內利亞球場"
-  ]
+  "nameZhAliases": []
 }

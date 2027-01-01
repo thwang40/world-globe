@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Sports Illustrated Stadium (https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium)",
+      "text": "Opened 20 March 2010 as Red Bull Arena with a 3–1 friendly win over Santos",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
     },
     {
-      "text": "Opened 2010",
+      "text": "Renamed Sports Illustrated Stadium on 11 December 2024",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
     },
     {
-      "text": "Capacity 25189",
+      "text": "Partially translucent roof covering all seats",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
     },
     {
-      "text": "Home: New York Red Bulls",
+      "text": "Waterfront Riverbend District of Harrison on the Passaic River",
+      "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
+    },
+    {
+      "text": "Home of New York Red Bulls and Gotham FC",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Sports Illustrated Stadium opened in 2010 in Harrison.",
-      "zh": "運動畫刊體育場於2010年在哈里森啟用，是MLS常用比賽場地。公開資料登錄足球容量約25,189席。"
+      "en": "Ground was broken in 2006 and, after delays, it opened on 20 March 2010 with a sold-out 3–1 friendly win over Santos. Red Bull Arena was renamed in December 2024.",
+      "zh": "紐約紅牛的專屬球場2006年動土，歷經延期後於2010年3月20日啟用，首場友誼賽在滿場觀眾前以3比1擊敗巴西桑托斯。2024年12月由 Red Bull Arena 改為現名。"
     },
     "architecture": {
-      "en": "Sports Illustrated Stadium lists about 25,189 seats for football.",
-      "zh": "運動畫刊體育場設有足球用草皮與環繞看台，登錄容量約25,189席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "A canopy reaching past the touchlines, about 60 feet of it translucent, covers all 25,000 seats and was described as the largest roof in MLS.",
+      "zh": "大型部分透明屋頂從最後排延伸至邊線外，其中約18公尺寬為透光材質，覆蓋全部約25,000個座位，是 MLS 最大的屋頂之一。"
     },
     "moments": {
-      "en": "Sports Illustrated Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "運動畫刊體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "A single red seat commemorates the Red Bulls' first goal here, its section, row and number encoding the match, minute and scorer. College finals have also been played.",
+      "zh": "場內以一張紅色座椅紀念紅牛在此的首個進球，座位位置分別代表首場比賽、進球時間與得分者。球場也舉辦過大學足球決賽。"
     },
     "homeTeam": {
-      "en": "New York Red Bulls list Sports Illustrated Stadium as a home venue in the MLS.",
-      "zh": "紐約紅牛在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "New York Red Bulls and Gotham FC share it; despite the New York name, it is in New Jersey.",
+      "zh": "MLS 的紐約紅牛與女足 Gotham FC 以此為主場，雖名為紐約球隊，球場其實位於新澤西州。"
     },
     "visiting": {
-      "en": "The ground is in Harrison.",
-      "zh": "球場位於哈里森，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It stands on the Passaic River in Harrison, across from Newark and about 7 miles west of Lower Manhattan.",
+      "zh": "運動畫刊體育場位於 Harrison 的 Passaic 河岸，與 Newark 隔河相望，距曼哈頓下城約12公里。"
     }
   },
   "nameZh": "運動畫刊體育場",
-  "nameZhAliases": [
-    "運動畫刊"
-  ]
+  "nameZhAliases": []
 }

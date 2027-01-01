@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-nemesio-diez-stadium",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Nemesio_Diez",
     "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
   ],
   "claims": [
     {
-      "text": "Nemesio Diez Stadium (https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium)",
+      "text": "Inaugurated 8 August 1954 with a friendly against Dinamo Zagreb",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Nemesio_Diez"
+    },
+    {
+      "text": "Earlier names include Luis Gutiérrez Dosal and Toluca 70–86; nicknamed La Bombonera",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Opened 1954",
+      "text": "Altitude about 2,670 metres; pitch oriented east to west",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Capacity 21091",
+      "text": "Hosted 1970 and 1986 World Cup matches and the 1975 Pan American Games",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Home: Toluca",
+      "text": "Re-inaugurated 20 February 2017 after renovation for the club's centenary",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Nemesio Diez Stadium opened in 1954 in Toluca.",
-      "zh": "內梅西奧·狄茲球場——Nemesio Diez Stadium於1954年在託盧卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約21,091席。"
+      "en": "Inaugurated on 8 August 1954 with Toluca facing Dinamo Zagreb, it is one of Mexico's oldest grounds. Former names include Luis Gutiérrez Dosal and Toluca 70–86.",
+      "zh": "球場1954年8月8日啟用，Deportivo Toluca 以友誼賽迎戰南斯拉夫的薩格勒布迪納摩，是墨西哥最古老的足球場之一。曾用 Luis Gutiérrez Dosal、Toluca 70、Toluca 70–86 等名稱。"
     },
     "architecture": {
-      "en": "Nemesio Diez Stadium lists about 21,091 seats for football.",
-      "zh": "Nemesio Diez Stadium設有足球用草皮與環繞看台，登錄容量約21,091席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Close English-style stands earned it the name La Bombonera. At about 2,670 metres it is the only Mexican professional ground laid out east to west, a character kept in the 2017 renovation.",
+      "zh": "貼近場邊的英式看臺讓它被稱作「糖果盒」。海拔約2,670公尺，球場呈東西向，是墨西哥職業球場中唯一的配置。2017年改建保留英式風格並更新設施。"
     },
     "moments": {
-      "en": "Nemesio Diez Stadium hosts Liga MX fixtures per the league schedule.",
-      "zh": "Nemesio Diez Stadium依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It hosted the 1970 and 1986 World Cups, the 1975 Pan American Games and the 1983 World Youth Championship, and was re-inaugurated on 20 February 2017 for the club centenary.",
+      "zh": "1970與1986年世界盃、1975年泛美運動會與1983年世青賽都曾在此比賽。2017年2月20日為俱樂部百年舉行重新啟用典禮。"
     },
     "homeTeam": {
-      "en": "Toluca list Nemesio Diez Stadium as a home venue in the Liga MX.",
-      "zh": "托盧卡在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Toluca's men and women play here; the first official match in the renovated ground was against América on 15 January 2017.",
+      "zh": "Toluca 男女隊以此為主場。改建後球隊首場正式比賽在2017年1月15日對美洲隊。"
     },
     "visiting": {
-      "en": "The ground is in Toluca.",
-      "zh": "球場位於託盧卡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in Toluca, capital of the State of Mexico, at high altitude, so take the steps gently.",
+      "zh": "內梅西奧·狄茲球場位於墨西哥州首府托盧卡市區。海拔高，初次造訪者步行上看臺宜放慢步調。"
     }
   },
   "nameZh": "內梅西奧·狄茲球場",
-  "nameZhAliases": [
-    "內梅西奧·狄茲",
-    "內梅西奧",
-    "狄茲球場"
-  ]
+  "nameZhAliases": []
 }

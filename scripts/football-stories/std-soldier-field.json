@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Soldier Field (https://en.wikipedia.org/wiki/Soldier_Field)",
+      "text": "Designed by Holabird & Roche; ground broken 11 August 1922",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "Opened 1924",
+      "text": "Dedicated 9 October 1924 as Grant Park Stadium, anniversary of the Great Chicago Fire",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "Capacity 24955",
+      "text": "Interior rebuilt 2002–2003, leading to National Historic Landmark delisting in 2006",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "Home: Chicago Fire FC",
+      "text": "Hosted the opening ceremony and opening match of the 1994 FIFA World Cup",
+      "url": "https://en.wikipedia.org/wiki/Soldier_Field"
+    },
+    {
+      "text": "CTA route 128 express bus and Metra Museum Campus/11th Street station serve the stadium",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "Soldier Field opened in 1924 in Chicago.",
-      "zh": "士兵球場——軍人球場於1924年在芝加哥啟用，是MLS常用比賽場地。公開資料登錄足球容量約24,955席。"
+      "en": "Holabird & Roche designed it and ground was broken in August 1922. Dedicated as Grant Park Stadium on 9 October 1924, the Great Chicago Fire anniversary, it is the oldest stadium in either the NFL or MLS.",
+      "zh": "士兵球場由 Holabird & Roche 事務所設計，1922年8月動工，1924年10月9日芝加哥大火紀念日舉行落成典禮，當時稱 Grant Park Stadium。它是 NFL 與 MLS 現役球場中最古老的一座。"
     },
     "architecture": {
-      "en": "Soldier Field lists about 24,955 seats for football.",
-      "zh": "軍人球場設有足球用草皮與環繞看台，登錄容量約24,955席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "A 2002–03 rebuild set a modern bowl inside the historic colonnaded shell. It improved facilities but cost the stadium its National Historic Landmark status in 2006.",
+      "zh": "2002至2003年球場內部整個重建，現代化碗型看臺嵌入原有柱廊外殼之中。改建雖提升設施，卻使球場在2006年失去國家歷史地標身分。"
     },
     "moments": {
-      "en": "Soldier Field hosts MLS fixtures per the league schedule.",
-      "zh": "軍人球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged the opening ceremony and first match of the 1994 World Cup plus four other games. It has also hosted the 1999 Women's World Cup, Gold Cups and the first Special Olympics in 1968.",
+      "zh": "1994年世界盃開幕典禮與揭幕戰在此舉行，全屆另有四場比賽。1999年女子世界盃與多次金盃賽也曾使用本場，1968年首屆特殊奧運會亦在此舉辦。"
     },
     "homeTeam": {
-      "en": "Chicago Fire FC list Soldier Field as a home venue in the MLS.",
-      "zh": "芝加哥火焰在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Chicago Fire FC returned as tenants in 2020, and the NFL's Bears have played here since 1971. Large concerts are frequent.",
+      "zh": "Chicago Fire FC 自2020年起以此為 MLS 主場，NFL 的芝加哥熊隊則自1971年起使用。球場也常舉辦大型演唱會。"
     },
     "visiting": {
-      "en": "The ground is in Chicago.",
-      "zh": "球場位於芝加哥，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "On the Near South Side lakefront, it is served by CTA route 128 from Ogilvie and Union Station and by Metra's Museum Campus/11th Street station.",
+      "zh": "球場位於芝加哥近南區湖濱。可搭 CTA 128路快線公車由 Ogilvie 或 Union Station 前往，或搭 Metra 至 Museum Campus/11th Street 站步行。"
     }
   },
   "nameZh": "士兵球場",
-  "nameZhAliases": [
-    "士兵"
-  ]
+  "nameZhAliases": []
 }

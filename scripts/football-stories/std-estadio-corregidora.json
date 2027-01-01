@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-corregidora",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Corregidora",
     "https://en.wikipedia.org/wiki/Estadio_Corregidora"
   ],
   "claims": [
     {
-      "text": "Estadio Corregidora (https://en.wikipedia.org/wiki/Estadio_Corregidora)",
+      "text": "Designed by Querétaro architect Luis Alfonso Fernández Siurob; construction began March 1983",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Corregidora"
+    },
+    {
+      "text": "Inaugurated 5 February 1985 by President Miguel de la Madrid with Mexico 5–0 Poland",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Corregidora"
+    },
+    {
+      "text": "Named for independence heroine Josefa Ortiz de Domínguez",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corregidora"
     },
     {
-      "text": "Opened 1985",
+      "text": "Venue for the 1986 World Cup and 2011 U-17 World Cup",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corregidora"
     },
     {
-      "text": "Capacity 35575",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Corregidora"
-    },
-    {
-      "text": "Home: Querétaro",
+      "text": "Violence during Querétaro v Atlas halted the match on 5 March 2022",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corregidora"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Corregidora opened in 1985 in Querétaro City.",
-      "zh": "科雷希多拉球場——Estadio Corregidora於1985年在克雷塔羅啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約35,575席。"
+      "en": "The state government built it for the 1986 World Cup, and President de la Madrid inaugurated it on 5 February 1985 with Mexico beating Poland 5–0. It honours independence heroine Josefa Ortiz de Domínguez, La Corregidora.",
+      "zh": "克雷塔羅州長為迎接1986年世界盃推動建場，1985年2月5日由總統 de la Madrid 主持啟用，墨西哥以5比0擊敗波蘭。名稱紀念獨立戰爭女英雄 Josefa Ortiz de Domínguez，即「市長夫人」。"
     },
     "architecture": {
-      "en": "Estadio Corregidora lists about 35,575 seats for football.",
-      "zh": "Estadio Corregidora設有足球用草皮與環繞看台，登錄容量約35,575席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Luis Alfonso Fernández Siurob's design won a local competition, and work began in March 1983. Its three levels resemble the Azteca's arrangement.",
+      "zh": "建築師 Luis Alfonso Fernández Siurob 的設計勝出，1983年3月動工。看臺分下、中、上三層，配置與阿茲特克球場有相似之處。"
     },
     "moments": {
-      "en": "Estadio Corregidora hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Corregidora依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It hosted the 1986 World Cup and 2011 U-17 World Cup. Violence during Querétaro v Atlas on 5 March 2022 halted the match and shook Mexican football.",
+      "zh": "球場承辦1986年世界盃與2011年世界少年錦標賽。2022年3月5日 Querétaro 對 Atlas 的聯賽爆發看臺暴力衝突，比賽中止，是墨西哥足球的重大事件。"
     },
     "homeTeam": {
-      "en": "Querétaro list Estadio Corregidora as a home venue in the Liga MX.",
-      "zh": "克雷塔羅在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Querétaro FC are the home side; Atlante and Pumas have borrowed it in the past.",
+      "zh": "Querétaro FC 以此為主場。Atlante、Pumas 等隊也曾因故暫借使用。"
     },
     "visiting": {
-      "en": "The ground is in Querétaro City.",
-      "zh": "球場位於克雷塔羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the city of Querétaro and also stages concerts; follow security and segregation rules.",
+      "zh": "科雷希多拉球場位於克雷塔羅市，也常舉辦大型演唱會。觀賽請遵循入場安檢與球迷分區規定。"
     }
   },
   "nameZh": "科雷希多拉球場",
-  "nameZhAliases": [
-    "科雷希多拉"
-  ]
+  "nameZhAliases": []
 }

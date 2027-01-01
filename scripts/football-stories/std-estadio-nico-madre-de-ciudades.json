@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-nico-madre-de-ciudades",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
+    "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades",
+    "https://es.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
   ],
   "claims": [
     {
-      "text": "Estadio Único Madre de Ciudades (https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades)",
+      "text": "Inaugurated 4 March 2021 with the Supercopa Argentina, River Plate beating Racing 5–0",
       "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
     },
     {
-      "text": "Opened 2021",
+      "text": "Project designed by architect Enrique Lombardi",
       "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
     },
     {
-      "text": "Capacity 30000",
+      "text": "PVC membrane roof; all stands covered; 30,000 seats",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
+    },
+    {
+      "text": "Hosted Argentina v Chile World Cup qualifier on 3 June 2021",
       "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
     },
     {
-      "text": "Home: Central Córdoba (SdE)",
+      "text": "Connected to the Tren al Desarrollo by its own station",
       "url": "https://en.wikipedia.org/wiki/Estadio_Único_Madre_de_Ciudades"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Único Madre de Ciudades opened in 2021 in Santiago del Estero.",
-      "zh": "城市之母球場於2021年在聖地亞哥-德爾埃斯特羅啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,000席。"
+      "en": "It was inaugurated on 4 March 2021 with the 2019 Supercopa Argentina, River Plate beating Racing 5–0 with President Alberto Fernández present. Planned Copa América matches were lost when that tournament moved to Brazil.",
+      "zh": "這座省級球場2021年3月4日啟用，首場正式比賽是2019年阿根廷超級盃，河床以5比0大勝競賽會，總統 Alberto Fernández 出席典禮。球場原訂承辦美洲盃賽事，但該屆最後改在巴西舉行。"
     },
     "architecture": {
-      "en": "Estadio Único Madre de Ciudades lists about 30,000 seats for football.",
-      "zh": "城市之母球場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Enrique Lombardi's winning design is a cylindrical, fully covered bowl for 30,000 under a PVC membrane roof. A shade-tolerant hybrid Bermuda grass was chosen for the pitch.",
+      "zh": "建築師 Enrique Lombardi 的方案在競圖中勝出，圓形量體配上全覆蓋看臺，屋頂採 PVC 薄膜，可容納30,000人。由於頂棚遮光，草皮選用耐陰的雜交百慕達草。"
     },
     "moments": {
-      "en": "Estadio Único Madre de Ciudades hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "城市之母球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Its first international was Argentina v Chile in World Cup qualifying on 3 June 2021. Domestic finals including the Copa Argentina and Trofeo de Campeones have followed.",
+      "zh": "2021年6月3日，阿根廷與智利的世界盃資格賽成為這裡的首場國際賽。之後陸續舉辦阿根廷盃、超級盃與冠軍盃等決賽。"
     },
     "homeTeam": {
-      "en": "Central Córdoba (SdE) list Estadio Único Madre de Ciudades as a home venue in the Liga Profesional.",
-      "zh": "Central Córdoba (SdE)在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Central Córdoba use the stadium alongside national-team games and finals. It was designed with an interactive sports museum and press area.",
+      "zh": "Central Córdoba 在此舉行主場賽事，球場同時供國家隊與各項決賽使用。場內規劃有互動式運動博物館與媒體區。"
     },
     "visiting": {
-      "en": "The ground is in Santiago del Estero.",
-      "zh": "球場位於聖地亞哥-德爾埃斯特羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It sits by the Dulce river near the Carretero bridge and botanical garden, with its own station on the Tren al Desarrollo.",
+      "zh": "城市之母球場位於聖地亞哥-德爾埃斯特羅的 Dulce 河畔北濱河道，鄰近 Carretero 橋與植物園。Tren al Desarrollo 列車設有車站直通。"
     }
   },
   "nameZh": "城市之母球場",
-  "nameZhAliases": [
-    "城市之母"
-  ]
+  "nameZhAliases": []
 }

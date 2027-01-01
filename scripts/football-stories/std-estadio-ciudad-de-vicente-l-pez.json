@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-estadio-ciudad-de-vicente-l-pez",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
+    "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López",
+    "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
   ],
   "claims": [
     {
-      "text": "Estadio Ciudad de Vicente López (https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López)",
+      "text": "Work on the new ground led by architect Haedo from 1974",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     },
     {
-      "text": "Opened 1979",
+      "text": "Inaugurated 22 July 1979 against Gimnasia y Esgrima La Plata",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     },
     {
-      "text": "Capacity 28530",
+      "text": "Floodlighting completed 29 September 1982",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
+    },
+    {
+      "text": "1990s expansion added the Julio Cozzi and Roberto Goyeneche stands; capacity 28,530",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     },
     {
-      "text": "Home: Platense",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
+      "text": "Located on Avenida General Paz in Florida, Vicente López",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_López"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Ciudad de Vicente López opened in 1979 in Florida Este.",
-      "zh": "維森特·洛佩斯市球場——Estadio Ciudad de Vicente López於1979年在東佛羅裡達啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約28,530席。"
+      "en": "Platense played at sites in Retiro, Núñez and elsewhere in the capital before moving across Avenida General Paz. The new ground was inaugurated on 22 July 1979 against Gimnasia La Plata.",
+      "zh": "普拉騰斯早年在布宜諾斯艾利斯市內的 Retiro、Núñez 等地比賽，最後遷過 General Paz 大道建場。新球場1979年7月22日啟用，首戰對手是拉普拉塔體操擊劍會。"
     },
     "architecture": {
-      "en": "Estadio Ciudad de Vicente López lists about 28,530 seats for football.",
-      "zh": "Estadio Ciudad de Vicente López設有足球用草皮與環繞看台，登錄容量約28,530席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Architect Haedo led the project from 1974. The away stand followed in 1980 and floodlights in September 1982, and mid-1990s concrete end stands raised capacity to 28,530.",
+      "zh": "建築師 Haedo 自1974年起主持工程。1980年補齊客隊看臺，1982年9月完成照明，1990年代中期擴建兩端水泥看臺後，容量達28,530人。"
     },
     "moments": {
-      "en": "Estadio Ciudad de Vicente López hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Ciudad de Vicente López依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The new stands honour goalkeeper Julio Cozzi and the club's best-known supporter, Roberto Goyeneche. LED lighting and a big screen have been added recently.",
+      "zh": "兩座新看臺分別紀念隊史傑出門將 Julio Cozzi 與最知名的球迷 Roberto Goyeneche。近年俱樂部持續加裝 LED 照明與大型螢幕。"
     },
     "homeTeam": {
-      "en": "Platense list Estadio Ciudad de Vicente López as a home venue in the Liga Profesional.",
-      "zh": "普拉騰斯在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Platense own the ground. Their old Núñez site once had a velodrome alongside, removed in a 1965 refurbishment.",
+      "zh": "球場是普拉騰斯的自有主場。球隊木造舊場時代一度在場邊設有自行車賽場，後於1965年改建時拆除。"
     },
     "visiting": {
-      "en": "The ground is in Florida Este.",
-      "zh": "球場位於東佛羅裡達，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the Florida district of Vicente López, right by Avenida General Paz on the edge of the capital.",
+      "zh": "維森特·洛佩斯市球場位於大布宜諾斯艾利斯 Vicente López 轄下的 Florida 區，緊臨市界的 General Paz 大道。"
     }
   },
   "nameZh": "維森特·洛佩斯市球場",
-  "nameZhAliases": [
-    "維森特·洛佩斯市",
-    "維森特",
-    "洛佩斯市球場"
-  ]
+  "nameZhAliases": []
 }

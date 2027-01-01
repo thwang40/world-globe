@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-ol-mpico-universitario",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Olímpico_Universitario",
     "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
   ],
   "claims": [
     {
-      "text": "Estadio Olímpico Universitario (https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario)",
+      "text": "Designed by Augusto Pérez Palacios, Jorge Bravo and Raúl Salinas Moro; inaugurated 20 November 1952",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
+    },
+    {
+      "text": "Diego Rivera mural on the east side, left unfinished",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
+    },
+    {
+      "text": "Main stadium of the 1968 Olympics; first Olympic all-weather track",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
     },
     {
-      "text": "Opened 1952",
+      "text": "Bob Beamon set the long jump world record of 8.90 m there in 1968",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
     },
     {
-      "text": "Capacity 83954",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
-    },
-    {
-      "text": "Home: Pumas UNAM",
+      "text": "Hosted four 1986 World Cup matches",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Olímpico Universitario opened in 1952 in Mexico City.",
-      "zh": "大學奧林匹克體育場——Estadio Olímpico Universitario於1952年在墨西哥城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約83,954席。"
+      "en": "Part of UNAM's University City, it was inaugurated on 20 November 1952 for national games. It hosted the 1955 Pan American Games and became the 1968 Olympic Stadium, enlarged to about 83,700.",
+      "zh": "球場屬墨西哥國立自治大學（UNAM），是大學城的一部分，1952年11月20日隨第二屆全國運動會啟用。它在1955年舉辦泛美運動會，1968年成為奧運主場館，看臺擴增至約83,700人。"
     },
     "architecture": {
-      "en": "Estadio Olímpico Universitario lists about 83,954 seats for football.",
-      "zh": "Estadio Olímpico Universitario設有足球用草皮與環繞看台，登錄容量約83,954席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Augusto Pérez Palacios, Jorge Bravo and Raúl Salinas Moro designed an asymmetric bowl, higher on the west, that completes the campus axis. Diego Rivera's mural on the east side was left unfinished at his death.",
+      "zh": "建築師 Augusto Pérez Palacios、Jorge Bravo 與 Raúl Salinas Moro 以火山熔岩地形上的不對稱碗型呼應大學城軸線，西側看臺較高。東側外牆有 Diego Rivera 主持創作、因他去世而未完成的浮雕壁畫。"
     },
     "moments": {
-      "en": "Estadio Olímpico Universitario hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Olímpico Universitario依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The 1968 Olympics used it for ceremonies and athletics on the first all-weather Olympic track, where Bob Beamon long-jumped a world record 8.90 metres. It also held four 1986 World Cup games.",
+      "zh": "1968年奧運開閉幕式與田徑在此舉行，首次採用全天候 Tartan 跑道；Bob Beamon 跳出8.90公尺的跳遠世界紀錄。1986年世界盃也在此踢四場。"
     },
     "homeTeam": {
-      "en": "Pumas UNAM list Estadio Olímpico Universitario as a home venue in the Liga MX.",
-      "zh": "普馬斯UNAM在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Pumas UNAM play here; in early decades it was also famous for college American football between UNAM and the Polytechnic.",
+      "zh": "Pumas UNAM 以此為主場。球場早期也是大學美式足球對抗賽的舞臺，尤其是 UNAM 與國立理工學院之戰。"
     },
     "visiting": {
-      "en": "The ground is in Mexico City.",
-      "zh": "球場位於墨西哥城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in University City beside Avenida Insurgentes, with the Olympic cauldron still atop one side.",
+      "zh": "大學奧林匹克體育場位於墨西哥城南部大學城內，緊鄰 Insurgentes 大道。看臺上方的奧運聖火臺仍是辨識地標。"
     }
   },
   "nameZh": "大學奧林匹克體育場",
-  "nameZhAliases": [
-    "大學奧林匹克"
-  ]
+  "nameZhAliases": []
 }

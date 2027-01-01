@@ -1,50 +1,52 @@
 {
   "stadiumId": "std-estadio-libertad-financiera",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
+    "https://es.wikipedia.org/wiki/Estadio_Libertad_Financiera"
   ],
   "claims": [
     {
-      "text": "Estadio Libertad Financiera (https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
+      "text": "Named after Alfonso Lastras Ramírez, rector of the San Luis Potosí university 1986–1995",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "Opened 2002",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
+      "text": "Club San Luis won the first important match there 3–0 in 2002",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "Capacity 25709",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
+      "text": "Hosted the Clausura 2006 final between San Luis and Pachuca",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "Home: Atlético San Luis",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
+      "text": "Mexico beat Trinidad and Tobago 3–1 there in 2018 World Cup qualifying",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Libertad_Financiera"
+    },
+    {
+      "text": "Home of Atlético de San Luis",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Libertad Financiera opened in 2002 in San Luis Potosí City.",
-      "zh": "金融自由球場——Estadio Libertad Financiera於2002年在聖路易斯波託西啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約25,709席。"
+      "en": "Formerly the Estadio Alfonso Lastras Ramírez, it honours a university rector and co-founder of an early local club. In 2002 Club San Luis won the first major match here 3–0 against Atlético Chiapas.",
+      "zh": "球場原名 Alfonso Lastras Ramírez，紀念1986至1995年擔任聖路易斯波托西自治大學校長、也參與創立當地早期球隊的 Lastras。2002年 Club San Luis 在此以3比0擊敗 Atlético Chiapas，是球場首場重要比賽。"
     },
     "architecture": {
-      "en": "Estadio Libertad Financiera lists about 25,709 seats for football.",
-      "zh": "Estadio Libertad Financiera設有足球用草皮與環繞看台，登錄容量約25,709席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The mid-sized multi-use ground holds 25,709 in the Valle Dorado area. In 2012 away-end seating was moved and six areas for disabled spectators added.",
+      "zh": "可容納約25,709人的中型多用途球場，位於 Valle Dorado 一帶。2012年調整客隊球迷區座椅，增設六處無障礙席位與相關服務。"
     },
     "moments": {
-      "en": "Estadio Libertad Financiera hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Libertad Financiera依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "San Luis met Pachuca here in the Clausura 2006 final. It has hosted World Cup qualifiers, including Mexico's 3–1 win over Trinidad and Tobago in the 2018 campaign.",
+      "zh": "2006年秋季聯賽決賽 San Luis 在此對上 Pachuca。球場也舉辦過兩屆世界盃資格賽，包括2018年資格賽墨西哥3比1勝千里達及托巴哥。"
     },
     "homeTeam": {
-      "en": "Atlético San Luis list Estadio Libertad Financiera as a home venue in the Liga MX.",
-      "zh": "聖路易斯在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlético de San Luis took over the ground after San Luis FC folded. The old club played Copa Libertadores matches here from 2009 to 2011.",
+      "zh": "Atlético de San Luis 以此為主場，前身球隊 San Luis FC 解散後由他們接手。舊隊在2009至2011年間也曾在此踢南美解放者盃。"
     },
     "visiting": {
-      "en": "The ground is in San Luis Potosí City.",
-      "zh": "球場位於聖路易斯波託西，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the city of San Luis Potosí and is still often called the Alfonso Lastras despite the sponsor name.",
+      "zh": "金融自由球場位於聖路易斯波托西市，現行冠名為 Libertad Financiera，當地人仍常用舊名 Alfonso Lastras 稱呼。"
     }
   },
   "nameZh": "金融自由球場",
-  "nameZhAliases": [
-    "金融自由"
-  ]
+  "nameZhAliases": []
 }

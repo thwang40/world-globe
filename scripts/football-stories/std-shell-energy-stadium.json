@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Shell Energy Stadium (https://en.wikipedia.org/wiki/Shell_Energy_Stadium)",
+      "text": "Opened May 2012; Dynamo played their first match there on 12 May 2012 against D.C. United",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     },
     {
-      "text": "Opened 2012",
+      "text": "First soccer-specific stadium built in a major American downtown",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     },
     {
-      "text": "Capacity 22039",
+      "text": "Designed by Populous, architect Christopher Lee",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     },
     {
-      "text": "Home: Houston Dynamo FC",
+      "text": "City committed $35.5 million and the Dynamo $60 million",
+      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+    },
+    {
+      "text": "Adjacent to EaDo/Stadium METRORail station on the Green and Purple lines",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Shell Energy Stadium opened in 2012 in Houston.",
-      "zh": "殼牌能源體育場於2012年在休斯敦啟用，是MLS常用比賽場地。公開資料登錄足球容量約22,039席。"
+      "en": "The city committed $35.5 million and the Dynamo $60 million, while Harris County paid half the land cost for joint ownership. It opened in May 2012, with the first match against D.C. United on the 12th.",
+      "zh": "殼牌能源體育場由休士頓市與迪納摩分別投入3,550萬與6,000萬美元，Harris 郡分擔一半土地費用以換取共同產權。球場2012年5月啟用，5月12日首戰迎戰華盛頓聯。"
     },
     "architecture": {
-      "en": "Shell Energy Stadium lists about 22,039 seats for football.",
-      "zh": "殼牌能源體育場設有足球用草皮與環繞看台，登錄容量約22,039席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Christopher Lee of Populous aimed for a tight, intimate urban ground. Faceted expanded-metal cladding and orange polycarbonate entrances echo the area's industrial past.",
+      "zh": "Populous 建築師 Christopher Lee 設計，追求緊湊親密的都市足球場。立面以折面金屬網搭配橘色聚碳酸酯入口，呼應 East Downtown 的工業遺產。"
     },
     "moments": {
-      "en": "Shell Energy Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "殼牌能源體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It was the first soccer-specific stadium built in a major US downtown. Its name has passed from BBVA to PNC and, since January 2023, Shell Energy.",
+      "zh": "它是美國大都會市中心興建的首座專業足球場。冠名歷經 BBVA、PNC，2023年1月起改為 Shell Energy。"
     },
     "homeTeam": {
-      "en": "Houston Dynamo FC list Shell Energy Stadium as a home venue in the MLS.",
-      "zh": "休斯敦迪納摩在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The Dynamo and the Houston Dash play here, and it also takes rugby, lacrosse and concerts.",
+      "zh": "MLS 的 Houston Dynamo 與女足 Houston Dash 以此為家。場地亦可舉行橄欖球、長曲棍球與演唱會。"
     },
     "visiting": {
-      "en": "The ground is in Houston.",
-      "zh": "球場位於休斯敦，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "EaDo/Stadium station on METRORail's Green and Purple lines is next door.",
+      "zh": "球場緊鄰 METRORail 的 EaDo/Stadium 站，綠線與紫線皆停靠，從市中心搭輕軌最方便。"
     }
   },
   "nameZh": "殼牌能源體育場",
-  "nameZhAliases": [
-    "殼牌能源"
-  ]
+  "nameZhAliases": []
 }

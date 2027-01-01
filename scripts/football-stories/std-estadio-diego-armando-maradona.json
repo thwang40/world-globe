@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-diego-armando-maradona",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Argentina)",
     "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
   ],
   "claims": [
     {
-      "text": "Estadio Diego Armando Maradona (https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona)",
+      "text": "Inaugurated 27 April 1940 with a 2–1 win over Barracas Central",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Argentina)"
+    },
+    {
+      "text": "Located at Gavilán 2151 in Villa General Mitre",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Argentina)"
+    },
+    {
+      "text": "Reopened on 26 December 2003 after rebuilding funded by the club",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
-      "text": "Opened 1940",
+      "text": "Named for Diego Maradona, who made his professional debut for Argentinos Juniors in 1976",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
-      "text": "Capacity 24000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
-    },
-    {
-      "text": "Home: Argentinos Juniors",
+      "text": "Concert by Los Gardelitos on 3 September 2022 lasted over five hours",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Diego Armando Maradona opened in 1940 in Buenos Aires.",
-      "zh": "馬拉度納球場——Estadio Diego Armando Maradona於1940年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約24,000席。"
+      "en": "Argentinos Juniors inaugurated the ground on 27 April 1940 with a 2–1 win over Barracas Central. A club-funded rebuild, interrupted several times for lack of money, ended with a celebration on 26 December 2003 attended by about 30,000.",
+      "zh": "阿根廷青年人在1940年4月27日啟用這座球場，首戰以2比1擊敗 Barracas Central。世紀之交俱樂部自籌資金重建，工程多次因經費中斷，2003年12月26日重新開放，約三萬人參加慶典。"
     },
     "architecture": {
-      "en": "Estadio Diego Armando Maradona lists about 24,000 seats for football.",
-      "zh": "Estadio Diego Armando Maradona設有足球用草皮與環繞看台，登錄容量約24,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The rebuilt ground has terraces for the popular sections and seated platea areas, with more seats added in recent years. It remains a compact stadium set within a residential neighbourhood.",
+      "zh": "重建後的球場以水泥看臺取代舊設施，分為球門後方的站席看臺與兩側座席區。近年持續增設座椅，整體仍是嵌在住宅街區中的緊湊型球場。"
     },
     "moments": {
-      "en": "Estadio Diego Armando Maradona hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Diego Armando Maradona依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The 2003 reopening brought back the squad that won the club's first national title in 1984. Argentinos returned to continental competition in the 2008 Copa Sudamericana, finishing third.",
+      "zh": "2003年的重開典禮讓1984年首奪全國冠軍的陣容重返草皮。2008年南美盃，球隊帶著這座主場重返洲際賽事，最終取得第三名。"
     },
     "homeTeam": {
-      "en": "Argentinos Juniors list Estadio Diego Armando Maradona as a home venue in the Liga Profesional.",
-      "zh": "阿根廷青年人在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "It is named for Diego Maradona, who made his professional debut with Argentinos Juniors in 1976, a tribute tied to the club's centenary.",
+      "zh": "球場冠名紀念迪亞哥·馬拉度納，他1976年在阿根廷青年人完成職業首秀。命名與2004年俱樂部百年紀念相互呼應。"
     },
     "visiting": {
-      "en": "The ground is in Buenos Aires.",
-      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The address is Gavilán 2151 in the Villa General Mitre district of Buenos Aires.",
+      "zh": "馬拉度納球場位於布宜諾斯艾利斯 Villa General Mitre 區的 Gavilán 街2151號。周邊是一般住宅街道，建議依門牌地址導航並預留步行時間。"
     }
   },
   "nameZh": "馬拉度納球場",
-  "nameZhAliases": [
-    "馬拉度納"
-  ]
+  "nameZhAliases": []
 }

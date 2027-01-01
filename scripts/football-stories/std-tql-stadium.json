@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "TQL Stadium (https://en.wikipedia.org/wiki/TQL_Stadium)",
+      "text": "Opened 16 May 2021 in the West End on the former Stargel Stadium site",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "Opened 2021",
+      "text": "Replaced FC Cincinnati's temporary home at Nippert Stadium",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "Capacity 26000",
+      "text": "Designed by Populous, MEIS Architects and Elevar Design Group",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "Home: FC Cincinnati",
+      "text": "Translucent ETFE cladding and roof; Bermuda grass installed 2024",
+      "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
+    },
+    {
+      "text": "Holds approximately 26,000",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "TQL Stadium opened in 2021 in Cincinnati.",
-      "zh": "TQL體育場於2021年在辛辛那提啟用，是MLS常用比賽場地。公開資料登錄足球容量約26,000席。"
+      "en": "While using Nippert Stadium, FC Cincinnati weighed Oakley, the West End and Newport, Kentucky, choosing the West End in 2018. The stadium opened on 16 May 2021 on the old Stargel Stadium site.",
+      "zh": "FC Cincinnati 加入 MLS 前後暫借大學的 Nippert Stadium，球隊比較 Oakley、West End 與肯塔基州 Newport 三處用地後，2018年選定 West End。球場2021年5月16日啟用，原地曾是 Stargel Stadium。"
     },
     "architecture": {
-      "en": "TQL Stadium lists about 26,000 seats for football.",
-      "zh": "TQL體育場設有足球用草皮與環繞看台，登錄容量約26,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Populous, MEIS Architects and Elevar designed it with translucent ETFE on roof and façade for lighting displays and a canopy over all seats. Early concepts drew on Munich's Allianz Arena and steep terraces.",
+      "zh": "由 Populous、MEIS 與 Elevar 共同設計，半透明 ETFE 膜包覆屋頂與立面，可投射燈光色彩，頂棚遮蔽全部座位。早期概念借鑑慕尼黑的安聯球場與陡峭看臺。"
     },
     "moments": {
-      "en": "TQL Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "TQL體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Since opening it has been the centre of the game in Cincinnati. Bermuda grass replaced the original hybrid surface in 2024.",
+      "zh": "球場啟用後成為辛辛那提足球的主舞臺。2024年以百慕達天然草取代原本的混合草皮，改善比賽場地狀況。"
     },
     "homeTeam": {
-      "en": "FC Cincinnati list TQL Stadium as a home venue in the MLS.",
-      "zh": "辛辛那提在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "FC Cincinnati's own home holds about 26,000 and ended their temporary arrangement.",
+      "zh": "這是 FC Cincinnati 的專屬主場，取代過渡時期的租借場地，約可容納26,000人。"
     },
     "visiting": {
-      "en": "The ground is in Cincinnati.",
-      "zh": "球場位於辛辛那提，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Central Parkway and Wade Street in the West End neighbourhood.",
+      "zh": "TQL體育場位於市中心北側的 West End 社區，Central Parkway 與 Wade Street 交會處。"
     }
   },
   "nameZh": "TQL體育場",
-  "nameZhAliases": [
-    "TQL"
-  ]
+  "nameZhAliases": []
 }

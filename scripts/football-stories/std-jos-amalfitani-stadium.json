@@ -1,51 +1,53 @@
 {
   "stadiumId": "std-jos-amalfitani-stadium",
   "sources": [
-    "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
+    "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium",
+    "https://es.wikipedia.org/wiki/Estadio_José_Amalfitani"
   ],
   "claims": [
     {
-      "text": "José Amalfitani Stadium (https://en.wikipedia.org/wiki/José_Amalfitani_Stadium)",
+      "text": "Built 1941–1943; inaugurated April 1943 with a match against River Plate",
       "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
     },
     {
-      "text": "Opened 1943",
+      "text": "Named after José Amalfitani, president of Vélez for 30 years",
       "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
     },
     {
-      "text": "Capacity 50000",
+      "text": "Concrete stands inaugurated 22 April 1951",
+      "url": "https://es.wikipedia.org/wiki/Estadio_José_Amalfitani"
+    },
+    {
+      "text": "Hosted three group matches at the 1978 World Cup",
       "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
     },
     {
-      "text": "Home: Vélez Sarsfield",
-      "url": "https://en.wikipedia.org/wiki/José_Amalfitani_Stadium"
+      "text": "Located at Avenida Juan B. Justo 9200, near Liniers station on the Sarmiento line",
+      "url": "https://es.wikipedia.org/wiki/Estadio_José_Amalfitani"
     }
   ],
   "sections": {
     "history": {
-      "en": "José Amalfitani Stadium opened in 1943 in Buenos Aires.",
-      "zh": "何塞·阿馬爾菲塔尼體育場於1943年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,000席。"
+      "en": "Vélez moved from Villa Luro to Liniers and inaugurated the ground in April 1943 with a 2–2 draw against River Plate, initially reusing the old timber stands. Concrete stands followed on 22 April 1951.",
+      "zh": "Vélez 由 Villa Luro 舊場遷至 Liniers，新球場1943年4月啟用，首戰與河床2比2踢平，初期沿用舊場的木看臺。1951年4月22日水泥看臺落成。"
     },
     "architecture": {
-      "en": "José Amalfitani Stadium lists about 50,000 seats for football.",
-      "zh": "何塞·阿馬爾菲塔尼體育場設有足球用草皮與環繞看台，登錄容量約50,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The 1978 World Cup refit completed press boxes and added upper tiers. Nicknamed El Fortín, it keeps standing areas like most Argentine grounds.",
+      "zh": "為1978年世界盃翻修時，補齊記者席並增建上層看臺。球場暱稱 El Fortín（小堡壘），和多數阿根廷球場一樣保留站席。"
     },
     "moments": {
-      "en": "José Amalfitani Stadium hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "何塞·阿馬爾菲塔尼體育場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It hosted three 1978 World Cup group games. The Pumas rugby team use it as a national ground, and the Jaguares franchise played here from 2016 to 2020.",
+      "zh": "這裡承辦1978年世界盃三場分組賽。它也是阿根廷橄欖球國家隊 Los Pumas 的主要主場，2016至2020年另是 Jaguares 職業隊的根據地。"
     },
     "homeTeam": {
-      "en": "Vélez Sarsfield list José Amalfitani Stadium as a home venue in the Liga Profesional.",
-      "zh": "沙士菲在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Vélez Sarsfield's stadium honours José Amalfitani, the club's president for 30 years.",
+      "zh": "沙士菲以此為主場，名稱紀念擔任會長長達30年的 José Amalfitani。"
     },
     "visiting": {
-      "en": "The ground is in Buenos Aires.",
-      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Avenida Juan B. Justo 9200 in Liniers, reachable via Liniers station on the Sarmiento line, a nearby coach terminal and many bus routes.",
+      "zh": "何塞·阿馬爾菲塔尼體育場位於 Liniers 區 Juan B. Justo 大道9200號。可搭 Sarmiento 線火車至 Liniers 站，附近也有長途巴士轉運站與多條公車。"
     }
   },
   "nameZh": "何塞·阿馬爾菲塔尼體育場",
-  "nameZhAliases": [
-    "何塞·阿馬爾菲塔尼",
-    "何塞"
-  ]
+  "nameZhAliases": []
 }

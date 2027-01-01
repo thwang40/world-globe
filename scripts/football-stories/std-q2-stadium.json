@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Q2 Stadium (https://en.wikipedia.org/wiki/Q2_Stadium)",
+      "text": "First event 16 June 2021: United States women v Nigeria",
       "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
     },
     {
-      "text": "Opened 2021",
+      "text": "Austin FC's first match there was 19 June 2021 against San Jose Earthquakes",
       "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
     },
     {
-      "text": "Capacity 20500",
+      "text": "Site was formerly a Reichhold Chemicals plant, sold to the City of Austin in 1995",
       "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
     },
     {
-      "text": "Home: Austin FC",
+      "text": "Gensler was lead architect; McKalla station on CapMetro Red Line opened in 2024",
+      "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
+    },
+    {
+      "text": "USA beat Qatar 1–0 in a Gold Cup semi-final on 29 July 2021",
       "url": "https://en.wikipedia.org/wiki/Q2_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Q2 Stadium opened in 2021 in Austin.",
-      "zh": "Q2體育場於2021年在奧斯汀啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,500席。"
+      "en": "The site was a Reichhold chemical plant that closed in 1985 and was bought by the city in 1995. The first event was the US women against Nigeria on 16 June 2021, and Austin FC played their first home match against San Jose three days later.",
+      "zh": "Q2體育場用地原是 Reichhold Chemicals 的化工廠，工廠在1985年停產，1995年由奧斯汀市購入。2021年6月16日球場迎來首場活動，美國女足對奈及利亞；三天後 Austin FC 首度在主場出賽，迎戰聖荷西地震。"
     },
     "architecture": {
-      "en": "Q2 Stadium lists about 20,500 seats for football.",
-      "zh": "Q2體育場設有足球用草皮與環繞看台，登錄容量約20,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Gensler led the design of the soccer-specific ground of about 20,500. The team holds a 20-year lease that includes money for transit improvements.",
+      "zh": "Gensler 擔任主要建築設計，是專為足球打造的場館，容量約20,500人。土地以20年租約方式提供給球團，並附帶對大眾運輸改善的款項。"
     },
     "moments": {
-      "en": "Q2 Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "Q2體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Gyasi Zardes's 86th-minute goal beat Qatar 1–0 in a Gold Cup semi-final on 29 July 2021. That October the first World Cup qualifier here ended USA 2–0 Jamaica.",
+      "zh": "2021年7月29日金盃準決賽，Gyasi Zardes 第86分鐘進球助美國1比0擊敗卡達。同年10月球場迎來首場世界盃資格賽，美國2比0勝牙買加。"
     },
     "homeTeam": {
-      "en": "Austin FC list Q2 Stadium as a home venue in the MLS.",
-      "zh": "奧斯汀在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Austin FC began playing here in the stadium's opening year, and both United States national teams have used it.",
+      "zh": "這是德州首府球隊 Austin FC 的主場，球隊在球場啟用同年首次於自家球場作賽。美國男、女足國家隊也都曾在此出賽。"
     },
     "visiting": {
-      "en": "The ground is in Austin.",
-      "zh": "球場位於奧斯汀，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "McKalla station on CapMetro's Red Line opened beside the stadium in 2024 to serve it. Rapid route 803 and bus routes 3, 383 and 392 also stop nearby.",
+      "zh": "CapMetro 紅線通勤鐵路的 McKalla 站自2024年起營運，專為服務球場而設，就在場館旁。另可搭803快速公車或3、383、392路公車前往。"
     }
   },
   "nameZh": "Q2體育場",
-  "nameZhAliases": [
-    "Q2"
-  ]
+  "nameZhAliases": []
 }

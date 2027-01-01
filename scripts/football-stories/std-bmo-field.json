@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "BMO Field (https://en.wikipedia.org/wiki/BMO_Field)",
+      "text": "Built on the former Exhibition Stadium site for Toronto FC and the 2007 FIFA U-20 World Cup",
       "url": "https://en.wikipedia.org/wiki/BMO_Field"
     },
     {
-      "text": "Opened 2007",
+      "text": "First match 28 April 2007, a 1–0 loss to Kansas City Wizards; Eddie Johnson scored",
       "url": "https://en.wikipedia.org/wiki/BMO_Field"
     },
     {
-      "text": "Capacity 21566",
+      "text": "Renovated 2014–2016 with an east upper deck and roofing",
       "url": "https://en.wikipedia.org/wiki/BMO_Field"
     },
     {
-      "text": "Home: Toronto FC",
+      "text": "Hosted MLS Cup finals in 2016 and 2017",
+      "url": "https://en.wikipedia.org/wiki/BMO_Field"
+    },
+    {
+      "text": "Temporarily renamed Toronto Stadium for the 2026 FIFA World Cup",
       "url": "https://en.wikipedia.org/wiki/BMO_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "BMO Field opened in 2007 in Toronto.",
-      "zh": "BMO球場於2007年在多倫多啟用，是MLS常用比賽場地。公開資料登錄足球容量約21,566席。"
+      "en": "Built on the old Exhibition Stadium site for the 2007 U-20 World Cup and Toronto FC's debut, it opened on 28 April 2007 with a 1–0 defeat to the Kansas City Wizards.",
+      "zh": "BMO 球場建在舊 Exhibition Stadium 原址，為2007年世界青年足球錦標賽與多倫多足球會首季而建。2007年4月28日首場比賽，主隊0比1不敵 Kansas City Wizards。"
     },
     "architecture": {
-      "en": "BMO Field lists about 21,566 seats for football.",
-      "zh": "BMO球場設有足球用草皮與環繞看台，登錄容量約21,566席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The city owns it and MLSE manages it. A 2014–16 overhaul added an east upper deck and roofs and lengthened the field for Canadian football.",
+      "zh": "球場屬多倫多市所有、由 Maple Leaf Sports & Entertainment 管理。2014至2016年大幅翻修，加建東側上層看臺與座席頂棚，並延長場地以容納加式美式足球。"
     },
     "moments": {
-      "en": "BMO Field hosts MLS fixtures per the league schedule.",
-      "zh": "BMO球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Visitor Eddie Johnson scored the first goal. It staged MLS Cup in 2016 and 2017 and, as Toronto Stadium with temporary stands, 2026 World Cup matches.",
+      "zh": "球場首個進球由客隊的 Eddie Johnson 踢進。2016與2017年 MLS 盃決賽在此舉行，2026年世界盃期間改稱 Toronto Stadium 並以臨時看臺擴容。"
     },
     "homeTeam": {
-      "en": "Toronto FC list BMO Field as a home venue in the MLS.",
-      "zh": "多倫多在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Toronto FC share it with the CFL's Argonauts, both owned by MLSE.",
+      "zh": "Toronto FC 與加式美式足球的 Toronto Argonauts 共用球場，兩隊同屬 MLSE。"
     },
     "visiting": {
-      "en": "The ground is in Toronto.",
-      "zh": "球場位於多倫多，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Exhibition Place, on the lakeshore west of downtown Toronto.",
+      "zh": "BMO球場位於多倫多市中心西側湖濱的 Exhibition Place 展覽園區內。"
     }
   },
   "nameZh": "BMO球場",
-  "nameZhAliases": [
-    "BMO"
-  ]
+  "nameZhAliases": []
 }

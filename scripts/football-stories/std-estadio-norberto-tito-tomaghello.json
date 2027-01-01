@@ -1,53 +1,53 @@
 {
   "stadiumId": "std-estadio-norberto-tito-tomaghello",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
+    "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello",
+    "https://es.wikipedia.org/wiki/Estadio_Norberto_Tomaghello"
   ],
   "claims": [
     {
-      "text": "Estadio Norberto \"Tito\" Tomaghello (https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello)",
+      "text": "Inaugurated 26 February 1978 with a friendly against Boca Juniors' third team",
       "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
     },
     {
-      "text": "Opened 1978",
+      "text": "Originally Estadio General José de San Martín; renamed in December 1990",
       "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
     },
     {
-      "text": "Capacity 18700",
+      "text": "Wooden stands broke during a 2016 match against River Plate",
       "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
     },
     {
-      "text": "Home: Defensa y Justicia",
+      "text": "New stands opened 26 August 2017 against Gimnasia La Plata",
       "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
+    },
+    {
+      "text": "Located at Avenida Humahuaca and Calle 501 in Gobernador Costa",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Norberto_Tomaghello"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Norberto \"Tito\" Tomaghello opened in 1978 in Florencio Varela.",
-      "zh": "諾貝托·蒂托·托馬蓋洛球場——Estadio Norberto \"Tito\" Tomaghello於1978年在弗洛倫西奧·巴雷拉啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約18,700席。"
+      "en": "Defensa y Justicia inaugurated it on 26 February 1978 against Boca Juniors' third team. Named at first for General José de San Martín, it was renamed in December 1990 for long-serving president Norberto Tito Tomaghello.",
+      "zh": "防衛與司法的主場1978年2月26日啟用，揭幕戰對手是博卡青年的三隊。球場原以 José de San Martín 將軍命名，1990年12月改名紀念長期擔任會長的 Norberto「Tito」Tomaghello。"
     },
     "architecture": {
-      "en": "Estadio Norberto \"Tito\" Tomaghello lists about 18,700 seats for football.",
-      "zh": "Estadio Norberto \"Tito\" Tomaghello設有足球用草皮與環繞看台，登錄容量約18,700席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Early terraces and a wooden stand gave way to concrete seating and more boxes. On the eve of promotion in 2014 the former visitors' terrace was doubled in size.",
+      "zh": "早期僅有主客隊看臺與木造座席，之後逐步改為附獨立座椅的水泥看臺並增建包廂。2014年升上甲級前夕，原客隊站席容量加倍。"
     },
     "moments": {
-      "en": "Estadio Norberto \"Tito\" Tomaghello hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Norberto \"Tito\" Tomaghello依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "In 2016 planks broke during a match with River Plate and three home fans fell, closing the ground. Rebuilt stands opened on 26 August 2017 against Gimnasia La Plata.",
+      "zh": "2016年對河床的比賽中，部分木造看臺斷裂導致三名主隊球迷跌落，球場因安全理由關閉。全面改建的新看臺於2017年8月26日對拉普拉塔體操之戰啟用。"
     },
     "homeTeam": {
-      "en": "Defensa y Justicia list Estadio Norberto \"Tito\" Tomaghello as a home venue in the Liga Profesional.",
-      "zh": "防衛與司法在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The club owns the ground and installed LED floodlighting to meet continental competition requirements.",
+      "zh": "俱樂部擁有球場。為了參加南美盃與南美解放者盃，球隊另簽約安裝新的 LED 照明系統。"
     },
     "visiting": {
-      "en": "The ground is in Florencio Varela.",
-      "zh": "球場位於弗洛倫西奧·巴雷拉，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Avenida Humahuaca and Calle 501 in Gobernador Costa, Florencio Varela, in the southern suburbs of Buenos Aires.",
+      "zh": "諾貝托·蒂托·托馬蓋洛球場位於大布宜諾斯艾利斯南區 Florencio Varela 的 Gobernador Costa，Humahuaca 大道與501街交會處。"
     }
   },
   "nameZh": "諾貝托·蒂托·托馬蓋洛球場",
-  "nameZhAliases": [
-    "諾貝托·蒂托·托馬蓋洛",
-    "諾貝托",
-    "蒂托",
-    "托馬蓋洛球場"
-  ]
+  "nameZhAliases": []
 }
