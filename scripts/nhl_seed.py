@@ -38,7 +38,7 @@ STADIUMS = {
         'surface': 'ice',
         'roof': 'dome',
         'introEn': "Amalie Arena anchors Tampa's Channelside district with lightning-bolt motifs and one of the NHL's loudest home atmospheres. It opened in 1996 as the Ice Palace for the Lightning.",
-        'introZh': 'Amalie體育館位於坦帕 Channelside 區，閃電意象與聯盟最吵的主場氛圍之一聞名。1996 年以 Ice Palace 之名為閃電隊啟用。',
+        'introZh': 'Amalie體育館位於坦帕 Channelside 區，雷電意象與聯盟最吵的主場氛圍之一聞名。1996 年以 Ice Palace 之名為坦帕灣雷電啟用。',
         'sourceUrl': 'https://en.wikipedia.org/wiki/Amalie_Arena',
     },
     'nhl-std-american-airlines-center': {
@@ -418,7 +418,7 @@ STADIUMS = {
     },
     'nhl-std-scotiabank-arena': {
         'name': 'Scotiabank Arena',
-        'nameZh': '豐銀行體育館',
+        'nameZh': '豐業銀行體育館',
         'wiki': 'Scotiabank Arena',
         'lat': 43.6435,
         'lng': -79.3791,
@@ -430,12 +430,12 @@ STADIUMS = {
         'surface': 'ice',
         'roof': 'dome',
         'introEn': 'Scotiabank Arena sits beside Union Station with Maple Leafs and Raptors banners over Lake Ontario breezes. It opened in 1999 as the Air Canada Centre.',
-        'introZh': '豐銀行體育館緊鄰聯合車站，楓葉與暴龍旗幟在安大略湖風中飄揚。1999 年以 Air Canada Centre 之名啟用。',
+        'introZh': '豐業銀行體育館緊鄰聯合車站，楓葉與暴龍旗幟在安大略湖風中飄揚。1999 年以 Air Canada Centre 之名啟用。',
         'sourceUrl': 'https://en.wikipedia.org/wiki/Scotiabank_Arena',
     },
     'nhl-std-scotiabank-saddledome': {
         'name': 'Scotiabank Saddledome',
-        'nameZh': '豐銀行鞍形館',
+        'nameZh': '豐業銀行鞍形館',
         'wiki': 'Scotiabank Saddledome',
         'lat': 51.0374,
         'lng': -114.0519,
