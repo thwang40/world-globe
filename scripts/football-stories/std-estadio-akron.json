@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Estadio Akron (https://en.wikipedia.org/wiki/Estadio_Akron)",
+      "text": "Estadio Akron, formerly known as Estadio Omnilife and Estadio Chivas (Estadio Chivas, Spanish pronunciation: [esˈtaðjo ˈtʃiβas]), is a multipurpose stadium in Mexico, located in Zapopan, Jalisco, a suburb west of Guadalajara.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
+    },
+    {
+      "text": "Used mostly for football matches, it is the home of Liga MX side Guadalajara.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
+    },
+    {
+      "text": "The stadium is named for Grupo Akron, a Mexican lubricant and fuel company.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     },
     {
@@ -23,28 +31,29 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Akron opened in 2010 in Zapopan.",
-      "zh": "阿克倫球場於2010年在薩波潘啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約50,850席。"
+      "en": "Estadio Akron, formerly known as Estadio Omnilife and Estadio Chivas (Estadio Chivas, Spanish pronunciation: [esˈtaðjo ˈtʃiβas]), is a multipurpose stadium in Mexico, located in Zapopan, Jalisco, a suburb west of Guadalajara. The stadium is named for Grupo Akron, a Mexican lubricant and fuel company.",
+      "zh": "阿克倫球場位於薩波潘，是墨西哥足球超級聯賽瓜達拉哈拉足球俱樂部使用的主場。建成年份可追溯到2010年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約50,850席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區阿克倫球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Estadio Akron lists about 50,850 seats for football.",
-      "zh": "阿克倫球場設有足球用草皮與環繞看台，登錄容量約50,850席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The stadium lists about 50,850 seats for football.",
+      "zh": "阿克倫球場足球賽事登錄約50,850席。"
     },
     "moments": {
-      "en": "Estadio Akron hosts Liga MX fixtures per the league schedule.",
-      "zh": "阿克倫球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The stadium hosted its first major international event with the first leg of the 2010 Finals of the Copa Libertadores, and hosted the 2011 Pan American Games opening and closing ceremonies. The stadium hosted four group stage matches during the 2026 FIFA World Cup.",
+      "zh": "2026年世界盃賽事曾在此進行，解放者盃淘汰賽曾在此上演。"
     },
     "homeTeam": {
-      "en": "Guadalajara list Estadio Akron as a home venue in the Liga MX.",
-      "zh": "瓜達拉哈拉在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Guadalajara play home matches at Estadio Akron in the Liga MX.",
+      "zh": "瓜達拉哈拉等球隊在墨西哥足球超級聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Zapopan.",
-      "zh": "球場位於薩波潘，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Spectators reach Estadio Akron in Zapopan; matchday buses and taxis concentrate on streets around the ground.",
+      "zh": "阿克倫球場位於薩波潘都會區，賽日宜提早出發並留意封街。"
     }
   },
   "nameZh": "阿克倫球場",
   "nameZhAliases": [
-    "阿克倫"
+    "阿克倫",
+    "阿克倫球場位於薩波潘"
   ]
 }

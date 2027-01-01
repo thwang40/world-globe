@@ -1,49 +1,49 @@
 {
   "stadiumId": "std-snapdragon-stadium",
+  "nameZh": "驍龍體育場",
   "sources": [
     "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
   ],
   "claims": [
     {
-      "text": "Snapdragon Stadium (https://en.wikipedia.org/wiki/Snapdragon_Stadium)",
+      "text": "Multi-purpose stadium at SDSU Mission Valley, opened 19 August 2022",
       "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
     },
     {
-      "text": "Opened 2022",
+      "text": "Home of San Diego FC, San Diego Wave and SDSU Aztecs football",
       "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
     },
     {
-      "text": "Capacity 35000",
+      "text": "Ground broken 17 August 2020 beside the demolished San Diego Stadium",
       "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
     },
     {
-      "text": "Home: San Diego FC",
+      "text": "Reachable by San Diego Trolley from SDSU Transit Center",
       "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Snapdragon Stadium opened in 2022 in San Diego.",
-      "zh": "驍龍體育場於2022年在聖迭戈啟用，是MLS常用比賽場地。公開資料登錄足球容量約35,000席。"
+      "en": "Snapdragon Stadium opened on 19 August 2022 on San Diego State University's Mission Valley campus, beside the site of the demolished San Diego Stadium. San Diego FC, the Wave and Aztecs football share the building.",
+      "zh": "驍龍體育場於2022年8月19日在聖地牙哥州立大學Mission Valley校區啟用，緊鄰已拆除的舊聖地牙哥球場原址，由聖地牙哥FC、女足Wave與大學美式足球隊共用。場館為大聯盟與大學賽事可容納約35,000人，2020年動土後兩年內完工，成為南加州較新的職業足球與美式足球重點場館。"
     },
     "architecture": {
-      "en": "Snapdragon Stadium lists about 35,000 seats for football.",
-      "zh": "驍龍體育場設有足球用草皮與環繞看台，登錄容量約35,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The Mission Valley venue is designed as a multi-purpose bowl for MLS, NWSL and college football with roughly 35,000 seats for soccer configurations.",
+      "zh": "Mission Valley的多用途碗型看台可切換足球與美式足球配置，座位約35,000席。"
     },
     "moments": {
-      "en": "Snapdragon Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "驍龍體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "San Diego FC began MLS play here after the stadium opened in 2022, giving the league a new coastal foothold after the Chargers' departure.",
+      "zh": "聖地牙哥FC在球場啟用後加入大聯盟，讓這座濱海城市在橄欖球隊遷出後重拾頂級足球主場地位。"
     },
     "homeTeam": {
-      "en": "San Diego FC list Snapdragon Stadium as a home venue in the MLS.",
-      "zh": "聖地牙哥在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "San Diego FC and San Diego Wave list Snapdragon Stadium as their home ground alongside SDSU football.",
+      "zh": "聖地牙哥FC、聖地牙哥Wave與聖地牙哥州立大學美式足球隊共同使用驍龍體育場。"
     },
     "visiting": {
-      "en": "The ground is in San Diego.",
-      "zh": "球場位於聖迭戈，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The San Diego Trolley serves the SDSU Transit Center beside the Mission Valley stadium site.",
+      "zh": "聖地牙哥輕軌可在SDSU Transit Center下車步行抵達球場，比賽日宜預留轉乘時間。"
     }
   },
-  "nameZh": "驍龍體育場",
   "nameZhAliases": [
     "驍龍"
   ]

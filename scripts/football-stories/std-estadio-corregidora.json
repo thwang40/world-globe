@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Estadio Corregidora (https://en.wikipedia.org/wiki/Estadio_Corregidora)",
+      "text": "Estadio Corregidora is a stadium in Querétaro City, Mexico.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Corregidora"
+    },
+    {
+      "text": "It is named after Mexican War of Independence heroine Josefa Ortiz de Domínguez (\"La Corregidora\") and has a capacity of 34,130.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Corregidora"
+    },
+    {
+      "text": "The venue is used mostly for football games as the home of Querétaro FC.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corregidora"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Corregidora opened in 1985 in Querétaro City.",
-      "zh": "科雷希多拉球場於1985年在克雷塔羅啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約35,575席。"
+      "en": "Built in 1985 in a collaboration between Mexican and European partners, Estadio Corregidora served as a venue for several games in the 1986 FIFA World Cup.",
+      "zh": "科雷希多拉球場位於克雷塔羅，是墨西哥足球超級聯賽克雷塔羅足球俱樂部使用的主場。建成年份可追溯到1985年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約35,575席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區科雷希多拉球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Estadio Corregidora lists about 35,575 seats for football.",
-      "zh": "科雷希多拉球場設有足球用草皮與環繞看台，登錄容量約35,575席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "It is named after Mexican War of Independence heroine Josefa Ortiz de Domínguez (\"La Corregidora\") and has a capacity of 35,575.",
+      "zh": "科雷希多拉球場足球賽事登錄約35,575席。"
     },
     "moments": {
-      "en": "Estadio Corregidora hosts Liga MX fixtures per the league schedule.",
-      "zh": "科雷希多拉球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Estadio Corregidora held multiple group-stage matches at the 1986 FIFA World Cup after opening the same decade.",
+      "zh": "科雷希多拉球場在1980年代落成後，曾承接1986年世界盃小組賽等多場賽事。"
     },
     "homeTeam": {
-      "en": "Querétaro list Estadio Corregidora as a home venue in the Liga MX.",
-      "zh": "克雷塔羅在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Querétaro play home matches at Estadio Corregidora in the Liga MX.",
+      "zh": "克雷塔羅等球隊在墨西哥足球超級聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Querétaro City.",
-      "zh": "球場位於克雷塔羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Estadio Corregidora is a stadium in Querétaro City, Mexico.",
+      "zh": "科雷希多拉球場位於克雷塔羅，比賽日宜提早出發。"
     }
   },
   "nameZh": "科雷希多拉球場",

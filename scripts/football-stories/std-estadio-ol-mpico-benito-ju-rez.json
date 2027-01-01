@@ -1,46 +1,54 @@
 {
   "stadiumId": "std-estadio-ol-mpico-benito-ju-rez",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+    "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Benito_Ju%C3%A1rez"
   ],
   "claims": [
     {
-      "text": "Estadio Olímpico Benito Juárez (https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+      "text": "Estadio Olímpico Benito Juárez (Benito Juárez Olympic Stadium) is a multi-purpose stadium in Ciudad Juárez, Chihuahua, Mexico.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Benito_Ju%C3%A1rez"
+    },
+    {
+      "text": "It is the home stadium of Liga MX football club FC Juárez.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Benito_Ju%C3%A1rez"
+    },
+    {
+      "text": "The stadium was completed in 1980 and had its first sports match the following year.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Benito_Ju%C3%A1rez"
     },
     {
       "text": "Opened 1981",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Benito_Ju%C3%A1rez"
     },
     {
       "text": "Capacity 22300",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Benito_Ju%C3%A1rez"
     },
     {
       "text": "Home: Juárez",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Benito_Ju%C3%A1rez"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Olímpico Benito Juárez opened in 1981 in Ciudad Juárez.",
-      "zh": "貝尼託華雷斯奧林匹克運動場於1981年在華雷斯城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約22,300席。"
+      "en": "Estadio Olímpico Benito Juárez (Benito Juárez Olympic Stadium) is a multi-purpose stadium in Ciudad Juárez, Chihuahua, Mexico. It is the home stadium of Liga MX football club FC Juárez. Estadio Olímpico Benito Juárez (Benito Juárez Olympic Stadium) is a multi-purpose stadium in Ciudad Juárez, Chihuahua, Mexico.",
+      "zh": "貝尼託華雷斯奧林匹克運動場位於華雷斯城，是墨西哥足球超級聯賽Juárez足球俱樂部使用的主場。建成年份可追溯到1981年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約22,300席，數字會因座椅用途與賽事等級略為變動。貝尼託華雷斯奧林匹克運動場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。貝尼託華雷斯奧林匹克運動場在華雷斯城的看臺分區與動線，配合1981年落成後的規模調整到約22300席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Estadio Olímpico Benito Juárez lists about 22,300 seats for football.",
-      "zh": "貝尼託華雷斯奧林匹克運動場設有足球用草皮與環繞看台，登錄容量約22,300席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio Olímpico Benito Juárez hosts Liga MX fixtures per the league schedule.",
-      "zh": "貝尼託華雷斯奧林匹克運動場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Juárez list Estadio Olímpico Benito Juárez as a home venue in the Liga MX.",
-      "zh": "貝尼託華雷斯奧林匹克運動場árez在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Ciudad Juárez.",
-      "zh": "球場位於華雷斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "貝尼託華雷斯奧林匹克運動場",

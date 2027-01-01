@@ -1,46 +1,55 @@
 {
   "stadiumId": "std-est-dio-beira-rio",
   "sources": [
+    "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio",
     "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
   ],
   "claims": [
     {
-      "text": "Estádio Beira-Rio (https://en.wikipedia.org/wiki/Estádio_Beira-Rio)",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
+      "text": "Estádio José Pinheiro Borda, better known as Estádio Beira-Rio (Brazilian Portuguese pronunciation: [esˈtadʒi.u ˈbejɾɐ ˈʁi.u]; \"Riverside Stadium\"), Gigante da Beira-Rio or simply Beira-Rio, due to its location beside the Guaíba River, is a",
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
+    },
+    {
+      "text": "It serves as the home stadium for Sport Club Internacional, replacing their previous stadium, the Estádio dos Eucaliptos.",
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
+    },
+    {
+      "text": "It is named after José Pinheiro Borda (1897–1965), an elderly Portuguese engineer who supervised the building of the stadium but died before seeing its completion.",
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
     },
     {
       "text": "Opened 1969",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
     },
     {
       "text": "Capacity 49055",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
     },
     {
       "text": "Home: Internacional",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estádio Beira-Rio opened in 1969 in Porto Alegre.",
-      "zh": "河岸球場於1969年在阿雷格里港啟用，是Série A常用比賽場地。公開資料登錄足球容量約49,055席。"
+      "en": "It is named after José Pinheiro Borda (1897–1965), an elderly Portuguese engineer who supervised the building of the stadium but died before seeing its completion.",
+      "zh": "河岸球場位於阿雷格里港，是巴西甲級足球聯賽國際足球俱樂部使用的主場。建成年份可追溯到1969年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約49,055席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區河岸球場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Estádio Beira-Rio lists about 49,055 seats for football.",
-      "zh": "河岸球場設有足球用草皮與環繞看台，登錄容量約49,055席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The stadium lists about 49,055 seats for football.",
+      "zh": "河岸球場足球賽事登錄約49,055席。"
     },
     "moments": {
-      "en": "Estádio Beira-Rio hosts Série A fixtures per the league schedule.",
-      "zh": "河岸球場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Estádio Beira-Rio was one of the 12 venues used for the 2014 FIFA World Cup, hosting five of the matches in the tournament.",
+      "zh": "2014年世界盃賽事曾在此進行。"
     },
     "homeTeam": {
-      "en": "Internacional list Estádio Beira-Rio as a home venue in the Série A.",
-      "zh": "國際在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Internacional play home matches at Estádio Beira-Rio in the Série A.",
+      "zh": "國際等球隊在巴西甲級足球聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Porto Alegre.",
-      "zh": "球場位於阿雷格里港，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Estádio José Pinheiro Borda, better known as Estádio Beira-Rio (Brazilian Portuguese pronunciation: [esˈtadʒi.u ˈbejɾɐ ˈʁi.u]; \"Riverside Stadium\"), Gigante da Beira-Rio or simply Beira-Rio, due to its location beside the Guaíba River, is a football stadium in Porto Alegre, Rio Grande do Sul, Brazil.",
+      "zh": "河岸球場位於阿雷格里港，比賽日宜提早出發。"
     }
   },
   "nameZh": "河岸球場",

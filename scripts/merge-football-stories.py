@@ -128,7 +128,7 @@ def football_validate_kwargs(stadiums: list[dict] | None = None):
         "zh_min_chars": 65,
         "iconic_min_chars": 280,
         "section_similarity_threshold": 0.78,
-        "repeated_sentence_min_venues": 25,
+        "repeated_sentence_min_venues": 4,
         "min_chars_for_id": min_chars,
         "only_with_detail": True,
         "football_loose_shape": True,
@@ -137,11 +137,8 @@ def football_validate_kwargs(stadiums: list[dict] | None = None):
 
 def validate_football_stories(stadiums: list[dict]) -> None:
     kwargs = football_validate_kwargs(stadiums)
-    validate_stadium_stories(stadiums, **kwargs)
-    # Americas prose still carries templated sentences, so the anti-filler checks
-    # are limited to the Asia-Pacific batch.
     validate_stadium_stories(
-        [s for s in stadiums if s.get("league") in ASIA_PACIFIC_LEAGUES],
+        stadiums,
         **{
             **kwargs,
             "repeated_sentence_min_venues": 4,

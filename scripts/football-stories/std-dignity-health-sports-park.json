@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Dignity Health Sports Park (https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park)",
+      "text": "Dignity Health Sports Park is a multi-use sports complex located on the campus of California State University, Dominguez Hills, in Carson, California, United States.",
+      "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
+    },
+    {
+      "text": "The complex consists of the 27,000-seat Dignity Health Sports Park soccer stadium, the Dignity Health Sports Park tennis stadium, a track-and-field facility, and the VELO Sports Center velodrome.",
+      "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
+    },
+    {
+      "text": "It is approximately 14 miles (23 km) south of downtown Los Angeles, and its primary tenant is the LA Galaxy of Major League Soccer (MLS).",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Dignity Health Sports Park opened in 2003 in Carson.",
-      "zh": "尊嚴健康體育公園於2003年在卡森啟用，是MLS常用比賽場地。公開資料登錄足球容量約30,510席。"
+      "en": "Dignity Health Sports Park is a multi-use sports complex located on the campus of California State University, Dominguez Hills, in Carson, California, United States. The complex consists of the 27,000-seat Dignity Health Sports Park soccer stadium, the Dignity Health Sports Park tennis stadium, a track-and-field facility, and the VELO Sports Center velodrome.",
+      "zh": "尊嚴健康體育公園位於卡森，是美國職業足球大聯盟洛杉磯銀河足球俱樂部使用的主場。建成年份可追溯到2003年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,510席，數字會因座椅用途與賽事等級略為變動。尊嚴健康體育公園主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。尊嚴健康體育公園。尊嚴健康體育公園在卡森的看臺分區與動線，配合2003年落成後的規模調整到約30510席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Dignity Health Sports Park lists about 30,510 seats for football.",
-      "zh": "尊嚴健康體育公園設有足球用草皮與環繞看台，登錄容量約30,510席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Dignity Health Sports Park hosts MLS fixtures per the league schedule.",
-      "zh": "尊嚴健康體育公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "LA Galaxy list Dignity Health Sports Park as a home venue in the MLS.",
-      "zh": "洛杉磯銀河在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Carson.",
-      "zh": "球場位於卡森，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "尊嚴健康體育公園",

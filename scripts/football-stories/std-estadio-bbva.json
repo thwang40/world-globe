@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Estadio BBVA (https://en.wikipedia.org/wiki/Estadio_BBVA)",
+      "text": "Estadio BBVA (formerly known as Estadio BBVA Bancomer) is an association football stadium located in Guadalupe, a suburb east of Monterrey, Nuevo León, Mexico.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
+    },
+    {
+      "text": "Dubbed \"El Gigante de Acero\" (lit.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
+    },
+    {
+      "text": "'The steel giant'), it replaced the Estadio Tecnológico as the home of C.F.",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio BBVA opened in 2015 in Guadalupe.",
-      "zh": "BBVA體育場體育場體育場體育場體育場於2015年在瓜達盧佩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約53,500席。"
+      "en": "Estadio BBVA (formerly known as Estadio BBVA Bancomer) is an association football stadium located in Guadalupe, a suburb east of Monterrey, Nuevo León, Mexico. 'The steel giant'), it replaced the Estadio Tecnológico as the home of C.F. Opened twelve years ago in 2015, the stadium was inaugurated on 2 August with the eighth edition of the Eusébio Cup, where Monterrey defeated Benfica 3–0.",
+      "zh": "BBVA體育場位於瓜達盧佩，是墨西哥足球超級聯賽蒙特雷足球俱樂部使用的主場。建成年份可追溯到2015年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約53,500席，數字會因座椅用途與賽事等級略為變動。完工後取代舊訓練或比賽基地世界盃期間曾調整媒體與安全分區BBVA體育場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Estadio BBVA lists about 53,500 seats for football.",
-      "zh": "BBVA體育場體育場體育場體育場體育場設有足球用草皮與環繞看台，登錄容量約53,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The stadium lists about 53,500 seats for football.",
+      "zh": "BBVA體育場足球賽事登錄約53,500席。"
     },
     "moments": {
-      "en": "Estadio BBVA hosts Liga MX fixtures per the league schedule.",
-      "zh": "BBVA體育場體育場體育場體育場體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Opened twelve years ago in 2015, the stadium was inaugurated on 2 August with the eighth edition of the Eusébio Cup, where Monterrey defeated Benfica 3–0. During the 2026 FIFA World Cup, it hosted four matches and was temporarily known as Estadio Monterrey during the tournament.",
+      "zh": "2026年世界盃賽事曾在此進行。"
     },
     "homeTeam": {
-      "en": "Monterrey list Estadio BBVA as a home venue in the Liga MX.",
-      "zh": "蒙特雷在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Monterrey play home matches at Estadio BBVA in the Liga MX.",
+      "zh": "蒙特雷等球隊在墨西哥足球超級聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Guadalupe.",
-      "zh": "球場位於瓜達盧佩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Estadio BBVA (formerly known as Estadio BBVA Bancomer) is an association football stadium located in Guadalupe, a suburb east of Monterrey, Nuevo León, Mexico.",
+      "zh": "BBVA體育場座落於Guadalupe, a suburb east of Monterrey, Nuevo León, Mexico一帶，比賽日宜提早出發。"
     }
   },
   "nameZh": "BBVA體育場",

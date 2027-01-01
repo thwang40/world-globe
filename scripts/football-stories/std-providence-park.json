@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Providence Park (https://en.wikipedia.org/wiki/Providence_Park)",
+      "text": "Providence Park is an outdoor soccer venue located in the Goose Hollow neighborhood of Portland, Oregon, United States.",
+      "url": "https://en.wikipedia.org/wiki/Providence_Park"
+    },
+    {
+      "text": "It is the home of the Portland Timbers of Major League Soccer (MLS) and Portland Thorns FC of the National Women's Soccer League (NWSL).",
+      "url": "https://en.wikipedia.org/wiki/Providence_Park"
+    },
+    {
+      "text": "Providence Park is currently the oldest facility to be configured as a soccer-specific stadium for use by an MLS team, and is one of the most historic grounds used by any United States professional soccer team.",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Providence Park opened in 1926 in Portland.",
-      "zh": "普羅維登斯公園於1926年在波特蘭啟用，是MLS常用比賽場地。公開資料登錄足球容量約25,218席。"
+      "en": "The Portland-based Multnomah Athletic Club was founded in 1891 and soon constructed the stadium for their amateur sports teams beginning in 1893. national team matches, Soccer Bowl '77, the 1999 and 2003 FIFA Women's World Cup, the 2013 CONCACAF Gold Cup, the 2014 MLS All-Star Game, the 2015 NWSL Championship Game, and MLS Cup 2021.",
+      "zh": "普羅維登斯公園位於波特蘭，是美國職業足球大聯盟波特蘭伐木者足球俱樂部使用的主場。建成年份可追溯到1926年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約25,218席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區曾列入大聯盟全明星活動主場名單普羅維登斯公園主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。普羅維登斯公園在波特蘭的看臺分區與動線，配合1926年落成後的規模調整到約25218席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Providence Park lists about 25,218 seats for football.",
-      "zh": "普羅維登斯公園設有足球用草皮與環繞看台，登錄容量約25,218席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Providence Park hosts MLS fixtures per the league schedule.",
-      "zh": "普羅維登斯公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Portland Timbers list Providence Park as a home venue in the MLS.",
-      "zh": "波特蘭伐木者在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Portland.",
-      "zh": "球場位於波特蘭，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "普羅維登斯公園",

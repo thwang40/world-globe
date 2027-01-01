@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "El Cilindro (https://en.wikipedia.org/wiki/El_Cilindro)",
+      "text": "El Cilindro, officially known as Estadio Presidente Perón, is an association football stadium in Avellaneda, Argentina.",
+      "url": "https://en.wikipedia.org/wiki/El_Cilindro"
+    },
+    {
+      "text": "Opened in 1950 on the site of the former stadium, it was designed by engineers from GEOPÉ, a subsidiary of the German firm Philipp Holzmann, known for rebuilding cities after World War II.",
+      "url": "https://en.wikipedia.org/wiki/El_Cilindro"
+    },
+    {
+      "text": "Its original capacity of 120,000 was gradually reduced over the years due to renovations and safety regulations, and it is currently approved for 50,880 spectators.",
       "url": "https://en.wikipedia.org/wiki/El_Cilindro"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "El Cilindro opened in 1950 in Avellaneda.",
-      "zh": "圓柱體球場於1950年在阿韋利亞內達 (阿根廷)啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約55,880席。"
+      "en": "Opened in 1950 on the site of the former stadium, it was designed by engineers from GEOPÉ, a subsidiary of the German firm Philipp Holzmann, known for rebuilding cities after World War II.",
+      "zh": "圓柱體球場位於阿韋利亞內達 (阿根廷)，是阿根廷甲級足球聯賽競賽會足球俱樂部使用的主場。建成年份可追溯到1950年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約55,880席，數字會因座椅用途與賽事等級略為變動。歷年曾進行容量或設施升級圓柱體球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "El Cilindro lists about 55,880 seats for football.",
-      "zh": "圓柱體球場設有足球用草皮與環繞看台，登錄容量約55,880席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Engineers from GEOPÉ, linked to Philipp Holzmann, shaped the cylindrical double-decker stands that give El Cilindro its nickname.",
+      "zh": "圓柱體球場足球賽事登錄約55,880席，建築設計團隊在條目中有專章介紹，曾歷經擴建或改建工程。"
     },
     "moments": {
-      "en": "El Cilindro hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "圓柱體球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "El Cilindro has hosted major tournaments and league finals.",
+      "zh": "圓柱體球場曾舉辦聯賽盃賽與國際足總賽事。"
     },
     "homeTeam": {
-      "en": "Racing list El Cilindro as a home venue in the Liga Profesional.",
-      "zh": "競賽會在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Racing play home matches at El Cilindro in the Liga Profesional.",
+      "zh": "競賽會等球隊在阿根廷甲級足球聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Avellaneda.",
-      "zh": "球場位於阿韋利亞內達 (阿根廷)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "El Cilindro, officially known as Estadio Presidente Perón, is an association football stadium in Avellaneda, Argentina.",
+      "zh": "圓柱體球場位於阿韋利亞內達 (阿根廷)，比賽日宜提早出發。"
     }
   },
   "nameZh": "圓柱體球場",

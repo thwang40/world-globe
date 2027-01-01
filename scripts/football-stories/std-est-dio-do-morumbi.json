@@ -1,46 +1,55 @@
 {
   "stadiumId": "std-est-dio-do-morumbi",
   "sources": [
+    "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi",
     "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
   ],
   "claims": [
     {
-      "text": "Estádio do Morumbi (https://en.wikipedia.org/wiki/Estádio_do_Morumbi)",
-      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+      "text": "The Estádio Cícero Pompeu de Toledo, popularly known as Morumbi, and currently known as MorumBIS for sponsorship reasons, is a multipurpose 66,795-seater football stadium located in the eponymous district in São Paulo, Brazil.",
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi"
+    },
+    {
+      "text": "It is the home of São Paulo FC and its formal name honors Cícero Pompeu de Toledo, who was São Paulo FC's chairman during most of the stadium construction and died before its inauguration.",
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi"
+    },
+    {
+      "text": "Morumbi is the largest privately owned stadium in Brazil.",
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi"
     },
     {
       "text": "Opened 1960",
-      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi"
     },
     {
       "text": "Capacity 71200",
-      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi"
     },
     {
       "text": "Home: São Paulo",
-      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_do_Morumbi"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estádio do Morumbi opened in 1960 in São Paulo.",
-      "zh": "莫倫比體育場於1960年在聖保羅啟用，是Série A常用比賽場地。公開資料登錄足球容量約71,200席。"
+      "en": "The Estádio Cícero Pompeu de Toledo, popularly known as Morumbi, and currently known as MorumBIS for sponsorship reasons, is a multipurpose 66,795-seater football stadium located in the eponymous district in São Paulo, Brazil. It is the home of São Paulo FC and its formal name honors Cícero Pompeu de Toledo, who was São Paulo FC's chairman during most of the stadium construction and died before its inauguration.",
+      "zh": "莫倫比體育場位於聖保羅，是巴西甲級足球聯賽聖保羅、華斯高達伽馬划艇會足球俱樂部使用的主場。建成年份可追溯到1960年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約71,200席，數字會因座椅用途與賽事等級略為變動。莫倫比體育場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Estádio do Morumbi lists about 71,200 seats for football.",
-      "zh": "莫倫比體育場設有足球用草皮與環繞看台，登錄容量約71,200席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The Estádio Cícero Pompeu de Toledo, popularly known as Morumbi, and currently known as MorumBIS for sponsorship reasons, is a multipurpose 66,795-seater football stadium located in the eponymous district in São Paulo, Brazil. Designed by the architect João Batista Vilanova Artigas, the stadium is a monument of Brazilian modernism and in 2018 was formally marked as a cultural building by São Paulo city prefecture.",
+      "zh": "莫倫比體育場足球賽事登錄約71,200席，建築設計團隊在條目中有專章介紹。"
     },
     "moments": {
-      "en": "Estádio do Morumbi hosts Série A fixtures per the league schedule.",
-      "zh": "莫倫比體育場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It is the home of São Paulo FC and its formal name honors Cícero Pompeu de Toledo, who was São Paulo FC's chairman during most of the stadium construction and died before its inauguration.",
+      "zh": "莫倫比體育場累積多場巴西甲級足球聯賽經典對戰。"
     },
     "homeTeam": {
-      "en": "São Paulo, Vasco da Gama, Vitória list Estádio do Morumbi as a home venue in the Série A.",
-      "zh": "聖保羅、華斯高達伽馬划艇會、維多利亞在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "São Paulo, Vasco da Gama, Vitória play home matches at Estádio do Morumbi in the Série A.",
+      "zh": "聖保羅、華斯高達伽馬划艇會、維多利亞等球隊在巴西甲級足球聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in São Paulo.",
-      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The Estádio Cícero Pompeu de Toledo, popularly known as Morumbi, and currently known as MorumBIS for sponsorship reasons, is a multipurpose 66,795-seater football stadium located in the eponymous district in São Paulo, Brazil.",
+      "zh": "莫倫比體育場座落於the eponymous district in São Paulo, Brazil一帶，比賽日宜提早出發。"
     }
   },
   "nameZh": "莫倫比體育場",

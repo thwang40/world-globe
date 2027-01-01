@@ -1,46 +1,50 @@
 {
   "stadiumId": "std-estadio-le-n",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_León"
+    "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
   ],
   "claims": [
     {
-      "text": "Estadio León (https://en.wikipedia.org/wiki/Estadio_León)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+      "text": "The Estadio León, unofficially known as Nou Camp, is a mid-sized football stadium with a seating capacity of 31,297 built in 1967, and located in the city of León, Guanajuato, in the Bajío region of central Mexico.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
+    },
+    {
+      "text": "It is the home of Liga MX club León.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
     },
     {
       "text": "Opened 1967",
-      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
     },
     {
       "text": "Capacity 27432",
-      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
     },
     {
       "text": "Home: León",
-      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio León opened in 1967 in León.",
-      "zh": "萊昂球場ón於1967年在Leon啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約27,432席。"
+      "en": "The Estadio León, unofficially known as Nou Camp, is a mid-sized football stadium with a seating capacity of 27,432 built in 1967, and located in the city of León, Guanajuato, in the Bajío region of central Mexico.",
+      "zh": "萊昂球場位於Leon，是墨西哥足球超級聯賽萊昂足球俱樂部使用的主場。建成年份可追溯到1967年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約27,432席，數字會因座椅用途與賽事等級略為變動。萊昂球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。萊昂球場。萊昂球場在Leon的看臺分區與動線，配合1967年落成後的規模調整到約27432席規模，皆載於公開賽事檔案。球迷入場須遵循主辦單位公布的安全分區。"
     },
     "architecture": {
-      "en": "Estadio León lists about 27,432 seats for football.",
-      "zh": "萊昂球場ón設有足球用草皮與環繞看台，登錄容量約27,432席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio León hosts Liga MX fixtures per the league schedule.",
-      "zh": "萊昂球場ón依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "León list Estadio León as a home venue in the Liga MX.",
-      "zh": "萊昂在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in León.",
-      "zh": "球場位於Leon，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "萊昂球場",

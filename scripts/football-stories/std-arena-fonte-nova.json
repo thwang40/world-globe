@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Arena Fonte Nova (https://en.wikipedia.org/wiki/Arena_Fonte_Nova)",
+      "text": "The Arena Fonte Nova, officially known as the Arena Acelen Fonte Nova for sponsorship reasons, is a football-specific stadium located in Salvador, Bahia, Brazil with a maximum capacity of 47,902 people.",
+      "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
+    },
+    {
+      "text": "The stadium was built in place of the older Estádio Fonte Nova.",
+      "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
+    },
+    {
+      "text": "Its primary tenant is Esporte Clube Bahia.",
       "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Arena Fonte Nova opened in 2013 in Salvador.",
-      "zh": "新水源體育場於2013年在薩爾瓦多 (消歧義)啟用，是Série A常用比賽場地。公開資料登錄足球容量約47,915席。"
+      "en": "The stadium was built in place of the older Estádio Fonte Nova.",
+      "zh": "新水源體育場位於薩爾瓦多，是巴西甲級足球聯賽巴希亞、保地花高足球競賽會足球俱樂部使用的主場。建成年份可追溯到2013年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約47,915席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計。世界盃期間曾調整媒體與安全分區。新水源體育場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Arena Fonte Nova lists about 47,915 seats for football.",
-      "zh": "新水源體育場設有足球用草皮與環繞看台，登錄容量約47,915席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The Arena Fonte Nova, officially known as the Arena Acelen Fonte Nova for sponsorship reasons, is a football-specific stadium located in Salvador, Bahia, Brazil with a maximum capacity of 47,902 people.",
+      "zh": "新水源體育場足球賽事登錄約47,915席。"
     },
     "moments": {
-      "en": "Arena Fonte Nova hosts Série A fixtures per the league schedule.",
-      "zh": "新水源體育場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The stadium was first used for the 2013 FIFA Confederations Cup and the subsequent 2014 FIFA World Cup, including the 5–1 win of The Netherlands over reigning World Champions Spain. The stadium was used as one of the venues for the football competition of the 2016 Summer Olympics held in Rio de Janeiro. The stadium was also selected to host matches for the 2019 Copa America.",
+      "zh": "2014年世界盃賽事曾在此進行，奧運足球賽事也曾在此登場。"
     },
     "homeTeam": {
-      "en": "Bahia, Botafogo list Arena Fonte Nova as a home venue in the Série A.",
-      "zh": "巴希亞、保地花高足球競賽會在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "Bahia, Botafogo play home matches at Arena Fonte Nova in the Série A.",
+      "zh": "巴希亞、保地花高足球競賽會等球隊在巴西甲級足球聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Salvador.",
-      "zh": "球場位於薩爾瓦多 (消歧義)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Spectators reach Arena Fonte Nova in Salvador; matchday buses and taxis concentrate on streets around the ground.",
+      "zh": "新水源體育場位於薩爾瓦多 (消歧義)都會區，賽日宜提早出發並留意封街。"
     }
   },
   "nameZh": "新水源體育場",

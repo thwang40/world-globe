@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Estadio Libertad Financiera (https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera)",
+      "text": "Estadio Alfonso Lastras, officially known as Estadio Libertad Financiera for sponsorship reasons, is a multi-use stadium in San Luis Potosí, Mexico.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
+    },
+    {
+      "text": "It is currently used mostly for football matches, and also music concerts.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
+    },
+    {
+      "text": "It used to be the home stadium of San Luis F.C.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Libertad Financiera opened in 2002 in San Luis Potosí City.",
-      "zh": "金融自由球場於2002年在聖路易斯波託西啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約25,709席。"
+      "en": "The stadium holds 25,709 people and was built in 2002. It is named after the late Alfonso Lastras Ramírez, who was co-founder of an early football club called Cachorros de San Luis. The stadium hosted a 2018 World Cup qualifying match against Trinidad and Tobago.",
+      "zh": "金融自由球場位於聖路易斯波託西，是墨西哥足球超級聯賽聖路易斯足球俱樂部使用的主場。建成年份可追溯到2002年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約25,709席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區金融自由球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。金融自由球場在聖路易斯波託西的看臺分區與動線，配合2002年落成後的規模調整到約25709席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Estadio Libertad Financiera lists about 25,709 seats for football.",
-      "zh": "金融自由球場設有足球用草皮與環繞看台，登錄容量約25,709席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio Libertad Financiera hosts Liga MX fixtures per the league schedule.",
-      "zh": "金融自由球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Atlético San Luis list Estadio Libertad Financiera as a home venue in the Liga MX.",
-      "zh": "聖路易斯在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in San Luis Potosí City.",
-      "zh": "球場位於聖路易斯波託西，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "金融自由球場",

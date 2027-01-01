@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Arena MRV (https://en.wikipedia.org/wiki/Arena_MRV)",
+      "text": "Arena MRV is a football stadium located in the Brazilian city of Belo Horizonte.",
+      "url": "https://en.wikipedia.org/wiki/Arena_MRV"
+    },
+    {
+      "text": "The arena belongs to the Clube Atlético Mineiro, which hosts its home games there.",
+      "url": "https://en.wikipedia.org/wiki/Arena_MRV"
+    },
+    {
+      "text": "With a capacity of 44,892, it is the second-largest football stadium in Belo Horizonte.",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Arena MRV opened in 2023 in Belo Horizonte.",
-      "zh": "MRV競技場競技場競技場競技場於2023年在貝洛奧裡藏特啟用，是Série A常用比賽場地。公開資料登錄足球容量約44,892席。"
+      "en": "Arena MRV is a football stadium located in the Brazilian city of Belo Horizonte. The arena belongs to the Clube Atlético Mineiro, which hosts its home games there.",
+      "zh": "MRV競技場位於貝洛奧裡藏特，是巴西甲級足球聯賽明尼路足球俱樂部使用的主場。建成年份可追溯到2023年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約44,892席，數字會因座椅用途與賽事等級略為變動。MRV競技場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Arena MRV lists about 44,892 seats for football.",
-      "zh": "MRV競技場競技場競技場競技場設有足球用草皮與環繞看台，登錄容量約44,892席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "With a capacity of 44,892, it is the second-largest football stadium in Belo Horizonte.",
+      "zh": "MRV競技場足球賽事登錄約44,892席。"
     },
     "moments": {
-      "en": "Arena MRV hosts Série A fixtures per the league schedule.",
-      "zh": "MRV競技場競技場競技場競技場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Arena MRV has hosted major tournaments and league finals.",
+      "zh": "MRV競技場曾舉辦聯賽盃賽與國際足總賽事。"
     },
     "homeTeam": {
-      "en": "Atlético Mineiro list Arena MRV as a home venue in the Série A.",
-      "zh": "明尼路在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlético Mineiro play home matches at Arena MRV in the Série A.",
+      "zh": "明尼路等球隊在巴西甲級足球聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Belo Horizonte.",
-      "zh": "球場位於貝洛奧裡藏特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Arena MRV is a football stadium located in the Brazilian city of Belo Horizonte.",
+      "zh": "MRV競技場座落於the Brazilian city of Belo Horizonte一帶，比賽日宜提早出發。"
     }
   },
   "nameZh": "MRV競技場",

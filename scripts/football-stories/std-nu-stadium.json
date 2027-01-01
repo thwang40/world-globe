@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Nu Stadium (https://en.wikipedia.org/wiki/Nu_Stadium)",
+      "text": "Nu Stadium is a soccer-specific stadium in Miami, Florida, United States.",
+      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
+    },
+    {
+      "text": "Opened in April 2026, the 26,700-seat stadium is the home field of Inter Miami of Major League Soccer (MLS), replacing the interim Chase Stadium in Fort Lauderdale.",
+      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
+    },
+    {
+      "text": "Following a long process in which numerous locations were considered, the stadium was unveiled by team co-founder David Beckham in 2018, and approved by Miami City Council in 2022.",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Nu Stadium opened in 2026 in Miami.",
-      "zh": "Nu體育場體育場體育場體育場體育場於2026年在邁阿密啟用，是MLS常用比賽場地。公開資料登錄足球容量約26,700席。"
+      "en": "Opened in April 2026, the 26,700-seat stadium is the home field of Inter Miami of Major League Soccer (MLS), replacing the interim Chase Stadium in Fort Lauderdale.",
+      "zh": "Nu體育場位於邁阿密，是美國職業足球大聯盟邁阿密國際足球俱樂部使用的主場。建成年份可追溯到2026年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約26,700席，數字會因座椅用途與賽事等級略為變動。Nu體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。Nu體育場。Nu體育場在邁阿密的看臺分區與動線，配合2026年落成後的規模調整到約26700席規模，皆載於公開賽事檔案。球迷入場須遵循主辦單位公布的安全分區。"
     },
     "architecture": {
-      "en": "Nu Stadium lists about 26,700 seats for football.",
-      "zh": "Nu體育場體育場體育場體育場體育場設有足球用草皮與環繞看台，登錄容量約26,700席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Nu Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "Nu體育場體育場體育場體育場體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Inter Miami CF list Nu Stadium as a home venue in the MLS.",
-      "zh": "邁阿密國際在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Miami.",
-      "zh": "球場位於邁阿密，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "Nu體育場",

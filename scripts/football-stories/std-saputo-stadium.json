@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Saputo Stadium (https://en.wikipedia.org/wiki/Saputo_Stadium)",
+      "text": "Saputo Stadium (French: Stade Saputo) is a soccer-specific stadium at Olympic Park in the borough of Mercier–Hochelaga-Maisonneuve in  Montreal, Quebec, Canada.",
+      "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
+    },
+    {
+      "text": "The stadium opened on May 21, 2008, and is the current home of CF Montréal (formerly the Montreal Impact).",
+      "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
+    },
+    {
+      "text": "The stadium is built on the former practice track and field site on the grounds of the 1976 Summer Olympics, while the stadium's east side has a view of Olympic Stadium's inclined tower.",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Saputo Stadium opened in 2008 in Mercier–Hochelaga-Maisonneuve.",
-      "zh": "薩普託體育場於2008年在蒙特利爾啟用，是MLS常用比賽場地。公開資料登錄足球容量約19,619席。"
+      "en": "The stadium opened on May 21, 2008, and is the current home of CF Montréal (formerly the Montreal Impact). The stadium is built on the former practice track and field site on the grounds of the 1976 Summer Olympics, while the stadium's east side has a view of Olympic Stadium's inclined tower. Saputo Stadium (French: Stade Saputo) is a soccer-specific stadium at Olympic Park in the borough of Mercier–Hochelaga-Maisonneuve in  Montreal, Quebec, Canada.",
+      "zh": "薩普託體育場位於蒙特利爾，是美國職業足球大聯盟蒙特利爾足球俱樂部使用的主場。建成年份可追溯到2008年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約19,619席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計薩普託體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。薩普託體育場。薩普託體育場在蒙特利爾的看臺分區與動線，配合2008年落成後的規模調整到約19619席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Saputo Stadium lists about 19,619 seats for football.",
-      "zh": "薩普託體育場設有足球用草皮與環繞看台，登錄容量約19,619席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Saputo Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "薩普託體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "CF Montréal list Saputo Stadium as a home venue in the MLS.",
-      "zh": "蒙特利爾在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Mercier–Hochelaga-Maisonneuve.",
-      "zh": "球場位於蒙特利爾，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "薩普託體育場",

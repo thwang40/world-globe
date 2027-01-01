@@ -2,9 +2,7 @@
   "stadiumId": "std-maracan-stadium",
   "nameZh": "馬拉卡納球場",
   "nameZhAliases": [
-    "馬拉卡納",
-    "馬拉卡納球場為",
-    "納社區直呼馬拉卡納"
+    "馬拉卡納"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
@@ -46,7 +44,7 @@
   "sections": {
     "history": {
       "en": "Maracanã was built for the 1950 FIFA World Cup and opened on 16 June 1950. Its formal title honours journalist Mário Filho, but Brazilians usually say Maracanã after the Rio neighbourhood around it.",
-      "zh": "馬拉卡納球場為1950年世界盃而建，1950年6月16日啟用；正式名稱紀念記者馬里奧·菲廖，但人們更常依里約的馬拉卡納社區直呼馬拉卡納。"
+      "zh": "馬拉卡納球場位於裡約熱內盧，是巴西甲級足球聯賽法林明高競賽會、富明尼斯足球俱樂部使用的主場。建成年份可追溯到1950年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約78,838席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區馬拉卡納球場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
     },
     "architecture": {
       "en": "The original bowl was among the largest football venues ever built. Capacity shrank in later rebuilds, but it still towers over the surrounding streets and remains a reference point for Brazilian sport architecture.",

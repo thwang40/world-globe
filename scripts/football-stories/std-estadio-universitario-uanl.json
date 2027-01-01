@@ -5,7 +5,7 @@
   ],
   "claims": [
     {
-      "text": "Estadio Universitario (https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL))",
+      "text": "Estadio Universitario (\"University Stadium\"), nicknamed El Volcán (Spanish for \"The Volcano\"), is a football stadium located on the campus of the Universidad Autónoma de Nuevo León (UANL) in San Nicolás de los Garza, Nuevo León, Mexico, a m",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Universitario opened in 1967 in San Nicolás de los Garza.",
-      "zh": "蒙特雷大學體育場於1967年在聖尼古拉斯-德洛斯加爾薩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約45,257席。"
+      "en": "Estadio Universitario (\"University Stadium\"), nicknamed El Volcán (Spanish for \"The Volcano\"), is a football stadium located on the campus of the Universidad Autónoma de Nuevo León (UANL) in San Nicolás de los Garza, Nuevo León, Mexico, a municipality in the Monterrey metropolitan area.",
+      "zh": "蒙特雷大學體育場位於聖尼古拉斯-德洛斯加爾薩，是墨西哥足球超級聯賽堤格雷斯UANL足球俱樂部使用的主場。建成年份可追溯到1967年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約45,257席，數字會因座椅用途與賽事等級略為變動。蒙特雷大學體育場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Estadio Universitario lists about 45,257 seats for football.",
-      "zh": "蒙特雷大學體育場設有足球用草皮與環繞看台，登錄容量約45,257席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The stadium lists about 45,257 seats for football.",
+      "zh": "蒙特雷大學體育場足球賽事登錄約45,257席。"
     },
     "moments": {
-      "en": "Estadio Universitario hosts Liga MX fixtures per the league schedule.",
-      "zh": "蒙特雷大學體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Estadio Universitario has hosted major tournaments and league finals.",
+      "zh": "蒙特雷大學體育場曾舉辦聯賽盃賽與國際足總賽事。"
     },
     "homeTeam": {
-      "en": "Tigres UANL list Estadio Universitario as a home venue in the Liga MX.",
-      "zh": "堤格雷斯UANL在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Tigres UANL play home matches at Estadio Universitario in the Liga MX.",
+      "zh": "堤格雷斯UANL等球隊在墨西哥足球超級聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in San Nicolás de los Garza.",
-      "zh": "球場位於聖尼古拉斯-德洛斯加爾薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Spectators reach Estadio Universitario in San Nicolás de los Garza; matchday buses and taxis concentrate on streets around the ground.",
+      "zh": "蒙特雷大學體育場位於聖尼古拉斯-德洛斯加爾薩都會區，賽日宜提早出發並留意封街。"
     }
   },
   "nameZh": "蒙特雷大學體育場",

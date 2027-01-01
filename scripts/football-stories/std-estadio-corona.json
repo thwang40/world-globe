@@ -5,7 +5,7 @@
   ],
   "claims": [
     {
-      "text": "Estadio Corona (https://en.wikipedia.org/wiki/Estadio_Corona)",
+      "text": "The Estadio Corona is a stadium in Torreón, Coahuila, Mexico, and the home stadium of Santos Laguna of Liga MX.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Corona"
     },
     {
@@ -23,28 +23,29 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Corona opened in 2009 in Torreón.",
-      "zh": "科羅娜球場於2009年在托雷翁啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
+      "en": "The Estadio Corona is a stadium in Torreón, Coahuila, Mexico, and the home stadium of Santos Laguna of Liga MX.",
+      "zh": "科羅娜球場位於託雷翁，是墨西哥足球超級聯賽桑托斯拉古納足球俱樂部使用的主場。建成年份可追溯到2009年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,000席，數字會因座椅用途與賽事等級略為變動。科羅娜球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。科羅娜球場。科羅娜球場在託雷翁的看臺分區與動線，配合2009年落成後的規模調整到約30000席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Estadio Corona lists about 30,000 seats for football.",
-      "zh": "科羅娜球場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio Corona hosts Liga MX fixtures per the league schedule.",
-      "zh": "科羅娜球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Santos Laguna list Estadio Corona as a home venue in the Liga MX.",
-      "zh": "桑托斯拉古納在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Torreón.",
-      "zh": "球場位於托雷翁，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "科羅娜球場",
   "nameZhAliases": [
-    "科羅娜"
+    "科羅娜",
+    "科羅娜球場位於託雷翁"
   ]
 }

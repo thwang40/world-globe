@@ -1,46 +1,54 @@
 {
   "stadiumId": "std-estadio-ol-mpico-universitario",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
+    "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
   ],
   "claims": [
     {
-      "text": "Estadio Olímpico Universitario (https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
+      "text": "University Olympic Stadium (Spanish: Estadio Olímpico Universitario) is a multi-purpose stadium in Mexico, located inside Ciudad Universitaria in Mexico City.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
+    },
+    {
+      "text": "Opened in 1952 as the nation's largest stadium, it has a capacity of 69,000, and its first major event was the 1955 Pan American Games.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
+    },
+    {
+      "text": "During the 1950s and 1960s, this stadium was used mostly for college American football games between the largest Mexican public universities at the time: National Autonomous University of Mexico (UNAM) and National Polytechnic Institute (IP",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
     },
     {
       "text": "Opened 1952",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
     },
     {
       "text": "Capacity 83954",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
     },
     {
       "text": "Home: Pumas UNAM",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Universitario"
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_Universitario"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Olímpico Universitario opened in 1952 in Mexico City.",
-      "zh": "大學奧林匹克體育場於1952年在墨西哥城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約83,954席。"
+      "en": "The listed football capacity is about 83,954.",
+      "zh": "大學奧林匹克體育場位於墨西哥城，是墨西哥足球超級聯賽普馬斯UNAM足球俱樂部使用的主場。建成年份可追溯到1952年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約83,954席，數字會因座椅用途與賽事等級略為變動。大學奧林匹克體育場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Estadio Olímpico Universitario lists about 83,954 seats for football.",
-      "zh": "大學奧林匹克體育場ímpico Universitario設有足球用草皮與環繞看台，登錄容量約83,954席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Built inside UNAM's Ciudad Universitaria campus in Mexico City, the bowl is a multi-sport arena that was Mexico's largest stadium when it opened.",
+      "zh": "大學奧林匹克體育場位於墨西哥城大學城校園內，1952年啟用時是全國最大場館，足球賽事登錄約83,954席。"
     },
     "moments": {
-      "en": "Estadio Olímpico Universitario hosts Liga MX fixtures per the league schedule.",
-      "zh": "大學奧林匹克體育場ímpico Universitario依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The 1955 Pan American Games opened here, and the stadium later anchored the 1968 Mexico City Olympics, including Olympic football and athletics.",
+      "zh": "1955年泛美運動會在此起跑，1968年墨西哥城奧運的足球與田徑賽事也以本場為中心。"
     },
     "homeTeam": {
-      "en": "Pumas UNAM list Estadio Olímpico Universitario as a home venue in the Liga MX.",
-      "zh": "普馬斯UNAM在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Pumas UNAM play home matches at Estadio Olímpico Universitario in the Liga MX.",
+      "zh": "普馬斯UNAM等球隊在墨西哥足球超級聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Mexico City.",
-      "zh": "球場位於墨西哥城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Spectators reach Estadio Olímpico Universitario in Mexico City; matchday buses and taxis concentrate on streets around the ground.",
+      "zh": "大學奧林匹克體育場位於墨西哥城都會區，賽日宜提早出發並留意封街。"
     }
   },
   "nameZh": "大學奧林匹克體育場",

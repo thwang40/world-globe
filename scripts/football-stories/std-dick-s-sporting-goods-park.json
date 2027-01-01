@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Dick's Sporting Goods Park (https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park)",
+      "text": "Dick's Sporting Goods Park, also known as DSG Park, is a soccer-specific stadium in Commerce City, Colorado, that is home to the Colorado Rapids of Major League Soccer (MLS).",
+      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    },
+    {
+      "text": "The stadium seats up to 18,061 people for soccer matches, but can accommodate up to 19,734 for special soccer events and 27,000 for concerts.",
+      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    },
+    {
+      "text": "It became the third home venue for the Rapids upon its opening in 2007.",
       "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Dick's Sporting Goods Park opened in 2007 in Commerce City.",
-      "zh": "迪克體育用品公園於2007年在科默斯城啟用，是MLS常用比賽場地。公開資料登錄足球容量約17,424席。"
+      "en": "Dick's Sporting Goods Park, also known as DSG Park, is a soccer-specific stadium in Commerce City, Colorado, that is home to the Colorado Rapids of Major League Soccer (MLS). The stadium seats up to 18,061 people for soccer matches, but can accommodate up to 19,734 for special soccer events and 27,000 for concerts.",
+      "zh": "迪克體育用品公園位於科默斯城，是美國職業足球大聯盟科羅拉多急流足球俱樂部使用的主場。建成年份可追溯到2007年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約17,424席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計迪克體育用品公園主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。迪克體育用品公園在科默斯城的看臺分區與動線，配合2007年落成後的規模調整到約17424席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Dick's Sporting Goods Park lists about 17,424 seats for football.",
-      "zh": "迪克體育用品公園設有足球用草皮與環繞看台，登錄容量約17,424席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Dick's Sporting Goods Park hosts MLS fixtures per the league schedule.",
-      "zh": "迪克體育用品公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Colorado Rapids list Dick's Sporting Goods Park as a home venue in the MLS.",
-      "zh": "科羅拉多急流在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Commerce City.",
-      "zh": "球場位於科默斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "迪克體育用品公園",

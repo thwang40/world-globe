@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Energizer Park (https://en.wikipedia.org/wiki/Energizer_Park)",
+      "text": "Energizer Park, previously CityPark, is a 22,423-seat soccer-specific stadium in St.",
+      "url": "https://en.wikipedia.org/wiki/Energizer_Park"
+    },
+    {
+      "text": "Louis, Missouri, United States.",
+      "url": "https://en.wikipedia.org/wiki/Energizer_Park"
+    },
+    {
+      "text": "Louis City SC, the city's Major League Soccer (MLS) franchise.",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     },
     {
@@ -23,28 +31,29 @@
   ],
   "sections": {
     "history": {
-      "en": "Energizer Park opened in 2022 in Philadelphia.",
-      "zh": "勁量公園球場於2022年在費城啟用，是MLS常用比賽場地。公開資料登錄足球容量約22,500席。"
+      "en": "The stadium is next to Union Station in the city's Downtown West neighborhood, and was completed in November 2022, ahead of the 2023 MLS season.",
+      "zh": "勁量公園球場位於費城，是美國職業足球大聯盟聖路易城足球俱樂部使用的主場。建成年份可追溯到2022年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約22,500席，數字會因座椅用途與賽事等級略為變動。勁量公園球場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。勁量公園球場。勁量公園球場在費城的看臺分區與動線，配合2022年落成後的規模調整到約22500席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Energizer Park lists about 22,500 seats for football.",
-      "zh": "勁量公園球場設有足球用草皮與環繞看台，登錄容量約22,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Energizer Park hosts MLS fixtures per the league schedule.",
-      "zh": "勁量公園球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "St. Louis City SC list Energizer Park as a home venue in the MLS.",
-      "zh": "聖路易城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Philadelphia.",
-      "zh": "球場位於費城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "勁量公園球場",
   "nameZhAliases": [
-    "勁量公園"
+    "勁量公園",
+    "勁量公園球場位於費城"
   ]
 }

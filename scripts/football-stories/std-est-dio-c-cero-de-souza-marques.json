@@ -1,53 +1,53 @@
 {
   "stadiumId": "std-est-dio-c-cero-de-souza-marques",
   "sources": [
+    "https://en.wikipedia.org/wiki/Est%C3%A1dio_C%C3%ADcero_de_Souza_Marques",
     "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
   ],
   "claims": [
     {
-      "text": "Estádio Cícero de Souza Marques (https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques)",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+      "text": "Estádio Municipal Cícero de Souza Marques is an association football stadium in Bragança Paulista, São Paulo, Brazil.",
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_C%C3%ADcero_de_Souza_Marques"
     },
     {
       "text": "Opened 1954",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_C%C3%ADcero_de_Souza_Marques"
     },
     {
       "text": "Capacity 15966",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_C%C3%ADcero_de_Souza_Marques"
     },
     {
       "text": "Home: Red Bull Bragantino",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+      "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_C%C3%ADcero_de_Souza_Marques"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estádio Cícero de Souza Marques opened in 1954 in Bragança Paulista.",
-      "zh": "西西羅·德索薩·馬克斯球場於1954年在布拉幹薩-保利斯塔啟用，是Série A常用比賽場地。公開資料登錄足球容量約15,966席。"
+      "en": "Estádio Municipal Cícero de Souza Marques is an association football stadium in Bragança Paulista, São Paulo, Brazil.",
+      "zh": "西西羅·德索薩·馬克斯球場位於布拉幹薩-保利斯塔，是巴西甲級足球聯賽巴拉干天奴紅牛、雷莫足球俱樂部使用的主場。建成年份可追溯到1954年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約15,966席，數字會因座椅用途與賽事等級略為變動。西西羅·德索薩·馬克斯球場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。西西羅·德索薩·馬克斯球場在布拉幹薩-保利斯塔的看臺分區與動線，配合1954年落成後的規模調整到約15966席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Estádio Cícero de Souza Marques lists about 15,966 seats for football.",
-      "zh": "西西羅·德索薩·馬克斯球場ádio Cícero de Souza Marques設有足球用草皮與環繞看台，登錄容量約15,966席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estádio Cícero de Souza Marques hosts Série A fixtures per the league schedule.",
-      "zh": "西西羅·德索薩·馬克斯球場ádio Cícero de Souza Marques依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Red Bull Bragantino, Remo, Santos list Estádio Cícero de Souza Marques as a home venue in the Série A.",
-      "zh": "巴拉干天奴紅牛、雷莫、桑托斯在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Bragança Paulista.",
-      "zh": "球場位於布拉幹薩-保利斯塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "西西羅·德索薩·馬克斯球場",
   "nameZhAliases": [
     "西西羅·德索薩·馬克斯",
     "西西羅",
-    "德索薩",
-    "馬克斯球場"
+    "德索薩"
   ]
 }

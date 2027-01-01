@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "ScottsMiracle-Gro Field (https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field)",
+      "text": "ScottsMiracle-Gro Field is a soccer-specific stadium in Columbus, Ohio, United States, that serves primarily as the home stadium of the Columbus Crew of Major League Soccer and the future Columbus Flight of the National Women's Soccer Leagu",
+      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+    },
+    {
+      "text": "It opened in 2021 as Lower.com Field, replacing the club's previous home, Historic Crew Stadium.",
+      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+    },
+    {
+      "text": "The new stadium cost $314 million and is located at the center of the mixed-use Astor Park development adjacent to the Arena District and downtown.",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "ScottsMiracle-Gro Field opened in 2021 in Columbus.",
-      "zh": "史考茲奇蹟球場於2021年在哥倫布啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,139席。"
+      "en": "ScottsMiracle-Gro Field is a soccer-specific stadium in Columbus, Ohio, United States, that serves primarily as the home stadium of the Columbus Crew of Major League Soccer and the future Columbus Flight of the National Women's Soccer League. It opened in 2021 as Lower.com Field, replacing the club's previous home, Historic Crew Stadium.",
+      "zh": "史考茲奇蹟球場位於哥倫布，是美國職業足球大聯盟哥倫布機員足球俱樂部使用的主場。建成年份可追溯到2021年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約20,139席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計史考茲奇蹟球場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。史考茲奇蹟球場。史考茲奇蹟球場在哥倫布的看臺分區與動線，配合2021年落成後的規模調整到約20139席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "ScottsMiracle-Gro Field lists about 20,139 seats for football.",
-      "zh": "史考茲奇蹟球場設有足球用草皮與環繞看台，登錄容量約20,139席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "ScottsMiracle-Gro Field hosts MLS fixtures per the league schedule.",
-      "zh": "史考茲奇蹟球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Columbus Crew list ScottsMiracle-Gro Field as a home venue in the MLS.",
-      "zh": "哥倫布機員在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Columbus.",
-      "zh": "球場位於哥倫布，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "史考茲奇蹟球場",

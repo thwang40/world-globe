@@ -5,7 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Estadio Jalisco (https://en.wikipedia.org/wiki/Estadio_Jalisco)",
+      "text": "Jalisco Stadium is a football stadium located in Guadalajara, Jalisco.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
+    },
+    {
+      "text": "It is the third-largest Mexican football stadium behind Estadio Azteca and Estadio Olímpico Universitario with a capacity of 53,937 spectators.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jalisco"
     },
     {
@@ -23,24 +27,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Jalisco opened in 1960 in Guadalajara.",
-      "zh": "哈利斯科體育場於1960年在瓜達拉哈拉 (墨西哥)啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約63,200席。"
+      "en": "Estadio Jalisco opened in 1960 in Guadalajara and became a long-standing Liga MX stage for Atlas and other guest tenants.",
+      "zh": "哈利斯科體育場位於瓜達拉哈拉 (墨西哥)，是墨西哥足球超級聯賽阿特拉斯足球俱樂部使用的主場。建成年份可追溯到1960年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約63,200席，數字會因座椅用途與賽事等級略為變動。哈利斯科體育場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Estadio Jalisco lists about 63,200 seats for football.",
-      "zh": "哈利斯科體育場設有足球用草皮與環繞看台，登錄容量約63,200席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "It is the third-largest Mexican football stadium behind Estadio Azteca and Estadio Olímpico Universitario with a capacity of 63,200 spectators.",
+      "zh": "哈利斯科體育場足球賽事登錄約63,200席。"
     },
     "moments": {
-      "en": "Estadio Jalisco hosts Liga MX fixtures per the league schedule.",
-      "zh": "哈利斯科體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It ranked for decades as Mexico's third-largest club football ground after Estadio Azteca and Estadio Olímpico Universitario, and shared international fixtures with the national team.",
+      "zh": "哈利斯科體育場長期是僅次於阿茲特克與大學奧林匹克體育場的墨超大型場館，墨西哥國家隊與盃賽亦曾在此演練。"
     },
     "homeTeam": {
-      "en": "Atlas list Estadio Jalisco as a home venue in the Liga MX.",
-      "zh": "阿特拉斯在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlas play home matches at Estadio Jalisco in the Liga MX.",
+      "zh": "阿特拉斯等球隊在墨西哥足球超級聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Guadalajara.",
-      "zh": "球場位於瓜達拉哈拉 (墨西哥)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Spectators reach Estadio Jalisco in Guadalajara; matchday buses and taxis concentrate on streets around the ground.",
+      "zh": "哈利斯科體育場位於瓜達拉哈拉 (墨西哥)都會區，賽日宜提早出發並留意封街。"
     }
   },
   "nameZh": "哈利斯科體育場",

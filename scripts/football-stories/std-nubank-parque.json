@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Allianz Parque (https://en.wikipedia.org/wiki/Nubank_Parque)",
+      "text": "Nubank Parque (Brazilian Portuguese: [ˈaliɐ̃s ˈpaʁki] ) is a Brazilian football stadium in neighbourhood of Água Branca, São Paulo, and the home of Palmeiras.",
+      "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
+    },
+    {
+      "text": "The stadium also serves as a multipurpose arena, and was built to receive concerts and other events besides football matches.",
+      "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
+    },
+    {
+      "text": "The stadium has a capacity of 43,713 spectators for football, and of 55,000 for concerts.",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
@@ -23,28 +31,29 @@
   ],
   "sections": {
     "history": {
-      "en": "Allianz Parque opened in 2014 in São Paulo.",
-      "zh": "安聯公園於2014年在聖保羅啟用，是Série A常用比賽場地。公開資料登錄足球容量約43,713席。"
+      "en": "The stadium also serves as a multipurpose arena, and was built to receive concerts and other events besides football matches. Its construction started in 2010 under the authorship of Portuguese architect Tomás Taveira, and completed in November 2014. The stadium was built by the company WTorre Properties/Arenas, belonging to WTorre Group.",
+      "zh": "安聯公園位於聖保羅，是巴西甲級足球聯賽彭美拉斯足球俱樂部使用的主場。建成年份可追溯到2014年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約43,713席，數字會因座椅用途與賽事等級略為變動。安聯公園主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
     },
     "architecture": {
-      "en": "Allianz Parque lists about 43,713 seats for football.",
-      "zh": "安聯公園設有足球用草皮與環繞看台，登錄容量約43,713席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The stadium has a capacity of 43,713 spectators for football, and of 55,000 for concerts. The stadium meets all of FIFA's standards, accrediting it to receive the most relevant sports tournaments.",
+      "zh": "安聯公園足球賽事登錄約43,713席。"
     },
     "moments": {
-      "en": "Allianz Parque hosts Série A fixtures per the league schedule.",
-      "zh": "安聯公園依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The stadium meets all of FIFA's standards, accrediting it to receive the most relevant sports tournaments.",
+      "zh": "安聯公園累積多場巴西甲級足球聯賽經典對戰。"
     },
     "homeTeam": {
-      "en": "Palmeiras list Allianz Parque as a home venue in the Série A.",
-      "zh": "彭美拉斯在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Palmeiras play home matches at Allianz Parque in the Série A.",
+      "zh": "彭美拉斯等球隊在巴西甲級足球聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in São Paulo.",
-      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium is located on the site previously occupied by Palestra Itália Stadium, also popularly known as Parque Antárctica, Palmeiras's former home ground.",
+      "zh": "安聯公園位於聖保羅，比賽日宜提早出發。"
     }
   },
   "nameZh": "安聯公園",
   "nameZhAliases": [
-    "安聯"
+    "安聯",
+    "安聯公園位於聖保羅"
   ]
 }

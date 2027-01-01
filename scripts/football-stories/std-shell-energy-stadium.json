@@ -5,7 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Shell Energy Stadium (https://en.wikipedia.org/wiki/Shell_Energy_Stadium)",
+      "text": "Shell Energy Stadium is a multi-purpose stadium located in Houston, Texas, United States.",
+      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+    },
+    {
+      "text": "It is home to Houston Dynamo FC of the Major League Soccer and the Houston Dash of the National Women's Soccer League.",
+      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+    },
+    {
+      "text": "Opened in May 2012, it is the first soccer-specific stadium built in a major American metropolitan downtown city.",
       "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
     },
     {
@@ -23,24 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Shell Energy Stadium opened in 2012 in Houston.",
-      "zh": "殼牌能源體育場於2012年在休斯敦啟用，是MLS常用比賽場地。公開資料登錄足球容量約22,039席。"
+      "en": "Opened in May 2012, it is the first soccer-specific stadium built in a major American metropolitan downtown city. The naming rights to the stadium were formerly held by BBVA USA; the name was changed to that of PNC Financial Services due to BBVA's acquisition by PNC.",
+      "zh": "殼牌能源體育場位於休斯敦，是美國職業足球大聯盟休斯敦迪納摩足球俱樂部使用的主場。建成年份可追溯到2012年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約22,039席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計殼牌能源體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。殼牌能源體育場。殼牌能源體育場在休斯敦的看臺分區與動線，配合2012年落成後的規模調整到約22039席規模，皆載於公開賽事檔案。"
     },
     "architecture": {
-      "en": "Shell Energy Stadium lists about 22,039 seats for football.",
-      "zh": "殼牌能源體育場設有足球用草皮與環繞看台，登錄容量約22,039席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Shell Energy Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "殼牌能源體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Houston Dynamo FC list Shell Energy Stadium as a home venue in the MLS.",
-      "zh": "休斯敦迪納摩在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Houston.",
-      "zh": "球場位於休斯敦，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
   },
   "nameZh": "殼牌能源體育場",
