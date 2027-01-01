@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-harare",
+  "nameZh": "哈拉雷體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Harare Sports Club was founded in 1900",
+      "url": "https://en.wikipedia.org/wiki/Harare_Sports_Club"
+    },
+    {
+      "text": "It was known as Salisbury Sports Club until 1982",
+      "url": "https://en.wikipedia.org/wiki/Harare_Sports_Club"
+    },
+    {
+      "text": "Capacity is 10,000",
+      "url": "https://en.wikipedia.org/wiki/Harare_Sports_Club"
+    },
+    {
+      "text": "The first Test here was in October 1992",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Harare Sports Club was founded in 1900 as Salisbury Sports Club and took its present name in 1982. It has been the primary cricket venue in Rhodesia and Zimbabwe since its foundation. The first Test here was in October 1992.",
+      "zh": "哈拉雷體育場於1900年以索爾茲伯里體育俱樂部之名成立，1982年改為現名。自成立以來一直是羅德西亞與辛巴威的主要板球場地。1992年10月舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "Zimbabwe Cricket owns the ground. Rugby, tennis, golf and squash are also played at the club.",
+      "zh": "辛巴威板球擁有此地。俱樂部也進行橄欖球、網球、高爾夫與壁球。"
+    },
+    "moments": {
+      "en": "The first Test was on 18 October 1992.",
+      "zh": "截至2026年6月哈拉雷體育場已舉辦41場男子測試賽。首場測試賽是1992年10月18日。"
+    },
+    "homeTeam": {
+      "en": "Zimbabwe's national team uses Harare Sports Club as its main home. Domestic first-class cricket is also staged here.",
+      "zh": "辛巴威國家隊以哈拉雷體育場為主要主場。國內一級板球賽也在此舉行。"
+    },
+    "visiting": {
+      "en": "The club is in Harare, Zimbabwe. Local taxis and buses from central Harare serve the sports-club grounds.",
+      "zh": "俱樂部位於辛巴威哈拉雷。從哈拉雷市中心可搭當地計程車或公車前往體育俱樂部場地。"
+    }
+  }
+}

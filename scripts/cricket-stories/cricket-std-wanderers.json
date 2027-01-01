@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-wanderers",
+  "nameZh": "流浪者球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wanderers_Stadium",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Wanderers Stadium opened in 1956",
+      "url": "https://en.wikipedia.org/wiki/Wanderers_Stadium"
+    },
+    {
+      "text": "Capacity is 34,000",
+      "url": "https://en.wikipedia.org/wiki/Wanderers_Stadium"
+    },
+    {
+      "text": "The first Test here was in December 1956",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    },
+    {
+      "text": "The ground is known as the Bullring",
+      "url": "https://en.wikipedia.org/wiki/Wanderers_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Wanderers Stadium opened in 1956 in Illovo, Johannesburg, replacing the Old Wanderers.",
+      "zh": "流浪者球場於1956年在約翰尼斯堡伊洛沃啟用，接替舊流浪者球場。1956年12月24日舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "The ground is known as the Bullring. Imperial Lions and Joburg Super Kings use the stadium.",
+      "zh": "球場俗稱鬥牛場。帝國獅與約翰尼斯堡超級國王在此比賽。"
+    },
+    "moments": {
+      "en": "The Wanderers has hosted Tests, ODIs and first-class cricket since 1956.",
+      "zh": "流浪者球場自1956年起舉辦測試賽、一日國際賽與一級板球賽。截至2026年12月此地已舉辦46場男子測試賽。"
+    },
+    "homeTeam": {
+      "en": "The South African men's team regularly plays internationals at the Wanderers. Domestic sides from Gauteng also use the ground.",
+      "zh": "南非男子隊經常在流浪者球場進行國際賽。豪登省的國內球隊也使用此地。"
+    },
+    "visiting": {
+      "en": "The stadium is south of Sandton in Illovo. Gautrain and Johannesburg buses serve Sandton, with road links south to Illovo.",
+      "zh": "球場位於桑頓以南的伊洛沃。豪登列車與約翰尼斯堡公車可達桑頓，再轉車南下伊洛沃。"
+    }
+  }
+}

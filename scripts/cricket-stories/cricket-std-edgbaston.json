@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-edgbaston",
+  "nameZh": "艾吉巴斯頓球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Edgbaston_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Edgbaston opened in 1882",
+      "url": "https://en.wikipedia.org/wiki/Edgbaston_Cricket_Ground"
+    },
+    {
+      "text": "Warwickshire play at Edgbaston",
+      "url": "https://en.wikipedia.org/wiki/Edgbaston_Cricket_Ground"
+    },
+    {
+      "text": "Permanent seating is about 25,000",
+      "url": "https://en.wikipedia.org/wiki/Edgbaston_Cricket_Ground"
+    },
+    {
+      "text": "Edgbaston hosted matches at the 2019 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Edgbaston_Cricket_Ground"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Edgbaston Cricket Ground opened in 1882 and is Warwickshire County Cricket Club's home in Birmingham. It has staged Tests, ODIs and T20Is.",
+      "zh": "艾吉巴斯頓球場於1882年啟用，是伯明罕沃里克郡板球俱樂部主場。此地舉辦測試賽、一日國際賽與T20I。"
+    },
+    "architecture": {
+      "en": "Permanent seating is listed at approximately 25,000. Birmingham Phoenix have used Edgbaston as a home in The Hundred since 2021.",
+      "zh": "伯明罕鳳凰自2021年起在The Hundred賽事以艾吉巴斯頓為主場。"
+    },
+    "moments": {
+      "en": "Edgbaston hosted matches at the 2019 Cricket World Cup, when England won the tournament, and at the 2017 Champions Trophy. It also staged the first women's T20 event at the 2022 Commonwealth Games.",
+      "zh": "艾吉巴斯頓舉辦過2019年世界盃賽事，該屆由英格蘭奪冠，也舉辦過2017年冠軍 Trophy。2022年大英國協運動會首項女子T20賽事也在此進行。"
+    },
+    "homeTeam": {
+      "en": "Warwickshire remain the resident county club. England regularly schedules international cricket at Edgbaston.",
+      "zh": "沃里克郡仍是駐場郡級俱樂部。英格蘭經常在艾吉巴斯頓安排國際賽。"
+    },
+    "visiting": {
+      "en": "The ground is in the Edgbaston area of Birmingham. Edgbaston cricket ground is served by local buses from Birmingham city centre.",
+      "zh": "球場位於伯明罕艾吉巴斯頓區。從伯明罕市中心可搭當地公車前往。"
+    }
+  }
+}

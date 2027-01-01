@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-adelaide-oval",
+  "nameZh": "阿德萊德橢圓球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adelaide_Oval",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Adelaide Oval was established in 1871",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Oval"
+    },
+    {
+      "text": "The ground was redeveloped between 2012 and 2014",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Oval"
+    },
+    {
+      "text": "Capacity is 53,500",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Oval"
+    },
+    {
+      "text": "The first Test here was in December 1884",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Adelaide Oval in the Adelaide Park Lands was established in 1871. The structures were rebuilt between 2012 and 2014. The first Test here was in December 1884.",
+      "zh": "阿德萊德公園地帶的阿德萊德橢圓球場於1871年設立。場館在2012至2014年間重建。1884年12月此地舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "Three grandstands remain: Riverbank, Eastern and Western. A heritage scoreboard stands beside a newer digital board. The Oval Hotel began operating in 2024.",
+      "zh": "場內保留河岸、東、西三座大看台。古蹟計分板與新式電子計分板並列。橢圓酒店於2024年開業。"
+    },
+    "moments": {
+      "en": "Adelaide Oval hosts day-night Tests, including the first day-night Test in November 2015.",
+      "zh": "阿德萊德橢圓球場舉辦日夜測試賽，包括2015年11月史上首場日夜測試賽。"
+    },
+    "homeTeam": {
+      "en": "South Australia, the Adelaide Strikers, Adelaide Football Club and Port Adelaide use the ground. The Australian men's team plays Tests here.",
+      "zh": "南澳隊、阿德萊德打擊者、阿德萊德足球俱樂部與阿德萊德港在此比賽。澳洲男子隊在此進行測試賽。"
+    },
+    "visiting": {
+      "en": "The ground is on War Memorial Drive in North Adelaide. Adelaide railway station and trams along King William Road serve the Park Lands.",
+      "zh": "球場位於北阿德萊德戰爭紀念大道。阿德萊德火車站與威廉王路電車可達公園地帶。"
+    }
+  }
+}

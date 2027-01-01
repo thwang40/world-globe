@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-newlands",
+  "nameZh": "紐蘭茲球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Newlands was established in 1888",
+      "url": "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground"
+    },
+    {
+      "text": "The first Test was in March 1889",
+      "url": "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground"
+    },
+    {
+      "text": "Capacity is 25,000",
+      "url": "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground"
+    },
+    {
+      "text": "Table Mountain and Devil's Peak overlook the ground",
+      "url": "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Newlands was established in 1888 on leased land at Mariendal Farm. The ground officially opened on 2 January 1888. The first Test was South Africa versus England in March 1889.",
+      "zh": "紐蘭茲球場於1888年在瑪麗恩達爾農場的租地上設立。1888年1月2日正式啟用。1889年3月南非對英格蘭，是首場測試賽。"
+    },
+    "architecture": {
+      "en": "Table Mountain and Devil's Peak overlook the ground. The Oaks Enclosure stands where pine trees were replaced by oaks before the 1902 Australian tour.",
+      "zh": "桌山與魔鬼山俯瞰球場。1902年澳洲來訪前，松樹改種橡樹，後來成為橡樹圍區。"
+    },
+    "moments": {
+      "en": "Western Province has played at Newlands since 1890. The ground tends to favour spin bowling more than most South African venues.",
+      "zh": "西開普省隊自1890年起在紐蘭茲比賽。相較多數南非場地，此地較有利於旋轉投手。"
+    },
+    "homeTeam": {
+      "en": "Western Province and MI Cape Town use Newlands. The South African men's team regularly plays Tests here.",
+      "zh": "西開普省隊與開普敦MI在紐蘭茲比賽。南非男子隊經常在此進行測試賽。"
+    },
+    "visiting": {
+      "en": "The ground is in Newlands, Cape Town, with the old brewery buildings behind the stadium. Local trains to Newlands station serve the suburb.",
+      "zh": "球場位於開普敦紐蘭茲，舊啤酒廠建築在球場後方。紐蘭茲火車站的區間車可達此郊區。"
+    }
+  }
+}

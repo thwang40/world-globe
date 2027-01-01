@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-oval",
+  "nameZh": "橢圓球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Oval",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "The Oval opened in 1845",
+      "url": "https://en.wikipedia.org/wiki/The_Oval"
+    },
+    {
+      "text": "The first English Test was here in September 1880",
+      "url": "https://en.wikipedia.org/wiki/The_Oval"
+    },
+    {
+      "text": "Capacity is 27,500",
+      "url": "https://en.wikipedia.org/wiki/The_Oval"
+    },
+    {
+      "text": "Surrey have played here since 1845",
+      "url": "https://en.wikipedia.org/wiki/The_Oval"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Oval in Kennington opened in 1845 and has been Surrey's home ever since. It was the first ground in England to host a Test, in September 1880. The last Test of the English season is traditionally played here.",
+      "zh": "肯寧頓橢圓球場於1845年啟用，此後一直是薩里郡主場。1880年9月此地成為英格蘭首座舉辦測試賽的球場。英格蘭球季最後一場測試賽傳統上在此舉行。"
+    },
+    "architecture": {
+      "en": "The Duchy of Cornwall owns the site. For sponsorship the ground is also called the Kia Oval.",
+      "zh": "康瓦爾公爵領地擁有這塊土地。因贊助合約，球場也稱起亞橢圓球場。"
+    },
+    "moments": {
+      "en": "The Oval staged England's first home Test against Australia in 1880.",
+      "zh": "1880年橢圓球場舉辦英格蘭對澳洲的首場主場測試賽。"
+    },
+    "homeTeam": {
+      "en": "Surrey County Cricket Club remains the resident county side. England regularly stages Tests, ODIs and T20Is at the Oval.",
+      "zh": "薩里郡板球俱樂部仍是駐場郡隊。英格蘭經常在橢圓球場進行測試賽、一日國際賽與T20I。"
+    },
+    "visiting": {
+      "en": "The ground is in Kennington, Lambeth, south London. Oval Underground station on the Northern line is beside the stadium.",
+      "zh": "球場位於倫敦南部蘭貝斯區肯寧頓。北線橢圓地鐵站就在球場旁。"
+    }
+  }
+}

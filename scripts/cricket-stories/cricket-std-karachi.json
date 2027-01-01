@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-karachi",
+  "nameZh": "喀拉蚩國家球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/National_Stadium,_Karachi",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was inaugurated in April 1955",
+      "url": "https://en.wikipedia.org/wiki/National_Stadium,_Karachi"
+    },
+    {
+      "text": "Capacity is 30,000",
+      "url": "https://en.wikipedia.org/wiki/National_Stadium,_Karachi"
+    },
+    {
+      "text": "The first Test here was in February 1955",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    },
+    {
+      "text": "Pakistan's Test record here is described as a fortress",
+      "url": "https://en.wikipedia.org/wiki/National_Stadium,_Karachi"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "National Stadium in Karachi was built in the early 1950s and inaugurated in April 1955. The Pakistan Cricket Board owns the ground.",
+      "zh": "喀拉蚩國家球場於1950年代初興建，1955年4月揭幕。巴基斯坦板球委員會擁有此地。2022年冠名合約後，球場也稱國家銀行球場。"
+    },
+    "architecture": {
+      "en": "Karachi Kings use the ground in the Pakistan Super League, along with other Sindh domestic sides.",
+      "zh": "喀拉蚩國王與信德其他國內球隊在巴基斯坦超級聯賽使用此地。"
+    },
+    "moments": {
+      "en": "Viv Richards scored 181 against Sri Lanka here at the 1987 World Cup.",
+      "zh": "1987年世界盃維夫·理查茲在此對斯里蘭卡得到181分。巴基斯坦在此主場測試賽戰績強勁。"
+    },
+    "homeTeam": {
+      "en": "Karachi Kings and Sindh domestic teams play at the National Stadium. Pakistan has staged many home Tests here since 1955.",
+      "zh": "喀拉蚩國王與信德國內球隊在國家球場比賽。巴基斯坦自1955年起在此舉辦多場主場測試賽。"
+    },
+    "visiting": {
+      "en": "The stadium is in Karachi, Sindh. Local buses and taxis from central Karachi serve the National Stadium Road area.",
+      "zh": "球場位於信德省喀拉蚩。從喀拉蚩市中心可搭當地公車或計程車前往國家球場路一帶。"
+    }
+  }
+}

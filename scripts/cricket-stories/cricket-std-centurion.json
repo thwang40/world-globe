@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-centurion",
+  "nameZh": "超級體育公園",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Centurion_Park",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Northerns have used the ground since 1986",
+      "url": "https://en.wikipedia.org/wiki/Centurion_Park"
+    },
+    {
+      "text": "The first Test was in November 1995",
+      "url": "https://en.wikipedia.org/wiki/Centurion_Park"
+    },
+    {
+      "text": "Capacity is 22,000",
+      "url": "https://en.wikipedia.org/wiki/Centurion_Park"
+    },
+    {
+      "text": "The town of Centurion took its name from the ground",
+      "url": "https://en.wikipedia.org/wiki/Centurion_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Centurion Park has been a home for Northerns since 1986. The first ODI was in December 1992. The first Test was South Africa versus England in November 1995. SuperSport later bought shares, and the ground is also called SuperSport Park.",
+      "zh": "森圖里翁公園自1986年起為北方隊主場。1992年12月舉辦首場一日國際賽。1995年11月南非對英格蘭，是首場測試賽。其後SuperSport購入股份，球場也稱超級體育公園。"
+    },
+    "architecture": {
+      "en": "SuperSport owns the ground. The ends are West Lane End and Hennops River End.",
+      "zh": "SuperSport擁有球場。兩端分別稱為西巷端與亨諾普斯河端。"
+    },
+    "moments": {
+      "en": "The 2000 Test against England ended after Hansie Cronje forfeited an innings. Sachin Tendulkar scored his 50th Test century here in December 2010. The ground hosted the 2009 Champions Trophy final.",
+      "zh": "2000年對英格蘭的測試賽，在漢西·克朗傑放棄一局後結束。2010年12月薩欽·坦都卡在此擊出第50個測試賽百分。2009年冠軍 Trophy 決賽也在此舉行。"
+    },
+    "homeTeam": {
+      "en": "The Titans and Pretoria Capitals use SuperSport Park. The South African men's team regularly plays Tests here, including Boxing Day matches.",
+      "zh": "泰坦與普利托利亞首都在超級體育公園比賽。南非男子隊經常在此進行測試賽，包括節禮日賽事。"
+    },
+    "visiting": {
+      "en": "The ground is in Centurion, between Pretoria and Johannesburg. Local roads from both cities serve the SuperSport Park precinct.",
+      "zh": "球場位於普利托利亞與約翰尼斯堡之間的森圖里翁。兩座城市的公路都可達超級體育公園園區。"
+    }
+  }
+}

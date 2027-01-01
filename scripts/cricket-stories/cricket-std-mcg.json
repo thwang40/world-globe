@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-mcg",
+  "nameZh": "墨爾本球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "The MCG was established in 1853",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground"
+    },
+    {
+      "text": "The first Test was played at the MCG in March 1877",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground"
+    },
+    {
+      "text": "The first ODI was played at the MCG in 1971",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground"
+    },
+    {
+      "text": "Capacity is about 95,000 seats plus standing room, totaling 100,024",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Melbourne Cricket Club established the Melbourne Cricket Ground in Yarra Park in 1853 and still manages the site. The Victorian Government owns the stadium through the MCG Trust. The ground hosted the first Test, Australia versus England, on 15 March 1877, and the first One Day International in 1971.",
+      "zh": "墨爾本板球俱樂部於1853年在雅拉公園設立墨爾本球場，至今仍負責營運。維多利亞州政府透過墨爾本球場信託擁有場館。1877年3月15日澳洲對英格蘭的史上首場測試賽在此舉行，1971年首場一日國際賽也在此登場。"
+    },
+    "architecture": {
+      "en": "Repeated renovations have made the MCG Australia's largest stadium and the largest in the Southern Hemisphere. The ground is on the Victorian Heritage Register and the Australian National Heritage List, and it houses the Australian Sports Museum.",
+      "zh": "它是澳洲最大、也是南半球最大的體育場。場館列入維多利亞州遺產名錄與澳洲國家遺產名錄，並設有澳洲體育博物館。"
+    },
+    "moments": {
+      "en": "The MCG stages the annual Boxing Day Test. It hosted Cricket World Cup finals in 1992 and 2015, and the opening and closing ceremonies of the 1956 Summer Olympics.",
+      "zh": "墨爾本球場每年舉辦節禮日測試賽。1992年與2015年世界盃決賽在此舉行，1956年夏季奧運開幕與閉幕典禮也在此進行。"
+    },
+    "homeTeam": {
+      "en": "Victoria's Sheffield Shield side, the Melbourne Stars and the Melbourne Renegades use the ground, as do several Australian Football League clubs. The Australian national cricket team regularly plays Tests here.",
+      "zh": "維多利亞州謝菲爾德盾隊、墨爾本之星與墨爾本叛逆者在此比賽，多支澳式足球聯盟球隊也使用此場。澳洲國家板球隊經常在此進行測試賽。"
+    },
+    "visiting": {
+      "en": "The ground stands in Yarra Park in East Melbourne. Jolimont and Richmond stations, and nearby tram routes, serve the precinct on major match days.",
+      "zh": "球場位於東墨爾本雅拉公園。重大比賽日可搭乘喬利蒙站、里奇蒙站或鄰近電車路線前往。"
+    }
+  }
+}

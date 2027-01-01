@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-scg",
+  "nameZh": "雪梨球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "The SCG was established in 1851",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground"
+    },
+    {
+      "text": "The Garrison Ground opened in February 1854",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground"
+    },
+    {
+      "text": "Capacity is 48,000",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground"
+    },
+    {
+      "text": "The first Test here was in February 1882",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "In 1851 part of the Sydney Common was granted to the British Army as a cricket ground. The ground opened as the Garrison Ground in February 1854. The first Test at the SCG was in February 1882.",
+      "zh": "1851年部分雪梨公地撥給英軍作為板球場。1854年2月此地以衛戍球場之名啟用。1882年2月雪梨球場舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "Venues NSW manages the stadium in Moore Park. The SCG was also Sydney's main rugby venue for much of the 20th century.",
+      "zh": "二十世紀大部分時間，雪梨球場也是雪梨主要的橄欖球場。"
+    },
+    "moments": {
+      "en": "The SCG traditionally hosts a New Year Test.",
+      "zh": "雪梨球場傳統上舉辦新年測試賽。截至2026年1月此地已舉辦113場男子測試賽。"
+    },
+    "homeTeam": {
+      "en": "New South Wales, the Sydney Sixers and the Sydney Swans use the ground. The Australian men's team regularly plays Tests here.",
+      "zh": "新南威爾斯隊、雪梨六人隊與雪梨天鵝在此比賽。澳洲男子隊經常在此進行測試賽。"
+    },
+    "visiting": {
+      "en": "The SCG is in Moore Park, east of central Sydney. Central station and nearby light rail and bus routes serve the Moore Park precinct.",
+      "zh": "雪梨球場位於雪梨市中心以東的摩爾公園。中央車站與鄰近輕軌、公車可達摩爾公園園區。"
+    }
+  }
+}

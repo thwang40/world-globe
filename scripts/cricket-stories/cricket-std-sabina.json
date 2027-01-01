@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-sabina",
+  "nameZh": "薩賓娜公園",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sabina_Park",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Sabina Park was established in 1895",
+      "url": "https://en.wikipedia.org/wiki/Sabina_Park"
+    },
+    {
+      "text": "The first Test was in April 1930",
+      "url": "https://en.wikipedia.org/wiki/Sabina_Park"
+    },
+    {
+      "text": "Infobox capacity is 15,600",
+      "url": "https://en.wikipedia.org/wiki/Sabina_Park"
+    },
+    {
+      "text": "Garfield Sobers scored 365 not out here",
+      "url": "https://en.wikipedia.org/wiki/Sabina_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sabina Park in Kingston was established in 1895 and is Jamaica's only Test ground. Kingston Cricket Club rented the land from 1880 and bought it in 1890. The first Test was West Indies versus England in April 1930.",
+      "zh": "京斯敦薩賓娜公園於1895年設立，是牙買加唯一的測試賽場。京斯敦板球俱樂部自1880年起租用土地，1890年買下。1930年4月西印度群島對英格蘭，是首場測試賽。"
+    },
+    "architecture": {
+      "en": "The George Headley Stand dominates the south end. Floodlights were commissioned in August 2014. The ends are named after Michael Holding and Courtney Walsh.",
+      "zh": "喬治·海德利看台位於南端。泛光燈於2014年8月啟用。兩端以邁克爾·霍爾丁與考特尼·沃爾什命名。"
+    },
+    "moments": {
+      "en": "Andy Sandham scored 325 here in 1930, the first Test triple century. Garfield Sobers made 365 not out against Pakistan in 1958. The January 1998 Test against England was abandoned because the pitch was unfit.",
+      "zh": "1930年安迪·桑德姆在此得到325分，是史上第一個測試賽三百分。1958年加菲爾德·索伯斯對巴基斯坦得到365分未出局。1998年1月對英格蘭的測試賽因球場不適合比賽而中止。"
+    },
+    "homeTeam": {
+      "en": "Jamaica's first-class team plays at Sabina Park. West Indies use the ground for Tests and limited-overs internationals.",
+      "zh": "牙買加一級板球隊在薩賓娜公園比賽。西印度群島在此進行測試賽與限制輪數國際賽。"
+    },
+    "visiting": {
+      "en": "The ground is in Kingston, with the Blue Mountains to the north. Local buses and taxis from downtown Kingston serve Sabina Park.",
+      "zh": "球場位於京斯敦，北面是藍山。從京斯敦市中心可搭當地公車或計程車前往薩賓娜公園。"
+    }
+  }
+}

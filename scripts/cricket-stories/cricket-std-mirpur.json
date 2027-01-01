@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-mirpur",
+  "nameZh": "孟加拉虎國家球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sher-e-Bangla_National_Cricket_Stadium",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "The first ODI was on 8 December 2006",
+      "url": "https://en.wikipedia.org/wiki/Sher-e-Bangla_National_Cricket_Stadium"
+    },
+    {
+      "text": "The first Test was on 25 May 2007",
+      "url": "https://en.wikipedia.org/wiki/Sher-e-Bangla_National_Cricket_Stadium"
+    },
+    {
+      "text": "Capacity is 25,416",
+      "url": "https://en.wikipedia.org/wiki/Sher-e-Bangla_National_Cricket_Stadium"
+    },
+    {
+      "text": "The BCB took over the ground in 2004",
+      "url": "https://en.wikipedia.org/wiki/Sher-e-Bangla_National_Cricket_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Mirpur ground was built for football in 1988. The Bangladesh Cricket Board took it over in 2004. The first ODI after redevelopment was on 8 December 2006, and the first Test was on 25 May 2007 against India.",
+      "zh": "達卡米爾布爾的孟加拉虎國家球場於1988年為足球而建。孟加拉板球委員會於2004年接手。改建後首場一日國際賽是2006年12月8日，首場測試賽是2007年5月25日對印度。"
+    },
+    "architecture": {
+      "en": "The stadium is named after A. K. Fazlul Huq, known as Sher-e-Bangla. Floodlights were fitted in 2009.",
+      "zh": "球場以有孟加拉虎之稱的A·K·法茲盧爾·胡克命名。2009年裝設泛光燈。"
+    },
+    "moments": {
+      "en": "The ground hosted matches at the 2011 World Cup and the finals of the 2014 World Twenty20. On 17 January 2018 it became the fastest venue to reach 100 ODIs.",
+      "zh": "此地舉辦過2011年世界盃賽事與2014年世界T20決賽。2018年1月17日成為最快達到100場一日國際賽的場地。"
+    },
+    "homeTeam": {
+      "en": "Bangladesh's men's and women's teams use Mirpur as their main home. Dhaka Capitals also play here in domestic T20 cricket.",
+      "zh": "孟加拉男女國家隊以米爾布爾為主要主場。達卡首都也在此進行國內T20賽事。"
+    },
+    "visiting": {
+      "en": "The stadium is in Mirpur, about 10 kilometres from central Dhaka. Local buses and CNG auto-rickshaws serve the Mirpur stadium area.",
+      "zh": "球場位於米爾布爾，距達卡市中心約10公里。當地公車與壓縮天然氣三輪車可達米爾布爾球場一帶。"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-barsapara",
+  "nameZh": "巴薩帕拉球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Assam_Cricket_Association_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The first match was on 4 November 2012",
+      "url": "https://en.wikipedia.org/wiki/Assam_Cricket_Association_Stadium"
+    },
+    {
+      "text": "The stadium was inaugurated on 10 October 2017",
+      "url": "https://en.wikipedia.org/wiki/Assam_Cricket_Association_Stadium"
+    },
+    {
+      "text": "Capacity is 46,000",
+      "url": "https://en.wikipedia.org/wiki/Assam_Cricket_Association_Stadium"
+    },
+    {
+      "text": "The first Test was India v South Africa in November 2025",
+      "url": "https://en.wikipedia.org/wiki/Assam_Cricket_Association_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The first match at Barsapara was a women's inter-state game on 4 November 2012. Sarbananda Sonowal inaugurated the stadium on 10 October 2017, when India played Australia in a T20I. The first Test was India versus South Africa on 22 November 2025.",
+      "zh": "巴薩帕拉首場比賽是2012年11月4日的女子邦際賽。2017年10月10日薩爾巴南達·索諾瓦爾主持揭幕，當日印度對澳洲進行T20I。2025年11月22日印度對南非，是首場測試賽。"
+    },
+    "architecture": {
+      "en": "The official name is Dr. Bhupen Hazarika Cricket Stadium. It is the largest sports stadium in north-eastern India.",
+      "zh": "正式名稱是布彭·哈札里卡博士板球場。它是印度東北最大的體育場。"
+    },
+    "moments": {
+      "en": "Rajasthan Royals first used Guwahati for IPL home games in April 2023. The opening match of the 2025 Women's World Cup was played here on 30 September 2025.",
+      "zh": "拉賈斯坦皇家於2023年4月首次在古瓦哈提進行印度超級聯賽主場賽。2025年女子世界盃開幕戰於2025年9月30日在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Rajasthan Royals use Barsapara in Guwahati for 2027 IPL home matches.",
+      "zh": "拉賈斯坦皇家2027年印度超級聯賽在古瓦哈提巴薩帕拉球場設定主場。"
+    },
+    "visiting": {
+      "en": "The stadium is in Barsapara, Guwahati. City buses and taxis from Guwahati railway station serve the Barsapara area.",
+      "zh": "球場位於古瓦哈提巴薩帕拉。從古瓦哈提火車站可搭市區公車或計程車前往。"
+    }
+  }
+}

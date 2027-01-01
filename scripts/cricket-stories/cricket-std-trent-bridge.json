@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-trent-bridge",
+  "nameZh": "特倫特橋球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Trent_Bridge",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Trent Bridge opened in 1841",
+      "url": "https://en.wikipedia.org/wiki/Trent_Bridge"
+    },
+    {
+      "text": "The first Test here was in 1899",
+      "url": "https://en.wikipedia.org/wiki/Trent_Bridge"
+    },
+    {
+      "text": "Capacity is 17,500",
+      "url": "https://en.wikipedia.org/wiki/Trent_Bridge"
+    },
+    {
+      "text": "Stuart Broad took 8 for 15 here in 2015",
+      "url": "https://en.wikipedia.org/wiki/Trent_Bridge"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Trent Bridge was first used for cricket in the 1830s, with a recorded match in 1838. William Clarke opened the ground in 1841. Nottinghamshire have played here since 1841, and the first Test was in 1899.",
+      "zh": "特倫特橋球場在1830年代開始用於板球，1838年有比賽紀錄。威廉·克拉克於1841年啟用球場。諾丁漢郡自1841年起在此比賽，1899年舉辦首場測試賽。"
+    },
+    "architecture": {
+      "en": "The ground is in West Bridgford, across the Trent from Nottingham. The pavilion dates from an 1889 foundation.",
+      "zh": "球場位於西布里奇福德，與諾丁漢隔特倫特河相望。更衣樓可追溯到1889年的基礎。"
+    },
+    "moments": {
+      "en": "Stuart Broad took 8 for 15 against Australia on 6 August 2015. Denis Compton scored 278 against Pakistan in 1954, the ground's record Test score. England made 481 for 6 against Australia in an ODI here in 2018.",
+      "zh": "2015年8月6日斯圖爾特·布羅德對澳洲拿下8失15分。1954年丹尼斯·康普頓對巴基斯坦得到278分，是此地測試賽最高個人分數。2018年英格蘭在此於一日國際賽對澳洲得到481分失6個三柱門。"
+    },
+    "homeTeam": {
+      "en": "Nottinghamshire County Cricket Club is headquartered at Trent Bridge. England uses the ground for Tests and limited-overs internationals.",
+      "zh": "諾丁漢郡板球俱樂部總部設於特倫特橋。英格蘭在此進行測試賽與限制輪數國際賽。"
+    },
+    "visiting": {
+      "en": "West Bridgford is south of the River Trent. Nottingham station and local buses to West Bridgford serve the ground on match days.",
+      "zh": "西布里奇福德位於特倫特河以南。比賽日可從諾丁漢車站轉乘前往西布里奇福德的公車。"
+    }
+  }
+}

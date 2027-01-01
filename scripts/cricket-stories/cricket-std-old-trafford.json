@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-old-trafford",
+  "nameZh": "老特拉福德球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Old Trafford opened in 1857",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+    },
+    {
+      "text": "Lancashire have played here since 1864",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+    },
+    {
+      "text": "The first Ashes Test in England was here in 1884",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+    },
+    {
+      "text": "Jim Laker took 19 wickets here in 1956",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Old Trafford opened in 1857 as Manchester Cricket Club's home and has been Lancashire's home since 1864. It is England's second-oldest Test venue after The Oval. Since 2013 the sponsored name has been Emirates Old Trafford.",
+      "zh": "老特拉福德球場於1857年啟用，起初是曼徹斯特板球俱樂部主場，1864年起成為蘭開夏主場。它是繼橢圓球場之後英格蘭第二古老的測試賽場。2013年起贊助名稱為阿聯酋老特拉福德。"
+    },
+    "architecture": {
+      "en": "The ground sits in Old Trafford, Greater Manchester.",
+      "zh": "球場位於大曼徹斯特老特拉福德。"
+    },
+    "moments": {
+      "en": "The first Ashes Test in England was played here in 1884. In 1956 Jim Laker took 19 wickets for 90 runs against Australia. The ground has hosted the Cricket World Cup five times.",
+      "zh": "1884年英格蘭首場灰燼盃測試賽在此舉行。1956年吉姆·萊克對澳洲拿下19個三柱門，失90分。此地五度舉辦板球世界盃。"
+    },
+    "homeTeam": {
+      "en": "Lancashire County Cricket Club is the resident side. England uses Old Trafford for Tests and limited-overs internationals.",
+      "zh": "蘭開夏郡板球俱樂部是駐場球隊。英格蘭在老特拉福德進行測試賽與限制輪數國際賽。"
+    },
+    "visiting": {
+      "en": "Old Trafford tram stop and nearby Manchester United football traffic share the same district. Match-day visitors usually arrive by tram or train to the Trafford area.",
+      "zh": "老特拉福德電車站與鄰近的曼聯足球人潮位於同一區。比賽日多半搭電車或火車到特拉福德一帶。"
+    }
+  }
+}

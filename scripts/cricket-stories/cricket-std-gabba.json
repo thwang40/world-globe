@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-gabba",
+  "nameZh": "加巴球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Gabba",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "The Gabba opened in 1895",
+      "url": "https://en.wikipedia.org/wiki/The_Gabba"
+    },
+    {
+      "text": "The first Test here was in November 1931",
+      "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+    },
+    {
+      "text": "Wikipedia infobox lists cricket capacity of 37,000",
+      "url": "https://en.wikipedia.org/wiki/The_Gabba"
+    },
+    {
+      "text": "Queensland and Brisbane Heat use the ground",
+      "url": "https://en.wikipedia.org/wiki/The_Gabba"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Gabba in Woolloongabba opened in 1895. It has hosted Tests since November 1931. The Queensland Government owns the stadium.",
+      "zh": "伍倫加巴的加巴球場於1895年啟用。1931年11月起舉辦測試賽。昆士蘭州政府擁有這座球場。"
+    },
+    "architecture": {
+      "en": "The ground is also used for Australian rules football by the Brisbane Lions.",
+      "zh": "布里斯本獅子也在此進行澳式足球。"
+    },
+    "moments": {
+      "en": "Australia's long unbeaten Test run at the Gabba became part of the ground's reputation.",
+      "zh": "澳洲在加巴的長期測試賽不敗紀錄成為球場名聲的一部分。1931年11月27日舉辦首場測試賽。"
+    },
+    "homeTeam": {
+      "en": "Queensland, the Brisbane Heat and the Brisbane Lions use the Gabba. The Australian men's team regularly plays Tests here.",
+      "zh": "昆士蘭隊、布里斯本熱火與布里斯本獅子使用加巴。澳洲男子隊經常在此進行測試賽。"
+    },
+    "visiting": {
+      "en": "The Gabba is in Woolloongabba, south of central Brisbane. Woolloongabba busway station is the closest public-transport stop.",
+      "zh": "加巴位於布里斯本市中心以南的伍倫加巴。伍倫加巴公車專用道站是最近的大眾運輸站。"
+    }
+  }
+}

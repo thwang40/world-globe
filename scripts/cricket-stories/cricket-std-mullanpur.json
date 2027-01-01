@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-mullanpur",
+  "nameZh": "亞達文德拉·辛格國際球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Maharaja_Yadavindra_Singh_International_Cricket_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was established in 2021",
+      "url": "https://en.wikipedia.org/wiki/Maharaja_Yadavindra_Singh_International_Cricket_Stadium"
+    },
+    {
+      "text": "Capacity is 38,000",
+      "url": "https://en.wikipedia.org/wiki/Maharaja_Yadavindra_Singh_International_Cricket_Stadium"
+    },
+    {
+      "text": "Punjab Kings have used it since 2021",
+      "url": "https://en.wikipedia.org/wiki/Maharaja_Yadavindra_Singh_International_Cricket_Stadium"
+    },
+    {
+      "text": "The only men's Test here was India v Afghanistan in June 2026",
+      "url": "https://en.wikipedia.org/wiki/Maharaja_Yadavindra_Singh_International_Cricket_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Maharaja Yadavindra Singh International Cricket Stadium in Mullanpur was established in 2021. It is named after Yadavindra Singh, the last ruling maharaja of Patiala. Punjab Kings have been tenants since 2021 and have used it as an IPL home from 2024.",
+      "zh": "穆蘭普爾的亞達文德拉·辛格國際球場於2021年設立，以帕蒂亞拉末代土邦主亞達文德拉·辛格命名。旁遮普國王自2021年起使用此地，並自2024年起作為印度超級聯賽主場。"
+    },
+    "architecture": {
+      "en": "The floodlit ground uses a herringbone drainage system and a sand-based field. Two stands were named after Yuvraj Singh and Harmanpreet Kaur in December 2025.",
+      "zh": "這座有泛光燈的球場採用人字排水系統與沙質場地。2025年12月兩座看台分別以尤夫拉吉·辛格與哈曼普麗特·考爾命名。"
+    },
+    "moments": {
+      "en": "The only men's Test here was India versus Afghanistan on 6–10 June 2026. The first men's T20I was India versus South Africa on 11 December 2025.",
+      "zh": "此地唯一一場男子測試賽是2026年6月6日至10日印度對阿富汗。首場男子T20I是2025年12月11日印度對南非。"
+    },
+    "homeTeam": {
+      "en": "Punjab Kings play IPL home matches in Mullanpur, with Dharamshala as a 2027 second venue.",
+      "zh": "旁遮普國王以穆蘭普爾新昌迪加爾球場為印度超級聯賽主場；2027年另於達蘭薩拉出賽。"
+    },
+    "visiting": {
+      "en": "The ground is in New Chandigarh, Mullanpur, Mohali district. Road access from Chandigarh and Mohali is the usual route on match days.",
+      "zh": "球場位於莫哈利縣新昌迪加爾穆蘭普爾。比賽日通常從昌迪加爾與莫哈利搭車前往。"
+    }
+  }
+}

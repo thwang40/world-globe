@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-kensington",
+  "nameZh": "肯辛頓橢圓球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kensington_Oval",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_grounds"
+  ],
+  "claims": [
+    {
+      "text": "Kensington Oval was established in 1871",
+      "url": "https://en.wikipedia.org/wiki/Kensington_Oval"
+    },
+    {
+      "text": "The first Test was in January 1930",
+      "url": "https://en.wikipedia.org/wiki/Kensington_Oval"
+    },
+    {
+      "text": "Capacity is 30,549",
+      "url": "https://en.wikipedia.org/wiki/Kensington_Oval"
+    },
+    {
+      "text": "The 2007 World Cup final was played here",
+      "url": "https://en.wikipedia.org/wiki/Kensington_Oval"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kensington Oval in Bridgetown was established in 1871. Pickwick Cricket Club took formal ownership in 1882. The first Test was West Indies versus England in January 1930.",
+      "zh": "橋鎮肯辛頓橢圓球場於1871年設立。皮克威克板球俱樂部於1882年正式取得所有權。1930年1月西印度群島對英格蘭，是首場測試賽。"
+    },
+    "architecture": {
+      "en": "The stands were rebuilt for the 2007 World Cup. The ends are named after Malcolm Marshall and Joel Garner.",
+      "zh": "看台為2007年世界盃重建。兩端以馬爾科姆·馬歇爾與喬爾·加納命名。"
+    },
+    "moments": {
+      "en": "Australia beat Sri Lanka in the 2007 World Cup final here. England won the 2010 World Twenty20 final. India beat South Africa by 7 runs in the 2024 T20 World Cup final.",
+      "zh": "2007年世界盃決賽澳洲在此擊敗斯里蘭卡。英格蘭贏得2010年世界T20決賽。2024年T20世界盃決賽印度以7分擊敗南非。"
+    },
+    "homeTeam": {
+      "en": "Barbados Cricket Association and the Barbados Royals use Kensington Oval. West Indies regularly play Tests and limited-overs internationals here.",
+      "zh": "巴貝多巴球協會與巴貝多皇家使用肯辛頓橢圓球場。西印度群島經常在此進行測試賽與限制輪數國際賽。"
+    },
+    "visiting": {
+      "en": "The ground is in western Bridgetown. Local buses and taxis from Bridgetown centre serve Fontabelle and the Oval.",
+      "zh": "球場位於橋鎮西部。從橋鎮市中心可搭當地公車或計程車前往豐塔貝爾與橢圓球場。"
+    }
+  }
+}

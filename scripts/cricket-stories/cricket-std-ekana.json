@@ -1,0 +1,48 @@
+{
+  "stadiumId": "cricket-std-ekana",
+  "nameZh": "埃卡納球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ekana_Cricket_Stadium",
+    "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+  ],
+  "claims": [
+    {
+      "text": "Ekana Stadium opened in 2017",
+      "url": "https://en.wikipedia.org/wiki/Ekana_Cricket_Stadium"
+    },
+    {
+      "text": "Infobox capacity is 50,100",
+      "url": "https://en.wikipedia.org/wiki/Ekana_Cricket_Stadium"
+    },
+    {
+      "text": "First Test was Afghanistan v West Indies in November 2019",
+      "url": "https://en.wikipedia.org/wiki/Ekana_Cricket_Stadium"
+    },
+    {
+      "text": "Lucknow Super Giants have played here since 2022",
+      "url": "https://en.wikipedia.org/wiki/Ekana_Cricket_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ekana Cricket Stadium in Lucknow opened in 2017. In 2018 it was renamed after Atal Bihari Vajpayee. International cricket returned to the city on 6 November 2018 with an India–West Indies T20I.",
+      "zh": "勒克瑙埃卡納球場於2017年啟用。2018年改以阿塔爾·比哈里·瓦傑帕伊命名。2018年11月6日印度對西印度群島T20I，國際賽事重返勒克瑙。"
+    },
+    "architecture": {
+      "en": "The ground sits in Ekana Sportz City, Gomti Nagar Extension. The stadium is noted for long straight boundaries.",
+      "zh": "球場位於戈姆蒂納加延伸區的埃卡納體育城。此地以較長的直邊界聞名。"
+    },
+    "moments": {
+      "en": "The first Test was Afghanistan versus West Indies on 27 November 2019. Rohit Sharma scored a T20I century here on 6 November 2018. The ground hosted five matches at the 2023 World Cup.",
+      "zh": "2019年11月27日阿富汗對西印度群島，是球場首場測試賽。2018年11月6日羅希特·夏爾馬在此擊出T20I百分。2023年世界盃在此舉行五場比賽。"
+    },
+    "homeTeam": {
+      "en": "Lucknow Super Giants have used Ekana as their IPL home since 2022. Uttar Pradesh and UP Warriorz also play here.",
+      "zh": "勒克瑙超級巨人自2022年起以埃卡納為印度超級聯賽主場。北方邦隊與北方邦戰士也在此比賽。"
+    },
+    "visiting": {
+      "en": "The stadium is in Gomti Nagar Extension on the eastern side of Lucknow. Local buses and taxis from Lucknow Junction and Charbagh serve the Sportz City area.",
+      "zh": "球場位於勒克瑙東側戈姆蒂納加延伸區。從勒克瑙交會站與查爾巴格可搭公車或計程車前往體育城。"
+    }
+  }
+}

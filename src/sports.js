@@ -55,6 +55,7 @@ function pickMessage() {
   if (state.sportId === "nhl") return tx("pickNhl");
   if (state.sportId === "volleyball") return tx("pickVolleyball");
   if (state.sportId === "golf") return tx("pickGolf");
+  if (state.sportId === "cricket") return tx("pickCricket");
   return state.sportId === "basketball" ? tx("pickArena") : tx("pickStadium");
 }
 
@@ -67,6 +68,7 @@ function loadingMessage() {
   if (state.sportId === "nhl") return tx("loadingNhl");
   if (state.sportId === "volleyball") return tx("loadingVolleyball");
   if (state.sportId === "golf") return tx("loadingGolf");
+  if (state.sportId === "cricket") return tx("loadingCricket");
   return tx("loadingBaseball");
 }
 
@@ -79,6 +81,7 @@ function failMessage() {
   if (state.sportId === "nhl") return tx("failNhl");
   if (state.sportId === "volleyball") return tx("failVolleyball");
   if (state.sportId === "golf") return tx("failGolf");
+  if (state.sportId === "cricket") return tx("failCricket");
   return tx("failBaseball");
 }
 
@@ -153,7 +156,7 @@ function visibleStadiums() {
 }
 
 function teamLeagueLabel(team) {
-  if (state.sportId === "golf") return filterLabel(team.league);
+  if (state.sportId === "golf" || state.sportId === "cricket") return filterLabel(team.league);
   // Volleyball league ids are not display names, and division labels already name the league.
   if (state.sportId === "volleyball") return filterLabel(team.conference || team.league);
   return team.conference ? `${team.league} · ${filterLabel(team.conference)}` : team.league;
@@ -251,7 +254,7 @@ function teamBlock(team) {
           : `<button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamLabel(team))}</button>
              ${primary ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>` : ""}
              ${
-               (state.sportId === "tennis" || state.sportId === "golf") && team.eventStart
+               (state.sportId === "tennis" || state.sportId === "golf" || state.sportId === "cricket") && team.eventStart
                  ? `<p class="sports-park sports-park-muted">${escapeHtml(formatEventRange(team.eventStart, team.eventEnd))}</p>`
                  : ""
              }`
@@ -307,6 +310,8 @@ function leagueSection(league, leagueTeams) {
     ordered = [...leagueTeams].sort((a, b) => a.name.localeCompare(b.name));
   } else if (state.sportId === "tennis" || state.sportId === "golf") {
     ordered = [...leagueTeams].sort((a, b) => (a.eventEnd || "").localeCompare(b.eventEnd || ""));
+  } else if (state.sportId === "cricket") {
+    ordered = [...leagueTeams].sort((a, b) => teamName(a).localeCompare(teamName(b)));
   } else if ((state.sportId === "nfl" && league === "NFL") || (state.sportId === "nhl" && league === "NHL")) {
     ordered = [...leagueTeams].sort((a, b) => teamName(a).localeCompare(teamName(b)));
   }
@@ -476,7 +481,7 @@ function detailHtml(stadium) {
       if (state.sportId === "f1") {
         return team.league === "Calendar" ? teamLabel(team) : teamName(team);
       }
-      if (state.sportId === "tennis" || state.sportId === "golf") {
+      if (state.sportId === "tennis" || state.sportId === "golf" || (state.sportId === "cricket" && team.league === "Test")) {
         return teamName(team);
       }
       const country =
@@ -698,6 +703,7 @@ export async function mountSports(options = {}) {
               <button type="button" data-sport="nhl"></button>
               <button type="button" data-sport="volleyball"></button>
               <button type="button" data-sport="golf"></button>
+              <button type="button" data-sport="cricket"></button>
             </div>
             <h2 data-sports-title></h2>
             <p data-sports-later hidden></p>
