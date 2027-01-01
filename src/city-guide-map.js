@@ -186,5 +186,5 @@ export function fitCityGuidePins(pins) {
 
 export function flyCityGuidePin(pin) {
   if (!ready || !map || !pin) return;
-  map.flyTo({ center: [pin.lng, pin.lat], zoom: Math.max(map.getZoom(), 13), duration: 600, essential: true });
+  map.flyTo({ center: [pin.lng, pin.lat], zoom: Math.max(map.getZoom(), 13), duration: 600, essential: true, offset: [0, Math.min(180, map.getContainer().clientHeight * 0.25)] });
 }
