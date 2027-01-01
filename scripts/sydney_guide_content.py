@@ -628,7 +628,7 @@ GUIDE = {
                             {"t": "text", "v": "Tourist staples: ferry T1 Circular Quay–Manly, train T1 Western/North Shore through the CBD, light rail L2/L3 for Darling Harbour and stadium stops, bus routes along Oxford Street to Bondi."},
                         ],
                         "zh": [
-                            {"t": "text", "v": "觀光常用：T1 渡輪循環碼頭—Manly、火車經 CBD 的 T1 線、L2／L3 輕軌至情人港一帶、以及往邦迪的牛津街公車。"},
+                            {"t": "text", "v": "觀光常用：F1 渡輪循環碼頭—Manly、火車經 CBD 的 T1 線、L2／L3 輕軌至情人港一帶、以及往邦迪的牛津街公車。"},
                         ],
                     },
                 },
