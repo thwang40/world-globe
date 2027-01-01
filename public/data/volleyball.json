@@ -1314,6 +1314,12 @@
           "https://zh.wikipedia.org/wiki/台灣職業排球聯盟",
           "https://tpvl.tw/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NTU_Sports_Center_and_NTU_playground_20201213_%28cropped%29.jpg/960px-NTU_Sports_Center_and_NTU_playground_20201213_%28cropped%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:NTU_Sports_Center_and_NTU_playground_20201213_%28cropped%29.jpg",
+        "author": "Solomon203",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -1395,6 +1401,12 @@
           "https://zh.wikipedia.org/wiki/新竹可利工程師",
           "https://zh.wikipedia.org/wiki/台灣職業排球聯盟"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Hsinchu_City_Gymnasium_2021-02-26.jpg/960px-Hsinchu_City_Gymnasium_2021-02-26.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hsinchu_City_Gymnasium_2021-02-26.jpg",
+        "author": "T Gordon Cheng",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -1476,6 +1488,12 @@
           "https://zh.wikipedia.org/wiki/台灣職業排球聯盟",
           "https://ticket-tsgskyhawks.tsgsports.tw/info/Tickets"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/%E9%B3%B3%E5%B1%B1%E9%AB%94%E8%82%B2%E9%A4%A8.jpg/960px-%E9%B3%B3%E5%B1%B1%E9%AB%94%E8%82%B2%E9%A4%A8.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:%E9%B3%B3%E5%B1%B1%E9%AB%94%E8%82%B2%E9%A4%A8.jpg",
+        "author": "ㄚ文",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -1561,6 +1579,12 @@
           "https://www.svleague.jp/team/voreas/",
           "https://www.svleague.jp/news/detail/100091/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Facade_of_Asahikawa_Gymnasium.JPG/960px-Facade_of_Asahikawa_Gymnasium.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Facade_of_Asahikawa_Gymnasium.JPG",
+        "author": "w:ja:user:ダブルで",
+        "license": "Public domain"
       }
     },
     {
@@ -1602,6 +1626,12 @@
           "https://www.svleague.jp/team/hokkaidoys/",
           "https://www.svleague.jp/news/detail/100091/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Kita_Gas_Arena_Sapporo_46.jpg/960px-Kita_Gas_Arena_Sapporo_46.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Kita_Gas_Arena_Sapporo_46.jpg",
+        "author": "Psjk2106",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -1642,6 +1672,12 @@
           "https://ja.wikipedia.org/wiki/東京グレートベアーズ",
           "https://www.svleague.jp/team/tokyogb/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Yoyogi-National-First-Gymnasium-01.jpg/960px-Yoyogi-National-First-Gymnasium-01.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Yoyogi-National-First-Gymnasium-01.jpg",
+        "author": "Rs1421",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -1682,6 +1718,12 @@
           "https://ja.wikipedia.org/wiki/信州松本トライデンツ",
           "https://www.svleague.jp/team/matsumototd/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Matsumoto_City_Gymnasium.JPG/960px-Matsumoto_City_Gymnasium.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Matsumoto_City_Gymnasium.JPG",
+        "author": "禁樹なずな",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -1771,7 +1813,13 @@
       },
       "nameZhAliases": [
         "岡崎中央綜合公園"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Okazaki-chuo-sogo-taiikukan_F-league.JPG/960px-Okazaki-chuo-sogo-taiikukan_F-league.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Okazaki-chuo-sogo-taiikukan_F-league.JPG",
+        "author": "Jubi mochi",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-entrio",
@@ -1814,7 +1862,13 @@
       },
       "nameZhAliases": [
         "Entrio"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/ENTRIO.jpg/960px-ENTRIO.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:ENTRIO.jpg",
+        "author": "Nryate",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-panasonic",
@@ -1858,7 +1912,13 @@
       },
       "nameZhAliases": [
         "Panasonic "
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Panasonic_Arena_Panpans_vs_Suntory_%282%29.JPG/960px-Panasonic_Arena_Panpans_vs_Suntory_%282%29.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Panasonic_Arena_Panpans_vs_Suntory_%282%29.JPG",
+        "author": "Blancoyrojo",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-asue-osaka",
@@ -1902,6 +1962,12 @@
           "https://www.svleague.jp/team/suntory/",
           "https://www.svleague.jp/team/osaka/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Osaka_Municipal_Central_Gymnasium_ao.jpg/960px-Osaka_Municipal_Central_Gymnasium_ao.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Osaka_Municipal_Central_Gymnasium_ao.jpg",
+        "author": "Sakai Yayoi",
+        "license": "CC0"
       }
     },
     {
@@ -1989,7 +2055,13 @@
       },
       "nameZhAliases": [
         "Green Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Hiroshima_Prefectural_Sports_Center_2021-03_ac_%281%29.jpg/960px-Hiroshima_Prefectural_Sports_Center_2021-03_ac_%281%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hiroshima_Prefectural_Sports_Center_2021-03_ac_%281%29.jpg",
+        "author": "Asturio Cantabrio",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-ichikikushikino",
@@ -2078,7 +2150,13 @@
       },
       "nameZhAliases": [
         "CNA Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Akita_Municipal_Gymnasium_20111014a.jpg/960px-Akita_Municipal_Gymnasium_20111014a.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Akita_Municipal_Gymnasium_20111014a.jpg",
+        "author": "掬茶",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "vb-std-bonz-arena",
@@ -2118,6 +2196,12 @@
           "https://ja.wikipedia.org/wiki/デンソーエアリービーズ",
           "https://www.svleague.jp/team/denso/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/%E9%83%A1%E5%B1%B1%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E9%A4%A8.JPG/960px-%E9%83%A1%E5%B1%B1%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E9%A4%A8.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:%E9%83%A1%E5%B1%B1%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E9%A4%A8.JPG",
+        "author": "藍原あおい",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -2158,6 +2242,12 @@
           "https://ja.wikipedia.org/wiki/Astemoリヴァーレ茨城",
           "https://www.svleague.jp/team/astemo/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Hitachinaka_City_General_Sports_Park_General_Gymnasium.jpg/960px-Hitachinaka_City_General_Sports_Park_General_Gymnasium.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hitachinaka_City_General_Sports_Park_General_Gymnasium.jpg",
+        "author": "小石川人晃",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -2201,7 +2291,13 @@
       },
       "nameZhAliases": [
         "前橋市民體育館"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Maebashi_Citizen_gymnasium_2016-10.jpg/960px-Maebashi_Citizen_gymnasium_2016-10.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Maebashi_Citizen_gymnasium_2016-10.jpg",
+        "author": "京葉快速26",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-lipro-budokan",
@@ -2245,7 +2341,13 @@
       },
       "nameZhAliases": [
         "埼玉縣立武道館"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%A6%E9%81%93%E9%A4%A8.jpg/960px-%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%A6%E9%81%93%E9%A4%A8.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E6%AD%A6%E9%81%93%E9%A4%A8.jpg",
+        "author": "Souka Kinmei",
+        "license": "CC0"
+      }
     },
     {
       "id": "vb-std-todoroki",
@@ -2288,7 +2390,13 @@
       },
       "nameZhAliases": [
         "等等力Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Todoroki_Arena.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Todoroki_Arena.jpg",
+        "author": "日陰猫Joga at Japanese Wikipedia",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "vb-std-kurobe",
@@ -2328,6 +2436,12 @@
           "https://ja.wikipedia.org/wiki/KUROBEアクアフェアリーズ富山",
           "https://www.svleague.jp/team/toyama/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Kurobe_City_General_Sports_Center.png",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Kurobe_City_General_Sports_Center.png",
+        "author": "NASA World Wind",
+        "license": "Public domain"
       }
     },
     {
@@ -2416,7 +2530,13 @@
       },
       "nameZhAliases": [
         "Wing Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kariya_Wing_Arena_2020-10_ac_%284%29.jpg/960px-Kariya_Wing_Arena_2020-10_ac_%284%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Kariya_Wing_Arena_2020-10_ac_%284%29.jpg",
+        "author": "Asturio Cantabrio",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-shiga-daihatsu",
@@ -2456,6 +2576,12 @@
           "https://ja.wikipedia.org/wiki/東レアローズ滋賀",
           "https://www.svleague.jp/team/torayshiga/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Shiga_Arena1.jpg/960px-Shiga_Arena1.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Shiga_Arena1.jpg",
+        "author": "Waka77",
+        "license": "CC0"
       }
     },
     {
@@ -2499,7 +2625,13 @@
       },
       "nameZhAliases": [
         "大和工業Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Himeji_Super_Arena_gymnasium_202603.jpg/960px-Himeji_Super_Arena_gymnasium_202603.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Himeji_Super_Arena_gymnasium_202603.jpg",
+        "author": "Sashimiteishoku",
+        "license": "CC0"
+      }
     },
     {
       "id": "vb-std-okayama",
@@ -2544,7 +2676,13 @@
       },
       "nameZhAliases": [
         "Shigeto Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Momotaro_arena%2C_September%2C_2010.JPG/960px-Momotaro_arena%2C_September%2C_2010.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Momotaro_arena%2C_September%2C_2010.JPG",
+        "author": "Shinjom",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "vb-std-saga",
@@ -2587,7 +2725,13 @@
       },
       "nameZhAliases": [
         "SAGA Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/SAGA_Arena_2023-08_02.jpg/960px-SAGA_Arena_2023-08_02.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:SAGA_Arena_2023-08_02.jpg",
+        "author": "Peka",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-cuneo",
@@ -2630,6 +2774,12 @@
           "https://it.wikipedia.org/wiki/Cuneo_Volley",
           "https://grandavolley.it/news/granda-volley-ai-nastri-di-partenza-della-prossima-lvf-serie-a1-fineco"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/PalazzettodellosportCuneo.jpg/960px-PalazzettodellosportCuneo.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:PalazzettodellosportCuneo.jpg",
+        "author": "Luigi.tuby",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -2678,7 +2828,13 @@
       },
       "nameZhAliases": [
         "Allianz Cloud"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Allianz_Cloud_Milano_2022_-_interior.jpg/960px-Allianz_Cloud_Milano_2022_-_interior.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Allianz_Cloud_Milano_2022_-_interior.jpg",
+        "author": "Saggittarius A",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-cisterna",
@@ -2720,6 +2876,12 @@
           "https://it.wikipedia.org/wiki/Cisterna_Volley",
           "https://www.legavolley.it/service/impianti.php"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Inside_view_of_Cisterna_di_Latina%27s_Palazzetto_dello_Sport.jpg/960px-Inside_view_of_Cisterna_di_Latina%27s_Palazzetto_dello_Sport.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Cisterna_di_Latina%27s_Palazzetto_dello_Sport.jpg",
+        "author": "THeK3nger",
+        "license": "CC0"
       }
     },
     {
@@ -2849,7 +3011,13 @@
       },
       "nameZhAliases": [
         "BTS Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Palatrento2025.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Palatrento2025.jpg",
+        "author": "it:User:Sir Luca",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-kioene",
@@ -2892,7 +3060,13 @@
       },
       "nameZhAliases": [
         "Kioene Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/PalaFabris_3.jpg/960px-PalaFabris_3.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:PalaFabris_3.jpg",
+        "author": "WikiMatt at Italian Wikipedia",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-pala-magis",
@@ -2937,7 +3111,13 @@
       },
       "nameZhAliases": [
         "Pala Magis"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Marmi_Lanza.jpg/960px-Marmi_Lanza.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Marmi_Lanza.jpg",
+        "author": "Jacopo Prisco",
+        "license": "CC BY-SA 2.5"
+      }
     },
     {
       "id": "vb-std-pala-barton",
@@ -2980,7 +3160,13 @@
       },
       "nameZhAliases": [
         "PalaBarton Energy"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/PalaEvangelisti_Perugia.jpg/960px-PalaEvangelisti_Perugia.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:PalaEvangelisti_Perugia.jpg",
+        "author": "Perugia-City.com",
+        "license": "CC BY 2.0"
+      }
     },
     {
       "id": "vb-std-crisafulli",
@@ -3066,7 +3252,13 @@
       },
       "nameZhAliases": [
         "帕尼尼體育館"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Palapanini_casamodena.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Palapanini_casamodena.jpg",
+        "author": "Pallavolo Modena",
+        "license": "CC0"
+      }
     },
     {
       "id": "vb-std-opiquad-monza",
@@ -3109,7 +3301,13 @@
       },
       "nameZhAliases": [
         "Opiquad"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Palazzetto_monza.jpg/960px-Palazzetto_monza.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Palazzetto_monza.jpg",
+        "author": "Simonemb",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-palageorge",
@@ -3281,7 +3479,13 @@
       },
       "nameZhAliases": [
         "Facchetti"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Palafacchetti.jpg/960px-Palafacchetti.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Palafacchetti.jpg",
+        "author": "Simauer",
+        "license": "Public domain"
+      }
     },
     {
       "id": "vb-std-pala-igor",
@@ -3324,7 +3528,13 @@
       },
       "nameZhAliases": [
         "Pala Igor"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Panoramica_Sporting_Palace_Novara.jpg/960px-Panoramica_Sporting_Palace_Novara.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Panoramica_Sporting_Palace_Novara.jpg",
+        "author": "Toni82",
+        "license": "Public domain"
+      }
     },
     {
       "id": "vb-std-pala-wanny",
@@ -3370,7 +3580,13 @@
       },
       "nameZhAliases": [
         "Palazzo Wanny"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Palazzo_Wanny_-_ATP_Firenze_Open.jpg/960px-Palazzo_Wanny_-_ATP_Firenze_Open.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Palazzo_Wanny_-_ATP_Firenze_Open.jpg",
+        "author": "Johnyamaha",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-biella-forum",
@@ -3414,7 +3630,13 @@
       },
       "nameZhAliases": [
         "比耶拉Forum"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Il_Biella_Forum.jpeg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Il_Biella_Forum.jpeg",
+        "author": "Ramellale",
+        "license": "Public domain"
+      }
     },
     {
       "id": "vb-std-megabox",
@@ -3458,7 +3680,13 @@
       },
       "nameZhAliases": [
         "Pala Megabox"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Pala_Nino_Pizza.jpg/960px-Pala_Nino_Pizza.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pala_Nino_Pizza.jpg",
+        "author": "Filippo Baioni",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-cervia",
@@ -3542,7 +3770,13 @@
       },
       "nameZhAliases": [
         "Palaverde"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Benetton-khimki.jpg/960px-Benetton-khimki.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Benetton-khimki.jpg",
+        "author": "Ste81",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "vb-std-palafenera",
@@ -3625,6 +3859,12 @@
           "https://tr.wikipedia.org/wiki/VakıfBank_SK",
           "https://sultanlar.volleystation.com/tr/results/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Vak%C4%B1fBank_Spor_Saray%C4%B1.jpg/960px-Vak%C4%B1fBank_Spor_Saray%C4%B1.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Vak%C4%B1fBank_Spor_Saray%C4%B1.jpg",
+        "author": "Justinianus",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -3673,6 +3913,12 @@
           "https://sultanlar.volleystation.com/tr/results/",
           "https://efeler.volleystation.com/tr/results/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/20240309_183317_Fenerbahce_THY_3.jpg/960px-20240309_183317_Fenerbahce_THY_3.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:20240309_183317_Fenerbahce_THY_3.jpg",
+        "author": "HalitBaris",
+        "license": "CC0"
       }
     },
     {
@@ -3720,6 +3966,12 @@
           "https://sultanlar.volleystation.com/tr/results/",
           "https://efeler.volleystation.com/tr/results/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Ba%C5%9Fkent_Voleybol_Salonu_3.JPG/960px-Ba%C5%9Fkent_Voleybol_Salonu_3.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ba%C5%9Fkent_Voleybol_Salonu_3.JPG",
+        "author": "Cetorhinus",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -3765,6 +4017,12 @@
           "https://sultanlar.volleystation.com/tr/results/",
           "https://efeler.volleystation.com/tr/results/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ataturk_Kapali_Spor_Salonu.jpg/960px-Ataturk_Kapali_Spor_Salonu.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ataturk_Kapali_Spor_Salonu.jpg",
+        "author": "Yalın Arslan",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -3940,7 +4198,13 @@
       },
       "nameZhAliases": [
         "HDI Sigorta"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Eczac%C4%B1ba%C5%9F%C4%B1_Sports_Hall_20251217_%283%29.jpg/960px-Eczac%C4%B1ba%C5%9F%C4%B1_Sports_Hall_20251217_%283%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Eczac%C4%B1ba%C5%9F%C4%B1_Sports_Hall_20251217_%283%29.jpg",
+        "author": "Zafer",
+        "license": "CC BY 4.0"
+      }
     },
     {
       "id": "vb-std-aksaray",
@@ -4067,7 +4331,13 @@
       },
       "nameZhAliases": [
         "Şahinbey"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Karata%C5%9F%C5%9EahinbeySporSalonu.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Karata%C5%9F%C5%9EahinbeySporSalonu.jpg",
+        "author": "Cegal52",
+        "license": "CC0"
+      }
     },
     {
       "id": "vb-std-gebze",
@@ -4278,7 +4548,13 @@
       },
       "nameZhAliases": [
         "Cebeci"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cebeci_Sport_Hall.png",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Cebeci_Sport_Hall.png",
+        "author": "NASA World Wind",
+        "license": "Public domain"
+      }
     },
     {
       "id": "vb-std-mustafa-ozel",
@@ -4407,7 +4683,13 @@
       },
       "nameZhAliases": [
         "Globus"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Hala_sportowo_widowiskowa_globus%2C_lublin.jpg/960px-Hala_sportowo_widowiskowa_globus%2C_lublin.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hala_sportowo_widowiskowa_globus%2C_lublin.jpg",
+        "author": "Nie wiem",
+        "license": "Public domain"
+      }
     },
     {
       "id": "vb-std-torwar",
@@ -4450,7 +4732,13 @@
       },
       "nameZhAliases": [
         "Torwar"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hala_Torwar_2020a.jpg/960px-Hala_Torwar_2020a.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hala_Torwar_2020a.jpg",
+        "author": "Adrian Grycuk",
+        "license": "CC BY-SA 3.0 pl"
+      }
     },
     {
       "id": "vb-std-podpromie",
@@ -4497,7 +4785,13 @@
       },
       "nameZhAliases": [
         "Podpromie"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hala_Podpromie.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hala_Podpromie.JPG",
+        "author": "No machine-readable author provided. Houx assumed (based on copyright claims).",
+        "license": "Public domain"
+      }
     },
     {
       "id": "vb-std-energia-belchatow",
@@ -4540,7 +4834,13 @@
       },
       "nameZhAliases": [
         "Energia"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Hala_Energia_%28Be%C5%82chat%C3%B3w%29_1.JPG/960px-Hala_Energia_%28Be%C5%82chat%C3%B3w%29_1.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hala_Energia_%28Be%C5%82chat%C3%B3w%29_1.JPG",
+        "author": "Triskaidekafil",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "vb-std-urania",
@@ -4584,7 +4884,13 @@
       },
       "nameZhAliases": [
         "Urania"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Olsztyn_-_widok_z_wie%C5%BCy_ci%C5%9Bnie%C5%84_02.jpg/960px-Olsztyn_-_widok_z_wie%C5%BCy_ci%C5%9Bnie%C5%84_02.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Olsztyn_-_widok_z_wie%C5%BCy_ci%C5%9Bnie%C5%84_02.jpg",
+        "author": "Zala",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-azoty",
@@ -4624,6 +4930,12 @@
           "https://pl.wikipedia.org/wiki/ZAKSA_Kędzierzyn-Koźle",
           "https://pl.wikipedia.org/wiki/Tauron_Liga_(mężczyzn)"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Hala_azoty.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hala_azoty.jpg",
+        "author": "Pawiwa90",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -4664,6 +4976,12 @@
           "https://pl.wikipedia.org/wiki/Trefl_Gdańsk",
           "https://pl.wikipedia.org/wiki/Tauron_Liga_(mężczyzn)"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/GdanskSopot_ErgoArena_20110603.jpg/960px-GdanskSopot_ErgoArena_20110603.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:GdanskSopot_ErgoArena_20110603.jpg",
+        "author": "Lisarlena",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -4704,6 +5022,12 @@
           "https://pl.wikipedia.org/wiki/Ślepsk_Malow_Suwałki",
           "https://pl.wikipedia.org/wiki/Tauron_Liga_(mężczyzn)"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Suwa%C5%82ki_Arena_od_zewn%C4%85trz.jpg/960px-Suwa%C5%82ki_Arena_od_zewn%C4%85trz.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Suwa%C5%82ki_Arena_od_zewn%C4%85trz.jpg",
+        "author": "Szajrud21",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -4747,7 +5071,13 @@
       },
       "nameZhAliases": [
         "Jastrzębie-Zdrój"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/HalaSportowaJastrz%C4%99bie.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:HalaSportowaJastrz%C4%99bie.jpg",
+        "author": "Kanion",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-arena-gorzow",
@@ -4870,7 +5200,13 @@
       },
       "nameZhAliases": [
         "DMD Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Mecz_Ligi_%C5%9Awiatowej_Polska_-_Iran_w_Hali_Sportowej_Cz%C4%99stochowa.JPG/960px-Mecz_Ligi_%C5%9Awiatowej_Polska_-_Iran_w_Hali_Sportowej_Cz%C4%99stochowa.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Mecz_Ligi_%C5%9Awiatowej_Polska_-_Iran_w_Hali_Sportowej_Cz%C4%99stochowa.JPG",
+        "author": "Rafalkus",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-arena-katowice-hala",
@@ -4955,6 +5291,12 @@
           "https://pl.wikipedia.org/wiki/BKS_Stal_Bielsko-Biała",
           "https://websites.volleystation.com/website/23/en/phase-6036-tlk-2627-fz/teams/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Bielsko-Bia%C5%82a%2C_Hala_Widowiskowo-Sportowa.jpg/960px-Bielsko-Bia%C5%82a%2C_Hala_Widowiskowo-Sportowa.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bielsko-Bia%C5%82a%2C_Hala_Widowiskowo-Sportowa.jpg",
+        "author": "Kamil Czaiński",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -5040,6 +5382,12 @@
           "https://pl.wikipedia.org/wiki/Budowlani_Łódź_(piłka_siatkowa_kobiet)",
           "https://websites.volleystation.com/website/23/en/phase-6036-tlk-2627-fz/teams/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/%C5%81%C3%B3d%C5%BA_Sport_Arena%2C_2_Unii_Lubelskiej_Avenue.jpg/960px-%C5%81%C3%B3d%C5%BA_Sport_Arena%2C_2_Unii_Lubelskiej_Avenue.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:%C5%81%C3%B3d%C5%BA_Sport_Arena%2C_2_Unii_Lubelskiej_Avenue.jpg",
+        "author": "Zorro2212",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -5083,7 +5431,13 @@
       },
       "nameZhAliases": [
         "Enea Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Szczecin_Netto_Arena_dron_%281%29.jpg/960px-Szczecin_Netto_Arena_dron_%281%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Szczecin_Netto_Arena_dron_%281%29.jpg",
+        "author": "Kapitel",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-luczniczka",
@@ -5126,7 +5480,13 @@
       },
       "nameZhAliases": [
         "Łuczniczka"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Luczniczka-hala.jpg/960px-Luczniczka-hala.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Luczniczka-hala.jpg",
+        "author": "Mariusz Guć",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-radom-rcs",
@@ -5167,6 +5527,12 @@
           "https://en.wikipedia.org/wiki/Radomskie_Centrum_Sportu",
           "https://pl.wikipedia.org/wiki/Radomka_Radom"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Hala_sportowa_rcs_radom.jpg/960px-Hala_sportowa_rcs_radom.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hala_sportowa_rcs_radom.jpg",
+        "author": "Wariag",
+        "license": "CC0"
       }
     },
     {
@@ -5207,6 +5573,12 @@
           "https://pl.wikipedia.org/wiki/MKS_Kalisz_(piłka_siatkowa)",
           "https://websites.volleystation.com/website/23/en/phase-6036-tlk-2627-fz/teams/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Kalisz_Arena_%282%29.JPG/960px-Kalisz_Arena_%282%29.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Kalisz_Arena_%282%29.JPG",
+        "author": "Peżot",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -5290,7 +5662,13 @@
       },
       "nameZhAliases": [
         "Stegu Arena"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Stegu_Arena%2C_lipiec_2025.jpg/960px-Stegu_Arena%2C_lipiec_2025.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Stegu_Arena%2C_lipiec_2025.jpg",
+        "author": "Adam Kuziów",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-hala-orbita",
@@ -5333,7 +5711,13 @@
       },
       "nameZhAliases": [
         "Orbita"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/PLK_Intermarche_Basket_Cup.jpg/960px-PLK_Intermarche_Basket_Cup.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:PLK_Intermarche_Basket_Cup.jpg",
+        "author": "Andrzej Romański",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "vb-std-raul-belem",
@@ -5510,7 +5894,13 @@
       },
       "nameZhAliases": [
         "Paulo Sarasate"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Gin%C3%A1sio_Paulo_Sarasate.jpg/960px-Gin%C3%A1sio_Paulo_Sarasate.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Gin%C3%A1sio_Paulo_Sarasate.jpg",
+        "author": "Kárcio Soares",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "id": "vb-std-utc-uberlandia",
@@ -5640,6 +6030,12 @@
           "https://pt.wikipedia.org/wiki/Goi%C3%A2nia_Arena",
           "https://pt.wikipedia.org/wiki/Superliga_Brasileira_de_Voleibol_Masculino_de_2026%E2%80%9327_-_S%C3%A9rie_A"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Goi%C3%A2nia_Arena%2C_Dezembro_de_2024.jpg/960px-Goi%C3%A2nia_Arena%2C_Dezembro_de_2024.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Goi%C3%A2nia_Arena%2C_Dezembro_de_2024.jpg",
+        "author": "Emerson Júnior Gonçalves da Silva Figueiredo",
+        "license": "CC BY 2.0"
       }
     },
     {
@@ -5861,7 +6257,13 @@
       },
       "nameZhAliases": [
         "Taquaral"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Interior_do_Gin%C3%A1sio_do_Taquaral_-_panoramio.jpg/960px-Interior_do_Gin%C3%A1sio_do_Taquaral_-_panoramio.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Interior_do_Gin%C3%A1sio_do_Taquaral_-_panoramio.jpg",
+        "author": "enioprado",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "vb-std-arena-brusque",
@@ -6213,7 +6615,13 @@
       },
       "nameZhAliases": [
         "Tijuca網球俱樂部"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/BasqueteTijucaTenisClube.jpg/960px-BasqueteTijucaTenisClube.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:BasqueteTijucaTenisClube.jpg",
+        "author": "Marcos Cunha",
+        "license": "CC BY-SA 3.0"
+      }
     },
     {
       "id": "vb-std-moringao",
@@ -6340,6 +6748,12 @@
           "https://www.yna.co.kr/view/AKR20250405037500007",
           "https://ko.wikipedia.org/wiki/%EC%B2%9C%EC%95%88_%ED%98%84%EB%8C%80%EC%BA%90%ED%94%BC%ED%83%88_%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%9B%8C%EC%BB%A4%EC%8A%A4"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EC%9C%A0%EA%B4%80%EC%88%9C%EC%B2%B4%EC%9C%A1%EA%B4%80_20200522_153951.jpg/960px-%EC%9C%A0%EA%B4%80%EC%88%9C%EC%B2%B4%EC%9C%A1%EA%B4%80_20200522_153951.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:%EC%9C%A0%EA%B4%80%EC%88%9C%EC%B2%B4%EC%9C%A1%EA%B4%80_20200522_153951.jpg",
+        "author": "Bongsun",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -6383,6 +6797,12 @@
           "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_GS%EC%B9%BC%ED%85%8D%EC%8A%A4_KIXX",
           "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%9A%B0%EB%A6%AC%EC%B9%B4%EB%93%9C_%EC%9A%B0%EB%A6%ACWON"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Wongwt_N_%E9%A6%96%E7%88%BE%E5%A1%94_%2816940994248%29.jpg/960px-Wongwt_N_%E9%A6%96%E7%88%BE%E5%A1%94_%2816940994248%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Wongwt_N_%E9%A6%96%E7%88%BE%E5%A1%94_%2816940994248%29.jpg",
+        "author": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+        "license": "CC BY-SA 2.0"
       }
     },
     {
@@ -6469,6 +6889,12 @@
           "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9B%90_%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4_%ED%9E%90%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%8A%B8",
           "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9B%90_%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5_%EB%B9%85%EC%8A%A4%ED%86%B0"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/2024-2025_V-League_Playoffs_Game_3_in_Suwon_Gymnasium_01.jpg/960px-2024-2025_V-League_Playoffs_Game_3_in_Suwon_Gymnasium_01.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:2024-2025_V-League_Playoffs_Game_3_in_Suwon_Gymnasium_01.jpg",
+        "author": "Nt",
+        "license": "CC BY 4.0"
       }
     },
     {
@@ -6552,6 +6978,12 @@
           "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84_%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC_%EB%B8%94%EB%A3%A8%ED%8C%A1%EC%8A%A4",
           "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84_%EC%A0%95%EA%B4%80%EC%9E%A5_%EB%A0%88%EB%93%9C%EC%8A%A4%ED%8C%8C%ED%81%AC%EC%8A%A4"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/%EC%B6%A9%EB%AC%B4%EC%B2%B4%EC%9C%A1%EA%B4%80.jpg/960px-%EC%B6%A9%EB%AC%B4%EC%B2%B4%EC%9C%A1%EA%B4%80.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:%EC%B6%A9%EB%AC%B4%EC%B2%B4%EC%9C%A1%EA%B4%80.jpg",
+        "author": "Llzz77",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -6635,7 +7067,13 @@
       },
       "nameZhAliases": [
         "三山世界體育館"
-      ]
+      ],
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Samsan_World_Gymnasium.png",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Samsan_World_Gymnasium.png",
+        "author": "NASA World Wind",
+        "license": "Public domain"
+      }
     },
     {
       "id": "vb-std-hwaseong",
@@ -6677,6 +7115,12 @@
           "https://ko.wikipedia.org/wiki/%ED%99%94%EC%84%B1%EC%8B%A4%EB%82%B4%EC%B2%B4%EC%9C%A1%EA%B4%80",
           "https://ko.wikipedia.org/wiki/%ED%99%94%EC%84%B1_IBK%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89_%EC%95%8C%ED%86%A0%EC%8A%A4"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Q11287360_Hwaseong_Stadium_A01.jpg/960px-Q11287360_Hwaseong_Stadium_A01.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Q11287360_Hwaseong_Stadium_A01.jpg",
+        "author": "revi",
+        "license": "CC BY 2.0 kr"
       }
     },
     {

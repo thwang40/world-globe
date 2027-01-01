@@ -192,6 +192,12 @@
           "https://en.wikipedia.org/wiki/Churchill_Downs",
           "https://www.kentuckyderby.com/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Churchill_Downs_-_Louisville_Kentucky.jpg/960px-Churchill_Downs_-_Louisville_Kentucky.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_-_Louisville_Kentucky.jpg",
+        "author": "TEDD LiGGETT",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -235,6 +241,12 @@
           "https://www.pimlico.com/news/the-maryland-jockey-club-announces-changes-to-2027-preakness-week/",
           "https://www.preakness.com/frequently-asked-questions"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/147th_Preakness_Stakes_%2852093518043%29.jpg/960px-147th_Preakness_Stakes_%2852093518043%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:147th_Preakness_Stakes_%2852093518043%29.jpg",
+        "author": "Maryland GovPics",
+        "license": "CC BY 2.0"
       }
     },
     {
@@ -278,6 +290,12 @@
           "https://www.nyra.com/belmont-stakes/",
           "https://www.nyra.com/belmont/news/nyra-announces-2027-racing-schedule/"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Belmont_Park_aerial_2021.jpg/960px-Belmont_Park_aerial_2021.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Belmont_Park_aerial_2021.jpg",
+        "author": "Antony-22",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -320,6 +338,12 @@
           "https://en.wikipedia.org/wiki/Longchamp_Racecourse",
           "https://en.wikipedia.org/wiki/Prix_de_l%27Arc_de_Triomphe"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Paris_Longchamp%C2%A9Dominique_Perrault_architecte_Adagp_%282%29.jpg/960px-Paris_Longchamp%C2%A9Dominique_Perrault_architecte_Adagp_%282%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Paris_Longchamp%C2%A9Dominique_Perrault_architecte_Adagp_%282%29.jpg",
+        "author": "DPA DPA",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -362,6 +386,12 @@
           "https://en.wikipedia.org/wiki/Epsom_Downs_Racecourse",
           "https://en.wikipedia.org/wiki/Epsom_Derby"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Epsom_Downs_racecourse_from_the_air_%28geograph_6378973%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Epsom_Downs_racecourse_from_the_air_%28geograph_6378973%29.jpg",
+        "author": "Thomas Nugent",
+        "license": "CC BY-SA 2.0"
       }
     },
     {
@@ -404,6 +434,12 @@
           "https://en.wikipedia.org/wiki/Ascot_Racecourse",
           "https://en.wikipedia.org/wiki/Royal_Ascot"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ascot_23062023_2048x1536.jpg/960px-Ascot_23062023_2048x1536.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ascot_23062023_2048x1536.jpg",
+        "author": "Fabiopao",
+        "license": "CC BY-SA 4.0"
       }
     },
     {
@@ -446,6 +482,12 @@
           "https://en.wikipedia.org/wiki/Flemington_Racecourse",
           "https://en.wikipedia.org/wiki/Melbourne_Cup"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Flemington_main_stand%2C_2013_Melbourne_Cup.jpg/960px-Flemington_main_stand%2C_2013_Melbourne_Cup.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Flemington_main_stand%2C_2013_Melbourne_Cup.jpg",
+        "author": "Jupiter Firelyte",
+        "license": "CC BY 2.0"
       }
     },
     {
@@ -490,6 +532,12 @@
           "https://en.wikipedia.org/wiki/Tokyo_Racecourse",
           "https://en.wikipedia.org/wiki/Japan_Cup"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Tokyo_Racecourse_Fuji_view_stand_20070422.jpg/960px-Tokyo_Racecourse_Fuji_view_stand_20070422.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Tokyo_Racecourse_Fuji_view_stand_20070422.jpg",
+        "author": "Goki",
+        "license": "CC BY-SA 3.0"
       }
     },
     {
@@ -532,6 +580,12 @@
           "https://en.wikipedia.org/wiki/Meydan_Racecourse",
           "https://en.wikipedia.org/wiki/Dubai_World_Cup"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Jaguar_Style_Stakes_Set_to_be_Highlight_of_Dubai%E2%80%99s_2014_Fashion_Calendar_%2812560402544%29.jpg/960px-Jaguar_Style_Stakes_Set_to_be_Highlight_of_Dubai%E2%80%99s_2014_Fashion_Calendar_%2812560402544%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Jaguar_Style_Stakes_Set_to_be_Highlight_of_Dubai%E2%80%99s_2014_Fashion_Calendar_%2812560402544%29.jpg",
+        "author": "Jaguar MENA",
+        "license": "CC BY 2.0"
       }
     },
     {
@@ -574,6 +628,12 @@
           "https://en.wikipedia.org/wiki/Sha_Tin_Racecourse",
           "https://en.wikipedia.org/wiki/Hong_Kong_International_Races"
         ]
+      },
+      "photo": {
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Sha_Tin_Racecourse_Overview_2009.jpg/960px-Sha_Tin_Racecourse_Overview_2009.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sha_Tin_Racecourse_Overview_2009.jpg",
+        "author": "WiNG",
+        "license": "CC BY-SA 3.0"
       }
     }
   ]

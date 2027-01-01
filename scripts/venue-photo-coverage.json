@@ -1,0 +1,112 @@
+{
+  "baseball": {
+    "venues": 69,
+    "withWiki": 69,
+    "withPhoto": 64
+  },
+  "basketball": {
+    "venues": 124,
+    "withWiki": 124,
+    "withPhoto": 110
+  },
+  "football": {
+    "venues": 338,
+    "withWiki": 338,
+    "withPhoto": 321
+  },
+  "f1": {
+    "venues": 35,
+    "withWiki": 35,
+    "withPhoto": 25
+  },
+  "motogp": {
+    "venues": 33,
+    "withWiki": 33,
+    "withPhoto": 29
+  },
+  "tabletennis": {
+    "venues": 12,
+    "withWiki": 12,
+    "withPhoto": 3
+  },
+  "tennis": {
+    "venues": 20,
+    "withWiki": 20,
+    "withPhoto": 18
+  },
+  "nfl": {
+    "venues": 30,
+    "withWiki": 30,
+    "withPhoto": 29
+  },
+  "nhl": {
+    "venues": 32,
+    "withWiki": 32,
+    "withPhoto": 32
+  },
+  "volleyball": {
+    "venues": 127,
+    "withWiki": 97,
+    "withPhoto": 74
+  },
+  "golf": {
+    "venues": 31,
+    "withWiki": 31,
+    "withPhoto": 19
+  },
+  "cricket": {
+    "venues": 38,
+    "withWiki": 38,
+    "withPhoto": 38
+  },
+  "rugby": {
+    "venues": 22,
+    "withWiki": 22,
+    "withPhoto": 21
+  },
+  "combat": {
+    "venues": 8,
+    "withWiki": 8,
+    "withPhoto": 6
+  },
+  "cycling": {
+    "venues": 38,
+    "withWiki": 38,
+    "withPhoto": 35
+  },
+  "marathon": {
+    "venues": 14,
+    "withWiki": 14,
+    "withPhoto": 14
+  },
+  "esports": {
+    "venues": 18,
+    "withWiki": 18,
+    "withPhoto": 13
+  },
+  "winter": {
+    "venues": 22,
+    "withWiki": 22,
+    "withPhoto": 15
+  },
+  "horseracing": {
+    "venues": 10,
+    "withWiki": 10,
+    "withPhoto": 10
+  },
+  "sumo": {
+    "venues": 4,
+    "withWiki": 4,
+    "withPhoto": 4
+  },
+  "badminton": {
+    "venues": 12,
+    "withWiki": 12,
+    "withPhoto": 11
+  },
+  "hosts": {
+    "venues": 65,
+    "withWiki": 65,
+    "withPhoto": 59
+  }
+}
