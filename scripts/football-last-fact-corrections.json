@@ -115,7 +115,7 @@
     "stadium": "std-brentford-community-stadium",
     "field": "nameZh",
     "old": "Brentford Community Stadium",
-    "new": "賓福特社群球場",
+    "new": "布倫特福德社群球場",
     "wiki": "labels"
   },
   {
@@ -2083,41 +2083,6 @@
     "field": "cityZh",
     "old": "Genoa",
     "new": "熱那亞",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stadio-giuseppe-meazza",
-    "field": "opened",
-    "old": null,
-    "new": 1926,
-    "wiki": "Stadio Giuseppe Meazza"
-  },
-  {
-    "stadium": "std-stadio-giuseppe-meazza",
-    "field": "capacity",
-    "old": 75710,
-    "new": 75817,
-    "wiki": "Stadio Giuseppe Meazza"
-  },
-  {
-    "stadium": "std-stadio-giuseppe-meazza",
-    "field": "name",
-    "old": "Stadio Giuseppe Meazza",
-    "new": "San Siro",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stadio-giuseppe-meazza",
-    "field": "nameZh",
-    "old": "Stadio Giuseppe Meazza",
-    "new": "聖西路球場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stadio-giuseppe-meazza",
-    "field": "cityZh",
-    "old": "Milan",
-    "new": "米蘭",
     "wiki": "labels"
   },
   {
@@ -5622,9 +5587,16 @@
   },
   {
     "stadium": "std-nubank-parque",
+    "field": "name",
+    "old": "Nubank Parque",
+    "new": "Allianz Parque",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-nubank-parque",
     "field": "nameZh",
     "old": "Nubank Parque",
-    "new": "安聯公園 (巴西)",
+    "new": "安聯公園",
     "wiki": "labels"
   },
   {
@@ -8761,27 +8733,6 @@
     "field": "cityZh",
     "old": "Harmah",
     "new": "哈爾馬",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-majmaah-sports-city-stadium",
-    "field": "opened",
-    "old": null,
-    "new": 1980,
-    "wiki": "Majmaah Sports City Stadium"
-  },
-  {
-    "stadium": "std-majmaah-sports-city-stadium",
-    "field": "capacity",
-    "old": 6843,
-    "new": 7000,
-    "wiki": "Majmaah Sports City Stadium"
-  },
-  {
-    "stadium": "std-majmaah-sports-city-stadium",
-    "field": "cityZh",
-    "old": "Majmaah",
-    "new": "邁季邁阿赫",
     "wiki": "labels"
   },
   {

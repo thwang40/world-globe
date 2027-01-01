@@ -42,6 +42,112 @@ def to_traditional_zh(text):
     return cc.convert(text) if cc else text
 
 
+_S2T = None
+
+
+def opencc_s2t():
+    global _S2T
+    if _S2T is not None:
+        return _S2T
+    try:
+        from opencc import OpenCC
+
+        _S2T = OpenCC("s2t")
+    except ImportError:
+        subprocess.check_call(
+            [sys.executable, "-m", "pip", "install", "opencc-python-reimplemented", "-q"]
+        )
+        from opencc import OpenCC
+
+        _S2T = OpenCC("s2t")
+    return _S2T
+
+
+def zh_contains_simplified(text):
+    """True when OpenCC s2t would still change the string (mainland simplified glyphs present)."""
+    if not text or not re.search(r"[\u4e00-\u9fff]", str(text)):
+        return False
+    return opencc_s2t().convert(str(text)) != str(text)
+
+
+def polish_football_intro_zh(text):
+    """Traditional Chinese for stadium intros (s2t; avoids s2twp 里/裡 flips)."""
+    return opencc_s2t().convert(text or "")
+
+
+BAD_ZH_CLUB_FRAGMENT_RE = re.compile(
+    r"板球与|板球與|"
+    r"体育协会|體育協會|体育俱乐部|體育俱樂部|体育联合会|體育聯合會|"
+    r"闪电|閃電|社会体育|社會體育|"
+    r"\(\s*葡萄牙\s*\)|\(\s*巴西\s*\)"
+)
+
+
+def zh_club_name_artifact(text):
+    if not text:
+        return None
+    if BAD_ZH_CLUB_FRAGMENT_RE.search(text):
+        return "wiki truncation, sport suffix, or disambiguation parenthetical"
+    if re.search(r"板球", text):
+        return "truncated cricket-and-football club name"
+    if re.search(r"(体育|體育)(联合会|聯合會|协会|協會|俱乐部|俱樂部)$", text):
+        return "formal club suffix"
+    return None
+
+
+def polish_tw_zh(text):
+    if not text:
+        return ""
+    return to_traditional_zh(text)
+
+
+def assert_football_zh_tw_ui(teams, stadiums, team_name_zh_fn):
+    errors = []
+    for team in teams:
+        z = team.get("nameZh") or ""
+        if not z:
+            continue
+        expected = team_name_zh_fn(team["id"], team.get("name"), z)
+        if z != expected:
+            errors.append(
+                {
+                    "team": team["id"],
+                    "field": "nameZh",
+                    "value": z,
+                    "expected": expected,
+                }
+            )
+        art = zh_club_name_artifact(z)
+        if art:
+            errors.append({"team": team["id"], "field": "nameZh", "value": z, "issue": art})
+    for stadium in stadiums:
+        for field in ("nameZh", "introZh"):
+            z = stadium.get(field) or ""
+            if not z or not re.search(r"[\u4e00-\u9fff]", z):
+                continue
+            if zh_contains_simplified(z):
+                errors.append(
+                    {
+                        "stadium": stadium["id"],
+                        "field": field,
+                        "value": z[:120],
+                        "issue": "simplified",
+                    }
+                )
+        z = stadium.get("nameZh") or ""
+        art = zh_club_name_artifact(z)
+        if art:
+            errors.append(
+                {"stadium": stadium["id"], "field": "nameZh", "value": z, "issue": art}
+            )
+    if errors:
+        raise SystemExit(
+            "Traditional Chinese (繁中) fields must use Taiwan forms without simplified "
+            "characters or wiki club suffixes:\n"
+            + json.dumps(errors[:50], ensure_ascii=False, indent=2)
+        )
+
+
 IPA_CHARS_RE = re.compile(r"[ˈˌːʔɪəɔʁɑʃɡɐβ̃\u032F\u0329]")
 LANGUAGE_GLOSS_RE = re.compile(
     r"\([^()]*(?:"

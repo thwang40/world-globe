@@ -117,7 +117,7 @@
       "league": "EPL",
       "season": "2026–27",
       "name": "Hull City",
-      "nameZh": "赫尔城",
+      "nameZh": "赫爾城",
       "stadiumId": "std-mkm-stadium",
       "country": "GB"
     },
@@ -207,7 +207,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Alavés",
-      "nameZh": "阿拉维斯体育",
+      "nameZh": "阿拉維斯",
       "stadiumId": "std-mendizorrotza-stadium",
       "country": "ES"
     },
@@ -216,7 +216,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Athletic Bilbao",
-      "nameZh": "毕尔巴鄂竞技",
+      "nameZh": "畢爾包競技",
       "stadiumId": "std-san-mam-s-stadium",
       "country": "ES"
     },
@@ -225,7 +225,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Atlético Madrid",
-      "nameZh": "馬德里競技",
+      "nameZh": "馬德里",
       "stadiumId": "std-metropolitano-stadium",
       "country": "ES"
     },
@@ -252,7 +252,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Deportivo A Coruña",
-      "nameZh": "皇家拉科鲁尼亚体育",
+      "nameZh": "拉科魯尼亞",
       "stadiumId": "std-estadio-riazor",
       "country": "ES"
     },
@@ -261,7 +261,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Elche",
-      "nameZh": "埃尔切",
+      "nameZh": "埃爾切",
       "stadiumId": "std-estadio-mart-nez-valero",
       "country": "ES"
     },
@@ -270,7 +270,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Espanyol",
-      "nameZh": "皇家西班牙人體育",
+      "nameZh": "皇家西班牙人",
       "stadiumId": "std-rcde-stadium",
       "country": "ES"
     },
@@ -306,7 +306,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Osasuna",
-      "nameZh": "奥萨苏纳竞技",
+      "nameZh": "奧薩蘇納",
       "stadiumId": "std-el-sadar-stadium",
       "country": "ES"
     },
@@ -324,7 +324,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Rayo Vallecano",
-      "nameZh": "巴列卡诺闪电",
+      "nameZh": "巴列卡諾",
       "stadiumId": "std-butarque-stadium",
       "country": "ES"
     },
@@ -369,7 +369,7 @@
       "league": "LaLiga",
       "season": "2026–27",
       "name": "Valencia",
-      "nameZh": "巴伦西亚",
+      "nameZh": "瓦倫西亞",
       "stadiumId": "std-mestalla-stadium",
       "country": "ES"
     },
@@ -387,7 +387,7 @@
       "league": "Bundesliga",
       "season": "2026–27",
       "name": "FC Augsburg",
-      "nameZh": "奥格斯堡",
+      "nameZh": "奧格斯堡",
       "stadiumId": "std-augsburg-arena",
       "country": "DE"
     },
@@ -396,7 +396,7 @@
       "league": "Bundesliga",
       "season": "2026–27",
       "name": "Union Berlin",
-      "nameZh": "柏林联盟",
+      "nameZh": "柏林聯",
       "stadiumId": "std-stadion-an-der-alten-f-rsterei",
       "country": "DE"
     },
@@ -423,7 +423,7 @@
       "league": "Bundesliga",
       "season": "2026–27",
       "name": "SV Elversberg",
-      "nameZh": "埃尔沃斯贝格体育联合会",
+      "nameZh": "埃爾弗斯貝格",
       "stadiumId": "std-waldstadion-an-der-kaiserlinde",
       "country": "DE"
     },
@@ -441,7 +441,7 @@
       "league": "Bundesliga",
       "season": "2026–27",
       "name": "SC Freiburg",
-      "nameZh": "弗赖堡体育",
+      "nameZh": "弗賴堡",
       "stadiumId": "std-europa-park-stadion",
       "country": "DE"
     },
@@ -450,7 +450,7 @@
       "league": "Bundesliga",
       "season": "2026–27",
       "name": "Hamburger SV",
-      "nameZh": "汉堡体育",
+      "nameZh": "漢堡",
       "stadiumId": "std-volksparkstadion",
       "country": "DE"
     },
@@ -459,7 +459,7 @@
       "league": "Bundesliga",
       "season": "2026–27",
       "name": "TSG Hoffenheim",
-      "nameZh": "賀芬咸1899",
+      "nameZh": "霍芬漢姆",
       "stadiumId": "std-rhein-neckar-arena",
       "country": "DE"
     },
@@ -531,7 +531,7 @@
       "league": "Bundesliga",
       "season": "2026–27",
       "name": "Schalke 04",
-      "nameZh": "沙尔克04",
+      "nameZh": "沙爾克04",
       "stadiumId": "std-arena-aufschalke",
       "country": "DE"
     },
@@ -558,7 +558,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Bologna",
-      "nameZh": "博洛尼亚1909",
+      "nameZh": "博洛尼亞",
       "stadiumId": "std-stadio-renato-dall-ara",
       "country": "IT"
     },
@@ -567,7 +567,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Cagliari",
-      "nameZh": "卡利亚里",
+      "nameZh": "卡利亞里",
       "stadiumId": "std-unipol-domus",
       "country": "IT"
     },
@@ -585,7 +585,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Fiorentina",
-      "nameZh": "佛罗伦萨",
+      "nameZh": "佛羅倫斯",
       "stadiumId": "std-stadio-artemio-franchi",
       "country": "IT"
     },
@@ -603,7 +603,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Genoa",
-      "nameZh": "热那亚板球与",
+      "nameZh": "熱那亞",
       "stadiumId": "std-stadio-luigi-ferraris",
       "country": "IT"
     },
@@ -613,7 +613,7 @@
       "season": "2026–27",
       "name": "Inter Milan",
       "nameZh": "國際米蘭",
-      "stadiumId": "std-stadio-giuseppe-meazza",
+      "stadiumId": "std-san-siro",
       "country": "IT"
     },
     {
@@ -621,7 +621,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Juventus",
-      "nameZh": "尤文图斯",
+      "nameZh": "尤文圖斯",
       "stadiumId": "std-juventus-stadium",
       "country": "IT"
     },
@@ -675,7 +675,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Parma",
-      "nameZh": "帕尔马1913",
+      "nameZh": "帕爾馬",
       "stadiumId": "std-stadio-ennio-tardini",
       "country": "IT"
     },
@@ -693,7 +693,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Sassuolo",
-      "nameZh": "薩斯索羅足球",
+      "nameZh": "薩索洛",
       "stadiumId": "std-mapei-stadium-citt-del-tricolore",
       "country": "IT"
     },
@@ -702,7 +702,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Torino",
-      "nameZh": "拖連奴",
+      "nameZh": "拖里諾",
       "stadiumId": "std-stadio-olimpico-grande-torino",
       "country": "IT"
     },
@@ -711,7 +711,7 @@
       "league": "Serie A",
       "season": "2026–27",
       "name": "Udinese",
-      "nameZh": "乌迪内斯",
+      "nameZh": "烏迪內斯",
       "stadiumId": "std-stadio-friuli",
       "country": "IT"
     },
@@ -756,7 +756,7 @@
       "league": "Ligue 1",
       "season": "2026–27",
       "name": "Le Havre",
-      "nameZh": "勒阿弗尔竞技",
+      "nameZh": "勒阿弗爾",
       "stadiumId": "std-stade-oc-ane",
       "country": "FR"
     },
@@ -783,7 +783,7 @@
       "league": "Ligue 1",
       "season": "2026–27",
       "name": "Lille",
-      "nameZh": "里爾奧林匹克",
+      "nameZh": "里爾",
       "stadiumId": "std-stade-pierre-mauroy",
       "country": "FR"
     },
@@ -819,7 +819,7 @@
       "league": "Ligue 1",
       "season": "2026–27",
       "name": "Monaco",
-      "nameZh": "摩纳哥体育协会",
+      "nameZh": "摩納哥",
       "stadiumId": "std-stade-louis-ii",
       "country": "FR"
     },
@@ -846,7 +846,7 @@
       "league": "Ligue 1",
       "season": "2026–27",
       "name": "Paris Saint-Germain",
-      "nameZh": "巴黎圣日耳曼",
+      "nameZh": "巴黎聖日耳曼",
       "stadiumId": "std-parc-des-princes",
       "country": "FR"
     },
@@ -918,7 +918,7 @@
       "league": "Primeira Liga",
       "season": "2026–27",
       "name": "Benfica",
-      "nameZh": "里斯本與本菲卡體育",
+      "nameZh": "里斯本與本菲卡",
       "stadiumId": "std-est-dio-da-luz",
       "country": "PT"
     },
@@ -999,7 +999,7 @@
       "league": "Primeira Liga",
       "season": "2026–27",
       "name": "Nacional",
-      "nameZh": "國民體育會 (葡萄牙)",
+      "nameZh": "國民",
       "stadiumId": "std-est-dio-da-madeira",
       "country": "PT"
     },
@@ -1017,7 +1017,7 @@
       "league": "Primeira Liga",
       "season": "2026–27",
       "name": "Rio Ave",
-      "nameZh": "里奧艾維",
+      "nameZh": "里奧阿維",
       "stadiumId": "std-est-dio-do-rio-ave-fc",
       "country": "PT"
     },
@@ -1035,7 +1035,7 @@
       "league": "Primeira Liga",
       "season": "2026–27",
       "name": "Sporting CP",
-      "nameZh": "里斯本競技",
+      "nameZh": "里斯本",
       "stadiumId": "std-est-dio-jos-alvalade",
       "country": "PT"
     },
@@ -1044,7 +1044,7 @@
       "league": "Primeira Liga",
       "season": "2026–27",
       "name": "Vitória de Guimarães",
-      "nameZh": "维多利亚体育俱乐部 (葡萄牙)",
+      "nameZh": "維多利亞吉馬良斯",
       "stadiumId": "std-est-dio-d-afonso-henriques",
       "country": "PT"
     },
@@ -1188,7 +1188,7 @@
       "league": "Eredivisie",
       "season": "2026–27",
       "name": "Twente",
-      "nameZh": "特温特",
+      "nameZh": "特溫特",
       "stadiumId": "std-de-grolsch-veste",
       "country": "NL"
     },
@@ -1224,7 +1224,7 @@
       "league": "Pro League",
       "season": "2026–27",
       "name": "Antwerp",
-      "nameZh": "皇家安特卫普",
+      "nameZh": "安特衛普",
       "stadiumId": "std-bosuilstadion",
       "country": "BE"
     },
@@ -1251,7 +1251,7 @@
       "league": "Pro League",
       "season": "2026–27",
       "name": "Charleroi",
-      "nameZh": "皇家沙勒罗瓦体育",
+      "nameZh": "沙勒羅瓦",
       "stadiumId": "std-stade-du-pays-de-charleroi",
       "country": "BE"
     },
@@ -1305,7 +1305,7 @@
       "league": "Pro League",
       "season": "2026–27",
       "name": "Lommel SK",
-      "nameZh": "洛默爾體育",
+      "nameZh": "洛默爾",
       "stadiumId": "std-soevereinstadion",
       "country": "BE"
     },
@@ -1323,7 +1323,7 @@
       "league": "Pro League",
       "season": "2026–27",
       "name": "OH Leuven",
-      "nameZh": "旧海弗莱鲁汶",
+      "nameZh": "魯汶",
       "stadiumId": "std-den-dreef",
       "country": "BE"
     },
@@ -1341,7 +1341,7 @@
       "league": "Pro League",
       "season": "2026–27",
       "name": "Standard Liège",
-      "nameZh": "标准列日",
+      "nameZh": "標準列日",
       "stadiumId": "std-stade-maurice-dufrasne",
       "country": "BE"
     },
@@ -1395,7 +1395,7 @@
       "league": "Premiership",
       "season": "2026–27",
       "name": "Dundee",
-      "nameZh": "邓迪",
+      "nameZh": "鄧迪",
       "stadiumId": "std-dens-park",
       "country": "GB"
     },
@@ -1404,7 +1404,7 @@
       "league": "Premiership",
       "season": "2026–27",
       "name": "Dundee United",
-      "nameZh": "邓迪联",
+      "nameZh": "鄧迪聯",
       "stadiumId": "std-tannadice-park",
       "country": "GB"
     },
@@ -1413,7 +1413,7 @@
       "league": "Premiership",
       "season": "2026–27",
       "name": "Falkirk",
-      "nameZh": "法尔科克",
+      "nameZh": "法爾科克",
       "stadiumId": "std-falkirk-stadium",
       "country": "GB"
     },
@@ -1440,7 +1440,7 @@
       "league": "Premiership",
       "season": "2026–27",
       "name": "Kilmarnock",
-      "nameZh": "基马诺克",
+      "nameZh": "基爾馬諾克",
       "stadiumId": "std-rugby-park",
       "country": "GB"
     },
@@ -1449,7 +1449,7 @@
       "league": "Premiership",
       "season": "2026–27",
       "name": "Motherwell",
-      "nameZh": "马瑟韦尔",
+      "nameZh": "馬瑟韋爾",
       "stadiumId": "std-fir-park",
       "country": "GB"
     },
@@ -1467,7 +1467,7 @@
       "league": "Premiership",
       "season": "2026–27",
       "name": "St Johnstone",
-      "nameZh": "圣约翰斯顿",
+      "nameZh": "聖約翰斯通",
       "stadiumId": "std-mcdiarmid-park",
       "country": "GB"
     },
@@ -1476,7 +1476,7 @@
       "league": "Premiership",
       "season": "2026–27",
       "name": "St Mirren",
-      "nameZh": "圣米伦",
+      "nameZh": "聖美倫",
       "stadiumId": "std-st-mirren-park",
       "country": "GB"
     },
@@ -1557,7 +1557,7 @@
       "league": "Süper Lig",
       "season": "2026–27",
       "name": "Galatasaray",
-      "nameZh": "加拉塔沙雷體育會",
+      "nameZh": "加拉塔沙雷",
       "stadiumId": "std-rams-park",
       "country": "TR"
     },
@@ -1602,7 +1602,7 @@
       "league": "Süper Lig",
       "season": "2026–27",
       "name": "Kocaelispor",
-      "nameZh": "科贾埃利体育",
+      "nameZh": "科賈埃利",
       "stadiumId": "std-kocaeli-stadium",
       "country": "TR"
     },
@@ -1611,7 +1611,7 @@
       "league": "Süper Lig",
       "season": "2026–27",
       "name": "Konyaspor",
-      "nameZh": "科尼亚体育",
+      "nameZh": "科尼亞",
       "stadiumId": "std-konya-metropolitan-municipality-stadium",
       "country": "TR"
     },
@@ -1629,7 +1629,7 @@
       "league": "Süper Lig",
       "season": "2026–27",
       "name": "Samsunspor",
-      "nameZh": "萨姆松体育",
+      "nameZh": "薩姆松",
       "stadiumId": "std-samsun-19-may-s-stadium",
       "country": "TR"
     },
@@ -1638,7 +1638,7 @@
       "league": "Süper Lig",
       "season": "2026–27",
       "name": "Trabzonspor",
-      "nameZh": "特拉布宗体育",
+      "nameZh": "特拉布宗",
       "stadiumId": "std-enol-g-ne-stadium",
       "country": "TR"
     },
@@ -1656,7 +1656,7 @@
       "league": "Série A",
       "season": "2026",
       "name": "Atlético Mineiro",
-      "nameZh": "米内罗竞技",
+      "nameZh": "明尼路",
       "stadiumId": "std-arena-mrv",
       "country": "BR"
     },
@@ -1665,7 +1665,7 @@
       "league": "Série A",
       "season": "2026",
       "name": "Bahia",
-      "nameZh": "巴伊亚竞技",
+      "nameZh": "巴希亞",
       "stadiumId": "std-arena-fonte-nova",
       "country": "BR"
     },
@@ -1746,7 +1746,7 @@
       "league": "Série A",
       "season": "2026",
       "name": "Internacional",
-      "nameZh": "國際體育會 (巴西)",
+      "nameZh": "國際",
       "stadiumId": "std-est-dio-beira-rio",
       "country": "BR"
     },
@@ -1818,7 +1818,7 @@
       "league": "Série A",
       "season": "2026",
       "name": "Vitória",
-      "nameZh": "维多利亚体育俱乐部 (巴西)",
+      "nameZh": "維多利亞",
       "stadiumId": "std-est-dio-do-morumbi",
       "country": "BR"
     },
@@ -1827,7 +1827,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Aldosivi",
-      "nameZh": "阿尔多希维竞技",
+      "nameZh": "阿爾多希維",
       "stadiumId": "std-estadio-jos-mar-a-minella",
       "country": "AR"
     },
@@ -1845,7 +1845,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Atlético Tucumán",
-      "nameZh": "图库曼竞技",
+      "nameZh": "圖庫曼競技",
       "stadiumId": "std-estadio-monumental-jos-fierro",
       "country": "AR"
     },
@@ -1854,7 +1854,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Banfield",
-      "nameZh": "班菲尔德竞技",
+      "nameZh": "班菲爾德",
       "stadiumId": "std-estadio-florencio-sola",
       "country": "AR"
     },
@@ -1872,7 +1872,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Belgrano",
-      "nameZh": "贝尔格拉诺竞技",
+      "nameZh": "貝爾格拉諾",
       "stadiumId": "std-el-gigante-de-alberdi",
       "country": "AR"
     },
@@ -1899,7 +1899,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Defensa y Justicia",
-      "nameZh": "国防与司法社会体育",
+      "nameZh": "防衛與司法",
       "stadiumId": "std-estadio-norberto-tito-tomaghello",
       "country": "AR"
     },
@@ -1917,7 +1917,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Estudiantes (LP)",
-      "nameZh": "拉普拉塔大学生",
+      "nameZh": "學生隊",
       "stadiumId": "std-estadio-jorge-luis-hirschi",
       "country": "AR"
     },
@@ -1953,7 +1953,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Huracán",
-      "nameZh": "飓风竞技",
+      "nameZh": "颶風",
       "stadiumId": "std-estadio-tom-s-adolfo-duc",
       "country": "AR"
     },
@@ -1962,7 +1962,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Independiente",
-      "nameZh": "独立竞技",
+      "nameZh": "獨立",
       "stadiumId": "std-estadio-libertadores-de-am-rica",
       "country": "AR"
     },
@@ -1971,7 +1971,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Independiente Rivadavia",
-      "nameZh": "里瓦达维亚独立体育",
+      "nameZh": "里瓦達維亞獨立",
       "stadiumId": "std-estadio-bautista-gargantini",
       "country": "AR"
     },
@@ -1980,7 +1980,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Instituto",
-      "nameZh": "科尔多瓦学院",
+      "nameZh": "學院",
       "stadiumId": "std-estadio-presidente-juan-domingo-per-n",
       "country": "AR"
     },
@@ -1989,7 +1989,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Lanús",
-      "nameZh": "拉努斯竞技",
+      "nameZh": "拉努斯",
       "stadiumId": "std-estadio-ciudad-de-lan-s-n-stor-d-az-p-rez",
       "country": "AR"
     },
@@ -1998,7 +1998,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Newell's Old Boys",
-      "nameZh": "纽韦尔老男孩竞技",
+      "nameZh": "紐維爾老男孩",
       "stadiumId": "std-estadio-marcelo-bielsa",
       "country": "AR"
     },
@@ -2007,7 +2007,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Platense",
-      "nameZh": "普拉滕斯竞技",
+      "nameZh": "普拉騰斯",
       "stadiumId": "std-estadio-ciudad-de-vicente-l-pez",
       "country": "AR"
     },
@@ -2016,7 +2016,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Racing",
-      "nameZh": "阿韦亚内达竞赛",
+      "nameZh": "競賽會",
       "stadiumId": "std-el-cilindro",
       "country": "AR"
     },
@@ -2034,7 +2034,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Rosario Central",
-      "nameZh": "罗萨里奥中央",
+      "nameZh": "羅薩里奧中央",
       "stadiumId": "std-estadio-gigante-de-arroyito",
       "country": "AR"
     },
@@ -2070,7 +2070,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Tigre",
-      "nameZh": "蒂格雷競技",
+      "nameZh": "蒂格雷",
       "stadiumId": "std-estadio-jos-dellagiovanna",
       "country": "AR"
     },
@@ -2079,7 +2079,7 @@
       "league": "Liga Profesional",
       "season": "2026",
       "name": "Unión",
-      "nameZh": "圣菲联合",
+      "nameZh": "聖菲聯",
       "stadiumId": "std-estadio-15-de-abril",
       "country": "AR"
     },
@@ -2147,7 +2147,7 @@
       "league": "MLS",
       "season": "2026",
       "name": "Colorado Rapids",
-      "nameZh": "科罗拉多急流",
+      "nameZh": "科羅拉多急流",
       "stadiumId": "std-dick-s-sporting-goods-park",
       "country": "US",
       "conference": "West"
@@ -2167,7 +2167,7 @@
       "league": "MLS",
       "season": "2026",
       "name": "D.C. United",
-      "nameZh": "华盛顿特区联",
+      "nameZh": "華盛頓聯",
       "stadiumId": "std-audi-field",
       "country": "US",
       "conference": "East"
@@ -2197,7 +2197,7 @@
       "league": "MLS",
       "season": "2026",
       "name": "Houston Dynamo FC",
-      "nameZh": "休斯敦迪纳摩",
+      "nameZh": "休斯敦迪納摩",
       "stadiumId": "std-shell-energy-stadium",
       "country": "US",
       "conference": "West"
@@ -2227,7 +2227,7 @@
       "league": "MLS",
       "season": "2026",
       "name": "Los Angeles FC",
-      "nameZh": "洛杉磯FC",
+      "nameZh": "洛杉磯",
       "stadiumId": "std-bmo-stadium",
       "country": "US",
       "conference": "West"
@@ -2317,7 +2317,7 @@
       "league": "MLS",
       "season": "2026",
       "name": "Real Salt Lake",
-      "nameZh": "皇家盐湖城",
+      "nameZh": "皇家鹽湖城",
       "stadiumId": "std-america-first-field",
       "country": "US",
       "conference": "West"
@@ -2337,7 +2337,7 @@
       "league": "MLS",
       "season": "2026",
       "name": "San Jose Earthquakes",
-      "nameZh": "圣何塞地震",
+      "nameZh": "聖荷西地震",
       "stadiumId": "std-paypal-park",
       "country": "US",
       "conference": "West"
@@ -2406,7 +2406,7 @@
       "league": "Liga MX",
       "season": "2026–27",
       "name": "Atlante",
-      "nameZh": "亚特兰特",
+      "nameZh": "阿藍特",
       "stadiumId": "std-estadio-azteca",
       "country": "MX"
     },
@@ -2424,7 +2424,7 @@
       "league": "Liga MX",
       "season": "2026–27",
       "name": "Atlético San Luis",
-      "nameZh": "聖路易斯競技",
+      "nameZh": "聖路易斯",
       "stadiumId": "std-estadio-libertad-financiera",
       "country": "MX"
     },
@@ -2478,7 +2478,7 @@
       "league": "Liga MX",
       "season": "2026–27",
       "name": "Necaxa",
-      "nameZh": "内卡哈",
+      "nameZh": "內卡沙",
       "stadiumId": "std-estadio-victoria",
       "country": "MX"
     },
@@ -2523,7 +2523,7 @@
       "league": "Liga MX",
       "season": "2026–27",
       "name": "Santos Laguna",
-      "nameZh": "桑托斯拉古纳",
+      "nameZh": "桑托斯拉古納",
       "stadiumId": "std-estadio-corona",
       "country": "MX"
     },
@@ -2550,7 +2550,7 @@
       "league": "Liga MX",
       "season": "2026–27",
       "name": "Toluca",
-      "nameZh": "托卢卡",
+      "nameZh": "托盧卡",
       "stadiumId": "std-nemesio-diez-stadium",
       "country": "MX"
     },
@@ -2605,7 +2605,7 @@
       "season": "2026–27",
       "name": "Al-Fayha",
       "nameZh": "艾費哈",
-      "stadiumId": "std-majmaah-sports-city-stadium",
+      "stadiumId": "std-al-majma-ah-sports-city-stadium",
       "country": "SA"
     },
     {
@@ -2631,7 +2631,7 @@
       "league": "Saudi Pro League",
       "season": "2026–27",
       "name": "Al-Ittihad",
-      "nameZh": "吉达联合",
+      "nameZh": "伊蒂哈德",
       "stadiumId": "std-king-abdullah-sports-city-stadium",
       "country": "SA"
     },
@@ -2676,7 +2676,7 @@
       "league": "Saudi Pro League",
       "season": "2026–27",
       "name": "Al-Riyadh",
-      "nameZh": "利雅得体育",
+      "nameZh": "利雅得",
       "stadiumId": "std-prince-mohamed-bin-fahd-stadium",
       "country": "SA"
     },
@@ -2703,7 +2703,7 @@
       "league": "Saudi Pro League",
       "season": "2026–27",
       "name": "Diriyah",
-      "nameZh": "迪里耶會",
+      "nameZh": "迪里耶",
       "stadiumId": "std-al-shabab-club-stadium",
       "country": "SA"
     },
@@ -2991,7 +2991,7 @@
       "league": "K League 1",
       "season": "2026",
       "name": "FC Seoul",
-      "nameZh": "首爾FC",
+      "nameZh": "首爾",
       "stadiumId": "std-seoul-world-cup-stadium",
       "country": "KR"
     },
@@ -3045,7 +3045,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Shandong Taishan",
-      "nameZh": "山东泰山",
+      "nameZh": "山東泰山",
       "stadiumId": "std-jinan-olympic-sports-center-stadium",
       "country": "CN"
     },
@@ -3054,7 +3054,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Tianjin Jinmen Tiger",
-      "nameZh": "天津津门虎",
+      "nameZh": "天津津門虎",
       "stadiumId": "std-teda-soccer-stadium",
       "country": "CN"
     },
@@ -3063,7 +3063,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Zhejiang",
-      "nameZh": "浙江职业",
+      "nameZh": "浙江",
       "stadiumId": "std-huanglong-sports-center",
       "country": "CN"
     },
@@ -3072,7 +3072,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Yunnan Yukun",
-      "nameZh": "云南玉昆",
+      "nameZh": "雲南玉昆",
       "stadiumId": "std-yuxi-plateau-sports-center-stadium",
       "country": "CN"
     },
@@ -3081,7 +3081,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Qingdao West Coast",
-      "nameZh": "青岛西海岸",
+      "nameZh": "青島西海岸",
       "stadiumId": "std-qingdao-west-coast-university-city-sports-center",
       "country": "CN"
     },
@@ -3099,7 +3099,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Dalian Yingbo",
-      "nameZh": "大连英博",
+      "nameZh": "大連英博",
       "stadiumId": "std-dalian-suoyuwan-football-stadium",
       "country": "CN"
     },
@@ -3108,7 +3108,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Shenzhen Peng City",
-      "nameZh": "深圳新鹏城",
+      "nameZh": "深圳新鵬城",
       "stadiumId": "std-shenzhen-sports-center-stadium",
       "country": "CN"
     },
@@ -3117,7 +3117,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Wuhan Three Towns",
-      "nameZh": "武汉三镇",
+      "nameZh": "武漢三鎮",
       "stadiumId": "std-wuhan-sports-center-stadium",
       "country": "CN"
     },
@@ -3126,7 +3126,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Qingdao Hainiu",
-      "nameZh": "青岛海牛",
+      "nameZh": "青島海牛",
       "stadiumId": "std-qingdao-youth-football-stadium",
       "country": "CN"
     },
@@ -3135,7 +3135,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Liaoning Tieren",
-      "nameZh": "辽宁铁人",
+      "nameZh": "遼寧鐵人",
       "stadiumId": "std-tiexi-stadium",
       "country": "CN"
     },
@@ -3144,7 +3144,7 @@
       "league": "Chinese Super League",
       "season": "2026",
       "name": "Chongqing Tonglianglong",
-      "nameZh": "重庆铜梁龙",
+      "nameZh": "重慶銅梁龍",
       "stadiumId": "std-longxing-football-stadium",
       "country": "CN"
     },
@@ -3153,7 +3153,7 @@
       "league": "A-League Men",
       "season": "2026–27",
       "name": "Adelaide United",
-      "nameZh": "阿德莱德联",
+      "nameZh": "阿德萊德聯",
       "stadiumId": "std-hindmarsh-stadium",
       "country": "AU"
     },
@@ -3162,7 +3162,7 @@
       "league": "A-League Men",
       "season": "2026–27",
       "name": "Auckland FC",
-      "nameZh": "奧克蘭FC",
+      "nameZh": "奧克蘭",
       "stadiumId": "std-mount-smart-stadium",
       "country": "AU"
     },
@@ -3207,7 +3207,7 @@
       "league": "A-League Men",
       "season": "2026–27",
       "name": "Melbourne Victory",
-      "nameZh": "墨尔本胜利",
+      "nameZh": "墨爾本勝利",
       "stadiumId": "std-melbourne-rectangular-stadium",
       "country": "AU"
     },
@@ -3216,7 +3216,7 @@
       "league": "A-League Men",
       "season": "2026–27",
       "name": "Newcastle Jets",
-      "nameZh": "纽卡斯尔喷气机",
+      "nameZh": "紐卡索噴射機",
       "stadiumId": "std-newcastle-international-sports-centre",
       "country": "AU"
     },
@@ -3225,7 +3225,7 @@
       "league": "A-League Men",
       "season": "2026–27",
       "name": "Perth Glory",
-      "nameZh": "珀斯光荣",
+      "nameZh": "珀斯光榮",
       "stadiumId": "std-perth-rectangular-stadium",
       "country": "AU"
     },
@@ -3234,7 +3234,7 @@
       "league": "A-League Men",
       "season": "2026–27",
       "name": "Sydney FC",
-      "nameZh": "雪梨FC",
+      "nameZh": "雪梨",
       "stadiumId": "std-sydney-football-stadium-2022",
       "country": "AU"
     },
@@ -3300,7 +3300,7 @@
       "league": "TFPL",
       "season": "2026",
       "name": "Taichung Futuro",
-      "nameZh": "台中FUTURO",
+      "nameZh": "臺中FUTURO",
       "stadiumId": "std-xitun-football-field",
       "country": "TW",
       "semiPro": true
@@ -3310,7 +3310,7 @@
       "league": "TFPL",
       "season": "2026",
       "name": "Taichung Rock",
-      "nameZh": "台中磐石",
+      "nameZh": "臺中磐石",
       "stadiumId": "std-taiyuan-football-field",
       "country": "TW",
       "semiPro": true
@@ -3320,7 +3320,7 @@
       "league": "TFPL",
       "season": "2026",
       "name": "Tainan City TSG",
-      "nameZh": "臺南市台灣鋼鐵",
+      "nameZh": "臺南市台鋼",
       "stadiumId": "std-tainan-municipal-football-field",
       "country": "TW",
       "semiPro": true
@@ -3330,7 +3330,7 @@
       "league": "TFPL",
       "season": "2026",
       "name": "Taipower",
-      "nameZh": "台電",
+      "nameZh": "臺電",
       "stadiumId": "std-kaohsiung-nanzih-football-stadium",
       "country": "TW",
       "semiPro": true
@@ -4343,21 +4343,6 @@
       "sharedVenue": false
     },
     {
-      "id": "std-stadio-giuseppe-meazza",
-      "league": "Serie A",
-      "wiki": "Stadio Giuseppe Meazza",
-      "name": "Stadio Giuseppe Meazza",
-      "nameZh": "Stadio Giuseppe Meazza",
-      "city": "Milan",
-      "cityZh": "Milan",
-      "country": "IT",
-      "opened": null,
-      "capacity": 75710,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
       "id": "std-juventus-stadium",
       "league": "Serie A",
       "wiki": "Juventus Stadium",
@@ -4415,7 +4400,7 @@
       "capacity": 75710,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": false
+      "sharedVenue": true
     },
     {
       "id": "std-stadio-brianteo",
@@ -7373,21 +7358,6 @@
       "sharedVenue": true
     },
     {
-      "id": "std-majmaah-sports-city-stadium",
-      "league": "Saudi Pro League",
-      "wiki": "Majmaah Sports City Stadium",
-      "name": "Majmaah Sports City Stadium",
-      "nameZh": "Majmaah Sports City Stadium",
-      "city": "Majmaah",
-      "cityZh": "Majmaah",
-      "country": "SA",
-      "opened": null,
-      "capacity": 6843,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
       "id": "std-al-hazem-club-stadium",
       "league": "Saudi Pro League",
       "wiki": "Al-Hazem Club Stadium",
@@ -8680,9 +8650,6 @@
     "std-stadio-luigi-ferraris": [
       "serie-a-genoa-cfc"
     ],
-    "std-stadio-giuseppe-meazza": [
-      "serie-a-inter-milan"
-    ],
     "std-juventus-stadium": [
       "serie-a-juventus-fc"
     ],
@@ -8694,7 +8661,8 @@
       "serie-a-us-lecce"
     ],
     "std-san-siro": [
-      "serie-a-ac-milan"
+      "serie-a-ac-milan",
+      "serie-a-inter-milan"
     ],
     "std-stadio-brianteo": [
       "serie-a-ac-monza"
@@ -9301,9 +9269,7 @@
     ],
     "std-al-majma-ah-sports-city-stadium": [
       "saudi-pro-league-al-faisaly-fc",
-      "saudi-pro-league-al-fateh-sc"
-    ],
-    "std-majmaah-sports-city-stadium": [
+      "saudi-pro-league-al-fateh-sc",
       "saudi-pro-league-al-fayha-club"
     ],
     "std-al-hazem-club-stadium": [

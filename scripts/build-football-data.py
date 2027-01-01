@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Write public/data/football.json from catalog + Wikipedia coordinates."""
 import json
+import math
 import re
 import subprocess
 import sys
@@ -22,7 +23,9 @@ OUT = ROOT / "public/data/football.json"
 CORRECTIONS_PATH = ROOT / "scripts/football-last-fact-corrections.json"
 
 sys.path.insert(0, str(ROOT / "scripts"))
+from football_team_zh import team_name_zh  # noqa: E402
 from sports_wiki_common import (  # noqa: E402
+    assert_football_zh_tw_ui,
     find_intro_capacity_mismatches,
     find_opening_year_mismatches,
     intro_from_wiki,
@@ -30,6 +33,8 @@ from sports_wiki_common import (  # noqa: E402
     intro_zh_from_wiki,
     load_json,
     opening_override_ok,
+    polish_tw_zh,
+    polish_football_intro_zh,
     scrub_intro_capacity,
     scrub_intro_years,
     scrub_wiki_lead_artifacts,
@@ -257,6 +262,43 @@ def assert_stadium_city_labels(stadiums):
 PAREN_SUFFIX_RE = re.compile(r"\s+\([^)]+\)\s*$")
 
 
+def haversine_m(lat1, lon1, lat2, lon2):
+    r = 6371000.0
+    p = math.pi / 180.0
+    a = (
+        math.sin((lat2 - lat1) * p / 2) ** 2
+        + math.cos(lat1 * p) * math.cos(lat2 * p) * math.sin((lon2 - lon1) * p / 2) ** 2
+    )
+    return 2 * r * math.asin(math.sqrt(a))
+
+
+def assert_unique_stadium_places(stadiums):
+    by_qid = {}
+    for rec in stadiums:
+        qid = rec.get("wikidataQid")
+        if qid:
+            by_qid.setdefault(qid, []).append(rec["id"])
+    dup_qid = {k: v for k, v in by_qid.items() if len(v) > 1}
+    near = []
+    for i, a in enumerate(stadiums):
+        if a.get("lat") is None or a.get("lng") is None:
+            continue
+        wiki_a = ALIASES.get(a.get("wiki"), a.get("wiki"))
+        for b in stadiums[i + 1 :]:
+            if b.get("lat") is None or b.get("lng") is None:
+                continue
+            if haversine_m(a["lat"], a["lng"], b["lat"], b["lng"]) >= 200:
+                continue
+            wiki_b = ALIASES.get(b.get("wiki"), b.get("wiki"))
+            if wiki_a == wiki_b:
+                near.append((a["id"], b["id"], "sameWiki"))
+    if dup_qid or near:
+        raise SystemExit(
+            "duplicate stadium place entries:\n"
+            + json.dumps({"sameQid": dup_qid, "within200mSameWiki": near[:20]}, ensure_ascii=False, indent=2)
+        )
+
+
 def assert_stadium_names_no_parenthetical(stadiums):
     bad = []
     for rec in stadiums:
@@ -465,7 +507,13 @@ def main():
                 }
             )
         rec["introEn"] = scrub_wiki_lead_artifacts(scrub_wiki_lead_artifacts(intro_en))
-        rec["introZh"] = scrub_wiki_lead_artifacts(scrub_wiki_lead_artifacts(intro_zh))
+        rec["introZh"] = polish_football_intro_zh(
+            scrub_wiki_lead_artifacts(scrub_wiki_lead_artifacts(intro_zh))
+        )
+        rec["nameZh"] = polish_football_intro_zh(rec.get("nameZh") or "")
+        rec["cityZh"] = polish_tw_zh(rec.get("cityZh") or "")
+        info = wiki_fact_info(raw["wiki"], facts_all)
+        rec["wikidataQid"] = info.get("qid")
         if rec.get("capacity"):
             rec["introEn"], _ = scrub_intro_capacity(rec["introEn"], rec["capacity"])
             rec["introZh"], _ = scrub_intro_capacity(rec["introZh"], rec["capacity"])
@@ -474,7 +522,11 @@ def main():
         rec = finalize_opened_capacity_flags(rec)
         stadiums.append(rec)
 
-    teams = list(blob["teams"])
+    teams = []
+    for t in blob["teams"]:
+        t = dict(t)
+        t["nameZh"] = team_name_zh(t["id"], t.get("name"), t.get("nameZh"))
+        teams.append(t)
     expectations = load_json(EXPECTATIONS_PATH, {})
     assert_league_team_counts(teams, expectations)
     assert_mls_conferences(teams)
@@ -484,6 +536,8 @@ def main():
     assert_stadium_city_labels(stadiums)
     assert_stadium_display_names(stadiums)
     assert_stadium_names_no_parenthetical(stadiums)
+    assert_unique_stadium_places(stadiums)
+    assert_football_zh_tw_ui(teams, stadiums, team_name_zh)
     payload = {
         "leagueSeasons": blob.get("leagueSeasons", {}),
         "sources": ["https://en.wikipedia.org/wiki/2026–27_Premier_League"],
@@ -528,6 +582,8 @@ def validate_committed():
     assert_stadium_city_labels(stadiums)
     assert_stadium_display_names(stadiums)
     assert_stadium_names_no_parenthetical(stadiums)
+    assert_unique_stadium_places(stadiums)
+    assert_football_zh_tw_ui(teams, stadiums, team_name_zh)
     mismatches = []
     cap_mismatches = []
     for stadium in stadiums:

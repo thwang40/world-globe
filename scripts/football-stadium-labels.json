@@ -19,7 +19,7 @@
   },
   "std-brentford-community-stadium": {
     "name": "Brentford Community Stadium",
-    "nameZh": "賓福特社群球場",
+    "nameZh": "布倫特福德社群球場",
     "city": "London",
     "cityZh": "倫敦"
   },
@@ -388,12 +388,6 @@
     "nameZh": "費拉里斯球場",
     "city": "Genoa",
     "cityZh": "熱那亞"
-  },
-  "std-stadio-giuseppe-meazza": {
-    "name": "San Siro",
-    "nameZh": "聖西路球場",
-    "city": "Milan",
-    "cityZh": "米蘭"
   },
   "std-juventus-stadium": {
     "name": "Juventus Stadium",
@@ -1104,8 +1098,8 @@
     "cityZh": "阿雷格里港"
   },
   "std-nubank-parque": {
-    "name": "Nubank Parque",
-    "nameZh": "安聯公園 (巴西)",
+    "name": "Allianz Parque",
+    "nameZh": "安聯公園",
     "city": "São Paulo",
     "cityZh": "聖保羅"
   },
@@ -1600,12 +1594,6 @@
     "nameZh": "Majmaah Sports City Stadium",
     "city": "Harmah",
     "cityZh": "哈爾馬"
-  },
-  "std-majmaah-sports-city-stadium": {
-    "name": "Majmaah Sports City Stadium",
-    "nameZh": "Majmaah Sports City Stadium",
-    "city": "Majmaah",
-    "cityZh": "邁季邁阿赫"
   },
   "std-al-hazem-club-stadium": {
     "name": "Al-Hazem Club Stadium",

@@ -21,6 +21,9 @@ OUT = ROOT / "scripts/football-catalog.json"
 STADIUM_WIKI_BY_ID = ROOT / "scripts/football-stadium-wiki-by-id.json"
 UA = "WorldGlobeLearn/1.0 (educational football stadium dataset)"
 
+sys.path.insert(0, str(ROOT / "scripts"))
+from football_team_zh import team_name_zh  # noqa: E402
+
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -622,6 +625,27 @@ def short_zh_title(zh_title):
     return t.strip() or zh_title
 
 
+def merge_duplicate_stadiums(stadium_defs, stadium_teams, teams):
+    """Merge stadium entries that share one venue (e.g. San Siro / Meazza)."""
+    canonical = {
+        "std-stadio-giuseppe-meazza": "std-san-siro",
+        "std-majmaah-sports-city-stadium": "std-al-majma-ah-sports-city-stadium",
+    }
+    for old_sid, new_sid in canonical.items():
+        if old_sid not in stadium_defs or new_sid not in stadium_defs:
+            continue
+        for tid in stadium_teams.pop(old_sid, []):
+            stadium_teams.setdefault(new_sid, [])
+            if tid not in stadium_teams[new_sid]:
+                stadium_teams[new_sid].append(tid)
+        for t in teams:
+            if t.get("stadiumId") == old_sid:
+                t["stadiumId"] = new_sid
+        del stadium_defs[old_sid]
+        if len(stadium_teams.get(new_sid, [])) > 1:
+            stadium_defs[new_sid]["sharedVenue"] = True
+
+
 def fetch_zh_titles(en_titles):
     zh = {}
     titles = list(dict.fromkeys(en_titles))
@@ -914,7 +938,10 @@ def main():
             t["nameZh"] = ZH_OVERRIDES[tw]
         elif zh_map.get(tw):
             t["nameZh"] = zh_map[tw]
+        t["nameZh"] = team_name_zh(t["id"], t["name"], t.get("nameZh"), tw)
         t.pop("teamWiki", None)
+
+    merge_duplicate_stadiums(stadium_defs, stadium_teams, teams)
 
     payload = {
         "leagueSeasons": league_seasons,
