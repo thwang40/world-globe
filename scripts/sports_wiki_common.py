@@ -42,27 +42,145 @@ def to_traditional_zh(text):
     return cc.convert(text) if cc else text
 
 
+IPA_CHARS_RE = re.compile(r"[ˈˌːʔɪəɔʁɑʃɡɐβ̃\u032F\u0329]")
+LANGUAGE_GLOSS_RE = re.compile(
+    r"\([^()]*(?:"
+    r"German:|Spanish:|Turkish:|Catalan:|Chinese:|simplified Chinese:|"
+    r"traditional Chinese:|pinyin:|pronunciation:|Czech:|French:|Dutch:|Italian:|"
+    r"Turkish language:"
+    r")[^()]*\)",
+    re.IGNORECASE,
+)
+
+
+def _paren_is_gloss(inner):
+    if IPA_CHARS_RE.search(inner):
+        return True
+    if re.search(
+        r"(German|Spanish|Turkish|Catalan|Chinese|simplified Chinese|"
+        r"traditional Chinese|pinyin|pronunciation|French|Dutch|Italian)\s*:",
+        inner,
+        re.I,
+    ):
+        return True
+    return False
+
+
+def _strip_gloss_parentheticals(text):
+    out = []
+    i = 0
+    while i < len(text):
+        if text[i] != "(":
+            out.append(text[i])
+            i += 1
+            continue
+        depth = 1
+        j = i + 1
+        while j < len(text) and depth:
+            if text[j] == "(":
+                depth += 1
+            elif text[j] == ")":
+                depth -= 1
+            j += 1
+        inner = text[i + 1 : j - 1]
+        if not _paren_is_gloss(inner):
+            out.append(text[i:j])
+        i = j
+    return "".join(out)
+
+
 def scrub_wiki_lead_artifacts(text):
     """Remove empty parens, IPA brackets, and Chinese/pinyin glosses from wiki leads."""
     if not text:
         return text
+    for _ in range(4):
+        text = _strip_gloss_parentheticals(text)
+        text = re.sub(
+            r"\([^()]*(?:simplified Chinese:|traditional Chinese:|pinyin:)[^()]*\)",
+            "",
+            text,
+            flags=re.IGNORECASE,
+        )
     text = re.sub(r"\(\s*\)", "", text)
+    text = re.sub(r"\[[^\]]*\]", "", text)
     text = re.sub(
-        r"\(Chinese:[^)]*;?\s*pinyin:[^)]*\)",
+        r"（[^）]*(?:英語|英语|德語|德语|法語|法语|西班牙|意大利|土耳其語|土耳其语)[：:][^）]*）",
         "",
         text,
-        flags=re.IGNORECASE,
     )
-    text = re.sub(
-        r"\(traditional Chinese:[^)]*\)",
-        "",
-        text,
-        flags=re.IGNORECASE,
-    )
-    text = re.sub(r"\[[^\]]*?ʔˈˌ̯\u0259\u0251\u026a\u026a\u028a\u0254\u025b[\w\s·\.-]*\]", "", text)
     text = re.sub(r"\s{2,}", " ", text).strip()
     text = re.sub(r"\s+([,.!?;:])", r"\1", text)
+    text = re.sub(r"\s+\.", ".", text)
     return text
+
+
+def intro_has_artifacts(text, lang="en"):
+    if not text:
+        return False
+    if IPA_CHARS_RE.search(text):
+        return True
+    if re.search(r"\bpinyin\b|拼音", text, re.I):
+        return True
+    if "()" in text or "( )" in text:
+        return True
+    if LANGUAGE_GLOSS_RE.search(text):
+        return True
+    if re.search(
+        r"\((?:German|Spanish|Turkish|Catalan|Chinese|French|Italian|Czech)\s*:",
+        text,
+        re.I,
+    ):
+        return True
+    if lang.startswith("zh") and re.search(
+        r"（[^）]*(?:英語|英语|德語|德语|法語|法语|西班牙|意大利|土耳其語|土耳其语)[：:]",
+        text,
+    ):
+        return True
+    return False
+
+
+CAPACITY_IN_INTRO_RE = re.compile(
+    r"(?:capacity(?:\s+is|\s+of)?\s+(?:about\s+)?([\d,]{3,6})|"
+    r"With a capacity of\s+([\d,]{3,6})|"
+    r"([\d,]{3,6})\s+seating capacity|"
+    r"capacity for\s+(?:about\s+)?([\d,]{3,6})|"
+    r"seats?\s+(?:about\s+)?([\d,]{3,6}))",
+    re.I,
+)
+
+
+def intro_capacity_numbers(intro):
+    if not intro:
+        return []
+    nums = []
+    for m in CAPACITY_IN_INTRO_RE.finditer(intro):
+        for g in m.groups():
+            if g:
+                nums.append(int(g.replace(",", "")))
+    for m in CAPACITY_CTX.finditer(intro):
+        nums.append(int(m.group(1).replace(",", "")))
+    return nums
+
+
+def find_intro_capacity_mismatches(stadium):
+    capacity = stadium.get("capacity")
+    if not capacity or stadium.get("capacityUnknown"):
+        return []
+    tol = max(150, int(capacity * 0.008))
+    out = []
+    for field in ("introEn",):
+        intro = stadium.get(field) or ""
+        for n in intro_capacity_numbers(intro):
+            if abs(n - capacity) > tol:
+                out.append(
+                    {
+                        "id": stadium["id"],
+                        "field": field,
+                        "introCapacity": n,
+                        "capacity": capacity,
+                    }
+                )
+    return out
 
 
 def trim_sentences(text, max_n=4, min_n=2):
@@ -138,13 +256,12 @@ def scrub_intro_capacity(intro, capacity):
         return intro, False
     changed = False
     parts = []
-    for part in re.split(r"(?<=[.!?。！？])\s+", intro.strip()):
+    for part in re.split(r"(?<=[.!?。！？，])\s*", intro.strip()):
         if not part:
             continue
         conflict = False
-        for m in CAPACITY_CTX.finditer(part):
-            n = int(m.group(1).replace(",", ""))
-            if abs(n - capacity) > max(400, capacity * 0.12):
+        for n in intro_capacity_numbers(part):
+            if abs(n - capacity) > max(150, int(capacity * 0.008)):
                 conflict = True
                 break
         if conflict:

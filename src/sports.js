@@ -262,8 +262,8 @@ function detailHtml(stadium) {
       <dl class="sports-facts">
         <div><dt>${escapeHtml(tx("city"))}</dt><dd>${escapeHtml(zh() ? stadium.cityZh || stadium.city : stadium.city)}</dd></div>
         ${countryFact}
-        <div><dt>${escapeHtml(tx("opened"))}</dt><dd>${escapeHtml(stadium.opened || tx("unknown"))}</dd></div>
-        <div><dt>${escapeHtml(tx("capacity"))}</dt><dd>${escapeHtml(stadium.capacity ? stadium.capacity.toLocaleString(zh() ? "zh-Hant-TW" : "en") : tx("unknown"))}</dd></div>
+        <div><dt>${escapeHtml(tx("opened"))}</dt><dd>${escapeHtml(stadium.openedUnknown ? tx("unavailable") : stadium.opened || tx("unknown"))}</dd></div>
+        <div><dt>${escapeHtml(tx("capacity"))}</dt><dd>${escapeHtml(stadium.capacityUnknown ? tx("unavailable") : stadium.capacity ? stadium.capacity.toLocaleString(zh() ? "zh-Hant-TW" : "en") : tx("unknown"))}</dd></div>
         ${
           stadium.surface
             ? `<div><dt>${escapeHtml(tx("surface"))}</dt><dd>${escapeHtml(label("surface", stadium.surface))}</dd></div>`

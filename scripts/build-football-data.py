@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Write public/data/football.json from catalog + Wikipedia coordinates."""
 import json
+import re
 import subprocess
 import sys
 from collections import Counter
@@ -11,6 +12,8 @@ CATALOG = ROOT / "scripts/football-catalog.json"
 ALIASES_PATH = ROOT / "scripts/football-wiki-aliases.json"
 OVERRIDES_PATH = ROOT / "scripts/football-intro-overrides.json"
 ZH_SUPPLEMENT_PATH = ROOT / "scripts/football-intro-zh-supplement.json"
+WIKI_BY_ID_PATH = ROOT / "scripts/football-stadium-wiki-by-id.json"
+MANUAL_FACTS_PATH = ROOT / "scripts/football-stadium-manual-facts.json"
 WIKI_PATH = Path("/tmp/football-wiki.json")
 FACTS_PATH = Path("/tmp/football-wiki-facts.json")
 OUT = ROOT / "public/data/football.json"
@@ -18,8 +21,10 @@ CORRECTIONS_PATH = ROOT / "scripts/football-last-fact-corrections.json"
 
 sys.path.insert(0, str(ROOT / "scripts"))
 from sports_wiki_common import (  # noqa: E402
+    find_intro_capacity_mismatches,
     find_opening_year_mismatches,
     intro_from_wiki,
+    intro_has_artifacts,
     intro_zh_from_wiki,
     load_json,
     opening_override_ok,
@@ -35,6 +40,14 @@ from sports_wiki_common import (  # noqa: E402
 EXPECTATIONS_PATH = ROOT / "scripts/football-league-expectations.json"
 
 ALIASES = load_json(ALIASES_PATH, {})
+WIKI_BY_ID = load_json(WIKI_BY_ID_PATH, {})
+MANUAL_FACTS = load_json(MANUAL_FACTS_PATH, {})
+PLACE_INTRO_RE = re.compile(
+        r"\bis a (?:province|locality|district|municipality|metropolitan municipality|"
+    r"neighborhood|partido|department)\b|"
+    r"may refer to:",
+    re.I,
+)
 EXTRA_COORDS = {
     "Wellington Regional Stadium": (-41.273, 174.786),
     "McDiarmid Park": (56.409, -3.477),
@@ -93,8 +106,17 @@ def ensure_wiki():
         subprocess.check_call([sys.executable, str(ROOT / "scripts/fetch-football-wiki-facts.py")])
 
 
+def effective_wiki(stadium_id, wiki_title):
+    return WIKI_BY_ID.get(stadium_id) or wiki_title
+
+
+def wiki_fact_info(wiki_title, facts):
+    key = ALIASES.get(wiki_title, wiki_title)
+    return facts.get(wiki_title) or facts.get(key) or {}
+
+
 def apply_wiki_facts(raw, rec, facts, corrections):
-    info = facts.get(raw["wiki"]) or facts.get(ALIASES.get(raw["wiki"], raw["wiki"])) or {}
+    info = wiki_fact_info(raw["wiki"], facts)
     opened = info.get("opened")
     capacity = info.get("capacity")
     if should_apply_opened(rec.get("opened"), opened, info.get("openedSource")):
@@ -127,7 +149,10 @@ def place(wiki_title):
     key = ALIASES.get(wiki_title, wiki_title)
     info = wiki_all.get(wiki_title) or wiki_all.get(key) or {}
     lat, lng = info.get("lat"), info.get("lng")
+    extract = info.get("extract") or ""
     resolved = info.get("resolved") or key
+    if is_generic_intro(extract):
+        resolved = wiki_title
     if lat is None and key in EXTRA_COORDS:
         lat, lng = EXTRA_COORDS[key]
     if lat is None and resolved in EXTRA_COORDS:
@@ -136,9 +161,9 @@ def place(wiki_title):
     return {
         "lat": lat,
         "lng": lng,
-        "wiki": resolved,
+        "wiki": wiki_title,
         "wikiHost": host,
-        "sourceUrl": f"https://{host}/wiki/{resolved.replace(' ', '_')}",
+        "sourceUrl": f"https://{host}/wiki/{wiki_title.replace(' ', '_')}",
     }
 
 
@@ -169,36 +194,93 @@ def assert_mls_conferences(teams):
         raise SystemExit(f"MLS conference split: East={east} West={west} (expected 15/15)")
 
 
-def assert_stadium_opened_capacity(stadiums, facts_all):
+def apply_manual_facts(rec, corrections):
+    manual = MANUAL_FACTS.get(rec["id"]) or {}
+    for field in ("opened", "capacity"):
+        val = manual.get(field)
+        if val is not None and rec.get(field) is None:
+            corrections.append(
+                {
+                    "stadium": rec["id"],
+                    "field": field,
+                    "old": None,
+                    "new": val,
+                    "wiki": "manual",
+                }
+            )
+            rec[field] = val
+    return rec
+
+
+def finalize_opened_capacity_flags(rec):
+    for field, flag in (("opened", "openedUnknown"), ("capacity", "capacityUnknown")):
+        if rec.get(field) is not None:
+            rec.pop(flag, None)
+        else:
+            rec[flag] = True
+            rec.pop(field, None)
+    return rec
+
+
+def assert_no_null_opened_capacity(stadiums, facts_all):
     gaps = []
     for rec in stadiums:
-        wiki = rec.get("wiki")
-        alias = ALIASES.get(wiki, wiki)
-        info = facts_all.get(wiki) or facts_all.get(alias) or {}
-        if rec.get("opened") is None and info.get("opened") is not None:
+        if rec.get("opened") is None and not rec.get("openedUnknown"):
+            gaps.append({"stadium": rec["id"], "field": "opened"})
+        if rec.get("capacity") is None and not rec.get("capacityUnknown"):
+            gaps.append({"stadium": rec["id"], "field": "capacity"})
+        info = wiki_fact_info(rec.get("wiki", ""), facts_all)
+        if rec.get("openedUnknown") and info.get("opened") is not None:
             gaps.append(
                 {
                     "stadium": rec["id"],
                     "field": "opened",
-                    "wiki": wiki,
                     "wikidata": info.get("opened"),
+                    "note": "marked unknown but wikidata has value",
                 }
             )
-        if rec.get("capacity") is None and info.get("capacity") is not None:
+        if rec.get("capacityUnknown") and info.get("capacity") is not None:
             if should_apply_capacity(None, info.get("capacity"), info.get("capacitySource")):
                 gaps.append(
                     {
                         "stadium": rec["id"],
                         "field": "capacity",
-                        "wiki": wiki,
                         "wikidata": info.get("capacity"),
+                        "note": "marked unknown but wikidata has value",
                     }
                 )
     if gaps:
         raise SystemExit(
-            "stadiums missing opened/capacity though Wikidata has values:\n"
+            "stadium opened/capacity must be set or marked unknown:\n"
             + json.dumps(gaps[:40], ensure_ascii=False, indent=2)
-            + (f"\n... and {len(gaps) - 40} more" if len(gaps) > 40 else "")
+        )
+
+
+def assert_stadium_wiki_targets(stadiums):
+    bad = []
+    for rec in stadiums:
+        intro = rec.get("introEn") or ""
+        if is_generic_intro(intro) or PLACE_INTRO_RE.search(intro):
+            bad.append({"id": rec["id"], "wiki": rec.get("wiki"), "lead": intro[:100]})
+    if bad:
+        raise SystemExit(
+            "stadium wiki target looks like a place/disambiguation article:\n"
+            + json.dumps(bad[:30], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_intro_quality(stadiums):
+    artifact_hits = []
+    for rec in stadiums:
+        for field in ("introEn", "introZh"):
+            text = rec.get(field) or ""
+            lang = "zh" if field == "introZh" else "en"
+            if intro_has_artifacts(text, lang=lang):
+                artifact_hits.append({"id": rec["id"], "field": field, "sample": text[:90]})
+    if artifact_hits:
+        raise SystemExit(
+            "intro artifacts (IPA/pinyin/language glosses):\n"
+            + json.dumps(artifact_hits[:30], ensure_ascii=False, indent=2)
         )
 
 
@@ -228,6 +310,8 @@ def main():
     stadium_teams = blob.get("stadiumTeams") or {}
     stadiums = []
     for raw in blob["stadiums"]:
+        raw = dict(raw)
+        raw["wiki"] = effective_wiki(raw["id"], raw["wiki"])
         rec = {k: v for k, v in raw.items()}
         rec["teamIds"] = stadium_teams.get(raw["id"], [])
         catalog_en = raw.get("introEn") or ""
@@ -236,7 +320,15 @@ def main():
         if rec["lat"] is None:
             raise SystemExit(f"missing coordinates for {raw['id']} ({raw['wiki']})")
         rec = apply_wiki_facts(raw, rec, facts_all, corrections)
-        wiki_info = wiki_all.get(raw["wiki"]) or wiki_all.get(ALIASES.get(raw["wiki"], ""), {})
+        rec = apply_manual_facts(rec, corrections)
+        wiki_key = ALIASES.get(raw["wiki"], raw["wiki"])
+        wiki_info = wiki_all.get(raw["wiki"]) or wiki_all.get(wiki_key, {})
+        if is_generic_intro(wiki_info.get("extract") or ""):
+            for candidate in (raw["wiki"], wiki_key):
+                alt = wiki_all.get(candidate) or {}
+                if alt and not is_generic_intro(alt.get("extract") or ""):
+                    wiki_info = alt
+                    break
         override = intro_overrides.get(raw["id"]) or {}
         wiki_en = intro_from_wiki(wiki_info)
         wiki_zh = intro_zh_from_wiki(wiki_info)
@@ -271,17 +363,23 @@ def main():
                     "wiki": raw["wiki"],
                 }
             )
-        rec["introEn"] = scrub_wiki_lead_artifacts(intro_en)
-        rec["introZh"] = scrub_wiki_lead_artifacts(intro_zh)
+        rec["introEn"] = scrub_wiki_lead_artifacts(scrub_wiki_lead_artifacts(intro_en))
+        rec["introZh"] = scrub_wiki_lead_artifacts(scrub_wiki_lead_artifacts(intro_zh))
+        if rec.get("capacity"):
+            rec["introEn"], _ = scrub_intro_capacity(rec["introEn"], rec["capacity"])
+            rec["introZh"], _ = scrub_intro_capacity(rec["introZh"], rec["capacity"])
         if rec.get("surface") not in ("grass", "hybrid", "artificial"):
             rec["surface"] = "grass"
+        rec = finalize_opened_capacity_flags(rec)
         stadiums.append(rec)
 
     teams = list(blob["teams"])
     expectations = load_json(EXPECTATIONS_PATH, {})
     assert_league_team_counts(teams, expectations)
     assert_mls_conferences(teams)
-    assert_stadium_opened_capacity(stadiums, facts_all)
+    assert_no_null_opened_capacity(stadiums, facts_all)
+    assert_stadium_wiki_targets(stadiums)
+    assert_intro_quality(stadiums)
     payload = {
         "leagueSeasons": blob.get("leagueSeasons", {}),
         "sources": ["https://en.wikipedia.org/wiki/2025–26_Premier_League"],
@@ -289,12 +387,19 @@ def main():
         "stadiums": stadiums,
     }
     mismatches = []
+    cap_mismatches = []
     for stadium in stadiums:
         mismatches.extend(find_opening_year_mismatches(stadium))
+        cap_mismatches.extend(find_intro_capacity_mismatches(stadium))
     if mismatches:
         raise SystemExit(
             "intro opening-year mismatches:\n"
             + json.dumps(mismatches[:25], ensure_ascii=False, indent=2)
+        )
+    if cap_mismatches:
+        raise SystemExit(
+            "intro capacity mismatches:\n"
+            + json.dumps(cap_mismatches[:25], ensure_ascii=False, indent=2)
         )
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))

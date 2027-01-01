@@ -82,7 +82,7 @@
       "season": "2026–27",
       "name": "Chelsea",
       "nameZh": "切爾西",
-      "stadiumId": "std-stamford-bridge",
+      "stadiumId": "std-stamford-bridge-stadium",
       "country": "GB"
     },
     {
@@ -235,7 +235,7 @@
       "season": "2026–27",
       "name": "Barcelona",
       "nameZh": "巴塞隆納",
-      "stadiumId": "std-sant-joan-desp",
+      "stadiumId": "std-camp-nou",
       "country": "ES"
     },
     {
@@ -1621,7 +1621,7 @@
       "season": "2026–27",
       "name": "Trabzonspor",
       "nameZh": "特拉布宗体育",
-      "stadiumId": "std-trabzon-province",
+      "stadiumId": "std-enol-g-ne-stadium",
       "country": "TR"
     },
     {
@@ -1837,7 +1837,7 @@
       "season": "2026",
       "name": "Banfield",
       "nameZh": "班菲尔德竞技",
-      "stadiumId": "std-banfield-buenos-aires",
+      "stadiumId": "std-estadio-florencio-sola",
       "country": "AR"
     },
     {
@@ -3440,9 +3440,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-stamford-bridge",
+      "id": "std-stamford-bridge-stadium",
       "league": "EPL",
-      "wiki": "Stamford Bridge",
+      "wiki": "Stamford Bridge (stadium)",
       "name": "Stamford Bridge",
       "nameZh": "Stamford Bridge",
       "city": "data-sort-value=\"London Fulham\" |London",
@@ -3695,9 +3695,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-sant-joan-desp",
+      "id": "std-camp-nou",
       "league": "LaLiga",
-      "wiki": "Sant Joan Despí",
+      "wiki": "Camp Nou",
       "name": "Sant Joan Despí",
       "nameZh": "Sant Joan Despí",
       "city": "",
@@ -5930,9 +5930,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-trabzon-province",
+      "id": "std-enol-g-ne-stadium",
       "league": "Süper Lig",
-      "wiki": "Trabzon Province",
+      "wiki": "Şenol Güneş Stadium",
       "name": "Trabzon",
       "nameZh": "Trabzon",
       "city": "Trabzon",
@@ -6155,9 +6155,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-banfield-buenos-aires",
+      "id": "std-estadio-florencio-sola",
       "league": "Liga Profesional",
-      "wiki": "Banfield, Buenos Aires",
+      "wiki": "Estadio Florencio Sola",
       "name": "Banfield",
       "nameZh": "Banfield",
       "city": "San Miguel de Tucumán",
@@ -8257,7 +8257,7 @@
     {
       "id": "std-te-kaha-stadium",
       "league": "A-League Men",
-      "wiki": "Te Kaha (stadium)",
+      "wiki": "Wellington Regional Stadium",
       "name": "One New Zealand Stadium",
       "nameZh": "One New Zealand Stadium",
       "city": "",
@@ -8338,7 +8338,7 @@
     {
       "id": "std-xitun-football-field",
       "league": "TFPL",
-      "wiki": "Xitun Football Field",
+      "wiki": "Taiyuan Football Field",
       "name": "Xitun Football Field",
       "nameZh": "西屯足球場",
       "city": "Taichung City",
@@ -8440,7 +8440,7 @@
     "std-turf-moor": [
       "epl-burnley-f-c"
     ],
-    "std-stamford-bridge": [
+    "std-stamford-bridge-stadium": [
       "epl-chelsea-f-c"
     ],
     "std-selhurst-park": [
@@ -8491,7 +8491,7 @@
     "std-metropolitano-stadium": [
       "laliga-atl-tico-madrid"
     ],
-    "std-sant-joan-desp": [
+    "std-camp-nou": [
       "laliga-fc-barcelona"
     ],
     "std-bala-dos-stadium": [
@@ -8943,7 +8943,7 @@
     "std-samsun-19-may-s-stadium": [
       "s-per-lig-samsunspor"
     ],
-    "std-trabzon-province": [
+    "std-enol-g-ne-stadium": [
       "s-per-lig-trabzonspor"
     ],
     "std-arena-da-baixada": [
@@ -8997,7 +8997,7 @@
     "std-estadio-monumental-jos-fierro": [
       "liga-profesional-atl-tico-tucum-n"
     ],
-    "std-banfield-buenos-aires": [
+    "std-estadio-florencio-sola": [
       "liga-profesional-club-atl-tico-banfield"
     ],
     "std-estadio-claudio-chiqui-tapia": [

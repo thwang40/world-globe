@@ -1,0 +1,18 @@
+{
+  "std-stamford-bridge-stadium": {"opened": 1877, "capacity": 40341},
+  "std-complexo-desportivo-fc-alverca": {"opened": 2023},
+  "std-est-dio-c-cero-de-souza-marques": {"opened": 1954, "capacity": 15966},
+  "std-estadio-guillermo-laza": {"opened": 1944, "capacity": 3000},
+  "std-kingdom-arena": {"opened": 2024, "capacity": 26000},
+  "std-prince-mohamed-bin-fahd-stadium": {"opened": 1972},
+  "std-edion-peace-wing-hiroshima": {"opened": 1992},
+  "std-shenzhen-sports-center-stadium": {"opened": 2018},
+  "std-qingdao-youth-football-stadium": {"opened": 2025},
+  "std-tiexi-stadium": {"opened": 2007},
+  "std-longxing-football-stadium": {"opened": 2022},
+  "std-camp-nou": {"capacity": 99354},
+  "std-te-kaha-stadium": {"opened": 2026, "capacity": 25000},
+  "std-tainan-municipal-football-field": {"opened": 2015},
+  "std-xitun-football-field": {"opened": 2024, "capacity": 200},
+  "std-estadio-florencio-sola": {"opened": 1940}
+}
