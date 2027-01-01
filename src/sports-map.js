@@ -13,6 +13,26 @@ let onPick = null;
 let pendingStadiums = [];
 let pendingSelected = "";
 let pendingFly = null;
+let markerColors = {
+  AL: "#c23b3b",
+  NL: "#d06a1f",
+  Central: "#245394",
+  Pacific: "#5b3d9a",
+  MLB: "#c23b3b",
+  NPB: "#245394",
+  KBO: "#1e7a4c",
+  CPBL: "#c47b12",
+  ABL: "#0d6e8a",
+};
+
+export function setSportsMarkerColors(colors) {
+  markerColors = { ...markerColors, ...colors };
+  if (!ready || !map?.getLayer("sports-stadium-dot")) return;
+  const match = ["match", ["get", "group"]];
+  for (const [key, color] of Object.entries(markerColors)) match.push(key, color);
+  match.push("#5c6b76");
+  map.setPaintProperty("sports-stadium-dot", "circle-color", match);
+}
 
 export function destroySportsMap() {
   map?.remove();
@@ -90,15 +110,7 @@ export function createSportsMap(container) {
         "circle-color": [
           "match",
           ["get", "group"],
-          "AL", "#c23b3b",
-          "NL", "#d06a1f",
-          "Central", "#245394",
-          "Pacific", "#5b3d9a",
-          "MLB", "#c23b3b",
-          "NPB", "#245394",
-          "KBO", "#1e7a4c",
-          "CPBL", "#c47b12",
-          "ABL", "#0d6e8a",
+          ...Object.entries(markerColors).flatMap(([key, color]) => [key, color]),
           "#5c6b76",
         ],
         "circle-stroke-width": ["case", ["==", ["get", "selected"], 1], 3, 1.5],

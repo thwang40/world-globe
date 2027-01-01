@@ -1,107 +1,61 @@
 import { asset, escapeHtml } from "./format.js";
 import { getLocale } from "./i18n.js";
 import { bindLearnSpeech, paintSpeechChrome, speechAvailable, splitSentences, startLearnSpeech, stopLearnSpeech } from "./learn-speech.js";
-import { createSportsMap, fitSportsStadiums, flySportsStadium, paintSportsMarkers, resizeSportsMap, setSportsPick } from "./sports-map.js";
+import { countryLabel, getSportConfig, sportText } from "./sports-config.js";
+import {
+  createSportsMap,
+  fitSportsStadiums,
+  flySportsStadium,
+  paintSportsMarkers,
+  resizeSportsMap,
+  setSportsMarkerColors,
+  setSportsPick,
+} from "./sports-map.js";
 
-const LEAGUES = ["MLB", "NPB", "KBO", "CPBL", "ABL"];
-const CONFERENCES = {
-  MLB: ["AL", "NL"],
-  NPB: ["Central", "Pacific"],
+const caches = Object.create(null);
+const state = {
+  sportId: "baseball",
+  leagueFilter: "",
+  selectedId: "",
+  mounted: false,
+  onExplore: null,
 };
-const FILTERS = ["MLB", "AL", "NL", "NPB", "Central", "Pacific", "KBO", "CPBL", "ABL"];
-const TEXT = {
-  en: {
-    sports: "Sports",
-    baseball: "Baseball",
-    later: "More sports can be added here later.",
-    allLeagues: "All leagues",
-    AL: "American League",
-    NL: "National League",
-    Central: "Central League",
-    Pacific: "Pacific League",
-    stadiums: "Home stadiums",
-    teams: "teams",
-    parks: "stadiums",
-    opened: "Opened",
-    capacity: "Capacity",
-    surface: "Surface",
-    roof: "Roof",
-    city: "City",
-    league: "League",
-    team: "Team",
-    grass: "Grass",
-    artificial: "Artificial turf",
-    mixed: "Grass and clay",
-    open: "Open air",
-    dome: "Fixed roof",
-    retractable: "Retractable roof",
-    unknown: "Not listed",
-    secondary: "Secondary or shared home",
-    listen: "Listen",
-    pause: "Pause",
-    resume: "Resume",
-    stop: "Stop",
-    explore: "Open 3D and Street View",
-    photoCredit: "Photo: Wikipedia / Wikimedia",
-    source: "Source",
-    pick: "Choose a stadium from the list or the map.",
-    loading: "Loading baseball stadiums…",
-    fail: "Baseball stadium data could not be loaded.",
-  },
-  "zh-TW": {
-    sports: "運動",
-    baseball: "棒球",
-    later: "之後可以在這裡加入其他運動。",
-    allLeagues: "全部聯盟",
-    AL: "美聯",
-    NL: "國聯",
-    Central: "中央聯盟",
-    Pacific: "太平洋聯盟",
-    stadiums: "主場球場",
-    teams: "隊",
-    parks: "座球場",
-    opened: "啟用",
-    capacity: "容量",
-    surface: "場地",
-    roof: "屋頂",
-    city: "城市",
-    league: "聯盟",
-    team: "球隊",
-    grass: "天然草皮",
-    artificial: "人工草皮",
-    mixed: "草皮與紅土",
-    open: "露天",
-    dome: "固定屋頂",
-    retractable: "可開闔屋頂",
-    unknown: "資料未列",
-    secondary: "第二主場或共用主場",
-    listen: "朗讀",
-    pause: "暫停",
-    resume: "繼續",
-    stop: "停止",
-    explore: "看 3D 與街景",
-    photoCredit: "照片：維基百科／維基共享資源",
-    source: "資料來源",
-    pick: "從清單或地圖選一座球場。",
-    loading: "正在載入棒球場資料…",
-    fail: "無法載入棒球場資料。",
-  },
-};
-
-let data = null;
-let mounted = false;
-let leagueFilter = "";
-let selectedId = "";
-let onExplore = null;
 const photoCache = new Map();
+
+function cfg() {
+  return getSportConfig(state.sportId);
+}
+
+function data() {
+  return caches[state.sportId];
+}
 
 function zh() {
   return getLocale() === "zh-TW";
 }
 
 function tx(key) {
-  const locale = zh() ? "zh-TW" : "en";
-  return TEXT[locale][key] ?? TEXT.en[key] ?? key;
+  return sportText(state.sportId, key, getLocale());
+}
+
+function venueWord() {
+  return state.sportId === "basketball" ? tx("arenas") : tx("stadiums");
+}
+
+function venueCountWord() {
+  return state.sportId === "basketball" ? tx("venues") : tx("parks");
+}
+
+function pickMessage() {
+  return state.sportId === "basketball" ? tx("pickArena") : tx("pickStadium");
+}
+
+function loadingMessage() {
+  return state.sportId === "basketball" ? tx("loadingBasketball") : tx("loadingBaseball");
+}
+
+function failMessage() {
+  return state.sportId === "basketball" ? tx("failBasketball") : tx("failBaseball");
 }
 
 function stadiumName(stadium) {
@@ -117,12 +71,13 @@ function label(kind, value) {
   return tx(value) || value;
 }
 
-async function loadData() {
-  if (data) return data;
-  const response = await fetch(asset("data/baseball.json"));
-  if (!response.ok) throw new Error("baseball");
-  data = await response.json();
-  return data;
+async function loadData(sportId) {
+  if (caches[sportId]) return caches[sportId];
+  const config = getSportConfig(sportId);
+  const response = await fetch(asset(config.dataPath));
+  if (!response.ok) throw new Error(sportId);
+  caches[sportId] = await response.json();
+  return caches[sportId];
 }
 
 function filterLabel(id) {
@@ -130,22 +85,25 @@ function filterLabel(id) {
   return tx(id) || id;
 }
 
-function teamMatches(team, filter = leagueFilter) {
+function teamMatches(team, filter = state.leagueFilter) {
   if (!filter) return true;
   return team.league === filter || team.conference === filter;
 }
 
 function teamsFor(stadium) {
-  return (data?.teams || []).filter((team) => stadium.teamIds.includes(team.id));
+  const payload = data();
+  return (payload?.teams || []).filter((team) => stadium.teamIds.includes(team.id));
 }
 
 function stadiumGroup(stadium) {
   const conferences = [...new Set(teamsFor(stadium).map((team) => team.conference).filter(Boolean))];
-  return conferences.length === 1 ? conferences[0] : stadium.league;
+  if (conferences.length === 1) return conferences[0];
+  return stadium.league;
 }
 
 function visibleStadiums() {
-  return (data?.stadiums || [])
+  const payload = data();
+  return (payload?.stadiums || [])
     .filter((stadium) => teamsFor(stadium).some((team) => teamMatches(team)))
     .map((stadium) => ({ ...stadium, group: stadiumGroup(stadium) }));
 }
@@ -191,14 +149,23 @@ async function loadPhoto(stadium) {
 }
 
 function teamBlock(team) {
-  const primary = data.stadiums.find((stadium) => stadium.id === team.stadiumId);
+  const payload = data();
+  const config = cfg();
+  const primary = payload.stadiums.find((stadium) => stadium.id === team.stadiumId);
   const extras = (team.secondaryIds || [])
-    .map((id) => data.stadiums.find((stadium) => stadium.id === id))
+    .map((id) => payload.stadiums.find((stadium) => stadium.id === id))
     .filter(Boolean);
+  const shared = config.sharedVenueLeagues.includes(team.league) && !team.stadiumId;
   return `
     <div class="sports-team">
-      <button type="button" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(teamName(team))}</button>
-      <button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(primary ? stadiumName(primary) : "")}</button>
+      <button type="button">${escapeHtml(teamName(team))}</button>
+      ${
+        shared
+          ? `<p class="sports-park sports-park-muted">${escapeHtml(tx("pbaNoHome"))}</p>`
+          : primary
+            ? `<button type="button" class="sports-park" data-stadium="${escapeHtml(team.stadiumId)}">${escapeHtml(stadiumName(primary))}</button>`
+            : ""
+      }
       ${extras
         .map((stadium) => `<button type="button" class="sports-park is-secondary" data-stadium="${escapeHtml(stadium.id)}">${escapeHtml(stadiumName(stadium))}</button>`)
         .join("")}
@@ -207,54 +174,99 @@ function teamBlock(team) {
 }
 
 function listHtml() {
-  const teams = data.teams.filter((team) => teamMatches(team));
-  return LEAGUES.filter((league) => teams.some((team) => team.league === league))
-    .map((league) => {
-      const leagueTeams = teams.filter((team) => team.league === league);
-      const conferences = CONFERENCES[league] || [];
-      const body = conferences.length
-        ? conferences
-            .filter((conference) => leagueTeams.some((team) => team.conference === conference))
-            .map((conference) => {
-              const groupTeams = leagueTeams.filter((team) => team.conference === conference);
-              return `
-                <section class="sports-conference">
-                  <h4>${escapeHtml(filterLabel(conference))} <span>${groupTeams.length} ${escapeHtml(tx("teams"))}</span></h4>
-                  ${groupTeams.map(teamBlock).join("")}
-                </section>
-              `;
-            })
-            .join("")
-        : leagueTeams.map(teamBlock).join("");
-      return `
-        <section class="sports-league">
-          <h3>${escapeHtml(league)} <span>${leagueTeams.length} ${escapeHtml(tx("teams"))}</span></h3>
-          ${body}
-        </section>
-      `;
-    })
-    .join("");
+  const payload = data();
+  const config = cfg();
+  const teams = payload.teams.filter((team) => teamMatches(team));
+  const leagues = config.leagues.filter((league) => teams.some((team) => team.league === league));
+  if (config.sharedVenueLeagues.includes("PBA") && leagues.includes("PBA")) {
+    const pbaVenues = payload.stadiums.filter((s) => s.league === "PBA" && teamsFor(s).length);
+    const other = leagues.filter((l) => l !== "PBA");
+    const head = other
+      .map((league) => leagueSection(league, teams.filter((t) => t.league === league)))
+      .join("");
+    const pbaBody = pbaVenues
+      .map((stadium) => {
+        const names = teamsFor(stadium)
+          .map((t) => teamName(t))
+          .join(zh() ? "、" : ", ");
+        return `
+          <div class="sports-team">
+            <button type="button" class="sports-park" data-stadium="${escapeHtml(stadium.id)}">${escapeHtml(stadiumName(stadium))}</button>
+            <p class="sports-park-muted">${escapeHtml(names)}</p>
+          </div>
+        `;
+      })
+      .join("");
+    return `${head}
+      <section class="sports-league">
+        <h3>PBA <span>${teams.filter((t) => t.league === "PBA").length} ${escapeHtml(tx("teams"))}</span></h3>
+        <p class="sports-note">${escapeHtml(tx("pbaNoHome"))}</p>
+        ${pbaBody}
+      </section>`;
+  }
+  return leagues.map((league) => leagueSection(league, teams.filter((team) => team.league === league))).join("");
+}
+
+function leagueSection(league, leagueTeams) {
+  const config = cfg();
+  const conferences = config.conferences[league] || [];
+  const body = conferences.length
+    ? conferences
+        .filter((conference) => leagueTeams.some((team) => team.conference === conference))
+        .map((conference) => {
+          const groupTeams = leagueTeams.filter((team) => team.conference === conference);
+          return `
+            <section class="sports-conference">
+              <h4>${escapeHtml(filterLabel(conference))} <span>${groupTeams.length} ${escapeHtml(tx("teams"))}</span></h4>
+              ${groupTeams.map(teamBlock).join("")}
+            </section>
+          `;
+        })
+        .join("")
+    : leagueTeams.map(teamBlock).join("");
+  return `
+    <section class="sports-league">
+      <h3>${escapeHtml(league)} <span>${leagueTeams.length} ${escapeHtml(tx("teams"))}</span></h3>
+      ${body}
+    </section>
+  `;
 }
 
 function detailHtml(stadium) {
-  if (!stadium) return `<p class="sports-empty">${escapeHtml(tx("pick"))}</p>`;
+  if (!stadium) return `<p class="sports-empty">${escapeHtml(pickMessage())}</p>`;
   const teams = teamsFor(stadium)
-    .map((team) => `${teamName(team)} (${teamLeagueLabel(team)})`)
+    .map((team) => {
+      const country =
+        cfg().showCountryForLeagues.includes(team.league) && team.country
+          ? ` · ${countryLabel(team.country, getLocale())}`
+          : "";
+      return `${teamName(team)} (${teamLeagueLabel(team)}${country})`;
+    })
     .join(zh() ? "、" : ", ");
   const intro = zh() ? stadium.introZh : stadium.introEn;
   const note = zh() ? stadium.noteZh : stadium.noteEn;
+  const kickerKind = stadium.sharedVenue ? tx("sharedVenue") : stadium.secondary ? tx("secondary") : venueWord();
+  const countryFact =
+    stadium.country && cfg().showCountryForLeagues.some((l) => teamsFor(stadium).some((t) => t.league === l))
+      ? `<div><dt>${escapeHtml(tx("country"))}</dt><dd>${escapeHtml(countryLabel(stadium.country, getLocale()))}</dd></div>`
+      : "";
   return `
     <article class="sports-card" data-listen-section="stadium">
-      <p class="sports-kicker">${escapeHtml(stadiumLeagueLabel(stadium))} · ${escapeHtml(stadium.secondary ? tx("secondary") : tx("stadiums"))}</p>
+      <p class="sports-kicker">${escapeHtml(stadiumLeagueLabel(stadium))} · ${escapeHtml(kickerKind)}</p>
       <h2>${escapeHtml(stadiumName(stadium))}</h2>
       <p class="sports-teams">${escapeHtml(teams)}</p>
       <div class="sports-photo" data-stadium-photo="${escapeHtml(stadium.id)}" hidden></div>
       <dl class="sports-facts">
-        <div><dt>${escapeHtml(tx("city"))}</dt><dd>${escapeHtml(zh() ? stadium.cityZh : stadium.city)}</dd></div>
+        <div><dt>${escapeHtml(tx("city"))}</dt><dd>${escapeHtml(zh() ? stadium.cityZh || stadium.city : stadium.city)}</dd></div>
+        ${countryFact}
         <div><dt>${escapeHtml(tx("opened"))}</dt><dd>${escapeHtml(stadium.opened || tx("unknown"))}</dd></div>
         <div><dt>${escapeHtml(tx("capacity"))}</dt><dd>${escapeHtml(stadium.capacity ? stadium.capacity.toLocaleString(zh() ? "zh-Hant-TW" : "en") : tx("unknown"))}</dd></div>
-        <div><dt>${escapeHtml(tx("surface"))}</dt><dd>${escapeHtml(label("surface", stadium.surface))}</dd></div>
-        <div><dt>${escapeHtml(tx("roof"))}</dt><dd>${escapeHtml(label("roof", stadium.roof))}</dd></div>
+        ${
+          stadium.surface
+            ? `<div><dt>${escapeHtml(tx("surface"))}</dt><dd>${escapeHtml(label("surface", stadium.surface))}</dd></div>`
+            : ""
+        }
+        ${stadium.roof ? `<div><dt>${escapeHtml(tx("roof"))}</dt><dd>${escapeHtml(label("roof", stadium.roof))}</dd></div>` : ""}
       </dl>
       ${note ? `<p class="sports-note">${escapeHtml(note)}</p>` : ""}
       <p>${sentenceHtml(intro)}</p>
@@ -271,18 +283,35 @@ function detailHtml(stadium) {
   `;
 }
 
+function syncMarkerColors() {
+  setSportsMarkerColors(cfg().markerColors);
+}
+
 function render() {
   const root = document.querySelector("#sports-view");
-  if (!root || !data) return;
-  root.querySelector("[data-sports-title]").textContent = tx("baseball");
-  root.querySelector("[data-sports-later]").textContent = tx("later");
-  root.querySelector("[data-sports-filters]").innerHTML = [`<button type="button" data-league="" class="${leagueFilter ? "" : "is-on"}">${escapeHtml(tx("allLeagues"))}</button>`]
-    .concat(FILTERS.map((filter) => `<button type="button" data-league="${filter}" class="${leagueFilter === filter ? "is-on" : ""}">${escapeHtml(filterLabel(filter))}</button>`))
+  const payload = data();
+  if (!root || !payload) return;
+  root.querySelector("[data-sports-title]").textContent = tx(state.sportId);
+  root.querySelector("[data-sports-later]").hidden = true;
+  root.querySelectorAll("[data-sport]").forEach((button) => {
+    button.classList.toggle("is-on", button.dataset.sport === state.sportId);
+    button.textContent = tx(button.dataset.sport);
+  });
+  const config = cfg();
+  root.querySelector("[data-sports-filters]").innerHTML = [`<button type="button" data-league="" class="${state.leagueFilter ? "" : "is-on"}">${escapeHtml(tx("allLeagues"))}</button>`]
+    .concat(
+      config.filters.map((filter) => {
+        const chip = config.filterChipColors[filter];
+        const style = chip ? ` style="--chip-on:${chip}"` : "";
+        return `<button type="button" data-league="${filter}" class="${state.leagueFilter === filter ? "is-on" : ""}"${style}>${escapeHtml(filterLabel(filter))}</button>`;
+      }),
+    )
     .join("");
   root.querySelector("[data-sports-list]").innerHTML = listHtml();
-  const stadium = data.stadiums.find((item) => item.id === selectedId) || null;
+  const stadium = payload.stadiums.find((item) => item.id === state.selectedId) || null;
   root.querySelector("[data-sports-detail]").innerHTML = detailHtml(stadium);
-  paintSportsMarkers(visibleStadiums(), selectedId);
+  syncMarkerColors();
+  paintSportsMarkers(visibleStadiums(), state.selectedId);
   bind(root);
   paintSpeechChrome();
   if (stadium) void paintPhoto(stadium);
@@ -298,27 +327,67 @@ async function paintPhoto(stadium) {
   host.innerHTML = `<img src="${escapeHtml(src)}" alt="" /><span>${escapeHtml(tx("photoCredit"))}</span>`;
 }
 
+function sportsHash(stadiumId = state.selectedId) {
+  return stadiumId ? `#/sports/${state.sportId}/${encodeURIComponent(stadiumId)}` : `#/sports/${state.sportId}`;
+}
+
 function openStadium(id, fly = true) {
-  const stadium = data?.stadiums.find((item) => item.id === id);
+  const payload = data();
+  const stadium = payload?.stadiums.find((item) => item.id === id);
   if (!stadium) return;
-  selectedId = id;
-  if (leagueFilter && !teamsFor(stadium).some((team) => teamMatches(team))) {
+  state.selectedId = id;
+  if (state.leagueFilter && !teamsFor(stadium).some((team) => teamMatches(team))) {
     const conferences = [...new Set(teamsFor(stadium).map((team) => team.conference).filter(Boolean))];
-    leagueFilter = conferences.length === 1 ? conferences[0] : stadium.league;
+    state.leagueFilter = conferences.length === 1 ? conferences[0] : stadium.league;
   }
-  const hash = `#/sports/baseball/${encodeURIComponent(id)}`;
+  const hash = sportsHash(id);
   if (window.location.hash !== hash) history.replaceState(null, "", hash);
   render();
   if (fly) flySportsStadium(stadium);
   document.querySelector("[data-sports-detail]")?.scrollIntoView({ block: "nearest" });
 }
 
+function switchSport(nextSport) {
+  if (!getSportConfig(nextSport)) return;
+  stopLearnSpeech();
+  state.sportId = nextSport;
+  state.leagueFilter = "";
+  state.selectedId = "";
+  try {
+    localStorage.setItem("wge-sport", nextSport);
+  } catch {
+    /* ignore */
+  }
+  const hash = sportsHash("");
+  if (window.location.hash !== hash) history.replaceState(null, "", hash);
+  void ensureData().then(() => render());
+}
+
+async function ensureData() {
+  const root = document.querySelector("#sports-view");
+  if (!caches[state.sportId]) {
+    root.querySelector("[data-sports-list]").innerHTML = `<p>${escapeHtml(loadingMessage())}</p>`;
+    try {
+      await loadData(state.sportId);
+    } catch {
+      root.querySelector("[data-sports-list]").innerHTML = `<p>${escapeHtml(failMessage())}</p>`;
+      return false;
+    }
+  }
+  return true;
+}
+
 function bind(root) {
+  root.querySelectorAll("[data-sport]").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (button.dataset.sport !== state.sportId) switchSport(button.dataset.sport);
+    });
+  });
   root.querySelectorAll("[data-league]").forEach((button) => {
     button.addEventListener("click", () => {
-      leagueFilter = button.dataset.league || "";
+      state.leagueFilter = button.dataset.league || "";
       const visible = visibleStadiums();
-      if (selectedId && !visible.some((stadium) => stadium.id === selectedId)) selectedId = "";
+      if (state.selectedId && !visible.some((stadium) => stadium.id === state.selectedId)) state.selectedId = "";
       render();
       fitSportsStadiums(visibleStadiums());
     });
@@ -327,32 +396,38 @@ function bind(root) {
     button.addEventListener("click", () => openStadium(button.dataset.stadium));
   });
   root.querySelector("[data-stadium-listen]")?.addEventListener("click", () => {
-    const stadium = data.stadiums.find((item) => item.id === selectedId);
+    const payload = data();
+    const stadium = payload.stadiums.find((item) => item.id === state.selectedId);
     if (!stadium) return;
     const intro = zh() ? stadium.introZh : stadium.introEn;
     startLearnSpeech(splitSentences(intro).map((text, index) => ({ id: `stadium-${index}`, section: "stadium", text })));
   });
   root.querySelector("[data-stadium-explore]")?.addEventListener("click", () => {
-    const stadium = data.stadiums.find((item) => item.id === selectedId);
+    const payload = data();
+    const stadium = payload.stadiums.find((item) => item.id === state.selectedId);
     if (!stadium) return;
     stopLearnSpeech();
-    onExplore?.(stadium);
+    state.onExplore?.(stadium);
   });
 }
 
 export async function mountSports(options = {}) {
-  onExplore = options.onExplore || onExplore;
+  state.onExplore = options.onExplore || state.onExplore;
   const root = document.querySelector("#sports-view");
   if (!root) return;
-  if (!mounted) {
-    mounted = true;
+  if (!state.mounted) {
+    state.mounted = true;
     root.innerHTML = `
       <div class="sports-shell">
         <aside class="sports-side">
           <div class="sports-head">
-            <p class="sports-kicker">${escapeHtml(tx("sports"))}</p>
+            <p class="sports-kicker">${escapeHtml(sportText("baseball", "sports", getLocale()))}</p>
+            <div class="sports-switcher" data-sports-switcher>
+              <button type="button" data-sport="baseball"></button>
+              <button type="button" data-sport="basketball"></button>
+            </div>
             <h2 data-sports-title></h2>
-            <p data-sports-later></p>
+            <p data-sports-later hidden></p>
           </div>
           <div class="sports-filters" data-sports-filters></div>
           <div class="sports-detail" data-sports-detail></div>
@@ -364,27 +439,23 @@ export async function mountSports(options = {}) {
     bindLearnSpeech(root);
     setSportsPick((id) => openStadium(id));
   }
-  if (!data) {
-    root.querySelector("[data-sports-list]").innerHTML = `<p>${escapeHtml(tx("loading"))}</p>`;
-    try {
-      await loadData();
-    } catch {
-      root.querySelector("[data-sports-list]").innerHTML = `<p>${escapeHtml(tx("fail"))}</p>`;
-      return;
-    }
-  }
+  if (options.sport && getSportConfig(options.sport)) state.sportId = options.sport;
+  const ok = await ensureData();
+  if (!ok) return;
   createSportsMap(document.querySelector("#sports-map"));
+  syncMarkerColors();
   render();
   requestAnimationFrame(() => resizeSportsMap());
 }
 
-export function showSports(stadiumId) {
+export function showSports(sportId, stadiumId) {
   const root = document.querySelector("#sports-view");
   if (root) root.hidden = false;
-  void mountSports().then(() => {
+  if (sportId && getSportConfig(sportId)) state.sportId = sportId;
+  void mountSports({ sport: state.sportId }).then(() => {
     if (stadiumId) openStadium(stadiumId, true);
     else {
-      selectedId = "";
+      state.selectedId = "";
       render();
     }
   });
@@ -400,4 +471,15 @@ export function refreshSports() {
   if (!document.querySelector("#sports-view") || document.querySelector("#sports-view").hidden) return;
   render();
   resizeSportsMap();
+}
+
+export function resolveSportId(routeSport) {
+  if (routeSport && getSportConfig(routeSport)) return routeSport;
+  try {
+    const saved = localStorage.getItem("wge-sport");
+    if (saved && getSportConfig(saved)) return saved;
+  } catch {
+    /* ignore */
+  }
+  return "baseball";
 }
