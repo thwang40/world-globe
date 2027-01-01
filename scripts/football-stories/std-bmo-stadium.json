@@ -1,58 +1,55 @@
 {
   "stadiumId": "std-bmo-stadium",
+  "nameZh": "BMO體育場",
+  "nameZhAliases": [
+    "BMO Stadium",
+    "Banc of California Stadium"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/BMO_Stadium"
   ],
   "claims": [
     {
-      "text": "BMO Stadium is a soccer-specific stadium in the Exposition Park neighborhood of Los Angeles, California, United States.",
+      "text": "Opened 18 April 2018 on the former Los Angeles Memorial Sports Arena site",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "It is the home of Major League Soccer's Los Angeles FC and the National Women's Soccer League's Angel City FC.",
+      "text": "Gensler design; $350 million, 22,000-seat soccer-specific stadium",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Opened on April 18, 2018, it was the first open-air stadium built in the city of Los Angeles since Dodger Stadium in 1962.",
+      "text": "First open-air major stadium built in Los Angeles since Dodger Stadium (1962)",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Opened 2018",
+      "text": "3252 supporters section named for its seat count in the north safe-standing end",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Capacity 22000",
-      "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
-    },
-    {
-      "text": "Home: Los Angeles FC",
+      "text": "BMO naming rights announced January 2023",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Opened on April 18, 2018, it was the first open-air stadium built in the city of Los Angeles since Dodger Stadium in 1962. Constructed on the site of the former Los Angeles Memorial Sports Arena inside of Exposition Park, is located next to the Los Angeles Memorial Coliseum and just south of the main campus of the University of Southern California.",
-      "zh": "BMO體育場位於洛杉磯，是美國職業足球大聯盟洛杉磯足球俱樂部使用的主場。建成年份可追溯到2018年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約22,000席，數字會因座椅用途與賽事等級略為變動。BMO體育場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。BMO體育場。BMO體育場在洛杉磯的看臺分區與動線，配合2018年落成後的規模調整到約22000席規模，皆載於公開賽事檔案。"
+      "en": "LAFC demolished the Sports Arena in Exposition Park and opened Banc of California Stadium on 18 April 2018 before a 22,000-capacity crowd saw Laurent Ciman score in stoppage time against Seattle on 29 April. BMO Bank became naming sponsor in 2023.",
+      "zh": "洛杉磯FC拆除了紀念體育館，2018年4月18日啟用加州銀行體育場；4月29日對西雅圖勞倫特·奇曼補時絕殺滿座。2023年BMO銀行接手冠名。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Gensler’s steep 34-degree seating places every seat within 135 feet of the pitch under an ETFE roof; the north end’s 3252 safe-standing section includes a rollercoaster-style rail and supporter bar.",
+      "zh": "Gensler 設計34度陡看台，各席距球場135英尺內，ETFE 屋頂覆蓋；北端3252站立區附雲霄飛車式扶手與支持者酒吧。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium hosted 2019 CONCACAF Gold Cup fixtures, the 2021 MLS All-Star Game, and serves as a 2028 Olympics venue for flag football and lacrosse.",
+      "zh": "場館承辦2019年金盃、2021年美職全明星賽，並列入2028年奧運腰旗足球與袋棍球場地。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Los Angeles FC and Angel City FC share the Exposition Park ground.",
+      "zh": "洛杉磯FC與天使城女足共用博覽公園主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The arena block sits across Figueroa Street from USC and beside the Coliseum, with Expo Park/USC light rail.",
+      "zh": "場館位於博覽公園，南加州大學對街、紀念競技場旁，可搭 Expo Park/USC 輕軌。"
     }
-  },
-  "nameZh": "BMO體育場",
-  "nameZhAliases": [
-    "BMO"
-  ]
+  }
 }

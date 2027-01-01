@@ -1,59 +1,55 @@
 {
   "stadiumId": "std-audi-field",
+  "nameZh": "奧迪球場",
+  "nameZhAliases": [
+    "Audi Field",
+    "華盛頓奧迪球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Audi_Field"
   ],
   "claims": [
     {
-      "text": "Audi Field is a soccer-specific stadium in the Buzzard Point neighborhood of Washington, D.C.",
+      "text": "Opened 14 July 2018 with D.C. United beating Vancouver Whitecaps 4–1",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     },
     {
-      "text": "It is the home of the D.C.",
+      "text": "Populous design; about $450 million on Buzzard Point",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     },
     {
-      "text": "United, Washington Spirit, and DC Power FC soccer teams, and the DC Defenders football team.",
+      "text": "20,000-seat soccer-specific stadium owned by the District of Columbia",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     },
     {
-      "text": "Opened 2018",
+      "text": "Ground broken February 2017 after Buzzard Point site chosen in 2013",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     },
     {
-      "text": "Capacity 24000",
-      "url": "https://en.wikipedia.org/wiki/Audi_Field"
-    },
-    {
-      "text": "Home: D.C. United",
+      "text": "Also hosts Washington Spirit (NWSL) and DC Defenders (UFL)",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "United made two additional stadium proposals that also failed to be built. The ground-breaking ceremony occurred in February 2017, with construction completed in July 2018.",
-      "zh": "奧迪球場位於鷲角，是美國職業足球大聯盟華盛頓聯足球俱樂部使用的主場。建成年份可追溯到2018年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約24,000席，數字會因座椅用途與賽事等級略為變動。動土儀式後進入主要結構施工奧迪球場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。奧迪球場。奧迪球場在鷲角的看臺分區與動線，配合2018年落成後的規模調整到約24000席規模，皆載於公開賽事檔案。"
+      "en": "After Poplar Point and suburban bids failed, D.C. United secured a Buzzard Point lease and broke ground in February 2017. Audi Field opened on 14 July 2018, replacing decades at RFK Stadium.",
+      "zh": "在多項選址失敗後，華盛頓聯於2013年確定 Buzzard Point，2017年2月動工。2018年7月14日啟用奧迪球場，結束在 RFK 的長期主場歲月。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Populous and Marshall Moya Design delivered a 20,000-seat bermuda-grass bowl beside the Anacostia River with metro access at Navy Yard–Ballpark.",
+      "zh": "Populous 與 Marshall Moya 在阿納科斯蒂亞河畔打造20,000席百慕達草專用場，鄰近 Navy Yard 地鐵站。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The ribbon cutting was 9 July 2018; Wayne Rooney scored his first D.C. United goal here later that summer during a run to the MLS Cup final.",
+      "zh": "2018年7月9日剪綵後，魯尼夏日在此攻入華盛頓聯首球，球隊當季最終打入美職總決賽。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "D.C. United, Washington Spirit, and DC Power FC stage home matches at Audi Field.",
+      "zh": "華盛頓聯、華盛頓精神與 DC Power 在此主場出賽。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "Buzzard Point lies southwest of the Capitol, walking distance from Nationals Park.",
+      "zh": "Buzzard Point 位於國會西南側，步行可達國民球場。"
     }
-  },
-  "nameZh": "奧迪球場",
-  "nameZhAliases": [
-    "奧迪",
-    "奧迪球場位於鷲角"
-  ]
+  }
 }

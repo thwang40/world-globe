@@ -3,7 +3,8 @@
   "nameZh": "班諾特球場",
   "nameZhAliases": [
     "阿茲特克球場",
-    "班諾特"
+    "Estadio Azteca",
+    "Estadio Banorte"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Azteca",
@@ -11,50 +12,46 @@
   ],
   "claims": [
     {
-      "text": "Opened in 1966 in Mexico City as Estadio Azteca",
+      "text": "Opened 1966 in Mexico City as Estadio Azteca",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
     },
     {
-      "text": "Renamed Estadio Banorte on 14 March 2025 under a naming-rights and modernization deal with Banorte and Grupo Ollamani",
+      "text": "Architect Pedro Ramírez Vázquez; capacity about 87,523 for football",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "Hosted 1970 and 1986 men's World Cup finals",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "Renamed Estadio Banorte on 14 March 2025 under a Banorte naming deal",
       "url": "https://apnews.com/article/azteca-stadium-banorte-2026-world-cup-d7366075d1e58a40499e5cbdc9f024f8"
     },
     {
-      "text": "Listed football capacity about 87,523",
+      "text": "Scheduled for the opener of the 2026 FIFA World Cup",
       "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
-    },
-    {
-      "text": "Club América list the ground as a Liga MX home venue",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
-    },
-    {
-      "text": "Hosted men's World Cup finals in 1970 and 1986 and is set to host the 2026 World Cup opener",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
-    },
-    {
-      "text": "FIFA World Cup matches at the venue are expected to use the Azteca name under FIFA sponsorship rules",
-      "url": "https://www.espn.com/soccer/story/_/id/44253209/estadio-azteca-banorte-new-name-world-cup-2026-remodel"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Azteca opened in 1966 in Mexico City. On 14 March 2025 it was rebranded Estadio Banorte after Banorte and Grupo Ollamani agreed naming rights tied to stadium modernization financing.",
-      "zh": "班諾特球場位於墨西哥城，是墨西哥足球超級聯賽美洲、阿藍特足球俱樂部使用的主場。建成年份可追溯到1966年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約87,523席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區班諾特球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
+      "en": "Pedro Ramírez Vázquez’s Estadio Azteca opened in 1966 in southern Mexico City. On 14 March 2025 Banorte and Grupo Ollamani rebranded it Estadio Banorte while funding modernization ahead of the 2026 World Cup opener.",
+      "zh": "佩德羅·拉米雷斯·巴斯克斯設計的阿茲特克球場1966年在墨西哥城南啟用。2025年3月14日班諾特與奧拉馬尼集團冠名為班諾特球場並投資翻新，迎接2026年世界盃開幕戰。"
     },
     "architecture": {
-      "en": "Estadio Banorte lists about 87,523 seats for football, making it one of the largest club grounds in the Americas.",
-      "zh": "班諾特球場足球賽事登錄約87,523席，是美洲規模最大的足球場之一；現代化工程持續更新設施。"
+      "en": "The bowl remains one of the Americas’ largest football grounds at roughly 87,500 seats, set into the volcanic rock of Santa Úrsula Coapa.",
+      "zh": "場館座落聖烏爾蘇拉科阿帕火山岩上，約87,500席，為美洲最大足球場之一。"
     },
     "moments": {
-      "en": "It hosted the 1970 and 1986 men's World Cup finals and is scheduled for the opening match of the 2026 World Cup. FIFA tournaments are expected to use the historic Azteca branding despite the commercial rename.",
-      "zh": "這裡曾舉行1970與1986年男子世界盃決賽，並將承辦2026年世界盃開幕戰。國際足總賽事期間仍可能沿用阿茲特克球場名稱。"
+      "en": "Pelé’s Brazil and Diego Maradona’s Argentina each won World Cup titles here in 1970 and 1986; the ground also hosted Diego’s “Hand of God” and “Goal of the Century” against England.",
+      "zh": "球場見證1970年比利與1986年馬拉度納世界盃封王，以及對英格蘭的「上帝之手」與「世紀進球」。"
     },
     "homeTeam": {
-      "en": "Club América and other Liga MX sides have staged home matches here across the stadium's history.",
-      "zh": "美洲足球俱樂部與其他墨超球隊長期在此出賽；賽季主場安排以聯賽與球會公告為準。"
+      "en": "Club América and Cruz Azul list the stadium among their Liga MX homes; Atlante also played select fixtures here.",
+      "zh": "美洲足球俱樂部與藍十字長期以此為墨超主場之一，阿藍特亦曾在此出賽。"
     },
     "visiting": {
-      "en": "The ground is in southern Mexico City on the historic Azteca site.",
-      "zh": "班諾特球場位於墨西哥城南部的阿茲特克園區，建議搭乘大眾運輸前往，賽日宜提早出發。"
+      "en": "The complex sits in Tlalpan along Calzada de Tlalpan with Metro Universidad nearby.",
+      "zh": "場館在特拉爾潘區塔爾潘大道，鄰近大學城地鐵站。"
     }
   }
 }

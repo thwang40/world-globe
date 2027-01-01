@@ -1,58 +1,57 @@
 {
   "stadiumId": "std-arena-fonte-nova",
+  "nameZh": "豐特諾瓦競技場",
+  "nameZhAliases": [
+    "Arena Fonte Nova",
+    "Octávio Mangabeira",
+    "豐特諾瓦"
+  ],
   "sources": [
+    "https://pt.wikipedia.org/wiki/Arena_Fonte_Nova",
     "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
   ],
   "claims": [
     {
-      "text": "The Arena Fonte Nova, officially known as the Arena Acelen Fonte Nova for sponsorship reasons, is a football-specific stadium located in Salvador, Bahia, Brazil with a maximum capacity of 47,902 people.",
-      "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
+      "text": "New arena officially opened 5 April 2013 on the site of the 1951 Octávio Mangabeira stadium",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Fonte_Nova"
     },
     {
-      "text": "The stadium was built in place of the older Estádio Fonte Nova.",
-      "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
+      "text": "Old Fonte Nova closed after a 2007 stand collapse that killed seven spectators",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Fonte_Nova"
     },
     {
-      "text": "Its primary tenant is Esporte Clube Bahia.",
-      "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
+      "text": "Architects Schulitz + Partner and Setepla led rebuild costing about R$592 million",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Fonte_Nova"
     },
     {
-      "text": "Opened 2013",
-      "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
+      "text": "Hosted 2013 Confederations Cup and six 2014 World Cup matches",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Fonte_Nova"
     },
     {
-      "text": "Capacity 47915",
-      "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
-    },
-    {
-      "text": "Home: Bahia",
-      "url": "https://en.wikipedia.org/wiki/Arena_Fonte_Nova"
+      "text": "Official football capacity about 48,661 with three covered tiers",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Fonte_Nova"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium was built in place of the older Estádio Fonte Nova.",
-      "zh": "新水源體育場位於薩爾瓦多，是巴西甲級足球聯賽巴希亞、保地花高足球競賽會足球俱樂部使用的主場。建成年份可追溯到2013年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約47,915席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計。世界盃期間曾調整媒體與安全分區。新水源體育場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
+      "en": "Salvador’s Fonte Nova replaced the 1951 Estádio Octávio Mangabeira, imploded in 2010 after a 2007 terrace failure killed seven fans. President Dilma Rousseff attended the 5 April 2013 inauguration before Bahia and Vitória met in the Ba-Vi derby.",
+      "zh": "薩爾瓦多的豐特諾瓦取代1951年啟用的奧克塔維奧·曼加貝拉球場；2007年看台坍塌致七人罹難後，2010年爆破舊館重建。2013年4月5日迪爾瑪總統出席啟用，兩天後巴伊亞與維多利亞上演巴維德比。"
     },
     "architecture": {
-      "en": "The Arena Fonte Nova, officially known as the Arena Acelen Fonte Nova for sponsorship reasons, is a football-specific stadium located in Salvador, Bahia, Brazil with a maximum capacity of 47,902 people.",
-      "zh": "新水源體育場足球賽事登錄約47,915席。"
+      "en": "The horseshoe arena opens toward the Dique do Tororó lagoon, with three rings of covered seats and a footprint modeled on European multi-use venues such as Ajax’s Johan Cruijff Arena.",
+      "zh": "場館呈馬蹄形面向托羅羅築堤湖，三層環狀看台加屋頂，營運模式參考阿賈克斯約翰·克魯伊夫競技場等多用途歐洲場館。"
     },
     "moments": {
-      "en": "The stadium was first used for the 2013 FIFA Confederations Cup and the subsequent 2014 FIFA World Cup, including the 5–1 win of The Netherlands over reigning World Champions Spain. The stadium was used as one of the venues for the football competition of the 2016 Summer Olympics held in Rio de Janeiro. The stadium was also selected to host matches for the 2019 Copa America.",
-      "zh": "2014年世界盃賽事曾在此進行，奧運足球賽事也曾在此登場。"
+      "en": "Six 2014 FIFA World Cup fixtures and 2013 Confederations Cup games were staged here; the record crowd of 51,227 watched Belgium beat the United States in the round of 16.",
+      "zh": "場館承辦2013年聯合會盃與2014年世界盃六場比賽；比利時對美國十六強上座51,227創紀錄。"
     },
     "homeTeam": {
-      "en": "Bahia, Botafogo play home matches at Arena Fonte Nova in the Série A.",
-      "zh": "巴希亞、保地花高足球競賽會等球隊在巴西甲級足球聯賽以此為主場出賽。"
+      "en": "Esporte Clube Bahia list the arena as a home venue; Botafogo de Salvador also staged matches here in shared arrangements.",
+      "zh": "巴希亞隊以此為主場；保地花高足球競賽會曾在共享安排下在此出賽。"
     },
     "visiting": {
-      "en": "Spectators reach Arena Fonte Nova in Salvador; matchday buses and taxis concentrate on streets around the ground.",
-      "zh": "新水源體育場位於薩爾瓦多 (消歧義)都會區，賽日宜提早出發並留意封街。"
+      "en": "The ground sits in Salvador’s Nazaré district on the Ladeira da Fonte das Pedras slope above the dike.",
+      "zh": "球場位於薩爾瓦多納扎雷區、豐泉坡道旁，俯瞰築堤湖。"
     }
-  },
-  "nameZh": "新水源體育場",
-  "nameZhAliases": [
-    "新水源"
-  ]
+  }
 }

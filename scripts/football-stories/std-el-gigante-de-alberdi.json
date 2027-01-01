@@ -1,38 +1,35 @@
 {
   "stadiumId": "std-el-gigante-de-alberdi",
+  "nameZh": "阿爾韋迪巨人體育場",
+  "nameZhAliases": [
+    "El Gigante de Alberdi",
+    "比亞格拉球場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
+    "https://es.wikipedia.org/wiki/Estadio_Julio_C%C3%A9sar_Villagra"
   ],
   "claims": [
     {
-      "text": "Julio César Villagra Stadium, nicknamed El Gigante de Alberdi, is a football stadium located in Barrio Alberdi in Córdoba, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
+      "text": "Opened 17 March 1929 with Estudiantes (LP) beating Belgrano 6–1",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Julio_C%C3%A9sar_Villagra"
     },
     {
-      "text": "Inaugurated on 17 March 1929, it is the home ground of Club Atlético Belgrano and has a capacity of 38,000 spectators.",
-      "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
+      "text": "Architect Alfredo García Voglino; municipal loan financed construction",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Julio_C%C3%A9sar_Villagra"
     },
     {
-      "text": "The stadium was named after Julio César Villagra (1961–1993), one of the greatest players for the club, who played for Belgrano from 1982 to 1993, when he committed suicide.",
-      "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
+      "text": "Hosted Copa Sudamericana 2013 matches and Supercopa Argentina 2025",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Julio_C%C3%A9sar_Villagra"
     },
     {
-      "text": "Opened 1929",
-      "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
-    },
-    {
-      "text": "Capacity 34830",
-      "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
-    },
-    {
-      "text": "Home: Belgrano",
-      "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
+      "text": "Capacity about 38,500 in Alberdi, Córdoba",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Julio_C%C3%A9sar_Villagra"
     }
   ],
   "sections": {
     "history": {
-      "en": "Julio César Villagra Stadium, nicknamed El Gigante de Alberdi, is a football stadium located in Barrio Alberdi in Córdoba, Argentina. The stadium was named after Julio César Villagra (1961–1993), one of the greatest players for the club, who played for Belgrano from 1982 to 1993, when he committed suicide.",
-      "zh": "阿爾韋迪巨人體育場位於科爾多巴，是阿根廷甲級足球聯賽貝爾格拉諾足球俱樂部使用的主場。建成年份可追溯到1929年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約34,830席，數字會因座椅用途與賽事等級略為變動。阿爾韋迪巨人體育場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。阿爾韋迪巨人體育場。阿爾韋迪巨人體育場在科爾多巴的看臺分區與動線，配合1929年落成後的規模調整到約34830席規模，皆載於公開賽事檔案。"
+      "en": "Estadio Julio César Villagra, nicknamed El Gigante de Alberdi, opened 17 March 1929; architect Alfredo García Voglino designed Belgrano’s 38,500-seat Cordoba home.",
+      "zh": "貝爾格拉諾的朱利奧·塞薩爾·比亞格拉體育場別稱阿爾韋迪巨人，1929年3月17日啟用，建築師加西亞·沃格利諾設計，約38,500席。"
     },
     "architecture": {
       "en": "",
@@ -50,9 +47,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "阿爾韋迪巨人體育場",
-  "nameZhAliases": [
-    "阿爾韋迪巨人"
-  ]
+  }
 }

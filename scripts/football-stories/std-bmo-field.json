@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-bmo-field",
+  "nameZh": "BMO球場",
+  "nameZhAliases": [
+    "BMO Field",
+    "Toronto Stadium"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/BMO_Field"
   ],
   "claims": [
     {
-      "text": "BMO Field (https://en.wikipedia.org/wiki/BMO_Field)",
+      "text": "Opened 28 April 2007 for Toronto FC and the 2007 FIFA U-20 World Cup",
       "url": "https://en.wikipedia.org/wiki/BMO_Field"
     },
     {
-      "text": "Opened 2007",
+      "text": "2014–16 expansion added east upper deck and CFL-length field for Argonauts",
       "url": "https://en.wikipedia.org/wiki/BMO_Field"
     },
     {
-      "text": "Capacity 21566",
+      "text": "Hosted 2010 MLS Cup and 104th Grey Cup in 2016",
       "url": "https://en.wikipedia.org/wiki/BMO_Field"
     },
     {
-      "text": "Home: Toronto FC",
+      "text": "Listed capacity about 28,351; temporarily expanded past 45,000 for 2026 World Cup",
+      "url": "https://en.wikipedia.org/wiki/BMO_Field"
+    },
+    {
+      "text": "Owned by the City of Toronto; managed by Maple Leaf Sports & Entertainment",
       "url": "https://en.wikipedia.org/wiki/BMO_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "BMO Field opened in 2007 in Toronto.",
-      "zh": "BMO球場位於多倫多，是美國職業足球大聯盟多倫多足球俱樂部使用的主場。建成年份可追溯到2007年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約21,566席，數字會因座椅用途與賽事等級略為變動。BMO球場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。BMO球場。BMO球場在多倫多的看臺分區與動線，配合2007年落成後的規模調整到約21566席規模，皆載於公開賽事檔案。球迷入場須遵循主辦單位公布的安全分區。"
+      "en": "BMO Field rose on the old Exhibition Stadium footprint at Exhibition Place, opening 28 April 2007 as Canada's first MLS-specific home. Renovations through 2016 lengthened the field for the Toronto Argonauts and added an east stand roof.",
+      "zh": "BMO球場2007年4月28日在展覽館區舊球場址啟用，成為多倫多FC首座美職專用主場。2014至2016年整修加長球場供淘金者美加式足球，並加蓋東看台上層。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "BBB Architects and Gensler shaped a city-owned bowl that switched from FieldTurf to natural grass in 2010 and later to hybrid turf, with retractable end-zone stands for dual soccer and CFL use.",
+      "zh": "BBB 與 Gensler 設計市有場館，2010年由人造草改天然草後再換混合草，南端看台可伸縮以兼顧足球與加式足球。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "Toronto FC won MLS Cups here in 2016 and 2017, the Argonauts claimed the 2016 Grey Cup, and the stadium was a 2026 FIFA World Cup host as Toronto Stadium.",
+      "zh": "多倫多FC 2016與2017年在此奪美職冠軍，淘金者2016年格雷盃亦在同址；2026年世界盃期間暫名 Toronto Stadium 承辦賽事。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Toronto FC, the Toronto Argonauts, and Canada’s national teams regularly use BMO Field.",
+      "zh": "多倫多FC、淘金者與加拿大男女足國家隊常在此出賽。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "Exhibition Place fronts Lake Ontario with GO Train and streetcar links along Princes' Boulevard.",
+      "zh": "展覽館區瀕安大略湖，王子大道有 GO 火車與路面電車可達。"
     }
-  },
-  "nameZh": "BMO球場",
-  "nameZhAliases": [
-    "BMO"
-  ]
+  }
 }

@@ -1,38 +1,35 @@
 {
   "stadiumId": "std-estadio-bautista-gargantini",
+  "nameZh": "包蒂斯塔·加甘提尼球場",
+  "nameZhAliases": [
+    "La Catedral",
+    "加甘提尼"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
+    "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
   ],
   "claims": [
     {
-      "text": "Estadio Bautista Gargantini is a stadium located on General San Martín Park in the city of Mendoza, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
+      "text": "Opened 5 April 1925; Peñarol beat Independiente Rivadavia 2–0 in the inaugural match",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
     },
     {
-      "text": "It is owned and operated by Club Independiente Rivadavia.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
+      "text": "West stand was Argentina’s first concrete terrace",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
     },
     {
-      "text": "The stadium holds 16,000 people, being the 2nd.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
+      "text": "Capacity about 24,000 in Mendoza",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
     },
     {
-      "text": "Opened 1925",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
-    },
-    {
-      "text": "Capacity 14000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
-    },
-    {
-      "text": "Home: Independiente Rivadavia",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
+      "text": "Territory ceded by Governor Lencinas in 1923",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Bautista_Gargantini"
     }
   ],
   "sections": {
     "history": {
-      "en": "The stadium is named after Bautista Gargantini, one of the founding members of Independiente Rivadavia and five-times president of the institution.",
-      "zh": "包蒂斯塔·加甘提尼球場位於門多薩，是阿根廷甲級足球聯賽里瓦達維亞獨立足球俱樂部使用的主場。建成年份可追溯到1925年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約14,000席，數字會因座椅用途與賽事等級略為變動。包蒂斯塔·加甘提尼球場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。包蒂斯塔·加甘提尼球場在門多薩的看臺分區與動線，配合1925年落成後的規模調整到約14000席規模，皆載於公開賽事檔案。"
+      "en": "Estadio Bautista Gargantini opened 5 April 1925 in Mendoza’s Parque General San Martín; Independiente Rivadavia’s ‘La Catedral’ holds about 24,000.",
+      "zh": "包蒂斯塔·加甘提尼球場1925年4月5日在門多薩聖馬丁公園啟用，獨立隊里瓦達維亞主場別稱「大教堂」，約24,000席。"
     },
     "architecture": {
       "en": "",
@@ -50,10 +47,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "包蒂斯塔·加甘提尼球場",
-  "nameZhAliases": [
-    "包蒂斯塔·加甘提尼",
-    "包蒂斯塔"
-  ]
+  }
 }

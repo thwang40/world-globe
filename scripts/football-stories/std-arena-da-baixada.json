@@ -1,58 +1,56 @@
 {
   "stadiumId": "std-arena-da-baixada",
+  "nameZh": "拜沙達競技場",
+  "nameZhAliases": [
+    "Mario Celso Petraglia",
+    "Ligga Arena",
+    "拜沙達"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Arena_da_Baixada"
   ],
   "claims": [
     {
-      "text": "Estádio Mario Celso Petraglia, locally known as Arena da Baixada, is a stadium located in Curitiba, the state capital of Paraná, Brazil.",
+      "text": "Current arena opened 24 June 1999; roots on the site date to 1914",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "It is the home stadium of Athletico Paranaense, and has a capacity of 42,372 people.",
+      "text": "2012–14 expansion brought capacity to 42,372 for the 2014 FIFA World Cup",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "The stadium was the first in Brazil to sell its naming rights; it was known as Kyocera Arena between 2005 and 1 April 2008 and Ligga Arena between June 2023 and August 2025.",
+      "text": "First South American stadium with a retractable roof, completed 2015",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "Opened 1914",
+      "text": "Hosted 2018 Copa Sudamericana final won by Athletico Paranaense",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "Capacity 42372",
-      "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
-    },
-    {
-      "text": "Home: Athletico Paranaense",
+      "text": "Renamed Estádio Mario Celso Petraglia in February 2024",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     }
   ],
   "sections": {
     "history": {
-      "en": "It was the first retractable roof stadium built in South America. With Curitiba selected as one of the host cities of the 2014 FIFA World Cup, the stadium was rebuilt from 2012 to 2014.",
-      "zh": "拜沙達競技場位於庫裡蒂巴，是巴西甲級足球聯賽帕拉尼恩斯足球俱樂部使用的主場。建成年份可追溯到1914年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約42,372席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區。拜沙達競技場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。"
+      "en": "Athletico Paranaense’s ground in Curitiba was rebuilt in 1999 on the Baixada site used since 1914. A 2012–14 overhaul for the 2014 World Cup raised capacity to 42,372, and the club renamed the stadium for president Mario Celso Petraglia in 2024.",
+      "zh": "帕拉尼恩斯在庫里蒂巴的拜沙達址自1914年即有球場，1999年重建啟用。為2014年世界盃於2012至2014年擴至約42,372席，2024年更名副總裁馬里奧·塞爾索·佩特拉利亞之名。"
     },
     "architecture": {
-      "en": "It is the home stadium of Athletico Paranaense, and has a capacity of 42,372 people. It was the first retractable roof stadium built in South America.",
-      "zh": "拜沙達競技場足球賽事登錄約42,372席，部分看台設有屋蓋或頂蓋延伸。"
+      "en": "The horseshoe bowl in Água Verde gained a partial retractable roof in 2015, cited as the first of its kind in South America, and now uses artificial turf on a 105-by-68-metre pitch.",
+      "zh": "阿古阿韋爾德場館2015年增設局部開合屋頂，被視為南美首座此類設計，草皮為人工草坪，球場105乘68公尺。"
     },
     "moments": {
-      "en": "The stadium was the first in Brazil to sell its naming rights; it was known as Kyocera Arena between 2005 and 1 April 2008 and Ligga Arena between June 2023 and August 2025.",
-      "zh": "2014年世界盃賽事曾在此進行。"
+      "en": "Four 2014 World Cup group matches were played here, and a record football crowd saw Athletico beat Junior on penalties in the 2018 Copa Sudamericana final.",
+      "zh": "2014年世界盃小組賽在此進行四場；2018年南美盃決賽帕拉尼恩斯與青年隊十二碼大戰也寫下場館足球上座紀錄。"
     },
     "homeTeam": {
-      "en": "Athletico Paranaense play home matches at Arena da Baixada in the Série A.",
-      "zh": "帕拉尼恩斯等球隊在巴西甲級足球聯賽以此為主場出賽。"
+      "en": "Club Athletico Paranaense own and stage Série A home fixtures at the arena.",
+      "zh": "帕拉尼恩斯俱樂部擁有並在此舉行巴甲主場賽事。"
     },
     "visiting": {
-      "en": "Spectators reach Arena da Baixada in Curitiba; matchday buses and taxis concentrate on streets around the ground.",
-      "zh": "拜沙達競技場位於庫裡蒂巴都會區，賽日宜提早出發並留意封街。"
+      "en": "The stadium lies near central Curitiba in the Água Verde district.",
+      "zh": "球場位於庫里蒂巴市中心附近的阿古阿韋爾德區。"
     }
-  },
-  "nameZh": "拜沙達競技場",
-  "nameZhAliases": [
-    "拜沙達"
-  ]
+  }
 }

@@ -1,39 +1,35 @@
 {
   "stadiumId": "std-arena-cond",
+  "nameZh": "孔達競技場",
+  "nameZhAliases": [
+    "Arena Condá",
+    "孔達"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1",
-    "https://en.wikipedia.org/wiki/Arena_Condá"
+    "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
   ],
   "claims": [
     {
-      "text": "Arena Condá is a stadium in Chapecó, Brazil.",
+      "text": "Opened 1 February 2009 after renovation costing about R$25 million",
       "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
     },
     {
-      "text": "It has a capacity of 20,089 spectators.",
+      "text": "Capacity 20,089 for football in Chapecó, Santa Catarina",
       "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
     },
     {
-      "text": "It is the home of Brazilian Série A club Associação Chapecoense de Futebol.",
+      "text": "Record crowd 19,175 versus Grêmio on 11 May 2014",
       "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
     },
     {
-      "text": "Opened 1976",
-      "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
-    },
-    {
-      "text": "Capacity 22600",
-      "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
-    },
-    {
-      "text": "Home: Chapecoense",
+      "text": "Home ground of Chapecoense since the 1970s Estádio Índio Condá era",
       "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena Condá is a stadium in Chapecó, Brazil. The Arena Condá was inaugurated on 1 February 2009.",
-      "zh": "孔達競技場位於沙佩科，是巴西甲級足球聯賽查比高恩斯足球俱樂部使用的主場。建成年份可追溯到1976年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約22,600席，數字會因座椅用途與賽事等級略為變動。孔達競技場主場賽事緊密跟隨巴西甲級足球聯賽官方賽程公布。孔達競技場。孔達競技場在沙佩科的看臺分區與動線，配合1976年落成後的規模調整到約22600席規模，皆載於公開賽事檔案。球迷入場須遵循主辦單位公布的安全分區。"
+      "en": "Arena Condá in Chapecó opened on 1 February 2009 after a 2008 renovation; Chapecoense have played Série A home matches there since.",
+      "zh": "沙佩科恩斯的孔達競技場2008年整修後於2009年2月1日啟用，查比高恩斯自此在巴甲以此為主場。"
     },
     "architecture": {
       "en": "",
@@ -51,10 +47,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "孔達競技場",
-  "nameZhAliases": [
-    "孔達",
-    "孔達競技場位於沙佩科"
-  ]
+  }
 }

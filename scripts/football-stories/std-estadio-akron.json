@@ -1,59 +1,56 @@
 {
   "stadiumId": "std-estadio-akron",
+  "nameZh": "阿克倫球場",
+  "nameZhAliases": [
+    "Estadio Akron",
+    "Estadio Chivas",
+    "Omnilife"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Akron"
   ],
   "claims": [
     {
-      "text": "Estadio Akron, formerly known as Estadio Omnilife and Estadio Chivas (Estadio Chivas, Spanish pronunciation: [esˈtaðjo ˈtʃiβas]), is a multipurpose stadium in Mexico, located in Zapopan, Jalisco, a suburb west of Guadalajara.",
+      "text": "Opened 30 July 2010 as Estadio Omnilife for Chivas Guadalajara in Zapopan",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     },
     {
-      "text": "Used mostly for football matches, it is the home of Liga MX side Guadalajara.",
+      "text": "2010 Copa Libertadores final first leg and 2011 Pan American Games ceremonies held here",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     },
     {
-      "text": "The stadium is named for Grupo Akron, a Mexican lubricant and fuel company.",
+      "text": "Renamed for Grupo Akron lubricants; listed capacity about 46,232–50,850",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     },
     {
-      "text": "Opened 2010",
+      "text": "Selected as a 2026 FIFA World Cup venue",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     },
     {
-      "text": "Capacity 50850",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
-    },
-    {
-      "text": "Home: Guadalajara",
+      "text": "Designed by architect Jean-Marie Massaud",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Akron, formerly known as Estadio Omnilife and Estadio Chivas (Estadio Chivas, Spanish pronunciation: [esˈtaðjo ˈtʃiβas]), is a multipurpose stadium in Mexico, located in Zapopan, Jalisco, a suburb west of Guadalajara. The stadium is named for Grupo Akron, a Mexican lubricant and fuel company.",
-      "zh": "阿克倫球場位於薩波潘，是墨西哥足球超級聯賽瓜達拉哈拉足球俱樂部使用的主場。建成年份可追溯到2010年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約50,850席，數字會因座椅用途與賽事等級略為變動。世界盃期間曾調整媒體與安全分區阿克倫球場主場賽事緊密跟隨墨西哥足球超級聯賽官方賽程公布。"
+      "en": "Guadalajara’s Estadio Akron opened 30 July 2010 in Zapopan, replacing the aging Jalisco bowl for Chivas. It was built as Estadio Omnilife before Grupo Akron bought naming rights.",
+      "zh": "瓜達拉哈拉阿克倫球場2010年7月30日在薩波潘啟用，取代老舊的哈利斯科球場成為芝華士主場，初名 Omnilife，後由阿克倫集團冠名。"
     },
     "architecture": {
-      "en": "The stadium lists about 50,850 seats for football.",
-      "zh": "阿克倫球場足球賽事登錄約50,850席。"
+      "en": "Jean-Marie Massaud’s volcano-inspired exterior surrounds a grass pitch with seating near 50,000 west of Guadalajara.",
+      "zh": "建築師馬索設計火山造型外觀，天然草皮看台約五萬席，位於瓜達拉哈拉西郊。"
     },
     "moments": {
-      "en": "The stadium hosted its first major international event with the first leg of the 2010 Finals of the Copa Libertadores, and hosted the 2011 Pan American Games opening and closing ceremonies. The stadium hosted four group stage matches during the 2026 FIFA World Cup.",
-      "zh": "2026年世界盃賽事曾在此進行，解放者盃淘汰賽曾在此上演。"
+      "en": "The 2010 Libertadores final first leg, 2011 Pan American opening and closing ceremonies, and upcoming 2026 World Cup group matches anchor the stadium’s international resume.",
+      "zh": "2010年解放者盃首回合、2011年泛美運動會開閉幕與2026年世界盃小組賽將在此舉行，構成國際賽事主軸。"
     },
     "homeTeam": {
-      "en": "Guadalajara play home matches at Estadio Akron in the Liga MX.",
-      "zh": "瓜達拉哈拉等球隊在墨西哥足球超級聯賽以此為主場出賽。"
+      "en": "CD Guadalajara (Chivas) stage Liga MX home games at Estadio Akron.",
+      "zh": "芝華士在墨西哥超級聯賽以此為主場出賽。"
     },
     "visiting": {
-      "en": "Spectators reach Estadio Akron in Zapopan; matchday buses and taxis concentrate on streets around the ground.",
-      "zh": "阿克倫球場位於薩波潘都會區，賽日宜提早出發並留意封街。"
+      "en": "The stadium lies in Zapopan on the Periférico beltway west of Guadalajara with match-day shuttles from the metro network.",
+      "zh": "球場在薩波潘環狀大道旁，位於瓜達拉哈拉西側，賽日可搭乘地鐵接駁巴士。"
     }
-  },
-  "nameZh": "阿克倫球場",
-  "nameZhAliases": [
-    "阿克倫",
-    "阿克倫球場位於薩波潘"
-  ]
+  }
 }

@@ -1,58 +1,56 @@
 {
   "stadiumId": "std-dignity-health-sports-park",
+  "nameZh": "尊嚴健康體育公園",
+  "nameZhAliases": [
+    "Dignity Health Sports Park",
+    "Home Depot Center",
+    "StubHub Center"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
   ],
   "claims": [
     {
-      "text": "Dignity Health Sports Park is a multi-use sports complex located on the campus of California State University, Dominguez Hills, in Carson, California, United States.",
+      "text": "Main soccer stadium opened 1 June 2003 as Home Depot Center",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     },
     {
-      "text": "The complex consists of the 27,000-seat Dignity Health Sports Park soccer stadium, the Dignity Health Sports Park tennis stadium, a track-and-field facility, and the VELO Sports Center velodrome.",
+      "text": "Rossetti Architects; about $87 million for the soccer bowl within a $150 million complex",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     },
     {
-      "text": "It is approximately 14 miles (23 km) south of downtown Los Angeles, and its primary tenant is the LA Galaxy of Major League Soccer (MLS).",
+      "text": "2003 FIFA Women's World Cup final: Germany beat Sweden 1–0 after extra time",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     },
     {
-      "text": "Opened 2003",
+      "text": "Hosted MLS Cup finals in 2003, 2004, 2008, 2011, 2012, 2014, and 2024",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     },
     {
-      "text": "Capacity 30510",
-      "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
-    },
-    {
-      "text": "Home: LA Galaxy",
+      "text": "Renamed Dignity Health Sports Park on 1 January 2019",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Dignity Health Sports Park is a multi-use sports complex located on the campus of California State University, Dominguez Hills, in Carson, California, United States. The complex consists of the 27,000-seat Dignity Health Sports Park soccer stadium, the Dignity Health Sports Park tennis stadium, a track-and-field facility, and the VELO Sports Center velodrome.",
-      "zh": "尊嚴健康體育公園位於卡森，是美國職業足球大聯盟洛杉磯銀河足球俱樂部使用的主場。建成年份可追溯到2003年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,510席，數字會因座椅用途與賽事等級略為變動。尊嚴健康體育公園主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。尊嚴健康體育公園。尊嚴健康體育公園在卡森的看臺分區與動線，配合2003年落成後的規模調整到約30510席規模，皆載於公開賽事檔案。"
+      "en": "AEG opened the Carson complex in June 2003 as the Home Depot Center, with Pelé attending LA Galaxy’s arrival in MLS’s second soccer-specific stadium era. Naming moved from StubHub to Dignity Health in 2019.",
+      "zh": "AEG 2003年6月在卡森啟用家得寶中心，成為美職第二代足球專用場之一，培勒出席銀河隊入主儀式。2019年冠名改為尊嚴健康體育公園。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Rossetti’s 27,000-seat bermuda-grass stadium anchors a campus that also includes tennis, track, and the VELO velodrome on the CSU Dominguez Hills site.",
+      "zh": "Rossetti 設計27,000席百慕達草主場，園區還有網球場、田徑場與 VELO 自行車館，座落加州州立大學多明佳茲丘分校旁。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "Germany won the 2003 Women’s World Cup final here, and the ground has hosted seven MLS Cup title matches plus multiple Gold Cup and U.S. national team fixtures.",
+      "zh": "德國2003年女子世界盃決賽在此奪冠；場館曾七次承辦美職總決賽，並多次舉行金盃與美國隊賽事。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "LA Galaxy have played home MLS matches at the complex since 2003.",
+      "zh": "洛杉磯銀河自2003年起在此出賽美職主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The venue is in Carson south of Los Angeles on Avalon Boulevard near the 405 freeway.",
+      "zh": "場地位於洛杉磯南邊卡森市阿瓦隆大道，近405高速公路。"
     }
-  },
-  "nameZh": "尊嚴健康體育公園",
-  "nameZhAliases": [
-    "尊嚴健康體育"
-  ]
+  }
 }

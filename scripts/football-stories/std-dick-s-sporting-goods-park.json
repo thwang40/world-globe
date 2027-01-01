@@ -1,58 +1,55 @@
 {
   "stadiumId": "std-dick-s-sporting-goods-park",
+  "nameZh": "迪克體育用品公園",
+  "nameZhAliases": [
+    "Dick's Sporting Goods Park",
+    "DSG Park"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
   ],
   "claims": [
     {
-      "text": "Dick's Sporting Goods Park, also known as DSG Park, is a soccer-specific stadium in Commerce City, Colorado, that is home to the Colorado Rapids of Major League Soccer (MLS).",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "Opened 7 April 2007; Colorado Rapids beat D.C. United 2–1 in the inaugural MLS match",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     },
     {
-      "text": "The stadium seats up to 18,061 people for soccer matches, but can accommodate up to 19,734 for special soccer events and 27,000 for concerts.",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "HOK Sport (Populous) design; construction cost $64.5 million",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     },
     {
-      "text": "It became the third home venue for the Rapids upon its opening in 2007.",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "About 18,061 seats at roughly 5,200 feet elevation",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     },
     {
-      "text": "Opened 2007",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "Hosted 2007 MLS All-Star Game and SnowClásico World Cup qualifier in March 2013",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     },
     {
-      "text": "Capacity 17424",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
-    },
-    {
-      "text": "Home: Colorado Rapids",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "Owned by Commerce City; operated by Kroenke Sports & Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Dick's Sporting Goods Park, also known as DSG Park, is a soccer-specific stadium in Commerce City, Colorado, that is home to the Colorado Rapids of Major League Soccer (MLS). The stadium seats up to 18,061 people for soccer matches, but can accommodate up to 19,734 for special soccer events and 27,000 for concerts.",
-      "zh": "迪克體育用品公園位於科默斯城，是美國職業足球大聯盟科羅拉多急流足球俱樂部使用的主場。建成年份可追溯到2007年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約17,424席，數字會因座椅用途與賽事等級略為變動。屬足球專用場地設計迪克體育用品公園主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。迪克體育用品公園在科默斯城的看臺分區與動線，配合2007年落成後的規模調整到約17424席規模，皆載於公開賽事檔案。"
+      "en": "Commerce City voters funded infrastructure for the Rapids’ soccer-specific home, which opened 7 April 2007 near the Rocky Mountain Arsenal. Dick’s Sporting Goods bought 20-year naming rights in November 2006.",
+      "zh": "科默斯城選民為急流隊專用主場融資，2007年4月7日在落磯山軍火庫旁啟用。2006年11月迪克體育用品購買二十年冠名權。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Populous (then HOK Sport) built an 18,061-seat Kentucky bluegrass bowl that remains one of MLS’s highest-altitude venues.",
+      "zh": "Populous（時稱 HOK Sport）建造18,061席肯塔基藍草場，為美職海拔最高的主場之一。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The 2007 MLS All-Star Game and the blizzard-marched March 2013 World Cup qualifier dubbed SnowClásico were played here; U.S. men’s and women’s national teams visit often.",
+      "zh": "2007年美職全明星賽與2013年暴雪中的「雪地經典」世界盃資格賽在此舉行，美國男女足亦常造訪。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Colorado Rapids have listed Dick’s Sporting Goods Park as their home since 2007.",
+      "zh": "科羅拉多急流自2007年起以此為主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The park is in Commerce City northeast of downtown Denver on Victory Way.",
+      "zh": "球場位於丹佛東北的科默斯城勝利路上。"
     }
-  },
-  "nameZh": "迪克體育用品公園",
-  "nameZhAliases": [
-    "迪克體育用品"
-  ]
+  }
 }

@@ -1,38 +1,35 @@
 {
   "stadiumId": "std-estadio-15-de-abril",
+  "nameZh": "四月十五日體育場",
+  "nameZhAliases": [
+    "15 de Abril",
+    "聖菲聯主場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+    "https://es.wikipedia.org/wiki/Estadio_15_de_Abril"
   ],
   "claims": [
     {
-      "text": "The 15 de Abril is a stadium in Santa Fe, Argentina.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+      "text": "Inaugurated 28 April 1929 on Avenida López y Planes",
+      "url": "https://es.wikipedia.org/wiki/Estadio_15_de_Abril"
     },
     {
-      "text": "It is currently used primarily for football matches and it is the home ground of club Unión de Santa Fe.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+      "text": "First night match in Santa Fe city on 12 December 1931 versus Rosario Central",
+      "url": "https://es.wikipedia.org/wiki/Estadio_15_de_Abril"
     },
     {
-      "text": "The venue bears his name in homage to the date the club was founded.",
-      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+      "text": "Capacity about 27,358 after southern-stand expansion project stages",
+      "url": "https://es.wikipedia.org/wiki/Estadio_15_de_Abril"
     },
     {
-      "text": "Opened 1929",
-      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
-    },
-    {
-      "text": "Capacity 30000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
-    },
-    {
-      "text": "Home: Unión",
-      "url": "https://en.wikipedia.org/wiki/Estadio_15_de_Abril"
+      "text": "Hosted 2024 Copa Argentina final between Vélez and Central Córdoba",
+      "url": "https://es.wikipedia.org/wiki/Estadio_15_de_Abril"
     }
   ],
   "sections": {
     "history": {
-      "en": "The 15 de Abril is a stadium in Santa Fe, Argentina. It is currently used primarily for football matches and it is the home ground of club Unión de Santa Fe.",
-      "zh": "四月十五日體育場位於聖菲，是阿根廷甲級足球聯賽聖菲聯足球俱樂部使用的主場。建成年份可追溯到1929年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約30,000席，數字會因座椅用途與賽事等級略為變動。四月十五日體育場主場賽事緊密跟隨阿根廷甲級足球聯賽官方賽程公布。四月十五日體育場。四月十五日體育場在聖菲的看臺分區與動線，配合1929年落成後的規模調整到約30000席規模，皆載於公開賽事檔案。"
+      "en": "Estadio 15 de Abril opened 28 April 1929 as Unión’s first concrete lighted stadium in Santa Fe; it honors the club’s 15 April founding date.",
+      "zh": "四月十五日體育場1929年4月28日啟用，是聖菲聯首座水泥看台並具人工照明的球場，名稱紀念俱樂部4月15日創立。"
     },
     "architecture": {
       "en": "",
@@ -50,9 +47,5 @@
       "en": "",
       "zh": ""
     }
-  },
-  "nameZh": "四月十五日體育場",
-  "nameZhAliases": [
-    "四月十五日"
-  ]
+  }
 }

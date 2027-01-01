@@ -1,58 +1,55 @@
 {
   "stadiumId": "std-allianz-field",
+  "nameZh": "明尼蘇達安聯球場",
+  "nameZhAliases": [
+    "明尼蘇達安聯",
+    "Allianz Field"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Allianz_Field"
   ],
   "claims": [
     {
-      "text": "Allianz Field is a soccer-specific stadium in Saint Paul, Minnesota, United States, located near Interstate 94 and Snelling Avenue.",
+      "text": "Opened 13 April 2019 with Minnesota United FC hosting New York City FC",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     },
     {
-      "text": "It is home to Minnesota United FC of Major League Soccer (MLS).",
+      "text": "Privately financed for about $200 million; architect Populous",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     },
     {
-      "text": "It opened in 2019 during the club's third season, and has a capacity of 19,400 spectators.",
+      "text": "Soccer capacity 19,400 in Saint Paul near I-94 and Snelling Avenue",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     },
     {
-      "text": "Opened 2019",
+      "text": "South-end safe-standing terrace named the Wonderwall seats about 2,920 supporters",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     },
     {
-      "text": "Capacity 19400",
-      "url": "https://en.wikipedia.org/wiki/Allianz_Field"
-    },
-    {
-      "text": "Home: Minnesota United FC",
+      "text": "Hosted 2022 MLS All-Star Game and multiple U.S. national team matches",
       "url": "https://en.wikipedia.org/wiki/Allianz_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "It opened in 2019 during the club's third season, and has a capacity of 19,400 spectators. The stadium seats approximately 19,400, was completed in early 2019, and was privately financed for $200 million. Construction was completed in February 2019, and the stadium opened two months later on April 13, 2019, with Minnesota United FC hosting New York City FC.",
-      "zh": "明尼蘇達安聯球場位於聖保羅，是美國職業足球大聯盟明尼蘇達聯足球俱樂部使用的主場。建成年份可追溯到2019年前後，其後逐年因應聯賽與安全規範調整看台與媒體席。足球賽事登錄容量約19,400席，數字會因座椅用途與賽事等級略為變動。建設資金多由私人或球隊方面籌措明尼蘇達安聯球場主場賽事緊密跟隨美國職業足球大聯盟官方賽程公布。明尼蘇達安聯球場。明尼蘇達安聯球場在聖保羅的看臺分區與動線，配合2019年落成後的規模調整到約19400席規模，皆載於公開賽事檔案。"
+      "en": "Minnesota United broke ground in December 2016 on the former Midway bus-barn site and opened Allianz Field on 13 April 2019, drawing a sellout crowd for the 3–3 draw with New York City FC. Allianz Life secured naming rights in 2017 for a deal running into 2028.",
+      "zh": "明尼蘇達聯於2016年12月在聖保羅中城舊公車廠址動土，2019年4月13日啟用安聯球場，開幕戰對紐約城三比三和局滿座。2017年安聯人壽取得冠名權，合約至2028年。"
     },
     "architecture": {
-      "en": "",
-      "zh": ""
+      "en": "Populous designed a ring-shaped, soccer-specific bowl with a PTFE mesh facade and LED lighting. The pitch sits slightly above the first row, and the south stand’s 34.9-degree Wonderwall terrace has no individual seats.",
+      "zh": "Populous 設計環形足球專用場館，PTFE 網膜外牆搭配可變色 LED。草皮略高於首排座位，南端「Wonderwall」站立區傾角約 34.9 度、不設單席。"
     },
     "moments": {
-      "en": "",
-      "zh": ""
+      "en": "The ground hosted the 2022 MLS All-Star Game, 2019 CONCACAF Gold Cup matches, and a frigid February 2022 World Cup qualifier versus Honduras that U.S. coaches called their coldest home match on record.",
+      "zh": "場館承辦2022年美職全明星賽、2019年金盃賽事，並在2022年2月舉行對宏都拉斯的世界盃資格賽，美國隊稱那是隊史氣溫最低的主場之一。"
     },
     "homeTeam": {
-      "en": "",
-      "zh": ""
+      "en": "Minnesota United FC and Minnesota United FC 2 have listed Allianz Field as their MLS and MLS Next Pro home since 2019.",
+      "zh": "明尼蘇達聯自2019年起在此出賽美職一隊與 MLS Next Pro 梯隊主場。"
     },
     "visiting": {
-      "en": "",
-      "zh": ""
+      "en": "The stadium sits in Saint Paul’s Midway neighborhood beside the Green Line and A Line rapid transit at Snelling Avenue, with limited on-site parking.",
+      "zh": "球場位於聖保羅中城社區，緊鄰斯奈靈大道輕軌綠線與 A 線公車捷運，現場車位不多。"
     }
-  },
-  "nameZh": "明尼蘇達安聯球場",
-  "nameZhAliases": [
-    "明尼蘇達安聯"
-  ]
+  }
 }
