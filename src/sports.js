@@ -16,6 +16,7 @@ const caches = Object.create(null);
 const state = {
   sportId: "baseball",
   leagueFilter: "",
+  tennisTour: "ATP",
   yearFilter: "",
   selectedId: "",
   mounted: false,
@@ -154,7 +155,32 @@ function filterLabel(id) {
   return tx(id) || id;
 }
 
+function tennisTour() {
+  return state.tennisTour === "WTA" ? "WTA" : "ATP";
+}
+
+function tennisTeamInTour(team, tour = tennisTour()) {
+  const tags = team.filterTags || [];
+  if (team.league === "GrandSlam") return true;
+  if (team.league === "Finals") {
+    return tour === "ATP" ? team.id.includes("atp") : team.id.includes("wta");
+  }
+  if (team.league === "Tour1000") {
+    return tour === "ATP" ? tags.includes("AtpMasters1000") : tags.includes("Wta1000");
+  }
+  return false;
+}
+
+function teamEventDates(team) {
+  if (state.sportId === "tennis" && team.datesByTour?.[tennisTour()]) {
+    const d = team.datesByTour[tennisTour()];
+    return { eventStart: d.eventStart, eventEnd: d.eventEnd };
+  }
+  return { eventStart: team.eventStart, eventEnd: team.eventEnd };
+}
+
 function teamMatches(team, filter = state.leagueFilter) {
+  if (state.sportId === "tennis" && !tennisTeamInTour(team)) return false;
   if (state.sportId === "hosts" && state.yearFilter) {
     const year = String(team.year || "");
     const tags = team.filterTags || [];
@@ -298,8 +324,8 @@ function teamBlock(team) {
                  state.sportId === "hosts" ||
                  state.sportId === "cricket" ||
                  state.sportId === "rugby") &&
-               team.eventStart
-                 ? `<p class="sports-park sports-park-muted">${escapeHtml(formatEventRange(team.eventStart, team.eventEnd))}</p>`
+               teamEventDates(team).eventStart
+                 ? `<p class="sports-park sports-park-muted">${escapeHtml(formatEventRange(teamEventDates(team).eventStart, teamEventDates(team).eventEnd))}</p>`
                  : ""
              }
              ${
@@ -315,9 +341,26 @@ function teamBlock(team) {
   `;
 }
 
+function tennisListHtml() {
+  const payload = data();
+  const tour = tennisTour();
+  const teams = payload.teams.filter((team) => tennisTeamInTour(team, tour));
+  const mastersKey = tour === "ATP" ? "AtpMasters1000" : "Wta1000";
+  const sections = [
+    ["GrandSlam", teams.filter((team) => team.league === "GrandSlam")],
+    [mastersKey, teams.filter((team) => (team.filterTags || []).includes(mastersKey))],
+    ["Finals", teams.filter((team) => team.league === "Finals")],
+  ];
+  return sections
+    .filter(([, group]) => group.length)
+    .map(([league, group]) => leagueSection(league, group))
+    .join("");
+}
+
 function listHtml() {
   const payload = data();
   const config = cfg();
+  if (state.sportId === "tennis") return tennisListHtml();
   const teams = payload.teams.filter((team) => teamMatches(team));
   const leagues = config.leagues.filter((league) => teams.some((team) => team.league === league));
   if (config.sharedVenueLeagues.includes("PBA") && leagues.includes("PBA")) {
@@ -361,7 +404,11 @@ function leagueSection(league, leagueTeams) {
   ) {
     ordered = [...leagueTeams].sort((a, b) => a.name.localeCompare(b.name));
   } else if (state.sportId === "tennis" || state.sportId === "golf") {
-    ordered = [...leagueTeams].sort((a, b) => (a.eventEnd || "").localeCompare(b.eventEnd || ""));
+    ordered = [...leagueTeams].sort(
+      (a, b) =>
+        (teamEventDates(a).eventEnd || "").localeCompare(teamEventDates(b).eventEnd || "") ||
+        (teamEventDates(a).eventStart || "").localeCompare(teamEventDates(b).eventStart || ""),
+    );
   } else if (state.sportId === "cricket" || state.sportId === "rugby") {
     ordered = [...leagueTeams].sort((a, b) => teamName(a).localeCompare(teamName(b)));
   } else if (state.sportId === "cycling") {
@@ -614,7 +661,8 @@ function venueFullStoryHtml(stadium) {
 
 function detailHtml(stadium) {
   if (!stadium) return `<p class="sports-empty">${escapeHtml(pickMessage())}</p>`;
-  const homeTeams = teamsFor(stadium);
+  let homeTeams = teamsFor(stadium);
+  if (state.sportId === "tennis") homeTeams = homeTeams.filter((team) => tennisTeamInTour(team));
   const teams = homeTeams
     .map((team) => {
       if (isRacingSport()) {
@@ -723,15 +771,23 @@ function render() {
   });
   const config = cfg();
   const allLabel = state.sportId === "hosts" ? tx("allHosts") : tx("allLeagues");
-  const typeFilters = [`<button type="button" data-league="" class="${state.leagueFilter ? "" : "is-on"}">${escapeHtml(allLabel)}</button>`]
-    .concat(
-      config.filters.map((filter) => {
-        const chip = config.filterChipColors[filter];
-        const style = chip ? ` style="--chip-on:${chip}"` : "";
-        return `<button type="button" data-league="${filter}" class="${state.leagueFilter === filter ? "is-on" : ""}"${style}>${escapeHtml(filterLabel(filter))}</button>`;
-      }),
-    )
-    .join("");
+  const typeFilters =
+    state.sportId === "tennis"
+      ? (config.tourFilters || ["ATP", "WTA"])
+          .map((tour) => {
+            const chip = tour === "ATP" ? "#1e3a5f" : "#be185d";
+            return `<button type="button" data-tennis-tour="${tour}" class="${tennisTour() === tour ? "is-on" : ""}" style="--chip-on:${chip}">${escapeHtml(tx(tour))}</button>`;
+          })
+          .join("")
+      : [`<button type="button" data-league="" class="${state.leagueFilter ? "" : "is-on"}">${escapeHtml(allLabel)}</button>`]
+          .concat(
+            config.filters.map((filter) => {
+              const chip = config.filterChipColors[filter];
+              const style = chip ? ` style="--chip-on:${chip}"` : "";
+              return `<button type="button" data-league="${filter}" class="${state.leagueFilter === filter ? "is-on" : ""}"${style}>${escapeHtml(filterLabel(filter))}</button>`;
+            }),
+          )
+          .join("");
   const yearFilters =
     state.sportId === "hosts"
       ? `<div class="sports-filters sports-year-filters" data-sports-years>
@@ -777,7 +833,12 @@ function openStadium(id, fly = true) {
   const stadium = payload?.stadiums.find((item) => item.id === id);
   if (!stadium) return;
   state.selectedId = id;
-  if (state.leagueFilter && !teamsFor(stadium).some((team) => teamMatches(team))) {
+  if (state.sportId === "tennis") {
+    const venueTeams = teamsFor(stadium);
+    if (!venueTeams.some((team) => tennisTeamInTour(team))) {
+      state.tennisTour = venueTeams.some((team) => tennisTeamInTour(team, "ATP")) ? "ATP" : "WTA";
+    }
+  } else if (state.leagueFilter && !teamsFor(stadium).some((team) => teamMatches(team))) {
     const conferences = [...new Set(teamsFor(stadium).map((team) => team.conference).filter(Boolean))];
     state.leagueFilter = conferences.length === 1 ? conferences[0] : stadium.league;
   }
@@ -793,6 +854,7 @@ function switchSport(nextSport) {
   stopLearnSpeech();
   state.sportId = nextSport;
   state.leagueFilter = "";
+  state.tennisTour = "ATP";
   state.yearFilter = "";
   state.selectedId = "";
   try {
@@ -828,6 +890,15 @@ function bind(root) {
   root.querySelectorAll("[data-league]").forEach((button) => {
     button.addEventListener("click", () => {
       state.leagueFilter = button.dataset.league || "";
+      const visible = visibleStadiums();
+      if (state.selectedId && !visible.some((stadium) => stadium.id === state.selectedId)) state.selectedId = "";
+      render();
+      fitSportsStadiums(visibleStadiums());
+    });
+  });
+  root.querySelectorAll("[data-tennis-tour]").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.tennisTour = button.dataset.tennisTour === "WTA" ? "WTA" : "ATP";
       const visible = visibleStadiums();
       if (state.selectedId && !visible.some((stadium) => stadium.id === state.selectedId)) state.selectedId = "";
       render();

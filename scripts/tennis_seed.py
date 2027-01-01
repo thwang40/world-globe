@@ -104,8 +104,8 @@ TOURNAMENTS = [
         "nameZh": "印第安威爾斯（ATP＋WTA）",
         "venueId": "tennis-ven-indian-wells-tennis-garden",
         "surface": "hard",
-        "eventStart": "2027-03-01",
-        "eventEnd": "2027-03-15",
+        "eventStart": "2027-03-03",
+        "eventEnd": "2027-03-14",
     },
     {
         "id": "tennis-m1000-miami",
@@ -115,8 +115,12 @@ TOURNAMENTS = [
         "nameZh": "邁阿密公開賽（ATP＋WTA）",
         "venueId": "tennis-ven-hard-rock-stadium",
         "surface": "hard",
-        "eventStart": "2027-03-15",
+        "eventStart": "2027-03-17",
         "eventEnd": "2027-03-28",
+        "tourDates": {
+            "ATP": {"eventStart": "2027-03-17", "eventEnd": "2027-03-28"},
+            "WTA": {"eventStart": "2027-03-16", "eventEnd": "2027-03-28"},
+        },
     },
     {
         "id": "tennis-atp-m1000-monte-carlo",
