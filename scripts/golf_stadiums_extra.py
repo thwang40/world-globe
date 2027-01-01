@@ -226,7 +226,7 @@ STADIUMS_EXTRA = {
         "lat": 33.742,
         "lng": -84.304,
         "opened": 1908,
-        "eventHereSince": 2005,
+        "eventHereSince": 2004,
         "par": 70,
         "lengthYards": 7346,
         "lengthNoteEn": "2027 Tour Championship setup",
@@ -289,11 +289,11 @@ STADIUMS_EXTRA = {
         "designerZh": "哈利·科爾特；厄尼·艾爾斯（2010 年改版）",
         "introEn": (
             "Wentworth's West Course in Surrey is the long-time home of the BMW PGA Championship. "
-            "The DP World Tour Rolex Series event anchors the European spring on tree-lined fairways."
+            "The DP World Tour Rolex Series event anchors the European autumn on tree-lined fairways each September."
         ),
         "introZh": (
             "薩里郡溫特沃思西場長年舉辦 BMW PGA 錦標賽。"
-            "這項 DP World Tour 勞力士系列賽在林蔭球道為歐洲賽季定下基調。"
+            "這項 DP World Tour 勞力士系列賽每年九月在林蔭球道上為歐洲賽季掀起高潮。"
         ),
         "wiki": "Wentworth Club",
         "sourceUrl": "https://en.wikipedia.org/wiki/Wentworth_Club",
@@ -361,7 +361,7 @@ STADIUMS_EXTRA = {
         "lat": 24.457,
         "lng": 54.603,
         "opened": 2010,
-        "eventHereSince": 2010,
+        "eventHereSince": 2022,
         "par": 72,
         "lengthYards": 7214,
         "lengthNoteEn": "2027 Abu Dhabi Championship setup",

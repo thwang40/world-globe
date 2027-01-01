@@ -20,12 +20,12 @@ DETAILS_EXTRA = {
         "architectureEn": (
             "The South Course rides Pacific cliffs with kikuyu fairways and small, firm poa annua greens. "
             "The reachable par-5 18th and the bunker cut into the 4th fairway are postcard holes. "
-            "Rees Jones pushed the 2027 Sentry Championship setup beyond 7,700 yards at par 72."
+            "Championship setups play beyond 7,600 yards at par 72."
         ),
         "architectureZh": (
             "托里派恩斯南場順著太平洋懸崖鋪展，肯亞草球道搭配小而硬的早熟禾果嶺。"
             "可攻的第 18 洞五桿洞與切進第 4 洞球道的沙坑是標誌景觀。"
-            "里斯·瓊斯把二〇二七年哨兵錦標賽設定推到標準桿 72、總長逾 7,700 碼。"
+            "錦標賽設定為標準桿 72，總長常超過 7,600 碼。"
         ),
         "momentsEn": (
             "Tiger Woods won the 2008 US Open here on a broken leg, beating Rocco Mediate in a Monday playoff. "
@@ -38,13 +38,13 @@ DETAILS_EXTRA = {
             "伍茲也曾在此座南場五度贏得年度巡迴賽。"
         ),
         "teamEn": (
-            "The Farmers Insurance Open called Torrey Pines home for decades before the PGA Tour folded it into the season-opening Sentry Championship for 2027. "
-            "Phil Mickelson grew up minutes away and remains the crowd favourite each January. "
+            "The PGA Tour lists the Sentry Championship at Torrey Pines in late January, continuing the long-running San Diego tour stop once known as the Farmers Insurance Open. "
+            "Phil Mickelson grew up minutes away and remains a local favourite when the event is played here. "
             "South Course daily play stays among the most prized tee times in American public golf."
         ),
         "teamZh": (
-            "農夫保險公開賽在此辦了多年，二〇二七年起賽季揭幕的哨兵錦標賽接手這座主場。"
-            "菲爾·米克爾森自小在附近長大，每年一月仍是球迷最支持的在地球星。"
+            "PGA Tour 賽程把一月下旬的哨兵錦標賽排在托里派恩斯，延續早年農夫保險公開賽的聖地牙哥傳統。"
+            "菲爾·米克爾森自小在附近長大，賽事回到此地時仍是球迷焦點。"
             "南場日常開球枱仍是美國公眾球場最難訂的時段之一。"
         ),
         "visitEn": (
@@ -60,6 +60,7 @@ DETAILS_EXTRA = {
             "https://en.wikipedia.org/wiki/2008_U.S._Open_(golf)",
             "https://en.wikipedia.org/wiki/2021_U.S._Open_(golf)",
             "https://en.wikipedia.org/wiki/Farmers_Insurance_Open",
+            "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship",
         ],
     },
     "golf-crs-riviera": {
@@ -86,12 +87,10 @@ DETAILS_EXTRA = {
         "momentsEn": (
             "Ben Hogan's famous 1-iron into the 18th green helped him win the 1948 United States Open played here. "
             "Tiger Woods has won the Los Angeles event a record eight times. "
-            "Max Homa and Hideki Matsuyama delivered recent hometown and international storylines."
         ),
         "momentsZh": (
             "一九四八年美國公開賽，班·霍根在第 18 洞以知名的一號鐵桿攻果嶺並最終奪冠。"
             "老虎·伍茲八度贏得洛杉磯站，創下賽事紀錄。"
-            "馬克斯·霍馬與松山英樹近年也分別寫下在地與亞洲選手的佳話。"
         ),
         "teamEn": (
             "Tiger Woods became tournament host when the event rebranded as the Genesis Invitational, steering proceeds to his TGR Foundation. "
@@ -195,13 +194,11 @@ DETAILS_EXTRA = {
         ),
         "momentsEn": (
             "Arnold Palmer won the inaugural Heritage Classic here. "
-            "Davis Love III owns five RBC Heritage titles, tying the tournament record. "
-            "Maverick McNealy's 2025 playoff win continued a streak of close finishes on the 18th harbor hole."
+            "Davis Love III owns five RBC Heritage titles, tying the tournament record."
         ),
         "momentsZh": (
             "阿諾·帕爾默贏得首屆傳承賽。"
             "戴維斯·拉夫三世五度奪冠，平賽事紀錄。"
-            "二〇二五年麥佛瑞克·麥克尼利延長賽勝出，延續第 18 港灣洞激戰傳統。"
         ),
         "teamEn": (
             "The RBC Heritage is the PGA Tour's traditional stop the week after the Masters, drawing stars who want a relaxed island test. "
@@ -249,13 +246,11 @@ DETAILS_EXTRA = {
         ),
         "momentsEn": (
             "Nicklaus won the first two Memorial Tournaments in 1976 and 1977. "
-            "Tiger Woods posted a tournament-record total in 2000 and returned to win again in 2012. "
-            "Scottie Scheffler captured multiple recent titles on the high, fast spring fairways."
+            "Tiger Woods posted a tournament-record total in 2000 and returned to win again in 2012."
         ),
         "momentsZh": (
             "尼克勞斯一九七六、一九七七年贏得頭兩屆紀念賽。"
             "老虎·伍茲二〇〇〇年寫下賽事紀錄總桿，二〇一二年再度奪冠。"
-            "史考蒂·薛夫勒近年也在快乾的春季球道上多次封王。"
         ),
         "teamEn": (
             "The Memorial Tournament is a designated event on the PGA Tour calendar, with Jack Nicklaus hosting each May. "
@@ -410,14 +405,12 @@ DETAILS_EXTRA = {
             "錦標賽設定約標準桿 72、7,400 碼。"
         ),
         "momentsEn": (
-            "Tiger Woods won the inaugural tour event at Liberty National in 2009. "
-            "Justin Thomas captured the 2019 Northern Trust in a playoff over Patrick Cantlay. "
-            "International players often cite the helicopter approach past New York Harbor as a thrill."
+            "Heath Slocum won the 2009 Barclays at Liberty National by one stroke over Tiger Woods, Ernie Els, Padraig Harrington and Steve Stricker. "
+            "Justin Thomas captured the 2019 Northern Trust in a playoff over Patrick Cantlay."
         ),
         "momentsZh": (
-            "老虎·伍茲二〇〇九年贏得自由國家首屆巡迴賽。"
+            "西斯·斯洛肯二〇〇九年在自由國家贏得巴克萊錦標賽，以一桿之差壓過老虎·伍茲、厄尼·艾爾斯、帕德里哥·哈靈頓與史蒂夫·史翠克。"
             "賈斯汀·托馬斯二〇一九年北信託延長賽擊敗帕特里克·坎特雷奪冠。"
-            "國際球員常說搭直升機掠過紐約港的抵達過程令人難忘。"
         ),
         "teamEn": (
             "The BMW Championship brings one of the FedExCup Playoffs events to the New York metro crowd each cycle it is scheduled here. "
@@ -440,18 +433,19 @@ DETAILS_EXTRA = {
         "sources": [
             "https://en.wikipedia.org/wiki/Liberty_National_Golf_Club",
             "https://en.wikipedia.org/wiki/BMW_Championship_(PGA_Tour)",
+            "https://en.wikipedia.org/wiki/2019_Northern_Trust",
         ],
     },
     "golf-crs-east-lake": {
         "historyEn": (
             "Tom Bendelow laid out East Lake Golf Club in Atlanta for the East Lake Land Company, and the course opened in 1908 before Donald Ross reworked it in 1913. "
             "Bobby Jones learned to play on these fairways, and Rees Jones led a modern restoration that returned the layout to Ross features. "
-            "The Tour Championship moved here permanently in 2005 as the FedExCup finale."
+            "The Tour Championship moved here permanently in 2004 as the FedExCup finale."
         ),
         "historyZh": (
             "湯姆·本德洛為東湖土地公司設計亞特蘭大東湖高爾夫俱樂部，一九〇八年啟用，唐納德·羅斯一九一三年改修。"
             "鮑比·瓊斯在此學球，里斯·瓊斯後來主持修復，找回羅斯格局。"
-            "巡迴錦標賽自二〇〇五年固定在此作為聯邦快遞盃決戰。"
+            "巡迴錦標賽自二〇〇四年固定在此作為聯邦快遞盃決戰。"
         ),
         "architectureEn": (
             "The reversed-nine routing climbs to the clubhouse on the par-3 6th island green and the lake-front closing holes. "
@@ -464,13 +458,13 @@ DETAILS_EXTRA = {
             "巡迴錦標賽決賽輪採錯開開球，設定約標準桿 70、7,300 碼。"
         ),
         "momentsEn": (
-            "Vijay Singh captured the 2002 Tour Championship and Tiger Woods won the first FedExCup here in 2007. "
-            "Rory McIlroy's 2016 FedEx-clinching win and Scottie Scheffler's 2024 title continued East Lake's spotlight. "
+            "Vijay Singh won the 2002 Tour Championship here before East Lake became the permanent host in 2004. "
+            "Tiger Woods posted a record 23-under total when he won the inaugural FedExCup at East Lake in 2007. "
             "A Bobby Jones memorial sits near the practice range."
         ),
         "momentsZh": (
-            "維傑·辛格二〇〇二年贏得巡迴錦標賽，老虎·伍茲二〇〇七年在此拿下首屆聯邦快遞盃。"
-            "羅伊·麥克羅伊二〇一六年封王與史考蒂·薛夫勒二〇二四年奪冠延續東湖熱度。"
+            "維傑·辛格二〇〇二年在東湖奪冠，二〇〇四年起這裡成為巡迴錦標賽固定主場。"
+            "老虎·伍茲二〇〇七年以低於標準桿 23 桿贏得首屆聯邦快遞盃總決賽。"
             "練習場旁有鮑比·瓊斯紀念設施。"
         ),
         "teamEn": (
@@ -518,14 +512,12 @@ DETAILS_EXTRA = {
             "大賽設定約標準桿 71、7,200 碼。"
         ),
         "momentsEn": (
-            "Viktor Hovland won the first Scottish Open hosted here in 2019. "
-            "Collin Morikawa's 2021 victory came a week before he won the Open Championship at Royal St George's. "
-            "Xander Schauffele and Rory McIlroy traded late birdies in the 2023 Genesis Scottish Open."
+            "The Renaissance Club began hosting the Scottish Open in 2019 when the event left Gullane for a modern links with grandstand room. "
+            "Collin Morikawa won the 2021 Scottish Open here a week before he won the Open Championship at Royal St George's."
         ),
         "momentsZh": (
-            "維克多·霍夫蘭二〇一九年在文藝復興贏得首屆蘇格蘭公開賽。"
-            "柯林·莫里卡二〇二一年勝出後一週即在皇家聖喬治奪英國公開賽。"
-            "二〇二三年創世蘇格蘭公開賽，謝德·紹斐勒與羅伊·麥克羅伊決賽輪互飆抓鳥。"
+            "文藝復興俱樂部自二〇一九年起承接蘇格蘭公開賽，取代古萊恩舊場以容納現代看台。"
+            "柯林·莫里卡二〇二一年在此勝出後一週於皇家聖喬治奪英國公開賽。"
         ),
         "teamEn": (
             "The Genesis Scottish Open is co-sanctioned, giving PGA Tour members a links tune-up before the Open Championship. "
@@ -572,22 +564,24 @@ DETAILS_EXTRA = {
             "勞力士系列設定約標準桿 72、7,300 碼。"
         ),
         "momentsEn": (
-            "Seve Ballesteros won five BMW PGA titles at Wentworth, electrifying European galleries. "
-            "Paul Casey won three in a row from 2009 to 2011 after the Els renovation. "
-            "Olivier Rozner became the first French winner in 2025 with a closing 64."
+            "Seve Ballesteros won the BMW PGA Championship at Wentworth in 1991. "
+            "Colin Montgomerie is the only player with three consecutive BMW PGA titles, from 1998 through 2000. "
+            "Paul Casey won in 2009 before Ernie Els reshaped the West Course, and Simon Khan and Luke Donald won on the renovated fairways through 2012. "
+            "Alex Norén won his second BMW PGA title in 2025."
         ),
         "momentsZh": (
-            "塞維·巴列斯特羅斯在溫特沃思五度贏得 BMW PGA，點燃歐洲球迷。"
-            "保羅·凱西在艾爾斯翻新後二〇〇九至二〇一一年實現三連霸。"
-            "二〇二五年奧利維耶·羅澤納以收尾 64 桿成為首位法國冠軍。"
+            "塞維·巴列斯特羅斯一九九一年在溫特沃思贏得 BMW PGA 錦標賽。"
+            "科林·蒙哥馬利是一九九八至二〇〇年唯一連續三屆奪冠的球員。"
+            "保羅·凱西二〇〇九年在改版前掄元，西蒙·可汗與路克·唐納德則於二〇一〇至二〇一二年在翻新後球場連續封王。"
+            "亞歷克斯·諾倫二〇二五年第二度在此奪冠。"
         ),
         "teamEn": (
-            "The BMW PGA Championship anchors the DP World Tour Rolex Series each May. "
+            "The BMW PGA Championship anchors the DP World Tour Rolex Series each September. "
             "Wentworth members split time between the West, East and Edinburgh courses inside the estate. "
             "The clubhouse lawn hosts trophy presentations and player clinics during championship week."
         ),
         "teamZh": (
-            "BMW PGA 錦標賽是每年五月 DP World Tour 勞力士系列的重頭戲。"
+            "BMW PGA 錦標賽是每年九月 DP World Tour 勞力士系列的重點站。"
             "溫特沃思會員可輪流使用莊園內西、東與愛丁堡三座球場。"
             "賽事週會館草坪舉行頒獎與球員教學活動。"
         ),
@@ -628,12 +622,10 @@ DETAILS_EXTRA = {
         "momentsEn": (
             "Henrik Stenson and Jon Rahm produced record-low totals in back-to-back 2016 and 2017 Dubai finales. "
             "Rory McIlroy's 2012 eight-shot win clinched his first Race to Dubai title. "
-            "Night-time laser shows accompany the trophy ceremony each November."
         ),
         "momentsZh": (
             "二〇一六年與二〇一七年杜拜年終賽，亨利克·斯滕森與瓊·拉姆寫下低桿紀錄。"
             "羅伊·麥克羅伊二〇一二年八桿大勝，首度贏得杜拜賽季第一名。"
-            "每年十一月頒獎搭配夜間雷射表演。"
         ),
         "teamEn": (
             "The DP World Tour Championship distributes the bonus pool to the top performers after fifty-four holes on Earth. "
@@ -691,12 +683,12 @@ DETAILS_EXTRA = {
         ),
         "teamEn": (
             "The Hero Dubai Desert Classic opens the DP World Tour season each January with a strong field before the West Coast PGA swing. "
-            "Emirates Golf Club members share the Majlis and Faldo Course within the resort. "
+            "Emirates Golf Club members share the Majlis and Faldo courses within the Dubai resort. "
             "Arabian Ranches villas surround the property's practice range."
         ),
         "teamZh": (
             "英雄杜拜沙漠經典賽每年一月為 DP World Tour 揭幕，在 PGA 西岸賽前集結強陣。"
-            "阿聯酋俱樂部會員可打議事場與法爾杜球場。"
+            "阿聯酋高爾夫俱樂部會員可打議事場與法爾杜球場。"
             "阿拉比亞牧場住宅環繞球場練習區。"
         ),
         "visitEn": (
@@ -704,7 +696,7 @@ DETAILS_EXTRA = {
             "Desert Classic weekly tickets include access to the concert stage beside the range."
         ),
         "visitZh": (
-            "非賽事期間可於阿聯酋俱樂部官網預約議事場開球。"
+            "非賽事期間可於阿聯酋高爾夫俱樂部官網預約議事場開球。"
             "沙漠經典賽週票含練習場旁音樂舞台區。"
         ),
         "sources": [
@@ -714,14 +706,14 @@ DETAILS_EXTRA = {
     },
     "golf-crs-yas-links": {
         "historyEn": (
-            "Kyle Phillips carved Yas Links through Yas Island dunes with Arabian Gulf views early in the 2010s. "
-            "The Abu Dhabi HSBC Championship rotated courses before settling stages at Yas Links for the Abu Dhabi Championship playoff swing event. "
-            "Native ghaf trees and salt-tolerant grasses frame the layout."
+            "Kyle Phillips carved Yas Links through Yas Island dunes with Arabian Gulf views when the layout debuted on Yas Island. "
+            "The Abu Dhabi HSBC Championship stayed at Abu Dhabi Golf Club from 2006 until it moved to Yas Links in 2022. "
+            "Since 2024 the event has been part of the DP World Tour playoffs each November."
         ),
         "historyZh": (
-            "凱爾·菲利普斯在亞斯島沙丘上開出亞斯林克斯阿布達比，眺望阿拉伯灣。"
-            "阿布達比錦標賽曾輪流多座球場，後在季末系列固定使用亞斯林克斯。"
-            "園內種植本土皁角樹並採用耐鹽草種。"
+            "凱爾·菲利普斯在亞斯島沙丘上開出亞斯林克斯阿布達比並眺望阿拉伯灣。"
+            "阿布達比 HSBC 錦標賽二〇〇六至二〇二一年在阿布達比高爾夫俱樂部舉行，二〇二二年首次遷至亞斯林克斯。"
+            "自二〇二四年起，賽事列入每年十一月的 DP World Tour 季末系列。"
         ),
         "architectureEn": (
             "The links stretches along coastal dunes with pot bunkers and firm running lies reminiscent of British seaside tests. "
@@ -734,14 +726,12 @@ DETAILS_EXTRA = {
             "錦標賽設定約標準桿 72、7,200 碼。"
         ),
         "momentsEn": (
-            "Martin Kaymer and Rory McIlroy duelled in the 2013 Abu Dhabi event before McIlroy closed with a 66. "
-            "Thomas Pieters and Tyrrell Hatton posted late leaderboards when the playoff series visited Yas Island. "
-            "Amateur medals use the links for national team practice before Asia-Pacific events."
+            "Thomas Pieters won the first Abu Dhabi HSBC Championship staged at Yas Links in 2022. "
+            "Tyrrell Hatton captured the 2021 edition at Abu Dhabi Golf Club the year before the move to Yas Island."
         ),
         "momentsZh": (
-            "二〇一三年阿布達比賽，馬丁·凱默與羅伊·麥克羅伊激戰，麥克羅伊決賽輪 66 桿勝出。"
-            "湯瑪斯·彼得斯與泰瑞爾·哈頓在季末系列來到亞斯島時都曾領先。"
-            "亞太賽事前，業餘國手常到此林克斯集訓。"
+            "湯瑪斯·彼得斯二〇二二年贏得首度在亞斯林克斯舉辦的阿布達比 HSBC 錦標賽。"
+            "泰瑞爾·哈頓則在二〇二一年於阿布達比高爾夫俱樂部奪冠，翌年賽事才遷到亞斯島。"
         ),
         "teamEn": (
             "The Abu Dhabi Championship joins the DP World Tour playoffs each November alongside Dubai events. "
@@ -770,50 +760,48 @@ DETAILS_EXTRA = {
         "historyEn": (
             "The Hong Kong Golf Club laid out nine holes at Fanling in 1911, expanding into the Old and New Courses that now host the Hong Kong Open. "
             "Japanese occupation earthworks altered bunkers before members restored the parkland after the Second World War. "
-            "The DP World Tour returned the championship to Fanling in 2015 after seasons at other Asian venues."
+            "Since co-sanctioning with the European Tour in 2001, the Hong Kong Open has been played at the Hong Kong Golf Club in Fanling, aside from COVID-era cancellations."
         ),
         "historyZh": (
             "香港高爾夫球會一九一一年在粉嶺畫出九洞，後擴建成舊場與新場，承辦香港公開賽。"
             "日佔時期地形改動不少沙坑，戰後會員修復這片公園式球場。"
-            "二〇一五年 DP World Tour 把錦標賽帶回粉嶺，結束數年在其他亞洲球場巡迴。"
+            "二〇〇一年起與歐洲巡迴賽共同認證後，賽事長年在粉嶺香港高爾夫球會舉行，僅在疫情年度停辦。"
         ),
         "architectureEn": (
             "Subtropical tree lines tighten fairways on the Old Course, while the New Course adds length for modern pros. "
-            "Elevated bermuda greens drain quickly during October humidity. "
+            "Elevated bermuda greens drain quickly during the November monsoon humidity. "
             "Tournament routing alternates nines across both courses at about 6,600 yards, par 70."
         ),
         "architectureZh": (
             "粉嶺舊場亞熱帶樹林夾擊球道，新場則加長距離迎戰現代球星。"
-            "百慕大草果嶺地勢高，十月潮濕時仍能快速排水。"
+            "百慕大草果嶺地勢高，十一月潮濕時仍能快速排水。"
             "大賽輪流使用兩座九洞，總長約標準桿 70、6,600 碼。"
         ),
         "momentsEn": (
-            "Miguel Angel Jimenez won twice at Fanling, delighting galleries with his cigar celebrations. "
-            "Rafa Cabrera Bello and Paul Casey lifted recent Hong Kong Open trophies on the Old Course. "
-            "Local amateurs from the club feed the Hong Kong team in Asian Games qualifying."
+            "Miguel Angel Jimenez won four Hong Kong Opens at Fanling, in 2004, 2007, 2012 and 2013. "
+            "In 2012 he became the oldest winner in European Tour history at age 48, then extended that mark by defending in 2013."
         ),
         "momentsZh": (
-            "米格爾·安赫爾·希門尼斯兩度在粉嶺奪冠，抽雪茄慶祝成球迷回憶。"
-            "拉法·卡布雷拉·貝洛與保羅·凱西近年也在舊場捧起香港公開賽獎盃。"
-            "球會業餘好手常代表香港出戰亞運資格賽。"
+            "米格爾·安赫爾·希門尼斯曾四度在粉嶺奪得香港公開賽，分別是二〇〇四、二〇〇七、二〇一二與二〇一三年。"
+            "二〇一二年他成為歐巡最年長冠軍，隔年衛冕再度刷新紀錄。"
         ),
         "teamEn": (
-            "The Hong Kong Open is one of the DP World Tour's long-running Asian stops each October. "
+            "The Hong Kong Open is one of the DP World Tour's long-running Asian stops each November. "
             "The club remains members-only, so tournament hospitality is the primary visitor experience. "
             "Volunteer marshals come from Hong Kong schools and corporate partners each autumn."
         ),
         "teamZh": (
-            "香港公開賽是 DP World Tour 歷史悠久的十月亞洲站。"
+            "香港公開賽是 DP World Tour 歷史悠久的十一月亞洲站。"
             "香港高爾夫球會粉嶺球場僅限會員，賽事款待是主要觀賽方式。"
             "每年秋天有大量本地學校與企業志工擔任糾察。"
         ),
         "visitEn": (
             "Hong Kong Open tickets sell through the DP World Tour each autumn, with shuttle buses from Fanling MTR station. "
-            "Spectators respect the club dress code of collared shirts and soft spikes."
+            "Spectators respect the Hong Kong Golf Club dress code of collared shirts and soft spikes."
         ),
         "visitZh": (
             "香港公開賽門票每年秋天於 DP World Tour 開賣，粉嶺港鐵站有接駁巴士。"
-            "觀眾需遵守球會著裝規定，穿有領上衣與軟釘鞋。"
+            "觀眾需遵守香港高爾夫球會著裝規定，穿有領上衣與軟釘鞋。"
         ),
         "sources": [
             "https://en.wikipedia.org/wiki/Hong_Kong_Golf_Club",
@@ -897,13 +885,11 @@ DETAILS_EXTRA = {
         ),
         "momentsEn": (
             "Darren Clarke sealed the 2006 Ryder Cup for Europe with a singles win on Sunday. "
-            "Smylie Kaufman fired a final-round 61 to win the 2015 Irish Open here. "
-            "Padraig Harrington and Jon Rahm lifted national heroes' trophies in front of packed Straffan grandstands."
+            "Rory McIlroy won the Dubai Duty Free Irish Open at the K Club in 2016 and returned to win the Amgen Irish Open here in 2025."
         ),
         "momentsZh": (
             "二〇〇六年達倫·克拉克在單打為歐洲隊拿下決勝分，守住萊德盃。"
-            "二〇一五年斯邁利·考夫曼決賽輪 61 桿贏得愛爾蘭公開賽。"
-            "帕德里哥·哈靈頓與瓊·拉姆也曾在斯特拉凡看台人海前捧盃。"
+            "羅伊·麥克羅伊二〇一六年在此贏得杜拜免稅愛爾蘭公開賽，二〇二五年再度於 K 俱樂部奪得安進愛爾蘭公開賽。"
         ),
         "teamEn": (
             "The Amgen Irish Open in 2027 pairs with Ireland's Ryder Cup marketing as Adare Manor hosts the matches later that September. "
@@ -952,13 +938,11 @@ DETAILS_EXTRA = {
         ),
         "momentsEn": (
             "Francesco Molinari went five for five in 2018 to anchor Europe's Ryder Cup rout. "
-            "Jon Rahm and Viktor Hovland recorded recent French Open triumphs on the Albatros lakes. "
-            "French federation juniors train on the Aigle Course beside the championship loop."
+            "Jon Rahm won the 2018 Open de France on the Albatros Course weeks before he captured the Open Championship."
         ),
         "momentsZh": (
             "二〇一八年弗朗切斯科·莫里納里五戰五勝，撐起歐洲隊萊德盃大勝。"
-            "瓊·拉姆與維克多·霍夫蘭近年也在信天翁水障旁贏得法國公開賽。"
-            "法國總會青少年在錦標賽旁的老鷹場集訓。"
+            "瓊·拉姆同年也在信天翁場贏得法國公開賽，為他首座英國公開賽暖身。"
         ),
         "teamEn": (
             "The FedEx Open de France is a DP World Tour flagship each August, rotating hospitality villages beside Lake 16. "
