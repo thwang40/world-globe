@@ -323,16 +323,16 @@ DETAILS = {
     ),
     "vb-std-ichikikushikino": _e(
         (
-            "The Ichikikushikino city gymnasium opened in October as a municipal hall, and it took the F Arena name in October 2024.",
-            "市來串木野市綜合體育館10月啟用，2024年10月起改稱F Arena。",
+            "The Ichikikushikino city gymnasium opened on 20 October as a municipal hall, and it took the F Arena name in October 2024.",
+            "市來串木野市綜合體育館10月20日啟用，2024年10月起改稱F Arena。",
         ),
         (
             "The two-storey reinforced-concrete building has about 5,800 square metres of floor area and roughly 900 fixed seats.",
             "地上2層鋼筋混凝土建築、樓地板約5,824平方公尺，固定觀眾席約900席。",
         ),
         (
-            "The city publicised the opening in its newsletter, and the naming agreement a decade later brought the club's identity to it.",
-            "啟用時市府刊物專文介紹，約11年後的冠名合約讓球館多了球隊色彩。",
+            "The gym completed the city's sports park, which already had a multi-purpose ground, tennis courts and a park golf course.",
+            "體育館落成後，原有多功能運動場、網球場與公園高爾夫球場的市綜合運動公園就此完工。",
         ),
         (
             "Fragolad began in 2012 as Kagoshima Cherry Blossoms, formed by old boys of Kagoshima Commercial High School, and relaunched under its current name in April 2021.",
@@ -344,6 +344,7 @@ DETAILS = {
         ),
         (
             "https://www.city.ichikikushikino.lg.jp/sport1/kyoiku/sports/shisetsu/taiikukan.html",
+            "https://www.city.ichikikushikino.lg.jp/seisaku3/shise/koho/koho/documents/20131021.pdf",
             "http://www.city.ichikikushikino.lg.jp/sport1/namingrights_kettei.html",
             _JA + "フラーゴラッド鹿児島",
             _sv("fkagoshima"),

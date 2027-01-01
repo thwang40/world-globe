@@ -194,10 +194,11 @@ DETAILS = {
             "球隊以綠白為代表色，贊助冠名為Vestel Manisa Büyükşehir Belediyespor。",
         ),
         (
-            "The hall is on Gençlik Caddesi in the Fevzi Çakmak neighbourhood of Muradiye, west of central Manisa.",
-            "地址在Muradiye的Fevzi Çakmak里Gençlik大街，位於馬尼薩市中心以西。購票與入場方式請洽俱樂部公告。",
+            "The hall is on Gençlik Caddesi in the Fevzi Çakmak neighbourhood of Muradiye.",
+            "地址在Muradiye的Fevzi Çakmak里Gençlik大街。購票與入場方式請洽俱樂部公告。",
         ),
         (
+            "https://manisa.gsb.gov.tr/HaberDetaylari/3/102932/spor-tesislerimiz.aspx",
             "https://volleybox.net/manisa-celal-bayar-universitesi-a6233",
             "https://www.manisameydangazetesi.com.tr/manisanin-sultanlari-yeni-yuvasina-kavustu/103869",
             _TR + "Manisa_Büyükşehir_Belediyespor_(kadın_voleybol_takımı)",

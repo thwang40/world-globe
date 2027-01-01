@@ -346,6 +346,7 @@ DETAILS = {
             _pt("Ginásio de Esportes Engenheiro Alberto Jordano Pereira Ribeiro"),
             "https://sampi.net.br/campinas/noticias/2847271/campinas/2024/07/ginasio-do-taquaral-finaliza-reforma-para-a-temporada",
             _pt("Brasil Vôlei Clube"),
+            _SUPERLIGA_M,
         ),
     ),
     "vb-std-arena-brusque": _e(
@@ -459,6 +460,7 @@ DETAILS = {
             "https://distritodoesporte.com/jogos-do-brasilia-volei-na-superliga-contarao-com-a-presenca-do-publico/",
             _pt("Brasília Vôlei Esporte Clube"),
             _pt("Taguatinga (Distrito Federal)"),
+            "https://volleybox.net/pt/ginasio-sesi-taguatinga-a53",
         ),
     ),
     "vb-std-hebraica": _e(
@@ -487,6 +489,7 @@ DETAILS = {
             "https://www.hebraicario.com.br/contato/",
             "https://www.uol.com.br/esporte/ultimas-noticias/2025/10/08/fluminense-volta-ao-hebraica-em-duelo-com-o-flamengo-pelo-carioca-de-volei.htm",
             _pt("Fluminense Football Club"),
+            _SUPERLIGA_W,
         ),
     ),
     "vb-std-liberatti": _e(
@@ -499,8 +502,8 @@ DETAILS = {
             "市有球館位於Presidente Altino區Jubair Celestino街150號。",
         ),
         (
-            "Admission to the public gym has been free for fans of one of Brazil's most traditional women's sides.",
-            "這座公有球館曾免費開放球迷，為巴西最有傳統的女排隊伍之一加油。",
+            "Its paint has changed with the team's sponsors, from navy blue and even orange to the sky blue described in 2017.",
+            "外牆配色常隨球隊贊助商更換，曾漆成深藍甚至橘色，2017年時則是天藍色。",
         ),
         (
             "Osasco Voleibol Clube was created in 2009 when Finasa closed its adult team, which had represented the city in the Superliga since 1996.",
@@ -514,6 +517,7 @@ DETAILS = {
             "https://culturaosasco.com.br/ginasio-de-esportes-prof-jose-liberatti/",
             _pt("Ginásio Professor José Liberatti"),
             _pt("Osasco Voleibol Clube"),
+            _SUPERLIGA_W,
         ),
     ),
     "vb-std-villaboim": _e(

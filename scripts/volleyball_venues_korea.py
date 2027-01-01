@@ -132,12 +132,12 @@ DETAILS = {
             "10月啟用，位於水原綜合運動場內，首爾奧運期間舉辦手球賽。",
         ),
         (
-            "The hall sits in Jowon-dong in Jangan district, at Gyeongsu-daero 893.",
-            "球館位於長安區Jowon洞，地址為Gyeongsu-daero 893號。",
+            "The hall sits in Jowon-dong in Jangan district, at Gyeongsu-daero 893; KEPCO's venue page counts 4,317 seats.",
+            "球館位於長安區Jowon洞，地址為Gyeongsu-daero 893號；韓國電力球團的球館介紹列出座位4,317席。",
         ),
         (
-            "It hosted the KOVO Cup from 2010 to 2012, and earlier was home to the Samsung Thunders men's basketball team (1997-2001) and Samsung Life's women (1998-2005).",
-            "2010至2012年舉辦KOVO盃；更早是職籃水原三星（1997至2001年）與三星生命女籃（1998至2005年）的主場。",
+            "It hosted the KOVO Cup from 2010 to 2012, and earlier was home to the Samsung Thunders men's basketball team (1997-2001) and Samsung Life's women's side.",
+            "2010至2012年舉辦KOVO盃；更早是職籃水原三星（1997至2001年）與三星生命女籃的主場。",
         ),
         (
             "KEPCO's side traces back to 1945 and turned professional in 2008; Hyundai E&C, founded in 1977, won V-League titles in 2010-11, 2015-16 and 2023-24.",
@@ -150,6 +150,8 @@ DETAILS = {
         (
             "https://www.suwon.go.kr/sw-www/deptHome/dep_tour/culture03/culture03_05.jsp",
             "https://namu.wiki/w/%EC%88%98%EC%9B%90%EC%B2%B4%EC%9C%A1%EA%B4%80",
+            _ko("수원체육관"),
+            "https://vixtorm.kovo.co.kr/about/stadium",
             _ko("수원 현대건설 힐스테이트"),
             _ko("수원 한국전력 빅스톰"),
         ),

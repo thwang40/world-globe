@@ -73,6 +73,7 @@ DETAILS = {
             "https://www.verovolley.com/opiquad-arena-allianz-cloud-unipol-forum-le-case-2026-27-di-numia-vero-volley-milano-e-vero-volley-monza/",
             _it("Powervolley Milano"),
             _it("Pro Victoria Pallavolo"),
+            _SUPERLEGA,
         ),
     ),
     "vb-std-cisterna": _e(
@@ -101,6 +102,7 @@ DETAILS = {
             "https://www.legavolley.it/2026/cisterna-parte-la-campagna-abbonamenti-new-look-per-il-palasport/",
             "https://corbogroup.it/portfolio/palazzetto-di-cisterna-di-latina/",
             _it("Cisterna Volley"),
+            _SUPERLEGA,
         ),
     ),
     "vb-std-eurosuole": _e(
@@ -237,6 +239,7 @@ DETAILS = {
             "https://www.veronavolley.it/it-it/pala-agsm-aim.aspx",
             "https://www.comune.verona.it/Vivere-il-comune/Luoghi/Pala-Magis",
             _it("Verona Volley"),
+            _SUPERLEGA,
         ),
     ),
     "vb-std-pala-barton": _e(

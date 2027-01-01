@@ -1999,18 +1999,19 @@
         "vb-sv-fragolad-kagoshima"
       ],
       "detail": {
-        "historyEn": "The Ichikikushikino city gymnasium opened in October as a municipal hall, and it took the F Arena name in October 2024.",
-        "historyZh": "市來串木野市綜合體育館10月啟用，2024年10月起改稱F Arena。",
+        "historyEn": "The Ichikikushikino city gymnasium opened on 20 October as a municipal hall, and it took the F Arena name in October 2024.",
+        "historyZh": "市來串木野市綜合體育館10月20日啟用，2024年10月起改稱F Arena。",
         "architectureEn": "The two-storey reinforced-concrete building has about 5,800 square metres of floor area and roughly 900 fixed seats.",
         "architectureZh": "地上2層鋼筋混凝土建築、樓地板約5,824平方公尺，固定觀眾席約900席。",
-        "momentsEn": "The city publicised the opening in its newsletter, and the naming agreement a decade later brought the club's identity to it.",
-        "momentsZh": "啟用時市府刊物專文介紹，約11年後的冠名合約讓球館多了球隊色彩。",
+        "momentsEn": "The gym completed the city's sports park, which already had a multi-purpose ground, tennis courts and a park golf course.",
+        "momentsZh": "體育館落成後，原有多功能運動場、網球場與公園高爾夫球場的市綜合運動公園就此完工。",
         "teamEn": "Fragolad began in 2012 as Kagoshima Cherry Blossoms, formed by old boys of Kagoshima Commercial High School, and relaunched under its current name in April 2021.",
         "teamZh": "Fragolad鹿兒島前身是2012年鹿兒島商業高校OB成立的Kagoshima Cherry Blossoms，2021年4月以現名重新出發。",
         "visitEn": "The address is 5298-3 Ikufuku, Ichikikushikino, west of Kagoshima city.",
         "visitZh": "地址為市來串木野市生福5298番地3，位於鹿兒島市以西。",
         "sources": [
           "https://www.city.ichikikushikino.lg.jp/sport1/kyoiku/sports/shisetsu/taiikukan.html",
+          "https://www.city.ichikikushikino.lg.jp/seisaku3/shise/koho/koho/documents/20131021.pdf",
           "http://www.city.ichikikushikino.lg.jp/sport1/namingrights_kettei.html",
           "https://ja.wikipedia.org/wiki/フラーゴラッド鹿児島",
           "https://www.svleague.jp/team/fkagoshima/"
@@ -2626,7 +2627,8 @@
           "https://www2.comune.milano.it/-/ecco-allianz-cloud-il-nuovo-palalido-di-milano",
           "https://www.verovolley.com/opiquad-arena-allianz-cloud-unipol-forum-le-case-2026-27-di-numia-vero-volley-milano-e-vero-volley-monza/",
           "https://it.wikipedia.org/wiki/Powervolley_Milano",
-          "https://it.wikipedia.org/wiki/Pro_Victoria_Pallavolo"
+          "https://it.wikipedia.org/wiki/Pro_Victoria_Pallavolo",
+          "https://www.legavolley.it/service/impianti.php"
         ]
       }
     },
@@ -2667,7 +2669,8 @@
           "https://it.wikipedia.org/wiki/Palazzetto_dello_Sport_(Cisterna_di_Latina)",
           "https://www.legavolley.it/2026/cisterna-parte-la-campagna-abbonamenti-new-look-per-il-palasport/",
           "https://corbogroup.it/portfolio/palazzetto-di-cisterna-di-latina/",
-          "https://it.wikipedia.org/wiki/Cisterna_Volley"
+          "https://it.wikipedia.org/wiki/Cisterna_Volley",
+          "https://www.legavolley.it/service/impianti.php"
         ]
       }
     },
@@ -2868,7 +2871,8 @@
           "https://it.wikipedia.org/wiki/PalaOlimpia",
           "https://www.veronavolley.it/it-it/pala-agsm-aim.aspx",
           "https://www.comune.verona.it/Vivere-il-comune/Luoghi/Pala-Magis",
-          "https://it.wikipedia.org/wiki/Verona_Volley"
+          "https://it.wikipedia.org/wiki/Verona_Volley",
+          "https://www.legavolley.it/service/impianti.php"
         ]
       }
     },
@@ -3758,7 +3762,7 @@
       "introZh": "Yunusemre區的Muradiye體育館是馬尼薩女排角逐頂級聯賽的新據點，約可容3,500人。",
       "wiki": "",
       "wikiHost": "",
-      "sourceUrl": "https://volleybox.net/manisa-celal-bayar-universitesi-a6233",
+      "sourceUrl": "https://manisa.gsb.gov.tr/HaberDetaylari/3/102932/spor-tesislerimiz.aspx",
       "teamIds": [
         "vb-sultanlar-manisa"
       ],
@@ -3772,9 +3776,10 @@
         "momentsZh": "當地媒體以「馬尼薩蘇丹們抵達新家」報導球隊遷入。",
         "teamEn": "The club wears green and white and plays under the sponsor name Vestel Manisa Büyükşehir Belediyespor.",
         "teamZh": "球隊以綠白為代表色，贊助冠名為Vestel Manisa Büyükşehir Belediyespor。",
-        "visitEn": "The hall is on Gençlik Caddesi in the Fevzi Çakmak neighbourhood of Muradiye, west of central Manisa.",
-        "visitZh": "地址在Muradiye的Fevzi Çakmak里Gençlik大街，位於馬尼薩市中心以西。購票與入場方式請洽俱樂部公告。",
+        "visitEn": "The hall is on Gençlik Caddesi in the Fevzi Çakmak neighbourhood of Muradiye.",
+        "visitZh": "地址在Muradiye的Fevzi Çakmak里Gençlik大街。購票與入場方式請洽俱樂部公告。",
         "sources": [
+          "https://manisa.gsb.gov.tr/HaberDetaylari/3/102932/spor-tesislerimiz.aspx",
           "https://volleybox.net/manisa-celal-bayar-universitesi-a6233",
           "https://www.manisameydangazetesi.com.tr/manisanin-sultanlari-yeni-yuvasina-kavustu/103869",
           "https://tr.wikipedia.org/wiki/Manisa_Büyükşehir_Belediyespor_(kadın_voleybol_takımı)",
@@ -4992,8 +4997,8 @@
         "momentsZh": "Radomka在2024年贏得PLS Grand Prix，是近年代表成績。",
         "teamEn": "Radomka was founded in Radom in 1971 as SKF Radomka, first reached the top flight in 1980 and merged with the local university sports club in 1998.",
         "teamZh": "Radomka於1971年以SKF Radomka名義成立，1980年首度升上頂級聯賽，1998年與當地理工大學體育會合併。",
-        "visitEn": "The hall is on Struga Street in Radom, about 100 km south of Warsaw.",
-        "visitZh": "地址為Struga街63號，Radom位於華沙以南約100公里。",
+        "visitEn": "The hall stands at number 63 on Andrzej Struga Street in Radom.",
+        "visitZh": "地址為Radom市Andrzej Struga街63號。",
         "sources": [
           "https://mosir.radom.pl/2021/12/03/hala-rcs-z-pozwoleniem-na-uzytkowanie/",
           "https://media.enea.pl/pr/869262/hala-sportowo-widowiskowa-w-radomiu-z-nowa-nazwa-enea-radomskie-centrum-sportu",
@@ -5658,7 +5663,8 @@
         "sources": [
           "https://pt.wikipedia.org/wiki/Gin%C3%A1sio_de_Esportes_Engenheiro_Alberto_Jordano_Pereira_Ribeiro",
           "https://sampi.net.br/campinas/noticias/2847271/campinas/2024/07/ginasio-do-taquaral-finaliza-reforma-para-a-temporada",
-          "https://pt.wikipedia.org/wiki/Brasil_V%C3%B4lei_Clube"
+          "https://pt.wikipedia.org/wiki/Brasil_V%C3%B4lei_Clube",
+          "https://pt.wikipedia.org/wiki/Superliga_Brasileira_de_Voleibol_Masculino_de_2026%E2%80%9327_-_S%C3%A9rie_A"
         ]
       }
     },
@@ -5823,7 +5829,8 @@
           "https://www.sistemafibra.org.br/sesi/index.php?Itemid=117&id=91&option=com_content&view=article",
           "https://distritodoesporte.com/jogos-do-brasilia-volei-na-superliga-contarao-com-a-presenca-do-publico/",
           "https://pt.wikipedia.org/wiki/Bras%C3%ADlia_V%C3%B4lei_Esporte_Clube",
-          "https://pt.wikipedia.org/wiki/Taguatinga_(Distrito_Federal)"
+          "https://pt.wikipedia.org/wiki/Taguatinga_(Distrito_Federal)",
+          "https://volleybox.net/pt/ginasio-sesi-taguatinga-a53"
         ]
       }
     },
@@ -5865,7 +5872,8 @@
           "https://fluminense.com.br/noticia/superliga-26-27-informacoes-de-ingressos-para-fluminense-x-brasilia-volei",
           "https://www.hebraicario.com.br/contato/",
           "https://www.uol.com.br/esporte/ultimas-noticias/2025/10/08/fluminense-volta-ao-hebraica-em-duelo-com-o-flamengo-pelo-carioca-de-volei.htm",
-          "https://pt.wikipedia.org/wiki/Fluminense_Football_Club"
+          "https://pt.wikipedia.org/wiki/Fluminense_Football_Club",
+          "https://pt.wikipedia.org/wiki/Superliga_Brasileira_de_Voleibol_Feminino_de_2026%E2%80%9327_-_S%C3%A9rie_A"
         ]
       }
     },
@@ -5897,8 +5905,8 @@
         "historyZh": "奧薩斯庫主要的市立體育館紀念José Liberatti，他任教師與校長17年，1970至1973年擔任市長。",
         "architectureEn": "The city-owned hall stands at Rua Jubair Celestino 150 in Presidente Altino.",
         "architectureZh": "市有球館位於Presidente Altino區Jubair Celestino街150號。",
-        "momentsEn": "Admission to the public gym has been free for fans of one of Brazil's most traditional women's sides.",
-        "momentsZh": "這座公有球館曾免費開放球迷，為巴西最有傳統的女排隊伍之一加油。",
+        "momentsEn": "Its paint has changed with the team's sponsors, from navy blue and even orange to the sky blue described in 2017.",
+        "momentsZh": "外牆配色常隨球隊贊助商更換，曾漆成深藍甚至橘色，2017年時則是天藍色。",
         "teamEn": "Osasco Voleibol Clube was created in 2009 when Finasa closed its adult team, which had represented the city in the Superliga since 1996.",
         "teamZh": "奧薩斯庫排球會2009年成立，接續自1996年起代表該市角逐超級聯賽、後解散的Finasa成年隊。",
         "visitEn": "Arrive early on big match days and check the club's ticket notices before travelling from São Paulo.",
@@ -5906,7 +5914,8 @@
         "sources": [
           "https://culturaosasco.com.br/ginasio-de-esportes-prof-jose-liberatti/",
           "https://pt.wikipedia.org/wiki/Gin%C3%A1sio_Professor_Jos%C3%A9_Liberatti",
-          "https://pt.wikipedia.org/wiki/Osasco_Voleibol_Clube"
+          "https://pt.wikipedia.org/wiki/Osasco_Voleibol_Clube",
+          "https://pt.wikipedia.org/wiki/Superliga_Brasileira_de_Voleibol_Feminino_de_2026%E2%80%9327_-_S%C3%A9rie_A"
         ]
       }
     },
@@ -6228,10 +6237,10 @@
       "detail": {
         "historyEn": "Opened in October inside the Suwon sports complex, the gym staged handball at the Seoul Olympics.",
         "historyZh": "10月啟用，位於水原綜合運動場內，首爾奧運期間舉辦手球賽。",
-        "architectureEn": "The hall sits in Jowon-dong in Jangan district, at Gyeongsu-daero 893.",
-        "architectureZh": "球館位於長安區Jowon洞，地址為Gyeongsu-daero 893號。",
-        "momentsEn": "It hosted the KOVO Cup from 2010 to 2012, and earlier was home to the Samsung Thunders men's basketball team (1997-2001) and Samsung Life's women (1998-2005).",
-        "momentsZh": "2010至2012年舉辦KOVO盃；更早是職籃水原三星（1997至2001年）與三星生命女籃（1998至2005年）的主場。",
+        "architectureEn": "The hall sits in Jowon-dong in Jangan district, at Gyeongsu-daero 893; KEPCO's venue page counts 4,317 seats.",
+        "architectureZh": "球館位於長安區Jowon洞，地址為Gyeongsu-daero 893號；韓國電力球團的球館介紹列出座位4,317席。",
+        "momentsEn": "It hosted the KOVO Cup from 2010 to 2012, and earlier was home to the Samsung Thunders men's basketball team (1997-2001) and Samsung Life's women's side.",
+        "momentsZh": "2010至2012年舉辦KOVO盃；更早是職籃水原三星（1997至2001年）與三星生命女籃的主場。",
         "teamEn": "KEPCO's side traces back to 1945 and turned professional in 2008; Hyundai E&C, founded in 1977, won V-League titles in 2010-11, 2015-16 and 2023-24.",
         "teamZh": "韓國電力排球隊可追溯至1945年、2008年轉職業；現代建設1977年創隊，2010-11、2015-16與2023-24球季封王。",
         "visitEn": "Men's and women's matches share the floor, so check the KOVO calendar before you travel.",
@@ -6239,6 +6248,8 @@
         "sources": [
           "https://www.suwon.go.kr/sw-www/deptHome/dep_tour/culture03/culture03_05.jsp",
           "https://namu.wiki/w/%EC%88%98%EC%9B%90%EC%B2%B4%EC%9C%A1%EA%B4%80",
+          "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9B%90%EC%B2%B4%EC%9C%A1%EA%B4%80",
+          "https://vixtorm.kovo.co.kr/about/stadium",
           "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9B%90_%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4_%ED%9E%90%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%8A%B8",
           "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9B%90_%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5_%EB%B9%85%EC%8A%A4%ED%86%B0"
         ]

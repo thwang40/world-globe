@@ -548,8 +548,8 @@ DETAILS = {
             "Radomka於1971年以SKF Radomka名義成立，1980年首度升上頂級聯賽，1998年與當地理工大學體育會合併。",
         ),
         (
-            "The hall is on Struga Street in Radom, about 100 km south of Warsaw.",
-            "地址為Struga街63號，Radom位於華沙以南約100公里。",
+            "The hall stands at number 63 on Andrzej Struga Street in Radom.",
+            "地址為Radom市Andrzej Struga街63號。",
         ),
         (
             "https://mosir.radom.pl/2021/12/03/hala-rcs-z-pozwoleniem-na-uzytkowanie/",
