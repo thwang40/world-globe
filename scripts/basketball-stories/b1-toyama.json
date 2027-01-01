@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-toyama",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Toyama City Gymnasium (https://en.wikipedia.org/wiki/Toyama_City_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+    },
+    {
+      "text": "Capacity 4650",
+      "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+    },
+    {
+      "text": "Home: Toyama Grouses",
+      "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Toyama City Gymnasium hosts B.PREMIER basketball in Toyama.",
+      "zh": "富山市體育館位於富山，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Toyama City Gymnasium seats about 4,650 for basketball.",
+      "zh": "富山市體育館籃球賽事座位約4,650席。"
+    },
+    "moments": {
+      "en": "Toyama City Gymnasium hosts B.League regular-season games per the league schedule.",
+      "zh": "富山市體育館依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Toyama Grouses list Toyama City Gymnasium as a home venue in the B.PREMIER.",
+      "zh": "富山群馬在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Toyama.",
+      "zh": "館址在富山。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-globe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Globe_Life_Field",
+    "https://www.mlb.com/rangers/ballpark",
+    "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Rangers' previous park was barely two decades old, but Texas heat and storms kept crowds away and the club wanted a roof. Arlington voters approved public financing in November 2016, and HKS designed a successor just across the street. A pandemic wiped out the planned March 2020 debut, so the first event was a high-school graduation and the first regular-season game, a 1–0 win over Colorado, came on 24 July.",
+      "zh": "遊騎兵前一座球場啟用僅二十多年，但德州酷熱與雷雨影響票房，球團渴望一片屋頂。2016年11月阿靈頓選民通過公共籌資，由HKS在對街設計接班球場。疫情打亂原訂2020年3月的開幕計畫，首場活動成了高中畢業典禮，首場例行賽延到7月24日，以1比0擊敗落磯。"
+    },
+    "architecture": {
+      "en": "A single-panel-style roof rolls off to one side on tracks, and transparent sections keep daylight in when it is shut, though the playing surface is synthetic. Brick and arched openings outside draw on older Texas architecture, and the marked outfield distances were chosen to honor retired numbers and notable seasons in team history. The smaller, 40,300-capacity design brings upper decks closer than before.",
+      "zh": "大型屋頂沿軌道滑向一側，關閉時透光區仍能引進天光，場地則鋪設人工草皮。外觀的紅磚與拱形開口取法德州傳統建築，外野牆上的距離標示則特意呼應隊史退休背號與重要球季。容量40,300人的緊湊設計，讓上層看台比舊球場更靠近場內。"
+    },
+    "moments": {
+      "en": "All six games of the neutral-site 2020 World Series were played here, including the Dodgers' title clincher over Tampa Bay. Joe Musgrove threw the first no-hitter in Padres history in April 2021, Aaron Judge hit his American League record 62nd homer in October 2022, and Adolis García's 11th-inning walk-off won Game 1 of the 2023 World Series. The All-Star Game followed in 2024.",
+      "zh": "2020年中立場地世界大賽六場全在這裡舉行，道奇擊敗光芒封王。2021年4月Joe Musgrove投出教士隊史首場無安打比賽；2022年10月賈吉敲出第62轟，改寫美聯單季紀錄；2023年世界大賽首戰，Adolis García以第11局再見全壘打結束比賽。2024年明星賽也在此登場。"
+    },
+    "homeTeam": {
+      "en": "The franchise left Washington as the second Senators and became the Texas Rangers in 1972. Nolan Ryan, Iván Rodríguez, Michael Young and Adrián Beltré gave it stars, and consecutive pennants in 2010 and 2011 ended in heartbreak. In 2023, behind Corey Seager and manager Bruce Bochy, the Rangers finally beat Arizona for their first World Series championship.",
+      "zh": "球隊前身是第二代華盛頓參議員，1972年移居德州改名遊騎兵。Nolan Ryan、Iván Rodríguez、Michael Young與Adrián Beltré先後擔綱，2010、2011年連兩年打進世界大賽卻都心碎收場。2023年在Corey Seager與總教練Bruce Bochy帶領下擊敗響尾蛇，終於奪得隊史首冠。"
+    },
+    "visiting": {
+      "en": "Arlington has no fixed-route transit or rail at the park, so plan on driving or a rideshare, perhaps after taking the Trinity Railway Express partway from Dallas or Fort Worth. Lots are shared with an entertainment district that includes Texas Live! and AT&T Stadium, so check for same-day events. The two-foot Boomstick hot dog is meant for sharing. Ballpark tours are offered, and indoor air conditioning can feel chilly after the heat outside.",
+      "zh": "阿靈頓沒有固定路線大眾運輸，球場旁也沒有鐵路站，通常得開車或叫車；從達拉斯或沃斯堡可先搭Trinity Railway Express通勤列車再轉乘。周邊停車場與Texas Live!、AT&T體育場同屬娛樂園區，出發前留意當天是否撞期。兩英尺長的Boomstick熱狗適合分著吃。球場提供導覽，從室外高溫走進冷氣房可能會覺得涼。"
+    }
+  }
+}

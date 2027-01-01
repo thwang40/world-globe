@@ -1,0 +1,46 @@
+{
+  "stadiumId": "cba-tianjin",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tianjin_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Tianjin Arena (https://en.wikipedia.org/wiki/Tianjin_Arena)",
+      "url": "https://en.wikipedia.org/wiki/Tianjin_Arena"
+    },
+    {
+      "text": "CBA venue",
+      "url": "https://en.wikipedia.org/wiki/Tianjin_Arena"
+    },
+    {
+      "text": "Capacity 10000",
+      "url": "https://en.wikipedia.org/wiki/Tianjin_Arena"
+    },
+    {
+      "text": "Home: Tianjin Pioneers",
+      "url": "https://en.wikipedia.org/wiki/Tianjin_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Tianjin Arena hosts CBA basketball in Tianjin.",
+      "zh": "天津體育館位於天津，舉辦CBA賽事。"
+    },
+    "architecture": {
+      "en": "Tianjin Arena seats about 10,000 for basketball.",
+      "zh": "天津體育館籃球賽事座位約10,000席。"
+    },
+    "moments": {
+      "en": "Tianjin Arena hosts CBA regular-season games per the league schedule.",
+      "zh": "天津體育館依聯盟賽程舉行CBA例行賽。"
+    },
+    "homeTeam": {
+      "en": "Tianjin Pioneers list Tianjin Arena as a home venue in the CBA.",
+      "zh": "天津先行者在CBA以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Tianjin.",
+      "zh": "館址在天津。"
+    }
+  }
+}

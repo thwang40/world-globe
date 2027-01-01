@@ -1,0 +1,47 @@
+{
+  "stadiumId": "el-roig",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Roig_Arena",
+    "https://en.wikipedia.org/wiki/Valencia_Basket"
+  ],
+  "claims": [
+    {
+      "text": "Roig Arena opened on 6 September 2025 after works starting on 29 June 2020",
+      "url": "https://en.wikipedia.org/wiki/Roig_Arena"
+    },
+    {
+      "text": "Designed by ERRE and HOK with 15,600 basketball seats, 20,000 for 360-degree shows and about 1,300 parking spaces",
+      "url": "https://en.wikipedia.org/wiki/Roig_Arena"
+    },
+    {
+      "text": "Funded by Juan Roig under a 50-year concession and replacing La Fonteta",
+      "url": "https://en.wikipedia.org/wiki/Roig_Arena"
+    },
+    {
+      "text": "Valencia won the 2025-26 Liga ACB, beating Barcelona",
+      "url": "https://en.wikipedia.org/wiki/Valencia_Basket"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Juan Roig financed the arena on a former parking lot beside La Fonteta, with the facility passing to the city after a 50-year concession. It opened in September 2025 and replaced the old hall as Valencia Basket's main home.",
+      "zh": "Juan Roig出資在La Fonteta旁的舊停車場興建本館，50年特許期滿後歸市府所有。2025年9月啟用，接替舊館成為瓦倫西亞籃球隊主場。"
+    },
+    "architecture": {
+      "en": "ERRE and HOK designed a house with a maximum capacity of 20,000 for in-the-round concerts, with the basketball layout listed at 15,600. About 1,300 parking spaces come with it.",
+      "zh": "ERRE與HOK設計的場館在中央舞台演唱會時最多容納20,000人，籃球配置則標示為15,600。配套約1,300個停車位。"
+    },
+    "moments": {
+      "en": "In its first season the building saw Valencia win the 2025–26 Spanish league, beating Barcelona in the final. It is also due to host games at the 2028 European Men's Handball Championship.",
+      "zh": "啟用首季，瓦倫西亞就在總決賽擊敗巴塞隆納，奪得2025–26季西班牙聯賽冠軍。本館也將承辦2028年歐洲男子手球錦標賽。"
+    },
+    "homeTeam": {
+      "en": "Valencia Basket, owned by retail entrepreneur Juan Roig, played at the 8,500-seat Fonteta from 1987 to 2025. The move nearly doubled the room for its EuroLeague crowds.",
+      "zh": "由零售業鉅子Juan Roig擁有的瓦倫西亞籃球隊，1987至2025年以8,500席的Fonteta為家。遷館後歐洲聯賽觀眾容量幾近翻倍。"
+    },
+    "visiting": {
+      "en": "The arena is bounded by Ángel Villena, Bomber Ramón Duart and Antonio Ferrandis streets, next to La Fonteta. Use those street names for taxis and leave time if you plan to drive.",
+      "zh": "球館位於Ángel Villena、Bomber Ramón Duart與Antonio Ferrandis三條街之間，緊鄰La Fonteta。搭計程車可報街名，自駕請預留時間。"
+    }
+  }
+}

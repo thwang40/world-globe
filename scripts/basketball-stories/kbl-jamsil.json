@@ -1,0 +1,57 @@
+{
+  "stadiumId": "kbl-jamsil",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium",
+    "https://ko.wikipedia.org/wiki/잠실학생체육관",
+    "https://ko.wikipedia.org/wiki/서울_SK_나이츠",
+    "https://en.wikipedia.org/wiki/Sports_Complex_station_(Seoul)"
+  ],
+  "claims": [
+    {
+      "text": "Jamsil Students' Gymnasium was built from November 1972 to December 1976",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium"
+    },
+    {
+      "text": "It hosted boxing at the 1986 Asian Games and 1988 Olympics and wheelchair basketball at the 1988 Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium"
+    },
+    {
+      "text": "The hall has 7,117 installed seats and opened on 20 April 1977",
+      "url": "https://ko.wikipedia.org/wiki/잠실학생체육관"
+    },
+    {
+      "text": "Seoul SK Knights have used it since 2004 and Seoul Samsung Thunders joined for 2026-27",
+      "url": "https://ko.wikipedia.org/wiki/잠실학생체육관"
+    },
+    {
+      "text": "SK Knights won championship finals in 1999-2000, 2017-18 and 2021-22",
+      "url": "https://ko.wikipedia.org/wiki/서울_SK_나이츠"
+    },
+    {
+      "text": "Sports Complex station is served by Seoul Subway Lines 2 and 9",
+      "url": "https://en.wikipedia.org/wiki/Sports_Complex_station_(Seoul)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Work on the students' gymnasium ran from late 1972 to the end of 1976, and it opened to the public in April 1977. It was then folded into the Olympic build-up, hosting boxing in 1986 and 1988.",
+      "zh": "蠶室學生體育館1972年底動工、1976年底完工，1977年4月開館。其後納入奧運籌備體系，承辦1986年亞運與1988年奧運拳擊賽。"
+    },
+    "architecture": {
+      "en": "The building has a little over 7,000 installed seats, of which about 5,400 are counted for basketball crowds. It is a low, enclosed hall within the Seoul Sports Complex, beside the much larger Olympic-era venues.",
+      "zh": "館內裝設座位逾7,000席，籃球觀賽以約5,400席計。它是首爾綜合運動場內一座低矮的封閉式球館，旁邊就是規模更大的奧運場館群。"
+    },
+    "moments": {
+      "en": "Wheelchair basketball at the 1988 Paralympics was played on this floor. The hall later drew esports crowds for StarCraft competitions such as the 2012 Tving Starleague, and it hosts the annual KBL rookie draft.",
+      "zh": "1988年帕運輪椅籃球賽就在這塊場地進行。後來這裡也吸引電競觀眾，舉辦過2012年Tving Starleague等《星海爭霸》賽事，KBL年度新人選秀亦在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Seoul SK Knights moved in during 2004, and Seoul Samsung Thunders share the building for 2026–27. SK have won the championship series in 1999–2000, 2017–18 and 2021–22, while Samsung took titles in 2000–01 and 2005–06.",
+      "zh": "首爾SK騎士2004年遷入，2026–27季首爾三星雷霆也共用本館。SK在1999–2000、2017–18與2021–22季奪下總冠軍，三星則在2000–01與2005–06季封王。"
+    },
+    "visiting": {
+      "en": "Use Sports Complex station on Seoul Subway Lines 2 and 9. With two clubs sharing the floor this season, check which team is listed as host before buying, since cheering sections and ticket outlets differ.",
+      "zh": "搭首爾地鐵2號線或9號線至綜合運動場站。本季兩隊共用球場，購票前先看清楚當天的主場球隊，應援區與售票管道並不相同。"
+    }
+  }
+}

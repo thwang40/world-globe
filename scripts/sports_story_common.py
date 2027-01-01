@@ -1,0 +1,396 @@
+#!/usr/bin/env python3
+"""Validation for venue detail sections (offline, committed JSON)."""
+import json
+import re
+from collections import Counter
+from difflib import SequenceMatcher
+
+from sports_wiki_common import (
+    find_intro_capacity_mismatches,
+    polish_football_intro_zh,
+    zh_contains_simplified,
+)
+
+OPENED_YEAR_EXPLICIT = re.compile(
+    r"(?:opened|opening|built|constructed|inaugurated|completed|啟用|開幕|落成|建成)"
+    r"(?:\s+(?:in|on|as))?\s*((?:18|19|20)\d{2})|"
+    r"((?:18|19|20)\d{2})\s*年\s*(?:啟用|開幕|落成|建成)",
+    re.I,
+)
+
+
+def explicit_opening_years(sentence):
+    years = []
+    for m in OPENED_YEAR_EXPLICIT.finditer(sentence or ""):
+        y = m.group(1) or m.group(2)
+        if y:
+            years.append(int(y))
+    return years
+
+STORY_SECTION_IDS = ("history", "architecture", "moments", "homeTeam", "visiting")
+# Flat public JSON keys (NFL/NHL/baseball): historyEn/historyZh … visitEn/visitZh
+FLAT_TO_LEGACY = (
+    ("history", "history"),
+    ("architecture", "architecture"),
+    ("moments", "moments"),
+    ("team", "homeTeam"),
+    ("visit", "visiting"),
+)
+
+
+def flatten_story_sections(nested_detail):
+    """Convert authored {sections:{homeTeam:{en,zh}}} to flat detail for public JSON."""
+    sections = nested_detail.get("sections") or {}
+    flat = {"sources": list(nested_detail.get("sources") or [])}
+    for src_key, dst_key in (
+        ("history", "history"),
+        ("architecture", "architecture"),
+        ("moments", "moments"),
+        ("homeTeam", "team"),
+        ("visiting", "visit"),
+    ):
+        block = sections.get(src_key) or {}
+        flat[f"{dst_key}En"] = (block.get("en") or "").strip()
+        flat[f"{dst_key}Zh"] = (block.get("zh") or "").strip()
+    return flat
+
+
+def normalized_story_sections(detail):
+    """Support flat stadium.detail in JSON or nested sections (authoring)."""
+    if not detail:
+        return {}
+    sections = detail.get("sections")
+    if isinstance(sections, dict) and sections:
+        return sections
+    out = {}
+    for flat_key, leg_key in FLAT_TO_LEGACY:
+        en = (detail.get(f"{flat_key}En") or "").strip()
+        zh = (detail.get(f"{flat_key}Zh") or "").strip()
+        if en or zh:
+            out[leg_key] = {"en": en, "zh": zh}
+    return out
+
+STORY_ZH_MIN_CHARS = 200
+STORY_ZH_ICONIC_MIN_CHARS = 280
+
+ICONIC = {
+    "mlb-fenway",
+    "mlb-wrigley",
+    "mlb-dodger",
+    "mlb-yankee",
+    "npb-koshien",
+    "npb-tokyodome",
+    "kbo-jamsil",
+    "cpbl-taipei-dome",
+    "cpbl-intercontinental",
+    "nba-msg",
+    "nba-chase",
+    "tpbl-xinzhuang",
+    "tpbl-heping-tpbl",
+    "tpbl-taichung",
+    "el-sef",
+}
+
+WIKI_ARTIFACT_RE = re.compile(
+    r"(參考文獻|外部連結|頁面存檔|互聯網檔案館|互联网档案馆|"
+    r"References|External links|Wayback Machine|"
+    r"\[\d{1,2}\]|图片|圖片\s*參考|info,\s*pictures|"
+    r"Fenway Park info|\. \d+\s*(公尺|m|米|ft))",
+    re.I,
+)
+
+BANNED_ZH_PHRASES = re.compile(
+    r"(互聯網|互联网|讯息|信息|解决方案|部分用户|\d+\s*米(?!表)|米\s*高)",
+)
+
+# Wrong CJK for Pauian / PLG Pilots (U+748F 璏); correct sponsor glyph is U+749E 璞.
+BANNED_ZH_WRONG_PUIAN = re.compile(r"\u748f")
+
+BANNED_META_PHRASES = re.compile(
+    r"(本專案|本資料|本資料登錄|依本專案|this project|this dataset|"
+    r"in this project|in this dataset|this catalog|listed capacity is [\d,]+ for this dataset|"
+    r"listed seating capacity is|sports globe catalog|see .+ on wikipedia for location|"
+    r"請以聯盟與球隊官網為準|出發前請查球隊)",
+    re.I,
+)
+
+
+def stadium_detail(stadium):
+    return stadium.get("detail") or {}
+
+
+def detail_section_text(stadium, field_suffix):
+    sections = normalized_story_sections(stadium_detail(stadium))
+    chunks = []
+    for sid in STORY_SECTION_IDS:
+        block = sections.get(sid) or {}
+        t = block.get(field_suffix) or ""
+        if t:
+            chunks.append(t.strip())
+    return "\n".join(chunks)
+
+
+def pseudo_stadium_for_intro_checks(stadium):
+    en = detail_section_text(stadium, "en")
+    zh = detail_section_text(stadium, "zh")
+    return {
+        "id": stadium.get("id"),
+        "opened": stadium.get("opened"),
+        "openedUnknown": stadium.get("openedUnknown"),
+        "capacity": stadium.get("capacity"),
+        "capacityUnknown": stadium.get("capacityUnknown"),
+        "introEn": en,
+        "introZh": zh,
+    }
+
+
+def assert_detail_shape(stadiums, *, sport_label="stadium"):
+    errors = []
+    for rec in stadiums:
+        sid = rec["id"]
+        detail = rec.get("detail")
+        if not detail:
+            errors.append({"id": sid, "issue": "missing detail"})
+            continue
+        sources = detail.get("sources")
+        if not sources or not isinstance(sources, list) or not all(sources):
+            errors.append({"id": sid, "issue": "missing sources list"})
+        sections = normalized_story_sections(detail)
+        if not sections:
+            errors.append({"id": sid, "issue": "missing sections"})
+            continue
+        for key in STORY_SECTION_IDS:
+            block = sections.get(key)
+            if not block:
+                errors.append({"id": sid, "issue": f"missing section {key}"})
+                continue
+            for lang in ("en", "zh"):
+                t = block.get(lang)
+                if t is None or not str(t).strip():
+                    errors.append({"id": sid, "issue": f"empty {key}.{lang}"})
+    if errors:
+        raise SystemExit(
+            f"{sport_label} detail shape errors:\n"
+            + json.dumps(errors[:40], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_detail_zh_traditional(stadiums):
+    errors = []
+    for rec in stadiums:
+        detail = stadium_detail(rec)
+        sections = normalized_story_sections(detail)
+        for key in STORY_SECTION_IDS:
+            z = (sections.get(key) or {}).get("zh") or ""
+            if not z:
+                continue
+            z = polish_football_intro_zh(z)
+            if zh_contains_simplified(z):
+                errors.append({"id": rec["id"], "section": key, "issue": "simplified"})
+            if BANNED_ZH_PHRASES.search(z):
+                errors.append(
+                    {"id": rec["id"], "section": key, "sample": z[:80], "issue": "non-TW wording"}
+                )
+            if BANNED_ZH_WRONG_PUIAN.search(z):
+                errors.append(
+                    {"id": rec["id"], "section": key, "sample": z[:80], "issue": "wrong Pauian char U+748F"}
+                )
+        for key in STORY_SECTION_IDS:
+            for lang in ("en", "zh"):
+                t = (sections.get(key) or {}).get(lang) or ""
+                if BANNED_META_PHRASES.search(t):
+                    errors.append({"id": rec["id"], "section": key, "lang": lang, "issue": "meta phrase"})
+    if errors:
+        raise SystemExit(
+            "detail 繁中 validation failed:\n"
+            + json.dumps(errors[:40], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_detail_zh_length(
+    stadiums,
+    *,
+    zh_min_chars=STORY_ZH_MIN_CHARS,
+    iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS,
+    extra_iconic_ids=None,
+    min_chars_for_id=None,
+):
+    errors = []
+    iconic_set = ICONIC | set(extra_iconic_ids or [])
+    for rec in stadiums:
+        zh_all = detail_section_text(rec, "zh")
+        n = len(re.sub(r"\s", "", zh_all))
+        if min_chars_for_id:
+            needed = min_chars_for_id(rec["id"])
+        elif rec["id"] in iconic_set:
+            needed = iconic_min_chars
+        else:
+            needed = zh_min_chars
+        if n < needed:
+            label = "iconic too brief" if needed >= iconic_min_chars else "too brief"
+            errors.append({"id": rec["id"], "chars": n, "issue": label})
+    if errors:
+        raise SystemExit(
+            "detail Chinese length check failed:\n"
+            + json.dumps(errors[:30], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_detail_opened_years(stadiums):
+    errors = []
+    for rec in stadiums:
+        opened = rec.get("opened")
+        if opened is None or rec.get("openedUnknown"):
+            continue
+        detail = stadium_detail(rec)
+        sections = normalized_story_sections(detail)
+        for key in STORY_SECTION_IDS:
+            for lang in ("en", "zh"):
+                t = (sections.get(key) or {}).get(lang) or ""
+                for part in re.split(r"(?<=[.!?。！？])\s+", t.strip()):
+                    for y in explicit_opening_years(part):
+                        if y == opened:
+                            continue
+                        if abs(y - opened) <= 1:
+                            continue
+                        if re.search(
+                            r"replac|取代|former|predecessor|前身|原球場|舊球場|舊洋基|被取代|取代了|"
+                            r"首座|原址|原為|僅次於|第二悠久|甲子園球場|車站|新站|駅|station",
+                            part,
+                            re.I,
+                        ):
+                            continue
+                        errors.append(
+                            {
+                                "id": rec["id"],
+                                "section": key,
+                                "lang": lang,
+                                "year": y,
+                                "opened": opened,
+                                "sentence": part[:100],
+                            }
+                        )
+    if errors:
+        raise SystemExit(
+            "detail opening-year mismatches vs stadium.opened:\n"
+            + json.dumps(errors[:30], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_detail_capacity(stadiums):
+    errors = []
+    for rec in stadiums:
+        errors.extend(find_intro_capacity_mismatches(pseudo_stadium_for_intro_checks(rec)))
+    if errors:
+        raise SystemExit(
+            "detail capacity mismatches:\n" + json.dumps(errors[:25], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_no_wiki_artifacts(stadiums):
+    errors = []
+    for rec in stadiums:
+        detail = stadium_detail(rec)
+        sections = normalized_story_sections(detail)
+        for key in STORY_SECTION_IDS:
+            for lang in ("en", "zh"):
+                t = (sections.get(key) or {}).get(lang) or ""
+                if WIKI_ARTIFACT_RE.search(t):
+                    errors.append({"id": rec["id"], "section": key, "lang": lang})
+    if errors:
+        raise SystemExit(
+            "wiki artifacts in detail text:\n" + json.dumps(errors[:30], ensure_ascii=False, indent=2)
+        )
+
+
+def assert_section_distinct_within_venue(stadiums, threshold=0.6):
+    errors = []
+    for rec in stadiums:
+        detail = stadium_detail(rec)
+        sections = normalized_story_sections(detail)
+        for lang in ("en", "zh"):
+            texts = {
+                k: ((sections.get(k) or {}).get(lang) or "").strip()
+                for k in STORY_SECTION_IDS
+            }
+            keys = [k for k, v in texts.items() if v]
+            for i, a in enumerate(keys):
+                for b in keys[i + 1 :]:
+                    ratio = SequenceMatcher(None, texts[a], texts[b]).ratio()
+                    if texts[a] == texts[b] or ratio >= threshold:
+                        errors.append(
+                            {
+                                "id": rec["id"],
+                                "lang": lang,
+                                "a": a,
+                                "b": b,
+                                "ratio": round(ratio, 2),
+                            }
+                        )
+    if errors:
+        raise SystemExit(
+            "detail sections too similar within venue:\n"
+            + json.dumps(errors[:30], ensure_ascii=False, indent=2)
+        )
+
+
+def _normalize_sentence(s):
+    return re.sub(r"\s+", " ", s.strip())
+
+
+def assert_no_repeated_detail_sentences(stadiums, min_len=30, min_venues=3):
+    counter = Counter()
+    for rec in stadiums:
+        seen = set()
+        for lang in ("en", "zh"):
+            text = detail_section_text(rec, lang)
+            for part in re.split(r"(?<=[.!?。！？])\s+", text.strip()):
+                norm = _normalize_sentence(part)
+                if len(norm) < min_len:
+                    continue
+                if norm in seen:
+                    continue
+                seen.add(norm)
+                counter[norm] += 1
+    dupes = [(s, c) for s, c in counter.items() if c >= min_venues]
+    if dupes:
+        dupes.sort(key=lambda x: -x[1])
+        raise SystemExit(
+            "repeated detail sentences (3+ venues):\n"
+            + json.dumps(
+                [{"count": c, "sentence": s[:120]} for s, c in dupes[:15]],
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+
+
+def validate_stadium_stories(
+    stadiums,
+    *,
+    sport_label="stadium",
+    zh_min_chars=STORY_ZH_MIN_CHARS,
+    iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS,
+    section_similarity_threshold=0.6,
+    repeated_sentence_min_venues=3,
+    extra_iconic_ids=None,
+    min_chars_for_id=None,
+):
+    assert_detail_shape(stadiums, sport_label=sport_label)
+    assert_no_wiki_artifacts(stadiums)
+    assert_detail_zh_traditional(stadiums)
+    assert_detail_zh_length(
+        stadiums,
+        zh_min_chars=zh_min_chars,
+        iconic_min_chars=iconic_min_chars,
+        extra_iconic_ids=extra_iconic_ids,
+        min_chars_for_id=min_chars_for_id,
+    )
+    assert_section_distinct_within_venue(stadiums, threshold=section_similarity_threshold)
+    assert_detail_opened_years(stadiums)
+    assert_detail_capacity(stadiums)
+    assert_no_repeated_detail_sentences(stadiums, min_venues=repeated_sentence_min_venues)
+
+
+# Back-compat alias
+validate_stadium_details = validate_stadium_stories

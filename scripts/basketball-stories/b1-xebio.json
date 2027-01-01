@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-xebio",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+  ],
+  "claims": [
+    {
+      "text": "Xebio Arena Sendai (https://en.wikipedia.org/wiki/Xebio_Arena_Sendai)",
+      "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+    },
+    {
+      "text": "Capacity 5038",
+      "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+    },
+    {
+      "text": "Home: Sendai 89ers",
+      "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Xebio Arena Sendai hosts B.PREMIER basketball in Sendai.",
+      "zh": "Xebio Arena Sendai位於仙台，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Xebio Arena Sendai seats about 5,038 for basketball.",
+      "zh": "Xebio Arena Sendai籃球賽事座位約5,038席。"
+    },
+    "moments": {
+      "en": "Xebio Arena Sendai hosts B.League regular-season games per the league schedule.",
+      "zh": "Xebio Arena Sendai依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Sendai 89ers list Xebio Arena Sendai as a home venue in the B.PREMIER.",
+      "zh": "仙台89人在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Sendai.",
+      "zh": "館址在仙台。"
+    }
+  }
+}

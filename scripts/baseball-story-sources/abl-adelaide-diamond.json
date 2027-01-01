@@ -1,0 +1,18 @@
+{
+  "stadiumId": "abl-adelaide-diamond",
+  "name": "Dicolor Australia Stadium",
+  "nameZh": "Dicolor Australia Stadium",
+  "opened": 2016,
+  "capacity": 5000,
+  "wikiEn": "Diamond Sports Stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Diamond_Sports_Stadium"
+  ],
+  "en": {
+    "title": "Diamond Sports Stadium",
+    "pageid": 52705742,
+    "extract": "Diamond Sports Stadium (also known as Bennett Field at Adelaide Shores) is a 5,000 capacity baseball stadium located in West Beach, South Australia. The stadium is the venue of the Adelaide Giants who play in the Australian Baseball League. The stadium is located at Barratt Reserve on West Beach Road adjacent to the Adelaide International Airport.",
+    "url": "https://en.wikipedia.org/wiki/Diamond_Sports_Stadium"
+  },
+  "zh": null
+}

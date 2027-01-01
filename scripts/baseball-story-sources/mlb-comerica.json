@@ -1,0 +1,24 @@
+{
+  "stadiumId": "mlb-comerica",
+  "name": "Comerica Park",
+  "nameZh": "Comerica Park",
+  "opened": 2000,
+  "capacity": 41083,
+  "wikiEn": "Comerica Park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Comerica_Park",
+    "https://zh.wikipedia.org/wiki/%E8%81%AF%E4%BF%A1%E7%90%83%E5%A0%B4"
+  ],
+  "en": {
+    "title": "Comerica Park",
+    "pageid": 329195,
+    "extract": "Comerica Park is an open-air baseball stadium in Detroit, Michigan, United States. It has been the home of the Detroit Tigers of Major League Baseball (MLB) since its opening in 2000. It was built in the retro-classic style, and has a seating capacity of 41,083.\nThe stadium is slated to be renamed Fifth Third Park prior to the start of the 2027 Major League Baseball season due to Comerica Bank being acquired by Fifth Third Bank in February 2026.",
+    "url": "https://en.wikipedia.org/wiki/Comerica_Park"
+  },
+  "zh": {
+    "title": "聯信球場",
+    "pageid": 5539936,
+    "extract": "聯信球場（英語：Comerica Park）是一間位於美國密西根州底特律的棒球場，現時為MLB底特律老虎隊的主場，由聯信銀行取得冠名權。該場館是為了取代老虎體育場所興建，興建原址為底特律法學院。\n\n\n備註\n\n\n外部連結\nStadium site on tigers.com （页面存档备份，存于互联网档案馆）\nVideo review of Comerica Park with on-site footage\nComerica Park Tiger Sculptures （页面存档备份，存于互联网档案馆）",
+    "url": "https://zh.wikipedia.org/wiki/%E8%81%AF%E4%BF%A1%E7%90%83%E5%A0%B4"
+  }
+}

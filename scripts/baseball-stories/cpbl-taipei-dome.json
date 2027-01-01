@@ -1,0 +1,31 @@
+{
+  "stadiumId": "cpbl-taipei-dome",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%A4%A7%E5%B7%A8%E8%9B%8B",
+    "https://www.farglorydome.com.tw/park-detail/13__2/",
+    "https://www.wbsc.org/en/events/2024-premier12",
+    "https://www.cna.com.tw/news/aspt/202502280124.aspx"
+  ],
+  "sections": {
+    "history": {
+      "en": "Taipei Dome—officially the Farglory Dome—opened on 2 December 2023 when Wang Chen-chih threw the ceremonial first pitch after decades of stop-and-start construction beside Sun Yat-sen Memorial Hall. The fixed-roof bowl became Taiwan’s first megadome for baseball and events. Its first formal tournament was the 2023 Asian Baseball Championship: the opening game on 3 December saw Chinese Taipei beat Korea 4–0 before 16,647 fans.",
+      "zh": "臺北大巨蛋（遠雄巨蛋）歷經多年停工與法規爭議後，2023年12月2日由王貞治開出歷史性第一球，固定屋頂體育館正式啟用。首場正式賽事是隔日舉行的2023年第30屆亞洲棒球錦標賽開幕戰：中華隊在16,647名球迷見證下以4比0擊敗韓國，寫下大巨蛋歷史首勝；該屆亞錦賽期間大巨蛋亦承辦多場賽程。"
+    },
+    "architecture": {
+      "en": "The fixed roof removes rain delays that plagued Taipei’s open-air fields. Listed seating is about 40,000, making it the largest regular CPBL-capacity bowl. Sight lines rise steeply from bowl to concourse; foul territory is tight compared to outfield dimensions tuned for concerts and multi-sport use. Indoor HVAC and lighting differ sharply from day-night open stadiums—visitors notice echo, glare control, and longer entry security lines on double-headers or concert turnarounds.",
+      "zh": "固定屋頂讓少數因雨延賽的臺北場次能在室內進行。登錄容量約40,000席，是中職例行賽最大的室內場館之一。看台坡度陡，界外區相對窄，中外野尺度還要兼顧演唱會與其他活動轉場。空調、照明與回音與戶外球場完全不同；雙賽日或演唱會銜接時，入口安檢與動線通常較久。"
+    },
+    "moments": {
+      "en": "Premier12 2024 used the dome for Group B alongside Tianmu: Chinese Taipei went 4–1 at home, including a 6–3 win over Korea and the loss to Japan. The gold medal game was played in Tokyo Dome on 24 November 2024, when Chinese Taipei beat Japan 4–0 for the title—the final was not in Taipei. CPBL’s 2024 opener at the dome packed crowds for Wei Chuan versus Rakuten; the 2025 opener paired defending Taiwan Series champion Uni-Lions against the Brothers.",
+      "zh": "2024年第3屆世界棒球12強（WBSC Premier12）B組在臺北巨蛋與天母棒球場舉行，中華隊小組賽五戰四勝一敗；冠軍戰11月24日在日本東京巨蛋進行，中華隊以4比0擊敗日本奪冠，決賽不在臺北。2024年中職開幕戰味全龍對樂天桃猿在大巨蛋上演；翌季開幕戰則由衛冕台灣大賽冠軍統一獅對中信兄弟在同一球場揭曉。"
+    },
+    "homeTeam": {
+      "en": "No CPBL club owns the dome exclusively; the league schedules designated Taipei homestands per team. In 2024 there were 35 CPBL regular-season games at the dome with home dates for all six teams (e.g. Wei Chuan 10, CTBC Brothers 10, TSG Hawks 5, Uni-Lions 4, Fubon 3, Rakuten 3). CPBL later expanded dome usage to 52 regular-season games in the following season with the same six clubs hosting (Wei Chuan 16, Brothers 13, Rakuten 7, Uni-Lions 6, Fubon 6, Hawks 4 per league release).",
+      "zh": "大巨蛋無單一中職球團專屬主場，各隊依聯盟年度賽程排定「大巨蛋主場」檔期。2024年例行賽35場、六隊皆有主場：味全龍10、中信兄弟10、台鋼雄鷹5、統一獅4、富邦悍將3、樂天桃猿3（中央社報導）。隔年聯盟公布52場主場分配：味全龍16、中信兄弟13、樂天桃猿7、統一獅6、富邦悍將6、台鋼雄鷹4。"
+    },
+    "visiting": {
+      "en": "Take MRT Blue Line (Bannan) to Sun Yat-sen Memorial Hall Station; exits walk toward culture-park gates. Event-day traffic stacks on Zhongxiao East and Xinyi corridors—MRT beats taxis. Concessions mix CPBL staples with arena vendors; upper-bowl seats trade foul-ball chances for a full-roof view. Check the club’s gate map because concert load-ins can shift entry doors.",
+      "zh": "捷運板南線國父紀念館站下車，沿臺北文化體育園區指標步行入場。活動日忠孝、信義走廊車潮大，捷運通常優於開車。餐飲有職棒傳統小吃也有巨蛋型賣場；高層看台視野完整但離場較遠。演唱會佈景可能暫時改變入口，出發前看當日球隊公告閘門與座位區。"
+    }
+  }
+}

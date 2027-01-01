@@ -1,0 +1,53 @@
+{
+  "stadiumId": "cba-shenzhen",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shenzhen_Universiade_Sports_Centre",
+    "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛",
+    "https://zh.wikipedia.org/wiki/深圳体育馆",
+    "https://en.wikipedia.org/wiki/Universiade_station"
+  ],
+  "claims": [
+    {
+      "text": "Shenzhen Universiade Sports Centre in Longgang was completed in 2011 for the Summer Universiade",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Universiade_Sports_Centre"
+    },
+    {
+      "text": "The complex includes the 18,000-capacity Dayun Arena and listed Shenzhen Leopards as a tenant until 2023",
+      "url": "https://en.wikipedia.org/wiki/Shenzhen_Universiade_Sports_Centre"
+    },
+    {
+      "text": "The Leopards' 2026-27 homes are Shenzhen Gymnasium and Longhua Culture and Sports Center",
+      "url": "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛"
+    },
+    {
+      "text": "The old Shenzhen Gymnasium was demolished and rebuilt, reopening in 2024 with room for about 15,000",
+      "url": "https://zh.wikipedia.org/wiki/深圳体育馆"
+    },
+    {
+      "text": "Universiade station serves Shenzhen Metro Lines 3, 14 and 16",
+      "url": "https://en.wikipedia.org/wiki/Universiade_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Longgang campus was completed in 2011 for the Summer Universiade, with a football stadium, indoor arena and aquatics hall. The Shenzhen Leopards appear among its tenants up to 2023.",
+      "zh": "龍崗大運中心2011年為夏季世界大學運動會落成，包含主體育場、室內館與游泳館。深圳烈豹列名園區使用單位至2023年。"
+    },
+    "architecture": {
+      "en": "Club basketball layouts here are counted at about 8,000, while the full Dayun Arena can take 18,000. The neighbouring stadium holds more than 60,000, giving the campus a scale few basketball homes have had.",
+      "zh": "籃球俱樂部賽事配置約8,000席，大運中心體育館全開可達18,000人。相鄰主體育場逾6萬席，這樣的園區規模在籃球主場中少見。"
+    },
+    "moments": {
+      "en": "The campus was a centrepiece of the 2011 Universiade. In 2018 its stadium hosted an NHL preseason game between Calgary and Boston, an unusual visit for ice hockey to southern China.",
+      "zh": "這裡是2011年世大運的核心場區。2018年主體育場舉行NHL卡加利火焰對波士頓棕熊的季前賽，冰球罕見地來到華南。"
+    },
+    "homeTeam": {
+      "en": "Shenzhen Marco Polo, the Leopards, have moved on: their 2026–27 home venues are the rebuilt Shenzhen Gymnasium and the Longhua Culture and Sports Center. The club started in Dongguan in 2003 before relocating across the region.",
+      "zh": "深圳馬可波羅烈豹已轉移主場，2026–27季使用重建後的深圳體育館與龍華文體中心。球團2003年在東莞成立，之後遷至深圳。"
+    },
+    "visiting": {
+      "en": "Metro Lines 3, 14 and 16 meet at Universiade station for the Longgang campus. For a Leopards home game this season, go to Shenzhen Gymnasium or Longhua instead of this site.",
+      "zh": "深圳地鐵3、14、16號線在大運站交會，可達龍崗園區。本季要看烈豹主場，請改往深圳體育館或龍華場館。"
+    }
+  }
+}

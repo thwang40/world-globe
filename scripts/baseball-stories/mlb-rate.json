@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-rate",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rate_Field",
+    "https://www.mlb.com/whitesox/ballpark",
+    "https://zh.wikipedia.org/wiki/%E4%BF%9D%E8%AD%89%E7%8E%87%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "By the late 1980s old Comiskey Park, home since 1910, was crumbling, and the White Sox openly weighed a move to Florida. Illinois lawmakers approved funding at the last moment in 1988, and the replacement rose directly across 35th Street. It opened as a new Comiskey Park in 1991, later carried the U.S. Cellular and Guaranteed Rate names, and was shortened to Rate Field in December 2024.",
+      "zh": "1980年代末，自1910年使用至今的老科米斯基球場日益老舊，白襪一度認真考慮遷往佛羅里達。伊利諾州議會在1988年最後關頭通過經費，接替的新球場就蓋在35街對面。1991年啟用時沿用Comiskey Park之名，之後歷經U.S. Cellular Field、Guaranteed Rate Field等稱呼，2024年12月簡化為Rate Field。"
+    },
+    "architecture": {
+      "en": "It was among the last symmetrical, suburban-style designs before Camden Yards changed taste, and its steep upper deck drew complaints. Renovations from 2001 removed the top rows, added a canopy, varied the outfield fences and swapped blue seats for dark green. The pinwheel “exploding scoreboard” revives Bill Veeck’s 1960 invention. A marker in the parking lot shows where the old home plate stood. Listed capacity is 40,615.",
+      "zh": "它是金鶯公園改變審美前最後一批對稱、郊區風格的球場之一，陡峭上層看台一度飽受批評。2001年起分期整修：拆除最上層數排、加裝頂棚、把外野牆改得不那麼對稱，藍座椅換成墨綠。會放煙火的風車「爆炸計分板」延續維克1960年的點子；停車場上則標示舊球場本壘位置。登錄容量40,615人。"
+    },
+    "moments": {
+      "en": "In 2005 Paul Konerko’s grand slam and Scott Podsednik’s walk-off home run won World Series Game 2 against Houston, on the way to the franchise’s first title since 1917. Mark Buehrle threw a perfect game against Tampa Bay on July 23, 2009, saved in the ninth by DeWayne Wise’s catch above the wall. Earlier, the very first game here in April 1991 was a 16–0 loss to Detroit.",
+      "zh": "2005年世界大賽第二戰，科納可敲出滿貫砲，帕德塞尼克再以再見全壘打擊敗太空人，球隊一路拿下1917年以來首座冠軍。2009年7月23日，伯利對光芒投出完全比賽，第九局靠韋斯攀牆沒收全壘打保住紀錄。相較之下，1991年4月的本場首戰卻是0比16慘敗給老虎。"
+    },
+    "homeTeam": {
+      "en": "A charter American League club, the White Sox are the South Side’s team, with a history running from the 1906 crosstown World Series win through the 1919 Black Sox scandal to Frank Thomas and the 2005 champions. Organist traditions and the singalong “Na Na Hey Hey Kiss Him Goodbye” started on this side of town. Lifelong fans famously include Pope Leo XIV, who grew up in the Chicago area.",
+      "zh": "白襪是美國聯盟創始球隊，代表芝加哥南區，歷史橫跨1906年擊敗小熊的同城世界大賽、1919年黑襪醜聞，到法蘭克·湯瑪斯與2005年冠軍班底。看台上對客隊高唱《Na Na Hey Hey Kiss Him Goodbye》的傳統就源自南區球場。出身芝加哥地區的教宗良十四世也是著名球迷。"
+    },
+    "visiting": {
+      "en": "CTA Red Line riders get off at Sox–35th and cross the footbridge; the Green Line’s 35th–Bronzeville–IIT and Metra Rock Island’s 35th Street station are also walkable. Food is a highlight: try the elote, a grilled Polish sausage with onions, and the campfire milkshake. Lower-level seats avoid the high climb. Visit the statues on the outfield concourse, and check the team site for tours and promotion nights.",
+      "zh": "搭CTA紅線到Sox–35th站過天橋即達；綠線35th–Bronzeville–IIT站與Metra Rock Island線35th Street站也能步行前往。這裡的小吃口碑很好：墨西哥玉米杯（elote）、加洋蔥的波蘭香腸與營火奶昔都值得一試。怕爬高可選下層座位。外野通道有名將雕像可合影，導覽與主題日請查球隊官網。"
+    }
+  }
+}

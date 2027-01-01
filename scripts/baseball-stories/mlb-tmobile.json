@@ -1,0 +1,31 @@
+{
+  "stadiumId": "mlb-tmobile",
+  "sources": [
+    "https://en.wikipedia.org/wiki/T-Mobile_Park",
+    "https://www.mlb.com/mariners/ballpark",
+    "https://zh.wikipedia.org/wiki/T-Mobile%E7%90%83%E5%A0%B4",
+    "https://en.wikipedia.org/wiki/2025_American_League_Championship_Series"
+  ],
+  "sections": {
+    "history": {
+      "en": "The dim, deteriorating Kingdome had the Mariners threatening to leave, and King County voters narrowly rejected a ballpark tax in September 1995. Weeks later the team's thrilling first playoff run changed the mood, and the legislature approved another funding plan. Construction began in 1997 just south of the dome, and Safeco Field opened on 15 July 1999; T-Mobile's name arrived in 2019.",
+      "zh": "陰暗老化的Kingdome讓水手一度揚言搬走，1995年9月郡內選民又以些微差距否決球場稅。幾週後球隊首闖季後賽的熱血演出扭轉民意，州議會另行通過籌資方案。1997年在巨蛋南側動工，1999年7月15日以Safeco Field之名啟用，2019年改由T-Mobile冠名。"
+    },
+    "architecture": {
+      "en": "Rather than sealing the building, the three-piece roof acts as an umbrella that rolls over on rails from beside the railway tracks, leaving the sides open to Puget Sound air. It weighs about 22 million pounds, yet natural grass thrives with underground heating and grow lights. A home-plate chandelier made of 1,000 resin bats and views of the skyline from the upper concourse add character to the 47,929-seat park.",
+      "zh": "三片式屋頂不把球場密封，而是像一把大傘沿軌道從鐵路上方移過來，四周仍讓普吉特灣的空氣流通。屋頂重約一萬公噸，草皮靠地下加熱與補光燈照樣長得好。本壘入口上方由一千支樹脂球棒組成的吊燈，以及上層走道眺望的市區天際線，替這座47,929席的球場增色。"
+    },
+    "moments": {
+      "en": "The 2001 season brought an All-Star Game and a record-tying 116 wins. Ichiro Suzuki broke George Sisler's single-season hits record here in 2004, and Félix Hernández threw a perfect game in August 2012. In October 2025 Jorge Polanco's single in the 15th inning beat Detroit in a deciding Game 5, and Eugenio Suárez's grand slam then won Game 5 of the league championship series.",
+      "zh": "2001年這裡舉辦明星賽，水手更拿下追平紀錄的單季116勝。鈴木一朗2004年在此打破George Sisler的單季安打紀錄，Félix Hernández於2012年8月投出完全比賽。2025年10月，Jorge Polanco在第15局敲安擊敗老虎，贏下生死第五戰；接著美聯冠軍賽第五戰，Eugenio Suárez又以滿貫砲定勝負。"
+    },
+    "homeTeam": {
+      "en": "The Mariners began as a 1977 expansion team and remain the only major-league club never to play in a World Series, coming within one game in 2025. Ken Griffey Jr., Edgar Martínez, Randy Johnson and Ichiro made the franchise matter, and statues of Griffey, Martínez, Ichiro and broadcaster Dave Niehaus stand at the park. A plaza unveiled in 2026 commemorates the 2001 team.",
+      "zh": "水手1977年以擴編球隊起步，至今仍是大聯盟唯一沒打過世界大賽的球隊，2025年只差一勝。小葛瑞菲、Edgar Martínez、Randy Johnson與鈴木一朗讓這支球隊被世界看見，球場有葛瑞菲、Martínez、一朗及播音員Dave Niehaus的雕像。2026年揭幕的紀念廣場則向2001年的116勝陣容致敬。"
+    },
+    "visiting": {
+      "en": "Take Link light rail's 1 Line to Stadium station or walk from King Street Station, where Sounder and Amtrak Cascades trains arrive; train horns are part of the soundtrack. Ivar's fish and chips, garlic fries and, for the adventurous, toasted grasshoppers are well-known bites. The 'Pen beside the bullpens opens early and gets lively. Bring a jacket even with the roof closed, and check Lumen Field's schedule next door.",
+      "zh": "搭Link輕軌1號線到Stadium站，或從停靠Sounder通勤列車和Amtrak Cascades的King Street站步行前往，火車汽笛聲也是看球背景音。Ivar's炸魚薯條、大蒜薯條，以及膽大者可挑戰的炒蚱蜢都很出名。牛棚旁的The 'Pen站席區提早開放，氣氛熱鬧。即使屋頂關上仍可能偏涼，也記得查一下隔壁Lumen Field的活動時間。"
+    }
+  }
+}

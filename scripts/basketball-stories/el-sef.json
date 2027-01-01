@@ -1,0 +1,56 @@
+{
+  "stadiumId": "el-sef",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Peace_and_Friendship_Stadium",
+    "https://en.wikipedia.org/wiki/1993_EuroLeague_Final_Four",
+    "https://en.wikipedia.org/wiki/Faliro_metro_station"
+  ],
+  "claims": [
+    {
+      "text": "Opened in 1985 in Neo Faliro, Piraeus",
+      "url": "https://en.wikipedia.org/wiki/Peace_and_Friendship_Stadium"
+    },
+    {
+      "text": "Home arena of Olympiacos B.C. since 1991–92",
+      "url": "https://en.wikipedia.org/wiki/Peace_and_Friendship_Stadium"
+    },
+    {
+      "text": "Hosted 1993 FIBA European League Final Four in April 1993",
+      "url": "https://en.wikipedia.org/wiki/1993_EuroLeague_Final_Four"
+    },
+    {
+      "text": "Hosted 1987 EuroBasket",
+      "url": "https://en.wikipedia.org/wiki/Peace_and_Friendship_Stadium"
+    },
+    {
+      "text": "Athens Metro Line 1 at Neo Faliro / Faliro station beside the arena",
+      "url": "https://en.wikipedia.org/wiki/Faliro_metro_station"
+    },
+    {
+      "text": "Tram stop Stadio Irinis & Filias (SEF) on Line 7",
+      "url": "https://en.wikipedia.org/wiki/Faliro_metro_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Peace and Friendship Stadium (SEF) opened in 1985 on the Neo Faliro waterfront in Piraeus. Olympiacos B.C. have played EuroLeague and Greek League home games there since the 1991–92 season.",
+      "zh": "和平與友誼體育館（SEF）1985年在比雷埃夫斯新法利羅海濱啟用。自1991–92季起奧林匹亞科斯籃球隊以此為主場。"
+    },
+    "architecture": {
+      "en": "The indoor arena seats about 11,554 for basketball. A sealed roof covers the hardwood floor and lower ring of seats along Poseidonos Avenue.",
+      "zh": "籃球賽事座位約11,554席。封頂館體沿波塞冬大道覆蓋木地板與下層環座。"
+    },
+    "moments": {
+      "en": "The 1993 FIBA European League Final Four was played at SEF in April 1993; Limoges CSP beat Benetton Treviso in the title game. The arena also hosted EuroBasket 1987.",
+      "zh": "1993年4月歐洲聯賽四強在SEF舉行，決賽由法國Limoges CSP擊敗Benetton Treviso奪冠。館內亦辦過1987年歐洲籃球錦標賽。"
+    },
+    "homeTeam": {
+      "en": "EuroLeague side Olympiacos B.C. schedule their primary home games at Peace and Friendship Stadium.",
+      "zh": "歐洲聯賽奧林匹亞科斯籃球隊常態主場設在和平與友誼體育館。"
+    },
+    "visiting": {
+      "en": "Take Athens Metro Line 1 to Neo Faliro (Faliro) station beside the Faliro Coastal Zone complex. Athens Tram Line 7 serves the Stadio Irinis & Filias (SEF) stop linked to the metro by footbridge.",
+      "zh": "搭雅典地鐵1號線至新法利羅（Faliro）站，鄰近法利羅海濱園區。電車7號線在Stadio Irinis & Filias（SEF）站停靠，經空橋步行可換乘地鐵。歐戰夜賽建議預留換乘時間。"
+    }
+  }
+}

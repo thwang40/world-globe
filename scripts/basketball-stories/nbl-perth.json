@@ -1,0 +1,51 @@
+{
+  "stadiumId": "nbl-perth",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Perth_Arena",
+    "https://en.wikipedia.org/wiki/Perth_Wildcats"
+  ],
+  "claims": [
+    {
+      "text": "Perth Arena on Wellington Street was officially opened on 10 November 2012",
+      "url": "https://en.wikipedia.org/wiki/Perth_Arena"
+    },
+    {
+      "text": "Designed by Ashton Raggatt McDougall and Cameron Chisholm Nicol from the Eternity puzzle, with a retractable roof",
+      "url": "https://en.wikipedia.org/wiki/Perth_Arena"
+    },
+    {
+      "text": "Basketball capacity is 14,846, capped at 13,000 for NBL regular season games, and the record is 13,661 from December 2025",
+      "url": "https://en.wikipedia.org/wiki/Perth_Arena"
+    },
+    {
+      "text": "The first NBL game on 16 November 2012 drew 11,562",
+      "url": "https://en.wikipedia.org/wiki/Perth_Arena"
+    },
+    {
+      "text": "The Wildcats have won ten NBL championships",
+      "url": "https://en.wikipedia.org/wiki/Perth_Wildcats"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The arena was the first stage of the Perth City Link renewal, which sank the railway to reconnect the city centre with Northbridge. Elton John opened it in November 2012, and RAC has held the naming rights since 2018.",
+      "zh": "本館是伯斯City Link都更的第一期工程，該計畫將鐵路地下化，重新串連市中心與北橋區。2012年11月由Elton John演唱會揭幕，2018年起由RAC冠名。"
+    },
+    "architecture": {
+      "en": "Architects took their angular form from the Eternity puzzle and added a retractable roof. The full house is quoted at 15,500, basketball layouts reach 14,846, and NBL regular-season sales are capped at 13,000.",
+      "zh": "建築師以Eternity拼圖為靈感設計出稜角分明的外觀，並配置開合式屋頂。最大容量約15,500人，籃球配置可達14,846席，NBL例行賽售票上限13,000。"
+    },
+    "moments": {
+      "en": "The first NBL game in November 2012, a loss to Adelaide, drew 11,562 and set a Western Australian indoor record. The mark has since risen to 13,661, set in December 2025.",
+      "zh": "2012年11月首場NBL賽事吞敗給阿德雷德，仍以11,562人創下西澳室內賽事紀錄。如今紀錄已推升至2025年12月的13,661人。"
+    },
+    "homeTeam": {
+      "en": "The Perth Wildcats, known at home as the heart of “The Jungle”, have ten NBL championships, more than any other club. Titles in 2014, 2016, 2017, 2019 and 2020 came in the arena era.",
+      "zh": "伯斯野貓的主場素有「叢林」之稱，球隊以十座NBL冠軍居全聯盟之冠。其中2014、2016、2017、2019與2020年的冠軍都屬於新館時代。"
+    },
+    "visiting": {
+      "en": "The arena is on Wellington Street in the city centre, an easy walk from central Perth hotels and rail services. A 680-bay underground car park sits beneath the building for those who drive.",
+      "zh": "球館位於市中心Wellington Street，從市區飯店與鐵路車站步行方便。開車者可使用館下680個車位的地下停車場。"
+    }
+  }
+}

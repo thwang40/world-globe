@@ -160,10 +160,40 @@ function stadiumLeagueLabel(stadium) {
   return labels.join(zh() ? "、" : " · ") || stadium.league;
 }
 
-function sentenceHtml(text) {
+const VENUE_DETAIL_SECTIONS = [
+  ["venueHistory", "history"],
+  ["venueArchitecture", "architecture"],
+  ["venueMoments", "moments"],
+  ["venueTeamStory", "team"],
+  ["venueVisitTips", "visit"],
+];
+
+function sentenceHtml(text, idPrefix = "stadium") {
   return splitSentences(text)
-    .map((sentence, index) => `<span class="learn-sentence" data-sentence="stadium-${index}">${escapeHtml(sentence)}</span>`)
+    .map(
+      (sentence, index) =>
+        `<span class="learn-sentence" data-sentence="${escapeHtml(idPrefix)}-${index}">${escapeHtml(sentence)}</span>`,
+    )
     .join(" ");
+}
+
+function speechPartsForStadium(stadium, includeStory) {
+  const intro = zh() ? stadium.introZh : stadium.introEn;
+  const parts = splitSentences(intro).map((text, index) => ({
+    id: `stadium-${index}`,
+    section: "stadium",
+    text,
+  }));
+  const detail = stadium?.detail;
+  if (!includeStory || !detail) return parts;
+  for (const [, field] of VENUE_DETAIL_SECTIONS) {
+    const body = zh() ? detail[`${field}Zh`] : detail[`${field}En`];
+    if (!body?.trim()) continue;
+    splitSentences(body).forEach((text, index) => {
+      parts.push({ id: `story-${field}-${index}`, section: "stadium", text });
+    });
+  }
+  return parts;
 }
 
 async function loadPhoto(stadium) {
@@ -383,21 +413,13 @@ function f1FactsHtml(stadium, teams) {
   return rows.join("");
 }
 
-const VENUE_DETAIL_SECTIONS = [
-  ["venueHistory", "history"],
-  ["venueArchitecture", "architecture"],
-  ["venueMoments", "moments"],
-  ["venueTeamStory", "team"],
-  ["venueVisitTips", "visit"],
-];
-
 function venueFullStoryHtml(stadium) {
   const detail = stadium?.detail;
   if (!detail) return "";
   const blocks = VENUE_DETAIL_SECTIONS.map(([labelKey, field]) => {
     const text = zh() ? detail[`${field}Zh`] : detail[`${field}En`];
     if (!text?.trim()) return "";
-    return `<section class="sports-venue-story-section"><h3>${escapeHtml(tx(labelKey))}</h3><p>${sentenceHtml(text)}</p></section>`;
+    return `<section class="sports-venue-story-section"><h3>${escapeHtml(tx(labelKey))}</h3><p>${sentenceHtml(text, `story-${field}`)}</p></section>`;
   }).filter(Boolean);
   if (!blocks.length) return "";
   const sources = (detail.sources || []).filter(Boolean);
@@ -408,7 +430,7 @@ function venueFullStoryHtml(stadium) {
     : "";
   return `
     <details class="sports-venue-story">
-      <summary>${escapeHtml(tx("venueFullStory"))}</summary>
+      <summary><span lang="zh-Hant">詳細介紹</span> / Full story</summary>
       <div class="sports-venue-story-body">
         ${blocks.join("")}
         ${sourceList}
@@ -481,7 +503,7 @@ function detailHtml(stadium) {
         ${factsBlock}
       </dl>
       ${note ? `<p class="sports-note">${escapeHtml(note)}</p>` : ""}
-      <p>${sentenceHtml(intro)}</p>
+      <p class="sports-intro">${sentenceHtml(intro)}</p>
       ${venueFullStoryHtml(stadium)}
       <div class="learn-listen-bar" data-listen-bar hidden>
         <button type="button" data-listen-pause data-pause-label="${escapeHtml(tx("pause"))}" data-resume-label="${escapeHtml(tx("resume"))}">${escapeHtml(tx("pause"))}</button>
@@ -612,8 +634,8 @@ function bind(root) {
     const payload = data();
     const stadium = payload.stadiums.find((item) => item.id === state.selectedId);
     if (!stadium) return;
-    const intro = zh() ? stadium.introZh : stadium.introEn;
-    startLearnSpeech(splitSentences(intro).map((text, index) => ({ id: `stadium-${index}`, section: "stadium", text })));
+    const includeStory = Boolean(root.querySelector(".sports-venue-story[open]"));
+    startLearnSpeech(speechPartsForStadium(stadium, includeStory));
   });
   root.querySelector("[data-stadium-explore]")?.addEventListener("click", () => {
     const payload = data();

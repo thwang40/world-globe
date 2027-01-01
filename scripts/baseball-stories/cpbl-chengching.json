@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-chengching",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%BE%84%E6%B8%85%E6%B9%96%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.ctbctitans.com/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "Chengcing Lake Baseball Stadium opened in 1999 on the hillside above Kaohsiung’s Chengcing Lake recreation area. It became the TSG Hawks’ CPBL base when the expansion franchise chose southern Taiwan, continuing a lineage of national-team camps at the same complex. The park’s scenic backdrop differentiates it from urban bowls in Taipei or Taichung.",
+      "zh": "澄清湖棒球場1999年啟用，位在高雄澄清湖風景區山坡，視野面水。台鋼雄鷹成軍後以此為南台主場，延續園區長年國訓與業餘賽傳統。與北部都會型球場相比，湖光與丘陵是最大辨識。"
+    },
+    "architecture": {
+      "en": "Capacity is listed near 19,907 in an open bowl with a shallow outfield toward the lake breeze. Foul territory is average; humidity from the reservoir can soften fly balls on still July nights. Lighting upgrades improved batter tracking versus early metal-halide shadows.",
+      "zh": "登錄容量約19,907席，開放碗型，外野面向湖面，偶爾有涼風。界外區中等；七月靜風夜濕度會讓飛球飄。照明換裝後，打者追球比早期金鹵燈清楚。"
+    },
+    "moments": {
+      "en": "Hawks inaugural-season crowds tested southern appetite for a second CPBL anchor beside Uni-President history. Amateur national tournaments still book the diamond, occasionally overlapping pro weeks with chalked temporary logos.",
+      "zh": "雄鷹成軍首季票房，測試南臺第二支職棒支撐度。全國業餘決賽仍會包檔，與職棒週短暫共用同一草地。"
+    },
+    "homeTeam": {
+      "en": "The TSG Hawks brand their nightly show in navy and silver here, scheduling most Kaohsiung/Pingtung home dates at Chengcing while using Kaohsiung National Stadium for special events.",
+      "zh": "台鋼雄鷹以藍銀主視覺在這裡打造夜間秀，多半南部主場排澄清湖，特殊大場才移師高雄國家體育場。"
+    },
+    "visiting": {
+      "en": "From Kaohsiung MRT Red Line, use World Games / Zuoying cluster then city buses or taxis up Niaosong hills toward Chengcing Lake gates—confirm match-day routes because hillside roads narrow. Lakeside parking exists but fills on Saturday fireworks. Third-base concourse catches lake sunset; bring insect repellent in summer dusk.",
+      "zh": "高雄捷運紅線可至世運／左營一帶，再轉公車或計程車上鳥松山坡往澄清湖入口；賽前先查球隊疏運，山路較窄。湖邊停車周六煙火賽易滿。三壘走廊可看湖面夕陽；夏季傍晚建議防蚊。"
+    }
+  }
+}

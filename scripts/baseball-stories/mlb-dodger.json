@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-dodger",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dodger_Stadium",
+    "https://www.mlb.com/dodgers/ballpark",
+    "https://zh.wikipedia.org/wiki/%E9%81%93%E5%A5%87%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Walter O’Malley failed to get the Brooklyn site he wanted and brought the Dodgers west for 1958, playing in the Coliseum while a new park rose in Chavez Ravine. The land had been cleared for a public housing project that was later abandoned, uprooting a largely Mexican American community whose story is still part of the place. Privately financed, the stadium opened in April 1962. It added the sponsor title Uniqlo Field at Dodger Stadium in 2026.",
+      "zh": "歐馬利在布魯克林爭不到理想用地，1958年率道奇西遷，先借洛杉磯紀念體育場，同時在查維茲峽谷蓋新家。這塊地原為後來取消的公共住宅計畫而清空，以墨西哥裔為主的社區被迫遷離，這段歷史至今仍與球場緊密相連。球場以民間資金興建，1962年4月啟用；2026年起加掛贊助名稱Uniqlo Field at Dodger Stadium。"
+    },
+    "architecture": {
+      "en": "Terraced parking lets fans enter near their seat level. Wavy pavilion roofs, hexagonal video boards and pastel tiers of yellow, orange, turquoise and blue preserve a space-age mood, with the San Gabriel Mountains beyond center. Renovations led by Janet Marie Smith added a center-field plaza with statues of Jackie Robinson and Sandy Koufax. A permit caps seating at 56,000, the largest capacity in the majors.",
+      "zh": "階梯式停車場讓觀眾從接近自己座位的樓層進場。外野看台的波浪屋頂、六角形大螢幕與黃、橘、藍綠、天藍的層層座椅保留太空時代風情，中外野遠方是聖蓋博山脈。珍妮特·瑪麗·史密斯主導的翻修增建中外野廣場，立有傑基·羅賓森與柯法斯銅像。依開發許可座位上限56,000席，為大聯盟最大。"
+    },
+    "moments": {
+      "en": "Sandy Koufax struck out 14 Cubs in a perfect game on September 9, 1965. In 1988 an injured Kirk Gibson limped up and homered off Dennis Eckersley to win World Series Game 1. Freddie Freeman ended Game 1 of the 2024 Series with a walk-off grand slam, then won an 18-inning Game 3 in 2025 with another walk-off, a night Shohei Ohtani had two homers and two doubles.",
+      "zh": "1965年9月9日柯法斯對小熊投出14次三振的完全比賽。1988年帶傷的吉布森跛著上場代打，從艾克斯利手中轟出世界大賽首戰再見全壘打。2024年世界大賽第一戰，弗里曼敲出再見滿貫砲；2025年第三戰激戰18局，他再以再見彈收尾，當晚大谷翔平貢獻兩轟兩二安。"
+    },
+    "homeTeam": {
+      "en": "The Dodgers carry Brooklyn’s legacy of Robinson breaking the color line into a Los Angeles identity shaped by Vin Scully’s 67 seasons of broadcasts, Fernando Valenzuela’s 1981 Fernandomania and Hideo Nomo’s 1995 arrival. Its nine championships, one from Brooklyn and eight from Los Angeles, include back-to-back crowns in 2024 and 2025. With Ohtani, Yoshinobu Yamamoto and Mookie Betts, it is now one of the most watched clubs in Asia.",
+      "zh": "道奇承襲布魯克林時代羅賓森打破膚色藩籬的傳承，在洛杉磯又由播音傳奇史考利67季的聲音、1981年瓦倫祖拉的「費南多狂熱」與1995年野茂英雄的到來塑造出新認同。隊史九座世界冠軍中，一座來自布魯克林、八座在洛杉磯，包括2024與2025年的二連霸。大谷翔平、山本由伸與貝茲讓它成為亞洲最受矚目的球隊之一。"
+    },
+    "visiting": {
+      "en": "Take the Dodger Stadium Express from Union Station, free with a game ticket and helped by a bus lane on Sunset; Chinatown station is the closest rail stop but means an uphill walk of about a mile. Arrive early to see the plaza statues, then order a Dodger Dog. Field-level gates and seating tiers do not all connect, so use the entrance on your ticket. Bring sunscreen for day games and a layer for nights. Daily tours are popular with visitors.",
+      "zh": "從Union Station搭Dodger Stadium Express接駁公車，持當日球票免費，Sunset大道設有公車專用道；最近的捷運站是Chinatown站，但得爬坡走約1.6公里。早點到看廣場銅像，再來一份招牌Dodger Dog。各層看台未必互通，請依票面指定入口進場。日場防曬、夜場帶外套；球場導覽相當熱門，建議預訂。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-angel",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Angel_Stadium",
+    "https://www.mlb.com/angels/ballpark",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%BD%BF%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Gene Autry’s expansion Angels spent their early years borrowing other people’s ground, first Los Angeles’s minor-league Wrigley Field and then Dodger Stadium. Anaheim offered farmland near Disneyland, and the team moved south for 1966. In 1980 the stands were enclosed to host the NFL Rams, hiding the mountain view; after the Rams left, a Disney-era rebuild in the late 1990s restored a baseball-only park.",
+      "zh": "「歌唱牛仔」金·奧崔的擴編天使隊早年寄人籬下，先借洛杉磯小聯盟的Wrigley Field，再租道奇球場。安那罕提供鄰近迪士尼樂園的農地，球隊1966年南遷。1980年為迎接NFL公羊隊把看台圍成封閉碗型，遮住了山景；公羊離開後，迪士尼主導的1990年代末翻修才讓它回歸棒球專用。"
+    },
+    "architecture": {
+      "en": "The 230-foot “Big A,” once the scoreboard support in left field, now stands out by the freeway with its halo. Inside, the California Spectacular sends geysers and a waterfall down an artificial rock hillside beyond left-center after home runs and wins. A tall scoreboard wall in right and open outfield views replaced the football bleachers. Two giant caps flank the main entrance. Listed capacity is 45,517.",
+      "zh": "高約70公尺的「大A」原是左外野計分板支架，如今帶著光環矗立在高速公路旁。場內左中外野後方的「加州奇景」假山，在全壘打或勝利時噴出水柱、瀑布奔流。拆掉美式足球看台後，右外野改為高牆計分板，外野視野重新打開。正門兩側有超大球帽。容量45,517人。"
+    },
+    "moments": {
+      "en": "The 1967 All-Star Game ran 15 innings before Tony Pérez’s homer decided it. Down 5–0 in Game 6 of the 2002 World Series, the Angels rallied behind Scott Spiezio’s three-run shot and Troy Glaus’s double, then won Game 7 for their first title. On July 12, 2019, in the first home game after Tyler Skaggs’s death, Taylor Cole and Félix Peña combined on a no-hitter with every player wearing his number.",
+      "zh": "1967年明星賽鏖戰15局，靠裴瑞茲的全壘打分出勝負。2002年世界大賽第六戰落後0比5，史皮齊歐三分砲與葛勞斯二壘安打掀起大逆轉，第七戰再勝，奪下隊史首冠。2019年7月12日，投手史凱格斯驟逝後的首場主場比賽，全隊穿上他的背號，柯爾與佩尼亞聯手投出無安打比賽。"
+    },
+    "homeTeam": {
+      "en": "Through name changes from California to Anaheim to Los Angeles Angels, this has stayed the Orange County team. Nolan Ryan struck fear here in the 1970s, Rod Carew and Reggie Jackson reached milestones, and Tim Salmon anchored the title era. Mike Trout’s three MVP seasons and Shohei Ohtani’s two-way brilliance from 2018 to 2023 made the park a destination for fans from Japan and Taiwan alike.",
+      "zh": "隊名從加州天使、安那罕天使到洛杉磯天使幾度更換，始終是橘郡的球隊。1970年代諾蘭·萊恩威震全場，卡魯與雷吉·傑克森在此締造里程碑，沙門撐起冠軍世代。楚奧特的三座MVP與大谷翔平2018至2023年的投打二刀流，讓這裡成為台、日球迷朝聖地。"
+    },
+    "visiting": {
+      "en": "Metrolink’s Orange County Line and Amtrak’s Pacific Surfliner stop at ARTIC, across the freeway; walk in through the Douglass Road side. It pairs easily with Disneyland, a few miles west, and Honda Center next door. Days are warm but evenings cool off. Mexican food and churros are easy picks. Infield view level gives value, and right-field pavilion fans chase homers. Check the Angels site for ballpark tours.",
+      "zh": "搭Metrolink橘郡線或Amtrak太平洋衝浪號到ARTIC轉運站，跨過高速公路後由Douglass Road側步行入場。可順遊西邊幾公里的迪士尼樂園，隔壁就是Honda Center。白天溫暖、入夜轉涼。墨西哥小吃與吉拿棒是方便選擇。內野上層票價親民，右外野看台適合追全壘打；球場導覽請查官網。"
+    }
+  }
+}

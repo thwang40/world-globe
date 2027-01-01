@@ -1,0 +1,51 @@
+{
+  "stadiumId": "el-buesa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fernando_Buesa_Arena",
+    "https://en.wikipedia.org/wiki/2019_EuroLeague_Final_Four"
+  ],
+  "claims": [
+    {
+      "text": "Fernando Buesa Arena in Vitoria-Gasteiz is the home of Saski Baskonia",
+      "url": "https://en.wikipedia.org/wiki/Fernando_Buesa_Arena"
+    },
+    {
+      "text": "Expansion from 9,923 to 15,504 seats ran from March 2011 to April 2012",
+      "url": "https://en.wikipedia.org/wiki/Fernando_Buesa_Arena"
+    },
+    {
+      "text": "A record 15,544 attended Baskonia v Real Madrid on 3 January 2016",
+      "url": "https://en.wikipedia.org/wiki/Fernando_Buesa_Arena"
+    },
+    {
+      "text": "It hosted the 1996 European Cup Final won by Baskonia",
+      "url": "https://en.wikipedia.org/wiki/Fernando_Buesa_Arena"
+    },
+    {
+      "text": "CSKA Moscow won the 2019 EuroLeague Final Four there",
+      "url": "https://en.wikipedia.org/wiki/2019_EuroLeague_Final_Four"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Baskonia moved into the new hall in 1991, then known as the Pabellón Araba, and its growth has tracked the club's rise. The biggest step was a 2011–12 enlargement that enlarged the house by more than half.",
+      "zh": "巴斯克尼亞1991年遷入當時稱為Pabellón Araba的新館，場館成長與球隊崛起同步。最大一步是2012年完成的擴建，讓規模擴大超過一半。"
+    },
+    "architecture": {
+      "en": "The 2011–12 works raised capacity from 9,923 to 15,504, and the basketball figure now stands at 15,716. That is a remarkable house for a city of Vitoria's size.",
+      "zh": "2011–12年工程將容量由9,923提升至15,504，目前籃球容量為15,716。以維多利亞的城市規模而言相當驚人。"
+    },
+    "moments": {
+      "en": "Baskonia won the 1996 European Cup on home ground. The 2019 EuroLeague Final Four brought CSKA Moscow the title here, and a league game with Real Madrid in January 2016 drew a record 15,544.",
+      "zh": "1996年歐洲盃決賽，巴斯克尼亞在主場封王。2019年歐洲聯賽四強在此由莫斯科中央陸軍奪冠，2016年1月對皇馬的聯賽則以15,544人創紀錄。"
+    },
+    "homeTeam": {
+      "en": "Saski Baskonia began as a multisport club's basketball section in 1959 and grew into a EuroLeague fixture. The team won the Spanish league in 2020, ten years after its previous one.",
+      "zh": "巴斯克尼亞1959年以綜合體育會籃球部起步，成長為歐洲聯賽常客。2020年拿下西班牙聯賽冠軍，距上一座整整十年。"
+    },
+    "visiting": {
+      "en": "The arena is in the Basque capital, Vitoria-Gasteiz, on the edge of the city rather than in the old quarter. Leave time to get out from the centre and enjoy pintxos in the medieval streets before heading over.",
+      "zh": "球館位於巴斯克首府維多利亞市郊而非老城區。可先在中世紀街道享用pintxos小點，再預留時間前往球場。"
+    }
+  }
+}

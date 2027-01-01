@@ -1,0 +1,67 @@
+{
+  "stadiumId": "nba-spectrum",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spectrum_Center",
+    "https://en.wikipedia.org/wiki/Kemba_Walker",
+    "https://en.wikipedia.org/wiki/Charlotte_Hornets",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Charlotte_Hornets_season",
+    "https://en.wikipedia.org/wiki/Charlotte_Transportation_Center",
+    "https://en.wikipedia.org/wiki/Michael_Jordan"
+  ],
+  "claims": [
+    {
+      "text": "Opened October 2005 as Charlotte Bobcats Arena at $265 million after a 2001 referendum failed; renamed Time Warner Cable Arena 2008 and Spectrum Center 2016; city owned",
+      "url": "https://en.wikipedia.org/wiki/Spectrum_Center"
+    },
+    {
+      "text": "Uptown arena with large outdoor plaza and open concourses; 2016 scoreboard with hive motif",
+      "url": "https://en.wikipedia.org/wiki/Spectrum_Center"
+    },
+    {
+      "text": "16 March 2018 UMBC beat top seed Virginia 74-54, first 16 over 1 upset",
+      "url": "https://en.wikipedia.org/wiki/Spectrum_Center"
+    },
+    {
+      "text": "Hosted 2019 NBA All-Star Game and 2012 Democratic National Convention",
+      "url": "https://en.wikipedia.org/wiki/Spectrum_Center"
+    },
+    {
+      "text": "Kemba Walker scored a franchise-record 60 on 17 November 2018",
+      "url": "https://en.wikipedia.org/wiki/Kemba_Walker"
+    },
+    {
+      "text": "Franchise began as Bobcats in 2004 and took Hornets name in 2014",
+      "url": "https://en.wikipedia.org/wiki/Charlotte_Hornets"
+    },
+    {
+      "text": "LaMelo Ball traded to Minnesota on 10 July 2026",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Charlotte_Hornets_season"
+    },
+    {
+      "text": "Charlotte Transportation Center/Arena connects Lynx Blue Line, CityLynx Gold Line and CATS buses near Spectrum Center",
+      "url": "https://en.wikipedia.org/wiki/Charlotte_Transportation_Center"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The original Hornets wanted a new Uptown arena, but voters rejected a referendum in 2001 and the team left for New Orleans. City leaders approved a building without another public vote, and the expansion Bobcats moved in when it opened in October 2005. Naming rights brought the Time Warner Cable Arena name in 2008 and Spectrum Center in 2016.",
+      "zh": "第一代黃蜂想在市中心蓋新館，2001年公投被否決，球隊隨後遷往紐奧良。市政府改以免公投方式通過興建，擴編球隊山貓在2005年10月入主。2008年冠名為Time Warner Cable Arena，2016年改為Spectrum Center。"
+    },
+    "architecture": {
+      "en": "The city-owned arena was designed as a community gathering place, with a large outdoor plaza and open concourses filled with artwork. A major scoreboard replacement in 2016 worked a hive pattern into the frame as a nod to the returning Hornets identity. The Hornets are now the only permanent tenant.",
+      "zh": "市府持有的球館以社區聚會空間為理念，戶外大廣場與開放式走道搭配藝術品。2016年更換的新記分板把蜂巢圖案融入框架，呼應重回的黃蜂形象。目前黃蜂是唯一常駐租戶。"
+    },
+    "moments": {
+      "en": "On 16 March 2018 UMBC stunned Virginia 74–54 here, the first time a No. 16 seed beat a No. 1 in the men’s NCAA tournament. Kemba Walker poured in a franchise-record 60 points that November. The NBA All-Star Game followed in February 2019, after the league had moved the 2017 edition elsewhere over a state law.",
+      "zh": "2018年3月16日，UMBC以74比54爆冷擊敗維吉尼亞大學，是NCAA男籃史上首次第16種子打敗第1種子。同年11月肯巴·華克狂砍隊史紀錄的60分。2019年2月NBA明星賽到訪，聯盟先前曾因州法把2017年明星賽移走。"
+    },
+    "homeTeam": {
+      "en": "The Charlotte Hornets reclaimed their old name in 2014, ten years after the franchise started life as the Bobcats. Michael Jordan held a controlling stake from 2010 to 2023. The club entered a new phase after trading LaMelo Ball to Minnesota in July 2026.",
+      "zh": "夏洛特黃蜂2014年取回舊名，距以山貓之名成軍正好十年。喬丹在2010至2023年間是控股老闆。2026年7月把拉麥羅·鮑爾交易到灰狼後，球隊進入新階段。"
+    },
+    "visiting": {
+      "en": "The Charlotte Transportation Center next door brings together the LYNX Blue Line light rail, the CityLynx Gold Line streetcar and the main city bus hub. The stop is signed CTC/Arena, and the arena’s outdoor plaza is a short walk from the platforms.",
+      "zh": "隔壁的Charlotte Transportation Center匯集LYNX藍線輕軌、CityLynx金線路面電車與市公車總站，車站標示為CTC/Arena。下車走幾步就是球館的戶外廣場。"
+    }
+  }
+}

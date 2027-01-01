@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-shiga",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Shiga Daihatsu Arena (https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena)",
+      "url": "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+    },
+    {
+      "text": "Capacity 5000",
+      "url": "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+    },
+    {
+      "text": "Home: Shiga Lakes",
+      "url": "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Shiga Daihatsu Arena hosts B.PREMIER basketball in Otsu.",
+      "zh": "滋賀大和艇場館位於大津，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Shiga Daihatsu Arena seats about 5,000 for basketball.",
+      "zh": "滋賀大和艇場館籃球賽事座位約5,000席。"
+    },
+    "moments": {
+      "en": "Shiga Daihatsu Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "滋賀大和艇場館依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Shiga Lakes list Shiga Daihatsu Arena as a home venue in the B.PREMIER.",
+      "zh": "滋賀湖在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Otsu.",
+      "zh": "館址在大津。"
+    }
+  }
+}

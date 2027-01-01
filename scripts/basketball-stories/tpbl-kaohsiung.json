@@ -1,0 +1,47 @@
+{
+  "stadiumId": "tpbl-kaohsiung",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B7%A8%E8%9B%8B",
+    "https://aquas.tpbl.basketball/about"
+  ],
+  "claims": [
+    {
+      "text": "2008年啟用",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B7%A8%E8%9B%8B"
+    },
+    {
+      "text": "容量15,000",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B7%A8%E8%9B%8B"
+    },
+    {
+      "text": "高雄全家海神主場為高雄巨蛋",
+      "url": "https://aquas.tpbl.basketball/about"
+    },
+    {
+      "text": "捷運紅線高雄巨蛋站",
+      "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E5%B7%A8%E8%9B%8B"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kaohsiung Arena opened in 2008 as a domed multipurpose hall in Kaohsiung. The TPBL Kaohsiung Aquas list it as their home venue.",
+      "zh": "高雄巨蛋2008年在高雄啟用，為圓頂多功能館。TPBL高雄全家海神以此為主場。"
+    },
+    "architecture": {
+      "en": "The building seats about 15,000 for arena events with a column-free dome over the floor.",
+      "zh": "館體約15,000席，圓頂覆蓋場地中央。"
+    },
+    "moments": {
+      "en": "International basketball invitations and concert tours share the calendar with TPBL dates.",
+      "zh": "國際籃球邀請賽與演唱會與TPBL賽程共用檔期。"
+    },
+    "homeTeam": {
+      "en": "TPBL lists the Kaohsiung Aquas with Kaohsiung Arena as their home court.",
+      "zh": "TPBL高雄全家海神官方列高雄巨蛋為主場館。"
+    },
+    "visiting": {
+      "en": "Take Kaohsiung MRT Red Line to Kaohsiung Arena Station and follow signed exits to the dome.",
+      "zh": "搭高雄捷運紅線至高雄巨蛋站，依指標步行入館。"
+    }
+  }
+}

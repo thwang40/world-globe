@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-kyoto",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Kyoto City Gymnasium (https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+    },
+    {
+      "text": "Capacity 4000",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+    },
+    {
+      "text": "Home: Kyoto Hannaryz",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kyoto City Gymnasium hosts B.PREMIER basketball in Kyoto.",
+      "zh": "京都市體育館位於京都，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Kyoto City Gymnasium seats about 4,000 for basketball.",
+      "zh": "京都市體育館籃球賽事座位約4,000席。"
+    },
+    "moments": {
+      "en": "Kyoto City Gymnasium hosts B.League regular-season games per the league schedule.",
+      "zh": "京都市體育館依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Kyoto Hannaryz list Kyoto City Gymnasium as a home venue in the B.PREMIER.",
+      "zh": "京都漢陽在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Kyoto.",
+      "zh": "館址在京都。"
+    }
+  }
+}

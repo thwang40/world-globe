@@ -1,0 +1,51 @@
+{
+  "stadiumId": "el-zalgiris-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Žalgirio_Arena",
+    "https://en.wikipedia.org/wiki/BC_Žalgiris"
+  ],
+  "claims": [
+    {
+      "text": "Žalgirio Arena on Nemunas Island opened on 18 August 2011 with Lithuania v Spain",
+      "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
+    },
+    {
+      "text": "Chief architect Eugenijus Miliūnas, nine-cornered shape, glass façade and basketball capacity of 15,415",
+      "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
+    },
+    {
+      "text": "It hosted the EuroBasket 2011 finals and the 2023 EuroLeague Final Four",
+      "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
+    },
+    {
+      "text": "In 2015 it received BREEAM In-Use certification and added a 500 kW solar plant in 2022",
+      "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
+    },
+    {
+      "text": "Žalgiris have played there since 2011-12 and won the 1999 EuroLeague",
+      "url": "https://en.wikipedia.org/wiki/BC_Žalgiris"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kaunas built the arena between 2008 and 2011 to succeed the historic Kaunas Sports Hall and to stage EuroBasket. It opened in August 2011 with Lithuania playing Spain.",
+      "zh": "考納斯2008至2011年興建本館，接棒歷史悠久的考納斯體育館並迎接歐錦賽。2011年8月以立陶宛對西班牙揭幕。"
+    },
+    "architecture": {
+      "en": "Eugenijus Miliūnas gave the building nine corners, a highly transparent glass skin and a section of pre-rusted metal. Basketball capacity is counted at 15,688, with 15,415 also widely quoted, making it the largest arena in the Baltics.",
+      "zh": "Eugenijus Miliūnas設計出九角外形、高透光玻璃帷幕與一段預鏽金屬牆。籃球容量以15,688計，亦常見15,415的數字，是波羅的海地區最大球館。"
+    },
+    "moments": {
+      "en": "EuroBasket 2011's finals were played here. Twelve years later Kaunas welcomed the 2023 EuroLeague Final Four, where Real Madrid beat Olympiacos for the title.",
+      "zh": "2011年歐錦賽決賽階段在此進行。十二年後考納斯迎來2023年歐洲聯賽四強，皇家馬德里在此擊敗奧林匹亞科斯奪冠。"
+    },
+    "homeTeam": {
+      "en": "Žalgiris, European champions in 1999 and a pillar of Lithuanian identity, have played here since 2011–12. The club repeatedly led the EuroLeague in average attendance in the arena's first decade.",
+      "zh": "1999年歐洲冠軍Žalgiris是立陶宛國族認同的象徵，自2011–12季起以此為主場。新館頭十年，球隊多次高居歐洲聯賽場均觀眾之冠。"
+    },
+    "visiting": {
+      "en": "The arena sits on Nemunas Island beside Kaunas New Town, within walking distance of Laisvės Avenue across the river. The Science Island centre next door makes a good stop before tip-off.",
+      "zh": "球館位於緊鄰考納斯新城的涅曼河島上，從Laisvės大道過河步行可達。隔壁的科學島中心適合賽前順遊。"
+    }
+  }
+}

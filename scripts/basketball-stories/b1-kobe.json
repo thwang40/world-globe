@@ -1,0 +1,52 @@
+{
+  "stadiumId": "b1-kobe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/World_Memorial_Hall",
+    "https://ja.wikipedia.org/wiki/ワールド記念ホール",
+    "https://ja.wikipedia.org/wiki/神戸ストークス"
+  ],
+  "claims": [
+    {
+      "text": "World Memorial Hall on Port Island holds up to 8,000",
+      "url": "https://en.wikipedia.org/wiki/World_Memorial_Hall"
+    },
+    {
+      "text": "It was completed in 1984 using the Pantadome construction method, with a weathering-steel roof, and was used for the 1985 Universiade",
+      "url": "https://ja.wikipedia.org/wiki/ワールド記念ホール"
+    },
+    {
+      "text": "It hosted the 1991 Asian Basketball Championship",
+      "url": "https://en.wikipedia.org/wiki/World_Memorial_Hall"
+    },
+    {
+      "text": "Kobe Storks opened their new home GLION ARENA KOBE in April 2025",
+      "url": "https://ja.wikipedia.org/wiki/神戸ストークス"
+    },
+    {
+      "text": "It is three minutes on foot from Shimin Hiroba station on the Port Liner",
+      "url": "https://ja.wikipedia.org/wiki/ワールド記念ホール"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kobe City put up the hall on Port Island in 1984 with a large donation from the apparel company World, which gave it its name. It served the 1985 Kobe Universiade and later staged Kobe Storks games.",
+      "zh": "神戶市1984年在港灣人工島建館，服飾公司World捐款甚鉅，館名由此而來。它是1985年神戶世大運場地，後來也舉辦神戶鸛的比賽。"
+    },
+    "architecture": {
+      "en": "It was the first building in the world raised with the Pantadome method, in which the dome is assembled low and then pushed up into place. The weathering-steel roof has aged to a brick red, above a house of up to 8,000.",
+      "zh": "它是全球首座採用Panta Dome工法的建築，圓頂先在低處組裝再頂升就位。耐候鋼屋頂歷經歲月轉為磚紅色，下方最多容納8,000人。"
+    },
+    "moments": {
+      "en": "The 1991 Asian Basketball Championship was played here. Away from sport, it is a familiar stop on arena concert tours and has hosted New Japan Pro-Wrestling's September show since 2012.",
+      "zh": "1991年亞洲男籃錦標賽在此舉行。體育之外，它是巡迴演唱會常客，2012年起也承辦新日本職業摔角的九月大會。"
+    },
+    "homeTeam": {
+      "en": "The Kobe Storks, who used this hall among their venues, moved into GLION ARENA KOBE on the waterfront in April 2025. The memorial hall is now part of the club's backstory rather than its current home.",
+      "zh": "神戶鸛曾把本館列為比賽場地之一，2025年4月遷入海濱的GLION ARENA KOBE。紀念館如今屬於球隊的過往，而非現主場。"
+    },
+    "visiting": {
+      "en": "Ride the Port Liner to Shimin Hiroba station and walk about three minutes. For a current Storks game, go to GLION ARENA KOBE at the Shinko No. 2 pier instead.",
+      "zh": "搭Port Liner至市民廣場站步行約3分鐘。若要看現在的神戶鸛主場，請改往新港第二突堤的GLION ARENA KOBE。"
+    }
+  }
+}

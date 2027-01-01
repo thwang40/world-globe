@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-comerica",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Comerica_Park",
+    "https://www.mlb.com/tigers/ballpark",
+    "https://zh.wikipedia.org/wiki/%E8%81%AF%E4%BF%A1%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Tigers had played at the corner of Michigan and Trumbull since the 1890s, and leaving beloved Tiger Stadium was painful. The replacement was planned as part of a downtown revival, on the former Detroit College of Law site next to the football dome Ford Field. It opened in April 2000 on a 36-degree afternoon. Comerica Bank held the naming rights from the start; after its takeover by Fifth Third, the park was slated to become Fifth Third Park for 2027.",
+      "zh": "老虎自1890年代起就在Michigan與Trumbull街口打球，告別深受懷念的老虎球場並不容易。新球場是市中心復興計畫的一環，蓋在底特律法學院原址，緊鄰室內美式足球場Ford Field。2000年4月在攝氏約2度的寒冷午後啟用。Comerica銀行自始取得冠名權，被Fifth Third併購後，球場預定2027年起改稱Fifth Third Park。"
+    },
+    "architecture": {
+      "en": "Giant tiger sculptures guard the gates and prowl atop the left-field scoreboard, their eyes lighting after home runs. A carousel and a baseball-car Ferris wheel make the concourse feel like a fair, and a large fountain plays behind center. The outfield was built cavernous, then left field was pulled in for 2003 and center adjusted in 2023. The open bowl frames the downtown towers, with a listed capacity of 41,083.",
+      "zh": "巨大的老虎雕像鎮守入口、盤踞左外野計分板上方，全壘打時雙眼發亮。旋轉木馬與棒球造型車廂的摩天輪讓通道像遊樂園，中外野後方還有大型噴泉。最初外野極為寬廣，2003年拉近左外野、2023年再調整中外野。開放式看台正好框住市中心高樓，容量41,083人。"
+    },
+    "moments": {
+      "en": "Magglio Ordóñez’s three-run walk-off homer completed a 2006 ALCS sweep of Oakland and sent Detroit to the World Series. Justin Verlander threw the park’s first no-hitter in 2007. In June 2010 Armando Galarraga lost a perfect game to a missed call on what should have been the last out, then answered with remarkable grace. Miguel Cabrera singled for his 3,000th hit on April 23, 2022.",
+      "zh": "2006年美聯冠軍賽，歐多涅茲的再見三分砲橫掃運動家，送老虎重返世界大賽。2007年韋蘭德投出本場首場無安打比賽。2010年6月加拉拉加的完全比賽因最後一個出局數遭誤判而破局，他的大度反應傳為佳話。2022年4月23日，卡布雷拉敲安達成生涯3,000安打。"
+    },
+    "homeTeam": {
+      "en": "A charter American League franchise, Detroit claims four World Series titles, in 1935, 1945, 1968 and 1984. Ty Cobb, Hank Greenberg and Al Kaline are the pillars of that story, and radio voice Ernie Harwell narrated it for decades; statues and name walls here honor them. Cabrera’s 2012 Triple Crown and Tarik Skubal’s back-to-back Cy Young Awards added newer chapters for fans wearing the Old English D.",
+      "zh": "老虎是美聯創始球隊，在1935、1945、1968、1984年四度奪得世界冠軍。柯布、格林柏格與卡萊恩是隊史支柱，播音員哈威爾以聲音陪伴球迷數十年，場內以雕像與名牌牆紀念他們。卡布雷拉2012年的打擊三冠王與史庫柏連兩年的賽揚獎，則替胸前古典英文D字寫下新篇章。"
+    },
+    "visiting": {
+      "en": "Get off the QLine streetcar at Montcalm Street, or use the People Mover’s Grand Circus Park or Broadway stations. Eat a Detroit coney, a snappy dog under beanless chili, mustard and onion, here or at the rival downtown diners American and Lafayette. Spring games are bitterly cold. Kaline’s Corner puts you close to right field, and children will want the carousel. Check the team site for tour times.",
+      "zh": "搭QLine路面電車到Montcalm Street站，或搭People Mover單軌到Grand Circus Park、Broadway站。別錯過底特律肉醬熱狗（coney）：脆皮熱狗淋無豆肉醬、芥末與洋蔥，也可到市中心打對台的American與Lafayette兩家老店比較。春季比賽很冷。右外野的Kaline’s Corner離球場很近，親子可玩旋轉木馬；導覽時段請查官網。"
+    }
+  }
+}

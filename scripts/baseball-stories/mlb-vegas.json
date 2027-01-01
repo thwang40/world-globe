@@ -1,0 +1,29 @@
+{
+  "stadiumId": "mlb-vegas",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Las_Vegas_Ballpark",
+    "https://www.milb.com/las-vegas/ballpark"
+  ],
+  "sections": {
+    "history": {
+      "en": "Las Vegas spent decades at Cashman Field, a 1983 venue whose worn clubhouses, single batting cage and even a 2015 sewage backup made it a sore point in the Pacific Coast League. Howard Hughes Corporation, the developer of Summerlin, bought into the team and moved it west. A tourism-authority naming deal helped fund the $150 million project, ground was broken in February 2018, and the Aviators opened the new park on April 9, 2019.",
+      "zh": "拉斯維加斯的職棒多年窩在1983年的Cashman Field，更衣室老舊、打擊練習籠只有一道，2015年甚至發生污水倒灌，在太平洋岸聯盟屢遭詬病。開發Summerlin社區的Howard Hughes公司入主球隊後決定西遷，觀光局的冠名合約協助籌措約1.5億美元經費；2018年2月動土，飛行員於2019年4月9日在新家開打。"
+    },
+    "architecture": {
+      "en": "The field is sunk below street level, so passers-by on the wraparound concourse can see the game from the entrances. All 8,196 seats use breathable mesh, a response to desert heat, and total room is about 10,000 with standing places and lawn areas. A pool sits in center field next to a deep 415-foot mark, and the huge video board was the largest in the minor leagues when it debuted. The Spring Mountains form the western backdrop.",
+      "zh": "球場地面低於街道，繞場一圈的大廳從入口就能直接看到比賽。8,196席全部採用透氣網布座椅以對抗沙漠高溫，加上站位與草地區約可容納一萬人。中外野設有游泳池，旁邊是深達415英尺（約126公尺）的全壘打牆；巨型螢幕啟用時是小聯盟最大。向西望去，春山山脈就是天然背景。"
+    },
+    "moments": {
+      "en": "A sellout of 11,036 watched the first night as the Aviators beat Sacramento 10–2. The park’s biggest stage so far came in June 2026, when the Athletics moved six major-league home games here. The opener against Milwaukee was a wild 15–14 loss, the A’s then won the next four, and Colorado closed the visit with a 23–9 rout. Those scores showed how far the ball can carry in warm, dry air.",
+      "zh": "啟用首夜湧入11,036人爆滿，飛行員以10比2擊敗沙加緬度。目前最大舞台是2026年6月，運動家把六場大聯盟主場賽事移師至此：首戰以14比15惜敗釀酒人，接著連拿四勝，最後一戰卻以9比23被洛磯痛擊。這些比分也說明了乾熱空氣下球能飛多遠。"
+    },
+    "homeTeam": {
+      "en": "The everyday tenants are the Las Vegas Aviators, the Athletics’ Triple-A affiliate, so fans can preview prospects one step from the majors. The parent club chose West Sacramento as its temporary base but uses this park to introduce itself to Southern Nevada ahead of the planned 2028 move to a new stadium on the Strip. The Aviators name nods to aviation pioneer Howard Hughes.",
+      "zh": "平日主人是運動家3A球隊拉斯維加斯飛行員，能提早觀察距離大聯盟只差一步的新秀。母隊雖選擇西沙加緬度作為過渡主場，仍藉這座球場向南內華達球迷亮相，為預計2028年遷入賭城大道（Strip）新球場暖身。隊名「飛行員」則是向航空先驅霍華·休斯致敬。"
+    },
+    "visiting": {
+      "en": "The park sits in Downtown Summerlin beside City National Arena, about 20 to 30 minutes west of the Strip by taxi or rideshare; RTC buses serve the area but take longer. Arrive early to shop or eat across the street, then carry water because first pitch can still feel like an oven. Pick the shaded side behind home or third base on day games. Booking a pool or party-deck package suits groups.",
+      "zh": "球場位於Downtown Summerlin、City National Arena旁，從賭城大道搭計程車或叫車往西約20到30分鐘；RTC公車也能到，但耗時較長。建議早點到，先在對街商圈用餐逛街；開球時常仍熱得像烤箱，務必補水。日場選本壘後方或三壘側較易遮陽，團體可訂泳池區或派對平台套裝。"
+    }
+  }
+}

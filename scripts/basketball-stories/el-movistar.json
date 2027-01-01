@@ -1,0 +1,52 @@
+{
+  "stadiumId": "el-movistar",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Palacio_de_Deportes_de_la_Comunidad_de_Madrid",
+    "https://en.wikipedia.org/wiki/2015_Euroleague_Final_Four",
+    "https://en.wikipedia.org/wiki/2008_Euroleague_Final_Four"
+  ],
+  "claims": [
+    {
+      "text": "The former Palacio de Deportes opened on 8 January 1960 and burned on 28 June 2001",
+      "url": "https://en.wikipedia.org/wiki/Palacio_de_Deportes_de_la_Comunidad_de_Madrid"
+    },
+    {
+      "text": "The rebuilt arena by Enrique Hermoso and Paloma Huidobro was inaugurated on 16 February 2005 and has been Movistar Arena since January 2025",
+      "url": "https://en.wikipedia.org/wiki/Palacio_de_Deportes_de_la_Comunidad_de_Madrid"
+    },
+    {
+      "text": "Real Madrid beat Olympiacos 78-59 for the 2015 EuroLeague title there",
+      "url": "https://en.wikipedia.org/wiki/2015_Euroleague_Final_Four"
+    },
+    {
+      "text": "CSKA Moscow won the 2008 Final Four there",
+      "url": "https://en.wikipedia.org/wiki/2008_Euroleague_Final_Four"
+    },
+    {
+      "text": "Goya station serves Metro Lines 2 and 4 and O'Donnell serves Line 6",
+      "url": "https://en.wikipedia.org/wiki/Palacio_de_Deportes_de_la_Comunidad_de_Madrid"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The site was a bullring from 1874 before the former Palacio de Deportes arose in 1960, and fire gutted that building in 2001. The regional government replaced it with the present arena, inaugurated in 2005 and renamed Movistar Arena in 2025.",
+      "zh": "此地1874年起是鬥牛場，前身體育宮1960年建於原址，2001年遭大火焚毀。區政府重建現今球館以取代舊館，2005年揭幕，2025年更名Movistar Arena。"
+    },
+    "architecture": {
+      "en": "Hermoso and Huidobro's high-tech design kept parts of the old street façades around a new steel-roofed bowl. The hall can take up to 17,453 people, while basketball layouts usually run nearer fifteen thousand.",
+      "zh": "Hermoso與Huidobro的高科技風格設計保留部分舊街面立面，內部是全新鋼構屋頂球館。最大容量17,453人，籃球配置一般約一萬五千。"
+    },
+    "moments": {
+      "en": "CSKA Moscow took the 2008 EuroLeague title here. Seven years later Real Madrid beat Olympiacos 78–59 on the same floor for their ninth European crown, and in 2014 it staged the World Cup final.",
+      "zh": "2008年歐洲聯賽四強由莫斯科中央陸軍在此奪冠。七年後皇馬以78比59擊敗奧林匹亞科斯，拿下第九座歐洲冠軍；2014年世界盃決賽也在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Real Madrid have made this their full-time base since 2011, the most successful club in European basketball history on a downtown court. Estudiantes have also used the building.",
+      "zh": "歐洲籃壇戰績最輝煌的皇家馬德里自2011年起以這座市區球館為固定主場。Estudiantes也曾使用本館。"
+    },
+    "visiting": {
+      "en": "Use Goya station on Metro Lines 2 and 4, or O'Donnell on Line 6. The Salamanca district around Plaza de Salvador Dalí is full of places to eat before an evening tip-off.",
+      "zh": "搭馬德里地鐵2、4號線至Goya站，或6號線O'Donnell站。球館旁Salvador Dalí廣場一帶的薩拉曼卡區有許多賽前用餐選擇。"
+    }
+  }
+}

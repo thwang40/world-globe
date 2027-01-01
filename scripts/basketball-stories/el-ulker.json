@@ -1,0 +1,47 @@
+{
+  "stadiumId": "el-ulker",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall",
+    "https://en.wikipedia.org/wiki/Fenerbahçe_S.K._(basketball)"
+  ],
+  "claims": [
+    {
+      "text": "Ülker Sports Arena was inaugurated on 25 January 2012 with Fenerbahçe v EA7 Emporio Armani",
+      "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
+    },
+    {
+      "text": "Designed by Ömerler Architecture in Ataşehir, seating up to 13,800 with a 2,500-capacity practice hall",
+      "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
+    },
+    {
+      "text": "The Fenerbahçe Basketball Museum moved into the arena and opened on 18 November 2022",
+      "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
+    },
+    {
+      "text": "Fenerbahçe won the EuroLeague in 2017 and 2025",
+      "url": "https://en.wikipedia.org/wiki/Fenerbahçe_S.K._(basketball)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Fenerbahçe's basketball sections got their own big house in January 2012, on the Asian side of Istanbul in Ataşehir. Marko Tomas scored the first basket in a EuroLeague Top 16 game against Milan.",
+      "zh": "2012年1月，Fenerbahçe籃球隊在伊斯坦堡亞洲側的Ataşehir有了自己的大球館。對米蘭的歐洲聯賽16強賽中，Marko Tomas投進館內首球。"
+    },
+    "architecture": {
+      "en": "Ömerler Architecture's hall seats 13,800 including lounges and VIP areas, of which 13,059 are fan seats. A 2,500-capacity second hall serves practice and games, and the main scoreboard has been billed as Europe's largest.",
+      "zh": "Ömerler建築事務所設計的場館含包廂與貴賓區共13,800席，其中一般觀眾席13,059席。另有可容2,500人的副館供訓練與比賽，主館記分板號稱歐洲最大。"
+    },
+    "moments": {
+      "en": "Leonard Cohen, Jennifer Lopez and NBA preseason tours by Boston, Oklahoma City and San Antonio have all passed through. The museum of club trophies, moved in from Kadıköy, opened in November 2022.",
+      "zh": "Leonard Cohen、Jennifer Lopez，以及塞爾提克、雷霆、馬刺的NBA歐洲熱身賽都曾到訪。自Kadıköy遷來的球隊獎盃博物館於2022年11月開放。"
+    },
+    "homeTeam": {
+      "en": "Fenerbahçe, Turkey's first EuroLeague champions, lifted the trophy in 2017 and again in 2025. Both the men's and women's teams play home games here.",
+      "zh": "Fenerbahçe是土耳其首支歐洲聯賽冠軍，2017年首度封王，2025年再次奪冠。男女籃都以本館為主場。"
+    },
+    "visiting": {
+      "en": "The arena is in Ataşehir, so visitors staying on the European side need to cross the Bosphorus. Build in extra time for bridge and highway traffic on weekday evenings.",
+      "zh": "球館位於Ataşehir，住歐洲側的旅客需跨越博斯普魯斯海峽。平日傍晚橋樑與高速道路壅塞，請多留時間。"
+    }
+  }
+}

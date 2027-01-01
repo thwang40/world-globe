@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-nagoya",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Aichi Prefectural Gymnasium (https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+    },
+    {
+      "text": "Capacity 7514",
+      "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+    },
+    {
+      "text": "Home: Nagoya Diamond Dolphins",
+      "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Aichi Prefectural Gymnasium hosts B.PREMIER basketball in Nagoya.",
+      "zh": "愛知縣體育館位於名古屋，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Aichi Prefectural Gymnasium seats about 7,514 for basketball.",
+      "zh": "愛知縣體育館籃球賽事座位約7,514席。"
+    },
+    "moments": {
+      "en": "Aichi Prefectural Gymnasium hosts B.League regular-season games per the league schedule.",
+      "zh": "愛知縣體育館依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Nagoya Diamond Dolphins list Aichi Prefectural Gymnasium as a home venue in the B.PREMIER.",
+      "zh": "名古屋鑽石海豚在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Nagoya.",
+      "zh": "館址在名古屋。"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "stadiumId": "nba-kia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Center",
+    "https://en.wikipedia.org/wiki/2012_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/2024_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/2026_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/Paolo_Banchero",
+    "https://en.wikipedia.org/wiki/Orlando_Magic",
+    "https://en.wikipedia.org/wiki/Church_Street_station_(SunRail)"
+  ],
+  "claims": [
+    {
+      "text": "Ribbon cutting 29 September 2010 as Amway Center, replacing the 1989 Amway Arena; renamed Kia Center 20 December 2023; first regular-season game 28 October 2010, 112-83 over Washington; 18,846 listed in catalog",
+      "url": "https://en.wikipedia.org/wiki/Kia_Center"
+    },
+    {
+      "text": "Populous design of precast and aluminum with a glass lobby on Church Street and color-changing LED tower beside Interstate 4; art collection over 340 works; tall centerhung display",
+      "url": "https://en.wikipedia.org/wiki/Kia_Center"
+    },
+    {
+      "text": "WWE ThunderDome residency in 2020",
+      "url": "https://en.wikipedia.org/wiki/Kia_Center"
+    },
+    {
+      "text": "2012 NBA All-Star Game; Kevin Durant MVP",
+      "url": "https://en.wikipedia.org/wiki/2012_NBA_All-Star_Game"
+    },
+    {
+      "text": "2024 first round: Magic beat Cleveland 121-83 for their first home playoff win since 2011",
+      "url": "https://en.wikipedia.org/wiki/2024_NBA_playoffs"
+    },
+    {
+      "text": "2026 first round Game 6: Detroit erased a 24-point deficit and won 93-79",
+      "url": "https://en.wikipedia.org/wiki/2026_NBA_playoffs"
+    },
+    {
+      "text": "Paolo Banchero, first pick of 2022, plays for the Magic",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Banchero"
+    },
+    {
+      "text": "Magic joined the NBA in 1989 and reached the Finals in 1995 and 2009",
+      "url": "https://en.wikipedia.org/wiki/Orlando_Magic"
+    },
+    {
+      "text": "SunRail Church Street station is a short walk away across Interstate 4",
+      "url": "https://en.wikipedia.org/wiki/Church_Street_station_(SunRail)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Magic negotiated for years to replace Amway Arena, their home since 1989. City, county and team agreed in 2006 on a downtown arena that opened as Amway Center in September 2010. Kia took over the naming rights in December 2023.",
+      "zh": "魔術自1989年起以Amway Arena為家，之後歷經多年協商爭取新館。市、郡與球隊2006年敲定在市中心興建新館，2010年9月以Amway Center之名揭幕。2023年12月冠名權轉給Kia。"
+    },
+    "architecture": {
+      "en": "Populous balanced solid precast and aluminum walls with a crystalline glass lobby on Church Street. A color-changing tower at the corner faces Interstate 4 and houses the team store, a brewery and a rooftop sky bar. Inside are a very tall center-hung video display, more than 340 artworks and seating for about 18,846.",
+      "zh": "Populous以預鑄混凝土與鋁板搭配Church Street側的晶透玻璃大廳。面向I-4高速公路的角落是一座變色燈塔，內有球隊商店、啤酒廠與屋頂空中酒吧。館內有超高中央懸掛螢幕與逾340件藝術品，約可容納18,846人。"
+    },
+    "moments": {
+      "en": "Kevin Durant was named MVP when Orlando hosted the 2012 All-Star Game. In 2024 the Magic crushed Cleveland 121–83 for their first home playoff win since 2011. The 2026 Game 6 against Detroit turned painful when a 24-point lead vanished and the Pistons won 93–79.",
+      "zh": "2012年明星賽在奧蘭多舉行，杜蘭特獲選MVP。2024年魔術以121比83痛擊騎士，拿下2011年以來首場主場季後賽勝利。2026年對活塞的第六戰則令人心碎，24分領先化為烏有，最終以79比93落敗。"
+    },
+    "homeTeam": {
+      "en": "The Orlando Magic joined the NBA as an expansion team in 1989 and reached the Finals in 1995 and 2009, both while playing at the old arena. Paolo Banchero, the first pick of the 2022 draft, now leads a young core alongside Franz Wagner. The Solar Bears of the ECHL also play hockey here.",
+      "zh": "奧蘭多魔術1989年以擴編球隊加入NBA，1995與2009年兩度打進總決賽，當時主場還是舊館。2022年狀元班凱羅與Franz Wagner領銜年輕核心。ECHL冰球Solar Bears隊同樣以此為家。"
+    },
+    "visiting": {
+      "en": "SunRail’s Church Street station is a short walk away on the other side of Interstate 4, handy for weekday games since the commuter line mainly runs Monday to Friday. The arena’s glass lobby opens onto Church Street itself, west of the interstate from the station.",
+      "zh": "SunRail通勤列車的Church Street站就在I-4另一側，步行不遠；這條線以週間營運為主，平日場次最方便。球館的玻璃大廳正對Church Street，沿這條街走過高架橋下就能抵達。"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "stadiumId": "el-belgrade",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Belgrade_Arena",
+    "https://en.wikipedia.org/wiki/2022_EuroLeague_Final_Four",
+    "https://en.wikipedia.org/wiki/2018_EuroLeague_Final_Four",
+    "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
+  ],
+  "claims": [
+    {
+      "text": "Belgrade Arena in New Belgrade has a capacity of 18,386 and 48,000 square metres of floor area",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
+    },
+    {
+      "text": "Construction started in 1992, stopped around 1995, resumed in 1998 and the arena was finished in 2004 to a design by Vlada Slavica",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
+    },
+    {
+      "text": "It hosted EuroBasket 2005 and the Eurovision Song Contest 2008",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
+    },
+    {
+      "text": "Anadolu Efes won the 2022 EuroLeague Final Four in the arena",
+      "url": "https://en.wikipedia.org/wiki/2022_EuroLeague_Final_Four"
+    },
+    {
+      "text": "Real Madrid won the 2018 EuroLeague Final Four there",
+      "url": "https://en.wikipedia.org/wiki/2018_EuroLeague_Final_Four"
+    },
+    {
+      "text": "Crvena zvezda and Partizan both list it for 2026-27",
+      "url": "https://en.wikipedia.org/wiki/2026–27_EuroLeague"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Planned for a 1994 World Championship that sanctions took away, the arena stalled through the 1990s with its shell half built. It was finished in 2004 and has since carried Kombank and Štark sponsor names before reverting to Belgrade Arena.",
+      "zh": "本館原為1994年世錦賽規劃，制裁讓主辦權落空，工程在1990年代一度停擺。2004年完工後曾冠名Kombank與Štark，後恢復貝爾格勒體育館原名。"
+    },
+    "architecture": {
+      "en": "Vlada Slavica's design for Energoprojekt gives a universal hall of 18,386 seats with a linked warm-up hall. The 48,000 square metres of floor space handle anything from water polo to tennis.",
+      "zh": "Energoprojekt建築師Vlada Slavica設計的多功能主館設18,386席，並以通道連接熱身館。48,000平方公尺的面積從水球到網球都能承辦。"
+    },
+    "moments": {
+      "en": "The arena staged the main phase of EuroBasket 2005 and the 2008 Eurovision Song Contest. Two EuroLeague Final Fours followed: Real Madrid won in 2018, and Anadolu Efes beat Madrid for the 2022 crown.",
+      "zh": "這裡是2005年歐錦賽主場地，也舉辦過2008年歐洲歌唱大賽。兩屆歐洲聯賽四強接踵而至：2018年皇家馬德里封王，2022年安納多盧艾菲斯擊敗皇馬奪冠。"
+    },
+    "homeTeam": {
+      "en": "Crvena zvezda and Partizan, Belgrade's fierce rivals, both play EuroLeague home games here. Partizan were European champions in 1992, and Zvezda have set season attendance marks in this building.",
+      "zh": "貝爾格勒死敵紅星與游擊隊都以本館打歐洲聯賽主場。游擊隊1992年曾奪歐洲冠軍，紅星則在此寫下歐洲聯賽球季觀眾紀錄。"
+    },
+    "visiting": {
+      "en": "Novi Beograd railway station is about a ten-minute walk, and the airport is roughly a 15-minute drive. From the old centre allow up to half an hour at rush hour, since parking by the arena is limited.",
+      "zh": "距Novi Beograd火車站步行約10分鐘，機場車程約15分鐘。尖峰時段從老城區前來可能需半小時，館旁車位也有限。"
+    }
+  }
+}

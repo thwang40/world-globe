@@ -1,0 +1,47 @@
+{
+  "stadiumId": "plg-taoyuan",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8",
+    "https://pleagueofficial.com/team/3"
+  ],
+  "claims": [
+    {
+      "text": "桃園璞園領航猿主場為桃園體育館",
+      "url": "https://pleagueofficial.com/team/3"
+    },
+    {
+      "text": "1993年啟用、容量15,000",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8"
+    },
+    {
+      "text": "機場捷運A19體育園區站",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8"
+    },
+    {
+      "text": "TPBL雲豹亦使用桃園體育館",
+      "url": "https://leopards.tpbl.basketball/about"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Taoyuan Arena opened in 1993 and is shared on different dates by P.League+ and TPBL tenants. P.League+ lists the Taoyuan Pauian Pilots here.",
+      "zh": "桃園體育館1993年啟用，P.League+與TPBL依檔期分時使用。P.League+桃園璞園領航猿主場在此。"
+    },
+    "architecture": {
+      "en": "About 15,000 seats sit under the fixed roof with concert staging that can be reconfigured for basketball.",
+      "zh": "固定屋頂下約15,000席，籃球賽時可收合演唱會舞台。"
+    },
+    "moments": {
+      "en": "Domestic league title games and P.League+ playoff dates have used the floor when listed publicly.",
+      "zh": "國內聯盟冠軍賽與P.League+季後賽在公開賽程時曾使用此場。"
+    },
+    "homeTeam": {
+      "en": "P.League+ assigns the Taoyuan Pauian Pilots to Taoyuan Arena for home games.",
+      "zh": "P.League+桃園璞園領航猿主場設於桃園體育館。"
+    },
+    "visiting": {
+      "en": "Use Taoyuan Airport MRT A19 Taoyuan Sports Park Station and walk to the arena along park roads. Check whether the ticket lists P.League+ or TPBL for that night.",
+      "zh": "搭機場捷運A19體育園區站步行至體育館。購票時確認當晚為P.League+或TPBL賽事。"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "stadiumId": "nbl-cairns",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cairns_Convention_Centre",
+    "https://en.wikipedia.org/wiki/Cairns_Taipans"
+  ],
+  "claims": [
+    {
+      "text": "Stage one of the Cairns Convention Centre opened on 26 June 1996 and a 5,300-seat hall was added in 1999",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
+    },
+    {
+      "text": "The centre is on a 2.2 hectare CBD site, 10 minutes from Cairns Airport",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
+    },
+    {
+      "text": "It has been the Taipans' home since 1999 and is called The Snakepit on game nights",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
+    },
+    {
+      "text": "It hosted men's basketball preliminaries at the 2018 Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
+    },
+    {
+      "text": "The Taipans beat Perth 103-96 here in a 2003-04 elimination final",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Taipans"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Queensland's first regional convention centre opened in June 1996, and the larger multi-purpose hall followed in 1999. That timing suited the new Taipans, who entered the NBL the same year and have played here ever since.",
+      "zh": "昆士蘭首座區域型會展中心1996年6月啟用，大型多功能廳於1999年加入。時機正好迎上同年加入NBL的蟒蛇隊，此後主場一直在這裡。"
+    },
+    "architecture": {
+      "en": "The hall holds 5,300 inside a complex that was Australia's first public building designed around environmental principles. The centre was named the world's best congress centre in 2004 and again in 2014.",
+      "zh": "球賽大廳可容納5,300人，所在建築群是澳洲首座以環保理念設計的公共建築。會展中心在2004年與2014年兩度獲選全球最佳會議中心。"
+    },
+    "moments": {
+      "en": "In 2003–04 the Taipans beat the Perth Wildcats 103–96 here to win the first final in club history. The floor later staged preliminary games of the 2018 Commonwealth Games men's basketball tournament.",
+      "zh": "2003–04季蟒蛇隊在此以103比96擊敗伯斯野貓，拿下隊史首場季後賽勝利。2018年大英國協運動會男籃預賽也在這塊場地舉行。"
+    },
+    "homeTeam": {
+      "en": "The Cairns Taipans are the NBL's far-north outpost, and their game nights turn the convention hall into “The Snakepit”. The club's debut season ended 2–26, which makes the later finals runs stand out.",
+      "zh": "凱恩斯蟒蛇是NBL最北方的據點，比賽夜會展大廳便化身「蛇窟」。球隊首季僅2勝26敗，後來打進季後賽更顯難得。"
+    },
+    "visiting": {
+      "en": "The centre is in the Cairns CBD, about ten minutes from Cairns Airport, so interstate fans can arrive on the day of a game. City-centre hotels put many visitors within walking distance.",
+      "zh": "會展中心位於凱恩斯市中心，距機場約十分鐘車程，外州球迷可當天飛抵看球。住市區飯店的旅客多半步行即可到達。"
+    }
+  }
+}

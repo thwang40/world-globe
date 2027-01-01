@@ -1,0 +1,18 @@
+{
+  "stadiumId": "abl-perth-nsr",
+  "name": "NSR Hire Ballpark",
+  "nameZh": "NSR Hire Ballpark",
+  "opened": 2004,
+  "capacity": 4000,
+  "wikiEn": "Empire Ballpark",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Empire_Ballpark"
+  ],
+  "en": {
+    "title": "Empire Ballpark",
+    "pageid": 8916996,
+    "extract": "Empire Ballpark is a baseball stadium in Perth, Australia.  It was built in 2004, with a seating capacity of 1500 and standing room for a further 2500. This is the first baseball-exclusive stadium in Perth since the demolition of Parry Field in the mid-1990s.  Baseball Park was the venue of the 2007 Claxton Shield, which ran from 19 to 27 January 2007.  The facility was known as Barbagallo Ballpark between mid-2010 and mid-2015, until Perth Harley-Davidson purchased the naming rights to the stadium in 2017 for a 3-year deal. In December of 2020, the Perth Heat announced a naming rights deal with Empire Capital Partners for the then upcoming 2020–21 Australian Baseball League season.",
+    "url": "https://en.wikipedia.org/wiki/Empire_Ballpark"
+  },
+  "zh": null
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-daikin",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Daikin_Park",
+    "https://www.mlb.com/astros/ballpark",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%87%91%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Astros left the Astrodome, once called the Eighth Wonder of the World, after county voters narrowly approved a downtown retractable-roof park in 1996. Enron chief Kenneth Lay pushed for the site around the 1911 Union Station. It opened in 2000 as Enron Field; the name was dropped after the company’s collapse, Minute Maid served from 2002, and Japanese air-conditioning maker Daikin took over on January 1, 2025.",
+      "zh": "曾號稱「世界第八奇景」的太空巨蛋逐漸落伍，1996年公投以些微差距通過在市中心蓋開合屋頂球場。安隆執行長雷伊力主選址於1911年的舊聯合車站。球場2000年以Enron Field之名啟用，安隆醜聞爆發後除名，2002年起改稱Minute Maid Park，2025年1月1日由日本空調大廠大金冠名。"
+    },
+    "architecture": {
+      "en": "The old station’s grand hall is the main entrance, and a locomotive rolls along tracks above left field after Houston home runs. The Crawford Boxes sit only 315 feet (96 meters) from the plate, guarded by a tall wall with a hand-operated scoreboard. A sloped hill in deep center, once the park’s oddest quirk, was removed for 2017. The roof and glass wall shield fans from heat and storms. Listed capacity is 41,168.",
+      "zh": "昔日車站大廳如今是主要入口，主隊全壘打時，火車頭沿著左外野上方軌道奔馳。左外野Crawford Boxes距本壘僅315英尺（約96公尺），下方高牆嵌著手動計分板。中外野深處著名的斜坡Tal's Hill已在2017年球季前剷平。開合屋頂與大片玻璃帷幕抵擋酷暑和暴雨。容量41,168人。"
+    },
+    "moments": {
+      "en": "Craig Biggio collected his 3,000th hit here in 2007. Jose Altuve’s two-run walk-off against Aroldis Chapman won the 2019 American League pennant over the Yankees. Yordan Álvarez ended a 2022 Division Series opener against Seattle with a three-run shot, then launched a towering blast in World Series Game 6 that brought Houston a championship clinched on home grass for the first time.",
+      "zh": "2007年比吉歐在此敲出生涯第3,000支安打。2019年美聯冠軍賽，奧圖維從查普曼手中轟出兩分再見砲，擊退洋基。2022年分區系列賽首戰，阿瓦瑞茲以再見三分彈逆轉水手；世界大賽第六戰他再轟出超大號全壘打，讓太空人首次在自家球場封王。"
+    },
+    "homeTeam": {
+      "en": "Born as the Colt .45s in 1962, the club took the Astros name in homage to the space program and moved to the American League in 2013. Nolan Ryan, Jeff Bagwell and Biggio carried the early eras. A painful rebuild gave way to titles in 2017 and 2022, though the sign-stealing scandal surrounding 2017 still draws boos on the road. Altuve remains the face of the franchise.",
+      "zh": "球隊1962年以Colt .45s成軍，後改名太空人向太空計畫致敬，2013年轉入美聯。諾蘭·萊恩、巴格威爾與比吉歐撐起早年歲月。歷經慘痛重建後於2017、2022年兩度奪冠，但2017年偷暗號醜聞至今仍讓他們在客場被噓。矮個子強打奧圖維仍是球團門面。"
+    },
+    "visiting": {
+      "en": "METRORail’s Green and Purple lines stop at Convention District, one block away, and the Red Line’s Preston stop is six blocks west. Dress for strong air-conditioning even when it is sweltering outside. Tex-Mex and Texas barbecue are the sensible orders. Crawford Boxes are the prime home-run catching zone, while upper seats on the first-base side see the train well. Guided tours start on many days; confirm times with the club.",
+      "zh": "搭METRORail綠線或紫線到Convention District站，距球場僅一個街區；紅線Preston站則在西邊約六個街區。外頭再熱，場內冷氣也很強，建議帶薄外套。首選德州墨西哥料理（Tex-Mex）與德州燒烤。想接全壘打坐Crawford Boxes，一壘側上層看火車最清楚。許多日期有球場導覽，時段請向球團確認。"
+    }
+  }
+}

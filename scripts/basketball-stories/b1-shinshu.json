@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-shinshu",
+  "sources": [
+    "https://en.wikipedia.org/wiki/White_Ring"
+  ],
+  "claims": [
+    {
+      "text": "White Ring (https://en.wikipedia.org/wiki/White_Ring)",
+      "url": "https://en.wikipedia.org/wiki/White_Ring"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/White_Ring"
+    },
+    {
+      "text": "Capacity 7000",
+      "url": "https://en.wikipedia.org/wiki/White_Ring"
+    },
+    {
+      "text": "Home: Shinshu Brave Warriors",
+      "url": "https://en.wikipedia.org/wiki/White_Ring"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "White Ring hosts B.PREMIER basketball in Chikuma.",
+      "zh": "White Ring位於千曲，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "White Ring seats about 7,000 for basketball.",
+      "zh": "White Ring籃球賽事座位約7,000席。"
+    },
+    "moments": {
+      "en": "White Ring hosts B.League regular-season games per the league schedule.",
+      "zh": "White Ring依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Shinshu Brave Warriors list White Ring as a home venue in the B.PREMIER.",
+      "zh": "信州勇士在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Chikuma.",
+      "zh": "館址在千曲。"
+    }
+  }
+}

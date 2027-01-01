@@ -1,0 +1,24 @@
+{
+  "stadiumId": "mlb-petco",
+  "name": "Petco Park",
+  "nameZh": "Petco Park",
+  "opened": 2004,
+  "capacity": 39860,
+  "wikiEn": "Petco Park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Petco_Park",
+    "https://zh.wikipedia.org/wiki/%E6%B2%9B%E5%8F%AF%E7%90%83%E5%A0%B4"
+  ],
+  "en": {
+    "title": "Petco Park",
+    "pageid": 698178,
+    "extract": "Petco Park is a ballpark in San Diego, California, United States. It is the home of the San Diego Padres of Major League Baseball (MLB). The ballpark is located in the East Village neighborhood of downtown San Diego, adjacent to the Gaslamp Quarter. Petco Park opened in 2004, replacing San Diego Stadium as the Padres' home venue, where the team played from their inception in 1969 to 2003.\nOn April 8, 2004, the Padres played their first game at the ballpark, defeating the San Francisco Giants 4–3 in ten innings. Petco Park hosted the inaugural 2006 World Baseball Classic championship and the 2016 MLB All-Star Game. On October 9, 2024, Petco Park achieved an attendance record for baseball during a game against the Los Angeles Dodgers, with 47,773 people in attendance.\nPetco Park features unique design elements, particularly the Western Metal Supply Co. building, a historic warehouse incorporated into the ballpark; its southeast corner serves as the left field foul pole. Gallagher Square, located beyond the outfield wall, includes a community park and viewing terrace, among other features open to the public during stadium off-hours.",
+    "url": "https://en.wikipedia.org/wiki/Petco_Park"
+  },
+  "zh": {
+    "title": "沛可球場",
+    "pageid": 4833988,
+    "extract": "沛可球場（英語：Petco Park）是一座位於美國加利福尼亞州聖地牙哥的棒球場，也是美國職業棒球大聯盟聖地牙哥教士的主場，2004年4月8日完工啟用。2006年世界棒球經典賽的決賽在此舉行。\n總公司位於聖地牙哥的Petco寵物用品公司於球場興建計畫時取得至2026年為止冠名權。\n\n\n外部連結\n\nStadium site on padres.com （页面存档备份，存于互联网档案馆）",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B2%9B%E5%8F%AF%E7%90%83%E5%A0%B4"
+  }
+}

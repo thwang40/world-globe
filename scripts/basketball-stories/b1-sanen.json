@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-sanen",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Toyohashi City General Gymnasium (https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+    },
+    {
+      "text": "Capacity 3500",
+      "url": "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+    },
+    {
+      "text": "Home: San-en NeoPhoenix",
+      "url": "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Toyohashi City General Gymnasium hosts B.PREMIER basketball in Toyohashi.",
+      "zh": "豐橋市體育館位於豐橋，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Toyohashi City General Gymnasium seats about 3,500 for basketball.",
+      "zh": "豐橋市體育館籃球賽事座位約3,500席。"
+    },
+    "moments": {
+      "en": "Toyohashi City General Gymnasium hosts B.League regular-season games per the league schedule.",
+      "zh": "豐橋市體育館依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "San-en NeoPhoenix list Toyohashi City General Gymnasium as a home venue in the B.PREMIER.",
+      "zh": "三遠新星在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Toyohashi.",
+      "zh": "館址在豐橋。"
+    }
+  }
+}

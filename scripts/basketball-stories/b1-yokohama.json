@@ -1,0 +1,52 @@
+{
+  "stadiumId": "b1-yokohama",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yokohama_International_Swimming_Pool",
+    "https://ja.wikipedia.org/wiki/横浜国際プール",
+    "https://ja.wikipedia.org/wiki/横浜ビー・コルセアーズ"
+  ],
+  "claims": [
+    {
+      "text": "Yokohama International Swimming Pool converts its main pool to a basketball floor with panels in autumn and winter",
+      "url": "https://en.wikipedia.org/wiki/Yokohama_International_Swimming_Pool"
+    },
+    {
+      "text": "The 1998 facility hosted the Kanagawa Yume National Sports Festival; the winter main arena has about 4,000 seats",
+      "url": "https://ja.wikipedia.org/wiki/横浜国際プール"
+    },
+    {
+      "text": "B-Corsairs used it from November 2011 to April 2026 and moved to Yokohama BUNTAI for 2026-27",
+      "url": "https://ja.wikipedia.org/wiki/横浜ビー・コルセアーズ"
+    },
+    {
+      "text": "It hosted the 2002 Pan Pacific Swimming Championships",
+      "url": "https://en.wikipedia.org/wiki/Yokohama_International_Swimming_Pool"
+    },
+    {
+      "text": "Kitayamata station on the Green Line is a five-minute walk",
+      "url": "https://ja.wikipedia.org/wiki/横浜国際プール"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The city's international pool was completed in 1998 and used for the Kanagawa national sports festival. From 2011 it led a double life, becoming the B-Corsairs' basketball court once the swimming season ended.",
+      "zh": "橫濱市的國際游泳池1998年完工，並作為神奈川國體會場。2011年起過著雙重生活，泳季結束後變身橫濱海盜的籃球場。"
+    },
+    "architecture": {
+      "en": "Floor panels are laid over the 50-metre pool to create the winter arena, with around 4,000 seats looking in. The conversion schedule kept the court unavailable in April and May, when the club had to play elsewhere.",
+      "zh": "冬季在50公尺泳池上鋪設地板構成球場，觀眾席約4,000個。因場地轉換工期，4月、5月無法打球，球隊須另覓場館。"
+    },
+    "moments": {
+      "en": "Before basketball moved in, the pool staged the 2002 Pan Pacific Swimming Championships. Its slippery converted floor became a well-known quirk of B-Corsairs home games.",
+      "zh": "在籃球進駐前，這裡舉行過2002年泛太平洋游泳錦標賽。改裝地板偏滑，成為海盜主場出名的特色。"
+    },
+    "homeTeam": {
+      "en": "Yokohama B-Corsairs closed their long stay here in April 2026. For the 2026–27 B.Premier season their home arena is Yokohama BUNTAI in Naka Ward.",
+      "zh": "橫濱B海盜於2026年4月結束在此的長期駐留。2026–27季B Premier主場改為中區的橫濱BUNTAI。"
+    },
+    "visiting": {
+      "en": "The pool is a five-minute walk from Kitayamata station on the municipal subway Green Line in Tsuzuki Ward. Basketball fans chasing the B-Corsairs this season should head to BUNTAI instead.",
+      "zh": "游泳池位於都筑區，市營地鐵綠線北山田站步行約5分鐘。本季想看橫濱海盜的球迷應改往橫濱BUNTAI。"
+    }
+  }
+}

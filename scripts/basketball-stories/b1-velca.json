@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-velca",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Huis Ten Bosch Ocean Dome Arena (https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena)",
+      "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+    },
+    {
+      "text": "Capacity 6000",
+      "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+    },
+    {
+      "text": "Home: Nagasaki Velca",
+      "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Huis Ten Bosch Ocean Dome Arena hosts B.PREMIER basketball in Nagasaki.",
+      "zh": "豪斯登堡海洋巨蛋位於長崎，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Huis Ten Bosch Ocean Dome Arena seats about 6,000 for basketball.",
+      "zh": "豪斯登堡海洋巨蛋籃球賽事座位約6,000席。"
+    },
+    "moments": {
+      "en": "Huis Ten Bosch Ocean Dome Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "豪斯登堡海洋巨蛋依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Nagasaki Velca list Huis Ten Bosch Ocean Dome Arena as a home venue in the B.PREMIER.",
+      "zh": "長崎維爾卡在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Nagasaki.",
+      "zh": "館址在長崎。"
+    }
+  }
+}

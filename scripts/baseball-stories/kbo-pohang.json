@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-pohang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pohang_Baseball_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%B5%A6%E9%A0%85%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://namu.wiki/w/%ED%8F%AC%ED%95%AD%20%EC%95%BC%EA%B5%AC%EC%9E%A5"
+  ],
+  "sections": {
+    "history": {
+      "en": "The steel city on the east coast gained a full-size ballpark when Pohang Stadium opened in 2012. Samsung adopted it as a second home, bringing top-flight games to fans in North Gyeongsang who would otherwise travel to Daegu. Reserves and amateur tournaments fill much of the rest of the calendar.",
+      "zh": "東海岸的鋼鐵城市浦項在 2012 年啟用這座正規球場，三星獅把它定為第二主場，讓慶尚北道球迷不必跑大邱也看得到一軍比賽。其餘時間多供二軍與業餘賽事使用。"
+    },
+    "architecture": {
+      "en": "This is a small, simple park with artificial turf, 99 metres to the corners and 122 to centre. Its charm is the outfield: a sloping lawn without numbered chairs, where families spread mats and chase home-run balls. Listed capacity is 12,000, so a Lions series feels packed quickly.",
+      "zh": "球場小而簡單，鋪人工草皮，兩翼 99 公尺、中外野 122 公尺。最大特色是沒有固定座位的外野草坡，一家人鋪野餐墊、追全壘打球的畫面很有味道。球場容量 12,000 人，三星一來很容易坐滿。"
+    },
+    "moments": {
+      "en": "On June 3, 2015, Lee Seung-yuop drove a pitch into the right-field lawn for the 400th home run of his KBO career, the first player to get there, and a scramble for the ball followed. Samsung won so often in Pohang around those years that fans dubbed it the \"promised land\".",
+      "zh": "2015 年，李承燁在這裡敲出韓職史上第一支生涯 400 號全壘打。那幾年三星在浦項勝率奇高，球迷因此稱這裡是「應許之地」。"
+    },
+    "homeTeam": {
+      "en": "When Samsung comes to town the Lions bring blue jerseys, cheerleaders and player songs to a much more intimate setting than Daegu. Only a few series are staged each year, sometimes none in a given stretch, so confirm the venue on the official schedule. The home dugout is on the first-base side.",
+      "zh": "三星獅移師浦項時，藍色球衣、啦啦隊和球員應援曲全部搬來，距離比大邱主場更親近。每年只排少數系列賽，行程也可能調整，請以官方賽程為準。主隊休息區在一壘側。"
+    },
+    "visiting": {
+      "en": "KTX runs to Pohang Station; from there city bus 305 reaches the stadium stop beside Nam-gu Office in about 35 minutes, or take a taxi. From the express bus terminal the same route is much shorter. Visit Jukdo Market for raw fish soup (mulhoe), and check return trains before a night game.",
+      "zh": "搭 KTX 到「浦項站」後轉 305 號公車，在「南區廳（棒球場）」下車約 35 分鐘，趕時間可搭計程車；從高速巴士客運站搭同路線近得多。竹島市場的水拌生魚片很值得嘗，夜賽前先查好回程列車末班時間。"
+    }
+  }
+}

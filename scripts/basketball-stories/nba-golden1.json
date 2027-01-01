@@ -1,0 +1,61 @@
+{
+  "stadiumId": "nba-golden1",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Golden_1_Center",
+    "https://en.wikipedia.org/wiki/2023_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/Sacramento_Kings",
+    "https://en.wikipedia.org/wiki/Domantas_Sabonis"
+  ],
+  "claims": [
+    {
+      "text": "Vivek Ranadive's group bought the Kings and partnered with the city; construction began 29 October 2014; replaced ARCO Arena; first regular-season game 27 October 2016 against San Antonio",
+      "url": "https://en.wikipedia.org/wiki/Golden_1_Center"
+    },
+    {
+      "text": "Regional materials including Sierra limestone; rooftop solar up to 1.2 MW; LEED Platinum in 2016; Jeff Koons artwork; purple beam lit after wins since 2022",
+      "url": "https://en.wikipedia.org/wiki/Golden_1_Center"
+    },
+    {
+      "text": "Street leading to the entrance is named David J. Stern Walk",
+      "url": "https://en.wikipedia.org/wiki/Golden_1_Center"
+    },
+    {
+      "text": "Stephen Curry scored 50 in Game 7 of the 2023 first round",
+      "url": "https://en.wikipedia.org/wiki/2023_NBA_playoffs"
+    },
+    {
+      "text": "Kings moved from Kansas City in 1985; 2023 playoff appearance ended a drought dating to 2006",
+      "url": "https://en.wikipedia.org/wiki/Sacramento_Kings"
+    },
+    {
+      "text": "Domantas Sabonis plays for the Kings",
+      "url": "https://en.wikipedia.org/wiki/Domantas_Sabonis"
+    },
+    {
+      "text": "Closest light rail stop is St. Rose of Lima Park at 8th and K; Sacramento Valley Station has Amtrak; 13,500 parking spaces within half a mile",
+      "url": "https://en.wikipedia.org/wiki/Golden_1_Center"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Keeping the Kings in Sacramento became a civic campaign as relocation loomed, and an ownership group led by Vivek Ranadivé agreed to build downtown with the city. Construction started in October 2014 on part of the old Downtown Plaza mall. Golden 1 Center replaced ARCO Arena and hosted its first regular-season game on 27 October 2016.",
+      "zh": "國王隊一度面臨遷城危機，留住球隊成了全市行動；Vivek Ranadivé領銜的新股東與市政府合作在市中心蓋館。2014年10月在舊Downtown Plaza購物中心部分基地上動工。Golden 1 Center接替ARCO Arena，2016年10月27日迎來首場例行賽。"
+    },
+    "architecture": {
+      "en": "The design draws on Northern California materials, including Sierra limestone, and pairs rooftop solar panels with power from a larger off-site solar field. It earned LEED Platinum certification in 2016. Artworks include a piece by Jeff Koons, and since 2022 purple beams shoot into the night sky after every Kings win.",
+      "zh": "外觀取材北加州在地材料，包括內華達山脈石灰岩；屋頂太陽能板搭配遠端大型太陽能場供電，2016年取得LEED白金級認證。館內外藝術品包括Jeff Koons的作品；2022年起每當國王贏球，紫色雷射光束就直衝夜空。"
+    },
+    "moments": {
+      "en": "The first playoff series in the building, in 2023, went the full seven games against Golden State. Stephen Curry scored 50 points in that Game 7, ending Sacramento’s season in the first round. The address itself, 500 David J. Stern Walk, honors the commissioner who helped keep the franchise here.",
+      "zh": "2023年館內首次季後賽系列賽與勇士鏖戰七場。柯瑞在第七戰攻下50分，國王首輪止步。球館地址500 David J. Stern Walk，也紀念協助球隊留在當地的前總裁史騰。"
+    },
+    "homeTeam": {
+      "en": "The Sacramento Kings arrived from Kansas City in 1985. Their 2023 return to the postseason snapped a drought that reached back to 2006. Domantas Sabonis anchors the frontcourt.",
+      "zh": "沙加緬度國王1985年自堪薩斯城遷入。2023年重返季後賽，終結自2006年以來的漫長空白。沙波尼斯是現今禁區的支柱。"
+    },
+    "visiting": {
+      "en": "SacRT light rail stops right by the arena at St. Rose of Lima Park station near 8th and K streets. Amtrak riders arrive at Sacramento Valley Station at 4th and I and can walk or hop on light rail. Drivers have more than 13,000 spaces within half a mile, and the arena anchors the DoCo shopping and dining district.",
+      "zh": "SacRT輕軌在8街與K街一帶的St. Rose of Lima Park站停靠，出站即到球館。搭Amtrak者在4街與I街的Sacramento Valley車站下車，步行或轉輕軌皆可。約800公尺內有超過一萬三千個停車位，球館周邊就是DoCo購物餐飲區。"
+    }
+  }
+}

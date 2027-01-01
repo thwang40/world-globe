@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-shimane",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Matsue City General Gymnasium (https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+    },
+    {
+      "text": "Capacity 4550",
+      "url": "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+    },
+    {
+      "text": "Home: Shimane Susanoo Magic",
+      "url": "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Matsue City General Gymnasium hosts B.PREMIER basketball in Matsue.",
+      "zh": "松江市體育館位於松江，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Matsue City General Gymnasium seats about 4,550 for basketball.",
+      "zh": "松江市體育館籃球賽事座位約4,550席。"
+    },
+    "moments": {
+      "en": "Matsue City General Gymnasium hosts B.League regular-season games per the league schedule.",
+      "zh": "松江市體育館依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Shimane Susanoo Magic list Matsue City General Gymnasium as a home venue in the B.PREMIER.",
+      "zh": "島根須佐之男在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Matsue.",
+      "zh": "館址在松江。"
+    }
+  }
+}

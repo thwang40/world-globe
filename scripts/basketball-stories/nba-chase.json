@@ -1,0 +1,60 @@
+{
+  "stadiumId": "nba-chase",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chase_Center",
+    "https://en.wikipedia.org/wiki/2022_NBA_Finals",
+    "https://en.wikipedia.org/wiki/2025_NBA_All-Star_Game"
+  ],
+  "claims": [
+    {
+      "text": "Privately financed; Warriors dropped the Pier 30-32 plan in 2014 and bought a Mission Bay site; opened 6 September 2019 with Metallica and the San Francisco Symphony",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+      "text": "About 18,000 seats; anchors an 11-acre site with offices, plazas and a 5.5-acre waterfront park; architect MANICA Architecture",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+      "text": "Warriors won the 2022 title; Valkyries won the 2026 WNBA Finals in seven games",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+      "text": "2022 Finals Game 5: Andrew Wiggins had 26 points and 13 rebounds in a 104-94 win",
+      "url": "https://en.wikipedia.org/wiki/2022_NBA_Finals"
+    },
+    {
+      "text": "Hosted the 2025 NBA All-Star Game on 16 February 2025; Stephen Curry was MVP",
+      "url": "https://en.wikipedia.org/wiki/2025_NBA_All-Star_Game"
+    },
+    {
+      "text": "Warriors in the Bay Area since 1962 and in Oakland 1971-2019",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+      "text": "UCSF/Chase Center station on the T Third Street line is next to the arena; ferry landing and commuter rail within a ten-minute walk",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Warriors first proposed a waterfront arena on Piers 30–32, then dropped that contested plan in 2014 and bought a site in Mission Bay. Privately financed Chase Center opened on 6 September 2019 with Metallica and the San Francisco Symphony sharing the stage. The move ended 47 seasons of home games mostly played across the bay in Oakland.",
+      "zh": "勇士原本想在30–32號碼頭蓋濱海球館，爭議聲中於2014年放棄，改買Mission Bay土地。完全民間出資的大通中心2019年9月6日以Metallica與舊金山交響樂團合演揭幕。球隊就此結束自1971年起以奧克蘭為主場的漫長歲月。"
+    },
+    "architecture": {
+      "en": "MANICA Architecture designed a rounded, layered shell holding about 18,000 for basketball, with the Warriors’ practice facility built inside. The arena anchors an 11-acre district of offices, shops and public plazas. A five-and-a-half-acre waterfront park across the street opens the front door toward the bay.",
+      "zh": "MANICA Architecture設計出圓弧分層的外殼，籃球賽事約可容納18,000人，勇士練球中心也併入館內。球館是約4.5公頃複合園區的主角，周圍有辦公大樓、商店與公共廣場。對街約2.2公頃的濱水公園，讓正門直接迎向海灣。"
+    },
+    "moments": {
+      "en": "Game 5 of the 2022 Finals saw Andrew Wiggins post 26 points and 13 rebounds in a 104–94 win over Boston, setting up the title the Warriors sealed one game later on the road. Stephen Curry was named MVP when the All-Star Game arrived on 16 February 2025. In 2026 the Valkyries won a seven-game WNBA Finals to claim their first championship.",
+      "zh": "2022年總決賽第五戰，威金斯攻下26分13籃板，以104比94擊敗塞爾提克，下一戰在客場完成封王。2025年2月16日明星賽在此舉行，柯瑞在自家球迷前獲選MVP。2026年女武神隊苦戰七場贏下WNBA總冠軍賽，拿到隊史首冠。"
+    },
+    "homeTeam": {
+      "en": "The Golden State Warriors have represented the Bay Area since 1962 and brought their Curry-era championship pedigree across the bridge. Their 2022 title, the franchise’s seventh, was the first won while based in San Francisco’s new building. The WNBA’s Valkyries share it, and on their nights the arena is nicknamed “Ballhalla.”",
+      "zh": "金州勇士1962年起扎根灣區，帶著柯瑞世代的冠軍底蘊搬進舊金山。2022年拿下隊史第七冠，也是進駐新館後的第一座。WNBA女武神隊同樣以此為家，她們出賽時球館有「Ballhalla」的暱稱。"
+    },
+    "visiting": {
+      "en": "Muni Metro’s T Third Street line stops at UCSF/Chase Center station right beside the arena, and since the Central Subway opened it runs straight into downtown and Chinatown. A ferry landing and a regional commuter rail station are both within about a ten-minute walk. On-site parking is limited to roughly 950 spaces.",
+      "zh": "舊金山Muni Metro的T Third Street線在球館旁設UCSF/Chase Center站，Central Subway通車後可直達市中心與中國城。渡輪碼頭與區域通勤鐵路車站步行約10分鐘。館內停車位僅約950個。"
+    }
+  }
+}

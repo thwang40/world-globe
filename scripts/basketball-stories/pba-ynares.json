@@ -1,0 +1,46 @@
+{
+  "stadiumId": "pba-ynares",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ynares_Center"
+  ],
+  "claims": [
+    {
+      "text": "Ynares Center (https://en.wikipedia.org/wiki/Ynares_Center)",
+      "url": "https://en.wikipedia.org/wiki/Ynares_Center"
+    },
+    {
+      "text": "Opened 2001",
+      "url": "https://en.wikipedia.org/wiki/Ynares_Center"
+    },
+    {
+      "text": "Capacity 12000",
+      "url": "https://en.wikipedia.org/wiki/Ynares_Center"
+    },
+    {
+      "text": "PBA schedule",
+      "url": "https://en.wikipedia.org/wiki/Ynares_Center"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ynares Center opened in 2001 in Antipolo.",
+      "zh": "Ynares中心2001年在安蒂波洛啟用，為PBA比賽場地。"
+    },
+    "architecture": {
+      "en": "Ynares Center seats about 12,000 for basketball.",
+      "zh": "Ynares中心籃球賽事座位約12,000席。"
+    },
+    "moments": {
+      "en": "Ynares Center hosts PBA regular-season games per the league schedule.",
+      "zh": "Ynares中心依聯盟賽程舉行PBA例行賽。"
+    },
+    "homeTeam": {
+      "en": "PBA clubs host games here per the league calendar.",
+      "zh": "PBA球隊依賽程在此比賽。"
+    },
+    "visiting": {
+      "en": "The building is in Antipolo.",
+      "zh": "館址在安蒂波洛。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-progressive",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Progressive_Field",
+    "https://www.mlb.com/guardians/ballpark",
+    "https://zh.wikipedia.org/wiki/%E9%80%B2%E6%AD%A5%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Cleveland’s club had rattled around a lakefront stadium that held some 78,000, shared with the football Browns. Voters rejected a domed proposal in 1984, then narrowly backed a tax on alcohol and tobacco in 1990 to build the Gateway complex with a neighboring arena. The park opened in April 1994 as Jacobs Field, named for the owning brothers’ purchase of rights, and Progressive, an insurer based in the suburbs, took over the name in 2008.",
+      "zh": "克里夫蘭球隊長年與美式足球布朗隊共用可容約七萬八千人的湖濱球場，看起來總是空蕩。1984年巨蛋方案遭選民否決，1990年以菸酒稅籌款的Gateway園區案才驚險過關，球場與隔壁室內館一起興建。1994年4月以Jacobs Field啟用，名稱來自老闆雅各布斯兄弟；2008年起由總部位於近郊的Progressive保險公司冠名。"
+    },
+    "architecture": {
+      "en": "Exposed white steel and tall vertical light towers, often likened to toothbrushes, echo the smokestacks and bridges of industrial Cleveland. Left field has a 19-foot wall nicknamed the Little Green Monster, and the bowl is angled toward the downtown skyline. Rebuilding in 2014–15 and again from 2023 to 2025 traded many upper-deck rows for social terraces and bars. Listed capacity here is 34,820.",
+      "zh": "外露的白色鋼構與常被比喻成牙刷的細高燈塔，呼應工業城的煙囪與橋梁。左外野牆高19英尺（約5.8公尺），人稱「小綠怪獸」，看台角度朝向市中心天際線。2014至2015年及2023至2025年兩波改造，把不少上層座位換成社交露台與酒吧。登錄容量34,820人。"
+    },
+    "moments": {
+      "en": "From June 1995 to April 2001 the park sold out 455 straight games. Swarming midges famously rattled Yankees reliever Joba Chamberlain in the 2007 playoffs. On September 14, 2017, Jay Bruce’s walk-off double beat Kansas City for a 22nd consecutive victory, an American League record. The 2016 World Series ended here in a rain-interrupted Game 7, won by the Cubs despite Rajai Davis’s stunning tying homer.",
+      "zh": "1995年6月至2001年4月，這裡連續455場滿座。2007年季後賽，湖邊飛來的大群蠓蟲讓洋基投手張伯倫方寸大亂。2017年9月14日，傑·布魯斯的再見二壘安打擊敗皇家，球隊寫下美聯紀錄22連勝。2016年世界大賽第七戰也在此落幕：戴維斯追平全壘打震撼全場，小熊仍在雨後延長賽勝出。"
+    },
+    "homeTeam": {
+      "en": "Known as the Indians until becoming the Guardians for 2022, the club takes its new name from the giant stone “Guardians of Traffic” on the Hope Memorial Bridge nearby. Its championships date to 1920 and 1948, the longest wait in the majors today. The 1990s lineup of Kenny Lofton, Jim Thome, Manny Ramírez and Omar Vizquel won pennants in 1995 and 1997, and José Ramírez anchors the modern team.",
+      "zh": "球隊原稱印地安人，2022年球季起改名守護者，靈感來自球場附近Hope紀念橋上的巨型石雕「交通守護者」。冠軍停留在1920與1948年，是目前大聯盟最漫長的等待。1990年代洛夫頓、湯米、拉米瑞茲與維斯奎爾組成的重砲打線在1995、1997年奪下聯盟冠軍；現今的看板球星是何塞·拉米瑞茲。"
+    },
+    "visiting": {
+      "en": "Take the RTA Rapid to Tower City and follow the indoor walkway and East 4th Street area toward the park, about ten minutes on foot. Order a hot dog with Bertman Ball Park Mustard, the brown mustard locals swear by. April and October nights off Lake Erie are cold. The center-field gate area and corner bar work well on standing tickets. Check the team site for tour dates, and see Heritage Park’s plaques behind center field.",
+      "zh": "搭RTA快速軌道到Tower City站，經室內通道與East 4th Street一帶步行約十分鐘。熱狗一定要擠當地人引以為傲的Bertman球場芥末醬（棕芥末）。4月與10月伊利湖畔夜晚很冷。買站票可利用中外野入口區與轉角酒吧觀賽。導覽日期請查官網，中外野後方的Heritage Park有隊史名人紀念牌。"
+    }
+  }
+}

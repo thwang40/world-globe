@@ -1,0 +1,77 @@
+{
+  "stadiumId": "nba-rocket",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rocket_Arena",
+    "https://en.wikipedia.org/wiki/1997_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/2009_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/2018_NBA_playoffs",
+    "https://en.wikipedia.org/wiki/2022_NBA_All-Star_Game",
+    "https://en.wikipedia.org/wiki/Cleveland_Cavaliers",
+    "https://en.wikipedia.org/wiki/2016_NBA_Finals",
+    "https://en.wikipedia.org/wiki/Tower_City_station"
+  ],
+  "claims": [
+    {
+      "text": "Opened October 1994 as Gund Arena in the Gateway complex, replacing Richfield Coliseum; Billy Joel concert 17 October 1994; Quicken Loans Arena 2005, Rocket Mortgage FieldHouse 2019, Rocket Arena 2025",
+      "url": "https://en.wikipedia.org/wiki/Rocket_Arena"
+    },
+    {
+      "text": "$185 million renovation finished September 2019; capacity before 2018 was 20,562; large rooftop LED sign",
+      "url": "https://en.wikipedia.org/wiki/Rocket_Arena"
+    },
+    {
+      "text": "1997 NBA All-Star Game with the 50 Greatest Players ceremony",
+      "url": "https://en.wikipedia.org/wiki/1997_NBA_All-Star_Game"
+    },
+    {
+      "text": "LeBron James buzzer three vs Orlando in 2009 playoffs",
+      "url": "https://en.wikipedia.org/wiki/2009_NBA_playoffs"
+    },
+    {
+      "text": "LeBron James buzzer three in Game 5 vs Indiana in 2018",
+      "url": "https://en.wikipedia.org/wiki/2018_NBA_playoffs"
+    },
+    {
+      "text": "2022 All-Star: Stephen Curry scored 50",
+      "url": "https://en.wikipedia.org/wiki/2022_NBA_All-Star_Game"
+    },
+    {
+      "text": "Cavaliers founded 1970 and won the 2016 title; Donovan Mitchell plays for them",
+      "url": "https://en.wikipedia.org/wiki/Cleveland_Cavaliers"
+    },
+    {
+      "text": "2016 title ended Cleveland's 52-year major professional sports championship drought",
+      "url": "https://en.wikipedia.org/wiki/2016_NBA_Finals"
+    },
+    {
+      "text": "Cleveland Monsters share the arena; WNBA Cleveland Sirens planned for 2028",
+      "url": "https://en.wikipedia.org/wiki/Rocket_Arena"
+    },
+    {
+      "text": "Walkway to Gateway links Tower City Center to Rocket Arena; all Rapid lines serve Tower City",
+      "url": "https://en.wikipedia.org/wiki/Tower_City_station"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Cavaliers had played since 1974 at the Richfield Coliseum, out in the countryside between Cleveland and Akron. Voters approved a sin tax in 1990 to fund the Gateway complex, and the arena opened downtown in October 1994 with a Billy Joel concert. It was Gund Arena, then Quicken Loans Arena and Rocket Mortgage FieldHouse, before becoming Rocket Arena in 2025.",
+      "zh": "騎士自1974年起在克里夫蘭與阿克倫之間郊野的Richfield Coliseum出賽。1990年選民通過菸酒附加稅興建Gateway園區，市區新館1994年10月以比利·喬演唱會揭幕。歷經Gund Arena、Quicken Loans Arena、Rocket Mortgage FieldHouse，2025年改稱Rocket Arena。"
+    },
+    "architecture": {
+      "en": "The arena shares the Gateway complex with the ballpark next door. It was listed at 20,562 seats until the 2018 renovation, which traded upper-deck seats for wider concourses in a $185 million project finished in 2019. An enormous LED message board covers part of the roof and is visible from above.",
+      "zh": "球館與隔壁棒球場同屬Gateway園區。2018年改建前登記20,562席；耗資1.85億美元、2019年完工的工程拿掉部分上層座位，換來更寬敞的走道。屋頂上巨大的LED看板從空中清晰可見。"
+    },
+    "moments": {
+      "en": "The 1997 All-Star Game celebrated the league’s 50 Greatest Players on its golden anniversary. LeBron James hit two unforgettable buzzer threes here, against Orlando in the 2009 playoffs and in Game 5 against Indiana in 2018. Stephen Curry’s 50-point All-Star show came in 2022.",
+      "zh": "1997年明星賽在NBA五十週年之際表揚50大球星。詹姆斯在此投出兩記難忘壓哨三分：2009年季後賽對魔術，以及2018年對溜馬第五戰。2022年明星賽柯瑞狂飆50分。"
+    },
+    "homeTeam": {
+      "en": "The Cleveland Cavaliers, founded in 1970, ended the city’s 52-year major-championship drought with the 2016 title sealed in Oakland. Donovan Mitchell leads the current contender. The AHL’s Monsters share the building, and a WNBA team, the Sirens, is scheduled to arrive in 2028.",
+      "zh": "1970年成軍的克里夫蘭騎士，2016年在奧克蘭封王，終結全市長達52年的大聯盟級冠軍荒。米契爾率領現今的爭冠陣容。AHL的Monsters冰球隊共用球館，WNBA的Sirens預計2028年加入。"
+    },
+    "visiting": {
+      "en": "Tower City Center, served by every RTA Rapid line, connects to the arena through the enclosed Walkway to Gateway, so rail riders can reach the doors indoors. Progressive Field sits next door, and a same-day ballgame adds to the crowds.",
+      "zh": "RTA快速運輸所有路線都匯集於Tower City Center，再經密閉的Walkway to Gateway空橋直通球館，搭車的球迷全程不必走到戶外。隔壁就是Progressive Field，同日有棒球賽時周邊人潮更多。"
+    }
+  }
+}

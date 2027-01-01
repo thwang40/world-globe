@@ -1,0 +1,32 @@
+{
+  "stadiumId": "kbo-jamsil",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jamsil_Baseball_Stadium",
+    "https://zh.wikipedia.org/wiki/%E8%A0%B6%E5%AE%A4%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.yna.co.kr/view/AKR20240708143800004",
+    "https://www.lgtwins.com/",
+    "https://www.doosanbears.com/"
+  ],
+  "sections": {
+    "history": {
+      "en": "Jamsil opened in 1982, the year professional baseball began in Korea, as part of the sports complex that would serve the 1988 Olympics. For decades it was the capital's shared home for LG and Doosan. The 2026 season was its last: the park gives way to a domed replacement, and both clubs move next door to the converted Olympic Stadium from 2027 to 2031.",
+      "zh": "蠶室棒球場 1982 年啟用，屬於後來舉辦 1988 年奧運的綜合運動場區。數十年來它是 LG 與斗山共用的首爾主場。2026 年是最後一季，原地將改建巨蛋；2027 至 2031 年兩隊移往隔壁改裝後的奧林匹克主競技場。"
+    },
+    "architecture": {
+      "en": "The old bowl was famous for size: 100 metres down the lines and 125 to centre, which turned many would-be home runs into outs. It listed 23,750 seats on three tiers. The temporary park inside the athletics stadium opens mainly the lower two levels, with room to expand for big games.",
+      "zh": "舊球場以寬大聞名，兩翼 100 公尺、中外野 125 公尺，不少深遠飛球到這裡只能變成出局，三層看台共 23,750 席。接替的臨時球場設在田徑主場館內，平時以一、二樓看台為主，重要賽事可再加開。"
+    },
+    "moments": {
+      "en": "In the 1982 amateur world championship final here, Kim Jae-bak's leaping squeeze bunt and Han Dae-hwa's three-run homer beat Japan, a scene every Korean fan knows. The venue hosted Olympic baseball in 1988. In November 2023 the LG Twins clinched their first Korean Series in 29 years on this field.",
+      "zh": "1988 年奧運棒球賽在此舉行。2023 年 LG 雙子拿下睽違 29 年的韓國大賽冠軍。2026 年韓職明星賽也在蠶室舉行，是這座球場最後一次承辦。"
+    },
+    "homeTeam": {
+      "en": "Two rivals shared one house: the LG Twins in pinstripes and the Doosan Bears, champions several times in the 2010s. Their head-to-head \"Jamsil derby\", especially around Children's Day, is among the KBO's hottest tickets. Each side brings its own cheer leader, drums and player songs, so the noise never really stops.",
+      "zh": "兩支宿敵共用一個家：直條紋的 LG 雙子，以及 2010 年代多次奪冠的斗山熊。兩隊「蠶室德比」尤其兒童節系列賽一票難求。雙方各有應援團長、鼓聲與球員專屬歌曲，全場聲浪幾乎沒有停過。"
+    },
+    "visiting": {
+      "en": "Ride Seoul Subway Line 2 or 9 to Sports Complex Station. Because of construction around the site, walking routes to the temporary park differ from the old exits, so follow the signs and leave extra time. Order chimaek (fried chicken and beer) for delivery pickup or at stalls, and confirm which club is the home side before buying: LG and Doosan use different ticket sites.",
+      "zh": "搭首爾地鐵 2 號線或 9 號線到「綜合運動場站」。周邊正在施工，前往臨時球場的動線與舊球場不同，請跟著指標走並多抓時間。韓式炸雞配啤酒是標準組合，可事先外帶。LG 與斗山的售票平台不同，買票前先看清楚當天誰是主隊。"
+    }
+  }
+}

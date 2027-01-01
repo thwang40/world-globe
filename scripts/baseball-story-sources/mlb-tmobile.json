@@ -1,0 +1,24 @@
+{
+  "stadiumId": "mlb-tmobile",
+  "name": "T-Mobile Park",
+  "nameZh": "T-Mobile Park",
+  "opened": 1999,
+  "capacity": 47929,
+  "wikiEn": "T-Mobile Park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/T-Mobile_Park",
+    "https://zh.wikipedia.org/wiki/T-Mobile%E7%90%83%E5%A0%B4"
+  ],
+  "en": {
+    "title": "T-Mobile Park",
+    "pageid": 351132,
+    "extract": "T-Mobile Park is a retractable roof ballpark in Seattle, Washington, United States. It is the home stadium of the Seattle Mariners of Major League Baseball and has a seating capacity of 47,368. It is in Seattle's SoDo neighborhood, near the western terminus of Interstate 90 and is owned and operated by the Washington State Major League Baseball Stadium Public Facilities District. The first game at the stadium was played on July 15, 1999.\nDuring the 1990s, the suitability of the Mariners' original stadium, the Kingdome, as an MLB facility came under question, and the team's ownership group threatened to relocate the team. In September 1995, King County voters defeated a ballot measure to secure public funding for a new baseball stadium. Shortly thereafter, the Mariners' first appearance in the MLB postseason and their victory in the 1995 American League Division Series (ALDS) revived public desire to keep the team in Seattle. As a result, the Washington State Legislature approved an alternate means of funding for the stadium with public money. The site, just south of the Kingdome, was selected in September 1996 and construction began in March 1997. The bonds issued to finance the stadium were retired on October 1, 2011, five years earlier than anticipated.\nT-Mobile Park is also used for amateur baseball events, including the Washington Interscholastic Activities Association high school state championships and one Washington Huskies baseball game per season. Major non-baseball events that have been held at T-Mobile Park include the 2001 Seattle Bowl, WrestleMania XIX in 2003, which attracted the stadium's record attendance of 54,097, and the 2024 NHL Winter Classic.\nThe stadium was originally named Safeco Field under a 20-year naming-rights deal with Seattle-based Safeco Insurance. T-Mobile acquired the naming rights on December 19, 2018, and the name change took effect on January 1, 2019.",
+    "url": "https://en.wikipedia.org/wiki/T-Mobile_Park"
+  },
+  "zh": {
+    "title": "T-Mobile球場",
+    "pageid": 4833099,
+    "extract": "T-Mobile球場（英語：T-Mobile Park），是一座位於美國華盛頓州西雅圖的棒球場，1995年，華盛頓州議會同意以公眾經費來興建這個球場，用來取代之前的國王巨蛋棒球場，1999年落成啟用時稱為塞菲科球場（Safeco Field），2018年塞費柯保險的冠名合約到期不續約，改由電信公司T-Mobile接手2019年至2043年之球場冠名權。T-Mobile球場由美國職棒大聯盟（MLB）負責營運，為西雅圖水手的主場，具有可移動屋頂，座位數為47,929個座位。\n\n\n參考資料",
+    "url": "https://zh.wikipedia.org/wiki/T-Mobile%E7%90%83%E5%A0%B4"
+  }
+}

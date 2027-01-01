@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-tokyodome",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tokyo_Dome",
+    "https://zh.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%B7%A8%E8%9B%8B",
+    "https://www.giants.jp/"
+  ],
+  "sections": {
+    "history": {
+      "en": "Tokyo Dome opened in March 1988 as Japan's first domed ballpark, replacing Korakuen Stadium next door, where the Giants' golden era with Sadaharu Oh and Shigeo Nagashima had played out. It rose on the site of a former cycling track. Nicknamed the Big Egg, it anchors an entertainment district of rides, a hotel and shops.",
+      "zh": "東京巨蛋 1988 年 3 月啟用，是日本第一座巨蛋球場，接替一旁的後樂園球場。巨蛋蓋在原競輪場用地上，暱稱「BIG EGG」，周邊結合遊樂園、飯店與商場。"
+    },
+    "architecture": {
+      "en": "The white membrane roof is held up by air kept at slightly higher pressure inside, which is why visitors exit through revolving doors or feel a gust at the gates. The field has artificial turf and fairly short power alleys that reward hitters. Baseball capacity is listed at 46,000, with steep upper decks.",
+      "zh": "白色薄膜屋頂靠內部略高的氣壓撐起，所以進出要走旋轉門，開門時常有一陣強風推背。場地鋪人工草皮，左右中外野距離偏短，打者較占便宜。棒球賽容量 46,000 人，上層看台坡度相當陡。"
+    },
+    "moments": {
+      "en": "In 2000 the Cubs and Mets opened the major-league season here, the first regular-season MLB games in Asia. Ichiro Suzuki took his final bow on March 21, 2019, circling the field after midnight as fans refused to leave. World Baseball Classic rounds and Japan's national-team nights have added to the building's lore.",
+      "zh": "2000 年小熊與大都會在此開打，是大聯盟第一次在亞洲舉行例行賽。2019 年 3 月水手與運動家在此打開幕系列賽，鈴木一朗在第二戰後引退。經典賽分組賽與日本代表隊的硬仗，也讓這裡成為亞洲棒球的重要舞台。"
+    },
+    "homeTeam": {
+      "en": "The Yomiuri Giants are Japan's oldest and most decorated professional club, and orange towels fill the first-base side. Rooting for them or against them is a national pastime. Taiwanese connections run deep, from Sadaharu Oh's record 868 home runs to Lu Ming-tsu's explosive debut in 1988 and later Daikan Yoh.",
+      "zh": "讀賣巨人是日本歷史最久、冠軍最多的職業球團，一壘側一片橘色毛巾海，愛它和討厭它的人都很多。台灣淵源深厚：王貞治效力巨人期間締造生涯 868 轟，呂明賜 1988 年登上一軍便掀起旋風，陽岱鋼後來也加盟效力。"
+    },
+    "visiting": {
+      "en": "JR Suidobashi is the usual approach; Korakuen on the Marunouchi and Namboku lines and Kasuga on the Toei Mita and Oedo lines also work. Inside the complex you will find the Japanese Baseball Hall of Fame, LaQua hot spring and plenty of player bento boxes. Giants weekends sell out fast, so book through official channels ahead.",
+      "zh": "最常見走法是 JR「水道橋站」，丸之內線、南北線「後樂園站」或都營三田線、大江戶線「春日站」也能到。園區內有野球殿堂博物館和 LaQua 溫泉，球場內球星便當選擇多。巨人週末場很搶手，建議提早透過官方管道購票。"
+    }
+  }
+}

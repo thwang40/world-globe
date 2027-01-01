@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-douliu",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%96%97%E5%85%AD%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.weichuan-dragons.com/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "Douliu Baseball Stadium opened in 2005 as Yunlin County’s flagship diamond for national high-school finals and pro exhibitions. The Wei Chuan Dragons now route southern weekend home dates here, giving central-south fans a modern 15,000-seat bowl without driving to Taichung or Tainan every series.",
+      "zh": "斗六棒球場2005年啟用，是雲林縣指標球場，青棒與業餘決賽常客。味全龍將部分南部主場挪到斗六，讓中南部球迷不必每週北上臺中。容量登錄15,000席。"
+    },
+    "architecture": {
+      "en": "Open-air bowl with symmetrical foul lines and a broad outfield typical of Taiwan municipal builds after 2000. Shade is limited along the first-base line until late afternoon; night games under LED rigs suit Yunlin’s humid summers.",
+      "zh": "開放式對稱型市立場，外野寬、一壘下午日照強，雲林夏夜濕熱，夜場搭配LED較舒適。"
+    },
+    "moments": {
+      "en": "Black Leopard Cup high-school title games packed the seats before CPBL moved in. Dragons southern home openers tested whether Yunlin could sustain weeknight ticket habits beyond Taipei media glare.",
+      "zh": "黑豹旗等青棒決賽在職棒進駐前即常滿座。龍隊南區主場開幕則測試雲林平日票房。"
+    },
+    "homeTeam": {
+      "en": "Wei Chuan lists Douliu as a secondary home alongside Tianmu and Taipei Dome, marketing central-south family packages on school breaks.",
+      "zh": "味全將斗六列為次主場，與天母、大巨蛋搭配，寒暑假主打親子套票。"
+    },
+    "visiting": {
+      "en": "Taiwan High-Speed Rail Yunlin Station plus county buses reach Douliu urban sections; taxis finish the hop to the sports park. Local douhua and braised-pork stands fuel tailgates. Parking lots surround the field—affordable compared with Taipei but dusty on dry March nights.",
+      "zh": "高鐵雲林站轉縣內公車到斗六市區，再短程計程車到球場。周邊豆花、爌肉便當是球迷宵夜。平面停車充足、費用低於北部，三月底乾風夜留意沙塵。"
+    }
+  }
+}

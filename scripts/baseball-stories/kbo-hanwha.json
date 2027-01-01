@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-hanwha",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Daejeon_Hanwha_Life_Ballpark",
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A0%84%ED%95%9C%ED%99%94%EC%83%9D%EB%AA%85%EB%B3%BC%ED%8C%8C%ED%81%AC",
+    "https://www.hanwhaeagles.co.kr/"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Eagles played for decades at Hanbat Stadium, one of the smallest and oldest parks in the league. Daejeon and Hanwha began building next door in 2022, and the new ballpark opened in March 2025. It arrived just as the team turned competitive, and sold-out signs became routine.",
+      "zh": "韓華鷹長年使用老舊的韓巴棒球場。大田市與韓華集團 2022 年在舊球場旁動工興建新家，2025 年 3 月啟用。"
+    },
+    "architecture": {
+      "en": "The field is asymmetrical, with an 8-metre glass \"Monster Wall\" in right field and a two-storey bullpen built into it. Up on the third-base side an infinity pool lets ticket holders swim while watching, and there are private tubs nearby. Listed capacity is 20,000.",
+      "zh": "場地左右不對稱，右外野立著高 8 公尺的玻璃「怪物牆」，牆後是雙層牛棚。三壘側高樓層設有無邊際泳池和按摩浴缸席，可以邊泡水邊看球，是相當特別的體驗。球場容量 20,000 人。"
+    },
+    "moments": {
+      "en": "On May 17, 2025, Cody Ponce struck out 18 SSG batters in eight innings, a KBO record for a regulation game. In Game 3 of that autumn's Korean Series, Hanwha scored six runs in the eighth to beat LG 7-3, its first home Series win since 1999. LG still took the title, but Daejeon had its night.",
+      "zh": "啟用首年，球場就舉辦了韓職明星賽；73 場例行賽有 62 場滿場，刷新韓職紀錄。同年秋天球場首度迎來季後賽與韓國大賽，韓華鷹最終以 1 勝 4 敗不敵 LG 雙子。"
+    },
+    "homeTeam": {
+      "en": "Hanwha fans earned the nickname \"bodhisattva fans\" for their patience through long losing years. Hometown ace Ryu Hyun-jin returned from the major leagues in 2024 and gave them a face to rally behind. Orange everything and the late-inning chant of \"Choi-gang Hanwha\" shake the stands, and Taiwanese lefty Wang Yen-cheng joined for 2026.",
+      "zh": "韓華球迷熬過多年低潮仍不離不棄，被稱作「菩薩球迷」。王牌柳賢振 2024 年從大聯盟回到老東家，成為精神支柱。第八局全場清唱的「最強韓華」震撼力十足；台灣左投王彥程 2026 年以亞洲外援身分加盟，讓台灣球迷多了一個追蹤理由。"
+    },
+    "visiting": {
+      "en": "Daejeon is about an hour from Seoul by KTX. From Daejeon Station, take express bus 4 or route 802, or a short taxi ride; the subway is not close. Stop at Sungsimdang, the city's beloved bakery, on the way. Pool and tub seats sell separately, need your own swimwear, and close after the seventh inning.",
+      "zh": "首爾搭 KTX 到大田約一小時。從「大田站」搭急行 4 號或 802 號公車，或直接搭計程車，地鐵站離球場有段距離。順路到名店聖心堂買麵包再進場是當地玩法。泳池席需另外訂票、自備泳衣，7 局結束就關閉。"
+    }
+  }
+}

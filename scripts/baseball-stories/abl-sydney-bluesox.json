@@ -1,0 +1,30 @@
+{
+  "stadiumId": "abl-sydney-bluesox",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_Baseball_Stadium",
+    "https://theabl.com.au/",
+    "https://www.sydneybluesox.com.au/"
+  ],
+  "sections": {
+    "history": {
+      "en": "Blacktown Olympic Park rose in Rooty Hill ahead of the 2000 Sydney Games; the baseball stadium opened in 1999 as the secondary diamond while the main Olympic bracket played at Blacktown Showground’s expansion. Baseball NSW later made the park its headquarters, hosting Claxton Shield blocks from 2002 through 2006 and the 2009 showcase round. When the ABL relaunched in November 2010 the Sydney Blue Sox adopted the venue—marketing it today as Blue Sox Stadium inside the wider Blacktown International Sportspark.",
+      "zh": "1999 年為 2000 年雪梨奧運，Rooty Hill 的 Blacktown Olympic Park 闢建，棒球場作次級賽場，主賽程在 Showground 擴建區進行。此後 Baseball NSW 以此為總部，2002–2006 年承辦 Claxton Shield，2009 年再辦展示輪。2010 年 11 月職棒重啟時雪梨藍襪進駐，現於 Blacktown International Sportspark 內以 Blue Sox Stadium 行銷。"
+    },
+    "architecture": {
+      "en": "Listed capacity is 3,000 on natural grass with outfield distances near ninety-eight metres down the lines and about one hundred twenty-three metres to centre—balanced for wood-bat summer ball. The stadium sits inside a multi-sport precinct with cricket ovals, soccer pitches, and A-League training bases, but the baseball bowl keeps full fencing, bullpens, and broadcast-ready lighting for Prime time ABL slots.",
+      "zh": "登錄容量 3,000 席，天然草皮，左右約九十八公尺、中堅約一百二十三公尺，適合木棒夏季賽。球場位於含板球、足球與職足訓練基地的園區內，但棒球本體仍維持完整圍網、牛棚與適合黃金時段轉播的照明。"
+    },
+    "moments": {
+      "en": "Olympic baseball warm-ups in 2000 lent the fencing and foul poles an international polish still visible in archival photos. Claxton Shield title rounds through the mid-2000s kept Rooty Hill on the national calendar before the Blue Sox era. The franchise’s inaugural ABL game in 2010 introduced western Sydney to winter baseball on a diamond built for global tourists two summers earlier.",
+      "zh": "2000 年奧運棒球暖身賽讓圍網與標桿具國際賽水準，舊照仍可見。2000 年代中期多屆 Claxton Shield 決賽輪把 Rooty Hill 留在全國賽程。2010 年藍襪職棒首秀，讓雪梨西區在兩年前招待過奧運旅客的場地上迎接夏季棒球。"
+    },
+    "homeTeam": {
+      "en": "Sydney Blue Sox lean on western Sydney’s immigrant baseball communities and college partnerships; home games emphasize family bundles and post-game autograph arcs along the first-base concourse. Sharing the sportspark with Football NSW occasionally shifts parking flows, but the baseball stadium remains the only ABL venue inside an Olympic legacy park.",
+      "zh": "雪梨藍襪深耕西雪梨移民棒球社群與大學合作；主場主打家庭套票與一壘廊道簽名活動。與足球總會共用園區偶爾改變停車動線，但這仍是職棒唯一落在奧運遺產園區內的主場。"
+    },
+    "visiting": {
+      "en": "Enter via Blacktown International Sportspark gates on Eastern Road, Rooty Hill—event parking is ample compared with inner-city parks but still plan time when Wanderers training coincides. Sydney Metro North West serves Rooty Hill station with a shuttle walk to the precinct; Western Line trains to Rooty Hill or Mount Druitt also work with local bus connections. Canteens stock stadium classics plus western-Sydney halal-friendly options; shade along the third-base line helps December afternoon games. Double-check Blue Sox ticketing for fireworks nights when exits funnel toward the cricket oval car park.",
+      "zh": "由 Rooty Hill Eastern Road 進入 Blacktown International Sportspark——相較市中心，停車位充足，但與流浪者訓練撞期仍要預留時間。雪梨地鐵西北線 Rooty Hill 站步行可到園區；西線火車至 Rooty Hill 或 Mount Druitt 再轉公車亦可行。小吃有球場經典與西區清真友善選項；12 月午場三壘側較早有遮蔭。煙火夜散場多導向板球場停車區，購票頁會註記動線。"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "stadiumId": "b1-kitayell",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+  ],
+  "claims": [
+    {
+      "text": "Hokkai Kitayell (https://en.wikipedia.org/wiki/Hokkai_Kitayell)",
+      "url": "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+    },
+    {
+      "text": "B.PREMIER venue",
+      "url": "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+    },
+    {
+      "text": "Capacity 8000",
+      "url": "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+    },
+    {
+      "text": "Home: Levanga Hokkaido",
+      "url": "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Hokkai Kitayell hosts B.PREMIER basketball in Sapporo.",
+      "zh": "北小樽檢瓶斗體育館位於札幌，舉辦B.PREMIER賽事。"
+    },
+    "architecture": {
+      "en": "Hokkai Kitayell seats about 8,000 for basketball.",
+      "zh": "北小樽檢瓶斗體育館籃球賽事座位約8,000席。"
+    },
+    "moments": {
+      "en": "Hokkai Kitayell hosts B.League regular-season games per the league schedule.",
+      "zh": "北小樽檢瓶斗體育館依聯盟賽程舉行B.League例行賽。"
+    },
+    "homeTeam": {
+      "en": "Levanga Hokkaido list Hokkai Kitayell as a home venue in the B.PREMIER.",
+      "zh": "北海道雷班加在B.PREMIER以此為主場。"
+    },
+    "visiting": {
+      "en": "The building is in Sapporo.",
+      "zh": "館址在札幌。"
+    }
+  }
+}

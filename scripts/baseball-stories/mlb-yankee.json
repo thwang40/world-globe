@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-yankee",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yankee_Stadium",
+    "https://www.mlb.com/yankees/ballpark",
+    "https://zh.wikipedia.org/wiki/%E6%B4%8B%E5%9F%BA%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "George Steinbrenner spent more than two decades pressing for a new home, at times waving a move to New Jersey, before ground was broken on 16 August 2006, the anniversary of Babe Ruth's death. The park rose on former parkland in Macombs Dam Park across 161st Street from the House that Ruth Built, at a cost of about $2.3 billion and amid protests over public subsidies. It opened in April 2009, and the Yankees won the World Series that same autumn.",
+      "zh": "老闆George Steinbrenner爭取新球場長達二十多年，期間不時以遷往紐澤西施壓；2006年8月16日，也就是貝比·魯斯忌日當天，工程正式動土。新家蓋在161街對面的Macombs Dam公園舊地，與「魯斯所建之屋」隔街相望，造價約23億美元，公帑補貼與公園用地都引發抗議。球場2009年4月啟用，同年秋天洋基就奪下世界大賽冠軍。"
+    },
+    "architecture": {
+      "en": "The Indiana limestone facade revives the look of the 1923 original, and the white frieze again crowns the upper deck. Inside Gate 6 the tall Great Hall hangs banners of club legends. Monument Park sits beyond center field. The short right-field porch, only 314 feet (96 m) down the line, rewards left-handed pull hitters, while a larger share of the 46,537 seats sits in the lower bowl than at the old park.",
+      "zh": "印第安納石灰岩立面重現1923年老球場的樣貌，白色拱形簷飾再度環繞上層看台。主要入口內是挑高的Great Hall，懸掛歷代名將布條；紀念公園位於中外野後方。右外野邊線僅314英尺（約96公尺），短右外野牆特別討好左打拉打者；全場46,537席中，下層看台所占比例遠高於舊球場。"
+    },
+    "moments": {
+      "en": "Hideki Matsui drove in six runs as the Yankees clinched their 27th title here on 4 November 2009. Derek Jeter reached 3,000 hits with a home run in July 2011 and ended his final home game with a walk-off single in September 2014. Mariano Rivera passed Trevor Hoffman with career save number 602 in 2011, and Aaron Judge hit his 60th homer here during his 2022 record chase.",
+      "zh": "2009年11月4日松井秀喜單場打進6分，洋基在此拿下隊史第27冠。基特2011年7月以全壘打完成生涯3000安，2014年9月的主場告別戰再以再見安打收尾。李維拉2011年拿下生涯第602次救援成功，超越Trevor Hoffman；賈吉2022年挑戰紀錄途中的第60轟也出現在這裡。"
+    },
+    "homeTeam": {
+      "en": "No franchise has won more championships than the Yankees, with 27. Ruth and Lou Gehrig, Joe DiMaggio, Yogi Berra and Mickey Mantle, then Jeter, Rivera and Judge form a lineage that explains the pinstripes' global reach. The club's habits are famously formal, from the ban on beards that was relaxed only in 2025 to Frank Sinatra's “New York, New York” after the final out.",
+      "zh": "洋基以27座世界大賽冠軍高居各隊之首。從魯斯、蓋瑞格、迪馬喬、Yogi Berra、曼托，到基特、李維拉與賈吉，一脈相承的球星讓條紋球衣紅遍全球。球隊作風向來講究，行之多年的禁蓄鬍規定直到2025年才放寬；比賽結束後，場內照例響起Frank Sinatra的《New York, New York》。"
+    },
+    "visiting": {
+      "en": "Ride the 4, B or D subway to 161st Street–Yankee Stadium, or Metro-North to Yankees–East 153rd Street, which gets extra service from Grand Central on game days. Arrive when gates open, because Monument Park closes before first pitch. Bleacher fans in Section 203 start a roll call of the fielders in the first inning. Check the bag rules before leaving your hotel, and book a stadium tour if you want a closer look.",
+      "zh": "搭地鐵4、B或D線到161街–Yankee Stadium站，或乘Metro-North到Yankees–East 153rd Street站，比賽日另有從中央車站加開的班次。紀念公園在開打前就會關閉，想參觀請趁剛開放入場時前往。外野203區的死忠球迷會在一局上逐一點名守備球員。出發前先確認隨身包規定；想看得更深入，可預約球場導覽。"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "stadiumId": "b1-chiba-port",
+  "sources": [
+    "https://ja.wikipedia.org/wiki/千葉ポートアリーナ",
+    "https://en.wikipedia.org/wiki/Chiba_Port_Arena",
+    "https://ja.wikipedia.org/wiki/アルティーリ千葉"
+  ],
+  "claims": [
+    {
+      "text": "Chiba Port Arena opened on 25 March 1991 with up to 7,512 seats",
+      "url": "https://ja.wikipedia.org/wiki/千葉ポートアリーナ"
+    },
+    {
+      "text": "It uses the Chibagin Arena name from 1 October 2026",
+      "url": "https://ja.wikipedia.org/wiki/千葉ポートアリーナ"
+    },
+    {
+      "text": "It hosted the 2021 Asian Men's Volleyball Championship; the main floor is 63.5 by 40 metres",
+      "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
+    },
+    {
+      "text": "It is 8 minutes on foot from Shiyakusho-mae monorail station and about 15 from Chiba and Chiba-Minato stations",
+      "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
+    },
+    {
+      "text": "Altiri Chiba, founded in 2020, play at the arena and joined B.Premier for 2026-27",
+      "url": "https://ja.wikipedia.org/wiki/アルティーリ千葉"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Chiba's city arena opened in March 1991 in the Port Square district and hosts everything from coming-of-age ceremonies to pro wrestling. Chiba Bank's naming deal turned it into Chibagin Arena in October 2026.",
+      "zh": "千葉市的這座球館1991年3月在Port Square開館，從成年禮到職業摔角都辦。2026年10月起依千葉銀行命名權合約改稱千葉銀行體育館。"
+    },
+    "architecture": {
+      "en": "The main floor measures 63.5 by 40 metres, with a smaller sub-arena alongside. Maximum seating is 7,512, and a 230-inch video board serves the stands.",
+      "zh": "主場地長63.5公尺、寬40公尺，旁有副場。最多7,512席，並設有230吋大型螢幕。"
+    },
+    "moments": {
+      "en": "The 2021 Asian Men's Volleyball Championship was held here. A less welcome memory came in May 2025, when a power cut forced the cancellation of a B2 playoff final game involving Altiri.",
+      "zh": "2021年亞洲男排錦標賽在此舉行。較不愉快的記憶是2025年5月停電，導致Altiri出戰的B2季後賽決賽取消。"
+    },
+    "homeTeam": {
+      "en": "Altiri Chiba rose from B3 through three straight B2 East division titles to B1 and then B.Premier within a few seasons of their 2020 founding. The Chiba Jets have also used the arena as a second home.",
+      "zh": "2020年成立的Altiri千葉自B3起步，連三年拿下B2東區第一，數季之內躍升B1與B Premier。千葉噴射機也曾以本館為第二主場。"
+    },
+    "visiting": {
+      "en": "From the Chiba Urban Monorail's Shiyakusho-mae station it is an eight-minute walk. Chiba, Chiba-Minato and Keisei Chiba-Chuo stations are also within roughly 12 to 16 minutes on foot.",
+      "zh": "千葉都市單軌市役所前站步行8分鐘。JR千葉站、千葉港站與京成千葉中央站步行約12至16分鐘。"
+    }
+  }
+}

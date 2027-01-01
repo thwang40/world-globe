@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-kyocera",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kyocera_Dome_Osaka",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B7%A8%E8%9B%8B",
+    "https://www.buffaloes.co.jp/"
+  ],
+  "sections": {
+    "history": {
+      "en": "Osaka Dome opened in 1997 in Nishi Ward, giving the Kintetsu Buffaloes an indoor home after years at Fujiidera. Kyocera bought the naming rights in 2006. Following the 2004-05 merger of Kintetsu and the Orix BlueWave, it became the main base of the combined Orix Buffaloes, while Hanshin borrows it when high-school baseball occupies Koshien.",
+      "zh": "大阪巨蛋 1997 年在西區啟用，讓近鐵猛牛從藤井寺球場搬進室內。2006 年起由京瓷冠名。近鐵與歐力士藍浪合併後，這裡成為歐力士猛牛的主要主場；甲子園舉行高中大賽期間，阪神虎也會借用。"
+    },
+    "architecture": {
+      "en": "The silver exterior looks like a landed spacecraft, and inside a high ceiling hangs ringed structures that a towering fly can occasionally reach, triggering special ground rules. The floor is artificial turf and can be reconfigured for concerts. Baseball capacity is listed at 36,220, with shops and dining built into the lower levels.",
+      "zh": "銀色外觀像一艘降落的飛碟，室內挑高的天花板懸著環狀構造，極高的飛球偶爾會打到，因此另有場地規則。場地鋪人工草皮，可配合演唱會改裝。棒球賽容量 36,220 人，低樓層還有商場與餐廳。"
+    },
+    "moments": {
+      "en": "On September 26, 2001, Kintetsu pinch-hitter Hirotoshi Kitagawa hit a walk-off grand slam that overturned the game and clinched the pennant. Masataka Yoshida's two-run walk-off won Game 5 of the 2022 Japan Series for Orix. In 2023 Hanshin took Game 7 here, ending a 38-year wait for a championship.",
+      "zh": "近鐵猛牛在 2001 年拿下洋聯冠軍；合併後的歐力士猛牛於 2021 至 2023 年完成洋聯三連霸，並在 2022 年拿下日本一。"
+    },
+    "homeTeam": {
+      "en": "Orix rose from years in the second division to win three straight Pacific League pennants from 2021 to 2023, powered by ace Yoshinobu Yamamoto before he left for Los Angeles. The club carries both the Kintetsu and BlueWave heritage, and sometimes revives those old uniforms on throwback nights in Osaka and Kobe.",
+      "zh": "歐力士走出多年低潮，2021 到 2023 年洋聯三連霸，王牌山本由伸是當時的核心，之後轉戰洛杉磯道奇。球團同時承接近鐵與藍浪兩段歷史，復刻主題日常讓大阪、神戶的老球迷重溫舊球衣。"
+    },
+    "visiting": {
+      "en": "Dome-mae Chiyozaki on the Osaka Metro Nagahori Tsurumi-ryokuchi Line and Dome-mae on the Hanshin Namba Line are both right beside the building; JR Taisho is a short walk. Namba is only minutes away, so save room for takoyaki afterwards. Being indoors, it is a safe pick for rainy-season travel.",
+      "zh": "大阪地鐵長堀鶴見綠地線「圓頂球場前千代崎站」與阪神難波線「圓頂球場前站」出站即到，JR 環狀線「大正站」走路也不遠。離難波很近，賽後可以去吃章魚燒。室內球場不怕下雨，梅雨季排行程最安心。"
+    }
+  }
+}

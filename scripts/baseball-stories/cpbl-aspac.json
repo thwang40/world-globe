@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-aspac",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E4%BA%9E%E5%A4%AA%E5%9C%8B%E9%9A%9B%E6%A3%92%E7%90%83%E8%A8%93%E7%B7%B4%E4%B8%AD%E5%BF%83",
+    "https://www.unilions.com.tw/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Asia-Pacific International Baseball Training Center in Annan opened in phases across the 2010s, with youth diamonds hosting U-12 World Cup games before the senior main stadium matured. The Uni-President Lions shifted a large 2026 home slate to the ASPAC main field, giving Tainan a purpose-built 23,500-seat pro stage beside wetlands and the National Museum of Taiwan History. Secondary diamonds still train amateurs while the big bowl runs CPBL ticket windows.",
+      "zh": "臺南安南亞太國際棒球訓練中心分期啟用，少棒場曾先承辦U-12世界盃，成棒主場完工後容量登錄23,500席。2026年起統一獅把大量一軍主場移至此，與濕地及國立臺灣歷史博物館為鄰。園區另有多座訓練場，職棒與業餘分享同一棒球村。"
+    },
+    "architecture": {
+      "en": "The main stadium seats about 23,500 with modern clubhouses separated from youth fields by service roads. Outfield dimensions follow current CPBL guidance; roofs are open with tall light rigs for night double-headers. Parking rings and museum plazas absorb overflow from youth tournaments when the Lions add fireworks shows.",
+      "zh": "主球場約23,500席，倉儲與少棒訓練場以車道分隔。外野尺規符合現行中職建議，開放式高桿燈可做夜間雙賽。博物館廣場與外環停車可吸收業餘賽與職棒煙火賽人潮。"
+    },
+    "moments": {
+      "en": "U-12 World Cup finals brought global youth stars to the ASPAC youth diamonds. Lions home debuts in 2026 tested whether fans would drive past downtown Tainan to the Annan wetlands for weeknight games. Asia Winter League exhibition swings in 2026 previewed how the park might host cross-border winter baseball.",
+      "zh": "U-12世界盃決賽讓青年球星踏入亞太少棒場。2026統一獅主場首秀，考驗球迷是否願意繞到安南濕地夜間看球。2026亞洲冬季聯盟等交流賽，預告園區冬季接外隊的可能。"
+    },
+    "homeTeam": {
+      "en": "The Uni-President Lions schedule roughly four dozen CPBL home games here from 2026 while still booking Taipei Dome, Chiayi, and Taitung for geographic balance—yet ASPAC is marketed as the new southern anchor replacing Taichung inter-regional commutes.",
+      "zh": "統一獅2026年起約48場一軍主場在亞太，仍搭配大巨蛋、嘉義、臺東平衡地理，但對外宣傳上亞太已是南台新主場，取代早年二級球場往返。"
+    },
+    "visiting": {
+      "en": "Driving uses National Freeway 1 exits toward Annan and Changhe corridors; HSR Tainan Station runs Lions-game shuttles when announced. Parking lots share space with museum visitors—arrive early. On-site concessions are newer than legacy municipal parks; outfield berm experiments continue. Combine history-museum tickets with afternoon batting practice strolls if schedules allow.",
+      "zh": "開車可走國道1號安南交流道經長和路環館路；高鐵臺南站是否有獅隊接駁需看當週公告。停車與博物館共用，建議提早。餐飲設備新於老市立場。外野草皮試驗持續中，若時間充裕可搭配歷史博物館上午行程再進場。"
+    }
+  }
+}

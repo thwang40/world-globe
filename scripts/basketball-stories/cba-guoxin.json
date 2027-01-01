@@ -1,0 +1,49 @@
+{
+  "stadiumId": "cba-guoxin",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Conson_Gymnasium",
+    "https://zh.wikipedia.org/wiki/青岛体育中心国信体育馆",
+    "https://zh.wikipedia.org/wiki/青岛国信海天雄鹰篮球俱乐部",
+    "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛"
+  ],
+  "claims": [
+    {
+      "text": "Conson Gymnasium in Qingdao holds 12,500 and hosted the 2011 Sudirman Cup",
+      "url": "https://en.wikipedia.org/wiki/Conson_Gymnasium"
+    },
+    {
+      "text": "The gym at 765 Tong'an Road, Laoshan, was finished in February 2009 and hosted National Games skating events; floor area is about 48,000 square metres",
+      "url": "https://zh.wikipedia.org/wiki/青岛体育中心国信体育馆"
+    },
+    {
+      "text": "It is the Qingdao Eagles' home",
+      "url": "https://zh.wikipedia.org/wiki/青岛国信海天雄鹰篮球俱乐部"
+    },
+    {
+      "text": "Qingdao list Guoxin Gymnasium and Pingdu Olympic Center as 2026-27 homes",
+      "url": "https://zh.wikipedia.org/wiki/2026年至2027年中国男子篮球职业联赛"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Qingdao began work in September 2005 after winning a share of China's 11th National Games, and the hall was finished in February 2009. Short track speed skating opened its competitive life that spring.",
+      "zh": "青島取得第十一屆全運會承辦權後，2005年9月動工，2009年2月竣工。當年春天先以短道競速滑冰賽事啟用場地。"
+    },
+    "architecture": {
+      "en": "The 12,500-seat arena sits in a building of about 48,000 square metres, described as the largest sports hall in Shandong at the time. Its floor converts between ice, basketball, gymnastics and stage shows.",
+      "zh": "館內設12,500席，總建築面積約4.8萬平方公尺，落成時號稱全省最大體育場館。場地可在冰面、籃球、體操與舞台演出間轉換。"
+    },
+    "moments": {
+      "en": "National Games figure skating, short track and table tennis were held here in 2009. Qingdao then used it for the 2011 Sudirman Cup badminton team championships, and the 2025 Asian mixed team event brought badminton back.",
+      "zh": "2009年全運會花式滑冰、短道競速與桌球賽在此舉行。2011年蘇迪曼盃羽球賽接棒，2025年亞洲羽球混合團體錦標賽再度回到本館。"
+    },
+    "homeTeam": {
+      "en": "The Qingdao Eagles, a club descended from the Jinan Military Region team of 1959, make this their main home. Their 2026–27 schedule also takes some games to the Olympic center in Pingdu.",
+      "zh": "青島雄鷹的前身可追溯至1959年成立的濟南軍區籃球隊，以本館為主要主場。2026–27季另有部分賽事移師平度奧體中心。"
+    },
+    "visiting": {
+      "en": "The address is 765 Tong'an Road in Laoshan District, on the Qingdao Sports Centre campus. Check whether your fixture is in Qingdao or Pingdu, which are well apart.",
+      "zh": "地址為青島市嶗山區同安路765號的青島體育中心園區。購票時留意比賽在青島市區或平度，兩地相距甚遠。"
+    }
+  }
+}

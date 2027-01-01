@@ -1,0 +1,56 @@
+{
+  "stadiumId": "nbl-john",
+  "sources": [
+    "https://en.wikipedia.org/wiki/John_Cain_Arena",
+    "https://en.wikipedia.org/wiki/Richmond_railway_station,_Melbourne",
+    "https://en.wikipedia.org/wiki/Melbourne_United"
+  ],
+  "claims": [
+    {
+      "text": "John Cain Arena was completed in 2000 with a velodrome track under the seating and a retractable roof",
+      "url": "https://en.wikipedia.org/wiki/John_Cain_Arena"
+    },
+    {
+      "text": "It was Vodafone Arena, then Hisense Arena and Melbourne Arena, before taking the John Cain name in December 2020",
+      "url": "https://en.wikipedia.org/wiki/John_Cain_Arena"
+    },
+    {
+      "text": "A basketball record 10,300 saw United beat the Breakers on 4 December 2016",
+      "url": "https://en.wikipedia.org/wiki/John_Cain_Arena"
+    },
+    {
+      "text": "Melbourne United and South East Melbourne Phoenix share it as main home court",
+      "url": "https://en.wikipedia.org/wiki/John_Cain_Arena"
+    },
+    {
+      "text": "Richmond station has a special events entrance used for Melbourne Park",
+      "url": "https://en.wikipedia.org/wiki/Richmond_railway_station,_Melbourne"
+    },
+    {
+      "text": "Melbourne United have won six NBL championships",
+      "url": "https://en.wikipedia.org/wiki/Melbourne_United"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The arena was completed in 2000 as Melbourne Park's multi-purpose showcase and opened under the Vodafone name. It later traded as Hisense Arena and Melbourne Arena before honouring former premier John Cain from December 2020.",
+      "zh": "本館2000年完工，是墨爾本公園的多功能旗艦場館，最初以Vodafone冠名。其後改稱Hisense Arena與Melbourne Arena，2020年12月起以紀念前州長John Cain命名。"
+    },
+    "architecture": {
+      "en": "A cycling track hides beneath banks of seats that rise when the velodrome is needed, and the roof retracts. Basketball seating is counted at 10,300, dropping to around 4,500 when the track is exposed.",
+      "zh": "看台下藏著自行車賽道，需要時整排座位升起露出場地，屋頂也可開合。籃球座位以10,300席計，啟用賽車道時約剩4,500席。"
+    },
+    "moments": {
+      "en": "On 4 December 2016, 10,300 people watched Melbourne United beat the New Zealand Breakers 98–74, a basketball high for the venue. The building also hosted 2006 Commonwealth Games basketball and the 2007 FIBA Oceania Championship.",
+      "zh": "2016年12月4日，10,300人見證墨爾本聯以98比74擊敗紐西蘭破壞者，創下館內籃球觀眾新高。2006年大英國協運動會籃球賽與2007年FIBA大洋洲錦標賽也在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Melbourne United, formerly the Tigers of Andrew Gaze's era, hold six NBL championships. South East Melbourne Phoenix share the court and also schedule some home games at the State Basketball Centre.",
+      "zh": "墨爾本聯前身是Andrew Gaze時代的老虎隊，握有六座NBL冠軍。東南墨爾本鳳凰共用本館，部分主場賽事另排在州立籃球中心。"
+    },
+    "visiting": {
+      "en": "Walk from the city or take a train to Richmond station, which opens a special-events entrance for Melbourne Park. During the Australian Open in January the precinct runs on tennis time, so basketball dates shift around it.",
+      "zh": "可從市區步行，或搭火車到Richmond站，該站會為墨爾本公園活動開啟專用出入口。每年1月澳網期間園區以網球為主，籃球賽程會避開。"
+    }
+  }
+}

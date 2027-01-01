@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-nationals",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nationals_Park",
+    "https://www.mlb.com/nationals/ballpark",
+    "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Washington lost its second Senators franchise to Texas after 1971 and went more than three decades without a team until the Montreal Expos moved in for 2005, borrowing old RFK Stadium. The city chose an industrial stretch of the Anacostia waterfront and financed the new park with bonds. Built on a design-build schedule of under two years, it opened in March 2008 and helped transform the Navy Yard district.",
+      "zh": "第二代參議員1971年球季後遷往德州，華府空窗三十多年，直到蒙特婁博覽會2005年遷入，暫借老舊的RFK體育場。市政府選定安那卡斯提亞河畔的工業地帶，主要靠發行債券籌資，採邊設計邊施工、不到兩年趕完。球場2008年3月啟用，帶動Navy Yard一帶脫胎換骨。"
+    },
+    "architecture": {
+      "en": "HOK Sport and Devrouax & Purnell chose pale precast stone, glass and steel to echo the capital's civic buildings rather than retro brick. It was the first major American professional stadium to earn LEED green certification, with water filtration that protects the river. Cherry trees grow beyond left field, the upper deck is split in homage to Griffith Stadium, and some high seats still glimpse the Capitol.",
+      "zh": "HOK Sport與Devrouax & Purnell以淺色預鑄石材、玻璃和鋼構呼應首府公共建築，而非走復古紅磚。這是美國第一座取得LEED綠建築認證的大型職業運動場，設有保護河川的雨水過濾系統。左外野後方種著櫻花樹，上層看台分段設計向Griffith Stadium致意，部分高處座位仍可望見國會山莊。"
+    },
+    "moments": {
+      "en": "Ryan Zimmerman christened the park with a walk-off homer in its first regular-season game. Stephen Strasburg struck out 14 in his 2010 debut, Jayson Werth's walk-off forced a fifth game in the 2012 Division Series, and Max Scherzer fanned 20 Tigers in 2016. Bryce Harper won the Home Run Derby before the home crowd in 2018, and World Series baseball followed in 2019.",
+      "zh": "啟用首場例行賽，Ryan Zimmerman就以再見全壘打替球場開光。Stephen Strasburg在2010年初登板狂飆14次三振；2012年分區賽Jayson Werth一發再見轟把系列賽逼進第五戰；2016年Max Scherzer單場三振老虎20人次。Bryce Harper在2018年主場全壘打大賽奪冠，2019年世界大賽也來到此地。"
+    },
+    "homeTeam": {
+      "en": "The Nationals carry the history of the Expos, founded in 1969, and also honor Washington greats such as Walter Johnson and the Homestead Grays' Josh Gibson. Their 2019 run began 19–31 and ended with the city's first World Series title since 1924, won by taking all four road games in Houston. Zimmerman's number 11 was the first the club retired for a Washington-era player.",
+      "zh": "國民承接1969年成軍的博覽會隊史，同時紀念Walter Johnson與Homestead Grays名捕Josh Gibson等華府棒球先輩。2019年開季19勝31敗，最後卻在系列賽四場客場全勝擊敗太空人，為華府帶來1924年以來首座世界大賽冠軍。Zimmerman的11號是球隊首個為華盛頓時期球員退休的背號。"
+    },
+    "visiting": {
+      "en": "Metro's Green Line stops at Navy Yard–Ballpark, a block from the center-field gate; water taxis and free bike valet are pleasant alternatives. Order a half-smoke from Ben's Chili Bowl, a true D.C. specialty, and watch the Presidents Race as giant-headed Washington, Lincoln, Jefferson and Teddy Roosevelt sprint during the fourth inning. Stroll Yards Park before the game, and pick shade for July day games.",
+      "zh": "搭地鐵綠線到Navy Yard–Ballpark站，距中外野入口只有一個街區；搭水上計程車或利用免費單車代管也很愜意。來一份華府名物Ben's Chili Bowl的半煙燻香腸half-smoke，第四局看華盛頓、林肯、傑佛遜與老羅斯福大頭娃娃賽跑。賽前可到Yards Park河濱散步，七月白天場次記得挑陰涼座位。"
+    }
+  }
+}
