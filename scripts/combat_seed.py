@@ -135,8 +135,8 @@ STADIUMS = {
         -73.9934,
         1968,
         20789,
-        "Madison Square Garden opened on 16 February 1968 as the fourth arena on the Penn Station block in Midtown Manhattan. Boxing cards and UFC events have both used the main arena bowl.",
-        "麥迪遜廣場花園於1968年2月16日在曼哈頓中城賓州車站街區啟用，為該址第四座館舍。拳擊賽與UFC賽事都曾使用主場館內場。",
+        "Madison Square Garden opened on 11 February 1968 as the fourth arena on the Penn Station block in Midtown Manhattan. Boxing cards and UFC events have both used the main arena bowl.",
+        "麥迪遜廣場花園於1968年2月11日在曼哈頓中城賓州車站街區啟用，為該址第四座館舍。拳擊賽與UFC賽事都曾使用主場館內場。",
         "Madison Square Garden",
     ),
     "combat-std-t-mobile": _st(
@@ -237,9 +237,9 @@ STADIUMS = {
         35.6986,
         139.7510,
         1962,
-        2165,
-        "Korakuen Hall opened in Bunkyo, Tokyo, on 18 August 1962. Japanese boxing title fights and major prizefights have filled its compact bowl for more than six decades.",
-        "後樂園大廳於1962年8月18日在東京文京區開幕。日本拳擊冠軍賽與重要職業拳賽六十餘年來在此舉行。",
+        2005,
+        "Korakuen Hall opened in Bunkyo, Tokyo, on 16 April 1962. Japanese boxing title fights and major prizefights have filled its compact bowl for more than six decades.",
+        "後樂園大廳於1962年4月16日在東京文京區開幕。日本拳擊冠軍賽與重要職業拳賽六十餘年來在此舉行。",
         "Korakuen Hall",
     ),
 }
