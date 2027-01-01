@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-fmg",
+  "nameZh": "懷卡托FMG球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Waikato_Stadium",
+    "https://super.rugby/teams/"
+  ],
+  "claims": [
+    {
+      "text": "Waikato Stadium opened on 1 March 2002",
+      "url": "https://en.wikipedia.org/wiki/Waikato_Stadium"
+    },
+    {
+      "text": "Capacity is 25,800",
+      "url": "https://en.wikipedia.org/wiki/Waikato_Stadium"
+    },
+    {
+      "text": "The Chiefs have played here since 2002",
+      "url": "https://en.wikipedia.org/wiki/Waikato_Stadium"
+    },
+    {
+      "text": "The ground became FMG Stadium Waikato on 1 October 2015",
+      "url": "https://en.wikipedia.org/wiki/Waikato_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "FMG Stadium Waikato in Hamilton opened on 1 March 2002 and is the Chiefs' Super Rugby home. The ground took the FMG name on 1 October 2015.",
+      "zh": "漢密爾頓懷卡托FMG球場於2002年3月1日啟用，是酋長隊的超級橄欖球主場。此地於2015年10月1日改用FMG名稱。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

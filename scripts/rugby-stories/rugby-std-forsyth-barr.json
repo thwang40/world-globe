@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-forsyth-barr",
+  "nameZh": "福賽斯巴爾球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Forsyth_Barr_Stadium",
+    "https://super.rugby/teams/"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was opened on 5 August 2011",
+      "url": "https://en.wikipedia.org/wiki/Forsyth_Barr_Stadium"
+    },
+    {
+      "text": "Rugby capacity is 30,748",
+      "url": "https://en.wikipedia.org/wiki/Forsyth_Barr_Stadium"
+    },
+    {
+      "text": "It replaced Carisbrook",
+      "url": "https://en.wikipedia.org/wiki/Forsyth_Barr_Stadium"
+    },
+    {
+      "text": "The roof uses ETFE",
+      "url": "https://en.wikipedia.org/wiki/Forsyth_Barr_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Forsyth Barr Stadium replaced Carisbrook as the Highlanders' home. Prime Minister John Key opened the ground on 5 August 2011. It hosted four matches of the 2011 Rugby World Cup and was known as Otago Stadium during that tournament. The Highlanders began Super Rugby matches here in 2012.",
+      "zh": "福賽斯巴爾球場取代卡里斯布魯克，成為高地人主場。總理約翰·基於2011年8月5日為球場揭幕。此地舉辦過2011年橄欖球世界盃四場比賽，賽會期間稱為奧塔哥體育場。高地人自2012年起在此進行超級橄欖球賽。"
+    },
+    "architecture": {
+      "en": "Populous and Jasmax designed the fully covered stadium, known as the Glass House. The roof uses 20,500 square metres of transparent ETFE. Maximum seated capacity in sports mode is 30,748.",
+      "zh": "Populous與Jasmax設計這座全罩式球場，俗稱玻璃屋。屋頂使用20,500平方公尺的透明ETFE材料。體育模式下最大座位容量為30,748人。"
+    },
+    "moments": {
+      "en": "The first Super Rugby match at the stadium, on 3 March 2012, was a narrow Highlanders win over the Crusaders. The All Blacks played their first Test here on 15 September 2012, beating South Africa 21–11. The first Rugby World Cup match at the ground was England versus Argentina on 10 September 2011.",
+      "zh": "2012年3月3日，高地人在福賽斯巴爾球場的首場超級橄欖球賽中險勝十字軍。全黑隊於2012年9月15日在此進行首場國際賽，以21比11擊敗南非。此地首場橄欖球世界盃賽事是2011年9月10日英格蘭對阿根廷。"
+    },
+    "homeTeam": {
+      "en": "The Highlanders have played Super Rugby at Forsyth Barr Stadium since 2012. Otago have used the ground since 2011.",
+      "zh": "高地人自2012年起在福賽斯巴爾球場參加超級橄欖球。奧塔哥自2011年起使用此地。"
+    },
+    "visiting": {
+      "en": "The stadium stands on Anzac Avenue in Logan Park, Dunedin. University of Otago facilities lie nearby.",
+      "zh": "球場位於但尼丁Logan Park的Anzac Avenue。奧塔哥大學設施就在附近。"
+    }
+  }
+}

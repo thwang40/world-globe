@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-aviva",
+  "nameZh": "阿維瓦球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aviva_Stadium",
+    "https://en.wikipedia.org/wiki/Six_Nations_Championship"
+  ],
+  "claims": [
+    {
+      "text": "Aviva Stadium officially opened on 14 May 2010",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Stadium"
+    },
+    {
+      "text": "Capacity is 51,711 all seated",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Stadium"
+    },
+    {
+      "text": "It was built on the site of Lansdowne Road",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Stadium"
+    },
+    {
+      "text": "Ireland's first rugby international here was on 6 November 2010",
+      "url": "https://en.wikipedia.org/wiki/Aviva_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Aviva Stadium was built on the site of the former Lansdowne Road Stadium, which was demolished in 2007. Then Taoiseach Brian Cowen officially opened the new ground on 14 May 2010. Ireland's first rugby international at the Aviva was on 6 November 2010, a 21–23 defeat by South Africa. The Irish Rugby Football Union and the Football Association of Ireland control the stadium through a 50:50 joint venture.",
+      "zh": "阿維瓦球場建於原蘭斯登路球場舊址，舊場於2007年拆除。時任總理布萊恩·柯文於2010年5月14日為新場主持啟用。愛爾蘭在阿維瓦球場的首場橄欖球國際賽是2010年11月6日，以21比23不敵南非。愛爾蘭橄欖球聯盟與愛爾蘭足球協會透過對半合資公司管理這座球場。"
+    },
+    "architecture": {
+      "en": "Populous and Scott Tallon Walker are listed as the architects. The stadium is a bowl with four tiers on three sides; the northern end has only the lower tier because of nearby housing. The roof undulates in a wave-like manner so as to avoid blocking light to neighbouring homes.",
+      "zh": "阿維瓦球場的建築師列為Populous與Scott Tallon Walker。場館呈碗狀，三側設有四層看台；北側因鄰近住宅只保留下層看台。屋頂呈波浪起伏，以免遮擋鄰近住家的光線。"
+    },
+    "moments": {
+      "en": "The first rugby union game at the Aviva was an exhibition on 31 July 2010, when a Leinster/Ulster side beat a Munster/Connacht combination 68–0. The stadium hosted the 2011 and 2024 UEFA Europa League finals. During the COVID-19 pandemic the Irish Army used the ground for testing from 14 May 2020.",
+      "zh": "阿維瓦球場首場橄欖球賽是2010年7月31日的表演賽，倫斯特／阿爾斯特聯隊以68比0擊敗蒙斯特／康諾特聯隊。此地舉辦過2011年與2024年歐洲聯賽決賽。COVID-19疫情期間，愛爾蘭陸軍自2020年5月14日起在場內進行篩檢。"
+    },
+    "homeTeam": {
+      "en": "The Ireland national rugby union team has played home matches at Aviva Stadium since 2010. Leinster Rugby also stages selected home fixtures here.",
+      "zh": "愛爾蘭國家橄欖球隊自2010年起在阿維瓦球場進行主場賽事。倫斯特橄欖球隊也在此舉行部分主場。"
+    },
+    "visiting": {
+      "en": "The stadium address is 62 Lansdowne Road, Dublin 4. Lansdowne Road railway station and the DART serve the ground.",
+      "zh": "球場地址為都柏林4區蘭斯登路62號。蘭斯登路火車站與都柏林近郊鐵路可達此地。"
+    }
+  }
+}

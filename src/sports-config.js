@@ -384,6 +384,25 @@ export const SPORTS = {
     showCountryForLeagues: ["IPL", "Test"],
     sharedVenueLeagues: [],
   },
+  rugby: {
+    id: "rugby",
+    dataPath: "data/rugby.json",
+    leagues: ["SixNations", "SuperRugby", "RWC2027"],
+    conferences: {},
+    filters: ["SixNations", "SuperRugby", "RWC2027"],
+    markerColors: {
+      SixNations: "#1b4f72",
+      SuperRugby: "#0e6655",
+      RWC2027: "#b7950b",
+    },
+    filterChipColors: {
+      SixNations: "#1b4f72",
+      SuperRugby: "#0e6655",
+      RWC2027: "#b7950b",
+    },
+    showCountryForLeagues: ["SixNations", "SuperRugby", "RWC2027"],
+    sharedVenueLeagues: [],
+  },
 };
 
 /** Sports tab switcher / hash route order */
@@ -398,6 +417,7 @@ export const SPORT_IDS = [
   "volleyball",
   "golf",
   "cricket",
+  "rugby",
 ];
 
 const SHARED_TEXT = {
@@ -503,6 +523,13 @@ const SHARED_TEXT = {
     loadingCricket: "Loading cricket grounds…",
     failCricket: "Cricket data could not be loaded.",
     pickCricket: "Choose an IPL team or cricket ground from the list or the map.",
+    rugby: "Rugby",
+    SixNations: "Six Nations",
+    SuperRugby: "Super Rugby Pacific",
+    RWC2027: "Rugby World Cup 2027",
+    loadingRugby: "Loading rugby stadiums…",
+    failRugby: "Rugby data could not be loaded.",
+    pickRugby: "Choose a rugby team or stadium from the list or the map.",
     venueFullStory: "Full story",
     venueHistory: "History",
     venueArchitecture: "Architecture & features",
@@ -698,6 +725,13 @@ const SHARED_TEXT = {
     loadingCricket: "正在載入板球場資料…",
     failCricket: "無法載入板球資料。",
     pickCricket: "從清單或地圖選一支印度超級聯賽球隊或一座板球場。",
+    rugby: "橄欖球",
+    SixNations: "六國賽",
+    SuperRugby: "超級橄欖球太平洋聯賽",
+    RWC2027: "2027橄欖球世界盃",
+    loadingRugby: "正在載入橄欖球場資料…",
+    failRugby: "無法載入橄欖球資料。",
+    pickRugby: "從清單或地圖選一支橄欖球隊或一座球場。",
     venueFullStory: "詳細介紹",
     venueHistory: "歷史",
     venueArchitecture: "建築與特色",
@@ -841,6 +875,7 @@ const COUNTRY_NAMES = {
     PK: "Pakistan",
     BD: "Bangladesh",
     ZW: "Zimbabwe",
+    FJ: "Fiji",
   },
   "zh-TW": {
     US: "美國",
@@ -889,6 +924,7 @@ const COUNTRY_NAMES = {
     PK: "巴基斯坦",
     BD: "孟加拉",
     ZW: "辛巴威",
+    FJ: "斐濟",
   },
 };
 

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-murrayfield",
+  "nameZh": "默里菲爾德球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Murrayfield_Stadium",
+    "https://en.wikipedia.org/wiki/Six_Nations_Championship"
+  ],
+  "claims": [
+    {
+      "text": "Murrayfield officially opened on 21 March 1925",
+      "url": "https://en.wikipedia.org/wiki/Murrayfield_Stadium"
+    },
+    {
+      "text": "Capacity is 67,144",
+      "url": "https://en.wikipedia.org/wiki/Murrayfield_Stadium"
+    },
+    {
+      "text": "Record attendance of 104,000 was set on 1 March 1975",
+      "url": "https://en.wikipedia.org/wiki/Murrayfield_Stadium"
+    },
+    {
+      "text": "The SRU owns the stadium",
+      "url": "https://en.wikipedia.org/wiki/Murrayfield_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Scottish Rugby Union bought 19 acres at Murrayfield from the Edinburgh Polo Club and built a stand and three embankments over two years. Murrayfield officially opened on 21 March 1925 with Scotland versus England; Scotland won and completed the Five Nations Grand Slam. During the Second World War the Royal Army Service Corps used the ground as a supply depot. A major renovation completed in 1994 installed floodlights for the first time.",
+      "zh": "蘇格蘭橄欖球聯盟向愛丁堡馬球俱樂部買下默里菲爾德19英畝土地，歷時兩年興建一座看台與三面土堤。默里菲爾德球場於1925年3月21日以蘇格蘭對英格蘭之戰正式啟用，蘇格蘭獲勝並完成五國賽大滿貫。第二次世界大戰期間，皇家陸軍勤務隊把球場當作補給站。1994年完成的大規模整修首次裝設照明燈。"
+    },
+    "architecture": {
+      "en": "The present West Stand has a 48-metre cantilever roof. The pitch was replaced with a Desso surface from the start of the 2014 season after nematode damage. The stadium is the largest in Scotland, with a seating capacity of 67,144.",
+      "zh": "現今西看台設有48公尺懸臂屋頂。2013年秋季國際賽前場地遭線蟲破壞，自2014年球季起改鋪Desso草皮。默里菲爾德球場是蘇格蘭最大的體育場，座位容量67,144人。"
+    },
+    "moments": {
+      "en": "Murrayfield's record attendance of 104,000 was set on 1 March 1975, when Scotland beat Wales 12–10. That crowd figure remained a world record until 1999 and is still a European record. Scotland's first match at the ground also delivered the country's first Five Nations Grand Slam.",
+      "zh": "默里菲爾德球場的觀眾紀錄104,000人，是1975年3月1日蘇格蘭以12比10擊敗威爾斯時創下。這項數字直到1999年仍是世界紀錄，至今仍是歐洲紀錄。蘇格蘭在此地的首戰也同時完成該國首次五國賽大滿貫。"
+    },
+    "homeTeam": {
+      "en": "The Scotland national rugby union team has played at Murrayfield since 1925. Edinburgh Rugby has used the ground for selected matches.",
+      "zh": "蘇格蘭國家橄欖球隊自1925年起在默里菲爾德球場出賽。愛丁堡橄欖球隊也在此舉行部分主場。"
+    },
+    "visiting": {
+      "en": "The stadium address is Roseburn Street, Edinburgh. Haymarket and Murrayfield Stadium stations serve the ground.",
+      "zh": "球場地址為愛丁堡Roseburn Street。Haymarket站與默里菲爾德球場站可達此地。"
+    }
+  }
+}

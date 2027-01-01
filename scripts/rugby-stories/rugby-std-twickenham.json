@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-twickenham",
+  "nameZh": "特威克納姆球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+    "https://en.wikipedia.org/wiki/Six_Nations_Championship"
+  ],
+  "claims": [
+    {
+      "text": "The first game was played on 2 October 1909",
+      "url": "https://en.wikipedia.org/wiki/Twickenham_Stadium"
+    },
+    {
+      "text": "The RFU bought the Twickenham market garden in 1907",
+      "url": "https://en.wikipedia.org/wiki/Twickenham_Stadium"
+    },
+    {
+      "text": "Rugby capacity is 82,000",
+      "url": "https://en.wikipedia.org/wiki/Twickenham_Stadium"
+    },
+    {
+      "text": "Twickenham hosted the 1991 Rugby World Cup final",
+      "url": "https://en.wikipedia.org/wiki/Twickenham_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Rugby Football Union bought a 10.25-acre market garden in Twickenham in 1907 for £5,500 12s 6d. The first match, Harlequins versus Richmond, was played on 2 October 1909, and the first international, England versus Wales, followed on 15 January 1910. The ground is nicknamed the Cabbage Patch because cabbages had been grown on the site. After the South Stand rebuild, the new seating was ready on 5 November 2006 and capacity reached 82,000.",
+      "zh": "英格蘭橄欖球聯盟於1907年以5,500英鎊12先令6便士買下特威克納姆一處10.25英畝的菜園。1909年10月2日舉行首場比賽，由哈樂昆對里奇蒙；1910年1月15日再辦英格蘭對威爾斯的首場國際賽。此地先前種過高麗菜，因此特威克納姆球場有「高麗菜園」之稱。南看台改建後，新座位於2006年11月5日就緒，容量達到82,000人。"
+    },
+    "architecture": {
+      "en": "John Bradley is listed as the stadium architect. The pitch uses a Desso GrassMaster surface. The RFU headquarters sit at the ground, and Twickenham railway station is the listed public-transit stop.",
+      "zh": "特威克納姆球場的建築師列為約翰·布雷德利。場地採用Desso GrassMaster草皮。英格蘭橄欖球聯盟總部設於場內，大眾運輸則以特威克納姆車站為主要停靠點。"
+    },
+    "moments": {
+      "en": "On 19 March 1938 the BBC televised England versus Scotland from Twickenham, the first live rugby broadcast. In March 1988 England came from 0–3 down to beat Ireland 35–3, and spectators began singing Swing Low, Sweet Chariot. Twickenham hosted the 1991 Rugby World Cup final, in which Australia beat England 12–6.",
+      "zh": "1938年3月19日，英國廣播公司從特威克納姆球場轉播英格蘭對蘇格蘭，是史上首次現場轉播的橄欖球賽。1988年3月英格蘭在0比3落後下以35比3逆轉愛爾蘭，觀眾開始齊唱《Swing Low, Sweet Chariot》。1991年橄欖球世界盃決賽也在此舉行，澳洲以12比6擊敗英格蘭。"
+    },
+    "homeTeam": {
+      "en": "England play Six Nations home matches at Twickenham. Harlequins have used the ground for selected matches since 2008, including the annual Big Game.",
+      "zh": "英格蘭在特威克納姆球場進行六國賽主場賽事。哈樂昆自2008年起在此舉行部分主場，包括一年一度的Big Game。"
+    },
+    "visiting": {
+      "en": "The stadium address is 200 Whitton Road, Twickenham. Match-day rail access is via Twickenham station.",
+      "zh": "球場地址為特威克納姆惠頓路200號。比賽日可搭火車至特威克納姆車站。"
+    }
+  }
+}

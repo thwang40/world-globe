@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-newcastle",
+  "nameZh": "紐卡索球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre",
+    "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was opened on 10 April 1970",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "Capacity is 33,000",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    },
+    {
+      "text": "RWC 2027 lists Newcastle Stadium as a debut host",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    },
+    {
+      "text": "Queen Elizabeth II opened the ground",
+      "url": "https://en.wikipedia.org/wiki/Newcastle_International_Sports_Centre"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Newcastle Stadium in New Lambton was opened by Queen Elizabeth II on 10 April 1970. Rugby World Cup 2027 lists it as a debut host for four pool matches.",
+      "zh": "紐卡索紐蘭頓的紐卡索球場由伊莉莎白二世於1970年4月10日揭幕。2027年橄欖球世界盃將此地列為首次主辦場館，安排四場分組賽。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

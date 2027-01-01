@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-adelaide-oval",
+  "nameZh": "阿德萊德橢圓球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adelaide_Oval",
+    "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+  ],
+  "claims": [
+    {
+      "text": "The cricket ground was completed by 31 August 1872",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Oval"
+    },
+    {
+      "text": "Capacity is 53,500",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Oval"
+    },
+    {
+      "text": "The ground was redeveloped between 2012 and 2014",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Oval"
+    },
+    {
+      "text": "RWC 2027 lists Adelaide Oval as a host venue",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "After the South Australian Cricket Association was formed on 31 May 1871, the present grounds were leased in 1872. Construction of the cricket ground was completed by 31 August 1872. The first cricket match on the new ground was on 13 December 1873. The structures and grounds underwent significant redevelopment between 2012 and 2014.",
+      "zh": "南澳板球協會於1871年5月31日成立後，現址於1872年出租。板球場於1872年8月31日前完工。新場地的首場板球賽在1873年12月13日舉行。場館建築與場地在2012至2014年間進行大規模改建。"
+    },
+    "architecture": {
+      "en": "The ground has three grandstands: Riverbank Stand, Eastern Stand and Western Stand. A heritage-listed scoreboard stands beside a newer digital board. Capacity is 53,500.",
+      "zh": "阿德萊德橢圓球場有三座看台：河岸看台、東看台與西看台。列為遺產的計分板與新的電子計分板並立。容量為53,500人。"
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "Rugby World Cup 2027 lists Adelaide Oval as Adelaide's host venue. The ground is primarily used for Australian rules football and cricket.",
+      "zh": "2027年橄欖球世界盃將阿德萊德橢圓球場列為阿德萊德主辦場館。此地主要用於澳式足球與板球。"
+    },
+    "visiting": {
+      "en": "The stadium stands on War Memorial Drive in North Adelaide. Adelaide Festival Plaza is the listed public-transit stop.",
+      "zh": "球場位於北阿德萊德War Memorial Drive。列名的大眾運輸站是阿德萊德節慶廣場。"
+    }
+  }
+}

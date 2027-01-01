@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-olimpico",
+  "nameZh": "羅馬奧林匹克體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Olimpico",
+    "https://en.wikipedia.org/wiki/Six_Nations_Championship"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was opened on 17 May 1953",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "Capacity is 70,634",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "Italy rugby has used the Olimpico as its usual Six Nations home since 2012",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    },
+    {
+      "text": "The venue hosted the 1960 Olympic opening ceremony",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Olimpico"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Work on the Foro Italico stadium began in 1928 under Enrico Del Debbio, and the ground was first used by the public on 22 October 1932 as Stadio dei Cipressi. After wartime interruption, CONI finished the postwar reconstruction, and the stadium was officially opened on 17 May 1953 with a football match between Italy and Hungary. It took the name Olimpico in 1955, when Rome was awarded the 1960 Summer Olympics. Italy's rugby union team has used the Olimpico as its usual Six Nations venue since 2012.",
+      "zh": "羅馬奧林匹克體育場所在的義大利論壇體育園區於1928年由恩里科·德爾·德布奧 主持動工，1932年10月22日以絲柏體育場之名對外開放。戰後由義大利國家奧委會完成重建，1953年5月17日以義大利對匈牙利的足球賽正式啟用。1955年羅馬取得1960年夏季奧運主辦權後，場館改稱奧林匹克體育場。義大利橄欖球隊自2012年起以這裡作為六國賽的常用主場。"
+    },
+    "architecture": {
+      "en": "The postwar stadium was a concrete structure clad with travertine. Before 1990 the venue was almost entirely unroofed except for the Monte Mario Grandstand; it was rebuilt and roofed for the 1990 FIFA World Cup. Sport e Salute owns the ground, and CONI operates it.",
+      "zh": "戰後重建的羅馬奧林匹克體育場是混凝土結構，外覆石灰華。1990年前除蒙特馬里奧看台外幾乎沒有屋頂；為了1990年世界盃足球賽才改建並加蓋屋頂。場館由Sport e Salute擁有，義大利國家奧委會負責營運。"
+    },
+    "moments": {
+      "en": "The stadium hosted the opening ceremony of the 1960 Summer Olympics on 25 August 1960. It staged the 1954 rugby union European Cup final, in which France beat Italy 39–12. The Olimpico also hosted the 1990 FIFA World Cup final.",
+      "zh": "1960年8月25日，羅馬奧林匹克體育場舉行第17屆夏季奧運開幕典禮。1954年橄欖球歐洲盃決賽在此舉行，法國以39比12擊敗義大利。此地也舉辦過1990年世界盃足球賽決賽。"
+    },
+    "homeTeam": {
+      "en": "Italy play Six Nations home matches at Stadio Olimpico. S.S. Lazio and A.S. Roma have used the stadium for football since 1953.",
+      "zh": "義大利在羅馬奧林匹克體育場進行六國賽主場賽事。拉齊奧與羅馬足球俱樂部自1953年起在此比賽。"
+    },
+    "visiting": {
+      "en": "The stadium address is Viale dello Stadio Olimpico, Rome. ATAC tram line 2 and several bus routes serve the Foro Italico.",
+      "zh": "球場地址為羅馬奧林匹克體育場大道。義大利論壇一帶有電車2號線與多條公車路線。"
+    }
+  }
+}

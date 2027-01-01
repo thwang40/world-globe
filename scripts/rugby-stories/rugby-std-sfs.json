@@ -1,0 +1,49 @@
+{
+  "stadiumId": "rugby-std-sfs",
+  "nameZh": "雪梨足球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)",
+    "https://super.rugby/teams/",
+    "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+  ],
+  "claims": [
+    {
+      "text": "The stadium opened on 28 August 2022",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
+    },
+    {
+      "text": "Capacity is 42,500",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
+    },
+    {
+      "text": "It replaced the original Sydney Football Stadium",
+      "url": "https://en.wikipedia.org/wiki/Sydney_Football_Stadium_(2022)"
+    },
+    {
+      "text": "RWC 2027 lists Sydney Football Stadium as a host venue",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The current Sydney Football Stadium opened on 28 August 2022 as a replacement for the original stadium of the same name. Demolition of the previous ground began on 8 March 2019, and construction of the new stadium commenced on 15 April 2020. The NSW Waratahs have used the rebuilt ground since 2022. Rugby World Cup 2027 lists the stadium as a host venue that reopened in 2022 after a full rebuild.",
+      "zh": "現今的雪梨足球場於2022年8月28日啟用，取代同名舊場。舊場拆除工程於2019年3月8日開始，新場則於2020年4月15日動工。新南威爾斯瓦拉塔自2022年起使用重建後的球場。2027年橄欖球世界盃將在此舉辦多場比賽。"
+    },
+    "architecture": {
+      "en": "Cox Architecture designed the stadium, and John Holland was the general contractor. Capacity is 42,500. The northern end has dual-configuration seating that can be switched to standing rails.",
+      "zh": "雪梨足球場由Cox Architecture設計，John Holland擔任總承包商。容量為42,500人。北側看台可在座位與站席欄杆兩種配置之間轉換。"
+    },
+    "moments": {
+      "en": "The stadium hosted six matches at the 2023 FIFA Women's World Cup. Rugby World Cup 2027 assigns it three pool matches and two round-of-16 games.",
+      "zh": "雪梨足球場舉辦過2023年女子世界盃足球賽六場比賽。2027年橄欖球世界盃安排此地舉辦三場分組賽與兩場十六強。"
+    },
+    "homeTeam": {
+      "en": "The NSW Waratahs have played Super Rugby at Sydney Football Stadium since 2022. The Sydney Roosters and Sydney FC are also tenants.",
+      "zh": "新南威爾斯瓦拉塔自2022年起在雪梨足球場參加超級橄欖球。雪梨公雞與雪梨FC也是使用球隊。"
+    },
+    "visiting": {
+      "en": "The stadium address is 40–44 Driver Avenue, Moore Park. Moore Park public-transit stops serve the ground.",
+      "zh": "球場地址為雪梨摩爾公園Driver Avenue 40–44號。摩爾公園一帶的大眾運輸站可達此地。"
+    }
+  }
+}

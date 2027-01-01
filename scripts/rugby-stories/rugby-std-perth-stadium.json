@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-perth-stadium",
+  "nameZh": "伯斯體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Perth_Stadium",
+    "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+  ],
+  "claims": [
+    {
+      "text": "The stadium officially opened on 21 January 2018",
+      "url": "https://en.wikipedia.org/wiki/Perth_Stadium"
+    },
+    {
+      "text": "Total capacity is 61,266",
+      "url": "https://en.wikipedia.org/wiki/Perth_Stadium"
+    },
+    {
+      "text": "RWC 2027 lists Perth Stadium as the opening-match venue",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    },
+    {
+      "text": "The stadium stands in Burswood",
+      "url": "https://en.wikipedia.org/wiki/Perth_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Perth Stadium was built on the northern end of the former Burswood Park golf course. Construction finished in late 2017, and the stadium was officially opened on 21 January 2018. Rugby World Cup 2027 will stage the tournament's opening match and opening ceremony here on 1 October 2027.",
+      "zh": "伯斯體育場建於原伯斯伍德公園高爾夫球場北端。工程於2017年底結束，球場於2018年1月21日正式啟用。2027年橄欖球世界盃將在此舉辦開幕賽（10月1日）與開幕式。"
+    },
+    "architecture": {
+      "en": "Hassell, HKS and Cox are listed as the architects. Total capacity is 61,266, including standing room. A pedestrian bridge across the Swan River links the stadium to East Perth.",
+      "zh": "伯斯體育場的建築師列為Hassell、HKS與Cox。總容量含站位為61,266人。跨越天鵝河的人行橋把球場與東伯斯連接起來。"
+    },
+    "moments": {
+      "en": "The first men's Test at Perth Stadium was Australia versus India on 14–18 December 2018. Rugby World Cup 2027 assigns the ground five pool matches, including the opener, and two round-of-16 games. The official announcement describes it as a regular host of Wallabies Tests.",
+      "zh": "伯斯體育場首場男子板球測試賽是2018年12月14日至18日澳洲對印度。2027年橄欖球世界盃安排此地舉辦五場分組賽（含首場比賽）與兩場十六強。官方公告指出，這裡經常舉辦袋鼠隊國際賽。"
+    },
+    "homeTeam": {
+      "en": "Rugby World Cup 2027 lists Perth Stadium as Perth's host venue. West Coast and Fremantle play Australian rules football here.",
+      "zh": "2027年橄欖球世界盃將伯斯體育場列為伯斯主辦場館。西岸與費利曼圖在此進行澳式足球賽。"
+    },
+    "visiting": {
+      "en": "The stadium stands in Burswood. Perth Stadium railway station serves the ground.",
+      "zh": "球場位於伯斯伍德。伯斯體育場火車站可達此地。"
+    }
+  }
+}

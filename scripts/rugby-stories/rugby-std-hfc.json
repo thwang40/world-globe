@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-hfc",
+  "nameZh": "HFC銀行球場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/HFC_Bank_Stadium",
+    "https://super.rugby/teams/"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was constructed in 1951 as Buckhurst Park",
+      "url": "https://en.wikipedia.org/wiki/HFC_Bank_Stadium"
+    },
+    {
+      "text": "Capacity is 15,446",
+      "url": "https://en.wikipedia.org/wiki/HFC_Bank_Stadium"
+    },
+    {
+      "text": "The Fijian Drua are listed as tenants",
+      "url": "https://en.wikipedia.org/wiki/HFC_Bank_Stadium"
+    },
+    {
+      "text": "HFC Bank took naming rights in 2022",
+      "url": "https://en.wikipedia.org/wiki/HFC_Bank_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "HFC Bank Stadium in Suva was constructed in 1951 as Buckhurst Park and is a listed home of the Fijian Drua. HFC Bank took the naming rights in 2022.",
+      "zh": "蘇瓦HFC銀行球場於1951年以巴克赫斯特公園之名建成，並列為斐濟德魯阿的主場之一。HFC銀行於2022年取得冠名權。"
+    },
+    "architecture": {
+      "en": "",
+      "zh": ""
+    },
+    "moments": {
+      "en": "",
+      "zh": ""
+    },
+    "homeTeam": {
+      "en": "",
+      "zh": ""
+    },
+    "visiting": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stadiumId": "rugby-std-stadium-australia",
+  "nameZh": "澳洲體育場",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadium_Australia",
+    "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+  ],
+  "claims": [
+    {
+      "text": "The first sporting event was on 6 March 1999",
+      "url": "https://en.wikipedia.org/wiki/Stadium_Australia"
+    },
+    {
+      "text": "Current capacity is 80,500",
+      "url": "https://en.wikipedia.org/wiki/Stadium_Australia"
+    },
+    {
+      "text": "The stadium hosted the 2003 Rugby World Cup final",
+      "url": "https://en.wikipedia.org/wiki/Stadium_Australia"
+    },
+    {
+      "text": "RWC 2027 lists Stadium Australia as the final venue on 13 November",
+      "url": "https://www.rugbyworldcup.com/2027/en/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Stadium Australia opened in 1999 as the main stadium for the 2000 Summer Olympics. The first sporting event was a rugby league double-header on 6 March 1999. At opening the ground held 115,000 spectators; later reconfiguration produced a current capacity of 80,500. The stadium hosted matches at the 2003 Rugby World Cup, including the opening match and the final.",
+      "zh": "澳洲體育場於1999年啟用，作為2000年夏季奧運的主場館。首場體育賽事是1999年3月6日的橄欖球聯盟雙賽。啟用時可容納115,000名觀眾，其後改建後目前容量為80,500人。此地舉辦過2003年橄欖球世界盃賽事，包括開幕戰與決賽。"
+    },
+    "architecture": {
+      "en": "HOK Sport is listed as the architect. Movable seating allows the ground to switch between rectangular and oval layouts. The stadium stands in Sydney Olympic Park.",
+      "zh": "澳洲體育場的建築師列為HOK Sport。可移動座位讓場地能在矩形與橢圓配置之間轉換。球場位於雪梨奧林匹克公園。"
+    },
+    "moments": {
+      "en": "A 1999 Bledisloe Cup match drew 107,042 spectators, then a world-record rugby union crowd. Rugby World Cup 2027 names Stadium Australia as the final venue on 13 November and says it will join Eden Park, Twickenham and Stade de France as the only stadiums to host a men's Rugby World Cup final twice.",
+      "zh": "1999年布萊迪斯盃吸引107,042名觀眾，當時創下橄欖球國際賽觀眾世界紀錄。2027年橄欖球世界盃指定澳洲體育場為11月13日決賽場館，並指出此地將與伊甸公園、特威克納姆及法蘭西體育場並列，成為僅有的兩度主辦男子橄欖球世界盃決賽的球場。"
+    },
+    "homeTeam": {
+      "en": "The Australia rugby union team plays selected matches at Stadium Australia. Rugby World Cup 2027 assigns the ground two pool matches, two quarter-finals, two semi-finals, the bronze final and the final.",
+      "zh": "澳洲橄欖球隊在澳洲體育場舉行部分國際賽。2027年橄欖球世界盃安排此地舉辦兩場分組賽、兩場八強、兩場準決賽、銅牌戰與決賽。"
+    },
+    "visiting": {
+      "en": "The stadium stands in Sydney Olympic Park. Olympic Park station and special-event buses serve the ground.",
+      "zh": "球場位於雪梨奧林匹克公園。奧林匹克公園車站與活動專車可達此地。"
+    }
+  }
+}
