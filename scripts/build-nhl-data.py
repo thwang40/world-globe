@@ -16,6 +16,15 @@ from sports_build_common import (  # noqa: E402
     assert_required_fields,
     assert_sport_zh_tw,
 )
+from sports_venue_detail import (  # noqa: E402
+    assert_all_venue_details,
+    merge_detail_into_stadium,
+)
+
+try:
+    from nhl_venue_details import DETAILS as NHL_DETAILS  # noqa: E402
+except ImportError:
+    NHL_DETAILS = {}
 
 EXPECTED_TEAMS = 32
 EXPECTED_STADIUMS = 32
@@ -63,6 +72,7 @@ def build_payload():
         }
         if std.get("eventHereSince") is not None:
             rec["eventHereSince"] = std["eventHereSince"]
+        merge_detail_into_stadium(rec, NHL_DETAILS.get(sid))
         stadium_by_id[sid] = rec
 
     for team in teams:
@@ -125,6 +135,11 @@ def validate_payload(payload):
     assert_no_trailing_paren_name(stadiums)
     assert_sport_zh_tw(teams, stadiums)
     assert_intro_opened_match(stadiums)
+    detail_errors = assert_all_venue_details(
+        stadiums, require_all=len(NHL_DETAILS) >= EXPECTED_STADIUMS
+    )
+    if detail_errors:
+        raise SystemExit("venue detail validation:\n" + str(detail_errors[:12]))
 
 
 def main():
