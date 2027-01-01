@@ -37,6 +37,8 @@ jobs:
           python3 scripts/build-football-data.py --validate-only
           python3 scripts/build-f1-data.py --validate-only
           python3 scripts/merge-f1-stories.py --validate-only
+          python3 scripts/build-tabletennis-data.py --validate-only
+          python3 scripts/merge-tabletennis-stories.py --validate-only
           python3 scripts/build-tennis-data.py --validate-only
           python3 scripts/merge-tennis-stories.py --validate-only
           python3 scripts/build-nfl-data.py --validate-only
@@ -53,10 +55,14 @@ jobs:
           python3 scripts/merge-cycling-stories.py --validate-only
           python3 scripts/build-marathon-data.py --validate-only
           python3 scripts/merge-marathon-stories.py --validate-only
+          python3 scripts/build-horseracing-data.py --validate-only
+          python3 scripts/build-sumo-data.py --validate-only
+          python3 scripts/build-badminton-data.py --validate-only
           python3 scripts/build-motogp-data.py --validate-only
           python3 scripts/merge-motogp-stories.py --validate-only
           python3 scripts/build-hosts-data.py --validate-only
           python3 scripts/merge-hosts-stories.py --validate-only
+          python3 scripts/build-winter-data.py --validate-only
           python3 scripts/apply_sport_stadium_name_zh_overrides.py
           python3 scripts/merge-baseball-stories.py --validate-only
           python3 scripts/merge-basketball-stories.py --validate-only
