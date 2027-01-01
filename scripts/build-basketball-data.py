@@ -267,6 +267,8 @@ EXTRA_COORDS = {
     "Daegu Gymnasium": (35.871, 128.586),
     "Footprint Center": (33.4458, -112.0712),
     "Mortgage Matchup Center": (33.4458, -112.0712),
+    "Xfinity Mobile Arena": (39.9013, -75.1720),
+    "Wells Fargo Center (Philadelphia)": (39.9013, -75.1720),
     "Goyang Gymnasium": (37.637, 126.834),
     "Hangzhou Gymnasium": (30.259, 120.168),
     "Hsinchu Municipal Gymnasium": (24.798, 120.967),

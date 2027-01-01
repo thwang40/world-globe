@@ -67,7 +67,7 @@ NBA_ARENAS = [
     ("nba-lca", "Little Caesars Arena", "Little Caesars Arena", "Detroit", "底特律", "US", 2017, 20332, "Little Caesars Arena"),
     ("nba-msg", "Madison Square Garden", "麥迪遜廣場花園", "New York", "紐約", "US", 1968, 19812, "Madison Square Garden"),
     ("nba-moda", "Moda Center", "Moda Center", "Portland", "波特蘭", "US", 1995, 19411, "Moda Center"),
-    ("nba-footprint", "Footprint Center", "Mortgage Matchup Center", "Phoenix", "鳳凰城", "US", 1992, 17071, "Footprint Center"),
+    ("nba-footprint", "Mortgage Matchup Center", "Mortgage Matchup Center", "Phoenix", "鳳凰城", "US", 1992, 17071, "Mortgage Matchup Center"),
     ("nba-paycom", "Paycom Center", "Paycom Center", "Oklahoma City", "奧克拉荷馬市", "US", 2002, 18203, "Paycom Center"),
     ("nba-rocket", "Rocket Arena", "Rocket Arena", "Cleveland", "克里夫蘭", "US", 1994, 19432, "Rocket Mortgage FieldHouse"),
     ("nba-scotiabank", "Scotiabank Arena", "Scotiabank Arena", "Toronto", "多倫多", "CA", 1999, 19800, "Scotiabank Arena"),
@@ -78,7 +78,7 @@ NBA_ARENAS = [
     ("nba-td", "TD Garden", "TD Garden", "Boston", "波士頓", "US", 1995, 19156, "TD Garden"),
     ("nba-toyota-hou", "Toyota Center", "Toyota Center", "Houston", "休士頓", "US", 2003, 18055, "Toyota Center"),
     ("nba-united", "United Center", "United Center", "Chicago", "芝加哥", "US", 1994, 20917, "United Center"),
-    ("nba-wells", "Wells Fargo Center", "Xfinity Mobile Arena", "Philadelphia", "費城", "US", 1996, 20007, "Wells Fargo Center (Philadelphia)"),
+    ("nba-wells", "Xfinity Mobile Arena", "Xfinity Mobile Arena", "Philadelphia", "費城", "US", 1996, 20007, "Xfinity Mobile Arena"),
 ]
 for aid, name, name_zh, city, city_zh, country, opened, cap, wiki in NBA_ARENAS:
     arena(

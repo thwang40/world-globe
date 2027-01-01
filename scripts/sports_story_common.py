@@ -207,16 +207,28 @@ def assert_detail_zh_traditional(stadiums):
         )
 
 
-def assert_detail_zh_length(stadiums, *, zh_min_chars=STORY_ZH_MIN_CHARS, iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS):
+def assert_detail_zh_length(
+    stadiums,
+    *,
+    zh_min_chars=STORY_ZH_MIN_CHARS,
+    iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS,
+    extra_iconic_ids=None,
+    min_chars_for_id=None,
+):
     errors = []
+    iconic_set = ICONIC | set(extra_iconic_ids or [])
     for rec in stadiums:
         zh_all = detail_section_text(rec, "zh")
         n = len(re.sub(r"\s", "", zh_all))
-        if rec["id"] in ICONIC:
-            if n < iconic_min_chars:
-                errors.append({"id": rec["id"], "chars": n, "issue": "iconic too brief"})
-        elif n < zh_min_chars:
-            errors.append({"id": rec["id"], "chars": n, "issue": "too brief"})
+        if min_chars_for_id:
+            needed = min_chars_for_id(rec["id"])
+        elif rec["id"] in iconic_set:
+            needed = iconic_min_chars
+        else:
+            needed = zh_min_chars
+        if n < needed:
+            label = "iconic too brief" if needed >= iconic_min_chars else "too brief"
+            errors.append({"id": rec["id"], "chars": n, "issue": label})
     if errors:
         raise SystemExit(
             "detail Chinese length check failed:\n"
@@ -361,11 +373,19 @@ def validate_stadium_stories(
     iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS,
     section_similarity_threshold=0.6,
     repeated_sentence_min_venues=3,
+    extra_iconic_ids=None,
+    min_chars_for_id=None,
 ):
     assert_detail_shape(stadiums, sport_label=sport_label)
     assert_no_wiki_artifacts(stadiums)
     assert_detail_zh_traditional(stadiums)
-    assert_detail_zh_length(stadiums, zh_min_chars=zh_min_chars, iconic_min_chars=iconic_min_chars)
+    assert_detail_zh_length(
+        stadiums,
+        zh_min_chars=zh_min_chars,
+        iconic_min_chars=iconic_min_chars,
+        extra_iconic_ids=extra_iconic_ids,
+        min_chars_for_id=min_chars_for_id,
+    )
     assert_section_distinct_within_venue(stadiums, threshold=section_similarity_threshold)
     assert_detail_opened_years(stadiums)
     assert_detail_capacity(stadiums)

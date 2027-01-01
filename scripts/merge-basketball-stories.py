@@ -11,6 +11,46 @@ OUT = ROOT / "public" / "data" / "basketball.json"
 sys.path.insert(0, str(ROOT / "scripts"))
 from sports_story_common import flatten_story_sections, validate_stadium_stories  # noqa: E402
 
+CBA_B1_PREMIUM = {
+    "cba-wukesong",
+    "cba-national",
+    "cba-liaoning",
+    "cba-tianhe",
+    "cba-shanghai",
+    "cba-shenzhen",
+    "cba-guoxin",
+    "cba-dongguan",
+    "cba-hangzhou",
+    "cba-binjiang",
+    "b1-okinawa",
+    "b1-brex",
+    "b1-toyota-tokyo",
+    "b1-yokohama",
+    "b1-kobe",
+    "b1-todoroki",
+    "b1-chiba-port",
+    "b1-lala",
+}
+
+
+def basketball_zh_min(stadium_id: str) -> int:
+    if stadium_id.startswith(("nba-", "el-")):
+        return 280
+    if stadium_id.startswith(("kbl-", "nbl-")) or stadium_id in CBA_B1_PREMIUM:
+        return 200
+    return 65
+
+
+def basketball_validate_kwargs(stadiums):
+    return {
+        "sport_label": "basketball",
+        "zh_min_chars": 65,
+        "iconic_min_chars": 280,
+        "section_similarity_threshold": 0.78,
+        "repeated_sentence_min_venues": 35,
+        "min_chars_for_id": basketball_zh_min,
+    }
+
 
 def load_story(stadium_id):
     path = STORY_DIR / f"{stadium_id}.json"
@@ -35,28 +75,15 @@ def load_story(stadium_id):
 def main():
     if "--validate-only" in sys.argv:
         payload = json.loads(OUT.read_text(encoding="utf-8"))
-        validate_stadium_stories(
-            payload.get("stadiums") or [],
-            sport_label="basketball",
-            zh_min_chars=65,
-            iconic_min_chars=90,
-            section_similarity_threshold=0.78,
-            repeated_sentence_min_venues=35,
-        )
+        sts = payload.get("stadiums") or []
+        validate_stadium_stories(sts, **basketball_validate_kwargs(sts))
         print("validate-only ok", "stadiums", len(payload["stadiums"]))
         return
     payload = json.loads(OUT.read_text(encoding="utf-8"))
     for stadium in payload["stadiums"]:
         stadium.pop("fullStory", None)
         stadium["detail"] = load_story(stadium["id"])
-    validate_stadium_stories(
-        payload["stadiums"],
-        sport_label="basketball",
-        zh_min_chars=65,
-        iconic_min_chars=90,
-        section_similarity_threshold=0.78,
-        repeated_sentence_min_venues=35,
-    )
+    validate_stadium_stories(payload["stadiums"], **basketball_validate_kwargs(payload["stadiums"]))
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("merged", len(payload["stadiums"]), "stadiums with detail")
 

@@ -98,13 +98,6 @@
     "wiki": "Moda Center"
   },
   {
-    "arena": "nba-footprint",
-    "field": "capacity",
-    "old": 17071,
-    "new": 19023,
-    "wiki": "Footprint Center"
-  },
-  {
     "arena": "nba-paycom",
     "field": "intro",
     "old": "scrubbed opening-year or capacity mismatch",
@@ -173,13 +166,6 @@
     "old": 20917,
     "new": 23500,
     "wiki": "United Center"
-  },
-  {
-    "arena": "nba-wells",
-    "field": "capacity",
-    "old": 20007,
-    "new": 20328,
-    "wiki": "Wells Fargo Center (Philadelphia)"
   },
   {
     "arena": "tpbl-hsinchu",
