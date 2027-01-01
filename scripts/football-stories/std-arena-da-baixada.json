@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Arena da Baixada (https://en.wikipedia.org/wiki/Arena_da_Baixada)",
+      "text": "In 1914 Joaquim Américo Guimarães, president of Internacional (forerunner of Athletico), led the creation of the ground",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "Opened 1914",
+      "text": "Renamed Estádio Joaquim Américo Guimarães in 1934; old structure demolished in 1997",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "Capacity 42372",
+      "text": "Rebuilt 2012–2014 for the World Cup with capacity 42,372; Iran and Nigeria drew 0–0 there on 16 June 2014",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "Home: Athletico Paranaense",
+      "text": "Record crowd 40,263 on 12 December 2018, Copa Sudamericana final won on penalties against Junior",
+      "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
+    },
+    {
+      "text": "First Brazilian stadium to sell naming rights (Kyocera Arena 2005–2008; Ligga Arena 2023–2025)",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena da Baixada opened in 1914 in Curitiba.",
-      "zh": "拜沙達競技場於1914年在庫裡蒂巴啟用，是Série A常用比賽場地。公開資料登錄足球容量約42,372席。"
+      "en": "The ground dates to 1914, when Joaquim Américo Guimarães, president of Internacional, a forerunner of Athletico, led its creation. It took his name in 1934, and the old structure was demolished in 1997 to make way for a modern arena.",
+      "zh": "球場起源於1914年，當時 Internacional 俱樂部（帕拉尼恩斯前身之一）會長 Joaquim Américo Guimarães 主導闢建。1934年以他的名字命名，舊看臺在1997年拆除，改建成現代化球場。"
     },
     "architecture": {
-      "en": "Arena da Baixada lists about 42,372 seats for football.",
-      "zh": "拜沙達競技場設有足球用草皮與環繞看台，登錄容量約42,372席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "A rebuild between 2012 and 2014 for the World Cup raised capacity to 42,372. It was the first stadium in Brazil to sell naming rights and has traded as Kyocera Arena and Ligga Arena.",
+      "zh": "為2014年世界盃，球場在2012至2014年間大幅改建，容量擴充至42,372人。它是巴西第一座出售冠名權的球場，曾用 Kyocera Arena 與 Ligga Arena 等名稱。"
     },
     "moments": {
-      "en": "Arena da Baixada hosts Série A fixtures per the league schedule.",
-      "zh": "拜沙達競技場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Its first World Cup match was a goalless draw between Iran and Nigeria on 16 June 2014. On 12 December 2018 a record 40,263 watched Athletico beat Junior on penalties in the Copa Sudamericana final.",
+      "zh": "2014年6月16日伊朗與奈及利亞在此以0比0握手言和，是本場地的首場世界盃賽事。2018年12月12日南美盃決賽，帕拉尼恩斯經PK大戰擊敗 Junior 奪冠，40,263名觀眾創下球場紀錄。"
     },
     "homeTeam": {
-      "en": "Athletico Paranaense list Arena da Baixada as a home venue in the Série A.",
-      "zh": "帕拉尼恩斯在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Athletico Paranaense play here. The formal name honours Mario Celso Petraglia, although the ground is still widely known as Arena da Baixada.",
+      "zh": "帕拉尼恩斯以此為主場，俱樂部的球場史與這塊場地超過一世紀的演變緊密相連。球場現行正式名稱紀念前會長 Mario Celso Petraglia，球迷仍習慣稱它 Arena da Baixada。"
     },
     "visiting": {
-      "en": "The ground is in Curitiba.",
-      "zh": "球場位於庫裡蒂巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium is in the Água Verde district near central Curitiba. The World Cup version was unveiled on 14 May 2014 with a friendly against Corinthians watched by about 30,000.",
+      "zh": "拜沙達競技場位於庫里奇巴市中心附近的 Água Verde 區。2014年世界盃前的翻修版本在該年5月14日以帕拉尼恩斯對科林蒂安的友誼賽正式啟用，約三萬人到場。"
     }
   },
   "nameZh": "拜沙達競技場",
-  "nameZhAliases": [
-    "拜沙達"
-  ]
+  "nameZhAliases": []
 }

@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "BC Place (https://en.wikipedia.org/wiki/BC_Place)",
+      "text": "Opened 19 June 1983 with what was then the world's largest air-supported roof",
       "url": "https://en.wikipedia.org/wiki/BC_Place"
     },
     {
-      "text": "Opened 1983",
+      "text": "Closed 16 months after the 2010 Olympics to install a cable-supported retractable roof designed by Stantec",
       "url": "https://en.wikipedia.org/wiki/BC_Place"
     },
     {
-      "text": "Capacity 54500",
+      "text": "Olympic and Paralympic ceremonies held there in 2010",
       "url": "https://en.wikipedia.org/wiki/BC_Place"
     },
     {
-      "text": "Home: Vancouver Whitecaps FC",
+      "text": "Hosted the 2015 FIFA Women's World Cup final",
+      "url": "https://en.wikipedia.org/wiki/BC_Place"
+    },
+    {
+      "text": "Hosted seven 2026 FIFA World Cup matches",
       "url": "https://en.wikipedia.org/wiki/BC_Place"
     }
   ],
   "sections": {
     "history": {
-      "en": "BC Place opened in 1983 in Vancouver.",
-      "zh": "卑詩體育館於1983年在溫哥華啟用，是MLS常用比賽場地。公開資料登錄足球容量約54,500席。"
+      "en": "BC Place opened on 19 June 1983 as an indoor stadium with the world's largest air-supported roof. After the 2010 Winter Olympics it closed for 16 months and gained a cable-supported retractable roof.",
+      "zh": "卑詩體育館1983年6月19日啟用，原為充氣屋頂的室內場館，屋頂規模當時居世界之冠。2010年冬季奧運後封館16個月大修，以鋼索支撐的開合屋頂取代充氣頂。"
     },
     "architecture": {
-      "en": "BC Place lists about 54,500 seats for football.",
-      "zh": "卑詩體育館設有足球用草皮與環繞看台，登錄容量約54,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Stantec designed the new roof, the largest of its type when finished. The provincial Crown corporation PavCo owns and runs the venue on the north side of False Creek.",
+      "zh": "新屋頂由 Stantec 事務所設計，完工時是同類型中最大的一座。球場由省屬企業 BC Pavilion Corporation 持有營運，位於 False Creek 北岸。"
     },
     "moments": {
-      "en": "BC Place hosts MLS fixtures per the league schedule.",
-      "zh": "卑詩體育館依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It held the 2010 Winter Olympic ceremonies, the 2015 Women's World Cup final and seven matches of the 2026 World Cup, two of them knockout ties.",
+      "zh": "2010年冬奧開閉幕式與冬季帕運開幕式在此舉行，2015年女子世界盃決賽也在本場。2026年世界盃共安排七場比賽，含兩場淘汰賽。"
     },
     "homeTeam": {
-      "en": "Vancouver Whitecaps FC list BC Place as a home venue in the MLS.",
-      "zh": "溫哥華白浪在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The Whitecaps and BC Lions play here, and the BC Sports Hall of Fame is inside.",
+      "zh": "Vancouver Whitecaps FC 與加式美式足球的 BC Lions 以此為主場，卑詩體育名人堂也設於館內。"
     },
     "visiting": {
-      "en": "The ground is in Vancouver.",
-      "zh": "球場位於溫哥華，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in downtown Vancouver on the north side of False Creek, with a retractable roof for bad weather.",
+      "zh": "球場位於溫哥華市中心、False Creek 北岸，從市區步行即可抵達。開合屋頂讓球迷較不受天候影響。"
     }
   },
   "nameZh": "卑詩體育館",
-  "nameZhAliases": [
-    "卑詩"
-  ]
+  "nameZhAliases": []
 }

@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Yankee Stadium (https://en.wikipedia.org/wiki/Yankee_Stadium)",
+      "text": "Opened April 2009, replacing the original Yankee Stadium (1923–2008)",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "Opened 2009",
+      "text": "Built on the former site of Macombs Dam Park; designed by Populous",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "Capacity 49642",
+      "text": "Replicates the original exterior and frieze",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "Home: New York City FC",
+      "text": "New York City FC played home matches there from 2015 while awaiting Etihad Park",
+      "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
+    },
+    {
+      "text": "161st Street–Yankee Stadium subway station, lines 4, B and D",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Yankee Stadium opened in 2009 in The Bronx.",
-      "zh": "洋基體育場於2009年在布朗克斯啟用，是MLS常用比賽場地。公開資料登錄足球容量約49,642席。"
+      "en": "The stadium opened in April 2009, replacing the 1923–2008 original, on the former Macombs Dam Park one block north. New York City FC joined as tenants in 2015.",
+      "zh": "洋基球場2009年4月啟用，接替1923至2008年使用的舊球場，建在原 Macombs Dam Park 用地、舊址以北一個街區。2015年起 MLS 擴充球隊紐約城也以此為主場。"
     },
     "architecture": {
-      "en": "Yankee Stadium lists about 49,642 seats for football.",
-      "zh": "洋基體育場設有足球用草皮與環繞看台，登錄容量約49,642席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Populous recreated the original's exterior and trademark frieze with larger spaces and modern amenities. It is a ballpark first, so the soccer pitch is laid across the field.",
+      "zh": "Populous 設計，外觀與招牌屋簷飾帶刻意重現舊洋基球場，內部空間與設施則大幅現代化。它本質上是棒球場，舉行足球賽時需在外野鋪設球場。"
     },
     "moments": {
-      "en": "Yankee Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "洋基體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "NYCFC, jointly owned by City Football Group and the Yankees, announced in 2014 that they would play here until Etihad Park is ready in 2027.",
+      "zh": "紐約城由曼城所屬 City Football Group 與洋基共同持有，2014年宣布借用本場，直到皇后區的 Etihad Park 於2027年完工為止。"
     },
     "homeTeam": {
-      "en": "New York City FC list Yankee Stadium as a home venue in the MLS.",
-      "zh": "紐約城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The New York Yankees are the principal tenant, so NYCFC fixtures fit around baseball and use a soccer seating plan.",
+      "zh": "棒球隊紐約洋基是主要使用者，紐約城足球賽需配合棒球賽程安排。球場座位依足球配置會另行調整。"
     },
     "visiting": {
-      "en": "The ground is in The Bronx.",
-      "zh": "球場位於布朗克斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "In the Concourse area of the Bronx, take the 4, B or D to 161st Street–Yankee Stadium, or Metro-North to East 153rd Street.",
+      "zh": "球場位於布朗克斯 Concourse 區。地鐵4、B、D線可達161街－洋基球場站，Metro-North 鐵路另設 East 153rd Street 站。"
     }
   },
   "nameZh": "洋基球場",
-  "nameZhAliases": [
-    "洋基"
-  ]
+  "nameZhAliases": []
 }

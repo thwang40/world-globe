@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "ScottsMiracle-Gro Field (https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field)",
+      "text": "Opened in 2021 as Lower.com Field, replacing Historic Crew Stadium",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     },
     {
-      "text": "Opened 2021",
+      "text": "First match 3 July 2021, a 2–2 draw with New England; Tajon Buchanan scored first",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     },
     {
-      "text": "Capacity 20139",
+      "text": "Cost $314 million, in the Astor Park development near the Arena District",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     },
     {
-      "text": "Home: Columbus Crew",
+      "text": "Owned by the Confluence Community Authority",
+      "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
+    },
+    {
+      "text": "Selected to host nine matches at the 2028 Olympic football tournament",
       "url": "https://en.wikipedia.org/wiki/ScottsMiracle-Gro_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "ScottsMiracle-Gro Field opened in 2021 in Columbus.",
-      "zh": "史考茲奇蹟球場於2021年在哥倫布啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,139席。"
+      "en": "The Crew left Historic Crew Stadium after ground was broken for a new home in October 2019. Opened as Lower.com Field, it saw a 2–2 draw with New England on 3 July 2021.",
+      "zh": "史考茲奇蹟球場啟用前，哥倫布機員原以北美首座專業足球場 Historic Crew Stadium 為家，2019年10月新球場動土。2021年7月3日以 Lower.com Field 之名啟用，首戰與新英格蘭2比2踢平。"
     },
     "architecture": {
-      "en": "ScottsMiracle-Gro Field lists about 20,139 seats for football.",
-      "zh": "史考茲奇蹟球場設有足球用草皮與環繞看台，登錄容量約20,139席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The $314 million ground anchors the mixed-use Astor Park development beside the Arena District and downtown, with 30 suites and about 1,900 club seats.",
+      "zh": "總造價3.14億美元，位於住商混合的 Astor Park 開發區中心，鄰近 Arena District 與市中心。場內設有30間包廂與約1,900個俱樂部座席。"
     },
     "moments": {
-      "en": "ScottsMiracle-Gro Field hosts MLS fixtures per the league schedule.",
-      "zh": "史考茲奇蹟球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "New England's Tajon Buchanan scored the first goal and Gyasi Zardes the Crew's first. The venue has been selected for nine matches of the 2028 Olympic football tournament.",
+      "zh": "啟用戰第一球由新英格蘭的 Tajon Buchanan 踢進，Gyasi Zardes 則攻下哥倫布在新家的首球。球場已獲選承辦2028年奧運九場足球賽。"
     },
     "homeTeam": {
-      "en": "Columbus Crew list ScottsMiracle-Gro Field as a home venue in the MLS.",
-      "zh": "哥倫布機員在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "It is the Columbus Crew's home, while the old stadium became their training centre. A city-county district, the Confluence Community Authority, owns it.",
+      "zh": "這是哥倫布機員的主場，舊球場改作球隊訓練中心。產權屬由市政府與 Franklin 郡治理的 Confluence Community Authority。"
     },
     "visiting": {
-      "en": "The ground is in Columbus.",
-      "zh": "球場位於哥倫布，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is next to downtown Columbus and the Arena District. The former Lower.com name may still appear on some maps.",
+      "zh": "球場緊鄰哥倫布市中心與 Arena District，周邊餐飲步行可及。冠名已由 Lower.com 改為 ScottsMiracle-Gro，舊名仍可能出現在地圖上。"
     }
   },
   "nameZh": "史考茲奇蹟球場",
-  "nameZhAliases": [
-    "史考茲奇蹟"
-  ]
+  "nameZhAliases": []
 }

@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Dignity Health Sports Park (https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park)",
+      "text": "Opened June 2003 as Home Depot Center; renamed StubHub Center in 2013",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     },
     {
-      "text": "Opened 2003",
+      "text": "On the campus of California State University, Dominguez Hills, in Carson",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     },
     {
-      "text": "Capacity 30510",
+      "text": "Hosted the 2003 FIFA Women's World Cup final",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     },
     {
-      "text": "Home: LA Galaxy",
+      "text": "Hosted MLS Cup in 2003, 2004, 2008, 2011, 2012, 2014 and 2024",
+      "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
+    },
+    {
+      "text": "Shuttle routes link Harbor Gateway Transit Center and Del Amo A Line station",
       "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Dignity Health Sports Park opened in 2003 in Carson.",
-      "zh": "尊嚴健康體育公園於2003年在卡森啟用，是MLS常用比賽場地。公開資料登錄足球容量約30,510席。"
+      "en": "It opened in June 2003 as the Home Depot Center on the Cal State Dominguez Hills campus, became the StubHub Center in 2013 and later took its current name.",
+      "zh": "球場2003年6月啟用時稱 Home Depot Center，建在加州州立大學 Dominguez Hills 校園內。2013年改名 StubHub Center，其後再改為現名。"
     },
     "architecture": {
-      "en": "Dignity Health Sports Park lists about 30,510 seats for football.",
-      "zh": "尊嚴健康體育公園設有足球用草皮與環繞看台，登錄容量約30,510席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The soccer stadium sits in a complex with a tennis stadium, athletics facility and the VELO velodrome.",
+      "zh": "主球場是大型運動園區的一部分，園區另有網球場、田徑設施與 VELO 自行車場。"
     },
     "moments": {
-      "en": "Dignity Health Sports Park hosts MLS fixtures per the league schedule.",
-      "zh": "尊嚴健康體育公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "In its first year it hosted the Women's World Cup final and the MLS All-Star Game. It has staged MLS Cup repeatedly from 2003 to 2024, several with the Galaxy as hosts.",
+      "zh": "啟用當年就舉辦女子世界盃決賽與 MLS 明星賽。2003至2024年間多次承辦 MLS 盃決賽，LA Galaxy 也數次在主場爭冠。"
     },
     "homeTeam": {
-      "en": "LA Galaxy list Dignity Health Sports Park as a home venue in the MLS.",
-      "zh": "洛杉磯銀河在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The LA Galaxy are the primary tenant. The NFL's Chargers borrowed it from 2017 to 2019, and the complex will host several 2028 Olympic sports.",
+      "zh": "LA Galaxy 以此為主場。NFL 洛杉磯閃電隊在2017至2019年曾暫借本場，2028年奧運也將在園區舉行多項比賽。"
     },
     "visiting": {
-      "en": "The ground is in Carson.",
-      "zh": "球場位於卡森，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "In Carson, about 14 miles south of downtown Los Angeles, shuttles link it with Harbor Gateway Transit Center and Del Amo station on the A Line.",
+      "zh": "尊嚴健康體育公園位於洛杉磯市中心以南約23公里的 Carson。可利用接駁公車往返 Harbor Gateway Transit Center 與捷運 A 線 Del Amo 站。"
     }
   },
   "nameZh": "尊嚴健康體育公園",
-  "nameZhAliases": [
-    "尊嚴健康體育"
-  ]
+  "nameZhAliases": []
 }

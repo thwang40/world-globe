@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-gigante-de-arroyito",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
+    "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito",
+    "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
   ],
   "claims": [
     {
-      "text": "Estadio Gigante de Arroyito (https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito)",
+      "text": "Officially inaugurated 14 November 1926 with a match against Newell's Old Boys",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     },
     {
-      "text": "Opened 1926",
+      "text": "Chosen in 1974 as a venue for the 1978 World Cup",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     },
     {
-      "text": "Capacity 46000",
+      "text": "Argentina played all three second-round matches here in 1978",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     },
     {
-      "text": "Home: Rosario Central",
+      "text": "Venue for the 1987 Copa América; named after the Arroyito neighbourhood",
       "url": "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
+    },
+    {
+      "text": "Located at Avenida Génova 640, beside the Paraná river",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Gigante de Arroyito opened in 1926 in Rosario.",
-      "zh": "阿羅約托巨人體育場——Estadio Gigante de Arroyito於1926年在羅薩裡奧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約46,000席。"
+      "en": "After the railway company reclaimed its old field, Rosario Central found a site in Arroyito. The first match, against rivals Newell's, was on 14 November 1926, and the stands were completed over the following years.",
+      "zh": "鐵路公司收回舊場地後，羅薩里奧中央在 Arroyito 一帶覓地建場。1926年11月14日首戰迎戰同城死敵紐維爾老男孩，之後數年陸續完成各面看臺。"
     },
     "architecture": {
-      "en": "Estadio Gigante de Arroyito lists about 46,000 seats for football.",
-      "zh": "Estadio Gigante de Arroyito設有足球用草皮與環繞看台，登錄容量約46,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Selected in 1974 for the World Cup, it gained upper popular stands and more seating built by the organising authority. The lower side stand faces the Paraná river.",
+      "zh": "1974年入選世界盃球場後，籌委會增建球門後方上層看臺與部分座席。下層看臺與側邊座席緊鄰巴拉那河，是辨識度很高的配置。"
     },
     "moments": {
-      "en": "Estadio Gigante de Arroyito hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Gigante de Arroyito依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Argentina played all three of their 1978 second-round matches here, including wins over Poland and Peru, on the way to the title. It also staged 1987 Copa América games.",
+      "zh": "1978年世界盃，阿根廷第二輪三場比賽全在此進行，包括擊敗波蘭與秘魯，最終奪得冠軍。1987年美洲盃也在這裡出賽。"
     },
     "homeTeam": {
-      "en": "Rosario Central list Estadio Gigante de Arroyito as a home venue in the Liga Profesional.",
-      "zh": "羅薩里奧中央在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Rosario Central own the Giant of Arroyito, named for its neighbourhood, and Argentina have played there on several occasions.",
+      "zh": "羅薩里奧中央擁有球場，名稱「Arroyito 巨人」取自所在社區。阿根廷國家隊也曾多次在此比賽。"
     },
     "visiting": {
-      "en": "The ground is in Rosario.",
-      "zh": "球場位於羅薩裡奧，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The address is Avenida Génova 640 in the Lisandro de la Torre district, by the Paraná.",
+      "zh": "阿羅約托巨人體育場位於羅薩里奧北部 Lisandro de la Torre 區的 Génova 大道640號，臨巴拉那河。"
     }
   },
   "nameZh": "阿羅約托巨人體育場",
-  "nameZhAliases": [
-    "阿羅約托巨人"
-  ]
+  "nameZhAliases": []
 }

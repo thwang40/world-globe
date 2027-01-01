@@ -1,69 +1,85 @@
 {
   "stadiumId": "std-la-bombonera",
-  "nameZh": "糖果盒球場",
-  "nameZhAliases": [
-    "阿爾韋託·J·阿曼多體育場",
-    "拉邦博內拉",
-    "糖果盒",
-    "暱稱糖果盒球場"
-  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/La_Bombonera"
+    "https://en.wikipedia.org/wiki/La_Bombonera",
+    "https://en.wikipedia.org/wiki/Supercl%C3%A1sico",
+    "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
   ],
   "claims": [
     {
-      "text": "Opened 25 May 1940 with a friendly between Boca Juniors and San Lorenzo",
+      "text": "Boca Juniors and River Plate both originated in La Boca; River founded 1901, Boca 1905",
       "url": "https://en.wikipedia.org/wiki/La_Bombonera"
     },
     {
-      "text": "Official name Estadio Alberto J. Armando honours a long-serving club president; fans call it La Bombonera",
+      "text": "Boca acquired the land in 1931 under president Ruperto Molfino",
       "url": "https://en.wikipedia.org/wiki/La_Bombonera"
     },
     {
-      "text": "The flat Dársena Sur stand and steep sides give the chocolate-box profile that produced the nickname",
+      "text": "Old wooden ground last used 10 April 1938; Boca played at Ferro Carril Oeste during construction",
       "url": "https://en.wikipedia.org/wiki/La_Bombonera"
     },
     {
-      "text": "Located in the La Boca neighbourhood of Buenos Aires beside the Riachuelo river",
+      "text": "Opened 25 May 1940 with a 2–0 friendly win over San Lorenzo, both goals by Ricardo Alarcón; 70 minutes without floodlights",
       "url": "https://en.wikipedia.org/wiki/La_Bombonera"
     },
     {
-      "text": "Boca Juniors have played home league matches here since 1940",
+      "text": "First official match 2 June 1940: Boca 2–0 Newell's Old Boys",
       "url": "https://en.wikipedia.org/wiki/La_Bombonera"
     },
     {
-      "text": "Hosted Copa Libertadores finals and Argentina national team fixtures",
+      "text": "Designed by the Delpini–Sulčič–Bes office; nickname linked to Viktor Sulčič's chocolate box",
       "url": "https://en.wikipedia.org/wiki/La_Bombonera"
     },
     {
-      "text": "Metro and bus lines connect La Boca to the rest of the Buenos Aires metropolitan area",
+      "text": "Second tier added in 1941; third tier and lighting completed 1953; 1996 expansion added a fourth tier",
       "url": "https://en.wikipedia.org/wiki/La_Bombonera"
     },
     {
-      "text": "Capacity listed around 58,000 for football after modern seating rules",
+      "text": "Named Camilo Cichero in 1986 and Alberto J. Armando on 27 December 2000",
       "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "First official Boca–River match, 24 August 1913 at Racing's stadium, won 2–1 by River",
+      "url": "https://en.wikipedia.org/wiki/Supercl%C3%A1sico"
+    },
+    {
+      "text": "Argentina have played 27 matches there, winning 18 and losing two",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "Museum of Boca Passion opened 2001; Martín Palermo statue unveiled 2011",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "Located at Brandsen 805 in La Boca",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
     }
   ],
   "sections": {
     "history": {
-      "en": "Boca Juniors moved into Estadio Alberto J. Armando on 25 May 1940, beating San Lorenzo in the inaugural friendly. President Alberto J. Armando gave his name to the official title, while supporters worldwide know it as La Bombonera.",
-      "zh": "博卡青年於1940年5月25日啟用阿爾韋託·J·阿曼多體育場，首場友誼賽擊敗聖洛倫索。主席阿曼多之名寫進正式稱呼，球迷則普遍以拉邦博內拉（糖果盒）暱稱糖果盒球場。"
+      "en": "Boca and River both began in the La Boca docklands, River in 1901 and Boca in 1905, and their first official meeting, on 24 August 1913, went 2–1 to River, the start of the Superclásico. Boca played in a wooden ground on Brandsen from 1924, bought the land in 1931 under president Ruperto Molfino, and demolished the old stands after April 1938, borrowing Ferro Carril Oeste's ground meanwhile. The new stadium opened on 25 May 1940 with a 2–0 win over San Lorenzo, both scored by Ricardo Alarcón, in a 70-minute match for lack of lights. The first official game on 2 June was a 2–0 win over Newell's. It was named for Camilo Cichero in 1986 and renamed for long-serving president Alberto J. Armando on 27 December 2000.",
+      "zh": "博卡與河床都發源於布宜諾斯艾利斯的 La Boca 港區，河床1901年成立、博卡1905年成立；兩隊首場正式交鋒在1913年8月24日舉行，河床2比1勝出，此後發展成著名的「超級德比」（Superclásico）。博卡1924年起在 Brandsen 街的木造球場比賽，1931年在主席 Ruperto Molfino 任內購下土地，1938年4月舊場最後一次使用後拆除，興建期間球隊借用 Ferro Carril Oeste 的球場。1940年5月25日新球場啟用，博卡靠 Ricardo Alarcón 的兩球2比0擊敗聖洛倫索，因沒有燈光，比賽只踢70分鐘。6月2日首場正式賽又以2比0擊敗紐維爾老男孩。球場1986年以建場時期會長 Camilo Cichero 命名，2000年12月27日改為紀念長期會長 Alberto J. Armando。"
     },
     "architecture": {
-      "en": "Architect Viktor Sulčič and engineer José L. Delpini shaped a ground where one long stand stays unusually low while the other sides rise in tight terraces. That silhouette resembles a box of chocolates and explains the Bombonera nickname.",
-      "zh": "建築師 Viktor Sulčič 與工程師 José L. Delpini 設計出南看臺低矮、其餘三面看臺陡立的輪廓，形似巧克力盒，因而得名「糖果盒」。"
+      "en": "The Delpini–Sulčič–Bes office won the project, architect Viktor Sulčič and engineer José Luis Delpini fitting steep concrete stands close to the pitch on a tight block, with one side long left largely open. The best-known story says Sulčič took a birthday box of chocolates to meetings to show the shape, giving the Bombonera its name. A second tier, the Natalio Pescia stand, opened at the north end in 1941, and the third tier and lights were finished in 1953. Mauricio Macri's 1996 expansion added a fourth tier, boxes and press space, and artists including Pérez Celis painted murals.",
+      "zh": "設計案由 Delpini、Sulčič 與 Bes 的事務所取得，建築師 Viktor Sulčič 與工程師 José Luis Delpini 以鋼筋混凝土處理狹小街廓，看臺陡峭、貼近球場，其中一側長年幾乎沒有大看臺。最常見的命名故事是 Sulčič 生日收到一盒巧克力，他帶到會議上說明球場外形就像這只盒子，「糖果盒球場」（La Bombonera）之名由此流傳。1941年北側增建第二層看臺（Natalio Pescia 看臺），1953年第三層與照明完工。1996年 Mauricio Macri 任內再加第四層、包廂與記者區，場內外並有 Pérez Celis 等藝術家的壁畫。"
     },
     "moments": {
-      "en": "The stadium has staged Copa Libertadores finals and numerous Argentina national team matches. Renovations in the 1990s added upper tiers while keeping the classic enclosed shape.",
-      "zh": "球場曾承辦解放者盃決賽與多場阿根廷國家隊賽事；1990年代增建上層看台，仍保留緊湊包覆的經典外形。"
+      "en": "Argentina have played 27 matches here, winning 18 and losing two, before most home games moved to the refurbished Monumental around 1978. Writer Christopher Gaffney said the Bombonera does not shake, it beats, a nod to how the stands move. Statues honour Maradona, Riquelme, Palermo and coach Carlos Bianchi, under whom Boca went 40 matches unbeaten.",
+      "zh": "阿根廷國家隊在此出賽27場，取得18勝7和2負，1978年世界盃前紀念碑球場全面翻修後，國家隊多數主場賽事改在該處舉行。作家 Gaffney 形容球迷跳動時「糖果盒不是在搖晃，而是在跳動」，球場也以震動聞名。球場內外的雕像紀念 Maradona、Riquelme、Palermo 與總教練 Carlos Bianchi 等人；Bianchi 任內球隊創下40場不敗。"
     },
     "homeTeam": {
-      "en": "Boca Juniors have listed La Bombonera as their principal home since 1940, making it one of South America's most photographed club grounds.",
-      "zh": "博卡青年自1940年起以糖果盒球場為主要主場，是南美最具辨識度的俱樂部舞台之一。"
+      "en": "Boca Juniors have played here since 1940. The museum of Boca passion, dating from 2001 under the stands, traces the club from 1905, and Maradona kept his own box. Superclásico rivals River also began in La Boca and now play in Belgrano.",
+      "zh": "這是博卡青年自1940年以來的主場。場內的博卡熱情博物館自2001年起對外開放，展示1905年建隊以來的歷史，馬拉度納生前在場內保有專屬包廂。超級德比的對手河床同樣發源於 La Boca，現今主場則在北邊的 Belgrano 區。"
     },
     "visiting": {
-      "en": "The ground sits in Buenos Aires' La Boca barrio on the Riachuelo waterfront. Visitors usually reach it by bus or metro and should plan extra time on derby nights.",
-      "zh": "球場位於布宜諾斯艾利斯博加區、里亞丘埃洛河岸。旅客多搭地鐵或公車前往，德比日宜預留更多路程時間。"
+      "en": "The address is Brandsen 805 in La Boca, the old port district, and the docks can be seen from high in the stands. Superclásico tickets are very hard to get, and the museum under the stands covers the club's history.",
+      "zh": "球場地址是 La Boca 區的 Brandsen 街805號，所在地是臨近碼頭的老港區，看臺高處可望見船塢。球場正式名稱為阿爾韋託·J·阿曼多體育場，中文另有「拉邦博內拉」的音譯；超級德比門票極難取得；想認識球會歷史，可走訪看臺下方的博物館。"
     }
-  }
+  },
+  "nameZh": "糖果盒球場",
+  "nameZhAliases": [
+    "阿爾韋託·J·阿曼多體育場",
+    "拉邦博內拉"
+  ]
 }

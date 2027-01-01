@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "PayPal Park (https://en.wikipedia.org/wiki/PayPal_Park)",
+      "text": "Opened 27 February 2015 on the Airport West site beside San Jose International Airport",
       "url": "https://en.wikipedia.org/wiki/PayPal_Park"
     },
     {
-      "text": "Opened 2015",
+      "text": "Capacity 18,000; canopy roof and some of the steepest seating in MLS",
       "url": "https://en.wikipedia.org/wiki/PayPal_Park"
     },
     {
-      "text": "Capacity 18000",
+      "text": "Large outdoor bar and fan zone behind the northeast goal",
       "url": "https://en.wikipedia.org/wiki/PayPal_Park"
     },
     {
-      "text": "Home: San Jose Earthquakes",
+      "text": "First match 28 February 2015 preseason against LA Galaxy",
+      "url": "https://en.wikipedia.org/wiki/PayPal_Park"
+    },
+    {
+      "text": "Privately constructed; selected for 2028 Olympic football",
       "url": "https://en.wikipedia.org/wiki/PayPal_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "PayPal Park opened in 2015 in San Jose.",
-      "zh": "PayPal公園於2015年在聖荷西啟用，是MLS常用比賽場地。公開資料登錄足球容量約18,000席。"
+      "en": "The Earthquakes built on Airport West land once bought for airport expansion, launching demolition in March 2011. Privately funded, it opened on 27 February 2015, later trading as Avaya Stadium.",
+      "zh": "PayPal公園所在地是市府原為機場擴建購入的 Airport West 用地，聖荷西地震在此建場，2011年3月舉行拆除啟動儀式。球場以民間資金興建，2015年2月27日啟用，先後稱 Avaya Stadium 與現名。"
     },
     "architecture": {
-      "en": "PayPal Park lists about 18,000 seats for football.",
-      "zh": "PayPal公園設有足球用草皮與環繞看台，登錄容量約18,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The 18,000-seat ground has a canopy and some of the steepest seating in MLS. A 2-acre fan zone and huge outdoor bar sit behind the north-east goal, with suites at field level.",
+      "zh": "約18,000席，設有頂棚與 MLS 數一數二的陡峭看臺以提升視野。東北球門後有占地約0.8公頃的球迷區與大型戶外吧臺，包廂與俱樂部座位設在場邊。"
     },
     "moments": {
-      "en": "PayPal Park hosts MLS fixtures per the league schedule.",
-      "zh": "PayPal公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The first match was a preseason game with the Galaxy on 28 February 2015, before the home league opener against Chicago on 22 March.",
+      "zh": "首場比賽是2015年2月28日對 LA Galaxy 的季前賽，例行賽主場揭幕戰則在3月22日迎戰芝加哥火焰。"
     },
     "homeTeam": {
-      "en": "San Jose Earthquakes list PayPal Park as a home venue in the MLS.",
-      "zh": "聖荷西地震在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The Earthquakes and Bay FC play here, and it is selected for 2028 Olympic football.",
+      "zh": "San Jose Earthquakes 與女足 Bay FC 以此為主場。球場亦獲選承辦2028年奧運足球預賽。"
     },
     "visiting": {
-      "en": "The ground is in San Jose.",
-      "zh": "球場位於聖荷西，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is beside San Jose International Airport within a mixed-use development.",
+      "zh": "球場緊鄰聖荷西國際機場，屬住宅、零售與旅館混合開發區的一部分。"
     }
   },
   "nameZh": "PayPal公園",
-  "nameZhAliases": [
-    "PayPal"
-  ]
+  "nameZhAliases": []
 }

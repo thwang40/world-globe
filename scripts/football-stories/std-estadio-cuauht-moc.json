@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Estadio Cuauhtémoc (https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc)",
+      "text": "Designed in 1965 by Pedro Ramírez Vázquez; inaugurated 6 October 1968",
       "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     },
     {
-      "text": "Opened 1968",
+      "text": "Named for the Cuauhtémoc-Moctezuma brewery that paid for most of it",
       "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     },
     {
-      "text": "Capacity 47417",
+      "text": "Hosted 1970 and 1986 World Cup matches",
       "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     },
     {
-      "text": "Home: Puebla",
+      "text": "2014–2015 renovation added an ETFE façade, the first in Latin America",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
+    },
+    {
+      "text": "Reopened 18 November 2015 with a friendly against Boca Juniors",
       "url": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Cuauhtémoc opened in 1968 in Puebla.",
-      "zh": "夸烏特莫克球場——Estadio Cuauhtémoc於1968年在普埃布拉州啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約47,417席。"
+      "en": "Pedro Ramírez Vázquez designed it in 1965 and it was inaugurated on 6 October 1968 ahead of the Olympics. The Cuauhtémoc-Moctezuma brewery paid most of the cost and gave it its name.",
+      "zh": "建築師 Pedro Ramírez Vázquez 在1965年完成設計，球場1968年10月6日啟用，趕上墨西哥城奧運的籌備期。啤酒公司 Cuauhtémoc-Moctezuma 支付大部分建造費，球場因此得名。"
     },
     "architecture": {
-      "en": "Estadio Cuauhtémoc lists about 47,417 seats for football.",
-      "zh": "Estadio Cuauhtémoc設有足球用草皮與環繞看台，登錄容量約47,417席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "A major 2014–15 renovation enlarged the stands and wrapped the façade in ETFE, a first for Latin America. The roof reaches nearly 46 metres above street level.",
+      "zh": "2014至2015年的大規模改建擴增看臺，並以 ETFE 膜包覆整個立面，是拉丁美洲首例。屋頂最高處距地面近46公尺。"
     },
     "moments": {
-      "en": "Estadio Cuauhtémoc hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Cuauhtémoc依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It was used at the 1970 and 1986 World Cups, and about 45,000 watched Spain v Belgium in the 1986 quarter-final. It reopened against Boca Juniors on 18 November 2015.",
+      "zh": "1970與1986年兩屆世界盃都在此舉行，1986年西班牙對比利時的八強戰吸引約四萬五千人。改建後2015年11月18日以對博卡青年的友誼賽重新開放。"
     },
     "homeTeam": {
-      "en": "Puebla list Estadio Cuauhtémoc as a home venue in the Liga MX.",
-      "zh": "普埃布拉在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Club Puebla play here and won the Copa México in 1990. It is also called the Colossus of Maravillas.",
+      "zh": "Club Puebla 以此為主場，球隊1990年在此贏得墨西哥盃。球場亦稱「奇蹟巨人」。"
     },
     "visiting": {
-      "en": "The ground is in Puebla.",
-      "zh": "球場位於普埃布拉州，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the city of Puebla and shares its architect with the Estadio Azteca.",
+      "zh": "夸烏特莫克球場位於普埃布拉市，由墨西哥城出發屬跨城行程。阿茲特克球場與本場出自同一位建築師之手，可作對照參觀。"
     }
   },
   "nameZh": "夸烏特莫克球場",
-  "nameZhAliases": [
-    "夸烏特莫克"
-  ]
+  "nameZhAliases": []
 }

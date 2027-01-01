@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-presidente-juan-domingo-per-n",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Perón"
+    "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Perón",
+    "https://es.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
   ],
   "claims": [
     {
-      "text": "Estadio Monumental Presidente Perón (https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Perón)",
+      "text": "Law 12,931 of 1946 provided subsidies for club stadiums, which Instituto applied for",
       "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Perón"
     },
     {
-      "text": "Opened 1951",
+      "text": "Construction began in March 1948; inflation and contractor problems limited it to the Jujuy high stand",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
+    },
+    {
+      "text": "Inaugurated 15 August 1951 with a friendly against Racing Club",
       "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Perón"
     },
     {
-      "text": "Capacity 32535",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Perón"
+      "text": "South terrace added in 1973 and north high stand in 1978",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
     },
     {
-      "text": "Home: Instituto",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Presidente_Juan_Domingo_Perón"
+      "text": "Located at Jujuy 2700 in Alta Córdoba",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Monumental_Presidente_Perón"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Monumental Presidente Perón opened in 1951 in Córdoba.",
-      "zh": "貝隆總統紀念球場——Estadio Monumental Presidente Perón於1951年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約32,535席。"
+      "en": "A 1946 law funded club stadiums and Instituto was the only Córdoba applicant. Work began in March 1948, but contractor trouble and inflation meant the money covered only the Jujuy high stand. It was inaugurated against Racing Club on 15 August 1951.",
+      "zh": "1946年國會通過補助俱樂部興建球場的法案，學院隊是科爾多巴唯一提出申請者。工程1948年3月動工，受承包商問題與通膨影響，原始經費只夠蓋成 Jujuy 街高看臺；1951年8月15日以對競賽會的友誼賽啟用。"
     },
     "architecture": {
-      "en": "Estadio Monumental Presidente Perón lists about 32,535 seats for football.",
-      "zh": "Estadio Monumental Presidente Perón設有足球用草皮與環繞看台，登錄容量約32,535席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Architects Morchio and Souberan drew up the plans and a model, completed over later decades. The south terrace came in 1973 and the north high stand with boxes in 1978.",
+      "zh": "建築師 Morchio 與 Souberan 繪製原始藍圖並製作模型，完整規劃之後分期實現。1973年增建南側站席，1978年加上北側高看臺與包廂。"
     },
     "moments": {
-      "en": "Estadio Monumental Presidente Perón hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Monumental Presidente Perón依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "New facilities opened on 27 December 1957 with a Vélez Sarsfield friendly arising from a player transfer. A corner stand finished in 1995 was marked by a match with Argentina's world champion under-20s.",
+      "zh": "1957年12月27日一批新設施啟用，邀請 Vélez Sarsfield 踢友誼賽，起因於前鋒 Juan Carlos Sánchez 的轉會協議。1995年銜接看臺轉角完工時，阿根廷U20世界冠軍隊受邀出賽。"
     },
     "homeTeam": {
-      "en": "Instituto list Estadio Monumental Presidente Perón as a home venue in the Liga Profesional.",
-      "zh": "學院在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Instituto own the ground, named for President Juan Perón, whose government lent money that was later written off.",
+      "zh": "學院隊擁有球場，名稱紀念曾以貸款協助建場的前總統裴隆，該筆債務日後獲得免除。"
     },
     "visiting": {
-      "en": "The ground is in Córdoba.",
-      "zh": "球場位於科爾多巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The address is Jujuy 2700 in the Alta Córdoba neighbourhood.",
+      "zh": "貝隆總統紀念球場位於科爾多巴市 Alta Córdoba 區的 Jujuy 街2700號。"
     }
   },
   "nameZh": "貝隆總統紀念球場",
-  "nameZhAliases": [
-    "貝隆總統紀念"
-  ]
+  "nameZhAliases": []
 }

@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Toyota Stadium (https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas))",
+      "text": "Opened 6 August 2005 with FC Dallas drawing 2–2 with the New York side",
       "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
     },
     {
-      "text": "Opened 2005",
+      "text": "Built and owned by the City of Frisco with support from the local school district",
       "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
     },
     {
-      "text": "Capacity 20500",
+      "text": "Originally U-shaped with 20,500 seats and a permanent stage at the north end",
       "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
     },
     {
-      "text": "Home: FC Dallas",
+      "text": "National Soccer Hall of Fame opened there in 2018",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    },
+    {
+      "text": "Major redevelopment scheduled for completion in 2028",
       "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
     }
   ],
   "sections": {
     "history": {
-      "en": "Toyota Stadium opened in 2005 in Frisco.",
-      "zh": "豐田體育場 (德克薩斯州)於2005年在弗里斯科啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,500席。"
+      "en": "The City of Frisco built and owns it with support from the school district, which uses it for high-school football. It opened on 6 August 2005 with a 2–2 draw against New York as the third MLS soccer-specific ground.",
+      "zh": "球場由 Frisco 市興建並持有，當地學區也出資支持，以便舉行高中美式足球賽。2005年8月6日啟用，FC Dallas 與紐約球隊2比2戰平，是 MLS 第三座專業足球場。"
     },
     "architecture": {
-      "en": "Toyota Stadium lists about 20,500 seats for football.",
-      "zh": "豐田體育場 (德克薩斯州)設有足球用草皮與環繞看台，登錄容量約20,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The original U-shaped design seated 20,500 with a permanent concert stage at the north end. The unpopular stage is being replaced by a stand, with European-style roofs against the Texas heat.",
+      "zh": "原始設計為 U 形看臺，容納20,500人，北端設常設演唱會舞臺。舞臺設計後來不受青睞，整建計畫拆除舞臺、改建北看臺，並加裝歐式頂棚因應德州酷暑。"
     },
     "moments": {
-      "en": "Toyota Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "豐田體育場 (德克薩斯州)依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "A major redevelopment due in 2028 adds entrances and a large video board. During demolition the old west stand collapsed onto a temporary press box being built.",
+      "zh": "大規模改建預定2028年完工，包括新入口與大型螢幕。拆除西看臺時，舊結構曾意外倒塌壓到興建中的臨時記者室。"
     },
     "homeTeam": {
-      "en": "FC Dallas list Toyota Stadium as a home venue in the MLS.",
-      "zh": "達拉斯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "FC Dallas are the main tenants, and the National Soccer Hall of Fame has been inside since 2018.",
+      "zh": "FC Dallas 是主要使用球隊。2018年起美國國家足球名人堂也設於球場內，讓場館兼具展覽功能。"
     },
     "visiting": {
-      "en": "The ground is in Frisco.",
-      "zh": "球場位於弗里斯科，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in Frisco, a suburb of Dallas. Stands and entrances change during redevelopment, so check club notices.",
+      "zh": "德州豐田體育場位於達拉斯郊區 Frisco。改建期間看臺與入口配置會變動，建議賽前查看球隊公告。"
     }
   },
   "nameZh": "德州豐田體育場",
-  "nameZhAliases": [
-    "豐田體育場"
-  ]
+  "nameZhAliases": []
 }

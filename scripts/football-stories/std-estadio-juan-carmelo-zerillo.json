@@ -1,53 +1,55 @@
 {
   "stadiumId": "std-estadio-juan-carmelo-zerillo",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo",
     "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
   ],
   "claims": [
     {
-      "text": "Estadio Juan Carmelo Zerillo (https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo)",
+      "text": "Inaugurated 26 April 1924 with a 3–0 win over Estudiantil Porteño",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
+    },
+    {
+      "text": "Official ceremony on 19 November 1924 included a friendly against Peñarol",
       "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
     },
     {
-      "text": "Opened 1924",
+      "text": "Named after Juan Carmelo Zerillo, president when Gimnasia won the 1929 title",
       "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
     },
     {
-      "text": "Capacity 30973",
+      "text": "A wooden stand collapsed during the 1959 La Plata derby",
       "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
     },
     {
-      "text": "Home: Gimnasia y Esgrima (LP)",
+      "text": "Located in the Paseo del Bosque park; capacity about 30,973",
       "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Juan Carmelo Zerillo opened in 1924 in La Plata.",
-      "zh": "胡安·卡梅洛·澤里略球場——Estadio Juan Carmelo Zerillo於1924年在拉普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,973席。"
+      "en": "Work began in March 1923 and Gimnasia beat Estudiantil Porteño 3–0 on 26 April 1924, with a formal ceremony against Peñarol on the city's anniversary that November. In 1974 it was named for former president Juan Carmelo Zerillo.",
+      "zh": "胡安·卡梅洛·澤里略球場1923年3月動工，1924年4月26日首戰 Gimnasia 以3比0擊敗 Estudiantil Porteño，正式典禮則在同年11月19日拉普拉塔建城紀念日迎戰 Peñarol。1974年定名紀念前會長 Juan Carmelo Zerillo。"
     },
     "architecture": {
-      "en": "Estadio Juan Carmelo Zerillo lists about 30,973 seats for football.",
-      "zh": "Estadio Juan Carmelo Zerillo設有足球用草皮與環繞看台，登錄容量約30,973席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Early stands were wooden, and one collapsed during the 1959 La Plata derby, injuring dozens. Capacity is now about 30,973, and fans raised money towards rebuilding the Néstor Basile stand.",
+      "zh": "早年看臺依當時慣例以木材建造，1959年拉普拉塔德比時一座木看臺坍塌，造成數十人受傷。現今容量約30,973人，Néstor Basile 座席看臺在球迷募款協助下重建。"
     },
     "moments": {
-      "en": "Estadio Juan Carmelo Zerillo hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Juan Carmelo Zerillo依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "New safety rules kept official matches away from 2006 to 2008, until Gimnasia returned for the 2008 Apertura. Zerillo was president when the club won its first top-flight title in 1929.",
+      "zh": "因安全新規，2006年至2008年間球場無法舉行正式賽事，2008年秋季聯賽起主場重返。Zerillo 任內球隊在1929年拿下首座甲級聯賽冠軍。"
     },
     "homeTeam": {
-      "en": "Gimnasia y Esgrima (LP) list Estadio Juan Carmelo Zerillo as a home venue in the Liga Profesional.",
-      "zh": "拉普拉塔體操及劍擊會在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Gimnasia y Esgrima call it El Bosque, the forest. Since 2009 a group of members has raised funds and carried out work on the ground.",
+      "zh": "這是拉普拉塔體操與擊劍會的主場，球迷暱稱 El Bosque（森林）。自2009年起會員組成團體，持續募款並參與球場維護。"
     },
     "visiting": {
-      "en": "The ground is in La Plata.",
-      "zh": "球場位於拉普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is inside the Paseo del Bosque at Avenida 60 and Calle 118, in the same park as Estudiantes' stadium.",
+      "zh": "球場座落於 Paseo del Bosque 公園內，即 Estadio Juan Carmelo Zerillo，位在60號大道與118街一帶。同一公園內另有學生隊球場，入場前請確認場館。"
     }
   },
   "nameZh": "胡安·卡梅洛·澤里略球場",
   "nameZhAliases": [
-    "澤里略球場",
-    "胡安·卡梅洛·澤里略",
-    "胡安",
-    "卡梅洛"
+    "澤里略球場"
   ]
 }

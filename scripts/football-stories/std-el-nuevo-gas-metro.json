@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-el-nuevo-gas-metro",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain",
     "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
   ],
   "claims": [
     {
-      "text": "Estadio Pedro Bidegain (https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro)",
+      "text": "Inaugurated 16 December 1993 with a 2–1 friendly win over Universidad Católica",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
+    },
+    {
+      "text": "Built in 52 weeks under president Fernando Miele",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
+    },
+    {
+      "text": "Named after former club president Pedro Bidegain",
       "url": "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
     },
     {
-      "text": "Opened 1993",
+      "text": "Pitch measures 110 by 70 metres, the largest in Argentina",
       "url": "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
     },
     {
-      "text": "Capacity 50000",
-      "url": "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
-    },
-    {
-      "text": "Home: San Lorenzo",
-      "url": "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
+      "text": "Nearest rail includes Villa Soldati station on the Belgrano Sur line",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Pedro Bidegain opened in 1993 in Buenos Aires.",
-      "zh": "佩德羅·比德蓋恩球場——Estadio Pedro Bidegain於1993年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,000席。"
+      "en": "Years after losing the old Gasómetro, San Lorenzo built a new home in 52 weeks under president Fernando Miele. It was inaugurated on 16 December 1993 with a 2–1 win over Universidad Católica.",
+      "zh": "聖羅倫素失去舊 Gasómetro 球場後多年借場作賽，會長 Fernando Miele 任內僅用52週建成新家。1993年12月16日啟用友誼賽以2比1擊敗智利天主教大學。"
     },
     "architecture": {
-      "en": "Estadio Pedro Bidegain lists about 50,000 seats for football.",
-      "zh": "Estadio Pedro Bidegain設有足球用草皮與環繞看台，登錄容量約50,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Its 110 by 70 metre pitch is the largest in Argentine professional football. Corner stands and a north-stand roof came from 1997, with another partial corner in 2007.",
+      "zh": "球場草皮長110公尺、寬70公尺，是阿根廷職業足球最大的比賽場地。1997年起增建轉角與北看臺頂棚，2007年再加半轉角看臺。"
     },
     "moments": {
-      "en": "Estadio Pedro Bidegain hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Pedro Bidegain依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Claudio Biaggio and Luis Fabián Artime scored in the opening friendly, and Carlos Netto's goal beat Belgrano 1–0 in the first official match.",
+      "zh": "啟用戰由 Claudio Biaggio 與 Luis Fabián Artime 進球；首場正式比賽則靠 Carlos Netto 進球1比0擊敗 Belgrano。"
     },
     "homeTeam": {
-      "en": "San Lorenzo list Estadio Pedro Bidegain as a home venue in the Liga Profesional.",
-      "zh": "阿爾馬格羅聖羅倫素在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "San Lorenzo's ground honours 1929–30 president Pedro Bidegain. The club has long sought a return to Boedo and took ownership of the old Gasómetro land in 2019.",
+      "zh": "這是聖羅倫素的主場，正式名稱紀念1929至1930年的會長 Pedro Bidegain。俱樂部長期爭取重返 Boedo 舊址，並在2019年取得該土地所有權。"
     },
     "visiting": {
-      "en": "The ground is in Buenos Aires.",
-      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Avenida Perito Moreno 2145 in southern Flores. Villa Soldati station on the Belgrano Sur line is one rail option.",
+      "zh": "佩德羅·比德蓋恩球場位於布宜諾斯艾利斯 Flores 區南部的 Perito Moreno 大道2145號。搭火車可利用 Belgrano Sur 線的 Villa Soldati 站。"
     }
   },
   "nameZh": "佩德羅·比德蓋恩球場",
-  "nameZhAliases": [
-    "佩德羅·比德蓋恩",
-    "佩德羅",
-    "比德蓋恩球場"
-  ]
+  "nameZhAliases": []
 }

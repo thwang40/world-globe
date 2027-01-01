@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-estadio-jos-dellagiovanna",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_José_Dellagiovanna",
     "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
   ],
   "claims": [
     {
-      "text": "Estadio José Dellagiovanna (https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna)",
+      "text": "Foundation stone laid 29 December 1935",
+      "url": "https://es.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
+    },
+    {
+      "text": "Inaugurated 20 September 1936 with a friendly lost 4–1 to Boca Juniors",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     },
     {
-      "text": "Opened 1936",
+      "text": "Concrete stands first built in 1955; all wooden structures replaced by 2006",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     },
     {
-      "text": "Capacity 26282",
+      "text": "Named in 2009 for José Dellagiovanna, first president of Tigre",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     },
     {
-      "text": "Home: Tigre",
+      "text": "Nicknamed Coliseo de Victoria; capacity 26,282",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_Dellagiovanna"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio José Dellagiovanna opened in 1936 in Victoria.",
-      "zh": "何塞·德拉吉奧萬納球場——Estadio José Dellagiovanna於1936年在維多利亞啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約26,282席。"
+      "en": "Tigre bought the land in 1935 and laid the cornerstone on 29 December. The ground was inaugurated on 20 September 1936 with a 4–1 friendly defeat to Boca, and staged its first league match against Independiente a week later.",
+      "zh": "蒂格雷在1935年購地，同年12月29日奠基。1936年9月20日以對博卡青年的友誼賽啟用，地主1比4落敗；一週後首次在此踢正式聯賽，對手是獨立隊。"
     },
     "architecture": {
-      "en": "Estadio José Dellagiovanna lists about 26,282 seats for football.",
-      "zh": "Estadio José Dellagiovanna設有足球用草皮與環繞看台，登錄容量約26,282席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Wooden stands gave way to concrete from 1955, though the last timber was not replaced until 2006. It holds 26,282 and has four corner floodlight towers.",
+      "zh": "早期以木看臺為主，1955年起建造水泥看臺，直到2006年才完全汰換木構。現今容量26,282人，四角各立一座燈塔。"
     },
     "moments": {
-      "en": "Estadio José Dellagiovanna hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio José Dellagiovanna依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "For the club's 80th anniversary in 1982 a lower stand was named for José Noáin, its kit man for more than 60 years. Concerts by acts such as Pappo and Damas Gratis have been held here.",
+      "zh": "1982年球會80週年啟用 José Noáin 低層看臺，紀念服務超過六十年的球隊器材管理員。球場也舉辦過 Pappo、Damas Gratis 等音樂演出。"
     },
     "homeTeam": {
-      "en": "Tigre list Estadio José Dellagiovanna as a home venue in the Liga Profesional.",
-      "zh": "蒂格雷在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Tigre's home was long called the Monumental de Victoria until officials voted in 2009 to name it for first president and former player José Dellagiovanna.",
+      "zh": "這是蒂格雷的主場。球場長年被稱作 Monumental de Victoria，2009年經幹部會投票，以首任會長兼前球員 José Dellagiovanna 命名。"
     },
     "visiting": {
-      "en": "The ground is in Victoria.",
-      "zh": "球場位於維多利亞，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The Coliseo de Victoria is in Victoria, in the San Fernando district of northern Greater Buenos Aires.",
+      "zh": "何塞·德拉吉奧萬納球場位於大布宜諾斯艾利斯北區的 Victoria，行政上屬 San Fernando 區，球迷稱它 Coliseo de Victoria。"
     }
   },
   "nameZh": "何塞·德拉吉奧萬納球場",
-  "nameZhAliases": [
-    "何塞·德拉吉奧萬納",
-    "何塞",
-    "德拉吉奧萬納球場"
-  ]
+  "nameZhAliases": []
 }

@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Allianz Parque (https://en.wikipedia.org/wiki/Nubank_Parque)",
+      "text": "Built on the site of the Estádio Palestra Itália by WTorre; construction 2010 to November 2014",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "Opened 2014",
+      "text": "Architectural authorship by Portuguese architect Tomás Taveira",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "Capacity 43713",
+      "text": "Football capacity 43,713 and concert capacity 55,000",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "Home: Palmeiras",
+      "text": "Palmeiras–Barra Funda metro station about 1.5 km away; Água Branca train station nearby",
+      "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
+    },
+    {
+      "text": "First final staged was the first leg of the 2015 Paulista decider against Santos",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     }
   ],
   "sections": {
     "history": {
-      "en": "Allianz Parque opened in 2014 in São Paulo.",
-      "zh": "安聯公園於2014年在聖保羅啟用，是Série A常用比賽場地。公開資料登錄足球容量約43,713席。"
+      "en": "The arena occupies the site of Palmeiras' traditional Palestra Itália ground, known as Parque Antarctica. WTorre built it under an operating agreement, with work running from 2010 to November 2014.",
+      "zh": "球場建在彭美拉斯傳統主場 Palestra Itália（俗稱 Parque Antarctica）原址。WTorre 集團依合約負責興建與營運，工程自2010年展開，2014年11月完成。"
     },
     "architecture": {
-      "en": "Allianz Parque lists about 43,713 seats for football.",
-      "zh": "安聯公園設有足球用草皮與環繞看台，登錄容量約43,713席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Portuguese architect Tomás Taveira authored the multipurpose design, which holds 43,713 for football and 55,000 for concerts. It received a Master Award at Latin America's Grand Prix of Corporate Architecture in 2014.",
+      "zh": "設計出自葡萄牙建築師 Tomás Taveira，定位為多功能場館，足球賽可容納43,713人，演唱會可達55,000人。2014年其建築設計獲得拉丁美洲企業建築大獎的 Master Award。"
     },
     "moments": {
-      "en": "Allianz Parque hosts Série A fixtures per the league schedule.",
-      "zh": "安聯公園依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Within six months it hosted the first leg of the 2015 Paulista final against Santos. In March 2022 it staged Palmeiras' Recopa Sudamericana decider against Athletico Paranaense.",
+      "zh": "啟用不到半年，這裡就舉行2015年聖保羅州錦標賽決賽首回合，彭美拉斯對桑托斯。2022年3月的南美超級盃決賽，彭美拉斯又在此對上帕拉尼恩斯。"
     },
     "homeTeam": {
-      "en": "Palmeiras list Allianz Parque as a home venue in the Série A.",
-      "zh": "彭美拉斯在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Palmeiras are the owners and home club. The sponsor name has changed from Allianz Parque to Nubank Parque.",
+      "zh": "彭美拉斯以此為主場，球場冠名近年由 Allianz Parque 改為 Nubank Parque。俱樂部是球場的擁有者，營運方則承辦各類演出。"
     },
     "visiting": {
-      "en": "The ground is in São Paulo.",
-      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the Água Branca district, about 1.5 km from Palmeiras–Barra Funda metro station, with Água Branca rail station and many bus routes nearby.",
+      "zh": "安聯公園位於 Água Branca 區，距 Palmeiras–Barra Funda 捷運站約1.5公里，附近也有 Água Branca 通勤鐵路站與多線公車。"
     }
   },
   "nameZh": "安聯公園",
-  "nameZhAliases": [
-    "安聯"
-  ]
+  "nameZhAliases": []
 }

@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Subaru Park (https://en.wikipedia.org/wiki/Subaru_Park)",
+      "text": "Opened 27 June 2010 with Philadelphia Union beating Seattle 3–1",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     },
     {
-      "text": "Opened 2010",
+      "text": "Beside the Commodore Barry Bridge on the Delaware River in Chester",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     },
     {
-      "text": "Capacity 18500",
+      "text": "Built by T.N. Ward with county and state funding",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     },
     {
-      "text": "Home: Philadelphia Union",
+      "text": "Record 19,487 on 5 December 2021, Eastern Conference Final",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Park"
+    },
+    {
+      "text": "Shuttle from Chester Transit Center SEPTA station",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Subaru Park opened in 2010 in Chester.",
-      "zh": "速霸陸公園於2010年在切斯特啟用，是MLS常用比賽場地。公開資料登錄足球容量約18,500席。"
+      "en": "The state and Delaware County committed $77 million to make it the first step of Chester's waterfront renewal. Philadelphia Union opened it with a 3–1 win over Seattle on 27 June 2010.",
+      "zh": "賓州政府與 Delaware 郡合計投入7,700萬美元，把球場作為 Chester 河濱再開發的第一步。2010年6月27日啟用戰，費城聯以3比1擊敗西雅圖海灣者。"
     },
     "architecture": {
-      "en": "Subaru Park lists about 18,500 seats for football.",
-      "zh": "速霸陸公園設有足球用草皮與環繞看台，登錄容量約18,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Cantilevered roofs over the Main and Bridge Stands shelter fans without blocking views of the bridge and river. It holds about 18,500 with phased expansion planned.",
+      "zh": "主看臺與橋側看臺上方為懸臂頂棚，遮雨之餘不擋住 Commodore Barry 大橋與德拉瓦河景。容量約18,500人，並規劃分期擴建。"
     },
     "moments": {
-      "en": "Subaru Park hosts MLS fixtures per the league schedule.",
-      "zh": "速霸陸公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Seattle's Pat Noonan scored the first goal and Sébastien Le Toux headed the Union's first. A record 19,487 watched the 2021 Eastern Conference Final.",
+      "zh": "首戰中西雅圖的 Pat Noonan 踢進球場史上首球，Sébastien Le Toux 則以頭球攻下主隊在此的首球。2021年東區決賽19,487人刷新紀錄。"
     },
     "homeTeam": {
-      "en": "Philadelphia Union list Subaru Park as a home venue in the MLS.",
-      "zh": "費城聯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Philadelphia Union play here; the expanded Subaru Plaza hosts pre-match activities and a community garden.",
+      "zh": "這是 Philadelphia Union 的主場。戶外的 Subaru Plaza 擴建後提供賽前活動空間與社區菜園。"
     },
     "visiting": {
-      "en": "The ground is in Chester.",
-      "zh": "球場位於切斯特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "In Chester, south-west of Philadelphia, shuttles run from SEPTA's Chester Transit Center about a mile away from four hours before kick-off.",
+      "zh": "速霸陸公園位於費城西南方的 Chester。可搭 SEPTA 至約1.6公里外的 Chester Transit Center，開賽前四小時起有接駁車。"
     }
   },
   "nameZh": "速霸陸公園",
-  "nameZhAliases": [
-    "速霸陸"
-  ]
+  "nameZhAliases": []
 }

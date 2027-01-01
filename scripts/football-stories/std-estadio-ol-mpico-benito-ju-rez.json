@@ -1,51 +1,53 @@
 {
   "stadiumId": "std-estadio-ol-mpico-benito-ju-rez",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+    "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez",
+    "https://es.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
   ],
   "claims": [
     {
-      "text": "Estadio Olímpico Benito Juárez (https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez)",
+      "text": "Proposed in 1978 when sports journalists petitioned President López Portillo",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
     },
     {
-      "text": "Opened 1981",
+      "text": "Publicly inaugurated 2 October 1980",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
     },
     {
-      "text": "Capacity 22300",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+      "text": "First match 12 May 1981, Mexico 0–0 Atlético Madrid",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
     },
     {
-      "text": "Home: Juárez",
+      "text": "Owned by the Universidad Autónoma de Ciudad Juárez, in the Chamizal area",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
+    },
+    {
+      "text": "New LED lighting installed at a cost of about US$400,000 after promotion",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Olímpico Benito Juárez opened in 1981 in Ciudad Juárez.",
-      "zh": "貝尼託華雷斯奧林匹克運動場於1981年在華雷斯城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約22,300席。"
+      "en": "In 1978 local sports journalists petitioned President López Portillo for an Olympic stadium. He returned to inaugurate it on 2 October 1980, and the first match, on 12 May 1981, finished Mexico 0–0 Atlético Madrid.",
+      "zh": "1978年華雷斯城的一群體育記者趁總統 López Portillo 來訪時請願興建奧林匹克球場。1980年10月2日總統再度蒞臨主持落成，1981年5月12日首場足球賽墨西哥國家隊與馬德里競技0比0踢平。"
     },
     "architecture": {
-      "en": "Estadio Olímpico Benito Juárez lists about 22,300 seats for football.",
-      "zh": "貝尼託華雷斯奧林匹克運動場設有足球用草皮與環繞看台，登錄容量約22,300席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "It is a multi-purpose bowl with an athletics track around the pitch. After promotion FC Juárez improved the turf and spent about US$400,000 on LED lighting to meet federation standards.",
+      "zh": "球場設有足球場與田徑跑道，屬奧林匹克型多用途設計。FC Juárez 升上頂級聯賽後持續養護草皮，並花費約40萬美元安裝 LED 燈光以符合足協標準。"
     },
     "moments": {
-      "en": "Estadio Olímpico Benito Juárez hosts Liga MX fixtures per the league schedule.",
-      "zh": "貝尼託華雷斯奧林匹克運動場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The opening match was a rare European visit, not repeated for decades. The venue also stages concerts.",
+      "zh": "開幕戰是少見的歐洲球隊造訪，此後多年直到球隊晉升，才再有歐洲俱樂部來此比賽。球場也用於演唱會。"
     },
     "homeTeam": {
-      "en": "Juárez list Estadio Olímpico Benito Juárez as a home venue in the Liga MX.",
-      "zh": "Juárez在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "FC Juárez men and women play here, the men in Liga MX since Apertura 2019. Indios de la UACJ once used it.",
+      "zh": "FC Juárez 男女隊在此出賽，球隊自2019年秋季聯賽起參加 Liga MX。球場曾是 Indios de la UACJ 的主場。"
     },
     "visiting": {
-      "en": "The ground is in Ciudad Juárez.",
-      "zh": "球場位於華雷斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The university-owned ground is in the Chamizal area by the US border, next to a training complex.",
+      "zh": "貝尼託華雷斯奧林匹克運動場屬華雷斯城自治大學校產，位於美墨邊境旁的 El Chamizal 地區，緊鄰大學運動訓練園區。"
     }
   },
   "nameZh": "貝尼託華雷斯奧林匹克運動場",
-  "nameZhAliases": [
-    "貝尼託華雷斯奧林匹克",
-    "貝尼託華雷斯奧林匹克運動"
-  ]
+  "nameZhAliases": []
 }

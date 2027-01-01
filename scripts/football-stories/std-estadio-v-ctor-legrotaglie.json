@@ -1,52 +1,53 @@
 {
   "stadiumId": "std-estadio-v-ctor-legrotaglie",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+    "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie",
+    "https://es.wikipedia.org/wiki/Estadio_Víctor_Antonio_Legrotaglie"
   ],
   "claims": [
     {
-      "text": "Estadio Víctor Legrotaglie (https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie)",
+      "text": "Inaugurated 25 March 1934, a 2–2 draw with Gimnasia y Esgrima of Santa Fe",
       "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
     },
     {
-      "text": "Opened 1934",
+      "text": "Named in 1975 for Víctor Legrotaglie, the club's greatest idol",
       "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
     },
     {
-      "text": "Capacity 11500",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "text": "Floodlit opening match against Lanús on 13 February 1943",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Víctor_Antonio_Legrotaglie"
     },
     {
-      "text": "Home: Gimnasia y Esgrima (M)",
+      "text": "2011 works removed perimeter fencing and added a moat; reopened 28 January 2012",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Víctor_Antonio_Legrotaglie"
+    },
+    {
+      "text": "Located in General San Martín Park, Mendoza",
       "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Víctor Legrotaglie opened in 1934 in Mendoza.",
-      "zh": "維克托·萊格羅塔列球場——Estadio Víctor Legrotaglie於1934年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約11,500席。"
+      "en": "Gimnasia of Mendoza inaugurated the ground on 25 March 1934 with a 2–2 draw against their Santa Fe namesakes before about 20,000. It also hosted civic festivals from 1936.",
+      "zh": "門多薩體操擊劍會在1934年3月25日啟用球場，友誼賽與聖菲的同名球會2比2踢平，約兩萬人到場。1936年起場地也舉辦地方節慶活動。"
     },
     "architecture": {
-      "en": "Estadio Víctor Legrotaglie lists about 11,500 seats for football.",
-      "zh": "Estadio Víctor Legrotaglie設有足球用草皮與環繞看台，登錄容量約11,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The east stand was built under president Pablo Antonicelli in the 1960s. Works in 2011 added a gym and buffet and replaced fencing with a moat, and the west seating was enlarged by 2015.",
+      "zh": "1960年代會長 Pablo Antonicelli 任內興建東看臺。2011年工程增設西看臺下方的健身房與餐飲區，拆除圍欄改設護溝，2015年又擴建西側座席。"
     },
     "moments": {
-      "en": "Estadio Víctor Legrotaglie hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Víctor Legrotaglie依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "A night match with Lanús on 13 February 1943 ended 1–1 under lights. The renovated ground reopened on 28 January 2012 with a 5–0 win over Sportivo Del Bono.",
+      "zh": "1943年2月13日對 Lanús 的夜間比賽寫下燈光賽的開端，雙方1比1踢平。2012年1月28日翻修後重開，主隊以5比0擊敗 Sportivo Del Bono。"
     },
     "homeTeam": {
-      "en": "Gimnasia y Esgrima (M) list Estadio Víctor Legrotaglie as a home venue in the Liga Profesional.",
-      "zh": "Gimnasia y Esgrima (M)在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Gimnasia renamed the ground in 1975 for Víctor Legrotaglie, their greatest idol, remembered for 66 free-kick goals and 12 scored directly from corners.",
+      "zh": "這是 Gimnasia y Esgrima 的主場，1975年改名紀念 Víctor Legrotaglie。他生涯以66個自由球與12個角球直接破門聞名，被視為隊史最偉大偶像。"
     },
     "visiting": {
-      "en": "The ground is in Mendoza.",
-      "zh": "球場位於門多薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in General San Martín Park, near the junction of Boulogne Sur Mer and Carlos Washington Lencinas avenues.",
+      "zh": "維克多·萊格羅塔列球場位於門多薩市的 General San Martín 公園內，Boulogne Sur Mer 與 Lencinas 大道交會一帶。"
     }
   },
-  "nameZh": "維克托·萊格羅塔列球場",
-  "nameZhAliases": [
-    "維克托·萊格羅塔列",
-    "維克托",
-    "萊格羅塔列球場"
-  ]
+  "nameZh": "維克多·萊格羅塔列球場",
+  "nameZhAliases": []
 }

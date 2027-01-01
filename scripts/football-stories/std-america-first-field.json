@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "America First Field (https://en.wikipedia.org/wiki/America_First_Field)",
+      "text": "Opened 9 October 2008 in Sandy as Rio Tinto Stadium",
       "url": "https://en.wikipedia.org/wiki/America_First_Field"
     },
     {
-      "text": "Opened 2008",
+      "text": "Designed by Rossetti",
       "url": "https://en.wikipedia.org/wiki/America_First_Field"
     },
     {
-      "text": "Capacity 20213",
+      "text": "Renamed America First Field in September 2022",
       "url": "https://en.wikipedia.org/wiki/America_First_Field"
     },
     {
-      "text": "Home: Real Salt Lake",
+      "text": "Hosted the 2009 MLS All-Star Game and 2011 CONCACAF Champions League final second leg",
+      "url": "https://en.wikipedia.org/wiki/America_First_Field"
+    },
+    {
+      "text": "USA beat El Salvador 2–1 in World Cup qualifying on 9 September 2009",
       "url": "https://en.wikipedia.org/wiki/America_First_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "America First Field opened in 2008 in Sandy.",
-      "zh": "美國第一球場於2008年在桑迪啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,213席。"
+      "en": "The project stalled until owner Dave Checketts set a deadline and a deal was reached with Sandy City and Utah. It opened on 9 October 2008 as Rio Tinto Stadium.",
+      "zh": "皇家鹽湖城建場一度陷入僵局，老闆 Dave Checketts 設下最後期限，最終與 Sandy 市及猶他州達成協議。球場2008年10月9日啟用，原名 Rio Tinto Stadium。"
     },
     "architecture": {
-      "en": "America First Field lists about 20,213 seats for football.",
-      "zh": "美國第一球場設有足球用草皮與環繞看台，登錄容量約20,213席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Rossetti designed the soccer ground for 20,213, expandable to 22,213 with temporary seats and over 25,000 for concerts.",
+      "zh": "Rossetti 事務所設計的專業足球場，容量20,213人，可加臨時座位至22,213人，演唱會可超過25,000人。"
     },
     "moments": {
-      "en": "America First Field hosts MLS fixtures per the league schedule.",
-      "zh": "美國第一球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It hosted the 2009 MLS All-Star Game and the 2011 CONCACAF Champions League final second leg. About 19,000 saw the US beat El Salvador 2–1 in September 2009.",
+      "zh": "球場舉辦2009年 MLS 明星賽與2011年中北美冠軍聯賽決賽次回合。2009年9月美國在世界盃資格賽以2比1擊敗薩爾瓦多，約19,000人到場。"
     },
     "homeTeam": {
-      "en": "Real Salt Lake list America First Field as a home venue in the MLS.",
-      "zh": "皇家鹽湖城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Real Salt Lake and the Utah Royals are based here; America First Credit Union acquired naming rights in 2022.",
+      "zh": "Real Salt Lake 與女足 Utah Royals 以此為主場。2022年9月由 America First 信用合作社取得冠名。"
     },
     "visiting": {
-      "en": "The ground is in Sandy.",
-      "zh": "球場位於桑迪，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in Sandy, a southern suburb of Salt Lake City, and is still nicknamed The RioT.",
+      "zh": "美國第一球場位於鹽湖城南郊的 Sandy，球迷口中仍常以舊名暱稱 The RioT 稱呼。"
     }
   },
   "nameZh": "美國第一球場",
-  "nameZhAliases": [
-    "美國第一"
-  ]
+  "nameZhAliases": []
 }

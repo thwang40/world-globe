@@ -5,47 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Mercedes-Benz Stadium (https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium)",
+      "text": "Opened 26 August 2017 as the replacement for the Georgia Dome",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
     },
     {
-      "text": "Opened 2017",
+      "text": "Retractable roof of eight panels on rails; architect Bill Johnson cited the Roman Pantheon for its circular opening",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
     },
     {
-      "text": "Capacity 71000",
+      "text": "Owned by the state of Georgia through the GWCCA and operated by AMB Group",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
     },
     {
-      "text": "Home: Atlanta United FC",
+      "text": "Hosted MLS Cup 2018 and matches at the 2026 FIFA World Cup",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
+    },
+    {
+      "text": "Designs by Populous and others; Vine City MARTA station linked by pedestrian bridge",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Mercedes-Benz Stadium opened in 2017 in Atlanta.",
-      "zh": "梅賽德斯-賓士體育場於2017年在亞特蘭大啟用，是MLS常用比賽場地。公開資料登錄足球容量約71,000席。"
+      "en": "The stadium replaced the Georgia Dome and officially opened on 26 August 2017. The state of Georgia owns it through the World Congress Center Authority, and AMB Group, parent of the Falcons and Atlanta United, operates it.",
+      "zh": "梅賽德斯-賓士體育場接替亞特蘭大的 Georgia Dome，2017年8月26日正式啟用。喬治亞州透過世界會議中心管理局持有球場，Falcons 與 Atlanta United 的母公司 AMB Group 負責營運。"
     },
     "architecture": {
-      "en": "Mercedes-Benz Stadium lists about 71,000 seats for football.",
-      "zh": "梅賽德斯-賓士體育場設有足球用草皮與環繞看台，登錄容量約71,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Its signature is a retractable roof of eight panels, each running on two parallel rails. Architect Bill Johnson said the circular opening was inspired by the Roman Pantheon, and one executive called it an outdoor stadium with a roof.",
+      "zh": "最具代表性的是由八片面板組成的開合屋頂，每片沿兩條平行軌道移動。建築師 Bill Johnson 表示，圓形開口的靈感來自羅馬萬神殿；球隊高層形容它是「加了屋頂的戶外球場」。"
     },
     "moments": {
-      "en": "Mercedes-Benz Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "梅賽德斯-賓士體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Atlanta United earned the right to host MLS Cup here in 2018. The stadium also staged Super Bowl LIII in 2019 and several matches of the 2026 FIFA World Cup.",
+      "zh": "2018年 Atlanta United 憑主場優勢在此舉行 MLS 盃決賽。球場另於2019年承辦第53屆超級盃，2026年世界盃也在這裡安排多場比賽，展現多用途場館的調度能力。"
     },
     "homeTeam": {
-      "en": "Atlanta United FC list Mercedes-Benz Stadium as a home venue in the MLS.",
-      "zh": "阿特蘭大聯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlanta United have played here since its opening season, sharing with the NFL's Falcons in a venue of about 71,000. College fixtures such as the SEC Championship and Peach Bowl also moved over from the Dome.",
+      "zh": "Atlanta United 自球場啟用首年即以此為主場，與 NFL 的 Falcons 共用。球場總容量約71,000人，足球與美式足球之間可切換座位配置。SEC 冠軍賽與 Peach Bowl 等大學美式足球賽事也由舊巨蛋移師此地。"
     },
     "visiting": {
-      "en": "The ground is in Atlanta.",
-      "zh": "球場位於亞特蘭大，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "On the west side of downtown, a footbridge links parking and MARTA's Vine City station with the stadium, avoiding a crossing of six-lane Northside Drive.",
+      "zh": "球場位於亞特蘭大市中心西側。西北側有行人橋銜接停車場、MARTA 的 Vine City 站與球場旁的 Home Depot Backyard，可避開跨越六線道的 Northside Drive。"
     }
   },
   "nameZh": "梅賽德斯-賓士體育場",
-  "nameZhAliases": [
-    "梅賽德斯-賓士",
-    "梅賽德斯"
-  ]
+  "nameZhAliases": []
 }

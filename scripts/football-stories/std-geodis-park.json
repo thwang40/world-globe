@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Geodis Park (https://en.wikipedia.org/wiki/Geodis_Park)",
+      "text": "Opened 1 May 2022 with Nashville SC hosting Philadelphia Union",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "Opened 2022",
+      "text": "30,109-seat soccer-specific stadium at the Nashville Fairgrounds",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "Capacity 30109",
+      "text": "Designed by Populous",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     },
     {
-      "text": "Home: Nashville SC",
+      "text": "One of twelve venues at the 2025 FIFA Club World Cup",
+      "url": "https://en.wikipedia.org/wiki/Geodis_Park"
+    },
+    {
+      "text": "Will host matches at the 2028 Olympic football tournament",
       "url": "https://en.wikipedia.org/wiki/Geodis_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Geodis Park opened in 2022 in Nashville.",
-      "zh": "喬達公園於2022年在納什維爾啟用，是MLS常用比賽場地。公開資料登錄足球容量約30,109席。"
+      "en": "Built by public-private partnership at the historic Nashville Fairgrounds and known during construction as Nashville SC Stadium, it opened on 1 May 2022 against Philadelphia Union.",
+      "zh": "球場建在歷史悠久的納什維爾展覽會場內，以公私合作方式興建，開發與施工期間稱為 Nashville SC Stadium。2022年5月1日啟用，首戰迎戰費城聯。"
     },
     "architecture": {
-      "en": "Geodis Park lists about 30,109 seats for football.",
-      "zh": "喬達公園設有足球用草皮與環繞看台，登錄容量約30,109席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Populous designed the 30,109-seat soccer-specific venue. Circulation, security and staging had to be coordinated so that two large public uses could share the fairgrounds.",
+      "zh": "Populous 設計的30,109席專業足球場。市府協議要求與展覽會場的動線、保安與舞臺配置整合，讓兩項大型公共設施共用基地。"
     },
     "moments": {
-      "en": "Geodis Park hosts MLS fixtures per the league schedule.",
-      "zh": "喬達公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It was one of twelve venues at the 2025 Club World Cup and is listed among the venues outside Los Angeles for 2028 Olympic football.",
+      "zh": "球場獲選為2025年世界俱樂部盃十二座場地之一，也列入2028年奧運足球賽事場館，成為洛杉磯以外的賽區之一。"
     },
     "homeTeam": {
-      "en": "Nashville SC list Geodis Park as a home venue in the MLS.",
-      "zh": "拿舒維爾在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Nashville SC are the home club. Businessman John Ingram contributed funds alongside public bonds.",
+      "zh": "這是 Nashville SC 的主場。球隊投資人 John Ingram 參與出資，市政府則以公債分擔部分建設。"
     },
     "visiting": {
-      "en": "The ground is in Nashville.",
-      "zh": "球場位於納什維爾，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "WeGo buses stop twice near the fairgrounds ground, but no special late-night services run, so plan your return.",
+      "zh": "喬達公園位於納什維爾展覽會場。WeGo 公車在附近設有兩處站牌，但深夜沒有加班車，散場前宜先規劃回程。"
     }
   },
   "nameZh": "喬達公園",
-  "nameZhAliases": [
-    "喬達"
-  ]
+  "nameZhAliases": []
 }

@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-arena-cond",
   "sources": [
+    "https://pt.wikipedia.org/wiki/Arena_Condá",
     "https://en.wikipedia.org/wiki/Arena_Condá"
   ],
   "claims": [
     {
-      "text": "Arena Condá (https://en.wikipedia.org/wiki/Arena_Condá)",
-      "url": "https://en.wikipedia.org/wiki/Arena_Condá"
+      "text": "Field inaugurated 24 January 1976, Internacional beating Chapecoense 4–1",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Condá"
     },
     {
-      "text": "Opened 1976",
-      "url": "https://en.wikipedia.org/wiki/Arena_Condá"
+      "text": "Estádio Regional Índio Condá inaugurated 6 February 1980; renamed Arena Condá by municipal law in 2009",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Condá"
     },
     {
-      "text": "Capacity 22600",
-      "url": "https://en.wikipedia.org/wiki/Arena_Condá"
+      "text": "Reconstruction began in 2008 and was completed in stages by 2014",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Condá"
     },
     {
-      "text": "Home: Chapecoense",
+      "text": "Municipally owned stadium in central Chapecó, home of Chapecoense",
+      "url": "https://pt.wikipedia.org/wiki/Arena_Condá"
+    },
+    {
+      "text": "Record attendance in the rebuilt arena 19,175 against Grêmio in 2014",
       "url": "https://en.wikipedia.org/wiki/Arena_Condá"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena Condá opened in 1976 in Chapecó.",
-      "zh": "孔達競技場——Arena Condá於1976年在沙佩科啟用，是Série A常用比賽場地。公開資料登錄足球容量約22,600席。"
+      "en": "The field opened on 24 January 1976 with a 4–1 defeat to Internacional. Once stands and press boxes were added it was formally launched on 6 February 1980 as the Índio Condá regional stadium, and a municipal law renamed it Arena Condá in 2009.",
+      "zh": "孔達競技場在1976年1月24日啟用，首戰 Chapecoense 以1比4不敵 Internacional。看臺與記者席陸續完成後，1980年2月6日以 Índio Condá 區域球場之名正式開幕，2009年市政法令改名為 Arena Condá。"
     },
     "architecture": {
-      "en": "Arena Condá lists about 22,600 seats for football.",
-      "zh": "Arena Condá設有足球用草皮與環繞看台，登錄容量約22,600席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "As Chapecoense rose, the old facilities were replaced stand by stand from 2008 until 2014. The ground is now arranged as a main social stand plus east, south and north sections.",
+      "zh": "隨著球隊在州級與全國賽事崛起，舊設施不敷使用，2008年起分階段拆換各側看臺，至2014年完工。現在的球場由主看臺、東、南、北四大區域圍繞場地。"
     },
     "moments": {
-      "en": "Arena Condá hosts Série A fixtures per the league schedule.",
-      "zh": "Arena Condá依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The rebuilt arena's highest crowd is 19,175 against Grêmio in 2014, and Nenén scored its first goal.",
+      "zh": "重建後的最高觀眾紀錄是2014年對葛雷米奧之戰的19,175人。重建版球場的第一個進球由 Nenén 踢進。球場現行名稱 Arena Condá 則在2009年定案。"
     },
     "homeTeam": {
-      "en": "Chapecoense list Arena Condá as a home venue in the Série A.",
-      "zh": "查比高恩斯在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Chapecoense have called it home through state titles in 1977, 1996 and 2007. The name Condá carries over from the original Índio Condá title.",
+      "zh": "Chapecoense 在此作主，俱樂部在這座球場時期累積了1977、1996與2007年的州冠軍。球場名稱中的 Condá 沿用自舊稱 Índio Condá。"
     },
     "visiting": {
-      "en": "The ground is in Chapecó.",
-      "zh": "球場位於沙佩科，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium is municipally owned and sits in the centre of Chapecó, in Santa Catarina state.",
+      "zh": "球場為市政府所有，位於沙佩科市中心，從市區前往十分便利。客場球迷應依主辦單位公告確認入口與分區。"
     }
   },
   "nameZh": "孔達競技場",
-  "nameZhAliases": [
-    "孔達"
-  ]
+  "nameZhAliases": []
 }

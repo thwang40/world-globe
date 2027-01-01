@@ -1,53 +1,53 @@
 {
   "stadiumId": "std-estadio-jorge-luis-hirschi",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+    "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi",
+    "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
   ],
   "claims": [
     {
-      "text": "Estadio Jorge Luis Hirschi (https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi)",
+      "text": "Formally inaugurated 25 December 1907 with room for 2,000 spectators",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     },
     {
-      "text": "Opened 1907",
+      "text": "Roofed wooden grandstand built 1911–1912, the first of its kind in Argentina",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+    },
+    {
+      "text": "In 1937 became the first major Argentine venue to host night games",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     },
     {
-      "text": "Capacity 30018",
+      "text": "Official grandstand destroyed by fire in 1960 and rebuilt in concrete",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     },
     {
-      "text": "Home: Estudiantes (LP)",
+      "text": "Reopened on 9 November 2019 after complete reconstruction; located in Paseo del Bosque",
       "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Jorge Luis Hirschi opened in 1907 in La Plata.",
-      "zh": "豪爾赫·路易斯·希爾奇球場——Estadio Jorge Luis Hirschi於1907年在拉普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,018席。"
+      "en": "On land in the Paseo del Bosque secured in 1906, the ground was formally inaugurated on 25 December 1907 for 2,000 spectators. Fire destroyed the official stand in 1960 and a roofed concrete one replaced it.",
+      "zh": "這塊場地的歷史可追溯至1906年取得的 Paseo del Bosque 公園用地，1907年12月25日正式啟用，當時僅能容納兩千人。1960年官方看臺遭大火焚毀，改建為有頂混凝土看臺。"
     },
     "architecture": {
-      "en": "Estadio Jorge Luis Hirschi lists about 30,018 seats for football.",
-      "zh": "Estadio Jorge Luis Hirschi設有足球用草皮與環繞看台，登錄容量約30,018席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The old ground was demolished in 2007 and rebuilt on the same site, reopening with celebrations on 9 November 2019. Noted for technology and sustainability, it kept its original name.",
+      "zh": "舊球場在2007年拆除，同一基地上重建全新球場，2019年11月9日以音樂與慶典重新開放。新場館以科技與環境永續設計受到重視，俱樂部保留原名。"
     },
     "moments": {
-      "en": "Estadio Jorge Luis Hirschi hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Jorge Luis Hirschi依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "New lights in 1937 made it Argentina's first major venue for night games, opening with a friendly against Peñarol. Estudiantes also clinched the 1913 amateur title here.",
+      "zh": "1937年球場安裝新照明，成為阿根廷第一座舉行夜間比賽的主要場館，首戰對手是烏拉圭的 Peñarol。1913年業餘聯賽冠軍也在此拿下。"
     },
     "homeTeam": {
-      "en": "Estudiantes (LP) list Estadio Jorge Luis Hirschi as a home venue in the Liga Profesional.",
-      "zh": "學生隊在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Estudiantes' home, often called UNO, honours former president Jorge Luis Hirschi. The celebrated 1930s forward line known as the Professors played here.",
+      "zh": "拉普拉塔學生隊以此為主場，球迷常稱它 UNO。名稱紀念任內推動場地建設的前會長 Jorge Luis Hirschi，1930年代的鋒線「教授們」就在這裡踢球。"
     },
     "visiting": {
-      "en": "The ground is in La Plata.",
-      "zh": "球場位於拉普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is on Avenida 1 between calles 55 and 57 in the Paseo del Bosque. Gimnasia's ground is in the same park, so check which one your ticket is for.",
+      "zh": "豪爾赫·路易斯·希爾奇球場位於拉普拉塔市的森林公園內，1號大道介於55街與57街之間。與體操擊劍會的主場同處公園一帶，請留意不要走錯。"
     }
   },
   "nameZh": "豪爾赫·路易斯·希爾奇球場",
-  "nameZhAliases": [
-    "豪爾赫·路易斯·希爾奇",
-    "豪爾赫",
-    "路易斯",
-    "希爾奇球場"
-  ]
+  "nameZhAliases": []
 }

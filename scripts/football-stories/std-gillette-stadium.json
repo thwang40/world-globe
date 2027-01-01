@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Gillette Stadium (https://en.wikipedia.org/wiki/Gillette_Stadium)",
+      "text": "Opened in 2002, replacing the adjacent Foxboro Stadium",
       "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
     },
     {
-      "text": "Opened 2002",
+      "text": "First official event 11 May 2002: Revolution 2–0 Dallas Burn",
       "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
     },
     {
-      "text": "Capacity 20000",
+      "text": "MLS Cup 2002 drew 61,316",
       "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
     },
     {
-      "text": "Home: New England Revolution",
+      "text": "Hosted 2003 Women's World Cup, 2016 Copa América Centenario and 2026 World Cup matches",
+      "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
+    },
+    {
+      "text": "Foxboro station on MBTA commuter rail serves events",
       "url": "https://en.wikipedia.org/wiki/Gillette_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Gillette Stadium opened in 2002 in Foxborough.",
-      "zh": "吉列體育場於2002年在福克斯堡啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,000席。"
+      "en": "It opened in 2002 beside the old Foxboro Stadium, first named CMGI Field until Gillette took over after the dot-com bust. Its first official event, on 11 May, was a 2–0 Revolution win over Dallas Burn.",
+      "zh": "吉列體育場2002年啟用，取代相鄰的 Foxboro Stadium，原名 CMGI Field，網路泡沫破滅後改由吉列冠名。5月11日首場正式活動即新英格蘭革命2比0擊敗達拉斯。"
     },
     "architecture": {
-      "en": "Gillette Stadium lists about 20,000 seats for football.",
-      "zh": "吉列體育場設有足球用草皮與環繞看台，登錄容量約20,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The large open multi-purpose bowl is shared by the NFL's Patriots and MLS's Revolution, with club seats and suites. Soccer matches use a reduced seating configuration.",
+      "zh": "大型開放式多用途球場，供 NFL 愛國者隊與 MLS 革命隊共用，設有俱樂部座席與包廂。足球賽事依需求縮減開放看臺。"
     },
     "moments": {
-      "en": "Gillette Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "吉列體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "MLS Cup 2002 drew 61,316. It later hosted four 2003 Women's World Cup games, 2016 Copa América Centenario matches and 2026 World Cup games as Boston Stadium.",
+      "zh": "2002年 MLS 盃決賽吸引61,316人。其後舉辦2003年女子世界盃四場、2016年百年美洲盃賽事，以及以 Boston Stadium 名義進行的2026年世界盃比賽。"
     },
     "homeTeam": {
-      "en": "New England Revolution list Gillette Stadium as a home venue in the MLS.",
-      "zh": "新英格蘭革命在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The Revolution play here and beat Chicago in the 2005 and 2007 Eastern Conference finals to reach MLS Cup.",
+      "zh": "新英格蘭革命以此為主場，曾在2005與2007年東區決賽擊敗芝加哥火焰晉級 MLS 盃。"
     },
     "visiting": {
-      "en": "The ground is in Foxborough.",
-      "zh": "球場位於福克斯堡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "In Foxborough, about 22 miles from downtown Boston, it is served by special MBTA commuter trains from Boston and Providence to Foxboro station.",
+      "zh": "球場位於 Foxborough，距波士頓市中心約35公里。賽事日有波士頓與普羅維登斯出發的 MBTA 通勤鐵路加班車至 Foxboro 站。"
     }
   },
   "nameZh": "吉列體育場",
-  "nameZhAliases": [
-    "吉列"
-  ]
+  "nameZhAliases": []
 }

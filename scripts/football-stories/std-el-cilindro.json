@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-el-cilindro",
   "sources": [
-    "https://en.wikipedia.org/wiki/El_Cilindro"
+    "https://en.wikipedia.org/wiki/El_Cilindro",
+    "https://es.wikipedia.org/wiki/Estadio_Presidente_Perón"
   ],
   "claims": [
     {
-      "text": "El Cilindro (https://en.wikipedia.org/wiki/El_Cilindro)",
+      "text": "Officially Estadio Presidente Perón, designed by engineers of GEOPÉ, a Philipp Holzmann subsidiary",
       "url": "https://en.wikipedia.org/wiki/El_Cilindro"
     },
     {
-      "text": "Opened 1950",
+      "text": "Opened 3 September 1950 with Racing beating Vélez 1–0, goal by Llamil Simes",
       "url": "https://en.wikipedia.org/wiki/El_Cilindro"
     },
     {
-      "text": "Capacity 55880",
+      "text": "Main venue for the 1951 Pan American Games",
       "url": "https://en.wikipedia.org/wiki/El_Cilindro"
     },
     {
-      "text": "Home: Racing",
+      "text": "1966 friendly against Bayern Munich drew about 120,000, a record for an Argentine stadium",
       "url": "https://en.wikipedia.org/wiki/El_Cilindro"
+    },
+    {
+      "text": "Located at Mozart and Corbatta streets in Avellaneda",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Presidente_Perón"
     }
   ],
   "sections": {
     "history": {
-      "en": "El Cilindro opened in 1950 in Avellaneda.",
-      "zh": "圓柱體球場——El Cilindro於1950年在阿韋利亞內達 (阿根廷)啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約55,880席。"
+      "en": "Racing acquired land beside their wooden ground and built a concrete stadium on the site, named for President Perón. It opened on 3 September 1950 with a 1–0 win over Vélez through Llamil Simes.",
+      "zh": "競賽會在原有木造球場旁取得土地，原地興建混凝土新場。1950年9月3日啟用戰以1比0擊敗 Vélez Sarsfield，Llamil Simes 踢進唯一進球，球場以時任總統裴隆命名。"
     },
     "architecture": {
-      "en": "El Cilindro lists about 55,880 seats for football.",
-      "zh": "El Cilindro設有足球用草皮與環繞看台，登錄容量約55,880席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Engineers of GEOPÉ, a Philipp Holzmann subsidiary, designed the drum-shaped bowl that gives it the name El Cilindro. A metal structure for a translucent roof was added in 1997.",
+      "zh": "德國 Philipp Holzmann 旗下的 GEOPÉ 工程師設計出圓筒狀量體，因此俗稱「圓筒」。1997年架起支撐半透明屋頂的金屬結構。"
     },
     "moments": {
-      "en": "El Cilindro hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "El Cilindro依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It was the main venue of the 1951 Pan American Games. In 1966 Racing beat Bayern Munich 3–2 to inaugurate Siemens floodlights before about 120,000, the highest crowd recorded in Argentina.",
+      "zh": "1951年泛美運動會以此為主場館，舉行開幕式與全部足球賽。1966年為 Siemens 新燈塔舉行的友誼賽，競賽會以3比2擊敗拜仁慕尼黑，約十二萬人到場，是阿根廷球場史上最高紀錄。"
     },
     "homeTeam": {
-      "en": "Racing list El Cilindro as a home venue in the Liga Profesional.",
-      "zh": "競賽會在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Racing's home has seen its vast original capacity reduced by renovations and safety rules. A neighbouring street was renamed for club great Oreste Corbatta in 1993.",
+      "zh": "這是競賽會的自有主場。最初設計容量極大，後來因改建與安全規範逐步下修。場外街道在1993年改以球星 Oreste Corbatta 命名。"
     },
     "visiting": {
-      "en": "The ground is in Avellaneda.",
-      "zh": "球場位於阿韋利亞內達 (阿根廷)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Mozart and Corbatta streets in Avellaneda, close to Independiente's stadium.",
+      "zh": "圓柱體球場位於阿韋利亞內達，Mozart 街與 Corbatta 街交會處，鄰近獨立隊球場。"
     }
   },
   "nameZh": "圓柱體球場",
-  "nameZhAliases": [
-    "圓柱體"
-  ]
+  "nameZhAliases": []
 }

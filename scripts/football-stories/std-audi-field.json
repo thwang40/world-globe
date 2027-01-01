@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Audi Field (https://en.wikipedia.org/wiki/Audi_Field)",
+      "text": "Located in the Buzzard Point neighbourhood of Washington, D.C.",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     },
     {
-      "text": "Opened 2018",
+      "text": "Ground broken February 2017; construction completed July 2018",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     },
     {
-      "text": "Capacity 24000",
+      "text": "Several earlier stadium proposals, including Poplar Point in 2006, failed",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     },
     {
-      "text": "Home: D.C. United",
+      "text": "Home of D.C. United and Washington Spirit",
+      "url": "https://en.wikipedia.org/wiki/Audi_Field"
+    },
+    {
+      "text": "Within 1 mile of Navy Yard–Ballpark Metro station",
       "url": "https://en.wikipedia.org/wiki/Audi_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "Audi Field opened in 2018 in Buzzard Point.",
-      "zh": "奧迪球場於2018年在鷲角啟用，是MLS常用比賽場地。公開資料登錄足球容量約24,000席。"
+      "en": "D.C. United spent years seeking their own ground as plans including Poplar Point in 2006 failed. Buzzard Point was confirmed in 2013, ground was broken in February 2017 and construction finished in July 2018.",
+      "zh": "奧迪球場是華盛頓聯多年尋覓的專屬球場，2006年 Poplar Point 等方案相繼落空。2013年確定選址 Buzzard Point，2017年2月動土，2018年7月完工啟用。"
     },
     "architecture": {
-      "en": "Audi Field lists about 24,000 seats for football.",
-      "zh": "奧迪球場設有足球用草皮與環繞看台，登錄容量約24,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The compact soccer-specific ground is in Buzzard Point near the rivers. Some competitions call it Washington, D.C. Stadium under advertising rules.",
+      "zh": "專業足球場位於華盛頓特區西南部的 Buzzard Point，看臺緊湊。部分北美賽事因廣告規定改稱 Washington, D.C. Stadium。"
     },
     "moments": {
-      "en": "Audi Field hosts MLS fixtures per the league schedule.",
-      "zh": "奧迪球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Completion ended a search of more than a decade. The XFL's DC Defenders beat Seattle 31–19 here on 8 February 2020.",
+      "zh": "球場完工讓爭取了十多年的足球專用場地終於落實。XFL 的 DC Defenders 2020年2月8日在此以31比19擊敗西雅圖 Dragons。"
     },
     "homeTeam": {
-      "en": "D.C. United list Audi Field as a home venue in the MLS.",
-      "zh": "華盛頓聯在MLS以此為主場，主場賽事與售票資訊以球會公告為準。"
+      "en": "D.C. United share it with the Washington Spirit and DC Power FC, making it a hub for soccer in the capital.",
+      "zh": "這是 D.C. United 的主場，女足 Washington Spirit 與 DC Power 亦在此出賽，讓場館成為首都足球的共同舞臺。"
     },
     "visiting": {
-      "en": "The ground is in Buzzard Point.",
-      "zh": "球場位於鷲角，建議查詢當地大眾運輸或地圖路線，賽日宜提早出發較為保險。"
+      "en": "Navy Yard–Ballpark Metro station is within a mile on foot.",
+      "zh": "球場距華盛頓地鐵 Navy Yard–Ballpark 站不到1.6公里，可步行抵達。周邊 Buzzard Point 仍在都市更新中。"
     }
   },
   "nameZh": "奧迪球場",
-  "nameZhAliases": [
-    "奧迪"
-  ]
+  "nameZhAliases": []
 }

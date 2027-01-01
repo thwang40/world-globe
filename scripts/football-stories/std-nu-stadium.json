@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Nu Stadium (https://en.wikipedia.org/wiki/Nu_Stadium)",
+      "text": "Opened in April 2026 with 26,700 seats, replacing interim Chase Stadium",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     },
     {
-      "text": "Opened 2026",
+      "text": "Centrepiece of Miami Freedom Park near Miami International Airport",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     },
     {
-      "text": "Capacity 26700",
+      "text": "Unveiled by David Beckham in 2018 and approved by the city council in 2022",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     },
     {
-      "text": "Home: Inter Miami CF",
+      "text": "Inaugural match 4 April 2026: 2–2 with Austin FC; Guilherme Biro scored first",
+      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
+    },
+    {
+      "text": "Served by the Miami Intermodal Center with Metrorail and Tri-Rail connections",
       "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Nu Stadium opened in 2026 in Miami.",
-      "zh": "Nu體育場於2026年在邁阿密啟用，是MLS常用比賽場地。公開資料登錄足球容量約26,700席。"
+      "en": "After disputed sites including PortMiami, David Beckham unveiled this plan in 2018 and the city council approved it in 2022. The stadium opened in April 2026, replacing interim Chase Stadium in Fort Lauderdale.",
+      "zh": "Nu體育場之前，國際邁阿密歷經 PortMiami 等多個選址爭議，2018年貝克漢公布現址方案，2022年市議會通過。球場2026年4月啟用，取代 Fort Lauderdale 的過渡主場 Chase Stadium。"
     },
     "architecture": {
-      "en": "Nu Stadium lists about 26,700 seats for football.",
-      "zh": "Nu體育場設有足球用草皮與環繞看台，登錄容量約26,700席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The 26,700-seat ground anchors Miami Freedom Park, planned with offices, shops and parks. Part of the east stand is named the Leo Messi Stand.",
+      "zh": "26,700席的專業足球場是 Miami Freedom Park 的核心，園區另規劃辦公、零售、商業空間與公園。東看臺部分區域命名為 Leo Messi Stand。"
     },
     "moments": {
-      "en": "Nu Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "Nu體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The first match on 4 April 2026 finished 2–2 with Austin FC, Guilherme Biro scoring the stadium's first goal. It gave the club a permanent home in the city of Miami.",
+      "zh": "2026年4月4日啟用戰與 Austin FC 2比2踢平，Guilherme Biro 踢進球場史上第一球。球場開幕標誌球隊首度在邁阿密市擁有永久主場。"
     },
     "homeTeam": {
-      "en": "Inter Miami CF list Nu Stadium as a home venue in the MLS.",
-      "zh": "邁阿密國際在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Inter Miami are the home side, the culmination of a stadium push Beckham began in 2014.",
+      "zh": "Inter Miami 是主場球隊，共同擁有人貝克漢自2014年起推動邁阿密建場。"
     },
     "visiting": {
-      "en": "The ground is in Miami.",
-      "zh": "球場位於邁阿密，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Near the airport and Miami Intermodal Center, it connects via the MIA Mover, Metrorail, Tri-Rail and express buses, with Tri-Rail running post-match weekend trains.",
+      "zh": "球場鄰近邁阿密國際機場與 Miami Intermodal Center，可利用 MIA Mover、Metrorail、Tri-Rail 通勤鐵路與快速公車；週末賽事 Tri-Rail 加開賽後列車。"
     }
   },
   "nameZh": "Nu體育場",
-  "nameZhAliases": [
-    "Nu"
-  ]
+  "nameZhAliases": []
 }

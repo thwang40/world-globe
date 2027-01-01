@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Estadio León (https://en.wikipedia.org/wiki/Estadio_León)",
+      "text": "Construction began August 1965 and finished late 1966",
       "url": "https://en.wikipedia.org/wiki/Estadio_León"
     },
     {
-      "text": "Opened 1967",
+      "text": "Inaugurated 1 February 1967 with Santos beating River Plate 2–1",
       "url": "https://en.wikipedia.org/wiki/Estadio_León"
     },
     {
-      "text": "Capacity 27432",
+      "text": "Hosted football at the 1968 Olympics",
       "url": "https://en.wikipedia.org/wiki/Estadio_León"
     },
     {
-      "text": "Home: León",
+      "text": "1970 World Cup venue including the West Germany v England quarter-final",
+      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+    },
+    {
+      "text": "1986 World Cup venue including USSR v Belgium",
       "url": "https://en.wikipedia.org/wiki/Estadio_León"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio León opened in 1967 in León.",
-      "zh": "Estadio León於1967年在Leon啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約27,432席。"
+      "en": "Built from August 1965 to late 1966, it was inaugurated on 1 February 1967 with Santos beating River Plate 2–1. Fans know it as the Nou Camp.",
+      "zh": "球場1965年8月動工、1966年底完工，1967年2月1日由巴西桑托斯對阿根廷河床的比賽揭幕，桑托斯2比1獲勝。球迷習慣稱它 Nou Camp。"
     },
     "architecture": {
-      "en": "Estadio León lists about 27,432 seats for football.",
-      "zh": "Estadio León設有足球用草皮與環繞看台，登錄容量約27,432席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "It is a mid-sized ground in Mexico's central Bajío. After a legal dispute was resolved in 2017, the plan became renovation rather than replacement.",
+      "zh": "中型足球場，位於墨西哥中部 Bajío 地區。長年產權爭議在2017年有了法院結果後，球場方向改為原地整修而非另建新場。"
     },
     "moments": {
-      "en": "Estadio León hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio León依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged 1968 Olympic football. The West Germany v England quarter-final in 1970 is its most famous match, and USSR v Belgium was played in the 1986 round of 16.",
+      "zh": "1968年奧運足球賽在此進行。1970年世界盃分組賽與西德對英格蘭的八強戰，是球場最著名的一役；1986年又有蘇聯對比利時的16強戰。"
     },
     "homeTeam": {
-      "en": "León list Estadio León as a home venue in the Liga MX.",
-      "zh": "萊昂在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Club León play their home matches here, at a ground closely tied to the club's history.",
+      "zh": "這是 Club León 的主場。球隊與球場在聯賽歷史上密切相連，因此球迷把它視為城市足球的代表。"
     },
     "visiting": {
-      "en": "The ground is in León.",
-      "zh": "球場位於Leon，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the city of León, Guanajuato, and can be searched as Estadio León or Nou Camp.",
+      "zh": "萊昂球場位於瓜納華托州的萊昂市，Estadio León 是常用的導航名稱，也可用俗稱 Nou Camp 查詢。"
     }
   },
   "nameZh": "萊昂球場",
-  "nameZhAliases": [
-    "萊昂"
-  ]
+  "nameZhAliases": []
 }

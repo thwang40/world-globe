@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-akron",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Akron",
     "https://en.wikipedia.org/wiki/Estadio_Akron"
   ],
   "claims": [
     {
-      "text": "Estadio Akron (https://en.wikipedia.org/wiki/Estadio_Akron)",
+      "text": "Opened 30 July 2010 with Guadalajara v Manchester United; Javier Hernández scored first",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Akron"
+    },
+    {
+      "text": "Staged the first leg of the 2010 Copa Libertadores final against Internacional",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     },
     {
-      "text": "Opened 2010",
+      "text": "Hosted 2011 Pan American Games ceremonies and football, and eight U-17 World Cup matches",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     },
     {
-      "text": "Capacity 50850",
+      "text": "Renamed from Estadio Omnilife in December 2017",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     },
     {
-      "text": "Home: Guadalajara",
+      "text": "Hosted four 2026 World Cup group matches as Estadio Guadalajara",
       "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Akron opened in 2010 in Zapopan.",
-      "zh": "阿克倫球場於2010年在薩波潘啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約50,850席。"
+      "en": "Guadalajara launched the project in 2004 in suburban Zapopan. It opened on 30 July 2010 against Manchester United, Javier Hernández scoring first in a 3–2 win that marked his transfer there.",
+      "zh": "Guadalajara 在2004年啟動建場計畫，阿克倫球場位於大都會區西側的 Zapopan。2010年7月30日以對曼聯的友誼賽啟用，Javier「Chicharito」Hernández 踢進首球，主隊3比2勝出；這場比賽也象徵他轉往曼聯。"
     },
     "architecture": {
-      "en": "Estadio Akron lists about 50,850 seats for football.",
-      "zh": "阿克倫球場設有足球用草皮與環繞看台，登錄容量約50,850席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "A grassed berm and floating roof evoke a cloud above a volcano, giving it the nickname Volcano Stadium. Criticised artificial turf was replaced with grass from 2012, and rainwater is collected for reuse.",
+      "zh": "外圍草坡讓看臺宛如火山，白色屋頂像火山口上方的雲，因而得名「火山球場」。原本鋪設人工草皮引發球員批評，2012年改為天然草，園區並收集雨水供非飲用用途。"
     },
     "moments": {
-      "en": "Estadio Akron hosts Liga MX fixtures per the league schedule.",
-      "zh": "阿克倫球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Within weeks it hosted the first leg of the 2010 Libertadores final, lost 2–1 to Internacional. The 2011 Pan American Games ceremonies, U-17 World Cup games and four 2026 World Cup group matches followed.",
+      "zh": "啟用不到一個月就舉行2010年解放者盃決賽首回合，主隊1比2不敵 Internacional。2011年泛美運動會開閉幕式與足球賽、世界青年賽在此舉行，2026年世界盃再辦四場分組賽。"
     },
     "homeTeam": {
-      "en": "Guadalajara list Estadio Akron as a home venue in the Liga MX.",
-      "zh": "瓜達拉哈拉在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Guadalajara, the Chivas, own it. Once Estadio Chivas and Omnilife, it took the Akron name in December 2017.",
+      "zh": "Club Deportivo Guadalajara（Chivas）持有並使用球場。球場曾稱 Estadio Chivas 與 Omnilife，2017年12月起以潤滑油公司 Akron 冠名。"
     },
     "visiting": {
-      "en": "The ground is in Zapopan.",
-      "zh": "球場位於薩波潘，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in Zapopan on the western edge of Guadalajara, some distance from the centre.",
+      "zh": "球場在瓜達拉哈拉西郊的 Zapopan，離市中心較遠，賽事日建議預留交通時間。"
     }
   },
   "nameZh": "阿克倫球場",
-  "nameZhAliases": [
-    "阿克倫"
-  ]
+  "nameZhAliases": []
 }

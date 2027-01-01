@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Snapdragon Stadium (https://en.wikipedia.org/wiki/Snapdragon_Stadium)",
+      "text": "Ground broken 17 August 2020; opened 19 August 2022",
       "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
     },
     {
-      "text": "Opened 2022",
+      "text": "Built at SDSU Mission Valley beside the former San Diego Stadium",
       "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
     },
     {
-      "text": "Capacity 35000",
+      "text": "Designed to be expandable to 55,000",
       "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
     },
     {
-      "text": "Home: San Diego FC",
+      "text": "Accessible from SDSU via the San Diego Trolley",
+      "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
+    },
+    {
+      "text": "Home of San Diego State football, San Diego FC and San Diego Wave",
       "url": "https://en.wikipedia.org/wiki/Snapdragon_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Snapdragon Stadium opened in 2022 in San Diego.",
-      "zh": "驍龍體育場於2022年在聖迭戈啟用，是MLS常用比賽場地。公開資料登錄足球容量約35,000席。"
+      "en": "San Diego State broke ground at its Mission Valley site on 17 August 2020 and opened the stadium on 19 August 2022. The neighbouring San Diego Stadium was demolished in 2020–21.",
+      "zh": "聖地牙哥州立大學在 Mission Valley 校區興建新場，2020年8月17日動土，2022年8月19日啟用。舊 San Diego Stadium 就在旁邊，已於2020至2021年拆除。"
     },
     "architecture": {
-      "en": "Snapdragon Stadium lists about 35,000 seats for football.",
-      "zh": "驍龍體育場設有足球用草皮與環繞看台，登錄容量約35,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The 35,000-capacity venue can be expanded to 55,000 or more. Planned as Aztec Stadium, it carries Qualcomm's Snapdragon brand.",
+      "zh": "容量35,000人的多用途球場，結構預留擴建至55,000人以上的空間。興建初期稱 Aztec Stadium，後以高通的 Snapdragon 晶片品牌冠名。"
     },
     "moments": {
-      "en": "Snapdragon Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "驍龍體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It has been chosen for 2028 Olympic football, when it will temporarily be called San Diego Stadium under IOC naming policy.",
+      "zh": "球場已獲選承辦2028年奧運足球預賽，屆時因國際奧會命名規定暫稱 San Diego Stadium。"
     },
     "homeTeam": {
-      "en": "San Diego FC list Snapdragon Stadium as a home venue in the MLS.",
-      "zh": "聖地牙哥在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "San Diego FC share it with the Aztecs football team and San Diego Wave.",
+      "zh": "San Diego FC 在此出賽，同時是大學 Aztecs 美式足球隊與女足 San Diego Wave 的主場。"
     },
     "visiting": {
-      "en": "The ground is in San Diego.",
-      "zh": "球場位於聖迭戈，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The San Diego Trolley links the Mission Valley site with the SDSU Transit Center on the main campus.",
+      "zh": "驍龍體育場位於 Mission Valley，可搭 San Diego Trolley 輕軌，與主校區的 SDSU Transit Center 相通。"
     }
   },
   "nameZh": "驍龍體育場",
-  "nameZhAliases": [
-    "驍龍"
-  ]
+  "nameZhAliases": []
 }

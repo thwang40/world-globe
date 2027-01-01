@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Arena MRV (https://en.wikipedia.org/wiki/Arena_MRV)",
+      "text": "Atlético Mineiro's Deliberative Council approved the project in September 2017",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     },
     {
-      "text": "Opened 2023",
+      "text": "Rubens Menin of sponsor MRV donated the land",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     },
     {
-      "text": "Capacity 44892",
+      "text": "Designed by architect Bernardo Farkasvölgyi; capacity 44,892",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     },
     {
-      "text": "Home: Atlético Mineiro",
+      "text": "Located on Avenida Presidente Juscelino Kubitschek near Eldorado metro station",
+      "url": "https://en.wikipedia.org/wiki/Arena_MRV"
+    },
+    {
+      "text": "First concerts held in September 2023, including Maroon 5",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena MRV opened in 2023 in Belo Horizonte.",
-      "zh": "Arena MRV於2023年在貝洛奧裡藏特啟用，是Série A常用比賽場地。公開資料登錄足球容量約44,892席。"
+      "en": "Atlético Mineiro's council approved the project in September 2017, and Rubens Menin of main sponsor MRV donated the land. The arena opened in 2023 as the club's own modern home.",
+      "zh": "明尼路競技理事會在2017年9月通過建場案，主要贊助商 MRV 的董事長 Rubens Menin 捐出建地。球場於2023年啟用，成為明尼路自有的主場。"
     },
     "architecture": {
-      "en": "Arena MRV lists about 44,892 seats for football.",
-      "zh": "Arena MRV設有足球用草皮與環繞看台，登錄容量約44,892席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Architect Bernardo Farkasvölgyi designed the 44,892-capacity bowl. Insulating layers and perforated panels were specified so that it could stage major concerts while limiting noise outside.",
+      "zh": "建築師 Bernardo Farkasvölgyi 負責設計，可容納44,892人。場內特別配置隔音層與穿孔板等聲學材料，兼顧大型演唱會的音場與對外噪音控制。"
     },
     "moments": {
-      "en": "Arena MRV hosts Série A fixtures per the league schedule.",
-      "zh": "Arena MRV依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Concerts arrived in September 2023, with Maroon 5 the first international act. In March 2024 it won a Stadium Database poll of venues opened in 2023.",
+      "zh": "啟用當年9月，球場就舉辦首批演唱會，其中 Maroon 5 是第一組登場的國際樂團。2024年3月，它在 StadiumDB 針對2023年啟用球場的評選中勝出。"
     },
     "homeTeam": {
-      "en": "Atlético Mineiro list Arena MRV as a home venue in the Série A.",
-      "zh": "明尼路在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlético Mineiro play their home games here. As part of the approval the club also had to provide a health post and a day-care centre on the stadium esplanade.",
+      "zh": "明尼路在此進行主場賽事。球場建案除了看臺本體，也依規定在周邊廣場配置衛生站與托育中心，讓新主場與所在社區產生連結。"
     },
     "visiting": {
-      "en": "The ground is in Belo Horizonte.",
-      "zh": "球場位於貝洛奧裡藏特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It stands in the north-west of Belo Horizonte on Avenida Presidente Juscelino Kubitschek, beside the ring road and close to Eldorado metro station.",
+      "zh": "MRV競技場位於貝洛奧里藏特西北區的 Califórnia 一帶，緊鄰 Presidente Juscelino Kubitschek 大道與環城公路，附近有 Eldorado 捷運站。看球前建議先查詢俱樂部公布的入場動線。"
     }
   },
   "nameZh": "MRV競技場",
-  "nameZhAliases": [
-    "MRV"
-  ]
+  "nameZhAliases": []
 }

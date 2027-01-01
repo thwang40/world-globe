@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Estádio do Morumbi (https://en.wikipedia.org/wiki/Estádio_do_Morumbi)",
+      "text": "Formally Estádio Cícero Pompeu de Toledo, after the club chairman who died before its inauguration",
       "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
     },
     {
-      "text": "Opened 1960",
+      "text": "Designed by architect João Batista Vilanova Artigas",
       "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
     },
     {
-      "text": "Capacity 71200",
+      "text": "Inaugurated 2 October 1960 with São Paulo 1–0 Sporting CP, goal by Peixinho; completed 1970",
       "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
     },
     {
-      "text": "Home: São Paulo",
+      "text": "Record crowd 138,032 in 1977 for Corinthians v Ponte Preta",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
+    },
+    {
+      "text": "São Paulo-Morumbi station on Line 4 opened 27 October 2018, about 1.6 km away",
       "url": "https://en.wikipedia.org/wiki/Estádio_do_Morumbi"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estádio do Morumbi opened in 1960 in São Paulo.",
-      "zh": "莫倫比體育場於1960年在聖保羅啟用，是Série A常用比賽場地。公開資料登錄足球容量約71,200席。"
+      "en": "São Paulo FC's own stadium is formally named for Cícero Pompeu de Toledo, the chairman who died before it was ready. It was inaugurated on 2 October 1960 with a 1–0 win over Sporting CP, Peixinho scoring first, with work running on to 1970.",
+      "zh": "聖保羅足球俱樂部自建的莫倫比球場，正式名稱紀念建設期間的主席 Cícero Pompeu de Toledo，他在啟用前辭世。1960年10月2日首戰以1比0擊敗葡萄牙體育，由 Peixinho 踢進第一球，全部工程至1970年完工。"
     },
     "architecture": {
-      "en": "Estádio do Morumbi lists about 71,200 seats for football.",
-      "zh": "莫倫比體育場設有足球用草皮與環繞看台，登錄容量約71,200席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Architect João Batista Vilanova Artigas, a leading Brazilian modernist, designed it. In 2018 the city formally recognised the stadium as a cultural building.",
+      "zh": "建築師 João Batista Vilanova Artigas 是巴西現代主義的重要人物，球場因此被視為現代主義代表作。2018年聖保羅市政府正式將其認定為文化建築。"
     },
     "moments": {
-      "en": "Estádio do Morumbi hosts Série A fixtures per the league schedule.",
-      "zh": "莫倫比體育場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The attendance record of 138,032 was set in 1977 during the state final between Corinthians and Ponte Preta. Morumbi also staged the opening match of the 2019 Copa América.",
+      "zh": "1977年聖保羅州錦標賽決賽科林蒂安對 Ponte Preta 吸引138,032人，是球場觀眾紀錄。2019年美洲盃開幕戰也在此舉行。"
     },
     "homeTeam": {
-      "en": "São Paulo, Vasco da Gama, Vitória list Estádio do Morumbi as a home venue in the Série A.",
-      "zh": "聖保羅、華斯高達伽馬划艇會、維多利亞在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "São Paulo FC play here under the current sponsor name MorumBIS. It is Brazil's largest privately owned stadium and has often hosted the national team.",
+      "zh": "聖保羅隊以此為主場，球場目前冠名 MorumBIS。它是巴西規模最大的私有球場，巴西國家隊也多次在此出賽。"
     },
     "visiting": {
-      "en": "The ground is in São Paulo.",
-      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the Morumbi district in the west of the city. Line 4's São Paulo-Morumbi station, opened on 27 October 2018, is about 1.6 km away.",
+      "zh": "莫倫比體育場位於聖保羅西區的 Morumbi。捷運4號線 São Paulo-Morumbi 站於2018年10月27日通車，距球場約1.6公里。"
     }
   },
   "nameZh": "莫倫比體育場",
-  "nameZhAliases": [
-    "莫倫比"
-  ]
+  "nameZhAliases": []
 }

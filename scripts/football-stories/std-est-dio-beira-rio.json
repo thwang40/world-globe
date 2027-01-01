@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-est-dio-beira-rio",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
+    "https://en.wikipedia.org/wiki/Estádio_Beira-Rio",
+    "https://pt.wikipedia.org/wiki/Estádio_Beira-Rio"
   ],
   "claims": [
     {
-      "text": "Estádio Beira-Rio (https://en.wikipedia.org/wiki/Estádio_Beira-Rio)",
+      "text": "Officially Estádio José Pinheiro Borda, after a Portuguese engineer who supervised construction and died before completion",
       "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "Opened 1969",
+      "text": "Inaugurated 6 April 1969 with a friendly against Benfica before more than 100,000",
+      "url": "https://pt.wikipedia.org/wiki/Estádio_Beira-Rio"
+    },
+    {
+      "text": "Design incorporated ideas from Tokyo's Olympic Stadium and the Azteca",
       "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "Capacity 49055",
+      "text": "Hosted five 2014 World Cup matches after closing for renovation from December 2012",
       "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "Home: Internacional",
+      "text": "Beside the Guaíba, replacing the Estádio dos Eucaliptos",
       "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estádio Beira-Rio opened in 1969 in Porto Alegre.",
-      "zh": "河岸球場於1969年在阿雷格里港啟用，是Série A常用比賽場地。公開資料登錄足球容量約49,055席。"
+      "en": "Beira-Rio was inaugurated on 6 April 1969 with a friendly against Benfica before more than 100,000, replacing the Eucaliptos ground. Its formal name honours José Pinheiro Borda, the Portuguese engineer who supervised construction but died before it was finished.",
+      "zh": "河岸球場在1969年4月6日以對葡萄牙班霍利斯本菲卡的友誼賽啟用，當天超過十萬人到場，取代 Internacional 原本的 Eucaliptos 球場。正式名稱紀念監造的葡萄牙工程師 José Pinheiro Borda，他未及見到完工便去世。"
     },
     "architecture": {
-      "en": "Estádio Beira-Rio lists about 49,055 seats for football.",
-      "zh": "河岸球場設有足球用草皮與環繞看台，登錄容量約49,055席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The original design borrowed features from Tokyo's Olympic Stadium and the Azteca. The ground closed completely from December 2012 for World Cup renovation.",
+      "zh": "原始設計參考了東京奧運主場與墨西哥城阿茲特克球場的特徵。為迎接2014年世界盃，球場自2012年12月起全面封閉翻修。"
     },
     "moments": {
-      "en": "Estádio Beira-Rio hosts Série A fixtures per the league schedule.",
-      "zh": "河岸球場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Just six years after opening it staged its first national championship final, on 14 December 1975. The February 1989 semi-final second leg against Grêmio became known as the Grenal of the Century, and five 2014 World Cup games were played here.",
+      "zh": "啟用僅六年，這裡就在1975年12月14日舉行首場巴西全國聯賽決賽。1989年2月對葛雷米奧的準決賽次回合被稱為「世紀德比」，2014年世界盃則承辦五場比賽。"
     },
     "homeTeam": {
-      "en": "Internacional list Estádio Beira-Rio as a home venue in the Série A.",
-      "zh": "國際在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Internacional's home is nicknamed the Gigante da Beira-Rio. The first trophy won in the renovated ground was the 2015 Gaúcho title against Grêmio.",
+      "zh": "這是 Internacional 的主場，球迷也稱它 Gigante da Beira-Rio。俱樂部在翻修後球場拿下的首座冠軍，是2015年擊敗葛雷米奧贏得的高喬州錦標。"
     },
     "visiting": {
-      "en": "The ground is in Porto Alegre.",
-      "zh": "球場位於阿雷格里港，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Beira-Rio means riverside, and the stadium stands on the Guaíba waterfront in Porto Alegre.",
+      "zh": "球場名稱 Beira-Rio 意即「河岸」，就位在阿雷格里港的 Guaíba 水岸邊。可沿河濱一帶前往，賽事日依警方交管指示入場。"
     }
   },
   "nameZh": "河岸球場",
-  "nameZhAliases": [
-    "河岸"
-  ]
+  "nameZhAliases": []
 }

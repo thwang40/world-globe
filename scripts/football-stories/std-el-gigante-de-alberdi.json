@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-el-gigante-de-alberdi",
   "sources": [
-    "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
+    "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi",
+    "https://es.wikipedia.org/wiki/Estadio_Julio_César_Villagra"
   ],
   "claims": [
     {
-      "text": "El Gigante de Alberdi (https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi)",
+      "text": "Inaugurated 17 March 1929; Estudiantes de La Plata won the first match 6–1",
       "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
     },
     {
-      "text": "Opened 1929",
+      "text": "Much of the cost was financed by a municipal loan",
       "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
     },
     {
-      "text": "Capacity 34830",
+      "text": "Officially Estadio Julio César Villagra, after a club idol",
       "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
     },
     {
-      "text": "Home: Belgrano",
+      "text": "Floodlights first used on 5 December 1945 against Newell's Old Boys",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Julio_César_Villagra"
+    },
+    {
+      "text": "Remodelling completed in 2017; Super Celeste sector opened April 2023",
       "url": "https://en.wikipedia.org/wiki/El_Gigante_de_Alberdi"
     }
   ],
   "sections": {
     "history": {
-      "en": "El Gigante de Alberdi opened in 1929 in Córdoba.",
-      "zh": "阿爾韋迪巨人體育場——El Gigante de Alberdi於1929年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約34,830席。"
+      "en": "Club member Carlos Courel drove the project from 1927 and a municipal loan covered most of the cost. The ground was inaugurated on 17 March 1929 before about 10,000, Estudiantes de La Plata winning 6–1.",
+      "zh": "Belgrano 會員 Carlos Courel 在1927年推動建場，市政府以貸款支應大部分經費。1929年3月17日球場啟用，約一萬名觀眾到場，揭幕友誼賽地主以1比6不敵拉普拉塔學生隊。"
     },
     "architecture": {
-      "en": "El Gigante de Alberdi lists about 34,830 seats for football.",
-      "zh": "El Gigante de Alberdi設有足球用草皮與環繞看台，登錄容量約34,830席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The Giant nickname reflects its size for the period. A 2017 overhaul renamed a stand for former player and coach Tomás Cuellar, and the Super Celeste sector followed in April 2023.",
+      "zh": "「Gigante」之名源自它在興建年代相對龐大的規模。2017年完成整修，翻新後的看臺改以前球員兼教練 Tomás Cuellar 命名，2023年4月再啟用 Super Celeste 座席區。"
     },
     "moments": {
-      "en": "El Gigante de Alberdi hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "El Gigante de Alberdi依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Floodlights were first used against Newell's Old Boys on 5 December 1945. A 1997 reopening featured what was then the largest flag in the country.",
+      "zh": "1945年12月5日對紐維爾老男孩的友誼賽是球場首次使用燈光照明。1997年整修後重新開放時，球迷展開當時阿根廷最大的旗幟。"
     },
     "homeTeam": {
-      "en": "Belgrano list El Gigante de Alberdi as a home venue in the Liga Profesional.",
-      "zh": "貝爾格拉諾在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Belgrano's own ground is officially named for Julio César Villagra, who played for the club from 1982 to 1993. Members have helped fund successive expansions.",
+      "zh": "這是 Belgrano 的自有主場，正式名稱紀念1982至1993年效力球隊的 Julio César Villagra。俱樂部靠會員出資推動多期擴建。"
     },
     "visiting": {
-      "en": "The ground is in Córdoba.",
-      "zh": "球場位於科爾多巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is on Arturo Orgaz street in the Alberdi neighbourhood of Córdoba, which gives the ground its nickname.",
+      "zh": "阿爾韋迪巨人體育場位於科爾多巴市的 Alberdi 區 Arturo Orgaz 街。名稱中的 Alberdi 即來自所在社區。"
     }
   },
   "nameZh": "阿爾韋迪巨人體育場",
-  "nameZhAliases": [
-    "阿爾韋迪巨人"
-  ]
+  "nameZhAliases": []
 }

@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "Sporting Park (https://en.wikipedia.org/wiki/Sporting_Park)",
+      "text": "Opened 9 June 2011 with a 0–0 draw against Chicago Fire",
       "url": "https://en.wikipedia.org/wiki/Sporting_Park"
     },
     {
-      "text": "Opened 2011",
+      "text": "Previous homes were Arrowhead Stadium and CommunityAmerica Ballpark",
       "url": "https://en.wikipedia.org/wiki/Sporting_Park"
     },
     {
-      "text": "Capacity 18467",
+      "text": "Named Livestrong Sporting Park until 2013, then Children's Mercy Park from 2015 until February 2026",
       "url": "https://en.wikipedia.org/wiki/Sporting_Park"
     },
     {
-      "text": "Home: Sporting Kansas City",
+      "text": "In 2013 hosted the MLS All-Star Game, the US men's team and MLS Cup",
+      "url": "https://en.wikipedia.org/wiki/Sporting_Park"
+    },
+    {
+      "text": "Capacity 18,467; near Kansas Speedway",
       "url": "https://en.wikipedia.org/wiki/Sporting_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Sporting Park opened in 2011 in Kansas City.",
-      "zh": "兒童慈善公園於2011年在堪薩斯城啟用，是MLS常用比賽場地。公開資料登錄足球容量約18,467席。"
+      "en": "After spells at Arrowhead and a minor-league ballpark, the club moved in on 9 June 2011 with a 0–0 draw against Chicago. Once Livestrong Sporting Park and then Children's Mercy Park, it returned to Sporting Park when that deal expired in 2026.",
+      "zh": "球隊先後寄居 Arrowhead 美式足球場與小聯盟棒球場，2011年6月9日才遷入自己的足球場，首戰與芝加哥火焰0比0。球場曾名 Livestrong Sporting Park，2015年起稱 Children's Mercy Park（兒童慈善公園），2026年冠名到期後恢復 Sporting Park。"
     },
     "architecture": {
-      "en": "Sporting Park lists about 18,467 seats for football.",
-      "zh": "兒童慈善公園設有足球用草皮與環繞看台，登錄容量約18,467席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The soccer-specific ground seats 18,467, expands to about 25,000 for concerts and usually takes around 21,000 using other stadium modes.",
+      "zh": "專業足球場座位18,467席，演唱會可擴至約25,000人，多數主場比賽利用不同場地模式容納約21,000人。"
     },
     "moments": {
-      "en": "Sporting Park hosts MLS fixtures per the league schedule.",
-      "zh": "兒童慈善公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The opener drew an over-capacity crowd. In 2013 it hosted the All-Star Game, the US men and MLS Cup, and a conference final drew a record 21,650.",
+      "zh": "首戰吸引超出座位數的滿場觀眾。2013年它一年內接連舉辦 MLS 明星賽、美國男足國際賽與 MLS 盃決賽；同年東區決賽創下21,650人紀錄。"
     },
     "homeTeam": {
-      "en": "Sporting Kansas City list Sporting Park as a home venue in the MLS.",
-      "zh": "堪薩斯城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Sporting Kansas City, formerly the Wizards, are in their third home here.",
+      "zh": "Sporting Kansas City 以此為主場，這是球隊歷史上第三個主場。球隊前身為 Kansas City Wizards。"
     },
     "visiting": {
-      "en": "The ground is in Kansas City.",
-      "zh": "球場位於堪薩斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is near Kansas Speedway on the far west side of Wyandotte County, some way from the city centre.",
+      "zh": "球場位於堪薩斯州堪薩斯城 Wyandotte 郡西緣，鄰近 Kansas Speedway 賽車場，離市區較遠。"
     }
   },
   "nameZh": "兒童慈善公園",
-  "nameZhAliases": [
-    "兒童慈善"
-  ]
+  "nameZhAliases": []
 }

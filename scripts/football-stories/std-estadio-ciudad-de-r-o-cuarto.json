@@ -1,50 +1,53 @@
 {
   "stadiumId": "std-estadio-ciudad-de-r-o-cuarto",
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
+    "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto",
+    "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto_Antonio_Candini"
   ],
   "claims": [
     {
-      "text": "Estadio Ciudad de Río Cuarto (https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto)",
+      "text": "Inaugurated 12 October 1938, Estudiantes beating Argentino of Marcos Juárez 8–1",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
     },
     {
-      "text": "Opened 1938",
+      "text": "First concrete grandstand opened 17 August 1959",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto_Antonio_Candini"
+    },
+    {
+      "text": "Floodlights added January 1961; LED lighting in 2020",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
     },
     {
-      "text": "Capacity 12000",
+      "text": "Named after Antonio Candini, club president 1974–1978",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
     },
     {
-      "text": "Home: Estudiantes (RC)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
+      "text": "Located at Avenida España 251, Río Cuarto",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto_Antonio_Candini"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Ciudad de Río Cuarto opened in 1938 in Río Cuarto.",
-      "zh": "里奧夸爾托市球場——Estadio Ciudad de Río Cuarto於1938年在裡奧誇爾託啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約12,000席。"
+      "en": "Estudiantes inaugurated it on 12 October 1938 by beating Argentino of Marcos Juárez 8–1. The first concrete stand came in August 1959 and floodlights in January 1961.",
+      "zh": "Estudiantes de Río Cuarto的球場於1938年10月12日啟用，主隊以8比1大勝 Argentino de Marcos Juárez。1959年8月第一座水泥看臺落成，1961年1月加裝夜間照明。"
     },
     "architecture": {
-      "en": "Estadio Ciudad de Río Cuarto lists about 12,000 seats for football.",
-      "zh": "Estadio Ciudad de Río Cuarto設有足球用草皮與環繞看台，登錄容量約12,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The east stand along Avenida España followed in 1966, new dressing rooms under the west stand in 1975 and a south terrace in 2010. With 12,000 capacity it is one of the larger grounds in provincial Córdoba.",
+      "zh": "1966年沿 España 大道興建東看臺，1975年西看臺下方啟用新更衣室，2010年初再增設南側站席。可容納12,000人，是科爾多巴省內陸較大的球場之一。"
     },
     "moments": {
-      "en": "Estadio Ciudad de Río Cuarto hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "Estadio Ciudad de Río Cuarto依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "A 1966 friendly against Independiente set a local record for takings. The floodlights were converted to LED in 2020.",
+      "zh": "1966年對阿韋利亞內達獨立隊的友誼賽創下當地的門票收入紀錄。2020年照明系統全面換裝為 LED。"
     },
     "homeTeam": {
-      "en": "Estudiantes (RC) list Estadio Ciudad de Río Cuarto as a home venue in the Liga Profesional.",
-      "zh": "Estudiantes (RC)在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The club owns the ground, whose full name honours Antonio Candini, president from 1974 to 1978 and one of its most notable administrators.",
+      "zh": "俱樂部擁有並使用球場，全名中的 Antonio Candini 曾在1974至1978年擔任會長，被視為隊史上最重要的幹部之一。"
     },
     "visiting": {
-      "en": "The ground is in Río Cuarto.",
-      "zh": "球場位於裡奧誇爾託，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is at Avenida España 251 in Río Cuarto, in the south of Córdoba province.",
+      "zh": "裡奧夸爾托市球場位於 Río Cuarto 市的 España 大道251號，屬科爾多巴省第二層級的區域城市，由科爾多巴市前往需跨城移動。"
     }
   },
-  "nameZh": "里奧夸爾托市球場",
-  "nameZhAliases": [
-    "里奧夸爾托市"
-  ]
+  "nameZh": "裡奧夸爾托市球場",
+  "nameZhAliases": []
 }

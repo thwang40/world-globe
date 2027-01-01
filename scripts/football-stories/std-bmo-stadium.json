@@ -5,46 +5,48 @@
   ],
   "claims": [
     {
-      "text": "BMO Stadium (https://en.wikipedia.org/wiki/BMO_Stadium)",
+      "text": "Opened 18 April 2018 on the former Los Angeles Memorial Sports Arena site",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Opened 2018",
+      "text": "First open-air stadium built in the city of Los Angeles since Dodger Stadium in 1962",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Capacity 22000",
+      "text": "North End safe-standing section, the 3252, built at a 34-degree incline",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Home: Los Angeles FC",
+      "text": "Northeast corner opens to the downtown skyline and San Gabriel Mountains",
+      "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
+    },
+    {
+      "text": "Next to the Coliseum and south of the University of Southern California",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "BMO Stadium opened in 2018 in Los Angeles.",
-      "zh": "BMO體育場於2018年在洛杉磯啟用，是MLS常用比賽場地。公開資料登錄足球容量約22,000席。"
+      "en": "LAFC built on the site of the demolished Memorial Sports Arena in Exposition Park and opened on 18 April 2018. It was the city's first new open-air stadium since Dodger Stadium in 1962.",
+      "zh": "LAFC 在 Exposition Park 拆除舊 Memorial Sports Arena 後建場，2018年4月18日啟用。它是洛杉磯市自1962年道奇球場以來首座興建的露天大型球場。"
     },
     "architecture": {
-      "en": "BMO Stadium lists about 22,000 seats for football.",
-      "zh": "BMO體育場設有足球用草皮與環繞看台，登錄容量約22,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The 22,000-capacity ground has a 34-degree safe-standing north end with rollercoaster-style rails. A north-east opening frames the downtown skyline and San Gabriel Mountains.",
+      "zh": "約22,000席的專業足球場，北端是34度陡坡的安全站席區，扶手設計如雲霄飛車護欄。東北角刻意留出缺口，可眺望市中心天際線與 San Gabriel 山脈。"
     },
     "moments": {
-      "en": "BMO Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "BMO體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The north end is called the 3252 after its number of places. Its central section holds a removable stage for concerts and other events.",
+      "zh": "北端看臺稱為「3252」，名稱即來自站席區座位數。中央區塊設有可拆卸舞臺，供演唱會等非體育活動使用。"
     },
     "homeTeam": {
-      "en": "Los Angeles FC list BMO Stadium as a home venue in the MLS.",
-      "zh": "洛杉磯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "LAFC share it with Angel City FC. Some competitions call it Los Angeles Stadium because of advertising rules.",
+      "zh": "這是 LAFC 的主場，女足 Angel City FC 也在此比賽。部分國際賽事因廣告規定稱其為 Los Angeles Stadium。"
     },
     "visiting": {
-      "en": "The ground is in Los Angeles.",
-      "zh": "球場位於洛杉磯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in Exposition Park beside the Memorial Coliseum, just south of the USC campus.",
+      "zh": "BMO體育場位於 Exposition Park，緊鄰洛杉磯紀念體育場，北邊就是南加州大學校園。"
     }
   },
   "nameZh": "BMO體育場",
-  "nameZhAliases": [
-    "BMO"
-  ]
+  "nameZhAliases": []
 }

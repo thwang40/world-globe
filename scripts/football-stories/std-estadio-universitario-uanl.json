@@ -1,51 +1,55 @@
 {
   "stadiumId": "std-estadio-universitario-uanl",
   "sources": [
+    "https://es.wikipedia.org/wiki/Estadio_Universitario_(UANL)",
     "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
   ],
   "claims": [
     {
-      "text": "Estadio Universitario (https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL))",
+      "text": "Inaugurated 30 May 1967 with Monterrey 1–1 Atlético Madrid",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
+    },
+    {
+      "text": "Originally planned for nearly 90,000 but downscaled for cost",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Opened 1967",
+      "text": "Hosted 1986 World Cup, 1983 World Youth Championship and 2011 U-17 World Cup matches",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Capacity 45257",
+      "text": "Nicknamed El Volcán; on the UANL campus in San Nicolás de los Garza",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     },
     {
-      "text": "Home: Tigres UANL",
+      "text": "Home of Tigres UANL",
       "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Universitario opened in 1967 in San Nicolás de los Garza.",
-      "zh": "蒙特雷大學體育場——Estadio Universitario於1967年在聖尼古拉斯-德洛斯加爾薩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約45,257席。"
+      "en": "It was inaugurated on 30 May 1967 with Monterrey drawing 1–1 with Atlético Madrid. Plans for nearly 90,000 were scaled back for cost.",
+      "zh": "球場1967年5月30日啟用，揭幕戰蒙特雷與馬德里競技1比1踢平。原本規劃容納近九萬人，因經費考量縮小規模，仍是北墨西哥重要的大型球場。"
     },
     "architecture": {
-      "en": "Estadio Universitario lists about 45,257 seats for football.",
-      "zh": "Estadio Universitario設有足球用草皮與環繞看台，登錄容量約45,257席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Its stands and roar earned the name El Volcán. Safety and comfort upgrades gradually lowered capacity and added a big screen and camera coverage.",
+      "zh": "看臺圍繞矩形足球場，外觀與聲勢讓它得名「火山」。後續改善安全與觀賽舒適度的工程使容量逐步下修，並裝設大型螢幕與監視系統。"
     },
     "moments": {
-      "en": "Estadio Universitario hosts Liga MX fixtures per the league schedule.",
-      "zh": "Estadio Universitario依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged games at the 1986 World Cup, 1983 World Youth Championship and 2011 U-17 World Cup, plus Tigres' 2005 and 2006 Libertadores matches.",
+      "zh": "1986年世界盃、1983年世青賽與2011年世界少年錦標賽都在此安排比賽。Tigres 2005與2006年的南美解放者盃主場賽也在此舉行。"
     },
     "homeTeam": {
-      "en": "Tigres UANL list Estadio Universitario as a home venue in the Liga MX.",
-      "zh": "堤格雷斯UANL在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Tigres, representing the Autonomous University of Nuevo León, play here, while city rivals Monterrey have their own ground.",
+      "zh": "Tigres UANL 以此為主場，球隊代表新萊昂自治大學。城市對手蒙特雷則另有 BBVA 球場。"
     },
     "visiting": {
-      "en": "The ground is in San Nicolás de los Garza.",
-      "zh": "球場位於聖尼古拉斯-德洛斯加爾薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "It is in the heart of the UANL campus in San Nicolás de los Garza, in metropolitan Monterrey.",
+      "zh": "蒙特雷大學體育場位於 San Nicolás de los Garza 的大學校園中心，屬蒙特雷都會區。Estadio Universitario 即「大學球場」。"
     }
   },
   "nameZh": "蒙特雷大學體育場",
   "nameZhAliases": [
-    "大學體育場",
-    "蒙特雷大學"
+    "大學體育場"
   ]
 }
