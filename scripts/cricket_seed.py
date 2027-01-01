@@ -292,7 +292,7 @@ STADIUMS = {
         2003,
         39200,
         "Rajiv Gandhi International Cricket Stadium in Uppal, Hyderabad, was established in 2003. Sunrisers Hyderabad play IPL home matches here.",
-        "海得拉巴烏帕爾的拉吉夫·甘地球場於2003年設立。海得拉巴太陽升起在此進行印度超級聯賽主場賽事。",
+        "海得拉巴烏帕爾的拉吉夫·甘地球場於2003年設立。海得拉巴旭日者在此進行印度超級聯賽主場賽事。",
         "Rajiv Gandhi International Cricket Stadium",
     ),
     "cricket-std-hpca": _st(
