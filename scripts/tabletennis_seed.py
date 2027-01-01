@@ -279,11 +279,11 @@ VENUES = {
         2027,
         (
             "WTT Champions Chongqing is scheduled for 9 to 14 March 2027 in Chongqing. "
-            "World Table Tennis has not yet named the competition hall; this pin marks the host city until the venue is confirmed."
+            "The competition hall has not yet been named."
         ),
         (
             "重慶冠軍賽排定於 2027 年 3 月 9 日至 14 日在重慶舉行。"
-            "世界桌球尚未公佈比賽場館，地圖暫以主辦城市標示，待官方確認後更新。"
+            "比賽場館待公佈。"
         ),
         "2027 WTT Series",
         "https://en.wikipedia.org/wiki/2027_WTT_Series",
@@ -394,7 +394,7 @@ VENUES = {
         ),
         (
             "日本冠軍賽排定於 2027 年 8 月 31 日至 9 月 5 日舉行。"
-            "主辦城市與場館在 2027 WTT 賽程中仍標示為待確認。"
+            "主辦城市與場館待公佈。"
         ),
         "2027 WTT Series",
         "https://en.wikipedia.org/wiki/2027_WTT_Series",
@@ -421,7 +421,7 @@ VENUES = {
         ),
         (
             "亞洲冠軍賽排定於 2027 年 9 月 14 日至 19 日舉行。"
-            "主辦地與場館在世界桌球賽程中標示為稍後確認。"
+            "主辦地與場館待公佈。"
         ),
         "2027 WTT Series",
         "https://en.wikipedia.org/wiki/2027_WTT_Series",
@@ -504,7 +504,7 @@ VENUES = {
         ),
         (
             "香港總決賽定於 2027 年 12 月 7 日至 12 日為 WTT 賽季收官，匯集年度排名前列選手。"
-            "香港比賽場館在已發布賽程中尚未公佈。"
+            "比賽場館待公佈。"
         ),
         "2027 WTT Series",
         "https://en.wikipedia.org/wiki/2027_WTT_Series",
