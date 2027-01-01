@@ -23,9 +23,33 @@ EXPECTED = {
     "Tour1000": 14,
     "AtpMasters1000": 9,
     "Wta1000": 10,
+    "AtpTourEvents": 14,
+    "WtaTourEvents": 15,
     "venues": 20,
     "total": 20,
 }
+
+
+def on_atp_tour(t):
+    tags = t.get("filterTags") or []
+    if t["league"] == "GrandSlam":
+        return True
+    if t["league"] == "Finals":
+        return t["id"] == "tennis-finals-atp"
+    if t["league"] == "Tour1000":
+        return "AtpMasters1000" in tags
+    return False
+
+
+def on_wta_tour(t):
+    tags = t.get("filterTags") or []
+    if t["league"] == "GrandSlam":
+        return True
+    if t["league"] == "Finals":
+        return t["id"] == "tennis-finals-wta"
+    if t["league"] == "Tour1000":
+        return "Wta1000" in tags
+    return False
 
 
 def build_payload():
@@ -33,19 +57,20 @@ def build_payload():
     stadium_by_id = {}
 
     for t in TOURNAMENTS:
-        teams.append(
-            {
-                "id": t["id"],
-                "league": t["league"],
-                "filterTags": t.get("filterTags", [t["league"]]),
-                "name": t["name"],
-                "nameZh": t["nameZh"],
-                "stadiumId": t["venueId"],
-                "surface": t["surface"],
-                "eventStart": t["eventStart"],
-                "eventEnd": t["eventEnd"],
-            }
-        )
+        team = {
+            "id": t["id"],
+            "league": t["league"],
+            "filterTags": t.get("filterTags", [t["league"]]),
+            "name": t["name"],
+            "nameZh": t["nameZh"],
+            "stadiumId": t["venueId"],
+            "surface": t["surface"],
+            "eventStart": t["eventStart"],
+            "eventEnd": t["eventEnd"],
+        }
+        if t.get("tourDates"):
+            team["datesByTour"] = t["tourDates"]
+        teams.append(team)
 
     for vid, ven in VENUES.items():
         venue_opened = ven.get("venueOpened", ven.get("firstHeld"))
@@ -109,6 +134,12 @@ def assert_counts(payload):
         raise SystemExit(f"AtpMasters1000 slots {atp}")
     if wta != EXPECTED["Wta1000"]:
         raise SystemExit(f"Wta1000 slots {wta}")
+    atp_tour = sum(1 for t in teams if on_atp_tour(t))
+    wta_tour = sum(1 for t in teams if on_wta_tour(t))
+    if atp_tour != EXPECTED["AtpTourEvents"]:
+        raise SystemExit(f"ATP tour events {atp_tour}")
+    if wta_tour != EXPECTED["WtaTourEvents"]:
+        raise SystemExit(f"WTA tour events {wta_tour}")
     if len(teams) != EXPECTED["total"]:
         raise SystemExit(f"expected {EXPECTED['total']} tournaments, got {len(teams)}")
     if len(stadiums) != EXPECTED["venues"]:
