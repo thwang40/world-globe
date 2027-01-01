@@ -411,12 +411,18 @@ def find_opening_year_mismatches(stadium):
     opened = stadium.get("opened")
     if opened is None:
         return []
+    allowed_years = {opened}
+    event_here = stadium.get("eventHereSince")
+    if event_here is not None:
+        allowed_years.add(event_here)
     out = []
     for field in ("introEn", "introZh"):
         intro = stadium.get(field) or ""
         for part in re.split(r"(?<=[.!?。！？])\s+", intro.strip()):
             years = opening_years_in_sentence(part)
             for y in years:
+                if y in allowed_years:
+                    continue
                 if y != opened:
                     out.append(
                         {

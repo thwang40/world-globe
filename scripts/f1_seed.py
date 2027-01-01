@@ -279,7 +279,7 @@ CIRCUITS = {
     },
     "f1-circ-albert-park": {
         "name": "Albert Park Circuit",
-        "nameZh": "亞伯特公園賽道",
+        "nameZh": "阿爾伯特公園賽道",
         "wiki": "Albert Park Circuit",
         "lat": -37.8497,
         "lng": 144.968,
@@ -297,7 +297,7 @@ CIRCUITS = {
             "replacing the Adelaide street finale and giving Australia a spring-season showcase."
         ),
         "introZh": (
-            "賽道環繞亞伯特公園湖岸，慢速彎與湖畔直道交替，出彎抓地力與煞車點是關鍵。"
+            "賽道環繞阿爾伯特公園湖岸，慢速彎與湖畔直道交替，出彎抓地力與煞車點是關鍵。"
             "1996 年起承接澳洲大獎賽，成為南半球球季初的指標性街園混合賽道。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
@@ -529,7 +529,7 @@ CIRCUITS = {
     },
     "f1-circ-hungaroring": {
         "name": "Hungaroring",
-        "nameZh": "亨格羅林賽道",
+        "nameZh": "匈格羅寧賽道",
         "wiki": "Hungaroring",
         "lat": 47.5789,
         "lng": 19.2486,
@@ -874,7 +874,7 @@ FACTORIES = {
     },
     "fac-brackley": {
         "name": "Mercedes-AMG F1 factory",
-        "nameZh": "梅賽德斯 F1 布拉克利工廠",
+        "nameZh": "賓士 F1 布拉克利工廠",
         "wiki": "Mercedes-Benz in Formula One",
         "lat": 52.0256,
         "lng": -1.1472,
@@ -888,7 +888,7 @@ FACTORIES = {
             "design offices expanded steadily from the 2004 race-team footprint."
         ),
         "introZh": (
-            "梅賽德斯 F1 現址為北安普敦郡布拉克利，承接本田、布朗 GP 留下的賽道設施。"
+            "賓士 F1 現址為北安普敦郡布拉克利，承接本田、布朗 GP 留下的賽道設施。"
             "2010 年戴姆勒收購車隊後持續擴建，核心設計部門沿 2004 年賽隊基地演進而來。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
@@ -952,7 +952,7 @@ FACTORIES = {
         ),
         "introZh": (
             "1992 年貝納通進駐牛津郡恩斯通，之後歷經雷諾、阿爾派時代的反覆升級。"
-            "風洞與複合材料工坊支撐阿爾派 F1，2020 年代後期亦有古馳賽車合作元素。"
+            "風洞與複合材料工坊支撐阿爾派 F1 的賽車製造。"
         ),
         "sourceUrl": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
     },
@@ -1067,7 +1067,7 @@ CONSTRUCTORS = [
     {
         "id": "f1-con-red-bull",
         "name": "Oracle Red Bull Racing",
-        "nameZh": "甲骨文紅牛車隊",
+        "nameZh": "紅牛車隊",
         "factoryId": "fac-milton-keynes",
         "wiki": "Red Bull Racing",
         "factoryIntroEn": (
@@ -1095,7 +1095,7 @@ CONSTRUCTORS = [
     {
         "id": "f1-con-mercedes",
         "name": "Mercedes-AMG PETRONAS Formula One Team",
-        "nameZh": "梅賽德斯-AMG車隊",
+        "nameZh": "賓士車隊",
         "factoryId": "fac-brackley",
         "wiki": "Mercedes-Benz in Formula One",
         "factoryIntroEn": (
@@ -1103,7 +1103,7 @@ CONSTRUCTORS = [
             "powerhouse once the three-pointed star badge returned in 2010."
         ),
         "factoryIntroZh": (
-            "布拉克利廠房源自 2004 年賽隊設施，2010 年梅賽德斯回歸後擴建成油電世代的冠軍中心。"
+            "布拉克利廠房源自 2004 年賽隊設施，2010 年賓士回歸後擴建成油電世代的冠軍中心。"
         ),
     },
     {
@@ -1137,7 +1137,7 @@ CONSTRUCTORS = [
     {
         "id": "f1-con-alpine",
         "name": "BWT Alpine F1 Team (Gucci Racing)",
-        "nameZh": "阿爾派車隊（古馳賽車）",
+        "nameZh": "阿爾派車隊",
         "factoryId": "fac-enstone",
         "wiki": "Alpine F1 Team",
         "factoryIntroEn": (
@@ -1145,7 +1145,7 @@ CONSTRUCTORS = [
             "BWT squad's wind tunnel and chassis workshops."
         ),
         "factoryIntroZh": (
-            "恩斯通基地自 1992 年貝納通時期扎根，今日支撐古馳賽車合作的 BWT 阿爾派風洞與車體製造。"
+            "恩斯通基地自 1992 年貝納通時期扎根，今日支撐阿爾派 F1 的風洞與車體製造。"
         ),
     },
     {

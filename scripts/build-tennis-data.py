@@ -17,7 +17,15 @@ from sports_build_common import (  # noqa: E402
     assert_sport_zh_tw,
 )
 
-EXPECTED = {"GrandSlam": 4, "Finals": 2, "Masters1000": 19, "venues": 20, "total": 25}
+EXPECTED = {
+    "GrandSlam": 4,
+    "Finals": 2,
+    "Tour1000": 14,
+    "AtpMasters1000": 9,
+    "Wta1000": 10,
+    "venues": 20,
+    "total": 20,
+}
 
 
 def build_payload():
@@ -29,18 +37,22 @@ def build_payload():
             {
                 "id": t["id"],
                 "league": t["league"],
+                "filterTags": t.get("filterTags", [t["league"]]),
                 "name": t["name"],
                 "nameZh": t["nameZh"],
                 "stadiumId": t["venueId"],
                 "surface": t["surface"],
+                "eventStart": t["eventStart"],
                 "eventEnd": t["eventEnd"],
             }
         )
 
     for vid, ven in VENUES.items():
+        venue_opened = ven.get("venueOpened", ven.get("firstHeld"))
+        event_here = ven.get("eventHereSince", venue_opened)
         stadium_by_id[vid] = {
             "id": vid,
-            "league": ven.get("league") or "Masters1000",
+            "league": ven.get("league") or "Tour1000",
             "name": ven["name"],
             "nameZh": ven["nameZh"],
             "city": ven["city"],
@@ -48,7 +60,9 @@ def build_payload():
             "country": ven["country"],
             "lat": ven["lat"],
             "lng": ven["lng"],
-            "opened": ven["firstHeld"],
+            "opened": venue_opened,
+            "venueOpened": venue_opened,
+            "eventHereSince": event_here,
             "capacity": ven["capacity"],
             "mainCourt": ven["mainCourt"],
             "mainCourtZh": ven["mainCourtZh"],
@@ -83,11 +97,18 @@ def assert_counts(payload):
     by_league = {}
     for t in teams:
         by_league[t["league"]] = by_league.get(t["league"], 0) + 1
-    for league, n in EXPECTED.items():
-        if league in ("venues", "total"):
-            continue
-        if by_league.get(league) != n:
-            raise SystemExit(f"expected {n} {league} tournaments, got {by_league.get(league)}")
+    if by_league.get("GrandSlam") != EXPECTED["GrandSlam"]:
+        raise SystemExit(f"GrandSlam count {by_league.get('GrandSlam')}")
+    if by_league.get("Finals") != EXPECTED["Finals"]:
+        raise SystemExit(f"Finals count {by_league.get('Finals')}")
+    if by_league.get("Tour1000") != EXPECTED["Tour1000"]:
+        raise SystemExit(f"Tour1000 count {by_league.get('Tour1000')}")
+    atp = sum(1 for t in teams if "AtpMasters1000" in t.get("filterTags", []))
+    wta = sum(1 for t in teams if "Wta1000" in t.get("filterTags", []))
+    if atp != EXPECTED["AtpMasters1000"]:
+        raise SystemExit(f"AtpMasters1000 slots {atp}")
+    if wta != EXPECTED["Wta1000"]:
+        raise SystemExit(f"Wta1000 slots {wta}")
     if len(teams) != EXPECTED["total"]:
         raise SystemExit(f"expected {EXPECTED['total']} tournaments, got {len(teams)}")
     if len(stadiums) != EXPECTED["venues"]:
@@ -100,7 +121,7 @@ def validate_payload(payload):
     assert_required_fields(
         teams,
         stadiums,
-        ["id", "league", "name", "nameZh", "stadiumId", "surface", "eventEnd"],
+        ["id", "league", "name", "nameZh", "stadiumId", "surface", "eventStart", "eventEnd"],
         [
             "id",
             "name",
@@ -118,6 +139,9 @@ def validate_payload(payload):
             "sourceUrl",
         ],
     )
+    for team in teams:
+        if not team.get("eventStart") or not team.get("eventEnd"):
+            raise SystemExit(f"tournament {team['id']} missing event dates")
     assert_no_trailing_paren_name(stadiums)
     assert_sport_zh_tw(teams, stadiums)
     assert_intro_opened_match(stadiums)
