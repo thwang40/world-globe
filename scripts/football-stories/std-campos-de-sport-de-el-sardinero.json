@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-campos-de-sport-de-el-sardinero",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero_%281988%29",
+    "https://en.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero"
+  ],
+  "claims": [
+    {
+      "text": "The original Campos de Sport opened in February 1913 at the official presentation of Racing and passed to the city in 1984.",
+      "url": "https://es.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero_%281988%29"
+    },
+    {
+      "text": "Its last match was a goalless draw with Granada on 15 May 1988, after which it was demolished and replaced by the present stadium next door.",
+      "url": "https://es.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero_%281988%29"
+    },
+    {
+      "text": "The new municipal stadium was built on land next to the old one and kept the same name.",
+      "url": "https://es.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero_%281988%29"
+    },
+    {
+      "text": "It is the largest stadium in Cantabria, and the complex is named for the El Sardinero area.",
+      "url": "https://es.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero_%281988%29"
+    },
+    {
+      "text": "The club bought the old ground in the 1952–53 season for three and a half million pesetas.",
+      "url": "https://es.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero_%281988%29"
+    },
+    {
+      "text": "A commemorative plaque in what is now Mesones park marks where it stood.",
+      "url": "https://es.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero_%281988%29"
+    },
+    {
+      "text": "Racing Santander have used the present stadium since 1988, continuing a connection with El Sardinero that goes back more than a century.",
+      "url": "https://en.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero"
+    },
+    {
+      "text": "The stadium is in the El Sardinero district of Santander, on Spain’s northern coast.",
+      "url": "https://en.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero"
+    },
+    {
+      "text": "Sea weather can be damp, so come prepared for rain.",
+      "url": "https://en.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The original Campos de Sport opened in February 1913 at the official presentation of Racing and passed to the city in 1984. Its last match was a goalless draw with Granada on 15 May 1988, after which it was demolished and replaced by the present stadium next door.",
+      "zh": "初代 El Sardinero 球場於1913年2月 Racing 正式亮相時啟用，1984年轉歸市政府；1988年5月15日與格拉納達0比0的比賽是告別戰，之後拆除，由鄰地的現球場取代。"
+    },
+    "architecture": {
+      "en": "The new municipal stadium was built on land next to the old one and kept the same name. It is the largest stadium in Cantabria, and the complex is named for the El Sardinero area.",
+      "zh": "新的市立球場建於舊場旁的土地上並沿用原名，是坎塔布里亞地區最大的足球場，名稱源自所在的 El Sardinero 一帶。"
+    },
+    "moments": {
+      "en": "The club bought the old ground in the 1952–53 season for three and a half million pesetas. A commemorative plaque in what is now Mesones park marks where it stood.",
+      "zh": "球會曾在1952–53賽季以350萬比塞塔買下舊球場。如今在舊址改建的 Mesones 公園內，立有紀念牌標示原球場位置。"
+    },
+    "homeTeam": {
+      "en": "Racing Santander have used the present stadium since 1988, continuing a connection with El Sardinero that goes back more than a century.",
+      "zh": "桑坦德競賽自1988年起使用現球場，延續了球會與 El Sardinero 超過百年的淵源。"
+    },
+    "visiting": {
+      "en": "The stadium is in the El Sardinero district of Santander, on Spain’s northern coast. Sea weather can be damp, so come prepared for rain.",
+      "zh": "球場位於西班牙北部海港桑坦德的 El Sardinero 區。海洋性氣候潮濕多雨，建議攜帶雨具。"
+    }
+  }
+}

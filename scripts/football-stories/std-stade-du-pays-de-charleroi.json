@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-stade-du-pays-de-charleroi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi"
+  ],
+  "claims": [
+    {
+      "text": "The stadium replaced the old Mambourg ground for Euro 2000.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi"
+    },
+    {
+      "text": "The new name was confirmed before 25,000 spectators at an inaugural match against Metz on 24 May 1999.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi"
+    },
+    {
+      "text": "Built for 30,000 at the tournament, it was later cut to 25,000 and in 2013 to 15,000, when new roofs went over three stands.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi"
+    },
+    {
+      "text": "Charleroi staged group matches of Euro 2000, a moment when the city appeared on an international football stage.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi"
+    },
+    {
+      "text": "Sporting Charleroi play here, although the club has discussed moving to a new stadium on the city’s edge.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi"
+    },
+    {
+      "text": "The stadium is in Charleroi, a city in Wallonia south of Brussels.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi"
+    },
+    {
+      "text": "It is a straightforward trip from the capital.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium replaced the old Mambourg ground for Euro 2000. The new name was confirmed before 25,000 spectators at an inaugural match against Metz on 24 May 1999.",
+      "zh": "球場為2000年歐洲盃取代舊 Mambourg 場；1999年5月24日對梅斯的揭幕賽在2.5萬人前正式啟用新名。"
+    },
+    "architecture": {
+      "en": "Built for 30,000 at the tournament, it was later cut to 25,000 and in 2013 to 15,000, when new roofs went over three stands.",
+      "zh": "歐洲盃期間可容納3萬人，其後縮至2.5萬，2013年再縮至1.5萬，三面看臺加蓋新頂。"
+    },
+    "moments": {
+      "en": "Charleroi staged group matches of Euro 2000, a moment when the city appeared on an international football stage.",
+      "zh": "2000年歐洲盃小組賽在此舉行，讓沙勒羅瓦登上國際足球舞臺，是城市的重要記憶。"
+    },
+    "homeTeam": {
+      "en": "Sporting Charleroi play here, although the club has discussed moving to a new stadium on the city’s edge.",
+      "zh": "沙勒羅瓦以此為主場，球會亦研議遷往市郊新球場，這座場館的未來仍待觀察。"
+    },
+    "visiting": {
+      "en": "The stadium is in Charleroi, a city in Wallonia south of Brussels. It is a straightforward trip from the capital.",
+      "zh": "球場位於布魯塞爾以南的瓦隆城市沙勒羅瓦，從首都前往相當方便。"
+    }
+  }
+}

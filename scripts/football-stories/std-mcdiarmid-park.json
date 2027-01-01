@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-mcdiarmid-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/McDiarmid_Park"
+  ],
+  "claims": [
+    {
+      "text": "St Johnstone have played here since it opened in 1989.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    },
+    {
+      "text": "Farmer Bruce McDiarmid donated sixteen acres of his land for the new stadium.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    },
+    {
+      "text": "The club was moved from its old site to the western edge of Perth at no cost to itself.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    },
+    {
+      "text": "The South Stand is named for former manager Willie Ormond.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    },
+    {
+      "text": "It hosted a rugby international between Scotland and Japan in 2004 and has staged the Scottish Challenge Cup final nine times.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    },
+    {
+      "text": "Its all-seated stands hold 10,696.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    },
+    {
+      "text": "St Johnstone play their home matches here, and the ground’s central location makes it a popular neutral venue.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    },
+    {
+      "text": "The stadium is on the western edge of Perth, in central Scotland.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    },
+    {
+      "text": "Plan the trip to Perth rather than to Edinburgh or Glasgow.",
+      "url": "https://en.wikipedia.org/wiki/McDiarmid_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "St Johnstone have played here since it opened in 1989. Farmer Bruce McDiarmid donated sixteen acres of his land for the new stadium.",
+      "zh": "聖約翰斯通自1989年啟用起在此作賽；農場主人 Bruce McDiarmid 捐出16英畝土地建場。"
+    },
+    "architecture": {
+      "en": "The club was moved from its old site to the western edge of Perth at no cost to itself. The South Stand is named for former manager Willie Ormond.",
+      "zh": "球會無須自付費用便遷至珀斯西緣；南看臺紀念後來執掌蘇格蘭國家隊的名帥 Willie Ormond。"
+    },
+    "moments": {
+      "en": "It hosted a rugby international between Scotland and Japan in 2004 and has staged the Scottish Challenge Cup final nine times. Its all-seated stands hold 10,696.",
+      "zh": "2004年蘇格蘭對日本的橄欖球國際賽在此舉行；蘇格蘭挑戰盃決賽也曾九度落戶本場。全座位看臺可容納10,696人。"
+    },
+    "homeTeam": {
+      "en": "St Johnstone play their home matches here, and the ground’s central location makes it a popular neutral venue.",
+      "zh": "聖約翰斯通以此為主場；位置適中，也讓它成為受歡迎的中立決賽場地。"
+    },
+    "visiting": {
+      "en": "The stadium is on the western edge of Perth, in central Scotland. Plan the trip to Perth rather than to Edinburgh or Glasgow.",
+      "zh": "球場位於蘇格蘭中部珀斯市西緣，觀賽請以珀斯為目的地安排行程。"
+    }
+  }
+}

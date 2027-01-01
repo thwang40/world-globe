@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-fortuna-sittard-stadion",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Fortuna_Sittard_Stadion",
+    "https://en.wikipedia.org/wiki/Fortuna_Sittard_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "The stadium succeeded De Baandert and opened on 14 November 1999 with a 1–1 friendly against Schalke 04.",
+      "url": "https://nl.wikipedia.org/wiki/Fortuna_Sittard_Stadion"
+    },
+    {
+      "text": "The old floodlight masts were renovated and moved across.",
+      "url": "https://nl.wikipedia.org/wiki/Fortuna_Sittard_Stadion"
+    },
+    {
+      "text": "Built on an industrial estate, it has an 800-space multi-storey car park beneath it, and a 2013 project added a sports centre, hotel and supermarket.",
+      "url": "https://en.wikipedia.org/wiki/Fortuna_Sittard_Stadion"
+    },
+    {
+      "text": "The club lost ownership during financial difficulties before a group of investors bought the stadium back in 2017.",
+      "url": "https://nl.wikipedia.org/wiki/Fortuna_Sittard_Stadion"
+    },
+    {
+      "text": "Sponsor names have changed several times.",
+      "url": "https://nl.wikipedia.org/wiki/Fortuna_Sittard_Stadion"
+    },
+    {
+      "text": "Fortuna Sittard play their home matches here, in the Limburg city of Sittard.",
+      "url": "https://en.wikipedia.org/wiki/Fortuna_Sittard_Stadion"
+    },
+    {
+      "text": "The stadium is on the Milaanstraat in Sittard, with parking under and beside the ground.",
+      "url": "https://en.wikipedia.org/wiki/Fortuna_Sittard_Stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium succeeded De Baandert and opened on 14 November 1999 with a 1–1 friendly against Schalke 04. The old floodlight masts were renovated and moved across.",
+      "zh": "球場接替 De Baandert，1999年11月14日以1比1戰平沙爾克04啟用；舊場照明燈柱翻新後移至新場沿用。"
+    },
+    "architecture": {
+      "en": "Built on an industrial estate, it has an 800-space multi-storey car park beneath it, and a 2013 project added a sports centre, hotel and supermarket.",
+      "zh": "建於工業區土地上，下方有800車位立體停車場；2013年起擴建體育中心、飯店與超市。"
+    },
+    "moments": {
+      "en": "The club lost ownership during financial difficulties before a group of investors bought the stadium back in 2017. Sponsor names have changed several times.",
+      "zh": "球會財務困難期間一度失去球場產權，2017年一群投資人將其買回；冠名也幾度更換。"
+    },
+    "homeTeam": {
+      "en": "Fortuna Sittard play their home matches here, in the Limburg city of Sittard.",
+      "zh": "幸運薛達在林堡省城市錫塔德的這座球場主場作賽，是當地足球文化的中心。"
+    },
+    "visiting": {
+      "en": "The stadium is on the Milaanstraat in Sittard, with parking under and beside the ground.",
+      "zh": "球場位於錫塔德的 Milaanstraat，球場下方與周邊設有停車場，開車前往方便。"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-portman-road",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Portman_Road"
+  ],
+  "claims": [
+    {
+      "text": "Ipswich Town moved to Portman Road in 1884 and have stayed ever since.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    },
+    {
+      "text": "The four stands were converted to all-seating in the early 1990s following the Taylor Report.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    },
+    {
+      "text": "The Sir Alf Ramsey Stand and West Stand flank the corner tunnel from which players emerge.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    },
+    {
+      "text": "The south stand’s old name came from the Churchman brothers, whose tobacco works was built alongside in 1901.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    },
+    {
+      "text": "The highest attendance was 38,010, for an FA Cup tie with Leeds United in March 1975.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    },
+    {
+      "text": "England played a senior friendly against Croatia here in 2003.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    },
+    {
+      "text": "Ipswich Town’s long tenancy is the thread running through the ground’s history, which also includes athletics meetings, international hockey, concerts and religious gatherings.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    },
+    {
+      "text": "Portman Road is in Ipswich, Suffolk, and gives the ground its name.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    },
+    {
+      "text": "Follow the stand and gate details on your ticket, as entrances are spread around the four sides.",
+      "url": "https://en.wikipedia.org/wiki/Portman_Road"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Ipswich Town moved to Portman Road in 1884 and have stayed ever since. The four stands were converted to all-seating in the early 1990s following the Taylor Report.",
+      "zh": "伊普斯威奇於1884年遷至樸文路並沿用至今。依照《泰勒報告》的建議，四座看臺在1990年代初全部改為座席。"
+    },
+    "architecture": {
+      "en": "The Sir Alf Ramsey Stand and West Stand flank the corner tunnel from which players emerge. The south stand’s old name came from the Churchman brothers, whose tobacco works was built alongside in 1901.",
+      "zh": "球員通道設在 Sir Alf Ramsey 看臺與西看臺之間的角落。南看臺舊名源自 Churchman 兄弟，他們1901年在球場南側興建了菸草加工廠。"
+    },
+    "moments": {
+      "en": "The highest attendance was 38,010, for an FA Cup tie with Leeds United in March 1975. England played a senior friendly against Croatia here in 2003.",
+      "zh": "最高觀眾紀錄是1975年3月足總盃對利茲聯的38,010人。2003年，英格蘭成年代表隊也在此與克羅埃西亞進行友誼賽。"
+    },
+    "homeTeam": {
+      "en": "Ipswich Town’s long tenancy is the thread running through the ground’s history, which also includes athletics meetings, international hockey, concerts and religious gatherings.",
+      "zh": "伊普斯威奇的長年駐守是球場歷史的主軸；此外這裡也辦過田徑賽、國際曲棍球賽、演唱會與宗教集會。"
+    },
+    "visiting": {
+      "en": "Portman Road is in Ipswich, Suffolk, and gives the ground its name. Follow the stand and gate details on your ticket, as entrances are spread around the four sides.",
+      "zh": "球場位於薩福克郡伊普斯威奇的 Portman Road，球場即以街道命名。四面看臺入口分散，請依門票標示的看臺與閘門入場。"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-villa-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Villa_Park"
+  ],
+  "claims": [
+    {
+      "text": "Aston Villa moved into the Aston Lower Grounds in 1897, a sports ground within a Victorian amusement park in the former grounds of Aston Hall.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "The ground has been the club’s home ever since and has been redeveloped in stages.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "Today’s layout consists of the Holte End, the Trinity Road Stand, the North Stand and the Doug Ellis Stand.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "In December 2025 the club opened a commercial and entertainment venue behind the North Stand.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "Villa Park has staged 55 FA Cup semi-finals, more than any other ground.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "It held the last ever Cup Winners’ Cup final in 1999, and its England internationals stretch from 1899 to 2025.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "Aston Villa’s tenancy makes this one of the long-standing homes in English football.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "The Holte End is the best-known of the four stands and gives the ground much of its character.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "The stadium is in Aston, Birmingham, less than a mile from both Witton and Aston railway stations.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    },
+    {
+      "text": "Either station leaves a manageable walk to the turnstiles.",
+      "url": "https://en.wikipedia.org/wiki/Villa_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Aston Villa moved into the Aston Lower Grounds in 1897, a sports ground within a Victorian amusement park in the former grounds of Aston Hall. The ground has been the club’s home ever since and has been redeveloped in stages.",
+      "zh": "阿斯頓維拉於1897年遷入 Aston Lower Grounds，該地原是阿斯頓府邸園區內一處維多利亞時代遊樂園的運動場。此後維拉公園一直是球會主場，並歷經多次分期改建。"
+    },
+    "architecture": {
+      "en": "Today’s layout consists of the Holte End, the Trinity Road Stand, the North Stand and the Doug Ellis Stand. In December 2025 the club opened a commercial and entertainment venue behind the North Stand.",
+      "zh": "現今格局由 Holte End、Trinity Road、北看臺與 Doug Ellis 四座看臺組成。2025年12月，球會在北看臺後方啟用一處商業娛樂場館，讓球場周邊在非比賽日也有活動。"
+    },
+    "moments": {
+      "en": "Villa Park has staged 55 FA Cup semi-finals, more than any other ground. It held the last ever Cup Winners’ Cup final in 1999, and its England internationals stretch from 1899 to 2025.",
+      "zh": "維拉公園舉辦過55場足總盃準決賽，次數居各球場之冠。1999年最後一屆歐洲盃賽冠軍盃決賽在此舉行，英格蘭代表隊在這裡的出賽紀錄更橫跨1899年至2025年。"
+    },
+    "homeTeam": {
+      "en": "Aston Villa’s tenancy makes this one of the long-standing homes in English football. The Holte End is the best-known of the four stands and gives the ground much of its character.",
+      "zh": "阿斯頓維拉在此落腳超過一個世紀，是英格蘭足壇歷史悠久的主場之一。四座看臺中以 Holte End 最為知名，是球場性格的代表。"
+    },
+    "visiting": {
+      "en": "The stadium is in Aston, Birmingham, less than a mile from both Witton and Aston railway stations. Either station leaves a manageable walk to the turnstiles.",
+      "zh": "球場位於伯明翰的阿斯頓區，距 Witton 與 Aston 兩座火車站都不到1.6公里，下車後步行即可抵達入場閘口。"
+    }
+  }
+}

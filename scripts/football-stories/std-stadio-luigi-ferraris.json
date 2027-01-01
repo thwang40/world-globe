@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-stadio-luigi-ferraris",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+  ],
+  "claims": [
+    {
+      "text": "Known as Marassi after its neighbourhood, the ground opened in 1911 and is Italy’s oldest stadium still in use.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    },
+    {
+      "text": "It honours Luigi Ferraris, a footballer and engineer who died in the First World War.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    },
+    {
+      "text": "It was dismantled and rebuilt before the 1990 World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    },
+    {
+      "text": "The rebuilt stands are still compared with English grounds, including Anfield’s Kop, for their atmosphere.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    },
+    {
+      "text": "It hosted Spain against Brazil at the 1934 World Cup and four matches in 1990.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    },
+    {
+      "text": "The highest crowd was 60,000 for Italy against Portugal on 27 February 1949.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    },
+    {
+      "text": "Genoa share the ground with city rivals Sampdoria, so the Genoa derby is played under one roof with two sets of supporters.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    },
+    {
+      "text": "The stadium is in the Marassi district of Genoa.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    },
+    {
+      "text": "Streets around it are densely built, so use public transport and arrive early on derby days.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Known as Marassi after its neighbourhood, the ground opened in 1911 and is Italy’s oldest stadium still in use. It honours Luigi Ferraris, a footballer and engineer who died in the First World War.",
+      "zh": "因所在社區又稱 Marassi，球場1911年啟用，是義大利現役最古老的體育場；名稱紀念在一戰中陣亡的球員兼工程師路易吉·費拉里斯。"
+    },
+    "architecture": {
+      "en": "It was dismantled and rebuilt before the 1990 World Cup. The rebuilt stands are still compared with English grounds, including Anfield’s Kop, for their atmosphere.",
+      "zh": "1990年世界盃前全面拆除重建。新看臺緊貼場邊，氣氛常被拿來與英格蘭球場相比，甚至與安菲爾德的 Kop 看臺相提並論。"
+    },
+    "moments": {
+      "en": "It hosted Spain against Brazil at the 1934 World Cup and four matches in 1990. The highest crowd was 60,000 for Italy against Portugal on 27 February 1949.",
+      "zh": "1934年世界盃西班牙對巴西在此舉行，1990年又承辦四場賽事；1949年2月27日義大利對葡萄牙湧入6萬人，創下紀錄。"
+    },
+    "homeTeam": {
+      "en": "Genoa share the ground with city rivals Sampdoria, so the Genoa derby is played under one roof with two sets of supporters.",
+      "zh": "熱那亞與同城宿敵桑普多利亞共用球場，熱那亞德比就在同一屋簷下、兩派球迷對峙中上演。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Marassi district of Genoa. Streets around it are densely built, so use public transport and arrive early on derby days.",
+      "zh": "球場位於熱那亞的 Marassi 區，周邊街道密集，德比日宜搭大眾運輸並提早到場。"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-anoeta-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Anoeta was inaugurated in 1993 at the sports complex of the same name, originally with an athletics track that supporters never warmed to.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    },
+    {
+      "text": "Redevelopment later removed the track and enlarged the stadium in stages.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    },
+    {
+      "text": "The long-planned conversion reached a milestone in September 2019, when all seats were first in place.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    },
+    {
+      "text": "The stadium has carried the sponsored title Reale Arena.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    },
+    {
+      "text": "The first match with the completed seating was against Atlético Madrid on 14 September 2019.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    },
+    {
+      "text": "The city was a potential 2030 World Cup host but withdrew from consideration in December 2026.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    },
+    {
+      "text": "Real Sociedad play their home matches here, and the removal of the running track brought their supporters much closer to the action.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    },
+    {
+      "text": "The stadium is part of the Anoeta Sports Complex in San Sebastián, in the Basque Country.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    },
+    {
+      "text": "Look for your gate within the wider complex.",
+      "url": "https://en.wikipedia.org/wiki/Anoeta_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Anoeta was inaugurated in 1993 at the sports complex of the same name, originally with an athletics track that supporters never warmed to. Redevelopment later removed the track and enlarged the stadium in stages.",
+      "zh": "阿諾埃塔球場於1993年在同名運動園區啟用，原本設有球迷一直不喜歡的田徑跑道。其後的改建工程分階段移除跑道並擴大容量。"
+    },
+    "architecture": {
+      "en": "The long-planned conversion reached a milestone in September 2019, when all seats were first in place. The stadium has carried the sponsored title Reale Arena.",
+      "zh": "規劃多年的改造在2019年9月達到里程碑，全部座位首次到位。球場曾以贊助名稱 Reale Arena 對外使用。"
+    },
+    "moments": {
+      "en": "The first match with the completed seating was against Atlético Madrid on 14 September 2019. The city was a potential 2030 World Cup host but withdrew from consideration in December 2026.",
+      "zh": "座席完工後的首場比賽是2019年9月14日對馬德里競技。聖塞瓦斯蒂安原為2030年世界盃候選城市，但在2026年12月退出。"
+    },
+    "homeTeam": {
+      "en": "Real Sociedad play their home matches here, and the removal of the running track brought their supporters much closer to the action.",
+      "zh": "皇家蘇斯達以此為主場。跑道拆除後，看臺與草皮的距離大為拉近，球迷的觀賽體驗明顯改善。"
+    },
+    "visiting": {
+      "en": "The stadium is part of the Anoeta Sports Complex in San Sebastián, in the Basque Country. Look for your gate within the wider complex.",
+      "zh": "球場是巴斯克城市聖塞瓦斯蒂安 Anoeta 運動園區的一部分。園區內場館不只一座，請依指標尋找足球場閘門。"
+    }
+  }
+}

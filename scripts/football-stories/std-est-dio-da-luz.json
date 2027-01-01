@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-est-dio-da-luz",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+  ],
+  "claims": [
+    {
+      "text": "The present stadium opened on 25 October 2003 with a friendly against Nacional of Uruguay, replacing the old Estádio da Luz, which held 120,000 between 1985 and 1994.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    },
+    {
+      "text": "Damon Lavelle of HOK Sport, now Populous, designed it around light and transparency.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    },
+    {
+      "text": "Construction cost €160 million, partly supported by the government for Euro 2004.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    },
+    {
+      "text": "It staged the Euro 2004 final and the Champions League finals of 2014 and 2020, making it one of Europe’s most significant recent venues.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    },
+    {
+      "text": "Benfica own the stadium and play their home games there.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    },
+    {
+      "text": "Both old and new grounds share the popular name “Stadium of Light”.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    },
+    {
+      "text": "The stadium is in Lisbon and is officially named Estádio do Sport Lisboa e Benfica.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    },
+    {
+      "text": "Look for either name on travel information.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The present stadium opened on 25 October 2003 with a friendly against Nacional of Uruguay, replacing the old Estádio da Luz, which held 120,000 between 1985 and 1994.",
+      "zh": "現球場於2003年10月25日以對烏拉圭 Nacional 的友誼賽啟用，取代舊光明球場；舊場在1985至1994年間可容納12萬人。"
+    },
+    "architecture": {
+      "en": "Damon Lavelle of HOK Sport, now Populous, designed it around light and transparency. Construction cost €160 million, partly supported by the government for Euro 2004.",
+      "zh": "由 HOK Sport（今 Populous）建築師 Damon Lavelle 以「光線與通透」為主題設計，造價1.6億歐元，其中部分由政府為2004年歐洲盃補助。"
+    },
+    "moments": {
+      "en": "It staged the Euro 2004 final and the Champions League finals of 2014 and 2020, making it one of Europe’s most significant recent venues.",
+      "zh": "這裡舉辦過2004年歐洲盃決賽，以及2014年與2020年歐冠決賽，是近二十年歐洲最重要的大賽場地之一。"
+    },
+    "homeTeam": {
+      "en": "Benfica own the stadium and play their home games there. Both old and new grounds share the popular name “Stadium of Light”.",
+      "zh": "本菲卡擁有並使用這座球場。新舊兩座球場都被大家稱作「光明球場」（Estádio da Luz）。"
+    },
+    "visiting": {
+      "en": "The stadium is in Lisbon and is officially named Estádio do Sport Lisboa e Benfica. Look for either name on travel information.",
+      "zh": "球場位於里斯本，正式名稱為「里斯本與本菲卡體育場」，查詢交通時兩種名稱都可能出現。"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-stade-pierre-mauroy",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Pierre-Mauroy"
+  ],
+  "claims": [
+    {
+      "text": "Opened in August 2012 as the Grand Stade Lille Métropole, the arena was renamed on 21 June 2013 after former mayor and prime minister Pierre Mauroy died.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Pierre-Mauroy"
+    },
+    {
+      "text": "Eiffage built it with a retractable roof, and part of the venue can be reconfigured into an enclosed arena for indoor sport and concerts.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Pierre-Mauroy"
+    },
+    {
+      "text": "It hosted matches at UEFA Euro 2016 and the 2023 Rugby World Cup, and is among France’s largest sports stadiums.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Pierre-Mauroy"
+    },
+    {
+      "text": "Lille’s professional football club plays here under the sponsored name Decathlon Arena – Stade Pierre-Mauroy.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Pierre-Mauroy"
+    },
+    {
+      "text": "The stadium is in Villeneuve-d’Ascq in the Lille metropolis, served by access works that included metro and road links.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Pierre-Mauroy"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Opened in August 2012 as the Grand Stade Lille Métropole, the arena was renamed on 21 June 2013 after former mayor and prime minister Pierre Mauroy died.",
+      "zh": "球場2012年8月以「里爾都會大球場」之名啟用，2013年6月21日為紀念去世的前市長兼總理皮埃爾·莫魯瓦而改名。"
+    },
+    "architecture": {
+      "en": "Eiffage built it with a retractable roof, and part of the venue can be reconfigured into an enclosed arena for indoor sport and concerts.",
+      "zh": "由 Eiffage 承建，配備可開合屋頂，部分空間可變換成室內競技場，供室內賽事與演唱會使用。"
+    },
+    "moments": {
+      "en": "It hosted matches at UEFA Euro 2016 and the 2023 Rugby World Cup, and is among France’s largest sports stadiums.",
+      "zh": "這裡舉辦過2016年歐洲國家盃與2023年橄欖球世界盃賽事，是法國規模最大的體育場之一。"
+    },
+    "homeTeam": {
+      "en": "Lille’s professional football club plays here under the sponsored name Decathlon Arena – Stade Pierre-Mauroy.",
+      "zh": "里爾足球俱樂部以此為主場，球場目前依贊助協議稱為 Decathlon Arena – Stade Pierre-Mauroy。"
+    },
+    "visiting": {
+      "en": "The stadium is in Villeneuve-d’Ascq in the Lille metropolis, served by access works that included metro and road links.",
+      "zh": "球場位於里爾都會區的阿斯克新城，興建時一併整建地鐵與公路聯外設施。"
+    }
+  }
+}

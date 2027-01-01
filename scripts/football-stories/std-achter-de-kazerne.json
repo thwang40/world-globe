@@ -1,0 +1,55 @@
+{
+  "stadiumId": "std-achter-de-kazerne",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Stadion_Achter_de_Kazerne",
+    "https://en.wikipedia.org/wiki/Achter_de_Kazerne"
+  ],
+  "claims": [
+    {
+      "text": "KV Mechelen have played here since 27 August 1911, after chairman Francis Dessain bought the land.",
+      "url": "https://nl.wikipedia.org/wiki/Stadion_Achter_de_Kazerne"
+    },
+    {
+      "text": "The name means “behind the barracks”, which once stood beside it.",
+      "url": "https://nl.wikipedia.org/wiki/Stadion_Achter_de_Kazerne"
+    },
+    {
+      "text": "A major reconstruction began in 2015 and finished in 2020, transforming a ground that started with a chalet and small wooden stands.",
+      "url": "https://en.wikipedia.org/wiki/Achter_de_Kazerne"
+    },
+    {
+      "text": "The stadium was Belgium’s first with a commercial name, Scarletstadion, and later carried the Veolia, Argos and AFAS brands.",
+      "url": "https://en.wikipedia.org/wiki/Achter_de_Kazerne"
+    },
+    {
+      "text": "KV Mechelen are the resident club, and their long continuity on this site is rare in modern football.",
+      "url": "https://en.wikipedia.org/wiki/Achter_de_Kazerne"
+    },
+    {
+      "text": "The stadium is in Mechelen, between Antwerp and Brussels, so it works well as a short rail trip.",
+      "url": "https://en.wikipedia.org/wiki/Achter_de_Kazerne"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "KV Mechelen have played here since 27 August 1911, after chairman Francis Dessain bought the land. The name means “behind the barracks”, which once stood beside it.",
+      "zh": "梅赫倫自1911年8月27日起在此比賽，土地由會長 Francis Dessain 購入；名稱意為「軍營後方」。"
+    },
+    "architecture": {
+      "en": "A major reconstruction began in 2015 and finished in 2020, transforming a ground that started with a chalet and small wooden stands.",
+      "zh": "2015年展開大規模重建、2020年完工，讓最初只有小木屋與木看臺的場地徹底改頭換面。"
+    },
+    "moments": {
+      "en": "The stadium was Belgium’s first with a commercial name, Scarletstadion, and later carried the Veolia, Argos and AFAS brands.",
+      "zh": "它是比利時首座冠商業名稱的球場（Scarlet），其後又冠過 Veolia、Argos 與 AFAS。"
+    },
+    "homeTeam": {
+      "en": "KV Mechelen are the resident club, and their long continuity on this site is rare in modern football.",
+      "zh": "皇家梅赫倫是常駐球隊，百餘年來不離舊地，在現代足壇相當難得。"
+    },
+    "visiting": {
+      "en": "The stadium is in Mechelen, between Antwerp and Brussels, so it works well as a short rail trip.",
+      "zh": "球場位於安特衛普與布魯塞爾之間的梅赫倫，搭火車短程旅行即可抵達。"
+    }
+  }
+}

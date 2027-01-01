@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-bosuilstadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bosuilstadion"
+  ],
+  "claims": [
+    {
+      "text": "Royal Antwerp have played at the Bosuil since it opened in 1923.",
+      "url": "https://en.wikipedia.org/wiki/Bosuilstadion"
+    },
+    {
+      "text": "In May 2025 the club demolished the long-disused east stand as the next step of a phased redevelopment.",
+      "url": "https://en.wikipedia.org/wiki/Bosuilstadion"
+    },
+    {
+      "text": "The west and south stands have already been rebuilt from scratch, and the club intends to reconstruct the north stand as well.",
+      "url": "https://en.wikipedia.org/wiki/Bosuilstadion"
+    },
+    {
+      "text": "It hosted the 1964 Cup Winners’ Cup final replay won by Sporting of Portugal and a Euro 1972 semi-final between Belgium and West Germany.",
+      "url": "https://en.wikipedia.org/wiki/Bosuilstadion"
+    },
+    {
+      "text": "Royal Antwerp play here, in a stadium where many Belgium friendlies, often against the Netherlands, were once staged.",
+      "url": "https://en.wikipedia.org/wiki/Bosuilstadion"
+    },
+    {
+      "text": "The stadium is in the Deurne district of Antwerp, away from the historic centre.",
+      "url": "https://en.wikipedia.org/wiki/Bosuilstadion"
+    },
+    {
+      "text": "Allow for a short journey out.",
+      "url": "https://en.wikipedia.org/wiki/Bosuilstadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Royal Antwerp have played at the Bosuil since it opened in 1923. In May 2025 the club demolished the long-disused east stand as the next step of a phased redevelopment.",
+      "zh": "皇家安特衛普自1923年啟用起就以 Bosuil 為家。2025年5月拆除長期停用的東看臺，推進分期改建。"
+    },
+    "architecture": {
+      "en": "The west and south stands have already been rebuilt from scratch, and the club intends to reconstruct the north stand as well.",
+      "zh": "西看臺與南看臺已從零重建，球會並計畫翻新北看臺，老球場正一步步脫胎換骨。"
+    },
+    "moments": {
+      "en": "It hosted the 1964 Cup Winners’ Cup final replay won by Sporting of Portugal and a Euro 1972 semi-final between Belgium and West Germany.",
+      "zh": "1964年歐洲盃賽冠軍盃決賽重賽由里斯本競技在此奪冠；1972年歐洲盃比利時對西德準決賽亦在此。"
+    },
+    "homeTeam": {
+      "en": "Royal Antwerp play here, in a stadium where many Belgium friendlies, often against the Netherlands, were once staged.",
+      "zh": "皇家安特衛普以此為主場；昔日比利時與荷蘭的多場友誼賽也在這裡上演。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Deurne district of Antwerp, away from the historic centre. Allow for a short journey out.",
+      "zh": "球場位於安特衛普市的 Deurne 區，離舊城區有段距離，請預留路程時間。"
+    }
+  }
+}

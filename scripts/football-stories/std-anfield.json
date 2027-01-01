@@ -1,0 +1,72 @@
+{
+  "stadiumId": "std-anfield",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Anfield",
+    "https://www.liverpoolfc.com/news/new-anfield-capacity-confirmed-ahead-2024-25",
+    "https://www.liverpoolfc.com/en-us/news/anfield-road-stand-expansion-confirmed-0"
+  ],
+  "claims": [
+    {
+      "text": "First match 28 September 1884, Everton 5–0 Earlestown",
+      "url": "https://en.wikipedia.org/wiki/Anfield"
+    },
+    {
+      "text": "Everton left for Goodison Park in 1892 after a dispute with John Houlding, who then formed Liverpool FC",
+      "url": "https://en.wikipedia.org/wiki/Anfield"
+    },
+    {
+      "text": "Kop redesigned in 1928; flagpole is a topmast from SS Great Eastern",
+      "url": "https://en.wikipedia.org/wiki/Anfield"
+    },
+    {
+      "text": "Record crowd 61,905 v Wolverhampton Wanderers, FA Cup, 2 February 1952",
+      "url": "https://www.liverpoolfc.com/news/new-anfield-capacity-confirmed-ahead-2024-25"
+    },
+    {
+      "text": "Anfield Road Stand expansion added about 7,000 seats above the retained lower tier",
+      "url": "https://www.liverpoolfc.com/en-us/news/anfield-road-stand-expansion-confirmed-0"
+    },
+    {
+      "text": "Main Stand third tier ready for 9 September 2016, a 4–1 win over Leicester City",
+      "url": "https://en.wikipedia.org/wiki/Anfield"
+    },
+    {
+      "text": "Shankly Gates, Paisley Gateway, statues of both managers and the Hillsborough memorial are at the ground",
+      "url": "https://en.wikipedia.org/wiki/Anfield"
+    },
+    {
+      "text": "The Kop is the most renowned stand; it was claimed its crowd could suck the ball into the goal",
+      "url": "https://en.wikipedia.org/wiki/Anfield"
+    },
+    {
+      "text": "Liverpool's unbeaten home league run lasted 68 games from April 2017 to January 2021",
+      "url": "https://en.wikipedia.org/wiki/Anfield"
+    },
+    {
+      "text": "About 2 miles from Liverpool Lime Street; Soccerbus links Sandhills station; no supporter parking",
+      "url": "https://en.wikipedia.org/wiki/Anfield"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Anfield’s first match was Everton’s 5–0 win over Earlestown on 28 September 1884. A dispute with landowner and club president John Houlding sent Everton to Goodison Park in 1892, and Houlding founded Liverpool FC to occupy the empty ground. Liverpool beat Rotherham Town 7–1 in their first match there that September.",
+      "zh": "安菲爾德的第一場比賽是1884年9月28日艾佛頓5比0擊敗 Earlestown。1892年艾佛頓因與地主兼會長約翰·霍爾丁的糾紛遷往古迪遜公園，霍爾丁隨即組建利物浦足球俱樂部進駐空出的球場。同年9月，利物浦在此的首戰以7比1大勝 Rotherham Town。"
+    },
+    "architecture": {
+      "en": "The Spion Kop, named after a Boer War battlefield and enlarged in 1928, is still the ground’s signature single-tier end, with a flagpole salvaged from the ship SS Great Eastern beside it. A third tier transformed the Main Stand in 2016. A 2024 upper tier at the Anfield Road End then took the stadium past 60,000 places while keeping its four separate stands.",
+      "zh": "得名於波耳戰爭戰場的 Spion Kop 看臺於1928年擴建，至今仍是球場最具代表性的單層看臺，旁邊的旗桿取自蒸汽船 SS Great Eastern 的桅杆。2016年主看臺增建第三層；安菲爾德路看臺的新上層於2024年完工，使球場在維持四面獨立看臺的格局下突破6萬人。"
+    },
+    "moments": {
+      "en": "The highest attendance is 61,905, recorded for an FA Cup tie with Wolverhampton Wanderers on 2 February 1952. Between April 2017 and January 2021 Liverpool went 68 home league games unbeaten. Such is the Kop’s reputation that it has been claimed its crowd could suck the ball into the goal.",
+      "zh": "最高觀眾紀錄是1952年2月2日足總盃對狼隊的61,905人。利物浦在2017年4月至2021年1月間創下主場聯賽68場不敗。Kop 看臺聲勢之盛，甚至流傳著「看臺上的球迷能把球吸進球門」的說法。"
+    },
+    "homeTeam": {
+      "en": "Liverpool have played at Anfield since 1892. The Shankly Gates and Paisley Gateway, statues of both managers and the memorial to the 97 people who died as a result of the Hillsborough disaster make the walk around the ground a history of the club. Liverpool chose to expand here under Fenway Sports Group rather than move to the proposed stadium in Stanley Park.",
+      "zh": "利物浦自1892年起以安菲爾德為家。香克利大門、佩斯利大門、兩位名帥的銅像，以及紀念希爾斯堡慘案97名罹難者的紀念碑，讓繞場一周就像走過一遍隊史。在 Fenway Sports Group 入主後，球會放棄了在史丹利公園另建新球場的方案，選擇原地擴建。"
+    },
+    "visiting": {
+      "en": "The ground is about two miles from Liverpool Lime Street station. Rail travellers can change at Sandhills on the Merseyrail Northern Line for the Soccerbus shuttle, while Kirkdale is the nearest station at roughly a mile away. There is no supporter parking at the stadium and surrounding streets are restricted to permit holders, so public transport is the sensible choice.",
+      "zh": "球場距利物浦 Lime Street 車站約3公里。搭火車的球迷可在 Merseyrail 北線的 Sandhills 站轉乘 Soccerbus 接駁車；最近的車站是約1.6公里外的 Kirkdale。球場不提供球迷停車位，周邊街道僅限持許可證居民停放，建議搭乘大眾運輸。"
+    }
+  }
+}

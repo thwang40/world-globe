@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-guldensporen-stadion",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Guldensporenstadion",
+    "https://en.wikipedia.org/wiki/Guldensporen_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "Soon after the Second World War Kortrijk replaced an old stand with a new stadium, relying on donations and volunteer labour.",
+      "url": "https://nl.wikipedia.org/wiki/Guldensporenstadion"
+    },
+    {
+      "text": "It was inaugurated on 17 August 1947.",
+      "url": "https://nl.wikipedia.org/wiki/Guldensporenstadion"
+    },
+    {
+      "text": "Architect Maurice Delahousse drew the plans and the Vanhee brothers built it in about fifteen months.",
+      "url": "https://nl.wikipedia.org/wiki/Guldensporenstadion"
+    },
+    {
+      "text": "Nearly 5,749 of its places are seats.",
+      "url": "https://nl.wikipedia.org/wiki/Guldensporenstadion"
+    },
+    {
+      "text": "The name recalls the Battle of the Golden Spurs, fought at Kortrijk in 1302, a landmark of Flemish history.",
+      "url": "https://en.wikipedia.org/wiki/Guldensporen_Stadion"
+    },
+    {
+      "text": "KV Kortrijk play here; promotion in 2008 prompted the capacity to rise from under 7,000.",
+      "url": "https://en.wikipedia.org/wiki/Guldensporen_Stadion"
+    },
+    {
+      "text": "The stadium is in Kortrijk in West Flanders, close to the French border.",
+      "url": "https://en.wikipedia.org/wiki/Guldensporen_Stadion"
+    },
+    {
+      "text": "It is a modest, walkable ground.",
+      "url": "https://en.wikipedia.org/wiki/Guldensporen_Stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Soon after the Second World War Kortrijk replaced an old stand with a new stadium, relying on donations and volunteer labour. It was inaugurated on 17 August 1947.",
+      "zh": "二戰後不久，科特賴克拆除舊看臺興建球場，靠捐款與志願勞動完成，1947年8月17日啟用。"
+    },
+    "architecture": {
+      "en": "Architect Maurice Delahousse drew the plans and the Vanhee brothers built it in about fifteen months. Nearly 5,749 of its places are seats.",
+      "zh": "建築師 Maurice Delahousse 設計、Vanhee 兄弟公司承造，工期約十五個月；約5,749席為座位。"
+    },
+    "moments": {
+      "en": "The name recalls the Battle of the Golden Spurs, fought at Kortrijk in 1302, a landmark of Flemish history.",
+      "zh": "球場名稱紀念1302年在科特賴克爆發的「金馬刺戰役」，那是佛蘭德歷史的重要里程碑。"
+    },
+    "homeTeam": {
+      "en": "KV Kortrijk play here; promotion in 2008 prompted the capacity to rise from under 7,000.",
+      "zh": "哥積克以此為主場；2008年升級頂級聯賽後，容量由不足7,000人擴增。"
+    },
+    "visiting": {
+      "en": "The stadium is in Kortrijk in West Flanders, close to the French border. It is a modest, walkable ground.",
+      "zh": "球場位於西佛蘭德省科特賴克、鄰近法國邊界，規模適中，觀賽輕鬆。"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-rams-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rams_Park"
+  ],
+  "claims": [
+    {
+      "text": "Part of the Ali Sami Yen Sports Complex named for Galatasaray’s founder, the stadium opened in 2011 in Seyrantepe and is branded Rams Park by sponsors.",
+      "url": "https://en.wikipedia.org/wiki/Rams_Park"
+    },
+    {
+      "text": "The all-seater bowl was the first in Turkey to meet the requirements the country set out in its bid for Euro 2016.",
+      "url": "https://en.wikipedia.org/wiki/Rams_Park"
+    },
+    {
+      "text": "On 18 March 2011 the crowd was recorded at 131.76 decibels, then a Guinness world record for a stadium roar that American football crowds later surpassed.",
+      "url": "https://en.wikipedia.org/wiki/Rams_Park"
+    },
+    {
+      "text": "Galatasaray play their home matches here, one of the best supported clubs in Turkish football.",
+      "url": "https://en.wikipedia.org/wiki/Rams_Park"
+    },
+    {
+      "text": "The stadium is in Seyrantepe in the Sarıyer district on the European side of Istanbul, reachable by metro.",
+      "url": "https://en.wikipedia.org/wiki/Rams_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Part of the Ali Sami Yen Sports Complex named for Galatasaray’s founder, the stadium opened in 2011 in Seyrantepe and is branded Rams Park by sponsors.",
+      "zh": "球場是以球會創辦人命名的 Ali Sami Yen 體育園區一部分，2011年在 Seyrantepe 啟用，冠名 Rams Park。"
+    },
+    "architecture": {
+      "en": "The all-seater bowl was the first in Turkey to meet the requirements the country set out in its bid for Euro 2016.",
+      "zh": "這座全座位球場是土耳其爭辦2016年歐洲盃時，首座符合賽事要求的球場。"
+    },
+    "moments": {
+      "en": "On 18 March 2011 the crowd was recorded at 131.76 decibels, then a Guinness world record for a stadium roar that American football crowds later surpassed.",
+      "zh": "2011年3月18日場內測得131.76分貝，一度是金氏世界紀錄認證的最響球場吼聲，其後由美式足球球迷超越。"
+    },
+    "homeTeam": {
+      "en": "Galatasaray play their home matches here, one of the best supported clubs in Turkish football.",
+      "zh": "加拉塔沙雷以此為主場，這支土耳其足壇的豪門擁有龐大的支持者群體。"
+    },
+    "visiting": {
+      "en": "The stadium is in Seyrantepe in the Sarıyer district on the European side of Istanbul, reachable by metro.",
+      "zh": "球場位於伊斯坦堡歐洲側 Sarıyer 區的 Seyrantepe，可搭地鐵前往。"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-parc-olympique-lyonnais",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+  ],
+  "claims": [
+    {
+      "text": "Jean-Michel Aulas announced plans in 2008 for a new stadium in Décines-Charpieu.",
+      "url": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+    },
+    {
+      "text": "Olympique Lyonnais moved there from the Stade de Gerland in January 2016, and it carries the Groupama sponsorship name.",
+      "url": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+    },
+    {
+      "text": "The project, first called OL Land, was planned on 50 hectares in the suburbs.",
+      "url": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+    },
+    {
+      "text": "The finished stadium is the third largest in France.",
+      "url": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+    },
+    {
+      "text": "It hosted six Euro 2016 matches, including Portugal’s semi-final win over Wales, plus the 2018 Europa League final, the 2019 Women’s World Cup and 2024 Olympic football.",
+      "url": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+    },
+    {
+      "text": "Olympique Lyonnais play their home games here, in a modern club-built arena.",
+      "url": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+    },
+    {
+      "text": "The stadium is in Décines-Charpieu in the Lyon metropolis, outside the city centre.",
+      "url": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+    },
+    {
+      "text": "Check the matchday shuttle and tram arrangements.",
+      "url": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Jean-Michel Aulas announced plans in 2008 for a new stadium in Décines-Charpieu. Olympique Lyonnais moved there from the Stade de Gerland in January 2016, and it carries the Groupama sponsorship name.",
+      "zh": "2008年奧拉斯宣布在 Décines-Charpieu 興建新球場；里昂於2016年1月自 Gerland 球場遷入，現以 Groupama 冠名。"
+    },
+    "architecture": {
+      "en": "The project, first called OL Land, was planned on 50 hectares in the suburbs. The finished stadium is the third largest in France.",
+      "zh": "原稱「OL Land」的開發計畫規劃在郊區50公頃土地上，完工後是法國第三大球場。"
+    },
+    "moments": {
+      "en": "It hosted six Euro 2016 matches, including Portugal’s semi-final win over Wales, plus the 2018 Europa League final, the 2019 Women’s World Cup and 2024 Olympic football.",
+      "zh": "2016年歐洲盃承辦六場賽事，含葡萄牙擊敗威爾斯的準決賽；另有2018年歐洲聯賽決賽、2019年女子世界盃與2024年奧運足球。"
+    },
+    "homeTeam": {
+      "en": "Olympique Lyonnais play their home games here, in a modern club-built arena.",
+      "zh": "里昂足球俱樂部以此為主場，這座由球會主導興建的現代化場館，也是球會營運版圖的核心。"
+    },
+    "visiting": {
+      "en": "The stadium is in Décines-Charpieu in the Lyon metropolis, outside the city centre. Check the matchday shuttle and tram arrangements.",
+      "zh": "球場位於里昂都會區的 Décines-Charpieu，不在市中心；出發前請查詢比賽日接駁與電車安排。"
+    }
+  }
+}

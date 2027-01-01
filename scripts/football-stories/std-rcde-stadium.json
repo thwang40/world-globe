@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-rcde-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/RCDE_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Espanyol’s own stadium took three years and about €60 million to build and was opened in August 2009.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    },
+    {
+      "text": "Club captain Daniel Jarque died days after the inaugural match, prompting calls to honour him in its name.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    },
+    {
+      "text": "The all-seater arena is also known as Estadi Cornellà-El Prat because it straddles the border between those two municipalities.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    },
+    {
+      "text": "It was named Venue of the Year at the 2010 Stadium Business Awards.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    },
+    {
+      "text": "The Black Eyed Peas played to 30,000 here in 2010, and on 7 June 2025 Andorra hosted England in a World Cup qualifier.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    },
+    {
+      "text": "It is among the candidate venues for 2030.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    },
+    {
+      "text": "RCD Espanyol own the stadium and play their league matches there, giving the club a permanent base on the edge of the Barcelona urban area.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    },
+    {
+      "text": "The ground is outside central Barcelona, in Cornellà de Llobregat beside El Prat.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    },
+    {
+      "text": "Do not confuse it with Camp Nou when planning a route.",
+      "url": "https://en.wikipedia.org/wiki/RCDE_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Espanyol’s own stadium took three years and about €60 million to build and was opened in August 2009. Club captain Daniel Jarque died days after the inaugural match, prompting calls to honour him in its name.",
+      "zh": "皇家西班牙人的自有球場耗時三年、花費約6,000萬歐元，2009年8月啟用。揭幕賽後數日隊長哈爾克（Daniel Jarque）猝逝，球迷與各界提議以他命名球場。"
+    },
+    "architecture": {
+      "en": "The all-seater arena is also known as Estadi Cornellà-El Prat because it straddles the border between those two municipalities. It was named Venue of the Year at the 2010 Stadium Business Awards.",
+      "zh": "這座全座位球場橫跨科內利亞與普拉特兩市交界，因此又稱 Estadi Cornellà-El Prat。2010年在都柏林舉行的 Stadium Business Awards 獲選年度場館。"
+    },
+    "moments": {
+      "en": "The Black Eyed Peas played to 30,000 here in 2010, and on 7 June 2025 Andorra hosted England in a World Cup qualifier. It is among the candidate venues for 2030.",
+      "zh": "2010年黑眼豆豆樂團在此舉辦3萬人演唱會；2025年6月7日，安道爾借用本場迎戰英格蘭踢世界盃資格賽。球場亦名列2030年世界盃候選場地。"
+    },
+    "homeTeam": {
+      "en": "RCD Espanyol own the stadium and play their league matches there, giving the club a permanent base on the edge of the Barcelona urban area.",
+      "zh": "皇家西班牙人擁有這座球場並在此出戰聯賽，讓球會在大巴塞隆納都會區邊緣擁有穩固的根據地。"
+    },
+    "visiting": {
+      "en": "The ground is outside central Barcelona, in Cornellà de Llobregat beside El Prat. Do not confuse it with Camp Nou when planning a route.",
+      "zh": "球場不在巴塞隆納市中心，而位於緊鄰普拉特的科內利亞德略布雷加特。規劃路線時，別與諾坎普球場混淆。"
+    }
+  }
+}

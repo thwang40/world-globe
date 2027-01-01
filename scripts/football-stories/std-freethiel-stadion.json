@@ -1,0 +1,54 @@
+{
+  "stadiumId": "std-freethiel-stadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Freethiel_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "The Freethiel takes its name from Frederik Thielemans, who owned a cycling track on Klapperstraat and let the new football club use it.",
+      "url": "https://en.wikipedia.org/wiki/Freethiel_Stadion"
+    },
+    {
+      "text": "The municipality of Beveren owns the multi-use ground and leaves its use and maintenance to the resident club.",
+      "url": "https://en.wikipedia.org/wiki/Freethiel_Stadion"
+    },
+    {
+      "text": "When KSK Beveren withdrew their men’s team in 2010, Waasland-Beveren took over the ground, keeping professional football in town.",
+      "url": "https://en.wikipedia.org/wiki/Freethiel_Stadion"
+    },
+    {
+      "text": "SK Beveren, previously known as Waasland-Beveren, play their home matches at the Freethiel.",
+      "url": "https://en.wikipedia.org/wiki/Freethiel_Stadion"
+    },
+    {
+      "text": "The stadium is on Klapperstraat in Beveren, near Antwerp.",
+      "url": "https://en.wikipedia.org/wiki/Freethiel_Stadion"
+    },
+    {
+      "text": "It is a compact, easy ground to visit.",
+      "url": "https://en.wikipedia.org/wiki/Freethiel_Stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Freethiel takes its name from Frederik Thielemans, who owned a cycling track on Klapperstraat and let the new football club use it.",
+      "zh": "球場名稱取自 Frederik Thielemans，他在 Klapperstraat 擁有自行車場，球會成立時提供場地使用。"
+    },
+    "architecture": {
+      "en": "The municipality of Beveren owns the multi-use ground and leaves its use and maintenance to the resident club.",
+      "zh": "球場產權屬貝弗倫市政府，日常使用與維護交由常駐球會負責，是典型的社區型場館。"
+    },
+    "moments": {
+      "en": "When KSK Beveren withdrew their men’s team in 2010, Waasland-Beveren took over the ground, keeping professional football in town.",
+      "zh": "2010年 KSK Beveren 男足停擺後，Waasland-Beveren 接手進駐，讓職業足球留在貝弗倫。"
+    },
+    "homeTeam": {
+      "en": "SK Beveren, previously known as Waasland-Beveren, play their home matches at the Freethiel.",
+      "zh": "比華倫（曾名 Waasland-Beveren）以此為主場，延續當地足球的血脈與黃藍記憶。"
+    },
+    "visiting": {
+      "en": "The stadium is on Klapperstraat in Beveren, near Antwerp. It is a compact, easy ground to visit.",
+      "zh": "球場位於安特衛普附近貝弗倫的 Klapperstraat，規模緊湊，觀賽便利。"
+    }
+  }
+}

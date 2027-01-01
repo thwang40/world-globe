@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-samsun-19-may-s-stadium",
+  "sources": [
+    "https://tr.wikipedia.org/wiki/Samsun_19_May%C4%B1s_Stadyumu",
+    "https://en.wikipedia.org/wiki/Samsun_19_Mayıs_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Announced in April 2011 and begun in August 2013, the stadium took more than 1,400 days to build after design changes and a roofing contractor’s bankruptcy.",
+      "url": "https://tr.wikipedia.org/wiki/Samsun_19_May%C4%B1s_Stadyumu"
+    },
+    {
+      "text": "The smart multi-purpose ground in Tekkeköy replaced the old 19 May Stadium in Canik, demolished in 2018.",
+      "url": "https://en.wikipedia.org/wiki/Samsun_19_Mayıs_Stadium"
+    },
+    {
+      "text": "A 2023 earthquake far to the south caused minor damage.",
+      "url": "https://en.wikipedia.org/wiki/Samsun_19_Mayıs_Stadium"
+    },
+    {
+      "text": "Its first official match was the 2017 Turkish Super Cup final, an immediate national occasion for the new ground.",
+      "url": "https://en.wikipedia.org/wiki/Samsun_19_Mayıs_Stadium"
+    },
+    {
+      "text": "Samsunspor play here, in a ground named for 19 May 1919, when Atatürk landed in Samsun to begin the war of independence.",
+      "url": "https://en.wikipedia.org/wiki/Samsun_19_Mayıs_Stadium"
+    },
+    {
+      "text": "The stadium is in the Tekkeköy district east of central Samsun on the Black Sea coast.",
+      "url": "https://en.wikipedia.org/wiki/Samsun_19_Mayıs_Stadium"
+    },
+    {
+      "text": "Check local transport.",
+      "url": "https://en.wikipedia.org/wiki/Samsun_19_Mayıs_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Announced in April 2011 and begun in August 2013, the stadium took more than 1,400 days to build after design changes and a roofing contractor’s bankruptcy.",
+      "zh": "2011年4月公布、2013年8月動工，因修改設計與屋頂承包商破產，工期超過1,400天。"
+    },
+    "architecture": {
+      "en": "The smart multi-purpose ground in Tekkeköy replaced the old 19 May Stadium in Canik, demolished in 2018. A 2023 earthquake far to the south caused minor damage.",
+      "zh": "位於 Tekkeköy 的智慧型多用途球場取代 Canik 舊場（2018年拆除）；2023年南方強震造成輕微損害。"
+    },
+    "moments": {
+      "en": "Its first official match was the 2017 Turkish Super Cup final, an immediate national occasion for the new ground.",
+      "zh": "首場正式比賽即是2017年土耳其超級盃決賽，新球場一亮相便登上全國舞臺。"
+    },
+    "homeTeam": {
+      "en": "Samsunspor play here, in a ground named for 19 May 1919, when Atatürk landed in Samsun to begin the war of independence.",
+      "zh": "薩姆松體育以此為主場；名稱紀念1919年5月19日凱末爾登陸薩姆松、展開獨立戰爭。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Tekkeköy district east of central Samsun on the Black Sea coast. Check local transport.",
+      "zh": "球場位於黑海沿岸薩姆松市中心以東的 Tekkeköy 區，請先查詢市內交通。"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-stadio-friuli",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Friuli"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was built in 1976 to replace the Stadio Moretti and is still widely known as the Friuli.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Friuli"
+    },
+    {
+      "text": "It currently carries the Bluenergy sponsorship name, after earlier being branded Dacia Arena.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Friuli"
+    },
+    {
+      "text": "The latest reconstruction removed the running track, kept only the arched west stand and rebuilt the other three sides closer to the pitch.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Friuli"
+    },
+    {
+      "text": "It hosted three Group E matches at the 1990 World Cup, and Italy’s rugby team met world champions South Africa here in November 2009.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Friuli"
+    },
+    {
+      "text": "Udinese are the resident club, now playing in an arena rebuilt around the proximity that modern football favours.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Friuli"
+    },
+    {
+      "text": "The stadium is in the Rizzi area, about 4 kilometres from the centre of Udine.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Friuli"
+    },
+    {
+      "text": "Allow for the short trip out of town.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Friuli"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium was built in 1976 to replace the Stadio Moretti and is still widely known as the Friuli. It currently carries the Bluenergy sponsorship name, after earlier being branded Dacia Arena.",
+      "zh": "球場1976年建成，取代 Moretti 球場，至今多以「弗留利」相稱。現以 Bluenergy 冠名，此前曾稱 Dacia Arena。"
+    },
+    "architecture": {
+      "en": "The latest reconstruction removed the running track, kept only the arched west stand and rebuilt the other three sides closer to the pitch.",
+      "zh": "最近一次重建拆除田徑跑道，僅保留弧形西看臺，其餘三面拆除後改建得更貼近球場。"
+    },
+    "moments": {
+      "en": "It hosted three Group E matches at the 1990 World Cup, and Italy’s rugby team met world champions South Africa here in November 2009.",
+      "zh": "1990年世界盃 E 組三場比賽在此舉行；2009年11月義大利橄欖球隊在這裡迎戰世界冠軍南非。"
+    },
+    "homeTeam": {
+      "en": "Udinese are the resident club, now playing in an arena rebuilt around the proximity that modern football favours.",
+      "zh": "烏迪內斯以此為主場，重建後的看臺距離草皮更近，符合現代足球場的觀賽趨勢。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Rizzi area, about 4 kilometres from the centre of Udine. Allow for the short trip out of town.",
+      "zh": "球場位於烏迪內市中心約4公里外的 Rizzi 地區，請預留前往郊區的交通時間。"
+    }
+  }
+}

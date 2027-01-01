@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-bala-dos-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Local businessmen bought the land in September 1924, and Balaídos was inaugurated on 30 December 1928.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    },
+    {
+      "text": "The city council owns the ground, and Celta Vigo are its resident club.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    },
+    {
+      "text": "Jenaro de la Fuente was the original architect.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    },
+    {
+      "text": "A phased reconstruction begun in 2015 has tackled one stand at a time, including moving the front of the Tribuna stand three metres closer to the pitch.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    },
+    {
+      "text": "For the 1982 World Cup the Río stand was completely rebuilt and the Gol end added.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    },
+    {
+      "text": "Celta’s fourth place in 2002–03 brought the Champions League to the club for the first time.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    },
+    {
+      "text": "Celta have been associated with Balaídos since the stadium’s creation, and the ground carries a bank sponsor’s name as Abanca Balaídos.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    },
+    {
+      "text": "The stadium is in Vigo, on the Galician coast.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    },
+    {
+      "text": "Because reconstruction proceeds stand by stand, confirm which sections are open before buying tickets.",
+      "url": "https://en.wikipedia.org/wiki/Balaídos_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Local businessmen bought the land in September 1924, and Balaídos was inaugurated on 30 December 1928. The city council owns the ground, and Celta Vigo are its resident club.",
+      "zh": "1924年9月，當地商人購地籌建球場，巴拉伊多斯於1928年12月30日啟用。球場產權屬於維戈市政府，由塞爾塔隊長期使用。"
+    },
+    "architecture": {
+      "en": "Jenaro de la Fuente was the original architect. A phased reconstruction begun in 2015 has tackled one stand at a time, including moving the front of the Tribuna stand three metres closer to the pitch.",
+      "zh": "原始設計出自建築師 Jenaro de la Fuente。2015年展開的改建依四座看臺分四階段進行，其中主看臺 Tribuna 前緣向球場推近了三公尺。"
+    },
+    "moments": {
+      "en": "For the 1982 World Cup the Río stand was completely rebuilt and the Gol end added. Celta’s fourth place in 2002–03 brought the Champions League to the club for the first time.",
+      "zh": "為1982年世界盃，Río 看臺全面重建並新增 Gol 端看臺。塞爾塔在2002–03賽季取得第四名，首度帶著球隊踏上歐冠舞臺。"
+    },
+    "homeTeam": {
+      "en": "Celta have been associated with Balaídos since the stadium’s creation, and the ground carries a bank sponsor’s name as Abanca Balaídos.",
+      "zh": "塞爾塔自球場落成以來便與巴拉伊多斯緊密相連。目前因銀行贊助，正式名稱為 Abanca Balaídos。"
+    },
+    "visiting": {
+      "en": "The stadium is in Vigo, on the Galician coast. Because reconstruction proceeds stand by stand, confirm which sections are open before buying tickets.",
+      "zh": "球場位於加利西亞沿海城市維戈。由於改建是逐座看臺進行，購票前宜確認哪些區域開放。"
+    }
+  }
+}

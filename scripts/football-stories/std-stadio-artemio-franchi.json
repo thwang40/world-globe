@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-stadio-artemio-franchi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+  ],
+  "claims": [
+    {
+      "text": "The stadium officially opened on 13 September 1931 with Fiorentina beating Admira Wien 1–0.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+    },
+    {
+      "text": "It was first named for Giovanni Berta, later called the Comunale, and renamed for former FIGC president Artemio Franchi in 1991.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+    },
+    {
+      "text": "Engineer-architect Pier Luigi Nervi designed the structure, one of Florence’s most important works of twentieth-century architecture.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+    },
+    {
+      "text": "The 1990 renovation removed the running track and added seats.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+    },
+    {
+      "text": "It hosted matches at the 1934 and 1990 World Cups and football preliminaries for the 1960 Rome Olympics.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+    },
+    {
+      "text": "Fiorentina are the resident club, playing in a building as closely watched for its architecture as for the football.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+    },
+    {
+      "text": "The stadium is in Florence.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+    },
+    {
+      "text": "As a historic structure with ongoing interest in its preservation, access and stands can change, so check your ticket.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium officially opened on 13 September 1931 with Fiorentina beating Admira Wien 1–0. It was first named for Giovanni Berta, later called the Comunale, and renamed for former FIGC president Artemio Franchi in 1991.",
+      "zh": "球場於1931年9月13日啟用，佛羅倫斯1比0擊敗維也納的 Admira。最初以 Giovanni Berta 命名，後稱市立球場，1991年改以前義大利足協主席阿爾泰米奧·弗蘭基命名。"
+    },
+    "architecture": {
+      "en": "Engineer-architect Pier Luigi Nervi designed the structure, one of Florence’s most important works of twentieth-century architecture. The 1990 renovation removed the running track and added seats.",
+      "zh": "由建築大師奈爾維（Pier Luigi Nervi）設計，是佛羅倫斯20世紀最重要的建築之一。1990年整修時移除跑道並增加座位。"
+    },
+    "moments": {
+      "en": "It hosted matches at the 1934 and 1990 World Cups and football preliminaries for the 1960 Rome Olympics.",
+      "zh": "這裡舉辦過1934年與1990年世界盃比賽，以及1960年羅馬奧運足球預賽，在義大利足球史上留下多重印記。"
+    },
+    "homeTeam": {
+      "en": "Fiorentina are the resident club, playing in a building as closely watched for its architecture as for the football.",
+      "zh": "佛羅倫斯以此為主場；這座球場因建築價值備受關注，球迷在看球之餘也能欣賞大師手筆。"
+    },
+    "visiting": {
+      "en": "The stadium is in Florence. As a historic structure with ongoing interest in its preservation, access and stands can change, so check your ticket.",
+      "zh": "球場位於佛羅倫斯。作為歷史建築，看臺開放範圍可能因維護工程而調整，入場前請詳讀門票資訊。"
+    }
+  }
+}

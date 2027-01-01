@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-stadio-diego-armando-maradona",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+  ],
+  "claims": [
+    {
+      "text": "Construction of the reinforced-concrete bowl began on 27 April 1952 and it was completed in 1959.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "Long known as Stadio San Paolo, it now honours Diego Armando Maradona.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "It was designed for about 90,000, mostly standing.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "Work for the 1980 European Championship added an electronic scoreboard, floodlights and a steeper lower tier, and brought in red seats.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "The old San Paolo name referred to Paul the Apostle, said to have arrived in the area by sea some 2,000 years ago.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "The stadium ranks among Italy’s largest.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "Napoli are the resident club, and renaming the ground for Maradona ties the stadium to the player most associated with their golden era.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "The stadium is in Naples.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "Matchday crowds are intense, so keep an eye on your belongings and use the gate printed on your ticket.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Construction of the reinforced-concrete bowl began on 27 April 1952 and it was completed in 1959. Long known as Stadio San Paolo, it now honours Diego Armando Maradona.",
+      "zh": "這座鋼筋混凝土球場1952年4月27日動工、1959年完工。長年稱為聖保羅球場，如今改以球王馬拉度納命名。"
+    },
+    "architecture": {
+      "en": "It was designed for about 90,000, mostly standing. Work for the 1980 European Championship added an electronic scoreboard, floodlights and a steeper lower tier, and brought in red seats.",
+      "zh": "原始規劃約容納9萬人，多為站席。為1980年歐洲盃翻新時增設電子計分板與照明、加大下層看臺坡度，並裝上紅色座椅。"
+    },
+    "moments": {
+      "en": "The old San Paolo name referred to Paul the Apostle, said to have arrived in the area by sea some 2,000 years ago. The stadium ranks among Italy’s largest.",
+      "zh": "舊名聖保羅，紀念相傳約兩千年前由海路抵達此地的使徒保羅。球場規模在義大利名列前茅。"
+    },
+    "homeTeam": {
+      "en": "Napoli are the resident club, and renaming the ground for Maradona ties the stadium to the player most associated with their golden era.",
+      "zh": "拿坡里以此為主場；以馬拉度納命名，讓球場與帶領球隊走向黃金年代的傳奇緊緊相繫。"
+    },
+    "visiting": {
+      "en": "The stadium is in Naples. Matchday crowds are intense, so keep an eye on your belongings and use the gate printed on your ticket.",
+      "zh": "球場位於那不勒斯。比賽日人潮熱烈擁擠，請留意隨身物品，並依門票上的閘門入場。"
+    }
+  }
+}

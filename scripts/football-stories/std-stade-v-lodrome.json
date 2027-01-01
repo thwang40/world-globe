@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-stade-v-lodrome",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+  ],
+  "claims": [
+    {
+      "text": "Marseille’s home since 1937, the Vélodrome was named for the cycling races it also staged.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "As cycling faded, seating replaced the track around the pitch, and a 2014 renovation brought capacity to 67,394.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "The multi-purpose bowl is also used by rugby, with RC Toulon visiting occasionally.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "A second metro line with two stations and a neighbouring sports palace reshaped the surrounding district.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "It has been known commercially as CEPAC Vélodrome since July 2026.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "It staged matches at the 1938 and 1998 World Cups, three European Championships and two Rugby World Cups.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "The post-renovation record of 66,312 was set against Montpellier on 19 April 2025.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "Olympique de Marseille have played here since the ground’s early days, and a 2004 UEFA Cup semi-final against Newcastle drew 58,897 before the enlargement.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "The stadium is in Marseille and is served by Metro Line 2, with two stations close by.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    },
+    {
+      "text": "Metro is the simplest choice on a busy match night.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Marseille’s home since 1937, the Vélodrome was named for the cycling races it also staged. As cycling faded, seating replaced the track around the pitch, and a 2014 renovation brought capacity to 67,394.",
+      "zh": "韋洛德羅姆自1937年起是馬賽主場，名稱源自當年同時舉辦的自行車賽。隨著自行車賽式微，環場賽道改建為看臺；2014年整修後容量擴至67,394人。"
+    },
+    "architecture": {
+      "en": "The multi-purpose bowl is also used by rugby, with RC Toulon visiting occasionally. A second metro line with two stations and a neighbouring sports palace reshaped the surrounding district. It has been known commercially as CEPAC Vélodrome since July 2026.",
+      "zh": "這座多用途球場偶爾也供土倫橄欖球隊使用。周邊因地鐵二號線兩座車站與體育館的興建而改頭換面；自2026年7月起冠名 CEPAC Vélodrome。"
+    },
+    "moments": {
+      "en": "It staged matches at the 1938 and 1998 World Cups, three European Championships and two Rugby World Cups. The post-renovation record of 66,312 was set against Montpellier on 19 April 2025.",
+      "zh": "這裡舉辦過1938與1998年世界盃、三屆歐洲國家盃與兩屆橄欖球世界盃賽事。改建後的最高紀錄，是2025年4月19日對蒙彼利埃的66,312人。"
+    },
+    "homeTeam": {
+      "en": "Olympique de Marseille have played here since the ground’s early days, and a 2004 UEFA Cup semi-final against Newcastle drew 58,897 before the enlargement.",
+      "zh": "馬賽奧林匹克自球場啟用以來以此為家；擴建前的俱樂部賽事紀錄，是2004年歐洲聯盟盃準決賽對紐卡索的58,897人。"
+    },
+    "visiting": {
+      "en": "The stadium is in Marseille and is served by Metro Line 2, with two stations close by. Metro is the simplest choice on a busy match night.",
+      "zh": "球場位於馬賽，地鐵二號線在附近設有兩座車站。比賽夜人潮洶湧，搭地鐵最為省事。"
+    }
+  }
+}

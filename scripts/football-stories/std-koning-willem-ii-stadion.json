@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-koning-willem-ii-stadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "The present stadium opened on 31 May 1995 on the site of the old municipal sports park, demolished from late 1992.",
+      "url": "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+    },
+    {
+      "text": "In 2009 “Koning” was added in honour of King William II.",
+      "url": "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+    },
+    {
+      "text": "All seats are covered and the pitch is heated.",
+      "url": "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+    },
+    {
+      "text": "A 2000 rebuild of the main building added business rooms, a restaurant, conference space and a supporters’ café.",
+      "url": "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+    },
+    {
+      "text": "The most passionate support gathers in the King Side stands, a group founded in 1979 that shapes the ground’s identity.",
+      "url": "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+    },
+    {
+      "text": "Willem II have been tenants since 1995, continuing a long tradition on the same patch of Tilburg.",
+      "url": "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+    },
+    {
+      "text": "The stadium is on the Goirleseweg in Tilburg.",
+      "url": "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+    },
+    {
+      "text": "The address makes it easy to find from the city centre.",
+      "url": "https://en.wikipedia.org/wiki/Koning_Willem_II_Stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The present stadium opened on 31 May 1995 on the site of the old municipal sports park, demolished from late 1992. In 2009 “Koning” was added in honour of King William II.",
+      "zh": "現球場1995年5月31日啟用，原址為1992年底起拆除的市立運動場；2009年加上「Koning」紀念威廉二世國王。"
+    },
+    "architecture": {
+      "en": "All seats are covered and the pitch is heated. A 2000 rebuild of the main building added business rooms, a restaurant, conference space and a supporters’ café.",
+      "zh": "全部座位有頂、草皮設有加熱系統；2000年主樓改建新增商務包廂、餐廳、會議空間與球迷咖啡館。"
+    },
+    "moments": {
+      "en": "The most passionate support gathers in the King Side stands, a group founded in 1979 that shapes the ground’s identity.",
+      "zh": "最熱情的球迷聚集在 King Side 看臺，這個1979年成立的團體塑造了球場的氣氛與身分認同。"
+    },
+    "homeTeam": {
+      "en": "Willem II have been tenants since 1995, continuing a long tradition on the same patch of Tilburg.",
+      "zh": "威廉二世自1995年起進駐，在蒂爾堡同一塊土地上延續球會傳統。"
+    },
+    "visiting": {
+      "en": "The stadium is on the Goirleseweg in Tilburg. The address makes it easy to find from the city centre.",
+      "zh": "球場位於蒂爾堡的 Goirleseweg 路上，從市中心循地址即可輕鬆找到。"
+    }
+  }
+}

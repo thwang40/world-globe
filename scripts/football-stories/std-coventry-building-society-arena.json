@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-coventry-building-society-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Built on the former Foleshill gasworks, the arena replaced Coventry City’s Highfield Road ground, with the club initially as tenants.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "Wasps rugby club soon bought control of the operating company and relocated here from High Wycombe.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "The complex combines the stadium with an exhibition hall, a hotel and a casino.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "Early designs envisaged a retractable roof and a pitch that could slide out to reveal a hard floor for concerts.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "Because sponsor names were not allowed, it was called the City of Coventry Stadium at the 2012 Olympics and Coventry Stadium at the 2022 Commonwealth Games.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "Coventry Building Society’s ten-year naming deal began in 2021.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "Coventry City play here in the Premier League.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "The arena, formerly known as the Ricoh Arena, has been the setting for the Sky Blues since they left Highfield Road.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "The arena lies in Coventry in the West Midlands, on a large regeneration site north of the city centre’s traditional ground.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    },
+    {
+      "text": "Check the fixture listing for the access arrangements in force on the day.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_Building_Society_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built on the former Foleshill gasworks, the arena replaced Coventry City’s Highfield Road ground, with the club initially as tenants. Wasps rugby club soon bought control of the operating company and relocated here from High Wycombe.",
+      "zh": "球場建在昔日 Foleshill 煤氣廠舊址上，用以取代考文垂的 Highfield Road 主場，球隊起初以租戶身分使用。不久橄欖球隊 Wasps 買下營運公司股權，從海威科姆遷入。"
+    },
+    "architecture": {
+      "en": "The complex combines the stadium with an exhibition hall, a hotel and a casino. Early designs envisaged a retractable roof and a pitch that could slide out to reveal a hard floor for concerts.",
+      "zh": "整個園區結合球場、展覽館、飯店與賭場。最初的設計構想包含可開合屋頂，以及可滑出場外、露出硬質地面舉辦演唱會的草皮。"
+    },
+    "moments": {
+      "en": "Because sponsor names were not allowed, it was called the City of Coventry Stadium at the 2012 Olympics and Coventry Stadium at the 2022 Commonwealth Games. Coventry Building Society’s ten-year naming deal began in 2021.",
+      "zh": "由於賽事禁止冠名，2012年奧運期間球場稱為 City of Coventry Stadium，2022年大英國協運動會則稱 Coventry Stadium。現名源自2021年與考文垂建房合作社簽訂的十年贊助。"
+    },
+    "homeTeam": {
+      "en": "Coventry City play here in the Premier League. The arena, formerly known as the Ricoh Arena, has been the setting for the Sky Blues since they left Highfield Road.",
+      "zh": "考文垂在此征戰英超。這座舊名 Ricoh Arena 的球場，是「天藍軍」告別 Highfield Road 之後的主要舞臺。"
+    },
+    "visiting": {
+      "en": "The arena lies in Coventry in the West Midlands, on a large regeneration site north of the city centre’s traditional ground. Check the fixture listing for the access arrangements in force on the day.",
+      "zh": "球場位於西密德蘭郡考文垂的大型再開發基地上，與市區舊主場不在同一處。出發前請查看當日賽事公告的進場與交通安排。"
+    }
+  }
+}

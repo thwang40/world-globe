@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-mkm-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/MKM_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The council-owned stadium was built close to the old Circle ground, one of Hull City’s former homes.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    },
+    {
+      "text": "It was first the KC Stadium, became the KCOM Stadium in 2016 and took the MKM name in June 2021.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    },
+    {
+      "text": "It is a multi-purpose venue shared between football and rugby league, run by the Stadium Management Company.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    },
+    {
+      "text": "Expansion towards 34,000 has been considered in the past.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    },
+    {
+      "text": "The record attendance of 25,030 was recorded on 9 May 2010, when Hull City closed the season with a 0–0 draw against Liverpool.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    },
+    {
+      "text": "In UEFA competitions the venue is known as Hull City Stadium.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    },
+    {
+      "text": "Hull City of the Premier League share the ground with Hull F.C. of rugby’s Super League, so the city’s two best-known winter sports meet on the same turf.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    },
+    {
+      "text": "The stadium is in Kingston upon Hull, about 100 metres from the site of the former Circle ground.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    },
+    {
+      "text": "Confirm whether your fixture is football or rugby when checking matchday details.",
+      "url": "https://en.wikipedia.org/wiki/MKM_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The council-owned stadium was built close to the old Circle ground, one of Hull City’s former homes. It was first the KC Stadium, became the KCOM Stadium in 2016 and took the MKM name in June 2021.",
+      "zh": "這座市議會擁有的球場建於赫爾城舊主場之一 Circle 球場附近。最初名為 KC Stadium，2016年改稱 KCOM Stadium，2021年6月起冠名 MKM Stadium。"
+    },
+    "architecture": {
+      "en": "It is a multi-purpose venue shared between football and rugby league, run by the Stadium Management Company. Expansion towards 34,000 has been considered in the past.",
+      "zh": "球場是足球與聯盟式橄欖球共用的多功能場館，由 Stadium Management Company 營運。過去曾研議把容量擴增至約3.4萬人。"
+    },
+    "moments": {
+      "en": "The record attendance of 25,030 was recorded on 9 May 2010, when Hull City closed the season with a 0–0 draw against Liverpool. In UEFA competitions the venue is known as Hull City Stadium.",
+      "zh": "最高觀眾紀錄是2010年5月9日的25,030人，赫爾城在賽季末戰與利物浦0比0言和。在歐足總賽事中，這裡稱為 Hull City Stadium。"
+    },
+    "homeTeam": {
+      "en": "Hull City of the Premier League share the ground with Hull F.C. of rugby’s Super League, so the city’s two best-known winter sports meet on the same turf.",
+      "zh": "征戰英超的赫爾城與超級聯盟橄欖球隊 Hull F.C. 共用球場，城裡兩項最受歡迎的冬季運動因此在同一片草地上輪番登場。"
+    },
+    "visiting": {
+      "en": "The stadium is in Kingston upon Hull, about 100 metres from the site of the former Circle ground. Confirm whether your fixture is football or rugby when checking matchday details.",
+      "zh": "球場位於赫爾河畔京士頓，距舊 Circle 球場原地僅約100公尺。查詢比賽日資訊時，請留意當天是足球還是橄欖球賽事。"
+    }
+  }
+}

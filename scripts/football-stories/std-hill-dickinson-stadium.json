@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-hill-dickinson-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Everton, at Goodison Park since 1892, named Bramley-Moore Dock as their preferred new site in January 2017.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "The stadium, known by the dock’s name during construction, now carries the name of Liverpool law firm Hill Dickinson.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "The ground sits on a former dock on the Liverpool waterfront, and the city council backed a new railway station and road as part of the wider proposal.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "It replaces an old ground whose last major new stand dated from 1994.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "The venue has already hosted the 2025 Rugby League Ashes.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "It is also due to stage matches at UEFA Euro 2028, when FIFA and UEFA naming rules mean it is called Everton Stadium.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "Everton’s move ends more than 130 years at Goodison Park and gives the club a waterfront home.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "The Toffees’ league matches are now played at the dock.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "The stadium is in the Vauxhall district of Liverpool, north of the city centre along the docks.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    },
+    {
+      "text": "Check the club’s matchday travel plan, as the waterfront location shapes how crowds arrive.",
+      "url": "https://en.wikipedia.org/wiki/Hill_Dickinson_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Everton, at Goodison Park since 1892, named Bramley-Moore Dock as their preferred new site in January 2017. The stadium, known by the dock’s name during construction, now carries the name of Liverpool law firm Hill Dickinson.",
+      "zh": "艾佛頓自1892年起在古迪遜公園比賽，2017年1月宣布以 Bramley-Moore 碼頭為新球場首選地點。施工期間沿用碼頭名稱，如今冠名贊助商為總部位於利物浦的 Hill Dickinson 律師事務所。"
+    },
+    "architecture": {
+      "en": "The ground sits on a former dock on the Liverpool waterfront, and the city council backed a new railway station and road as part of the wider proposal. It replaces an old ground whose last major new stand dated from 1994.",
+      "zh": "球場建於利物浦濱水區的舊碼頭上，市議會並在整體方案中支持增設車站與道路。它取代的舊球場，最後一座大型新看臺可追溯至1994年。"
+    },
+    "moments": {
+      "en": "The venue has already hosted the 2025 Rugby League Ashes. It is also due to stage matches at UEFA Euro 2028, when FIFA and UEFA naming rules mean it is called Everton Stadium.",
+      "zh": "新球場啟用不久即承辦2025年聯盟式橄欖球 Ashes 系列賽，並列為2028年歐洲國家盃比賽場地；在歐足總與國際足總賽事中稱作「Everton Stadium」。"
+    },
+    "homeTeam": {
+      "en": "Everton’s move ends more than 130 years at Goodison Park and gives the club a waterfront home. The Toffees’ league matches are now played at the dock.",
+      "zh": "艾佛頓告別待了超過130年的古迪遜公園，遷往默西河畔的新家。如今球隊的聯賽主場賽事都在碼頭邊舉行。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Vauxhall district of Liverpool, north of the city centre along the docks. Check the club’s matchday travel plan, as the waterfront location shapes how crowds arrive.",
+      "zh": "球場位於利物浦市中心以北、沿碼頭區的 Vauxhall。濱水地段影響人潮動線，出發前宜查看球會公布的比賽日交通方案。"
+    }
+  }
+}

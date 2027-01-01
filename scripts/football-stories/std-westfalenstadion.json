@@ -1,0 +1,83 @@
+{
+  "stadiumId": "std-westfalenstadion",
+  "sources": [
+    "https://www.bvb.de/de/en/borussia-dortmund/history/signal-iduna-park.html",
+    "https://www.bvb.de/de/en/signal-iduna-park/suedtribuene.html",
+    "https://en.wikipedia.org/wiki/Westfalenstadion",
+    "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+    "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage",
+    "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+  ],
+  "claims": [
+    {
+      "text": "City council approved construction on 4 October 1971; opened 2 April 1974 with a friendly against Schalke 04",
+      "url": "https://www.bvb.de/de/en/borussia-dortmund/history/signal-iduna-park.html"
+    },
+    {
+      "text": "Built beside Rote Erde using prefabricated elements; original capacity about 54,000, mostly standing",
+      "url": "https://www.bvb.de/de/en/borussia-dortmund/history/signal-iduna-park.html"
+    },
+    {
+      "text": "Südtribüne holds 24,454 standing spectators, the largest standing terrace in Europe",
+      "url": "https://www.bvb.de/de/en/signal-iduna-park/suedtribuene.html"
+    },
+    {
+      "text": "Corners filled and external yellow pylons added for the 2006 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Westfalenstadion"
+    },
+    {
+      "text": "Named Signal Iduna Park since December 2005, extended to 2031",
+      "url": "https://en.wikipedia.org/wiki/Westfalenstadion"
+    },
+    {
+      "text": "Hosted 2001 UEFA Cup final, four 1974 and six 2006 World Cup matches, six Euro 2024 matches",
+      "url": "https://en.wikipedia.org/wiki/Westfalenstadion"
+    },
+    {
+      "text": "BVB bought back the stadium in 2006 after its 2002 sale to a property trust",
+      "url": "https://en.wikipedia.org/wiki/Westfalenstadion"
+    },
+    {
+      "text": "Liverpool beat Alavés 5–4 on a golden goal in the 2001 UEFA Cup final",
+      "url": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final"
+    },
+    {
+      "text": "Italy beat Germany 2–0 after extra time in the 2006 World Cup semi-final in Dortmund",
+      "url": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+    },
+    {
+      "text": "England beat the Netherlands in the Euro 2024 semi-final in Dortmund",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+    },
+    {
+      "text": "Schweinsteiger: 'It is the Yellow Wall that scares me the most'",
+      "url": "https://en.wikipedia.org/wiki/Westfalenstadion"
+    },
+    {
+      "text": "Light rail U45/U46 Stadion and Westfalenhallen stops; Signal Iduna Park rail halt",
+      "url": "https://en.wikipedia.org/wiki/Westfalenstadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Dortmund’s bid for the 1974 World Cup unlocked the funding for a new football ground next to the old Rote Erde, and the council approved it in October 1971. Built largely from prefabricated parts, the Westfalenstadion opened on 2 April 1974 with a friendly against Schalke 04. Financial trouble led the club to sell it to a property trust in 2002, and Dortmund bought it back in 2006.",
+      "zh": "多特蒙德爭取到1974年世界盃主辦城市資格後，才有經費在舊紅土球場（Rote Erde）旁興建足球專用場，市議會於1971年10月拍板。球場大量採用預製構件，1974年4月2日以對沙爾克04的友誼賽啟用。球會因財務危機於2002年將球場售予不動產信託，2006年再行買回。"
+    },
+    "architecture": {
+      "en": "The original ground held about 54,000 under four separate roofed stands, most of them on their feet. Second tiers arrived in the 1990s, and the corners were filled for the 2006 World Cup, with yellow exterior pylons replacing the old roof supports. The Südtribüne alone takes 24,454 standing fans, and the whole stadium holds more than 81,000 for league matches, the most in Germany.",
+      "zh": "啟用時四座獨立看臺約可容納5.4萬人，多數是站席，屋頂覆蓋大部分看臺。1990年代增建上層，2006年世界盃前填滿四角，並以黃色外部支柱取代原有屋頂支撐。單是南看臺便可容納24,454名站立球迷，聯賽總容量超過8.1萬人，居德國之冠。"
+    },
+    "moments": {
+      "en": "Liverpool beat Alavés 5–4 on a golden goal in the 2001 UEFA Cup final here. At the 2006 World Cup, Italy’s two late extra-time goals ended Germany’s semi-final run and inflicted the national team’s first defeat at the ground. Euro 2024 brought six more matches, including the semi-final in which England beat the Netherlands.",
+      "zh": "2001年歐洲聯盟盃決賽在此上演，利物浦以黃金進球5比4擊敗阿拉維斯。2006年世界盃準決賽，義大利在延長賽末段連進兩球淘汰德國，也是德國隊在此的首敗。2024年歐洲國家盃又帶來六場比賽，包括英格蘭擊敗荷蘭的準決賽。"
+    },
+    "homeTeam": {
+      "en": "Borussia Dortmund have used the stadium since 1974, and the packed south stand, known as the Yellow Wall, is the heart of the club’s support. Bayern midfielder Bastian Schweinsteiger once said that it was the Yellow Wall that scared him most. The naming-rights deal with insurer Signal Iduna, begun in 2005, was extended to 2031.",
+      "zh": "多特蒙德自1974年起使用這座球場，被稱為「黃牆」的南看臺是球迷文化的核心；前拜仁中場史外恩史泰格曾說，最讓他畏懼的正是這面黃牆。球會自2005年起與保險公司 Signal Iduna 簽訂冠名協議，其後延長至2031年。"
+    },
+    "visiting": {
+      "en": "On matchdays, Stadtbahn lines U45 and U46 serve the Stadion stop, and regional trains call at the Signal Iduna Park halt near Westfalenhallen. Many supporters instead get off at Möllerbrücke and walk through the bars and street stalls of the Kreuzviertel. Stadium tours, also offered in English, are an alternative when tickets are scarce.",
+      "zh": "比賽日可搭 Stadtbahn 輕軌 U45、U46 線至 Stadion 站，區域列車也停靠 Westfalenhallen 附近的 Signal Iduna Park 站。不少球迷會在 Möllerbrücke 下車，穿過酒吧與攤販林立的 Kreuzviertel 街區步行前往。若買不到球票，也可參加提供英語場次的球場導覽。"
+    }
+  }
+}

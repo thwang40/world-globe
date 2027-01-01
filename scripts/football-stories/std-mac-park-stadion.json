@@ -1,0 +1,55 @@
+{
+  "stadiumId": "std-mac-park-stadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/MAC³PARK_stadion",
+    "https://nl.wikipedia.org/wiki/MAC%C2%B3PARK_stadion"
+  ],
+  "claims": [
+    {
+      "text": "The stadium replaced the Oosterenkstadion as PEC Zwolle’s home.",
+      "url": "https://en.wikipedia.org/wiki/MAC³PARK_stadion"
+    },
+    {
+      "text": "It was called IJsseldelta Stadion from 2012, and adopted the MAC³PARK name on 1 July 2016.",
+      "url": "https://en.wikipedia.org/wiki/MAC³PARK_stadion"
+    },
+    {
+      "text": "Capacity was raised in phases from 10,500 to 14,000, mainly by adding standing places and extending stands down towards the pitch.",
+      "url": "https://nl.wikipedia.org/wiki/MAC%C2%B3PARK_stadion"
+    },
+    {
+      "text": "Average crowds more than doubled from about 6,000 in 2009–10 to nearly 13,000 by 2016–17, encouraging plans for further infill.",
+      "url": "https://nl.wikipedia.org/wiki/MAC%C2%B3PARK_stadion"
+    },
+    {
+      "text": "PEC Zwolle are the resident club, and the bigger ground supports their aim of remaining an established Eredivisie side.",
+      "url": "https://en.wikipedia.org/wiki/MAC³PARK_stadion"
+    },
+    {
+      "text": "The stadium is in Zwolle; in European competitions it is known as PEC Zwolle Stadion.",
+      "url": "https://en.wikipedia.org/wiki/MAC³PARK_stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium replaced the Oosterenkstadion as PEC Zwolle’s home. It was called IJsseldelta Stadion from 2012, and adopted the MAC³PARK name on 1 July 2016.",
+      "zh": "球場取代 Oosterenk 球場成為施禾利主場；2012年起稱 IJsseldelta Stadion，2016年7月1日改名 MAC³PARK。"
+    },
+    "architecture": {
+      "en": "Capacity was raised in phases from 10,500 to 14,000, mainly by adding standing places and extending stands down towards the pitch.",
+      "zh": "容量分階段由10,500人增至14,000人，主要透過增加站席、把看臺向下延伸靠近場地。"
+    },
+    "moments": {
+      "en": "Average crowds more than doubled from about 6,000 in 2009–10 to nearly 13,000 by 2016–17, encouraging plans for further infill.",
+      "zh": "場均觀眾由2009–10賽季約6,000人倍增至2016–17賽季近13,000人，也催生進一步擴充看臺的構想。"
+    },
+    "homeTeam": {
+      "en": "PEC Zwolle are the resident club, and the bigger ground supports their aim of remaining an established Eredivisie side.",
+      "zh": "PEC施禾利以此為主場，更大的球場支撐球隊在荷甲穩定立足的目標。"
+    },
+    "visiting": {
+      "en": "The stadium is in Zwolle; in European competitions it is known as PEC Zwolle Stadion.",
+      "zh": "球場位於茲沃勒市，歐戰期間依廣告規定稱為 PEC Zwolle Stadion。"
+    }
+  }
+}

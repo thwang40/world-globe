@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-estadio-coliseum",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+  ],
+  "claims": [
+    {
+      "text": "Getafe’s previous ground, Las Margaritas, was demolished in 1996, and the club used the Juan de la Cierva stadium until the municipal Coliseum was ready in 1998.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+    },
+    {
+      "text": "The ground honours local-born Spain international Alfonso Pérez.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+    },
+    {
+      "text": "The stadium has been extended several times since it was first built, and a roof now covers almost all of the west stand to shelter fans from bad weather.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+    },
+    {
+      "text": "This ground has seen the club’s golden age: successive promotions, including to the top division, and runs that took Getafe to Copa del Rey finals.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+    },
+    {
+      "text": "Getafe CF have been the resident side from the start.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+    },
+    {
+      "text": "Alfonso Pérez, whose name the ground carried, grew up in the town but only played for the club’s youth team.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+    },
+    {
+      "text": "The stadium is in Getafe, a city in the Community of Madrid rather than the capital itself.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+    },
+    {
+      "text": "Check the route out from Madrid before setting off.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Coliseum"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Getafe’s previous ground, Las Margaritas, was demolished in 1996, and the club used the Juan de la Cierva stadium until the municipal Coliseum was ready in 1998. The ground honours local-born Spain international Alfonso Pérez.",
+      "zh": "赫塔費舊主場 Las Margaritas 於1996年拆除，球隊暫借 Juan de la Cierva 球場，直到1998年市立 Coliseum 完工。球場冠名紀念本地出身的西班牙國腳阿方索·佩雷斯。"
+    },
+    "architecture": {
+      "en": "The stadium has been extended several times since it was first built, and a roof now covers almost all of the west stand to shelter fans from bad weather.",
+      "zh": "球場落成後歷經數次擴建，西看臺後來加裝屋頂，幾乎覆蓋整座看臺，讓球迷免受風雨之苦。"
+    },
+    "moments": {
+      "en": "This ground has seen the club’s golden age: successive promotions, including to the top division, and runs that took Getafe to Copa del Rey finals.",
+      "zh": "這座球場見證了球會的黃金年代：接連升級直至躋身西甲，並一路打進國王盃決賽。"
+    },
+    "homeTeam": {
+      "en": "Getafe CF have been the resident side from the start. Alfonso Pérez, whose name the ground carried, grew up in the town but only played for the club’s youth team.",
+      "zh": "赫塔費自啟用起便是球場主人。冠名的阿方索·佩雷斯雖在本地出生成長，實際上只在球會青年隊踢過球。"
+    },
+    "visiting": {
+      "en": "The stadium is in Getafe, a city in the Community of Madrid rather than the capital itself. Check the route out from Madrid before setting off.",
+      "zh": "球場位於馬德里自治區的赫塔費市，並非首都市區內。從馬德里出發前，請先查好前往赫塔費的交通路線。"
+    }
+  }
+}

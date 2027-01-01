@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-bayarena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/BayArena"
+  ],
+  "claims": [
+    {
+      "text": "Bayer Leverkusen have played here since 1958, when the ground was named after Ulrich Haberland, a former chairman of the chemical company Bayer.",
+      "url": "https://en.wikipedia.org/wiki/BayArena"
+    },
+    {
+      "text": "It was renamed BayArena in 1998.",
+      "url": "https://en.wikipedia.org/wiki/BayArena"
+    },
+    {
+      "text": "A rebuilding programme from 1986 to 1997 turned the ground into a modern all-seater, adding suites and a family section in line with new safety and international demands.",
+      "url": "https://en.wikipedia.org/wiki/BayArena"
+    },
+    {
+      "text": "Leverkusen once bid to host 2006 World Cup games here, but withdrew after concluding that enlarging the ground to the 40,000 minimum would not be practical.",
+      "url": "https://en.wikipedia.org/wiki/BayArena"
+    },
+    {
+      "text": "The club was founded by the Bayer company, and its ground still carries that identity in its name.",
+      "url": "https://en.wikipedia.org/wiki/BayArena"
+    },
+    {
+      "text": "The stadium is in Leverkusen in North Rhine-Westphalia.",
+      "url": "https://en.wikipedia.org/wiki/BayArena"
+    },
+    {
+      "text": "It is compact compared with neighbouring giants, so tickets for big fixtures go quickly.",
+      "url": "https://en.wikipedia.org/wiki/BayArena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Bayer Leverkusen have played here since 1958, when the ground was named after Ulrich Haberland, a former chairman of the chemical company Bayer. It was renamed BayArena in 1998.",
+      "zh": "勒沃庫森自1958年起在此比賽，當時球場以拜耳公司前董事長 Ulrich Haberland 命名，1998年改稱 BayArena。"
+    },
+    "architecture": {
+      "en": "A rebuilding programme from 1986 to 1997 turned the ground into a modern all-seater, adding suites and a family section in line with new safety and international demands.",
+      "zh": "1986至1997年的改建工程把它改造成現代化全座位球場，並依安全與國際賽要求增設包廂與家庭看臺。"
+    },
+    "moments": {
+      "en": "Leverkusen once bid to host 2006 World Cup games here, but withdrew after concluding that enlarging the ground to the 40,000 minimum would not be practical.",
+      "zh": "勒沃庫森曾想以本場爭取2006年世界盃賽事，但評估擴建至4萬人的最低門檻不切實際，最終退出申辦。"
+    },
+    "homeTeam": {
+      "en": "The club was founded by the Bayer company, and its ground still carries that identity in its name.",
+      "zh": "球會由拜耳公司創立，主場名稱至今保留著這份淵源，企業與足球的連結在此清晰可見。"
+    },
+    "visiting": {
+      "en": "The stadium is in Leverkusen in North Rhine-Westphalia. It is compact compared with neighbouring giants, so tickets for big fixtures go quickly.",
+      "zh": "球場位於北萊茵－西發利亞邦的勒沃庫森。相較鄰近大型球場，這裡規模緊湊，焦點戰門票宜及早購買。"
+    }
+  }
+}

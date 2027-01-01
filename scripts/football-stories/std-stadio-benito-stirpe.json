@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-stadio-benito-stirpe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+  ],
+  "claims": [
+    {
+      "text": "Designed in the mid-1970s and built in the late 1980s, the Frosinone stadium stood unfinished for about thirty years.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    },
+    {
+      "text": "Frosinone Calcio drove its completion between 2015 and 2017 under a 90-year lease.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    },
+    {
+      "text": "The all-seater has five named sections: Main, North, East and South stands plus an away end in the south-west corner.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    },
+    {
+      "text": "It replaced the old municipal ground.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    },
+    {
+      "text": "The long-delayed completion is the defining chapter of the ground’s story, turning an abandoned project into a modern home.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    },
+    {
+      "text": "It is also known as Stadio Casaleno and PSC Arena.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    },
+    {
+      "text": "Frosinone Calcio play their home matches here, in a ground that the club itself helped bring to life.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    },
+    {
+      "text": "The stadium is in the city of Frosinone in the Lazio region, south-east of Rome.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    },
+    {
+      "text": "Plan the journey to Frosinone rather than the capital.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Benito_Stirpe"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Designed in the mid-1970s and built in the late 1980s, the Frosinone stadium stood unfinished for about thirty years. Frosinone Calcio drove its completion between 2015 and 2017 under a 90-year lease.",
+      "zh": "這座球場1970年代中期設計、1980年代後半動工，卻停工近三十年。弗羅西諾內俱樂部取得90年租約後，於2015至2017年間推動完工。"
+    },
+    "architecture": {
+      "en": "The all-seater has five named sections: Main, North, East and South stands plus an away end in the south-west corner. It replaced the old municipal ground.",
+      "zh": "全座位球場分為主看臺、北、東、南四座看臺與西南角客隊區共五部分，取代舊市立球場。"
+    },
+    "moments": {
+      "en": "The long-delayed completion is the defining chapter of the ground’s story, turning an abandoned project into a modern home. It is also known as Stadio Casaleno and PSC Arena.",
+      "zh": "歷經長期停擺後復工完成，是球場最具代表性的一段故事；它也稱作 Stadio Casaleno 或 PSC Arena。"
+    },
+    "homeTeam": {
+      "en": "Frosinone Calcio play their home matches here, in a ground that the club itself helped bring to life.",
+      "zh": "弗羅西諾內以此為主場；球會親手讓這座沉寂多年的工程重生，在義大利中部足壇頗具代表性。"
+    },
+    "visiting": {
+      "en": "The stadium is in the city of Frosinone in the Lazio region, south-east of Rome. Plan the journey to Frosinone rather than the capital.",
+      "zh": "球場位於羅馬東南方、拉齊奧大區的弗羅西諾內市，安排行程時請以該市為目的地。"
+    }
+  }
+}

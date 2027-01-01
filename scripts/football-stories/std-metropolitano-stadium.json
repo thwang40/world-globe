@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-metropolitano-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The Community of Madrid built the original athletics stadium for a bid to host the 1997 World Championships, and it was inaugurated in September 1994.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "It closed in 2004, passed to Atlético in 2013 and returned to use as their rebuilt home on 16 September 2017.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "The old venue was nicknamed La Peineta, after the comb-like shape of its stand, and was also called the Olympic Stadium of Madrid.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "The rebuild turned it into a dedicated football arena.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "The 1994 inauguration took place before IOC president Juan Antonio Samaranch and local leaders.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "Atlético’s first match after the rebuild was a La Liga game against Málaga.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "Atlético Madrid have played here since 2017.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "Sponsorship gives the ground the name Riyadh Air Metropolitano, while UEFA materials use Estadio Metropolitano.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "The stadium is in the Rosas neighbourhood of Madrid’s San Blas-Canillejas district, east of the city centre.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    },
+    {
+      "text": "Allow time for the trip out from central Madrid on match nights.",
+      "url": "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Community of Madrid built the original athletics stadium for a bid to host the 1997 World Championships, and it was inaugurated in September 1994. It closed in 2004, passed to Atlético in 2013 and returned to use as their rebuilt home on 16 September 2017.",
+      "zh": "馬德里自治區為爭取1997年世界田徑錦標賽建造原始場館，1994年9月啟用，2004年關閉；2013年產權轉歸馬德里競技，全面改建後於2017年9月16日成為球隊新主場。"
+    },
+    "architecture": {
+      "en": "The old venue was nicknamed La Peineta, after the comb-like shape of its stand, and was also called the Olympic Stadium of Madrid. The rebuild turned it into a dedicated football arena.",
+      "zh": "舊場館因看臺形似西班牙女性的髮梳而暱稱「La Peineta」，也曾稱為馬德里奧林匹克球場。改建工程把它轉型為足球專用的大型球場。"
+    },
+    "moments": {
+      "en": "The 1994 inauguration took place before IOC president Juan Antonio Samaranch and local leaders. Atlético’s first match after the rebuild was a La Liga game against Málaga.",
+      "zh": "1994年的啟用典禮由時任國際奧會主席薩馬蘭奇與地方首長出席。改建後的首場比賽，是馬德里競技在西甲對上馬拉加。"
+    },
+    "homeTeam": {
+      "en": "Atlético Madrid have played here since 2017. Sponsorship gives the ground the name Riyadh Air Metropolitano, while UEFA materials use Estadio Metropolitano.",
+      "zh": "馬德里競技自2017年起以此為主場。贊助名稱為 Riyadh Air Metropolitano，歐足總文宣則使用 Estadio Metropolitano。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Rosas neighbourhood of Madrid’s San Blas-Canillejas district, east of the city centre. Allow time for the trip out from central Madrid on match nights.",
+      "zh": "球場位於馬德里市中心以東、San Blas-Canillejas 區的 Rosas 社區。比賽夜從市區前往，請預留足夠車程。"
+    }
+  }
+}

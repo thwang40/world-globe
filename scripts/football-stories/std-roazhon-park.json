@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-roazhon-park",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Roazhon_Park",
+    "https://en.wikipedia.org/wiki/Roazhon_Park"
+  ],
+  "claims": [
+    {
+      "text": "Inaugurated on 15 September 1912 and long called the Stade de la route de Lorient, the ground took the Breton name of Rennes in 2015.",
+      "url": "https://fr.wikipedia.org/wiki/Roazhon_Park"
+    },
+    {
+      "text": "It was renovated before the war, in the 1950s and in the late 1980s.",
+      "url": "https://fr.wikipedia.org/wiki/Roazhon_Park"
+    },
+    {
+      "text": "Between 1999 and 2004 every stand was renovated or rebuilt, greatly raising capacity.",
+      "url": "https://fr.wikipedia.org/wiki/Roazhon_Park"
+    },
+    {
+      "text": "The city owns the stadium, which sits beside the Vilaine with the club’s training facilities next door.",
+      "url": "https://fr.wikipedia.org/wiki/Roazhon_Park"
+    },
+    {
+      "text": "It hosted six matches at the 2019 Women’s World Cup and the 2016 Top 14 rugby semi-finals, and both French national football teams have played here.",
+      "url": "https://en.wikipedia.org/wiki/Roazhon_Park"
+    },
+    {
+      "text": "Stade Rennais are the resident club, and the ground forms the centre of their whole sporting complex.",
+      "url": "https://en.wikipedia.org/wiki/Roazhon_Park"
+    },
+    {
+      "text": "The stadium is at 111 route de Lorient in west-central Rennes.",
+      "url": "https://en.wikipedia.org/wiki/Roazhon_Park"
+    },
+    {
+      "text": "The address is the easiest guide when walking or taking local transport.",
+      "url": "https://en.wikipedia.org/wiki/Roazhon_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Inaugurated on 15 September 1912 and long called the Stade de la route de Lorient, the ground took the Breton name of Rennes in 2015. It was renovated before the war, in the 1950s and in the late 1980s.",
+      "zh": "球場1912年9月15日啟用，長年稱為「洛里昂路球場」，2015年改用雷恩的布列塔尼語名稱 Roazhon。戰前、1950年代與1980年代末都曾整修。"
+    },
+    "architecture": {
+      "en": "Between 1999 and 2004 every stand was renovated or rebuilt, greatly raising capacity. The city owns the stadium, which sits beside the Vilaine with the club’s training facilities next door.",
+      "zh": "1999至2004年間所有看臺翻新或重建，容量大幅提升。球場屬市政府所有，緊鄰維萊訥河，球會訓練中心就在隔壁。"
+    },
+    "moments": {
+      "en": "It hosted six matches at the 2019 Women’s World Cup and the 2016 Top 14 rugby semi-finals, and both French national football teams have played here.",
+      "zh": "2019年女子世界盃在此舉行六場賽事，2016年法國橄欖球聯賽準決賽亦在此；法國男女足代表隊都曾到此出賽。"
+    },
+    "homeTeam": {
+      "en": "Stade Rennais are the resident club, and the ground forms the centre of their whole sporting complex.",
+      "zh": "雷恩足球俱樂部以此為主場，球場也是球會整座體育園區的核心，梯隊與一線隊在此緊密相連。"
+    },
+    "visiting": {
+      "en": "The stadium is at 111 route de Lorient in west-central Rennes. The address is the easiest guide when walking or taking local transport.",
+      "zh": "球場位於雷恩市中心西側、洛里昂路111號，以地址導航步行或搭乘市內交通最方便。"
+    }
+  }
+}

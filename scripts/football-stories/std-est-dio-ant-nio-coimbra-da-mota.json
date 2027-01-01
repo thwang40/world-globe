@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-est-dio-ant-nio-coimbra-da-mota",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+  ],
+  "claims": [
+    {
+      "text": "The stadium is Estoril Praia’s home.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+    },
+    {
+      "text": "Part of the Nascente stand collapsed at its northern edge in March 2011 through ground subsidence near a stream canal.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+    },
+    {
+      "text": "The upper north stand is closed because of structural defects in its foundations, so usable seating is well below the designed capacity.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+    },
+    {
+      "text": "Sweden trained here before Euro 2004, and Portugal’s rugby team played qualifiers here, including against Uruguay for the 2007 World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+    },
+    {
+      "text": "G.D.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+    },
+    {
+      "text": "Estoril Praia play their Primeira Liga home matches in this compact coastal ground.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+    },
+    {
+      "text": "The stadium is in Estoril on the coast west of Lisbon.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+    },
+    {
+      "text": "A day trip from the capital pairs well with the seaside.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_António_Coimbra_da_Mota"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium is Estoril Praia’s home. Part of the Nascente stand collapsed at its northern edge in March 2011 through ground subsidence near a stream canal.",
+      "zh": "這是埃斯托里爾的主場。2011年3月，球場 Nascente 看臺北緣因溪流渠道附近地層下陷而部分坍塌。"
+    },
+    "architecture": {
+      "en": "The upper north stand is closed because of structural defects in its foundations, so usable seating is well below the designed capacity.",
+      "zh": "由於地基結構缺陷，北看臺上層目前封閉，實際可用座位遠低於原設計容量。"
+    },
+    "moments": {
+      "en": "Sweden trained here before Euro 2004, and Portugal’s rugby team played qualifiers here, including against Uruguay for the 2007 World Cup.",
+      "zh": "2004年歐洲盃前瑞典隊在此集訓；葡萄牙橄欖球隊也在此踢過資格賽，包括爭取2007年世界盃資格的對烏拉圭之戰。"
+    },
+    "homeTeam": {
+      "en": "G.D. Estoril Praia play their Primeira Liga home matches in this compact coastal ground.",
+      "zh": "埃斯托里爾普拉亞在這座小巧的海濱球場出戰葡超主場賽事，看臺與草皮距離很近。"
+    },
+    "visiting": {
+      "en": "The stadium is in Estoril on the coast west of Lisbon. A day trip from the capital pairs well with the seaside.",
+      "zh": "球場位於里斯本以西的海濱城鎮埃斯托里爾，從首都出發看球可順道遊覽海岸。"
+    }
+  }
+}
