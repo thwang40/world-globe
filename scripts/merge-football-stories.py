@@ -201,7 +201,7 @@ def apply_catalog_name_overrides(stadium: dict, overrides: dict) -> None:
 
 
 def apply_fact_overrides(stadiums: list[dict]) -> None:
-    """Correct opened/capacity values that the data build scrapes wrongly; null means unknown."""
+    """Correct card facts that the data build gets wrong; null means unknown."""
     overrides = json.loads(FACT_OVERRIDES_PATH.read_text(encoding="utf-8"))
     for stadium in stadiums:
         for field, value in (overrides.get(stadium["id"]) or {}).items():

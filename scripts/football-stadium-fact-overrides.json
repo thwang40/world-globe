@@ -1,5 +1,6 @@
 {
-  "std-fu-jen-catholic-university-stadium": { "opened": null },
+  "std-fu-jen-catholic-university-stadium": { "opened": null, "surface": "artificial" },
+  "std-taiyuan-football-field": { "surface": "artificial" },
   "std-ming-chuan-university": { "opened": null },
   "std-national-taiwan-sport-university": { "opened": 2014 },
   "std-kaohsiung-nanzih-football-stadium": { "opened": 2022 },
