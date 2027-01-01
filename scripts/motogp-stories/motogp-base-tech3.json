@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-base-tech3",
+  "nameZh": "Tech3博爾姆萊米莫薩基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tech3",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Hervé Poncharal founded Tech3 in 1990",
+      "url": "https://en.wikipedia.org/wiki/Tech3"
+    },
+    {
+      "text": "Team based in Bormes-les-Mimosas, France",
+      "url": "https://en.wikipedia.org/wiki/Tech3"
+    },
+    {
+      "text": "2027 name Red Bull KTM Tech3",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "2027 riders Luca Marini and Senna Agius",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Hervé Poncharal founded Tech3 in 1990. The team is based in Bormes-les-Mimosas on the French Riviera and has run Yamaha, Honda, KTM and other machinery across three decades. The 2027 name is Red Bull KTM Tech3.",
+      "zh": "埃爾韋·龐沙拉爾於1990年創立Tech3。車隊基地在蔚藍海岸的博爾姆萊米莫薩，三十年來使用過山葉、本田、KTM等機械。2027年名稱是紅牛KTM Tech3。"
+    },
+    "architecture": {
+      "en": "The Bormes workshop sits inland from the Mediterranean coast of the Var. Tech3 prepares satellite KTM bikes supplied from the Austrian factory cluster.",
+      "zh": "博爾姆工場位於瓦爾省地中海海岸內陸。Tech3整備由奧地利工廠聚落供應的衛星KTM賽車。"
+    },
+    "moments": {
+      "en": "Tech3 gave riders such as Bradley Smith, Johann Zarco and Miguel Oliveira their premier-class breaks. Oliveira won Tech3's first MotoGP race at the 2020 Styrian Grand Prix on a KTM.",
+      "zh": "Tech3讓布拉德利·史密斯、約翰·扎爾科與米格爾·奧利維拉等人獲得頂級組機會。奧利維拉於2020年施蒂利亞大獎賽以KTM拿下Tech3首場MotoGP勝利。"
+    },
+    "homeTeam": {
+      "en": "Red Bull KTM Tech3 fields Luca Marini and Moto2 graduate Senna Agius in 2027. Enea Bastianini left the satellite seat for Trackhouse.",
+      "zh": "紅牛KTM Tech3在2027年派出盧卡·馬里尼與Moto2畢業生塞納·阿吉烏斯。埃內亞·巴斯蒂亞尼尼離開衛星席位轉投Trackhouse。"
+    },
+    "visiting": {
+      "en": "Bormes-les-Mimosas is east of Toulon. Visitors use Toulon-Hyères airport and the A57 motorway toward the Tech3 workshop town.",
+      "zh": "博爾姆萊米莫薩位於土倫東方。訪客使用土倫-耶爾機場與A57高速公路前往Tech3工場城鎮。"
+    }
+  },
+  "nameZhAliases": [
+    "Tech3"
+  ]
+}

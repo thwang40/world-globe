@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-mandalika",
+  "nameZh": "曼達利卡國際街道賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mandalika_International_Street_Circuit"
+  ],
+  "claims": [
+    {
+      "text": "Opened 12 November 2021 with World Superbike",
+      "url": "https://en.wikipedia.org/wiki/Mandalika_International_Street_Circuit"
+    },
+    {
+      "text": "Indonesian motorcycle Grand Prix joined MotoGP in 2022",
+      "url": "https://en.wikipedia.org/wiki/Mandalika_International_Street_Circuit"
+    },
+    {
+      "text": "Layout 4.301 km and 17 corners",
+      "url": "https://en.wikipedia.org/wiki/Mandalika_International_Street_Circuit"
+    },
+    {
+      "text": "2027 Round 20 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mandalika International Street Circuit on Lombok opened on 12 November 2021 with World Superbike rounds. The Indonesian motorcycle Grand Prix joined MotoGP in 2022, restoring a premier-class race to Indonesia after the last Shah Alam and Sentul era. Round 20 of 2027 is dated 31 October.",
+      "zh": "龍目島曼達利卡國際街道賽道於2021年11月12日以世界超級摩托車錦標賽分站啟用。印尼摩托車大獎賽於2022年加入MotoGP，在莎阿南與聖圖爾時代結束後讓頂級組重返印尼"
+    },
+    "architecture": {
+      "en": "The layout is 4.301 km with 17 corners, running beside Kuta Mandalika beaches. Despite the street-circuit name, the lap is a purpose-built closed course rather than a temporary city route.",
+      "zh": "配置全長4.301公里、17個彎道，沿著庫塔曼達利卡海灘延伸。雖然名稱含街道賽道，這是專用封閉賽道，並非臨時城市路線。"
+    },
+    "moments": {
+      "en": "Marco Bezzecchi set the MotoGP race lap record of 1:29.960 in 2026. The Mandalika weekend is the last Asian stop before the 2027 championship reaches Australia.",
+      "zh": "馬可·貝澤奇在2026年寫下1:29.960的MotoGP單圈紀錄。曼達利卡週末是2027年錦標賽抵達澳洲前的最後一個亞洲分站。"
+    },
+    "homeTeam": {
+      "en": "The Mandalika special economic zone built the circuit as a tourism anchor for Lombok. Indonesia's hosting rights have been discussed through a further five-year window after the first contract.",
+      "zh": "曼達利卡經濟特區把賽道建成龍目島的觀光核心。印尼主辦權在首份合約後另有五年延期討論。"
+    },
+    "visiting": {
+      "en": "Lombok International Airport is the arrival point. Spectators continue south toward Kuta Mandalika and the circuit gates.",
+      "zh": "龍目島國際機場是抵達點。觀眾再往南前往庫塔曼達利卡與賽道大門。"
+    }
+  }
+}

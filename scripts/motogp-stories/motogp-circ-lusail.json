@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-lusail",
+  "nameZh": "盧賽爾國際賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
+  ],
+  "claims": [
+    {
+      "text": "Opened 30 September 2004; inaugural Qatar motorcycle GP won by Sete Gibernau",
+      "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
+    },
+    {
+      "text": "Current layout 5.419 km, 16 turns, 1.068 km main straight",
+      "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
+    },
+    {
+      "text": "Permanent lighting added 2007; first MotoGP night race in 2008",
+      "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
+    },
+    {
+      "text": "2027 Round 2 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lusail International Circuit opened on 30 September 2004 after about a year of construction by 1,000 workers at a cost of US$58 million. Sete Gibernau won the first Qatar motorcycle Grand Prix that year. The 2027 Qatar round is scheduled for 14 March.",
+      "zh": "盧賽爾國際賽道於2004年9月30日啟用，約1,000名工人施工近一年，造價5,800萬美元。塞特·吉伯瑙贏得當年首屆卡達摩托車大獎賽。2027年卡達站排在3月14日。"
+    },
+    "architecture": {
+      "en": "The current Grand Prix layout is 5.419 km with 16 turns and a 1.068 km main straight. Artificial grass around the asphalt is meant to keep desert sand off the racing surface. FIA Grade 1 licensing covers the venue.",
+      "zh": "現行大獎賽配置全長5.419公里、16個彎道，主直道長1.068公里。柏油周圍鋪設人工草皮，用來阻擋沙漠沙粒進入賽道路面。盧賽爾國際賽道具備FIA一級認證。"
+    },
+    "moments": {
+      "en": "Permanent Musco lighting arrived in 2007. The 2008 Qatar Grand Prix was the first night race in MotoGP history. Marc Márquez set the current MotoGP lap record of 1:52.558 in 2026.",
+      "zh": "2007年裝設Musco永久照明。2008年卡達大獎賽是MotoGP史上首場夜間賽。馬克·馬爾克斯於2026年寫下1:52.558的現行MotoGP單圈紀錄。"
+    },
+    "homeTeam": {
+      "en": "Qatar has hosted a motorcycle Grand Prix every season since 2004, with a one-off Doha title in 2021. Formula One joined the venue in 2021 and has returned since 2023.",
+      "zh": "卡達自2004年起幾乎每年舉辦摩托車大獎賽，2021年曾以杜哈站名義舉行。一級方程式於2021年加入盧賽爾國際賽道，並自2023年起回歸。"
+    },
+    "visiting": {
+      "en": "The circuit lies just north of Doha beside the planned city of Lusail. Night sessions start after sunset so riders race under floodlights rather than afternoon heat.",
+      "zh": "賽道位於杜哈北方、規劃中的盧賽爾城旁。夜間賽程在日落後開始，車手在泛光燈下比賽，避開午後高溫。"
+    }
+  }
+}

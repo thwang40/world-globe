@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-mugello",
+  "nameZh": "穆傑羅賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mugello_Circuit"
+  ],
+  "claims": [
+    {
+      "text": "Opened 23 June 1974; Ferrari owner since 1988",
+      "url": "https://en.wikipedia.org/wiki/Mugello_Circuit"
+    },
+    {
+      "text": "Length 5.245 km, 15 turns, 1.141 km straight",
+      "url": "https://en.wikipedia.org/wiki/Mugello_Circuit"
+    },
+    {
+      "text": "Italian motorcycle Grand Prix regularly from the mid-1990s",
+      "url": "https://en.wikipedia.org/wiki/Mugello_Circuit"
+    },
+    {
+      "text": "2027 Round 8 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mugello Circuit opened on 23 June 1974 after construction in 1973, about 5 km east of the old road course that had hosted racing since the 1920s. Scuderia Ferrari has owned the Tuscan track since 1988 and used it for Formula One testing. The Italian motorcycle Grand Prix first visited the closed circuit in 1976 and became a regular MotoGP round in the mid-1990s. Round 8 of 2027 is dated 30 May.",
+      "zh": "穆傑羅賽道於1973年施工、1974年6月23日啟用，位於1920年代起辦賽的舊公路賽道以東約5公里。法拉利車隊自1988年起擁有這座托斯卡尼賽道，並用於一級方程式測試。義大利摩托車大獎賽於1976年首次造訪封閉賽道，1990年代中期成為MotoGP固定分站"
+    },
+    "architecture": {
+      "en": "The Grand Prix layout is 5.245 km with 15 turns and a 1.141 km straight. Stadium stands are listed at 50,000 seats. Elevation change through the Tuscan hills makes Mugello one of the fastest flowing laps on the MotoGP calendar.",
+      "zh": "大獎賽配置全長5.245公里、15個彎道，直道長1.141公里。體育場看臺列為50,000席。托斯卡尼丘陵的高低差讓穆傑羅賽道成為MotoGP賽曆上最流暢的高速單圈之一。"
+    },
+    "moments": {
+      "en": "Valentino Rossi won seven MotoGP races at Mugello between 2002 and 2008. Francesco Bagnaia set the MotoGP race lap record of 1:45.470 on a Ducati Desmosedici GP26 in 2026. The circuit also hosted the 2020 Tuscan Grand Prix, Ferrari's 1000th Formula One start.",
+      "zh": "瓦倫蒂諾·羅西在2002至2008年間於穆傑羅賽道七度贏得MotoGP。弗朗切斯科·巴尼亞在2026年以Ducati Desmosedici GP26寫下1:45.470的MotoGP單圈紀錄。此地也舉辦2020年托斯卡尼大獎賽，是法拉利第1,000場一級方程式出賽。"
+    },
+    "homeTeam": {
+      "en": "Mugello is Ferrari's home test track and a Ducati stronghold on race weekends. Italian fans fill the hillsides; the 2027 Italian Grand Prix remains the championship's Tuscan pilgrimage.",
+      "zh": "穆傑羅是法拉利的主場測試賽道，比賽週末也是杜卡迪的重鎮。義大利車迷擠滿山坡；2027年義大利大獎賽仍是錦標賽的托斯卡尼朝聖站。"
+    },
+    "visiting": {
+      "en": "The circuit is in Scarperia e San Piero, north of Florence. Visitors usually take the A1 motorway or regional trains toward the Mugello valley and walk up to the stadium entrance.",
+      "zh": "賽道位於佛羅倫斯以北的斯卡佩裏亞-聖皮耶羅。觀眾通常走A1高速公路或區域鐵路進入穆傑羅谷地，再步行至體育場入口。"
+    }
+  }
+}

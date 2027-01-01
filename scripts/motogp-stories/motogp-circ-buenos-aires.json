@@ -1,0 +1,48 @@
+{
+  "stadiumId": "motogp-circ-buenos-aires",
+  "nameZh": "奧斯卡與胡安加爾韋斯賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Autódromo_Oscar_y_Juan_Gálvez",
+    "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+  ],
+  "claims": [
+    {
+      "text": "Opened 9 March 1952 in Villa Riachuelo, Buenos Aires",
+      "url": "https://en.wikipedia.org/wiki/Autódromo_Oscar_y_Juan_Gálvez"
+    },
+    {
+      "text": "Ten Argentine motorcycle Grands Prix 1961-1999; return 2027",
+      "url": "https://en.wikipedia.org/wiki/Autódromo_Oscar_y_Juan_Gálvez"
+    },
+    {
+      "text": "No. 6 with Senna S layout 4.259 km and 19 turns",
+      "url": "https://en.wikipedia.org/wiki/Autódromo_Oscar_y_Juan_Gálvez"
+    },
+    {
+      "text": "2027 Argentine Grand Prix is Round 4 on 11 April",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Autódromo Oscar y Juan Gálvez opened on 9 March 1952 as Autódromo 17 de Octubre and later took the names of brothers Juan and Oscar Gálvez. Formula One raced here from 1953 to 1998. Ten Argentine motorcycle Grands Prix ran between 1961 and 1999, and MotoGP returns in 2027 after Termas de Río Hondo's run from 2014.",
+      "zh": "奧斯卡與胡安加爾韋斯賽道於1952年3月9日以「10月17日賽道」之名啟用，後來改以加爾韋斯兄弟命名。一級方程式於1953至1998年在此比賽。1961至1999年間舉辦過十屆阿根廷摩托車大獎賽，MotoGP在特爾馬斯站結束後於2027年重返。"
+    },
+    "architecture": {
+      "en": "The autodrome offers many numbered layouts. The No. 6 circuit with the Senna S, used for motorcycle races in 1998 and 1999, is listed at 4.259 km and 19 turns. A redevelopment programme is intended to lift the venue toward FIA Grade 2 and then Grade 1 for the MotoGP return.",
+      "zh": "這座賽道有多種編號配置。1998與1999年摩托車賽使用的6號賽道加冼拿S彎，列為全長4.259公里、19個彎道。改建計畫要把場地提升至FIA二級再至一級，以迎接MotoGP回歸。"
+    },
+    "moments": {
+      "en": "The last premier-class visit before the long gap was the 1999 Argentine Grand Prix.",
+      "zh": "漫長空窗前最後一次頂級組造訪是1999年阿根廷大獎賽"
+    },
+    "homeTeam": {
+      "en": "The 2027 Argentine Grand Prix replaces the Termas de Río Hondo venue that hosted the race from 2014. The Buenos Aires circuit sits in Villa Riachuelo, the southernmost barrio of the capital.",
+      "zh": "2027年阿根廷大獎賽取代2014年起承辦的特爾馬斯-德里奧翁多。布宜諾斯艾利斯賽道位於首都最南端的裏亞丘埃洛區。"
+    },
+    "visiting": {
+      "en": "Spectators reach the autodrome from central Buenos Aires by road toward the Riachuelo district. Grandstands around the flat site give a wide view of the many layout options.",
+      "zh": "觀眾從布宜諾斯艾利斯市中心搭車前往裏亞丘埃洛一帶。平坦場地上的看臺可眺望多種賽道配置。"
+    }
+  }
+}

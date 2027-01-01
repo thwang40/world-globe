@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-base-aprilia",
+  "nameZh": "阿普利亞車隊斯科爾澤基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aprilia_Racing",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Aprilia Racing lists Scorzè as MotoGP base",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "Official works return in 2022 under Piaggio",
+      "url": "https://en.wikipedia.org/wiki/Aprilia_Racing"
+    },
+    {
+      "text": "2027 riders Francesco Bagnaia and Marco Bezzecchi",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "RS-GP27 is the 2027 Aprilia motorcycle",
+      "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Aprilia Racing is the Noale-based competition arm of Piaggio. After earlier 250cc titles, the factory returned to the premier class as an official works team in 2022.",
+      "zh": "阿普利亞車隊是比亞喬集團以諾阿萊為根基的競賽部門。在較早的250c.c.冠軍之後，廠隊於2022年以正式廠隊身分重返頂級組"
+    },
+    "architecture": {
+      "en": "Scorzè sits in the Venetian plain near Noale, where Aprilia road bikes are built. Race assembly and logistics for the RS-GP27 are handled from this Veneto cluster rather than from a flyaway workshop.",
+      "zh": "斯科爾澤位於威尼斯平原、鄰近諾阿萊，阿普利亞公路車也在此一帶生產。RS-GP27的賽車組裝與後勤由這個威尼託聚落處理，而不是海外工場。"
+    },
+    "moments": {
+      "en": "Marco Bezzecchi won races for Aprilia in 2026, including the Misano weekend that reshaped the title fight. Francesco Bagnaia joins him for 2027 after six seasons and two titles with Ducati.",
+      "zh": "馬可·貝澤奇在2026年為阿普利亞拿下分站勝利，包括改寫冠軍戰局的米薩諾週末。弗朗切斯科·巴尼亞在杜卡迪效力六季並兩度封王後，於2027年加入。"
+    },
+    "homeTeam": {
+      "en": "Aprilia Racing is the factory team. SuperFile Trackhouse MotoGP Team runs Aprilia satellite bikes, with a European workshop in Noale.",
+      "zh": "阿普利亞車隊是廠隊。SuperFile Trackhouse車隊使用阿普利亞衛星賽車，歐洲工場設在諾阿萊。"
+    },
+    "visiting": {
+      "en": "Scorzè is north-west of Venice. Regional trains and the A4 motorway link the town to Venice Marco Polo airport.",
+      "zh": "斯科爾澤位於威尼斯西北。區域鐵路與A4高速公路連接該鎮與威尼斯馬可波羅機場。"
+    }
+  },
+  "nameZhAliases": [
+    "阿普利亞車隊"
+  ]
+}

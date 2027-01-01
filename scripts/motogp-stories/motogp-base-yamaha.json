@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-base-yamaha",
+  "nameZh": "山葉廠隊萊斯莫基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yamaha_Motor_Racing",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Yamaha lists Iwata and Lesmo as bases",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "Race team relocated to Italy in 2002",
+      "url": "https://en.wikipedia.org/wiki/Yamaha_Motor_Racing"
+    },
+    {
+      "text": "2027 riders Jorge Martín and Ai Ogura",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "Prima Pramac Yamaha is the 2027 satellite team",
+      "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Yamaha Factory Racing Team represents Yamaha Motor Company, whose motorcycle headquarters are in Iwata, Japan. The Grand Prix race team moved its European base to Italy in 2002.",
+      "zh": "山葉廠隊代表山葉發動機，摩托車總部位於日本磐田。大獎賽車隊於2002年把歐洲基地遷至義大利"
+    },
+    "architecture": {
+      "en": "Lesmo is a Brianza town north of Monza. The Italian workshop handles race assembly and European logistics, while Iwata remains the Japanese engineering home of the M1 project.",
+      "zh": "萊斯莫是蒙札以北的布里安扎城鎮。義大利工場負責賽車組裝與歐洲後勤，磐田仍是M1計畫的日本工程本營。"
+    },
+    "moments": {
+      "en": "Yamaha's last riders' title came with Fabio Quartararo in 2021. For 2027 the factory pair is Jorge Martín, the 2024 champion, and Ai Ogura, both switching from Aprilia machinery.",
+      "zh": "山葉最近一次車手冠軍是法比奧·誇塔拉羅的2021年。2027年廠隊組合是2024年冠軍豪爾赫·馬丁與小椋藍，兩人都從阿普利亞機械轉來。"
+    },
+    "homeTeam": {
+      "en": "Yamaha Factory Racing Team is the works entry. Prima Pramac Yamaha MotoGP runs the satellite YZR-M1 programme from Casole d'Elsa.",
+      "zh": "山葉廠隊是廠隊參賽單位。Prima Pramac山葉車隊從卡索萊德爾薩營運衛星YZR-M1計畫。"
+    },
+    "visiting": {
+      "en": "Lesmo is reached from Milan by regional train or the SS36. Monza's park and circuit are a short drive south of the Yamaha workshop town.",
+      "zh": "從米蘭搭區域鐵路或SS36公路可達萊斯莫。蒙札公園與賽道在山葉工場城鎮南方不遠處。"
+    }
+  },
+  "nameZhAliases": [
+    "山葉廠隊"
+  ]
+}

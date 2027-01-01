@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-portimao",
+  "nameZh": "阿爾加維國際賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Algarve_International_Circuit"
+  ],
+  "claims": [
+    {
+      "text": "Opened 2 November 2008 in Portimão",
+      "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"
+    },
+    {
+      "text": "First MotoGP Portuguese Grand Prix in 2020",
+      "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"
+    },
+    {
+      "text": "Motorcycling layout 4.592 km and 15 corners",
+      "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"
+    },
+    {
+      "text": "MotoGP lap record 1:38.237 Pedro Acosta 2025",
+      "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The Algarve International Circuit opened on 2 November 2008 in the hills above Portimão. Formula One visited for the Portuguese Grand Prix in 2020 and 2021. MotoGP first raced here in 2020 and has kept Portugal on the calendar; the 2027 Portuguese round moves up to 3 October as Round 17, the last European stop.",
+      "zh": "阿爾加維國際賽道於2008年11月2日在波爾蒂芒上方丘陵啟用。一級方程式於2020與2021年造訪葡萄牙大獎賽。MotoGP於2020年首次在此比賽並保留葡萄牙站；2027年葡萄牙站提前至10月3日第17站，作為最後一個歐洲分站。"
+    },
+    "architecture": {
+      "en": "The motorcycling layout is 4.592 km with 15 corners. Blind crests and heavy braking zones make Portimão physically demanding, especially late in the European summer.",
+      "zh": "摩托車配置全長4.592公里、15個彎道。盲頂與重煞車區讓波爾蒂芒對體能要求很高，尤其在歐洲夏末。"
+    },
+    "moments": {
+      "en": "Pedro Acosta set the MotoGP race lap record of 1:38.237 in 2025. Marc Márquez clinched the 2026 world championship at Portimão after crashing out of the Sprint in wet conditions.",
+      "zh": "佩德羅·阿科斯塔在2025年寫下1:38.237的MotoGP單圈紀錄。馬克·馬爾克斯在2026年於波爾蒂芒封王，此前他在濕地衝刺賽中摔車。"
+    },
+    "homeTeam": {
+      "en": "Portimão is Portugal's only MotoGP venue. The circuit also hosts World Superbike and endurance events on the Algarve coast.",
+      "zh": "波爾蒂芒是葡萄牙唯一的MotoGP場地。賽道也在阿爾加維海岸舉辦世界超級摩托車錦標賽與耐力賽。"
+    },
+    "visiting": {
+      "en": "Faro airport is the usual arrival point. Spectators drive west along the A22 toward Portimão and the Algarve International Circuit gates.",
+      "zh": "法魯機場是常見抵達點。觀眾沿A22公路向西駛向波爾蒂芒與阿爾加維國際賽道大門。"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-cota",
+  "nameZh": "美洲賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"
+  ],
+  "claims": [
+    {
+      "text": "Opened 21 October 2012; first purpose-built F1 track in the United States",
+      "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"
+    },
+    {
+      "text": "Grand Prix layout 5.513 km and 20 turns",
+      "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"
+    },
+    {
+      "text": "MotoGP Motorcycle Grand Prix of the Americas from 2013",
+      "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"
+    },
+    {
+      "text": "2027 Round 5 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Circuit of the Americas opened on 21 October 2012 after construction that began on 31 December 2010. Mario Andretti ran the ceremonial first laps in the Lotus 79 he used for the 1978 title. Formula One first raced here in November 2012, and MotoGP arrived for the Motorcycle Grand Prix of the Americas in 2013. The 2027 United States round is Round 5 on 25 April.",
+      "zh": "美洲賽道於2012年10月21日啟用，工程自2010年12月31日開始。馬裏奧·安德烈蒂駕駛1978年奪冠的Lotus 79完成象徵性首圈。一級方程式於2012年11月首次在此比賽，MotoGP則於2013年帶來美洲摩托車大獎賽"
+    },
+    "architecture": {
+      "en": "The Grand Prix layout measures 5.513 km with 20 turns. Turn 1 climbs a steep hill after the pit straight, a feature borrowed from the idea of classic European circuits. GPS-guided paving was used to meet FIA Grade 1 tolerances.",
+      "zh": "大獎賽配置全長5.513公里、20個彎道。維修區直道後的第1彎陡然爬坡，靈感來自歐洲經典賽道。施工使用GPS導引鋪面，以符合FIA一級公差。"
+    },
+    "moments": {
+      "en": "Ai Ogura set the MotoGP race lap record of 2:02.037 on an Aprilia RS-GP26 at the 2026 United States motorcycle Grand Prix. The Austin weekend has also hosted NASCAR, endurance racing and MotoAmerica.",
+      "zh": "小椋藍在2026年美國摩托車大獎賽以Aprilia RS-GP26寫下2:02.037的MotoGP單圈紀錄。奧斯汀週末也舉辦過NASCAR、耐力賽與MotoAmerica。"
+    },
+    "homeTeam": {
+      "en": "COTA is the only United States venue on the 2027 MotoGP calendar. The circuit is owned by Circuit of the Americas LLC and sits southeast of downtown Austin.",
+      "zh": "美洲賽道是2027年MotoGP賽曆上唯一的美國場地。賽道由Circuit of the Americas LLC擁有，位於奧斯汀市中心東南方。"
+    },
+    "visiting": {
+      "en": "Most visitors fly into Austin-Bergstrom International Airport and continue by road or shuttle toward Elroy Road. The observation tower and hill at Turn 1 are the usual spectator landmarks.",
+      "zh": "多數觀眾飛抵奧斯汀-伯格斯特國際機場，再搭車或接駁前往Elroy Road。觀景塔與第1彎山坡是常見的觀眾地標。"
+    }
+  }
+}

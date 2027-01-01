@@ -1,0 +1,48 @@
+{
+  "stadiumId": "motogp-circ-buriram",
+  "nameZh": "武裏南國際賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chang_International_Circuit",
+    "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+  ],
+  "claims": [
+    {
+      "text": "Opened 4 October 2014; first FIA Grade 1 and FIM Grade A circuit in Thailand",
+      "url": "https://en.wikipedia.org/wiki/Chang_International_Circuit"
+    },
+    {
+      "text": "Grand Prix layout 4.554 km and 12 turns; Hermann Tilke architect",
+      "url": "https://en.wikipedia.org/wiki/Chang_International_Circuit"
+    },
+    {
+      "text": "MotoGP Thailand Grand Prix from 2018; contract extended to 2031",
+      "url": "https://en.wikipedia.org/wiki/Chang_International_Circuit"
+    },
+    {
+      "text": "2027 Round 1 on the published MotoGP calendar",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Chang International Circuit, listed by Wikipedia as Buriram International Circuit, opened on 4 October 2014 after groundbreaking on 2 March 2013. Construction cost about 2 billion baht. Dorna confirmed a Thailand Grand Prix from 2018, and the MotoGP contract now runs through 2031.",
+      "zh": "武裏南國際賽道於2014年10月4日啟用，2013年3月2日動工，造價約20億泰銖。Dorna確認自2018年起舉辦泰國大獎賽，MotoGP合約目前延至2031年。"
+    },
+    "architecture": {
+      "en": "Hermann Tilke designed the 4.554 km Grand Prix layout with 12 turns. Grandstand seating is listed at 50,000, with another 50,000 places on the berms. The venue is Thailand's first FIA Grade 1 and FIM Grade A circuit.",
+      "zh": "赫爾曼·蒂爾克設計全長4.554公里、12個彎道的大獎賽配置。看臺座位列為50,000席，土坡另可容納50,000人。武裏南國際賽道是泰國首座FIA一級與FIM A級賽道。"
+    },
+    "moments": {
+      "en": "Marc Márquez won the first Thailand Grand Prix in 2018 and took the 2019 title here.",
+      "zh": "馬克·馬爾克斯在2018年拿下首屆泰國大獎賽，並於2019年在此封王。"
+    },
+    "homeTeam": {
+      "en": "Super GT, World Superbike and the Asia Road Racing Championship have also used the track.",
+      "zh": "超級GT、世界超級摩托車錦標賽與亞洲道路錦標賽也曾使用武裏南國際賽道。"
+    },
+    "visiting": {
+      "en": "The circuit sits in Buriram province in northeast Thailand. Race weekends draw large local crowds; the listed total capacity including berms is 100,000.",
+      "zh": "賽道位於泰國東北部武裏南府。比賽週末吸引大量本地觀眾；含土坡在內的總容量列為100,000人。"
+    }
+  }
+}

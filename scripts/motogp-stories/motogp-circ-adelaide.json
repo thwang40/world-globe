@@ -1,0 +1,49 @@
+{
+  "stadiumId": "motogp-circ-adelaide",
+  "nameZh": "阿德萊德街道賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adelaide_Street_Circuit",
+    "https://www.motogp.com/en/news/2026/08/30/2027-adelaide-motogp-circuit-unveiled/1087570",
+    "https://samsb.sa.gov.au/adelaide-street-circuit"
+  ],
+  "claims": [
+    {
+      "text": "Adelaide Street Circuit first opened 31 October 1985 for Formula One",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Street_Circuit"
+    },
+    {
+      "text": "2027 MotoGP layout 4.130 km and 15 corners",
+      "url": "https://www.motogp.com/en/news/2026/08/30/2027-adelaide-motogp-circuit-unveiled/1087570"
+    },
+    {
+      "text": "Restores Stag Corner, Rundle Road, Brewery Bend and Dequetteville Terrace",
+      "url": "https://samsb.sa.gov.au/adelaide-street-circuit"
+    },
+    {
+      "text": "2027 Australian Grand Prix is Round 21 on 14 November; first MotoGP city street race",
+      "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Adelaide Street Circuit first opened on 31 October 1985 and hosted eleven Formula One Australian Grands Prix through 1995 on a 3.780 km park-lands lap. A shorter 3.219 km version has served the Adelaide 500 since 1999. MotoGP leaves Phillip Island for Adelaide in 2027, using a rebuilt street circuit. Round 21 is dated 14 November.",
+      "zh": "阿德萊德街道賽道於1985年10月31日首次啟用，至1995年在3.780公里公園地帶賽道舉辦十一屆一級方程式澳洲大獎賽。較短的3.219公里版本自1999年起服務阿德萊德500。MotoGP於2027年離開菲利普島轉往阿德萊德，使用重建的街道賽道"
+    },
+    "architecture": {
+      "en": "The MotoGP layout unveiled on 30 August 2026 is 4.130 km with 15 corners. It brings back Stag Corner, Rundle Road, Brewery Bend and Dequetteville Terrace from the old Formula One map. The course remains a temporary street circuit assembled each November.",
+      "zh": "2026年8月30日公佈的MotoGP配置全長4.130公里、15個彎道。它帶回舊一級方程式地圖上的斯塔格彎、蘭德爾路、釀酒廠彎與德基特維爾臺地。賽道仍是每年十一月組裝的臨時街道賽道。"
+    },
+    "moments": {
+      "en": "No MotoGP lap record exists yet because 2027 is the debut. Formula One's Adelaide lap record is Damon Hill's 1:15.381 from 1993 on the old 3.780 km layout.",
+      "zh": "2027年是首次舉辦，因此尚無MotoGP單圈紀錄。一級方程式的阿德萊德單圈紀錄是達蒙·希爾1993年在舊3.780公里配置寫下的1:15.381"
+    },
+    "homeTeam": {
+      "en": "The South Australian Motor Sport Board promotes the Adelaide weekend. Construction of the new circuit was scheduled to start in December 2026, with MotoGP running the week before the Adelaide Grand Final.",
+      "zh": "南澳賽車運動委員會推廣阿德萊德週末。新賽道工程排在2026年12月開工，MotoGP在阿德萊德總決賽前一週舉行。"
+    },
+    "visiting": {
+      "en": "The circuit sits in Adelaide's eastern park lands beside the city centre. Visitors walk from the CBD or use Adelaide Metro trams and buses toward the temporary gates.",
+      "zh": "賽道位於阿德萊德市中心旁的東側公園地帶。觀眾可從市中心步行，或搭阿德萊德地鐵電車與巴士前往臨時大門。"
+    }
+  }
+}

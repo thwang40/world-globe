@@ -1,0 +1,52 @@
+{
+  "stadiumId": "motogp-base-lcr",
+  "nameZh": "LCR本田蒙地卡羅基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/LCR_Honda",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Lucio Cecchinello founded LCR in 1996",
+      "url": "https://en.wikipedia.org/wiki/LCR_Honda"
+    },
+    {
+      "text": "Team lists Monte Carlo as its base",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "2027 name Honda LCR",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "2027 riders Johann Zarco and David Alonso",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lucio Cecchinello founded LCR in 1996 and raced for the team in the 125cc and 250cc classes. LCR became a Honda satellite squad in the premier class and lists Monte Carlo as its base. The 2027 name on",
+      "zh": "盧西奧·切基內洛於1996年創立LCR，並曾為車隊出賽125c.c.與250c.c.級別。LCR成為頂級組的本田衛星車隊，基地列為蒙地卡羅"
+    },
+    "architecture": {
+      "en": "Monte Carlo is the registered home; race preparation uses Honda customer RC214V machines supplied from Asaka. The small principality base is administrative rather than a full factory campus.",
+      "zh": "蒙地卡羅是登記本營；比賽整備使用朝霞供應的本田客戶RC214V賽車。這個小公國基地偏行政功能，並非完整工廠園區。"
+    },
+    "moments": {
+      "en": "Cal Crutchlow took LCR Honda's first MotoGP win at Brno in 2016. Álex Márquez and Johann Zarco later added further premier-class podiums for the team.",
+      "zh": "卡爾·克拉奇洛於2016年在布爾諾拿下LCR本田首場MotoGP勝利。阿萊克斯·馬爾克斯與約翰·扎爾科其後再為車隊增添頂級組頒獎臺。"
+    },
+    "homeTeam": {
+      "en": "Honda LCR fields Johann Zarco and Moto3 champion David Alonso in 2027. Diogo Moreira left the satellite seat for the Honda factory team.",
+      "zh": "本田LCR在2027年派出約翰·扎爾科與Moto3冠軍大衛·阿隆索。迪奧戈·莫雷拉離開衛星席位，升上本田廠隊。"
+    },
+    "visiting": {
+      "en": "Monte Carlo is reached by train from Nice or Ventimiglia. The harbour and Casino district sit above the administrative offices used by LCR.",
+      "zh": "從尼斯或文蒂米利亞搭火車可達蒙地卡羅。港口與賭場區位於LCR使用的行政辦公室上方。"
+    }
+  },
+  "nameZhAliases": [
+    "LCR",
+    "本田LCR"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "stadiumId": "motogp-base-trackhouse",
+  "nameZh": "Trackhouse MotoGP諾阿萊基地",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Trackhouse_Racing",
+    "https://www.motogp.com/en/teams/motogp"
+  ],
+  "claims": [
+    {
+      "text": "Trackhouse entered MotoGP in 2024",
+      "url": "https://en.wikipedia.org/wiki/Trackhouse_Racing"
+    },
+    {
+      "text": "MotoGP bases listed as Nashville and Noale",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "2027 name SuperFile Trackhouse MotoGP Team; Aprilia machinery",
+      "url": "https://www.motogp.com/en/teams/motogp"
+    },
+    {
+      "text": "2027 riders Enea Bastianini and Manuel González",
+      "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Trackhouse Racing, founded by Justin Marks, entered MotoGP in 2024 after buying the former RNF Aprilia entry. The NASCAR team is based in Nashville; the MotoGP workshop uses Noale, beside Aprilia's factory town. The 2027 entry is SuperFile Trackhouse MotoGP Team.",
+      "zh": "賈斯汀·馬克斯創立的Trackhouse Racing在收購原RNF阿普利亞席位後，於2024年加入MotoGP。NASCAR車隊以納許維爾為基地；MotoGP工場使用諾阿萊，鄰近阿普利亞工廠城鎮。2027年參賽名稱是SuperFile Trackhouse車隊。"
+    },
+    "architecture": {
+      "en": "Noale is Aprilia's home town in Veneto. Trackhouse runs Aprilia satellite RS-GP machines from this European base while commercial operations stay in the United States.",
+      "zh": "諾阿萊是阿普利亞在威尼託的家鄉。Trackhouse從這個歐洲基地營運阿普利亞衛星RS-GP賽車，商務運作則留在美國。"
+    },
+    "moments": {
+      "en": "Raúl Fernández and Ai Ogura raced for Trackhouse in 2026 before both left for factory Ducati and Yamaha seats. Enea Bastianini and Moto2 champion Manuel González are the 2027 pair.",
+      "zh": "勞爾·費爾南德斯與小椋藍在2026年為Trackhouse出賽，其後分別轉往杜卡迪與山葉廠隊。埃內亞·巴斯蒂亞尼尼與Moto2冠軍曼努埃爾·岡薩雷斯是2027年組合。"
+    },
+    "homeTeam": {
+      "en": "Trackhouse is the only American-owned team on the 2027 MotoGP grid. It remains an Aprilia customer squad rather than a second factory entry.",
+      "zh": "Trackhouse是2027年MotoGP格子上唯一由美國擁有的車隊。它仍是阿普利亞客戶車隊，而不是第二支廠隊。"
+    },
+    "visiting": {
+      "en": "Noale is inland from Venice. Regional trains from Venezia Mestre reach the town, and the A4 motorway passes nearby.",
+      "zh": "諾阿萊位於威尼斯內陸。從威尼斯梅斯特雷搭區域鐵路可達該鎮，A4高速公路也在附近經過。"
+    }
+  },
+  "nameZhAliases": [
+    "Trackhouse"
+  ]
+}

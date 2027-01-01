@@ -1,0 +1,47 @@
+{
+  "stadiumId": "motogp-circ-misano",
+  "nameZh": "米薩諾馬可西蒙切利世界賽道",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Misano_World_Circuit"
+  ],
+  "claims": [
+    {
+      "text": "Opened 4 August 1972 as Autodromo Santa Monica",
+      "url": "https://en.wikipedia.org/wiki/Misano_World_Circuit"
+    },
+    {
+      "text": "San Marino motorcycle Grand Prix based here since 2007",
+      "url": "https://en.wikipedia.org/wiki/Misano_World_Circuit"
+    },
+    {
+      "text": "Renamed for Marco Simoncelli in 2012; layout about 4.226 km and 16 corners",
+      "url": "https://en.wikipedia.org/wiki/Misano_World_Circuit"
+    },
+    {
+      "text": "MotoGP lap record 1:30.877 Francesco Bagnaia 2024",
+      "url": "https://en.wikipedia.org/wiki/Misano_World_Circuit"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Misano World Circuit opened on 4 August 1972 as Autodromo Santa Monica on the Adriatic coast. The San Marino motorcycle Grand Prix moved here in 2007 after earlier editions at Mugello and Imola. In 2012 the venue was renamed Misano World Circuit Marco Simoncelli after the Italian rider who died at Sepang in 2011. Round 15 of 2027 is dated 12 September.",
+      "zh": "米薩諾世界賽道於1972年8月4日以聖莫尼卡賽道之名在亞得裏亞海岸啟用。聖馬利諾摩托車大獎賽於2007年移至此地，先前曾在穆傑羅與伊莫拉舉行。2012年場館改名為米薩諾馬可西蒙切利世界賽道，紀念2011年在雪邦喪生的義大利車手"
+    },
+    "architecture": {
+      "en": "The Grand Prix layout is about 4.226 km with 16 corners. The circuit runs clockwise, unusual on the MotoGP calendar, so riders load the opposite side of the tyre from most other rounds.",
+      "zh": "大獎賽配置全長約4.226公里、16個彎道。賽道以順時針方向進行，在MotoGP賽曆上少見，車手輪胎負荷側與多數分站相反。"
+    },
+    "moments": {
+      "en": "Francesco Bagnaia set the MotoGP race lap record of 1:30.877 in 2024. Misano is also a regular World Superbike venue and a winter test base for Italian teams.",
+      "zh": "弗朗切斯科·巴尼亞在2024年寫下1:30.877的MotoGP單圈紀錄。米薩諾也是世界超級摩托車錦標賽的固定場地，以及義大利車隊的冬季測試基地。"
+    },
+    "homeTeam": {
+      "en": "Although the race carries San Marino's name, the circuit is in Misano Adriatico, Italy. The 2027 San Marino Grand Prix weekend is listed by",
+      "zh": "雖然賽事冠上聖馬利諾之名，賽道位於義大利米薩諾-亞得裏亞提科"
+    },
+    "visiting": {
+      "en": "Rimini and Riccione are the usual beach bases. Spectators take the A14 motorway or regional trains to Misano Adriatico and walk to Misano World Circuit Marco Simoncelli.",
+      "zh": "裏米尼與裏喬內是常見的海灘住宿點。觀眾走A14高速公路或區域鐵路至米薩諾-亞得裏亞提科，再步行前往米薩諾馬可西蒙切利世界賽道。"
+    }
+  }
+}
