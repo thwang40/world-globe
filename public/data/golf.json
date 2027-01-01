@@ -175,7 +175,10 @@
           "https://www.masters.com/en_US/tickets/index.html",
           "https://www.golfchannel.com/pga-tour/news/masters-change-augusta-nationals-17th-hole-lengthened-10-yards"
         ]
-      }
+      },
+      "nameZhAliases": [
+        "奧古斯塔國家"
+      ]
     },
     {
       "id": "golf-crs-pga-frisco",
@@ -224,7 +227,10 @@
           "https://www.golfcompendium.com/2024/05/2027-pga-championship.html",
           "https://www.pgachampionship.com/news-media/articles/limited-corporate-hospitality-offerings-remain-for-2027-pga-championship-at-fields-ranch-east-at-pga-frisco"
         ]
-      }
+      },
+      "nameZhAliases": [
+        "菲爾茲牧場東場"
+      ]
     },
     {
       "id": "golf-crs-pebble-beach",
@@ -313,7 +319,7 @@
         "teamEn": "The 155th Open returns to the Old Course in 2027, 100 years after Jones won here. No venue has staged The Open more often, with 30 before 2027. Lydia Ko won the AIG Women's Open here in 2024. The R&A clubhouse stands by the 1st tee, while several clubs and the public share the right to play.",
         "teamZh": "2027 年第 155 屆英國公開賽重返老球場，距瓊斯 1927 年在此奪冠正好一百年。在此之前公開賽已在老球場舉行 30 次，是所有球場之最。2024 年 AIG 女子公開賽也在此舉行，紐西蘭的高寶璟奪冠。R&A 會所就在第 1 洞發球臺旁，老球場的使用權則由多個球會與一般民眾共享。",
         "visitEn": "To play, enter the ballot drawn two days ahead with at least two players and a maximum handicap of 36 before it closes at 2pm. Sundays are closed, so there is no Friday ballot, and single players can enter a separate draw the day before. On some Sundays the course turns into a park where townspeople stroll and picnic.",
-        "visitZh": "想下場可以參加提前兩天抽籤的 Ballot，至少兩人一組、差點上限 36，下場前兩天下午 2 點截止報名。週日不開放打球，所以沒有週五的抽籤；落單球員可在前一天另外參加單人抽籤。有些週日球場會變成鎮民散步野餐的公園，是不打球也能走進老球場的機會。",
+        "visitZh": "賽事與地圖標題使用「聖安德魯斯老球場」這個正式球場名稱。想下場可以參加提前兩天抽籤的 Ballot，至少兩人一組、差點上限 36，下場前兩天下午 2 點截止報名。週日不開放打球，所以沒有週五的抽籤；落單球員可在前一天另外參加單人抽籤。有些週日球場會變成鎮民散步野餐的公園，是不打球也能走進老球場的機會。",
         "sources": [
           "https://en.wikipedia.org/wiki/Old_Course_at_St_Andrews",
           "https://www.theopen.com/latest/st-andrews-old-course-enhancement-restoration-works",
@@ -359,7 +365,7 @@
         "teamEn": "The Chevron Championship began in 1972 as Dinah Shore's tournament, became a major in 1983 and moved to Memorial Park in 2026. Amy Alcott started the champion's leap into the water in 1988. A temporary pool stood beside the 18th green in 2026, with a man-made pond due for 2027.",
         "teamZh": "雪佛龍錦標賽 1972 年由黛娜·蕭爾創辦，1983 年升格大賽，2026 年移師紀念公園。艾美·奧爾科特 1988 年開啟冠軍跳水的傳統。2026 年第 18 洞果嶺旁臨時搭了跳水池，2027 年預計改為專用人工池塘。",
         "visitEn": "This is a city-owned public course, and tee times can be booked online or by phone on 832-968-7486. Monday to Thursday green fees are 30 dollars for residents and 120 dollars for non-residents, with higher weekend rates.",
-        "visitZh": "這是休士頓市立公眾球場，可線上或撥 (832) 968-7486 預約開球時間。週一至週四果嶺費市民 30 美元、非市民 120 美元，週末費率較高。",
+        "visitZh": "賽事與地圖標題使用「紀念公園高爾夫球場」這個正式球場名稱。這是休士頓市立公眾球場，可線上或撥 (832) 968-7486 預約開球時間。週一至週四果嶺費市民 30 美元、非市民 120 美元，週末費率較高。",
         "sources": [
           "https://www.memorialparkgolf.com/memorial-park-golf-course",
           "https://en.wikipedia.org/wiki/Memorial_Park_Golf_Course",
@@ -463,7 +469,10 @@
           "https://www.kpmgwomenspgachampionship.com/2027/tickets",
           "https://www.pgamediacenter.com/events/2027-kpmg-womens-pga-championship"
         ]
-      }
+      },
+      "nameZhAliases": [
+        "國會鄉村俱樂部"
+      ]
     },
     {
       "id": "golf-crs-evian",
@@ -502,7 +511,7 @@
         "teamEn": "Antoine and Franck Riboud launched the Evian Masters here in 1994, and Helen Alfredsson was the first champion. The LPGA co-sanctioned it from 2000, and it became a major in 2013. It is the only major in continental Europe and the only women's major played on the same course every year.",
         "teamZh": "里布家族的 Antoine 與 Franck Riboud 在 1994 年創辦愛維養大師賽，瑞典的海倫·阿爾弗雷德森是首屆冠軍。賽事自 2000 年起由 LPGA 共同認證，2013 年升格為大賽。它是歐陸唯一的大賽，也是唯一年年在同一座球場舉行的女子大賽。",
         "visitEn": "Amateurs can play year round with a handicap index of 35 or better, and guests of the resort hotels get preferential green fees. The Lake Course, six par 3s over 885 metres, is an easy warm-up.",
-        "visitZh": "業餘球員全年皆可下場，差點指數須在 35 以內；入住度假村飯店可享果嶺費優惠。旁邊的 Lake Course 有 6 個三桿洞、全長 885 公尺，很適合暖身。",
+        "visitZh": "賽事與地圖標題使用「愛維養度假村高爾夫俱樂部」這個正式球場名稱。業餘球員全年皆可下場，差點指數須在 35 以內；入住度假村飯店可享果嶺費優惠。旁邊的 Lake Course 有 6 個三桿洞、全長 885 公尺，很適合暖身。",
         "sources": [
           "https://golf-club.evianresort.com/en/golf-courses/the-champions-course",
           "https://golf-club.evianresort.com/en/news/news/evian-resort-golf-club-a-place-to-be",
@@ -545,7 +554,7 @@
       ],
       "detail": {
         "historyEn": "Scottish surgeon Laidlaw Purves surveyed the wild dunes from the tower of St Clement's Church in Sandwich, then founded the club and designed the course. It received its royal title in 1902. In 1894 it became the first club outside Scotland to host The Open, which JH Taylor won.",
-        "historyZh": "蘇格蘭外科醫師雷德洛·珀維斯從桑威奇聖克萊門特教堂的塔上眺望荒野沙丘，之後在此創立俱樂部並親自設計球場。俱樂部在 1902 年獲得皇家頭銜。1894 年它成為蘇格蘭以外第一個舉辦英國公開賽的球場，由約翰·亨利·泰勒奪冠。",
+        "historyZh": "賽事與地圖標題使用「皇家聖喬治高爾夫俱樂部」這個正式球場名稱。蘇格蘭外科醫師雷德洛·珀維斯從桑威奇聖克萊門特教堂的塔上眺望荒野沙丘，之後在此創立俱樂部並親自設計球場。俱樂部在 1902 年獲得皇家頭銜。1894 年它成為蘇格蘭以外第一個舉辦英國公開賽的球場，由約翰·亨利·泰勒奪冠。",
         "architectureEn": "This is a duneland links where blind and partly blind shots still matter despite changes in the last century. A towering bunker cut into a dune guards the 4th, the par-3 6th is called the Maiden and the 14th the Suez Canal. Thatched shelters and flags with the red cross of St George complete the look, and the 2027 AIG setup is par 70 at 6,630 yards.",
         "architectureZh": "這是起伏沙丘上的林克斯球場，盲洞與半盲洞雖經 20 世紀修改仍是特色。第 4 洞有切進沙丘的巨大沙坑，第 6 洞三桿洞別名「少女」，第 14 洞則叫「蘇伊士運河」。茅草涼亭與聖喬治紅十字旗是招牌景觀，2027 年 AIG 賽事設定為標準桿 70、6,630 碼。",
         "momentsEn": "The Open has been held here 15 times, with winners including Harry Vardon, Walter Hagen, Henry Cotton, Bobby Locke and Greg Norman. After Locke's win in 1949, traffic and course concerns kept The Open away for more than 30 years, until 1981. Collin Morikawa won the most recent edition in 2021 at 15 under par.",
@@ -601,7 +610,7 @@
         "teamEn": "The Players Championship began in 1974, when Jack Nicklaus won at Atlanta Country Club, and it has been played on the Stadium Course since 1982. Cameron Young won the 2026 edition.",
         "teamZh": "球員錦標賽 1974 年創辦，首屆由尼克勞斯在亞特蘭大鄉村俱樂部奪冠，1982 年起固定在 Stadium 球場舉行。2026 年冠軍是卡麥隆·楊。",
         "visitEn": "The public can play: resort guests book up to 12 months ahead through TPC Vacations and others 14 days ahead, with Stadium Course rates from 825 dollars from September to May and 575 dollars from June to August. The course is closed from 15 February to 16 March, 31 May to 28 June, 9 to 13 August and 11 to 31 October in 2027. Free hourly tours of the clubhouse and the 17th run from 9am to 4pm, except during the February to March and October closures.",
-        "visitZh": "球場開放公眾打球：度假村住客可透過 TPC Vacations 提前 12 個月預約，其他人可提前 14 天，Stadium 球場 9 至 5 月每人 825 美元起、6 至 8 月 575 美元起。2027 年 2 月 15 日至 3 月 16 日、5 月 31 日至 6 月 28 日、8 月 9 日至 13 日及 10 月 11 日至 31 日關閉。不打球也可參加每小時一場的免費會館與第 17 洞導覽（上午 9 時至下午 4 時），但 2 至 3 月與 10 月封場期間暫停。",
+        "visitZh": "賽事與地圖標題使用「TPC鋸齒草球場」這個正式球場名稱。球場開放公眾打球：度假村住客可透過 TPC Vacations 提前 12 個月預約，其他人可提前 14 天，Stadium 球場 9 至 5 月每人 825 美元起、6 至 8 月 575 美元起。2027 年 2 月 15 日至 3 月 16 日、5 月 31 日至 6 月 28 日、8 月 9 日至 13 日及 10 月 11 日至 31 日關閉。不打球也可參加每小時一場的免費會館與第 17 洞導覽（上午 9 時至下午 4 時），但 2 至 3 月與 10 月封場期間暫停。",
         "sources": [
           "https://en.wikipedia.org/wiki/TPC_at_Sawgrass",
           "https://en.wikipedia.org/wiki/The_Players_Championship",
