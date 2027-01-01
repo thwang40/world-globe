@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-yokohama",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yokohama_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%A9%AB%E6%BF%B1%E7%90%83%E5%A0%B4",
+    "https://www.baystars.co.jp/"
+  ],
+  "sections": {
+    "history": {
+      "en": "Yokohama Stadium opened in 1978 inside Yokohama Park, a green space with roots in the foreign settlement of the port's early days, where an older ground once stood. The Taiyo Whales moved across from Kawasaki that year. After DeNA bought the club, a major expansion ahead of the Tokyo Olympics added seats and rebuilt the fan experience.",
+      "zh": "橫濱球場 1978 年在橫濱公園內啟用，同年起成為大洋鯨（今橫濱DeNA海灣之星）的主場。2017 至 2020 年配合東京奧運進行擴建與整修，增加座位並重整觀賽體驗。"
+    },
+    "architecture": {
+      "en": "The compact open-air bowl sits in the middle of downtown, with artificial turf dyed to mimic dirt around the infield paths. The newer wing decks rise high above both foul lines and hang close to the action. Listed capacity is 35,250, and locals call the place Hamasuta.",
+      "zh": "球場緊湊地嵌在市中心，人工草皮在內野跑壘區染成紅土色。擴建後兩側高聳的「翼席」懸在邊線上方，視野又高又近。球場容量 35,250 人，當地人習慣暱稱它「ハマスタ」（Hama-Sta）。"
+    },
+    "moments": {
+      "en": "In 1998 closer Kazuhiro Sasaki and the \"machine-gun\" lineup sealed a Japan Series title on home turf, the franchise's first in 38 years. The Olympic baseball final of 2021 was played here, with Japan beating the United States. In November 2024 DeNA crushed SoftBank in Game 6 to take another championship before its own fans.",
+      "zh": "1998 年球隊睽違 38 年再度拿下日本一，2024 年又一次奪冠。2021 年舉行的東京奧運，棒球賽事也在這裡進行。"
+    },
+    "homeTeam": {
+      "en": "The DeNA BayStars turned a struggling franchise into a sell-out draw with clever design, their own craft beer and a strong sense of neighbourhood. Blue jerseys spill into the surrounding streets on game days. Mascot DB.Starman and his companions add to the family appeal.",
+      "zh": "橫濱DeNA海灣之星靠設計感行銷、自家精釀啤酒和社區經營，把曾經的弱隊變成場場爆滿的人氣球團。比賽日周邊街道盡是藍色球衣。吉祥物 DB.Starman 和夥伴們穿梭場邊，很受親子歡迎。"
+    },
+    "visiting": {
+      "en": "It is about three minutes from Kannai Station (JR Negishi Line and city subway) or Nihon-odori on the Minatomirai Line. Yokohama Chinatown is an easy walk for dinner, and shumai dumplings are sold inside. The park has gone cashless, so load a transit IC card or bring a credit card.",
+      "zh": "JR 根岸線或市營地鐵「關內站」、港未來線「日本大通站」出站走約 3 分鐘。橫濱中華街步行可達，場內也吃得到橫濱名產燒賣。球場已採無現金支付，記得替 Suica 等交通卡儲值或帶信用卡。"
+    }
+  }
+}

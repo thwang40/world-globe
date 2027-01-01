@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-truist",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Truist_Park",
+    "https://www.mlb.com/braves/ballpark",
+    "https://zh.wikipedia.org/wiki/Truist%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Braves stunned Atlanta in November 2013 by announcing they would leave Turner Field, the converted 1996 Olympic stadium, for a site in Cobb County near the junction of Interstates 75 and 285. The club argued that its fan base lived to the north and that it needed control of surrounding development. Gas pipelines had to be rerouted before building could start. It opened as SunTrust Park in 2017 and took the Truist name in 2020 after a bank merger.",
+      "zh": "2013年11月勇士宣布離開由1996年奧運主場改建的透納球場，遷往科布郡75號與285號州際公路交會處，震撼亞特蘭大。球團理由是多數球迷住在北郊，且希望掌握球場周邊開發；動工前還得先遷移地下天然氣管線。球場2017年以SunTrust Park之名啟用，銀行合併後於2020年改為Truist Park。"
+    },
+    "architecture": {
+      "en": "Populous fitted the park into sloping, rocky land, so many fans enter at a middle level and walk down. A tight site produced a steeper, more vertical bowl with cantilevered decks and a broad canopy for shade, and capacity is 41,084. About 775,000 bricks give it a Southeastern look. Beyond center field, evergreens, boulders and a waterfall form the batter’s eye, while a fountain erupts for home runs and wins.",
+      "zh": "Populous依著岩石坡地設計，許多觀眾從中層進場再往下走。基地有限讓看台更陡、更立體，上層以懸臂往內推，並有寬大的頂棚遮陽，容量41,084人。外牆動用約77.5萬塊磚，呈現美國東南部風格。中外野後方以常綠樹、巨石與瀑布作為打者背景，全壘打或勝利時噴泉高高沖起。"
+    },
+    "moments": {
+      "en": "Ender Inciarte hit the first regular-season home run here on April 14, 2017. The 2021 World Series brought Games 3, 4 and 5, including back-to-back late homers by Dansby Swanson and Jorge Soler that turned Game 4. On September 27, 2023, Ronald Acuña Jr. stole his 70th base, sealing the first 40-homer, 70-steal season. The 2025 All-Star Game ended in a swing-off, with Kyle Schwarber’s three homers carrying the National League.",
+      "zh": "2017年4月14日主場開幕戰，因西亞特敲出首支例行賽全壘打。2021年世界大賽第三至五戰在此舉行，第四戰史旺森與索雷爾連續轟出關鍵砲逆轉。2023年9月27日阿庫尼亞盜下單季第70壘，成為史上首位40轟70盜球員。2025年明星賽打到全壘打驟死對決，史瓦伯連開三砲替國聯奪勝。"
+    },
+    "homeTeam": {
+      "en": "The franchise traces its line through Boston and Milwaukee to Atlanta, where Hank Aaron broke Babe Ruth’s career home run record in 1974. The club won World Series titles in 1914, 1957, 1995 and 2021 and ruled its division throughout the 1990s with Greg Maddux, Tom Glavine, John Smoltz and Chipper Jones. Monument Garden inside the park centers on an Aaron statue backed by 755 bats, one for each career home run.",
+      "zh": "勇士隊史從波士頓、密爾瓦基一路走到亞特蘭大，漢克·阿倫1974年在此城打破貝比·魯斯生涯全壘打紀錄。球隊於1914、1957、1995、2021年四度奪冠，1990年代靠麥達克斯、葛拉文、史摩茲與奇柏·瓊斯稱霸分區。場內紀念園區以阿倫雕像為中心，背後用755支球棒象徵他的生涯全壘打數。"
+    },
+    "visiting": {
+      "en": "There is no rail station nearby: ride MARTA to Arts Center and transfer to a CobbLinc bus toward Cumberland, or book a rideshare and expect a wait after the last out. Make an evening of The Battery Atlanta, the open-air district outside the gates, and try an H&F Burger or a Southern dish at the ballpark. Daytime humidity is fierce, so look for shaded infield rows. Stadium tours run year-round on most days; reserve ahead.",
+      "zh": "球場附近沒有軌道車站：可搭MARTA捷運到Arts Center站，再轉CobbLinc公車往Cumberland方向，或叫車前往（散場時需排隊）。提早到球場外的露天商圈The Battery Atlanta逛街用餐，場內可嘗H&F漢堡與美國南方料理。夏季日場濕熱，盡量挑有遮陰的內野座位。多數日期有球場導覽，建議先預約。"
+    }
+  }
+}

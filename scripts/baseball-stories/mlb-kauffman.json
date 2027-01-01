@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-kauffman",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kauffman_Stadium",
+    "https://www.mlb.com/royals/ballpark",
+    "https://zh.wikipedia.org/wiki/%E8%80%83%E5%A4%AB%E6%9B%BC%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Jackson County voters approved the Truman Sports Complex in 1967, betting that baseball and football deserved separate stadiums when most cities were building shared ones. The Athletics left for Oakland anyway, and pharmaceutical entrepreneur Ewing Kauffman landed the expansion Royals. Their park opened in April 1973 as Royals Stadium and took his name in 1993. A $250 million overhaul finished in 2009; in 2026 the team announced plans for a new ballpark at Crown Center.",
+      "zh": "1967年傑克遜郡選民通過Truman運動園區，在各城市流行共用球場的年代，堅持棒球與美式足球各蓋一座。運動家仍遷往奧克蘭，藥廠企業家尤因·考夫曼接手擴編的皇家。球場1973年4月以Royals Stadium啟用，1993年改以他命名；2009年完成約2.5億美元翻修。2026年球隊宣布將在Crown Center興建新球場。"
+    },
+    "architecture": {
+      "en": "This is mid-century modern baseball: sweeping concrete, a crown-topped video board and stands that wrap the infield and stop near the foul poles, opening the outfield to fountains. The Water Spectacular stretches 322 feet (98 meters) with waterfalls running constantly and jets dancing between innings. AstroTurf gave way to grass in 1995. The renovation added a full outfield concourse and a team hall of fame. Listed capacity is 37,903.",
+      "zh": "這是中世紀現代主義的代表作：流線混凝土、頂著皇冠的大螢幕，看台環抱內野、在邊線標竿附近收尾，把外野留給噴泉。長達322英尺（約98公尺）的水景瀑布終日流動，局間噴泉起舞。1995年人工草皮換回天然草；翻修後增設環外野通道與球隊名人堂。容量37,903人。"
+    },
+    "moments": {
+      "en": "Nolan Ryan threw his first no-hitter here only weeks after the opening. The Royals won World Series Game 7 by 11–0 over St. Louis in 1985, Bret Saberhagen on the mound. Their 2014 return to October began with a wild-card comeback against Oakland, capped by Salvador Pérez’s 12th-inning single, 9–8. A year later they beat the Mets in the World Series, opening with a 14-inning win in this park.",
+      "zh": "啟用才幾週，諾蘭·萊恩就在此投出生涯首場無安打比賽。1985年世界大賽第七戰，薩伯哈根主投，皇家以11比0大勝紅雀封王。2014年睽違多年重返季後賽，外卡戰一路追趕運動家，裴瑞茲第12局安打以9比8氣走對手。隔年世界大賽首戰在此鏖戰14局獲勝，最終擊敗大都會奪冠。"
+    },
+    "homeTeam": {
+      "en": "George Brett is the franchise’s north star, a three-decade batting champion who played only in Royal blue. Frank White came through the club’s unusual baseball academy, and manager Dick Howser led the first title. The Royals’ identity leans on speed, defense and a small market punching upward, revived today by shortstop Bobby Witt Jr. A red seat behind home honors Negro Leagues legend Buck O’Neil.",
+      "zh": "喬治·布雷特是球隊永遠的北極星，橫跨三個年代拿下打擊王，生涯只穿皇家藍。法蘭克·懷特出身球團獨特的棒球學校，總教練豪瑟率隊拿下首冠。皇家以速度、守備和小市場以小搏大著稱，如今由游擊手小巴比·威特接棒。本壘後方一張紅色座椅紀念黑人聯盟傳奇巴克·奧尼爾。"
+    },
+    "visiting": {
+      "en": "There is no rail service; drive, or take a rideshare from downtown in about 15 minutes, and agree on a pickup spot before the crowd spills out. Tailgating in the shared lot with Arrowhead is part of the ritual. Kansas City barbecue, burnt ends especially, is the thing to eat. Walk the outfield at sunset for fountain photos and visit the Royals Hall of Fame. Bring a clear bag. Tours depend on the event calendar.",
+      "zh": "這裡沒有軌道交通，建議開車或從市中心叫車（約15分鐘），散場前先約好上車點。在與Arrowhead共用的大停車場開後車廂派對是傳統。必吃堪薩斯城燒烤，尤其是牛胸焦脆肉塊（burnt ends）。傍晚沿外野通道拍噴泉，順遊皇家名人堂。入場請用透明包；導覽依活動日程開放。"
+    }
+  }
+}

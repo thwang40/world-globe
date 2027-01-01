@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-tianmu",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%AF%8D%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.weichuan-dragons.com/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "Tianmu Baseball Stadium opened in 1999 on Taipei’s northern flank as a city-run diamond for amateur baseball and the Taiwan national-team pipeline. The Wei Chuan Dragons revived CPBL nights here after their return season, blending nostalgic Tianmu amateur memories with modern LED scoreboards. It remains one of the league’s most neighborhood-embedded parks—apartment balconies overlook bullpen warm-ups.",
+      "zh": "天母棒球場1999年啟用，位於臺北北緣市立場地，長年是業餘與國手培育搖籃。味全龍復活後把部分中職主場帶回天母，連結老球迷記憶與新照明螢幕。公寓陽台俯瞰牛棚是此地獨特風景，社區與職棒距離極近。"
+    },
+    "architecture": {
+      "en": "Capacity lists at 10,000 in a shallow gradient bowl hugging foul territory. Open air and tall light towers define night games; wind from Yangmingshan foothills can drift fly balls toward third base. The park is compact enough that relief pitchers hear crowd counts during warm-up tosses.",
+      "zh": "容量登錄約10,000席，看台坡度平緩、界外區不大。高桿照明主導夜賽，陽明山麓來風偶爾把外野飛球吹向三壘側。牛棚距離看台近，後援投手熱身常聽得到球迷報數。"
+    },
+    "moments": {
+      "en": "Dragons revival-year walk-offs became instant social-media loops from Tianmu’s close cameras. Historic amateur finals and CPBL double-headers share the same chalk lines Wei Chuan now brands in green and gold.",
+      "zh": "龍隊重返後的天母再見安打，因視角近而成社群熱傳。昔日青少與業餘決賽與今日味全綠金主場共用同一套界線，歷史層次疊加。"
+    },
+    "homeTeam": {
+      "en": "The Wei Chuan Dragons split northern home dates between Tianmu and Taipei Dome, but Tianmu carries the amateur-royalty story and weekday school-night atmosphere the franchise markets to families.",
+      "zh": "味全龍在天母與大巨蛋分擔主場；天母承載業餘王者敘事與平日晚間家庭客群。"
+    },
+    "visiting": {
+      "en": "MRT Tamsui–Xinyi Line (Zhishan or Mingde stations) plus short bus hops reach Zhongshan North sections near the park. Street parking is scarce—MRT is safer on Dragons fireworks nights. Concessions favor Taiwan ballpark classics; third-base grandstand gets afternoon shade first.",
+      "zh": "捷運淡水信義線芝山或明德站轉公車，沿中山北路可達。路邊停車位少，煙火賽建議搭捷運。小吃以台灣球場經典為主；三壘看台較早遮到下午日照。"
+    }
+  }
+}

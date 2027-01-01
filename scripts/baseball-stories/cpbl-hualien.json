@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-hualien",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%8A%B1%E8%93%AE%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.weichuan-dragons.com/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "Hualien Baseball Stadium opened in 2001 beside the Pacific coastal plain, giving eastern Taiwan a pro-quality diamond for national tournaments. Wei Chuan Dragons schedule eastern homestands here so fans avoid the cross-island drive to Taipei every month.",
+      "zh": "花蓮棒球場2001年啟用，坐擁東部海岸平原，是東部少數符合職棒規模的場地。味全龍安排東部主場，減少球迷每月翻山到北部。"
+    },
+    "architecture": {
+      "en": "Capacity near 5,500 in a breezy open bowl—Pacific wind can knock down routine fly balls toward left-center. Lighting is adequate for CPBL night standards but fans notice salt air on metal bleachers.",
+      "zh": "容量約5,500席，海風常從左中外野灌入，高飛球可能被吹回場內。照明達職棒夜間需求，金屬看台帶有鹽分黏手感。"
+    },
+    "moments": {
+      "en": "U23 and amateur national camps used Hualien’s quiet mornings before Dragons weekend series brought Taipei media trucks over Suhua Highway.",
+      "zh": "國手青訓營常在晨霧中練球；龍隊週末賽則讓媒體車隊跨海隧道後首次在東部夜拍。"
+    },
+    "homeTeam": {
+      "en": "Wei Chuan markets Hualien as an eastern heritage gate—smaller capacity but emotional for local Little League families who see CPBL stars on home soil.",
+      "zh": "味全把花蓮當東部門戶，容量不大卻讓在地少棒家庭第一次在平日晚間看到職棒主力。"
+    },
+    "visiting": {
+      "en": "TRA Hualien Station plus local buses reach the park; Taroko Highway traffic can delay Friday arrivals. Seafood vendors and mochi shops surround the gates. Outfield line seats cool with ocean breeze; bring a jacket after the ninth on spring nights.",
+      "zh": "臺鐵花蓮站轉市區公車可到，週五蘇花改或玉蘭線車潮可能遲到。攤販海鮮、麻糬居多。外野席受海風，春季九局後要加外套。"
+    }
+  }
+}

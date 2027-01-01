@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-target",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Target_Field",
+    "https://www.mlb.com/twins/ballpark",
+    "https://zh.wikipedia.org/wiki/%E6%A8%99%E9%9D%B6%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Twins spent 28 seasons under the Metrodome's fabric roof and more than a decade arguing for a way out, surviving relocation rumors and even a 2001 contraction plan that would have erased the franchise. Legislation in 2006 finally paired team money with a Hennepin County sales tax, and crews squeezed a ballpark onto a cramped parking lot beside rail lines and a freeway. Outdoor major-league baseball returned to Minnesota when Target Field opened in April 2010.",
+      "zh": "雙城在大都會巨蛋的布質屋頂下打了28季，也為了新球場爭論超過十年，期間傳出遷隊，2001年甚至被列入聯盟裁撤球隊的計畫。2006年州議會終於通過由球團出資、Hennepin郡銷售稅分擔的方案，工程團隊硬是在鐵路與快速道路包夾的停車場用地塞進一座球場。標靶球場2010年4月啟用，大聯盟露天棒球重返明尼蘇達。"
+    },
+    "architecture": {
+      "en": "Populous wrapped the park in honey-colored Kasota limestone quarried in southern Minnesota and rejected both retro brick and a costly roof. A broad canopy, radiant heaters and a heated playing field answer the northern spring. Double-deck bullpens stack in left-center, a high wall guards right, and the footprint is about as tight as Fenway's, which keeps seats close and the skyline in view.",
+      "zh": "Populous建築事務所以明州南部開採的蜂蜜色Kasota石灰岩包覆外觀，既不走復古紅磚路線，也沒有花大錢蓋屋頂。寬大的頂棚、輻射暖爐與加溫球場用來對付北國春寒。左中外野的牛棚上下兩層堆疊，右外野立著高牆；基地大小和芬威球場相當接近，座位貼近場地，抬頭就是市區天際線。"
+    },
+    "moments": {
+      "en": "Jim Thome's two-run walk-off homer against the White Sox in August 2010 was the first great roar of the new building. The 2014 All-Star Game brought Derek Jeter's farewell Midsummer Classic and an MVP night for Mike Trout. In October 2023 Royce Lewis homered twice as the Twins snapped an 18-game postseason losing streak, then swept Toronto for their first series win since 2002.",
+      "zh": "2010年8月，Jim Thome面對白襪敲出兩分再見全壘打，是新球場第一次震天歡呼。2014年明星賽成為基特最後一次出賽的明星舞台，Mike Trout獲選MVP。2023年10月，Royce Lewis單場兩轟，雙城終止季後賽18連敗，接著橫掃藍鳥，拿下2002年以來首次季後賽系列勝利。"
+    },
+    "homeTeam": {
+      "en": "Originally the Washington Senators, the club arrived in Minnesota in 1961 and won the World Series in 1987 and 1991, both while playing indoors. Harmon Killebrew, Tony Oliva, Rod Carew, Kent Hrbek, Kirby Puckett and hometown catcher Joe Mauer connect the eras. The Minnie and Paul sign in center field shows two players shaking hands across the Mississippi and comes alive after a Twins home run.",
+      "zh": "球隊前身是華盛頓參議員，1961年移師明尼蘇達，1987與1991年兩度贏得世界大賽，當時都還在室內主場。Harmon Killebrew、Tony Oliva、Rod Carew、Kent Hrbek、帕基特與出身本地的捕手Joe Mauer串起各個世代。中外野的「Minnie與Paul」看板描繪兩名球員隔著密西西比河握手，雙城開轟時就會亮燈動起來。"
+    },
+    "visiting": {
+      "en": "Metro Blue and Green Line light rail trains terminate at Target Field Station just outside, so the airport is one ride away, and skyways link the parking ramps to downtown. Gates carry retired numbers such as 3 for Killebrew and 34 for Puckett. Try a Jucy Lucy, walleye or wild rice soup, and pose on the giant gold glove in Target Plaza. April and October nights can be near freezing, so dress in layers.",
+      "zh": "輕軌Blue線與Green線的終點Target Field站就在球場旁，從機場一趟車可達，空中走廊也把停車樓和市中心連在一起。各入口以退休背號命名，例如3號紀念Killebrew、34號紀念帕基特。可嘗嘗內餡爆漿起司的Jucy Lucy漢堡、梭鱸魚或野米濃湯，再到Target Plaza的巨型金手套上拍照。四月與十月夜晚可能接近冰點，記得多層次穿搭。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-sutter",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sutter_Health_Park",
+    "https://www.mlb.com/athletics/ballpark",
+    "https://www.milb.com/sacramento"
+  ],
+  "sections": {
+    "history": {
+      "en": "West Sacramento turned a stretch of old warehouses and rail yards into a ballpark in under nine months, after ground was broken in late 1999. The city joined Sacramento and Yolo counties in a financing authority whose bonds are repaid from stadium revenue rather than taxes. Wet spring weather delayed the finishing work, so the River Cats played their first month on the road before the home debut on May 15, 2000. Raley Field became Sutter Health Park after the 2019 season.",
+      "zh": "西沙加緬度把一片舊倉庫與鐵道調車場改造成球場，1999年底動工後不到九個月主體便完成。市府聯合沙加緬度郡與優洛郡成立融資機構，公債靠球場營收償還而非稅金。2000年春季陰雨拖延收尾工程，河貓隊只好先打一個月客場，5月15日才舉行主場首戰。原名Raley Field，2019年球季結束後更名為Sutter Health Park。"
+    },
+    "architecture": {
+      "en": "This is a compact minor-league design: a single main grandstand around the infield, suites above it, and grass berms in right and left field, for a listed capacity of 14,014. The Sacramento River separates it from the state capital, and the gold Tower Bridge frames the view from many spots. Before the Athletics arrived in 2025, crews upgraded lights, video, sound and field care, and built a new home clubhouse beyond the left-field wall.",
+      "zh": "這是典型的緊湊型小聯盟球場：環繞內野的單層主看台、上方包廂，左右外野鋪設草坡，登錄容量14,014人。球場與加州首府僅一河之隔，許多角度都能望見金色的塔橋（Tower Bridge）。為迎接2025年進駐的運動家，場方升級照明、大螢幕、音響與草皮養護設備，並在左外野牆後方新建主隊更衣室。"
+    },
+    "moments": {
+      "en": "The park hosted the 2005 Triple-A All-Star Game, won 11–5 by the Pacific Coast League. Its first regular-season major-league game came on March 31, 2025, when the Cubs beat the Athletics 18–3 and catcher Carson Kelly hit for the cycle before 12,192 fans. Earlier, the River Cats gave local crowds Triple-A national championships in 2007, 2008 and 2019, turning a new market into one of the minors’ strongest draws.",
+      "zh": "2005年3A明星賽在此舉行，太平洋岸聯盟以11比5獲勝。2025年3月31日迎來首場大聯盟例行賽，小熊以18比3大勝運動家，捕手卡森·凱利在12,192名觀眾面前完成完全打擊。更早之前，河貓隊已在2007、2008與2019年拿下3A全國冠軍，讓這個新興市場成為小聯盟的票房重鎮。"
+    },
+    "homeTeam": {
+      "en": "Two clubs share the calendar: the River Cats, now the San Francisco Giants’ Triple-A affiliate, and the Athletics, who left Oakland after 2024. The A’s agreed to play here from 2025 through 2027, with an option for 2028 while their Las Vegas ballpark is finished. They play under the simple name “Athletics” during the stay, and the smallest capacity in the majors makes young stars such as Nick Kurtz unusually easy to watch up close.",
+      "zh": "球場由兩支球隊輪流使用：現為舊金山巨人3A的沙加緬度河貓，以及2024年後離開奧克蘭的運動家。運動家簽約自2025年打到2027年，若拉斯維加斯新球場尚未完工，可續用至2028年；過渡期間隊名僅稱「Athletics」。這裡是大聯盟容量最小的主場，能近距離欣賞庫爾茲（Nick Kurtz）等年輕強打。"
+    },
+    "visiting": {
+      "en": "Walk over Tower Bridge from Old Sacramento or downtown in roughly 15 to 25 minutes; Amtrak riders can do the same from Sacramento Valley Station. Parking beside the park is limited on sellouts. Summer day heat often passes 35°C, so bring sunscreen, though evenings cool when the Delta breeze arrives. Lawn berm spots suit families on a budget. Look for California tri-tip and local craft beer, and check whether it is a River Cats or A’s date before buying.",
+      "zh": "可從老沙加緬度或市中心步行跨過塔橋，約15到25分鐘；搭Amtrak到Sacramento Valley車站的旅客也能走同一路線。熱門場次球場旁車位很快滿。夏季白天常超過攝氏35度，記得防曬，傍晚三角洲海風吹來會明顯轉涼。外野草坡適合預算有限的親子。可找找加州烤三角肉（tri-tip）與在地精釀；購票前先確認當天是河貓還是運動家出賽。"
+    }
+  }
+}

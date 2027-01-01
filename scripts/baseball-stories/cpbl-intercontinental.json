@@ -1,0 +1,31 @@
+{
+  "stadiumId": "cpbl-intercontinental",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%87%BA%E4%B8%AD%E6%B4%B2%E9%9A%9B%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.tibs.com.tw/about/item/66.html",
+    "https://www.brothers.tw/POR0111_",
+    "https://zh.wikipedia.org/wiki/2013%E5%B9%B4%E4%B8%96%E7%95%8C%E6%A3%92%E7%90%83%E7%B6%93%E5%85%B8%E8%B3%BDB%E7%B5%84"
+  ],
+  "sections": {
+    "history": {
+      "en": "Taichung Intercontinental Baseball Stadium opened on 9 November 2006 for the 16th IBAF Intercontinental Cup, renamed from “International” to mark that tournament—not for the World Baseball Classic. The CTBC Brothers adopted the park in January 2015; from the 2016 season the club pledged a majority of home games here under its city agreement. Listed capacity is 20,000 beside the national training complex in Beitun.",
+      "zh": "臺中洲際棒球場2006年11月9日啟用，為當年第16屆洲際盃棒球錦標賽而建，並因此由「國際棒球場」改名為洲際，並非為世界棒球經典賽而興建。2015年1月7日中信兄弟認養為首座認養主場；依臺中市協議，自2016年球季起兄弟主場賽事過半在此。場地位於北屯區，登錄容量20,000席，與洲際棒球訓練場相鄰。"
+    },
+    "architecture": {
+      "en": "The open bowl seats about 20,000 with a broad outfield and a baseball-stitch landmark along the rim. Beitun sits inland—afternoon sun and local valley breeze matter more than coastal “sea wind.” Night LEDs replaced early metal-halide glare. Party decks added in the 2010s spread sightlines beyond the infield grandstand.",
+      "zh": "開放式碗型球場約20,000席，外野寬廣，上緣有棒球縫線意象地標。場地都在北屯內陸，傍晚日照與山前氣流會影響打球，並非海濱球場的「海風」型態。夜空照明多年整修後，打擊練習輪廓比早期金鹵燈清楚。2010年代增設家庭區與派對看台，分散原本內野集中視線。"
+    },
+    "moments": {
+      "en": "Pool B of the 2013 World Baseball Classic played six games here in March 2013; Chinese Taipei topped the pool and Yang Da-hsiang won pool MVP, with a record 23,431 fans for the Korea matchup. CTBC Brothers Taiwan Series celebrations and extra-inning playoff nights rank among the loudest in Taichung.",
+      "zh": "2013年3月世界棒球經典賽B組在洲際進行六場預賽，中華隊以分組第一晉級，陽岱鋼獲B組MVP；對韓國一戰湧入23,431人，為當時國內棒球賽事最高票房之一。中信兄弟在洲際奪下台灣大賽或季後關鍵戰的吼聲，則是中職球迷的週末記憶。"
+    },
+    "homeTeam": {
+      "en": "The CTBC Brothers anchor their brand here—green merchandise tunnels, mascot sections, and most weekend home stands route fans to Beitun. The club still books Taipei Dome, Xinzhuang, and other sites, but Intercontinental is the day-to-day home base since the 2016 majority-home pledge.",
+      "zh": "中信兄弟主場品牌與洲際深度綁定，綠色周邊動線、吉祥物應援區與多數週末主場都在此；仍會搭配大巨蛋、新莊等檔期，但自2016年起洲際是常態主場核心。爭冠週末或「兄弟象」情懷檔期仍常一座難求。"
+    },
+    "visiting": {
+      "en": "From THSR Taichung Station, shuttle buses and local buses reach the ballpark zone on game days; local riders also use city buses along Taiwan Boulevard and Chongde corridors. Arrive early for pork-ball rice and bubble tea vendors outside the plazas. Infield lower boxes feel louder when the Brothers’ drummers start; outfield berm seats cool faster under night breeze. Parking lots surround the training complex—expect queues after Friday fireworks shows.",
+      "zh": "高鐵臺中站轉乘接駁或市區公車，沿臺灣大道、崇德路可到洲際園區；賽日另有球隊或市政府疏運。開賽前園外滷肉飯、飲料攤常排隊。內野下層離應援鼓最近；外野草皮區夜風較涼。訓練場周邊平面停車位多，週五煙火賽後撤場需耐心。"
+    }
+  }
+}

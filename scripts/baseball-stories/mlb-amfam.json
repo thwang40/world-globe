@@ -1,0 +1,31 @@
+{
+  "stadiumId": "mlb-amfam",
+  "sources": [
+    "https://en.wikipedia.org/wiki/American_Family_Field",
+    "https://www.mlb.com/brewers/ballpark",
+    "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%AE%B6%E5%BA%AD%E7%90%83%E5%A0%B4",
+    "https://en.wikipedia.org/wiki/2026_World_Series"
+  ],
+  "sections": {
+    "history": {
+      "en": "Milwaukee built this park to succeed County Stadium, paying for much of it with a five-county sales tax so divisive that a state senator who cast the deciding vote was recalled. Work suffered a tragedy on 14 July 1999, when the giant crane nicknamed Big Blue collapsed while lifting a roof section and killed three ironworkers, pushing the debut back a year. It opened in April 2001 as Miller Park and took its current name in 2021, after American Family Insurance acquired the naming rights.",
+      "zh": "密爾瓦基為了接替老舊的郡立球場而興建新家，主要靠周邊五個郡加徵銷售稅籌款；這項方案爭議之大，讓投下關鍵一票的州參議員遭到罷免。1999年7月14日，暱稱「Big Blue」的巨型起重機在吊裝屋頂時倒塌，三名鋼構工人罹難，工期因此延後一年。球場於2001年4月以Miller Park之名啟用，2021年起由American Family保險公司冠名，改為現名。"
+    },
+    "architecture": {
+      "en": "The signature is a fan-shaped retractable roof, unique in North America: its panels pivot from a point behind home plate and can close in roughly ten minutes. Tall glass walls let daylight reach the natural grass, and wheeled heat lamps nurse the turf through the off-season. A brick exterior and arched windows give the enormous structure the look of an old Midwestern industrial hall.",
+      "zh": "最醒目的是北美獨一無二的扇形開闔屋頂，屋頂板以本壘後方為軸心旋轉，大約十分鐘就能關閉。高大的玻璃牆讓陽光照進天然草皮，休賽季還要推出帶輪的加熱燈架替草地保暖。磚紅外牆搭配拱形窗，使這座龐然大物帶有美國中西部老工業廠房的氣質。"
+    },
+    "moments": {
+      "en": "The 2002 All-Star Game here ended 7–7 after 11 innings when both sides ran out of pitchers. In September 2008 Hurricane Ike moved an Astros series north, and the Cubs' Carlos Zambrano threw a no-hitter at a neutral site. Two weeks later CC Sabathia's complete game clinched the Brewers' first playoff berth since 1982, and in October 2026 the park staged its first World Series games, both narrow home wins over Tampa Bay.",
+      "zh": "2002年明星賽在此打完11局以7比7收場，原因是雙方投手用罄。2008年9月颶風艾克迫使太空人主場賽事北移，小熊投手Carlos Zambrano就在這個中立場地投出無安打比賽。兩週後CC Sabathia完投勝，替釀酒人拿下1982年以來首張季後賽門票；2026年10月，球場迎來隊史在此的首批世界大賽，兩場都以一分之差擊敗光芒。"
+    },
+    "homeTeam": {
+      "en": "The Brewers began life in 1969 as the Seattle Pilots, moved to Milwaukee in 1970, won the 1982 American League pennant and switched to the National League in 1998. The long wait ended in 2026: they swept the Dodgers for the pennant, then beat the Rays in five games for the first championship in franchise history. Statues of Hank Aaron, Robin Yount, Bud Selig and broadcaster Bob Uecker greet fans outside.",
+      "zh": "釀酒人的前身是1969年的西雅圖Pilots，1970年遷到密爾瓦基，1982年贏得美聯冠軍，1998年改隸國聯。漫長等待在2026年結束：先橫掃道奇拿下國聯冠軍，再以五場擊敗光芒，贏得隊史第一座世界大賽冠軍。球場外立著漢克·阿倫、Robin Yount、Bud Selig與球評傳奇Bob Uecker的雕像。"
+    },
+    "visiting": {
+      "en": "The park sits beside Interstate 94 west of downtown with no rail station, so most people drive, rideshare or take a game-day bar shuttle; Amtrak riders from Chicago arrive downtown at the Milwaukee Intermodal Station, and cyclists can use the Hank Aaron State Trail. Come early to tailgate, order a bratwurst with Stadium Sauce, and stay put for the Racing Sausages in the middle of the sixth. Bernie Brewer's slide is in left field, and ballpark tours are offered.",
+      "zh": "球場位於市中心西側、94號州際公路旁，附近沒有火車站，多數人開車、叫車或搭酒吧提供的比賽日接駁車；從芝加哥搭Amtrak可到市中心的Milwaukee Intermodal Station，騎單車則能走Hank Aaron州立步道。建議提早到停車場體驗車尾野餐，進場點一份淋上Stadium Sauce的德式香腸，第六局中段別錯過香腸賽跑。吉祥物Bernie的溜滑梯在左外野上方，球場也提供導覽。"
+    }
+  }
+}

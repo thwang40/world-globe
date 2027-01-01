@@ -1,0 +1,30 @@
+{
+  "stadiumId": "abl-brisbane-viticon",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Holloway_Field",
+    "https://theabl.com.au/",
+    "https://www.brisbanebandits.com.au/"
+  ],
+  "sections": {
+    "history": {
+      "en": "Windsor Royals volunteers hunted for a permanent site for a decade after forming in 1955, finally winning Brisbane City Council approval at Spencer Park in Newmarket. The diamond opened on 10 May 1964 and was renamed Holloway Field to honour club founder Stan Holloway. Tiered seating expansions in 1986 and Bandits-era refurbishments after 2013 turned a suburban Royals ground into Viticon Stadium, the Bandits’ home once the franchise left the Brisbane Exhibition Ground.",
+      "zh": "溫莎皇家隊 1955 年成立後尋地十年，1964 年終獲市議會同意在 Newmarket 的 Spencer Park 動土。同年 5 月 10 日啟用，並以創會者 Stan Holloway 為 Holloway Field 命名。1986 年擴建階梯看台，2013 年後俠盜隊進駐前再整修，把社區球場磨成現今 Viticon Stadium，取代展覽場成為主場。"
+    },
+    "architecture": {
+      "en": "Listed capacity is 1,500 seated on grass with regulation fencing, sunken dugouts, twin bullpens, battery cages, and scorer’s boxes packed into a city-fringe block. Floodlights first lit Market Street on 24 September 1982; a sprinkler system followed two years later. Dimensions play medium—left field about one hundred two metres, centre near one hundred nine—with a brick backstop and refreshed netting added for the 2013–14 ABL move.",
+      "zh": "登錄容量 1,500 座，天然草皮，有標準圍網、下沉式休息區、雙牛棚、打擊籠與記分席，挤在城市邊緣街區。1982 年 9 月 24 日首次夜間照明，兩年後裝設噴灌。中外野約一百零二至一百零九公尺，2013–14 遷入職棒時增砌磚本壘後牆與换新防球網。"
+    },
+    "moments": {
+      "en": "Before the 2000 Sydney Olympics the Netherlands national team trained here under the new towers. Queensland’s Claxton Shield entries used Holloway as a home stage before the modern ABL. After the 2014 MLB Opening Series at the Sydney Cricket Ground, the foul poles fabricated for that event were trucked north and erected at Holloway ahead of the 2014–15 Bandits season—Queensland suddenly shared hardware with a major-league showcase.",
+      "zh": "2000 年雪梨奧運前，荷蘭國家隊曾在此夜燈訓練。現代職棒重啟前，昆士蘭 Claxton Shield 多場賽事亦以 Holloway 為據。2014 年雪梨板球場 MLB 開幕系列賽後，為活動打造的界外標桿北運並架設於此，2014–15 俠盜球季開打前完成——昆士蘭社群球場短暫與大聯盟展覽共享硬體。"
+    },
+    "homeTeam": {
+      "en": "Brisbane Bandits treat the park as a summer festival: church-league intimacy with open-roster imports and frequent promotions. The Windsor Royals still chart youth innings on the same grass, so the Bandits sell continuity from junior club baseball to December-January ABC broadcasts.",
+      "zh": "布里斯本俠盜把這裡做成夏季祭典：座位近、洋將輪替快、促銷多。溫莎皇家隊青少年賽事仍共用草皮，行銷上強調從社區少年棒到十二月 ABC 轉播的同一條路。"
+    },
+    "visiting": {
+      "en": "Spencer Park sits off Market Street in Newmarket; Bowen Hills and Albion stations on the Queensland Rail City network are the nearest trains, with a walk or short rideshare across the Gateway corridor. Street parking on match nights is tight—rideshare drop-off at the Main Street gate saves circling. Canteens serve heat-friendly pies and cold drinks; third-base grandstand shade arrives first for December twilight. Check Bandits socials for closed-road days when Windsor Royals tournaments stack before ABL gates open.",
+      "zh": "球場在 Newmarket 的 Spencer Park、Market Street 旁；最近的城鐵為 Bowen Hills 或 Albion 站，可步行或搭計程車跨過廊道。賽夜路邊停車位少，建議在 Main Street 入口下車。小吃以熱天適合的派與冷飲為主；12 月黃昏時三壘看台較早有遮蔭。皇家隊青少年賽與職棒門開疊加時，先查俠盜社群是否封路。"
+    }
+  }
+}

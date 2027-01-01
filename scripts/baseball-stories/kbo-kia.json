@@ -1,0 +1,30 @@
+{
+  "stadiumId": "kbo-kia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gwangju-Kia_Champions_Field",
+    "https://zh.wikipedia.org/wiki/%E5%85%89%E5%B7%9E%E8%B5%B7%E4%BA%9E%E5%86%A0%E8%BB%8D%E7%90%83%E5%A0%B4",
+    "https://tigers.co.kr/"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Tigers' early glory came at worn-out Mudeung Stadium. Rather than patch it again, Gwangju tore up the athletics ground next door in late 2011 and opened Champions Field there in 2014. The city owns the park, while Kia paid a substantial share of the cost in return for long-term operating rights.",
+      "zh": "老虎隊早年在老舊的無等球場出賽。光州市 2011 年底拆掉旁邊的田徑場動工，2014 年啟用冠軍球場。球場產權屬市政府，起亞分擔部分建設費，換取長期經營使用權。"
+    },
+    "architecture": {
+      "en": "The field sits below street level, so fans walk in at concourse height and can keep watching while circling the park. Seats face the mound comfortably, with table boxes, family zones and a grassy outfield section, all over natural turf. Listed capacity is 20,500.",
+      "zh": "球場地面低於周邊道路，觀眾從環場走道高度進場，繞一圈都看得到比賽。座椅角度朝向投手丘，另有桌席包廂、親子區與外野草地席，場地為天然草皮。球場容量 20,500 人。"
+    },
+    "moments": {
+      "en": "On October 28, 2024, Kia beat Samsung 7-5 in Game 5 to win the Korean Series, its twelfth title and the first clinched in Gwangju since 1987. That same season 20-year-old Kim Do-young, the league MVP, electrified this crowd on the way to becoming the youngest 30-homer, 30-steal player in KBO history.",
+      "zh": "起亞虎隊史多次拿下韓國大賽冠軍，遷入冠軍球場後又在 2017 與 2024 年封王。"
+    },
+    "homeTeam": {
+      "en": "Descended from the Haitai Tigers, the KIA Tigers are the most decorated club in Korea and have never lost a Korean Series they reached through 2024. In Honam, support carries regional pride. Red uniforms, drumming and the popular \"pickoff dance\" of their cheerleaders have travelled far on social media.",
+      "zh": "起亞虎承襲海陀虎血脈，是韓國奪冠最多的球團，截至 2024 年打進韓國大賽 12 次全部封王。對湖南地區而言，支持老虎是鄉土認同。紅色球衣、震天鼓聲與啦啦隊的招牌舞步在網路上紅到海外。"
+    },
+    "visiting": {
+      "en": "Gwangju's subway does not pass the park, so take a city bus or taxi from Gwangju-Songjeong KTX station or the U-Square bus terminal, about 20 to 30 minutes. The city is famous for its food: try tteok-galbi beef patties near Songjeong or a hearty duck soup. Big games can sell out return trains, so book early.",
+      "zh": "光州地鐵沒有經過球場，請從「光州松汀」KTX 站或 U-Square 客運總站搭公車或計程車，約 20 到 30 分鐘。光州以美食聞名，松汀的牛肉餅排、暖胃的鴨肉湯都值得排進行程。焦點戰回程車票搶手，提早訂位。"
+    }
+  }
+}

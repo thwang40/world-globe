@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-rogers",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rogers_Centre",
+    "https://www.mlb.com/bluejays/ballpark",
+    "https://zh.wikipedia.org/wiki/%E7%BE%85%E6%B8%A3%E5%A3%AB%E4%B8%AD%E5%BF%83"
+  ],
+  "sections": {
+    "history": {
+      "en": "A rain-soaked 1982 Grey Cup at Exhibition Stadium set Toronto chanting for a dome. Architect Rod Robbie and engineer Michael Allen designed one on the old railway lands beside the CN Tower, and it opened as SkyDome in June 1989. Rogers, owner of the Blue Jays, bought it for a fraction of its cost and renamed it in 2005, then spent the 2022–24 off-seasons rebuilding the interior for baseball.",
+      "zh": "1982年在露天Exhibition Stadium舉行的灰盃大雨滂沱，讓多倫多人高喊要蓋巨蛋。建築師Rod Robbie與工程師Michael Allen在CN塔旁的舊鐵道用地設計出方案，1989年6月以SkyDome之名啟用。藍鳥母公司Rogers以遠低於造價的金額買下，2005年改名，又利用2022至2024年的休賽季把內部改造得更適合棒球。"
+    },
+    "architecture": {
+      "en": "This was the first stadium with a fully retractable motorized roof: two middle panels slide and a rounded end swings around to nest over the fixed north section in about 20 minutes. A hotel is built into the outfield wall, with rooms looking onto the turf. The recent renovation turned seats toward home plate, shrank foul ground, created asymmetrical fences and added outfield bars, leaving a capacity of 39,150.",
+      "zh": "這是全球第一座完全由馬達開闔屋頂的體育場：中段兩片平移、南端弧形屋頂旋轉，約20分鐘就能收疊在固定的北側上方。外野牆面嵌著旅館，部分客房直接俯瞰球場。近年改建讓座位轉向本壘、縮小界外區、做出不對稱全壘打牆並增設外野酒吧區，容量調整為39,150人。"
+    },
+    "moments": {
+      "en": "In 1992 the first World Series games outside the United States were played here. Joe Carter's walk-off homer in Game 6 on 23 October 1993 won a second straight title. José Bautista's 2015 bat flip and Edwin Encarnación's 2016 Wild Card walk-off revived October baseball, and George Springer's three-run homer in Game 7 of the 2025 ALCS returned Toronto to the World Series.",
+      "zh": "1992年，世界大賽首次在美國境外開打就在這裡。1993年10月23日第六戰，Joe Carter的再見全壘打帶來二連霸。2015年José Bautista的甩棒、2016年Edwin Encarnación的外卡戰再見轟，讓十月棒球重燃熱度；2025年美聯冠軍賽第七戰，George Springer三分砲把多倫多送回世界大賽。"
+    },
+    "homeTeam": {
+      "en": "The Blue Jays joined the American League in 1977 and, since Montreal's Expos left, have been Canada's only major-league club, drawing fans from coast to coast. They drew more than four million in a season during the championship years. Roy Halladay, Carlos Delgado and Vladimir Guerrero Jr. are later favorites, and the 2025 team took the Dodgers to extra innings in Game 7.",
+      "zh": "藍鳥1977年加入美聯，蒙特婁博覽會隊遷走後成為加拿大唯一的大聯盟球隊，球迷遍布東西兩岸，冠軍年代單季觀眾曾突破400萬人次。Roy Halladay、Carlos Delgado與小葛雷諾是後來的人氣代表，2025年更與道奇纏鬥到世界大賽第七戰延長賽。"
+    },
+    "visiting": {
+      "en": "Come through Union Station, served by TTC Line 1, GO trains and the UP Express from Pearson Airport, then follow the enclosed SkyWalk toward the CN Tower. Poutine and loaded hot dogs are easy picks, and sausage carts line the streets outside. The upper-level outfield social areas are open spots to mingle. Roof status depends on weather, so bring a layer in April; tours are usually available on non-event days.",
+      "zh": "可先到Union Station，這裡匯集TTC地鐵1號線、GO通勤列車和來自皮爾森機場的UP Express，再沿室內SkyWalk朝CN塔方向走。起司肉汁薯條poutine和豪華配料熱狗是方便的選擇，場外也有成排香腸攤車。外野高層的交誼區適合邊走邊看。屋頂開關視天氣而定，四月記得多帶一件；非活動日通常可參加導覽。"
+    }
+  }
+}

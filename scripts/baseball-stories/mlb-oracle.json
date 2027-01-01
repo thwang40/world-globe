@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-oracle",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oracle_Park",
+    "https://www.mlb.com/giants/ballpark",
+    "https://zh.wikipedia.org/wiki/%E7%94%B2%E9%AA%A8%E6%96%87%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Candlestick Park's biting wind helped sink several public proposals for a replacement until Peter Magowan's ownership group offered to pay for a downtown park largely with private money, which voters approved in 1996. Ground was broken in China Basin in December 1997, and the park opened in spring 2000 as Pacific Bell Park. It later carried the SBC and AT&T names before Oracle took over in 2019.",
+      "zh": "Candlestick Park的刺骨海風讓巨人亟欲搬家，但多次公費方案闖關失敗，直到Peter Magowan領軍的老闆群提出以民間資金為主在市區蓋球場，1996年獲選民同意。1997年12月於China Basin動土，2000年春天以Pacific Bell Park之名啟用，之後歷經SBC、AT&T冠名，2019年改為Oracle Park。"
+    },
+    "architecture": {
+      "en": "The bay dictates the shape: the right-field line is only 309 feet, but a 24-foot brick wall with archways honors Willie Mays's number, and beyond it lies McCovey Cove. Right-center swings out into Triples Alley. Behind the left-field seats stand a giant Coca-Cola bottle with slides and an oversized vintage glove, and part of the out-of-town scoreboard is still worked by hand.",
+      "zh": "球場形狀由海灣決定：右外野邊線只有309英尺，卻立著向威利·梅斯24號致敬、高約7.3公尺且開有拱窗的紅磚牆，牆外就是麥考維灣。右中外野向外深深凹出「三壘打巷」。左外野看台後方有附溜滑梯的巨型可樂瓶和超大復古手套，他場比分板至今仍有一部分靠人工翻牌。"
+    },
+    "moments": {
+      "en": "Barry Bonds hit his 73rd homer of the season here in October 2001 and passed Hank Aaron with number 756 on 7 August 2007. Matt Cain threw the first perfect game in Giants history in June 2012, and Travis Ishikawa's three-run walk-off in October 2014 clinched the pennant on the way to a third title in five years.",
+      "zh": "2001年10月邦茲在此敲出單季第73轟，2007年8月7日再以生涯第756號全壘打超越漢克·阿倫。2012年6月Matt Cain投出巨人隊史首場完全比賽；2014年10月Travis Ishikawa的三分再見全壘打敲定國聯冠軍，球隊隨後完成五年三冠。"
+    },
+    "homeTeam": {
+      "en": "The Giants came west from New York in 1958 with Mays already a star, but waited more than half a century for their first San Francisco championship, winning in 2010, 2012 and 2014. Willie McCovey, Juan Marichal, Orlando Cepeda, Gaylord Perry and Mays are honored in bronze outside. Catcher Buster Posey, leader of all three title teams, returned to run baseball operations.",
+      "zh": "巨人1958年帶著已是球星的梅斯從紐約西遷，卻等了半世紀以上才在舊金山嘗到冠軍，之後於2010、2012、2014年三度封王。場外豎立梅斯、麥考維、Juan Marichal、Orlando Cepeda與Gaylord Perry的銅像。三冠陣中的核心捕手Buster Posey，退休後回隊執掌棒球營運。"
+    },
+    "visiting": {
+      "en": "Take Muni Metro's N line to 2nd and King, Caltrain to 4th and King, or a ferry that docks behind center field. Dress for summer fog with a warm layer even on sunny afternoons. Gilroy garlic fries and the crab sandwich on grilled sourdough are local favorites. Along the waterfront promenade you can peek through the right-field wall for free, and ballpark tours run on many days.",
+      "zh": "可搭Muni Metro的N線到2nd and King站、Caltrain到4th and King站，或坐渡輪直接停靠中外野後方碼頭。舊金山夏天常起霧，即使午後晴朗也要帶件保暖外套。Gilroy大蒜薯條和酸麵包烤蟹肉三明治是在地名物。沿海濱步道可從右外野牆的開口免費看球，平日多數時候也有球場導覽。"
+    }
+  }
+}

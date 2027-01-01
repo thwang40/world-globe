@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-taoyuan",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%A8%82%E5%A4%A9%E6%A1%83%E5%9C%92%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.rakutenmonkeys.com/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "Rakuten Taoyuan Baseball Stadium opened in 2009 when the Lamigo/Monkeys franchise committed to a custom home in Taoyuan County. The park replaced leased municipal fields as the club’s brand center, later painted in Rakuten red and hosting Japan Series–style cheer under new ownership. Dome discussions occasionally swirl, but the open bowl still defines Monkeys home identity.",
+      "zh": "樂天桃園棒球場2009年啟用，猿人／桃猿隊決定在桃園縣自置主場，告別租用市立場地時代。後來換上樂天紅視覺與日式應援元素。雖曾討論巨蛋化，迄今仍是一座開放式主場，是中職桃園品牌核心。"
+    },
+    "architecture": {
+      "en": "Listed capacity is 18,000 with a party deck beyond left field that became the model for CPBL picnic seating. Outfield is roomy; night lights attract moths on humid June starts. The main video board sits above third base, synchronized with oendan brass-and-drum tunnels.",
+      "zh": "容量約18,000席，左外野派對看台開創中職野餐式觀賽風潮。外野寬敞，梅雨季夜場燈光常引來蛾類。三壘上方大螢幕與樂天応援團銅管鼓陣連動，成主場儀式感來源。"
+    },
+    "moments": {
+      "en": "Lamigo/Monkeys three-peats and Taiwan Series clinchers turned Taoyuan’s red bowl into a nightly pep rally. After Rakuten took over, oendan culture and loud autumn playoff series define the park’s open-air atmosphere.",
+      "zh": "桃猿三連霸與台灣大賽封王賽，讓桃園主場變成紅色應援海。樂天接手後的季後賽夜戰與職監、委屈寺等應援文化，是這座開放式球場的招牌記憶。"
+    },
+    "homeTeam": {
+      "en": "The Rakuten Monkeys schedule most home games here, importing Japanese cheering culture while keeping Taoyuan school-night promotions. Capacity 18,000 scales with inflatable tunnels, princess nights, and mascot races between innings.",
+      "zh": "樂天桃猿主場賽事多在這裡，引進日本式應援與桃園在地的學童夜。18,000席搭配鯨魚炮、主題夜與跑壘，節奏由球隊主導。"
+    },
+    "visiting": {
+      "en": "Taoyuan Metro Airport Line Qingpu Station is the usual rail stop, with buses across Qingpu and Bade toward the stadium. High-Speed Rail Taoyuan Station offers occasional event shuttles on marquee weekends. Local fried food and takoyaki stands cluster at outfield gates; arrive early if you want left-field lawn spots.",
+      "zh": "機場捷運青埔站下車，再搭公車橫跨青埔、八德方向；重大賽事高鐵桃園站偶有接駁。外野門口油炸小吃與章魚燒攤多，想坐左外野草皮區要提早進場卡位。"
+    }
+  }
+}

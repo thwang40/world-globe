@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-taitung",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E8%87%BA%E6%9D%B1%E6%A3%92%E7%90%83%E6%9D%91",
+    "https://www.unilions.com.tw/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "The Taitung Baseball Village opened in 2006 as a national youth academy hub—its first stadium hosts CPBL games when Uni-President schedules eastern goodwill homestands. The 6,500-seat field sits beside training dormitories that produced countless Taiwan youth national rosters.",
+      "zh": "臺東棒球村2006年啟用，第一棒球場是青訓聖地之一，統一獅偶爾排東部主場在此回饋基層。容量約6,500席，與選手村、訓練場相鄰，培養多屆國手。"
+    },
+    "architecture": {
+      "en": "Compact municipal bowl with shallow outfield and strong cross-breeze from the Pacific side valleys. Bullpens are visible from general admission—fans watch pro relievers beside youth practice mounds on doubleheader camp days.",
+      "zh": "小型開放球場，外野不遠，河谷風貫穿看台。牛棚從一般席可見，青訓營與職棒同日時能同看兩種層級的投手丘。"
+    },
+    "moments": {
+      "en": "Lions eastern weekends turn low-capacity nights into community festivals with indigenous cultural performances between innings. Youth World Cup qualifiers on the village’s other diamonds occasionally overlap with CPBL chalk lines.",
+      "zh": "統一東部主場常變部落文化表演加棒球嘉年華。其他球場辦青年國際賽時，職棒週末與青訓選手擦肩。"
+    },
+    "homeTeam": {
+      "en": "Uni-President lists Taitung as a rotating goodwill home, not a nightly workhorse—yet local sponsors treat each visit like a county fair tied to Lions orange.",
+      "zh": "統一把臺東當輪替式東部主場，不是天天排賽，但在地業者把每場當Orange嘉年華。"
+    },
+    "visiting": {
+      "en": "Fly to Taitung Airport or brave Southern Cross-Island Highway buses; rideshares meet TRA Taitung Station on game days. Snacks lean toward aboriginal millet treats and sweet potatoes. Parking is informal grass lots—arrive before youth camp buses clog lanes.",
+      "zh": "可搭臺東航空站或山上公路客運；臺鐵臺東站賽日較易叫車。小吃偏原住民小米與地瓜。停車多為草坪，青訓大巴會堵通道，宜早到。"
+    }
+  }
+}

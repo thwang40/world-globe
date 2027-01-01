@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-citi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Citi_Field",
+    "https://www.mlb.com/mets/ballpark",
+    "https://zh.wikipedia.org/wiki/%E8%8A%B1%E6%97%97%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Shea Stadium had served the Mets since 1964, but it was a multipurpose bowl with distant seats. After an early-2000s financing deal collapsed, a revised plan put a baseball-only park in Shea's parking lot, with construction under way by 2006. Citi Field opened in April 2009, and Shea's site became parking, with plaques marking where its bases lay.",
+      "zh": "大都會自1964年起以謝亞球場為家，但那是一座座位偏遠的多功能碗形球場。2000年代初的籌資協議破局後，修訂方案改在謝亞的停車場上蓋棒球專用球場，2006年已經動工。花旗球場2009年4月啟用，謝亞原址則變成停車場，地面留有標記原壘包位置的紀念牌。"
+    },
+    "architecture": {
+      "en": "The brick-and-arch front deliberately echoes Brooklyn's Ebbets Field, and the soaring Jackie Robinson Rotunda engraves nine values associated with him into its floor and archways. Bridge motifs include the outfield Shea Bridge, modeled on the Hell Gate span. Foul poles are orange rather than yellow, dark green seats nod to the Polo Grounds, and the once-cavernous fences were pulled in for 2012 and again for 2015.",
+      "zh": "磚牆與拱窗的正面刻意呼應布魯克林的艾比茲球場，挑高的傑基·羅賓森圓廳把代表他的九項價值刻在地板與拱門上。橋樑是貫穿全場的母題，外野的Shea Bridge造型取自Hell Gate鐵路橋。界外標竿漆成橘色而非常見的黃色，深綠座椅向Polo Grounds致意；原本過於遼闊的全壘打牆在2012與2015年兩度內移。"
+    },
+    "moments": {
+      "en": "Johan Santana threw the first no-hitter in Mets history on 1 June 2012. In 2015 Wilmer Flores, who had wept on the field over trade rumors, hit a walk-off homer two nights later, and the club went on to host World Series games. Pete Alonso set the rookie home-run record with his 53rd in 2019, and Francisco Lindor's grand slam eliminated the Phillies in the 2024 Division Series.",
+      "zh": "2012年6月1日，Johan Santana投出大都會隊史第一場無安打比賽。2015年，曾因交易傳聞在場上落淚的Wilmer Flores兩天後敲出再見全壘打，球隊一路打進世界大賽。2019年Pete Alonso揮出第53轟，改寫新人全壘打紀錄；2024年分區賽，Francisco Lindor一發滿貫砲淘汰費城人。"
+    },
+    "homeTeam": {
+      "en": "Born in 1962 to fill the void left by the Dodgers and Giants, the Mets borrowed Dodger blue and Giant orange. After historically bad early seasons came the Miracle Mets title of 1969 and the comeback championship of 1986, with pennants in 1973, 2000 and 2015 besides. Tom Seaver, the franchise's defining pitcher, is honored with a statue outside, and Mr. Met works the crowd inside.",
+      "zh": "大都會1962年成軍，填補道奇與巨人西遷留下的空缺，隊色也取自道奇藍與巨人橘。熬過戰績慘澹的草創期後，1969年「奇蹟大都會」奪冠，1986年又上演大逆轉封王，另在1973、2000、2015年贏得國聯冠軍。隊史代表投手Tom Seaver的雕像立在場外，場內則有大頭吉祥物Mr. Met帶動氣氛。"
+    },
+    "visiting": {
+      "en": "Take the 7 train or the Long Island Rail Road's Port Washington Branch to Mets–Willets Point; after games the subway platform backs up, so linger a few minutes. Look for the old Shea apple near the station and the new one that rises in center for Mets homers. Taste of the City behind center field gathers New York food stands, and downtown Flushing's Asian restaurants are one stop east. Late summer overlaps with the US Open next door.",
+      "zh": "搭7號地鐵或長島鐵路Port Washington支線到Mets–Willets Point站即達；散場時地鐵月台容易回堵，不妨稍坐片刻再走。車站旁可看到謝亞時代的舊大蘋果，中外野的新蘋果則在大都會開轟時升起。中外野後方的Taste of the City集合紐約風味攤位，往東一站的法拉盛市中心還有豐富的亞洲料理。夏末適逢隔壁舉行美國網球公開賽，人潮會更多。"
+    }
+  }
+}

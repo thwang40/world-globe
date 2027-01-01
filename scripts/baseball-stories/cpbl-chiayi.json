@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-chiayi",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.unilions.com.tw/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "Chiayi City Municipal Baseball Stadium traces roots to Japanese-era grounds but lists 1918 for its modern municipal identity—one of Taiwan’s oldest continuously used baseball addresses. Uni-President Lions still schedule heritage homestands here for fans who remember the downtown bandstand atmosphere before ASPAC’s wetlands move.",
+      "zh": "嘉義市立棒球場源自日治時期場地，市府資料以1918年標示現行市立球場沿革，是臺灣最古老的棒球地址之一。統一獅在亞太主場時代仍保留嘉義懷舊主場檔，服務老球迷記憶中的市中心應援。"
+    },
+    "architecture": {
+      "en": "Only about 10,000 seats fit in the tight city block; foul poles feel reachable for MLB-track sluggers. No roof—summer 3 p.m. starts are brutal, so CPBL favors 6 p.m. lights. Outfield alleys are short relative to straightaway center, rewarding Taiwanese-style gap shots.",
+      "zh": "容量約10,000席，夾在市區街廓，界外線距離短。無遮陽棚，下午場悶熱，職棒多排18:00夜場。中外野不算淺，但二三壘通道對中華職棒打球風格友善。"
+    },
+    "moments": {
+      "en": "Lions dynasty years packed Chiayi with orange towels louder than the nearby train horn. City-cup amateur finals still borrow the field between Uni-President weekends, scuffing the mound for the next pro starter.",
+      "zh": "獅隊王朝時期橘色毛巾與火車汽笛共鳴是嘉義印象。市長盃業餘賽與職棒週錯身，投手丘常被連續使用者磨平。"
+    },
+    "homeTeam": {
+      "en": "Uni-President rotates a modest homestand count through Chiayi even after ASPAC opened, treating the park as a heritage outpost for central-south loyalists.",
+      "zh": "統一即使南遷亞太，仍每年排少量嘉義主場，當作中南部老粉絲的根據地。"
+    },
+    "visiting": {
+      "en": "Chiayi TRA Station sits within walking distance for many fans; city buses loop along Zhongshan and Jianguo roads on game nights. Night-market snacks border the exits—turkey rice before first pitch is tradition. Infield lower rows hear every oendan cue; parking is street-scarce, so scooters dominate.",
+      "zh": "臺鐵嘉義站步行可達，賽日公車繞中山、建國路。退場直衝火雞肉飯是在地儀式。內野下排聽得清應援口令；汽車停車位少，機車族為主。"
+    }
+  }
+}

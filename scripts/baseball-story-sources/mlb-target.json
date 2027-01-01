@@ -1,0 +1,24 @@
+{
+  "stadiumId": "mlb-target",
+  "name": "Target Field",
+  "nameZh": "標靶球場",
+  "opened": 2010,
+  "capacity": 38544,
+  "wikiEn": "Target Field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Target_Field",
+    "https://zh.wikipedia.org/wiki/%E6%A8%99%E9%9D%B6%E7%90%83%E5%A0%B4"
+  ],
+  "en": {
+    "title": "Target Field",
+    "pageid": 4932680,
+    "extract": "Target Field is a baseball stadium in the historic warehouse district of downtown Minneapolis. Since its opening in 2010, the stadium has been the ballpark of Major League Baseball's Minnesota Twins. It is named for Target Corporation, which is headquartered in Minneapolis. The stadium hosted the 2014 Major League Baseball All-Star Game. It has also served as the home of other local and regional baseball events.\nThe ballpark is open-air; though originally designed for baseball, it has also hosted football, soccer, hockey games, and concerts.\nIn 2010, ESPN The Magazine ranked Target Field as the number one baseball stadium experience in North America.",
+    "url": "https://en.wikipedia.org/wiki/Target_Field"
+  },
+  "zh": {
+    "title": "標靶球場",
+    "pageid": 5026048,
+    "extract": "標靶球場（Target Field）是位於美國明尼蘇達州明尼亞波里斯的一座棒球場，現為美國職棒大聯盟（MLB）明尼蘇達雙城隊的主場。該場館啟用於2010年，取代了原有的都會巨蛋（Metrodome）。標靶球場可容納39,021名觀眾。\n\n\n參考資料",
+    "url": "https://zh.wikipedia.org/wiki/%E6%A8%99%E9%9D%B6%E7%90%83%E5%A0%B4"
+  }
+}

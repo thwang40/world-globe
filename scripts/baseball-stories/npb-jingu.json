@@ -1,0 +1,30 @@
+{
+  "stadiumId": "npb-jingu",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Meiji_Jingu_Stadium",
+    "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.jingugaienmachidukuri.jp/faq/"
+  ],
+  "sections": {
+    "history": {
+      "en": "Meiji Jingu Stadium opened in 1926 in the Outer Garden of the Meiji Shrine, which still owns it, and grew up around Tokyo's university leagues. Occupation forces took it over after the war. The Toei Flyers arrived in 1962 and the Kokutetsu Swallows, today's Yakult, in 1964. Redevelopment plans will eventually hand its role to a new ballpark nearby.",
+      "zh": "明治神宮野球場 1926 年啟用，位於明治神宮外苑，至今仍由神宮管理，長年是大學棒球聯盟的舞台。戰後一度遭盟軍接收。1962 年東映飛人進駐，1964 年國鐵燕子（今養樂多）遷入。依外苑再開發計畫，未來將由附近的新球場接棒。"
+    },
+    "architecture": {
+      "en": "An open-air park with a pre-war stone facade, compact dimensions and artificial turf, it is kind to home-run hitters. The bullpens sit in foul territory in plain view, so you can hear the warm-up pitches pop. Listed capacity is 30,969, and outfield seats offer the Shinjuku skyline after dusk.",
+      "zh": "露天球場保留戰前風格的外牆，場地不大、鋪人工草皮，是打者的樂園。牛棚就設在界外區，投手熱身的入手套聲聽得一清二楚。球場容量 30,969 人，入夜後從外野席可望見新宿一帶的高樓燈火。"
+    },
+    "moments": {
+      "en": "Babe Ruth and a team of American stars played here during the 1934 tour. In April 1978, novelist Haruki Murakami watched a leadoff double from the outfield grass bank and decided he would write a novel. On October 3, 2022, Munetaka Murakami launched his 56th home run, a season record for a Japanese-born player.",
+      "zh": "1934 年貝比魯斯等美國球星訪日時曾在此比賽。1964 年東京奧運的棒球表演賽也在這裡舉行，美國大學明星隊以 6 比 2 擊敗日本業餘明星隊。"
+    },
+    "homeTeam": {
+      "en": "The Tokyo Yakult Swallows are the friendly counterweight to the Giants. Their fans raise small umbrellas and dance to the Tokyo Ondo after runs score, and even visitors are usually glad to join. The club also shares the diamond with the Tokyo Big6 and Tohto university leagues, which have scheduling priority.",
+      "zh": "養樂多燕子是東京另一支球隊，氣氛親切隨和。得分時球迷撐起小傘、隨《東京音頭》起舞，是日職最有特色的應援之一。球場同時是東京六大學與東都大學聯盟的聖地，學生比賽享有優先使用權。"
+    },
+    "visiting": {
+      "en": "Gaienmae on the Ginza Line is about five minutes away; JR Shinanomachi and Sendagaya work for the Chuo-Sobu line. Buy a cheap clear umbrella at the team shop for the cheering. Summer nights bring mid-game fireworks and plenty of draft-beer vendors, and the gingko avenue is worth a stroll beforehand in autumn.",
+      "zh": "銀座線「外苑前站」走約 5 分鐘最方便，搭 JR 中央、總武線可在「信濃町」或「千駄谷」下車。想加入撐傘應援可在球團商店買小傘。夏夜有局間煙火和穿梭叫賣的生啤酒，秋天賽前還能逛銀杏大道。"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-coors",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Coors_Field",
+    "https://www.mlb.com/rockies/ballpark",
+    "https://zh.wikipedia.org/wiki/%E5%BA%AB%E7%88%BE%E6%96%AF%E7%90%83%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Colorado joined the National League in 1993 and drew nearly 4.5 million fans to football’s Mile High Stadium that first year, still a major-league record. Enthusiasm persuaded planners to enlarge the baseball-only park already under construction in Lower Downtown. Brewer Coors bought naming rights in perpetuity. Workers uncovered dinosaur fossils during excavation, which later inspired the triceratops mascot Dinger. The gates opened in 1995 and helped revive the old warehouse district.",
+      "zh": "科羅拉多洛磯1993年加入國聯，首季在美式足球用的Mile High球場吸引近450萬人次，至今仍是大聯盟紀錄。熱潮讓規劃者在施工中把LoDo區的棒球專用球場加大。酒商Coors買下永久冠名權；開挖時還挖出恐龍化石，日後催生了三角龍吉祥物Dinger。1995年啟用後，帶動老倉庫區重生。"
+    },
+    "architecture": {
+      "en": "At about 5,200 feet, this is by far the highest park in the majors, and one row of upper-deck seats is painted purple to mark exactly one mile above sea level. Thin, dry air let balls fly, so fences were set deep, creating a vast outfield; since 2002 balls have been stored in a humidor. A mountain-style waterfall and pines sit beyond center, with the high Rockpile bleachers above. Listed capacity is 46,897.",
+      "zh": "海拔約5,200英尺，是大聯盟地勢最高的球場；上層看台有一排紫色座椅，標示正好海拔一英里。空氣稀薄乾燥讓球飛得遠，外野牆因此推得很深，守備範圍極大；2002年起比賽用球改存放於恆濕櫃。中外野後方布置瀑布與松樹的山景，上方是高處的Rockpile露天看台。登錄容量46,897人。"
+    },
+    "moments": {
+      "en": "The first game set the tone: Dante Bichette’s 14th-inning homer beat the Mets 11–9. Hideo Nomo somehow threw a no-hitter here in 1996, still the only one. In 2007 a 13-inning tiebreaker win over San Diego, ending on Matt Holliday’s head-first slide, launched the “Rocktober” run to a first pennant. Ichiro Suzuki tripled for his 3,000th hit in 2016, and the All-Star Game visited in 1998 and 2021.",
+      "zh": "首戰就很有高地風格：畢謝特第14局轟出全壘打，11比9擊敗大都會。1996年野茂英雄竟在此投出無安打比賽，至今仍是唯一一場。2007年與教士的13局加賽以哈勒戴撲壘得分收場，掀起「洛磯十月」狂潮並奪下隊史首座聯盟冠軍。2016年鈴木一朗以三壘安打達成3,000安；1998與2021年舉辦明星賽。"
+    },
+    "homeTeam": {
+      "en": "The Rockies’ best-loved figures are Larry Walker, the first player elected to the Hall of Fame wearing their cap, and Todd Helton, who spent all 17 seasons in Denver and followed him into Cooperstown. The “Blake Street Bombers” of the mid-1990s made home runs a civic pastime. The franchise is still chasing its first World Series title after being swept by Boston in 2007.",
+      "zh": "隊史最受愛戴的是首位戴洛磯球帽入選名人堂的拉瑞·沃克，以及17個球季全在丹佛、隨後也進入古柏鎮的陶德·赫爾頓。1990年代中期的「Blake街轟炸機」讓看全壘打成為全城娛樂。球隊2007年世界大賽遭紅襪橫掃，至今仍在追逐首座世界冠軍。"
+    },
+    "visiting": {
+      "en": "Union Station is two blocks away, with the A Line train running straight from Denver International Airport plus light rail connections. Drink water because altitude and dry air speed dehydration, and pack a jacket even in summer. Adventurous eaters order Rocky Mountain oysters; others can have a Rockie Dog and a Blue Moon, a beer first brewed at the on-site SandLot. Cheap Rockpile seats and the Rooftop deck are popular. Tours run most of the year.",
+      "zh": "距Union Station僅兩個街區，可從丹佛國際機場搭A線通勤鐵路直達，也能轉乘輕軌。高海拔又乾燥容易脫水，記得多喝水；夏夜仍可能偏涼，帶件外套。敢嘗鮮可點「洛磯山牡蠣」（炸牛睪丸），保守派選Rockie Dog配Blue Moon啤酒，後者就是從場邊SandLot酒廠起家。Rockpile平價座位與The Rooftop露台很受歡迎，一年多數時間提供導覽。"
+    }
+  }
+}

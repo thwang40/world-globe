@@ -1,0 +1,30 @@
+{
+  "stadiumId": "mlb-chase",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chase_Field",
+    "https://www.mlb.com/dbacks/ballpark",
+    "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%80%9A%E9%AB%94%E8%82%B2%E5%A0%B4"
+  ],
+  "sections": {
+    "history": {
+      "en": "Phoenix wanted big-league baseball, but nobody believed fans would sit through a desert July outdoors. Maricopa County approved a quarter-cent sales tax in 1994 to help pay for a covered park, a decision so divisive that a county supervisor who backed it was shot and wounded in 1997. Costs climbed well past the first estimate before the building opened in 1998 as Bank One Ballpark, alongside the expansion Diamondbacks. The Chase name arrived in 2005 after Bank One merged into JPMorgan Chase, and Arizona passed a new law in 2025 to help fund renovations.",
+      "zh": "鳳凰城想要大聯盟球隊，但很少人相信球迷能在沙漠盛夏的露天看台久坐。1994年馬里科帕郡通過加徵銷售稅協助興建有屋頂的球場，爭議之大，一位支持該案的郡監督委員甚至在1997年遭槍擊受傷。造價一路超支，球場終於在1998年以「第一銀行球場」（Bank One Ballpark）之名啟用，與擴編球隊響尾蛇同時登場。2005年第一銀行併入摩根大通後改稱現名；2025年亞利桑那州又立法，讓稅收可用於球場翻修。"
+    },
+    "architecture": {
+      "en": "The retractable roof can open or close in about four and a half minutes, and tall windows keep daylight inside even when it is shut. Chilled water made overnight helps cool the bowl before gates open. Natural grass struggled in that environment and gave way to synthetic turf in 2019, which also removed the old dirt strip between mound and plate. Beyond right-center sits the famous swimming pool, rented as a party suite. Listed capacity is 48,330, with an unusually high upper deck.",
+      "zh": "開合屋頂約四分半鐘即可啟閉，即使關上，大面積玻璃窗仍讓自然光透入。球場利用夜間製冰儲冷，開門前先把場內降溫。天然草在這種環境下長得吃力，2019年改鋪人工草皮，投手丘與本壘之間的復古泥土帶也一併消失。右中外野牆後就是著名的游泳池，以派對包廂形式出租。登錄容量48,330人，上層看台在大聯盟中也算相當高聳。"
+    },
+    "moments": {
+      "en": "Game 7 of the 2001 World Series is the night the building is remembered for: Luis Gonzalez floated a single over a drawn-in infield against Mariano Rivera, and a four-year-old franchise beat the three-time defending champion Yankees. Ketel Marte delivered a walk-off hit in Game 3 of the 2023 NLCS against Philadelphia, and Texas clinched that year’s World Series here. On April 26, 2025, Eugenio Suárez hit four home runs in one game.",
+      "zh": "全場最難忘的一夜是2001年世界大賽第七戰：路易斯·岡薩雷茲面對李維拉，敲出越過趨前內野的軟弱飛球，成立僅四年的響尾蛇擊敗三連霸的洋基奪冠。2023年國聯冠軍賽第三戰，凱特爾·馬提以再見安打擊退費城人；同年世界大賽則由遊騎兵在此封王。2025年4月26日，尤金尼歐·蘇亞雷茲單場轟出四支全壘打，寫下少見紀錄。"
+    },
+    "homeTeam": {
+      "en": "The Diamondbacks reached the postseason in only their second season and won the title in their fourth, a pace few expansion clubs have matched. Randy Johnson and Curt Schilling anchored the 2001 team and shared World Series MVP honors. The 2023 club, led by Corbin Carroll and Zac Gallen, surprised the league by winning another National League pennant. Sedona red and teal remain the colors fans associate with the franchise’s biggest runs.",
+      "zh": "響尾蛇成軍第二年就打進季後賽，第四年便拿下世界冠軍，擴編球隊少有這種速度。2001年靠蘭迪·強森與席林兩大王牌扛起投手群，兩人共享世界大賽MVP。2023年由卡洛爾與賈倫領軍的年輕陣容一路爆冷，再度奪下國聯冠軍。磚紅與藍綠配色，至今仍是球迷回憶那幾段黃金歲月的象徵。"
+    },
+    "visiting": {
+      "en": "Valley Metro light rail stops at 3rd Street on both Washington and Jefferson, a short walk from the gates and far easier than downtown parking. From April to September the roof is usually closed and the air-conditioning on, so a light layer can help. Try a bacon-wrapped Sonoran hot dog, or a churro dog for dessert. Pool suite packages sell separately and early. Guided tours visit the field level and roof machinery views on selected days; book through the team site.",
+      "zh": "搭 Valley Metro 輕軌在3rd Street一帶的Washington或Jefferson站下車，步行即達，比在市中心找車位輕鬆。4月到9月多半關閉屋頂開冷氣，怕冷可帶薄外套。必試培根包裹、配料豐富的索諾拉熱狗（Sonoran hot dog），甜點可點吉拿棒聖代熱狗（churro dog）。游泳池包廂另行販售、通常很早就訂走；球隊在特定日期提供導覽，可到官網預約。"
+    }
+  }
+}

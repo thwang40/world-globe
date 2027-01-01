@@ -1,0 +1,30 @@
+{
+  "stadiumId": "cpbl-xinzhuang",
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E6%96%B0%E8%8E%8A%E6%A3%92%E7%90%83%E5%A0%B4",
+    "https://www.fubonguardians.com/",
+    "https://www.cpbl.com.tw"
+  ],
+  "sections": {
+    "history": {
+      "en": "Xinzhuang Baseball Stadium opened in 1997 in New Taipei as a municipal park built for baseball and community tournaments. It became the Fubon Guardians’ primary CPBL home after the franchise moved from Kaohsiung, giving northern Taiwan a compact but loud infield bowl. Facade paint and dugout expansions track the Guardians’ rebranding while the city still schedules amateur finals between pro homestands.",
+      "zh": "新莊棒球場1997年啟用，屬新北市立綜合運動園區的棒球主體，長年承辦業餘與青少賽事。富邦悍將北遷後以此為中職主要主場，讓北臺灣擁有坐席集中、聲勢近的市立球場。外牆配色與 dugout 整修隨隊名「悍將」調整，其間仍穿插盃賽與社區棒球。"
+    },
+    "architecture": {
+      "en": "Listed capacity is 12,500 in a tight foul-line bowl—fans sit close enough to hear infield chatter. Open roofs mean summer humidity and sudden showers; evening games are popular. Outfield dimensions are modest, rewarding pull hitters but punishing mis-hit fly balls on windy nights along Fugang Road.",
+      "zh": "登錄容量12,500席，界外線距離短、看台貼近內野，球迷常聽得到選手對話。開放式屋頂帶來夏季悶熱與陣雨，夜場因此最熱門。外野尺度不算大，順風夜沿富岡路方向的飛球常改變結果。"
+    },
+    "moments": {
+      "en": "Guardians playoff pushes electrified the yellow sections with mascot cap-stacking chants. Taiwan Series games here felt like college-football decibels inside a city block. International friendlies and CPBL All-Star weekends occasionally borrowed the park between Fubon homestands.",
+      "zh": "悍將季後賽年份，黃色啦啦區疊帽應援把音量推到誇張；在這裡打的台灣大賽像把美式足球噪音塞進市區街廓。明星賽或友誼賽偶爾穿插在富邦主場檔期中。"
+    },
+    "homeTeam": {
+      "en": "The Fubon Guardians schedule the bulk of their Taipei–New Taipei home dates at Xinzhuang, pairing corporate suites with family cheer zones. Franchise stars and billboards face Provincial Highway 1 traffic, making the park the club’s public face in the north.",
+      "zh": "富邦悍將多數雙北主場設在新莊，企業包廂與家庭應援區並存。球星看板面向台一線車流，是中職北台名片。"
+    },
+    "visiting": {
+      "en": "MRT Orange Line Xinzhuang Station plus city buses along Zhongzheng Road serve the sports park; walking time is manageable on clear nights. Local bento and fried-chicken stalls line the perimeter; arrive before gates for shorter lines. Lower baseline seats capture drummer sections; upper decks escape sun but add foul-ball distance.",
+      "zh": "捷運環狀線新莊站與中正路公車可到園區，天氣好時步行幾分鐘即至。外圍便當、鹹酥雞攤開賽前就排隊。下層內野角落處能完整感受應援鼓；上層可避曬，但界外球較難撈。"
+    }
+  }
+}

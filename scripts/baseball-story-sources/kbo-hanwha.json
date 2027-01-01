@@ -1,0 +1,18 @@
+{
+  "stadiumId": "kbo-hanwha",
+  "name": "Daejeon Hanwha Life Ballpark",
+  "nameZh": "大田韓華生命棒球場",
+  "opened": 2025,
+  "capacity": 20000,
+  "wikiEn": "Daejeon Hanwha Life Ballpark",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Daejeon_Hanwha_Life_Ballpark"
+  ],
+  "en": {
+    "title": "Daejeon Hanwha Life Ballpark",
+    "pageid": 80327453,
+    "extract": "Daejeon Hanwha Life Ballpark (Korean: 대전 한화생명 볼파크) is a ballpark located in Daejeon, South Korea. It is the home of the Hanwha Eagles of the KBO League and was constructed to replace Hanbat Baseball Stadium.\nConstruction started in March 2022 and was completed in February 2025, with its opening being on March 5, 2025.",
+    "url": "https://en.wikipedia.org/wiki/Daejeon_Hanwha_Life_Ballpark"
+  },
+  "zh": null
+}
