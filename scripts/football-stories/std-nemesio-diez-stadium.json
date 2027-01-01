@@ -1,51 +1,50 @@
 {
   "stadiumId": "std-nemesio-diez-stadium",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
-  ],
+  "nameZh": "內梅西奧·狄茲球場",
+  "nameZhAliases": ["內梅西奧·狄茲", "內梅西奧"],
+  "sources": ["https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"],
   "claims": [
     {
-      "text": "Nemesio Diez Stadium (https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium)",
+      "text": "Opened 8 August 1954 in Toluca, State of Mexico",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Opened 1954",
+      "text": "Nicknamed La Bombonera for steep stands resembling Boca Juniors' stadium",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Capacity 21091",
+      "text": "Hosted 1970 and 1986 FIFA World Cup matches",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     },
     {
-      "text": "Home: Toluca",
+      "text": "Remodeled in 2017 to about 30,000 seats with modern technology",
+      "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
+    },
+    {
+      "text": "Pitch near 2,670 m altitude with east–west orientation",
       "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Nemesio Diez Stadium opened in 1954 in Toluca.",
-      "zh": "內梅西奧·狄茲球場於1954年在托盧卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約21,091席。"
+      "en": "Toluca opened Estadio Nemesio Diez on 8 August 1954, naming it for a longtime club president. The venue later hosted 1970 and 1986 World Cup ties and underwent a major 2017 renovation for modern Liga MX requirements.",
+      "zh": "內梅西奧·狄茲球場1954年8月8日在托盧卡啟用，紀念長年主席；1970年、1986年世界盃與1975年泛美運動會曾在此進行，2017年翻新至約三萬席。"
     },
     "architecture": {
-      "en": "Nemesio Diez Stadium lists about 21,091 seats for football.",
-      "zh": "內梅西奧·狄茲球場設有足球用草皮與環繞看台，登錄容量約21,091席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Steep stands hug an east–west pitch at roughly 2,670 metres, one of Mexico's few top-flight grounds with that orientation.",
+      "zh": "內梅西奧·狄茲球場看台緊貼東西向草皮，海拔約2,670公尺；陡峭外形亦被稱為「小糖果盒」。"
     },
     "moments": {
-      "en": "Nemesio Diez Stadium hosts Liga MX fixtures per the league schedule.",
-      "zh": "內梅西奧·狄茲球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "World Cup fixtures in 1970 and 1986, the 1983 FIFA World Youth Championship, and the 1990 Central American and Caribbean Games all used the Toluca bowl.",
+      "zh": "內梅西奧·狄茲球場曾辦1970、1986年世界盃、1983年世青賽與1990年中加勒比運動會足球比賽。"
     },
     "homeTeam": {
-      "en": "Toluca list Nemesio Diez Stadium as a home venue in the Liga MX.",
-      "zh": "托盧卡在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Toluca FC and Toluca FC Femenil list Nemesio Diez as their Liga MX home.",
+      "zh": "托盧卡男足與女子隊均以內梅西奧·狄茲球場為墨西哥超級聯賽主場。"
     },
     "visiting": {
-      "en": "The ground is in Toluca.",
-      "zh": "球場位於托盧卡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium sits in central Toluca, capital of Mexico State, west of Mexico City.",
+      "zh": "內梅西奧·狄茲球場位於墨西哥州首府托盧卡市區，約在墨西哥城西側65公里。"
     }
-  },
-  "nameZh": "內梅西奧·狄茲球場",
-  "nameZhAliases": [
-    "內梅西奧·狄茲",
-    "內梅西奧"
-  ]
+  }
 }

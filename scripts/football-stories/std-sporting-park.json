@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-sporting-park",
+  "nameZh": "兒童慈善公園",
+  "nameZhAliases": [
+    "兒童慈善"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Sporting_Park"
   ],
   "claims": [
     {
-      "text": "Sporting Park (https://en.wikipedia.org/wiki/Sporting_Park)",
+      "text": "Soccer-specific stadium in Kansas City, Kansas opened 9 June 2011 vs Chicago Fire",
       "url": "https://en.wikipedia.org/wiki/Sporting_Park"
     },
     {
-      "text": "Opened 2011",
+      "text": "Hosted 2013 MLS All-Star Game, USMNT match and MLS Cup in the same year",
       "url": "https://en.wikipedia.org/wiki/Sporting_Park"
     },
     {
-      "text": "Capacity 18467",
+      "text": "Near Kansas Speedway on the west side of Wyandotte County",
       "url": "https://en.wikipedia.org/wiki/Sporting_Park"
     },
     {
-      "text": "Home: Sporting Kansas City",
+      "text": "Capacity about 18,467 for MLS",
       "url": "https://en.wikipedia.org/wiki/Sporting_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Sporting Park opened in 2011 in Kansas City.",
-      "zh": "兒童慈善公園於2011年在堪薩斯城啟用，是MLS常用比賽場地。公開資料登錄足球容量約18,467席。"
+      "en": "Sporting Park opened on 9 June 2011 when Sporting Kansas City hosted the Chicago Fire, giving MLS a purpose-built home on the Kansas side of the metro near the speedway.",
+      "zh": "兒童慈善公園於2011年6月9日啟用，堪薩斯城體育會在開幕戰迎戰芝加哥火燄；場地位於堪薩斯州懷恩多特縣西側、接近堪薩斯 Speedway，是堪薩斯城在美國職業足球大聯盟的足球專用主場。2013年同一座場館先後承辦大聯盟全明星賽、美國國家隊熱身與大聯盟盃決賽，足球賽事登錄約18,467席，是當年少有的三座大型賽事合辦場館之一。場館曾以兒童慈善醫院冠名，2026年賽季起恢復Sporting Park商業名稱。"
     },
     "architecture": {
-      "en": "Sporting Park lists about 18,467 seats for football.",
-      "zh": "兒童慈善公園設有足球用草皮與環繞看台，登錄容量約18,467席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Sporting Park hosts MLS fixtures per the league schedule.",
-      "zh": "兒童慈善公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Sporting Kansas City list Sporting Park as a home venue in the MLS.",
-      "zh": "堪薩斯城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Kansas City.",
-      "zh": "球場位於堪薩斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "兒童慈善公園",
-  "nameZhAliases": [
-    "兒童慈善"
-  ]
+  }
 }

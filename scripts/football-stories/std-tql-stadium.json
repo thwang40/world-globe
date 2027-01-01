@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-tql-stadium",
+  "nameZh": "TQL體育場",
+  "nameZhAliases": [
+    "TQL"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/TQL_Stadium"
   ],
   "claims": [
     {
-      "text": "TQL Stadium (https://en.wikipedia.org/wiki/TQL_Stadium)",
+      "text": "Opened 16 May 2021 in Cincinnati West End on former Stargel Stadium site",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "Opened 2021",
+      "text": "Groundbreaking 18 December 2018; about $250 million project",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "Capacity 26000",
+      "text": "Bermuda grass installed 2024 replaced earlier hybrid turf",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     },
     {
-      "text": "Home: FC Cincinnati",
+      "text": "Home of FC Cincinnati",
       "url": "https://en.wikipedia.org/wiki/TQL_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "TQL Stadium opened in 2021 in Cincinnati.",
-      "zh": "TQL體育場體育場體育場體育場體育場於2021年在辛辛那提啟用，是MLS常用比賽場地。公開資料登錄足球容量約26,000席。"
+      "en": "FC Cincinnati broke ground in the West End on 18 December 2018 on the Stargel Stadium parcel. TQL Stadium opened on 16 May 2021, ending three seasons at Nippert Stadium.",
+      "zh": "TQL體育場體育場2018年12月18日在西區舊Stargel球場原址動土，2021年5月16日啟用，結束在辛辛那提大學足球場的美職歲月。"
     },
     "architecture": {
-      "en": "TQL Stadium lists about 26,000 seats for football.",
-      "zh": "TQL體育場體育場體育場體育場體育場設有足球用草皮與環繞看台，登錄容量約26,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The roughly 26,000-seat soccer-specific stadium sits on Central Parkway at Wade Street facing downtown Cincinnati.",
+      "zh": "TQL體育場體育場約26,000席，座落Central Parkway與Wade街；2024年改鋪百慕達草。"
     },
     "moments": {
-      "en": "TQL Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "TQL體育場體育場體育場體育場體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "FC Cincinnati sold out early MLS seasons at TQL Stadium and hosted 2022 playoff matches in their first postseason berth.",
+      "zh": "遷入後辛辛那提FC連續季票售罄，2022年首次季後賽在TQL體育場主場出賽。"
     },
     "homeTeam": {
-      "en": "FC Cincinnati list TQL Stadium as a home venue in the MLS.",
-      "zh": "辛辛那提在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "FC Cincinnati list TQL Stadium as their MLS home.",
+      "zh": "辛辛那提FC以TQL體育場為美職主場。"
     },
     "visiting": {
-      "en": "The ground is in Cincinnati.",
-      "zh": "球場位於辛辛那提，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The West End lies west of Interstate 75 with Cincinnati streetcar routes on Central Parkway.",
+      "zh": "TQL體育場體育場位於75號州際公路以西的西區，Central Parkway有路面電車與公車。"
     }
-  },
-  "nameZh": "TQL體育場",
-  "nameZhAliases": [
-    "TQL"
-  ]
+  }
 }

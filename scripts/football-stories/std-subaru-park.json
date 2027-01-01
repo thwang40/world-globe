@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-subaru-park",
+  "nameZh": "速霸陸公園",
+  "nameZhAliases": [
+    "速霸陸"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Subaru_Park"
   ],
   "claims": [
     {
-      "text": "Subaru Park (https://en.wikipedia.org/wiki/Subaru_Park)",
+      "text": "Chester waterfront stadium beside Commodore Barry Bridge opened 2010",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     },
     {
-      "text": "Opened 2010",
+      "text": "$30M Delaware County and $47M Pennsylvania construction support",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     },
     {
-      "text": "Capacity 18500",
+      "text": "Home to Philadelphia Union",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     },
     {
-      "text": "Home: Philadelphia Union",
+      "text": "18,500-seat soccer-specific stadium on the Delaware River",
       "url": "https://en.wikipedia.org/wiki/Subaru_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Subaru Park opened in 2010 in Chester.",
-      "zh": "速霸陸公園於2010年在切斯特啟用，是MLS常用比賽場地。公開資料登錄足球容量約18,500席。"
+      "en": "Philadelphia Union opened Chester Waterfront Stadium in 2010 with county and state funding, moving MLS play to the Delaware River banks.",
+      "zh": "速霸陸公園2010年在切斯特德拉瓦河河岸啟用，獲得德拉瓦郡與賓州經費，成為費城聯固定主場。"
     },
     "architecture": {
-      "en": "Subaru Park lists about 18,500 seats for football.",
-      "zh": "速霸陸公園設有足球用草皮與環繞看台，登錄容量約18,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The 18,500-seat soccer-specific bowl anchors a planned riverwalk under the Commodore Barry Bridge.",
+      "zh": "速霸陸公園約18,500席，位於准將巴里大橋下，為規劃河濱步道開發核心。"
     },
     "moments": {
-      "en": "Subaru Park hosts MLS fixtures per the league schedule.",
-      "zh": "速霸陸公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The Union have hosted MLS playoff series and U.S. Open Cup semifinals at Subaru Park since 2010.",
+      "zh": "自2010年起費城聯在速霸陸公園進行美職季後賽與美國公開賽盃四強主場。"
     },
     "homeTeam": {
-      "en": "Philadelphia Union list Subaru Park as a home venue in the MLS.",
-      "zh": "費城聯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Philadelphia Union list Subaru Park as their MLS home.",
+      "zh": "費城聯以速霸陸公園為美職主場。"
     },
     "visiting": {
-      "en": "The ground is in Chester.",
-      "zh": "球場位於切斯特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "SEPTA regional rail serves Chester with bridge access from Philadelphia along I-95.",
+      "zh": "速霸陸公園通勤鐵路服務切斯特，可由費城經95號州際公路與大橋抵達速霸陸公園。"
     }
-  },
-  "nameZh": "速霸陸公園",
-  "nameZhAliases": [
-    "速霸陸"
-  ]
+  }
 }

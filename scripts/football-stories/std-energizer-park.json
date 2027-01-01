@@ -1,50 +1,56 @@
 {
   "stadiumId": "std-energizer-park",
+  "nameZh": "勁量公園球場",
+  "nameZhAliases": [
+    "Energizer Park",
+    "CityPark",
+    "Centene Stadium"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Energizer_Park"
   ],
   "claims": [
     {
-      "text": "Energizer Park (https://en.wikipedia.org/wiki/Energizer_Park)",
+      "text": "Opened 16 November 2022 with St. Louis City 2 versus Bayer Leverkusen",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     },
     {
-      "text": "Opened 2022",
+      "text": "HOK and Snow Kreilich Architects; privately funded downtown stadium costing about $457.8 million",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     },
     {
-      "text": "Capacity 22500",
+      "text": "Capacity 22,423 with pitch 40 feet below street level",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     },
     {
-      "text": "Home: St. Louis City SC",
+      "text": "First MLS home match 4 March 2023: St. Louis City SC beat Charlotte 3–1",
+      "url": "https://en.wikipedia.org/wiki/Energizer_Park"
+    },
+    {
+      "text": "Renamed Energizer Park effective 2025 after CityPark branding",
       "url": "https://en.wikipedia.org/wiki/Energizer_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Energizer Park opened in 2022 in Philadelphia.",
-      "zh": "勁量公園球場於2022年在費城啟用，是MLS常用比賽場地。公開資料登錄足球容量約22,500席。"
+      "en": "After voters rejected earlier public stadium plans, the Taylor-led ownership group privately built CityPark beside Union Station; it opened 16 November 2022. St. Louis City SC’s MLS debut at home came 4 March 2023, and Energizer took naming rights in 2025.",
+      "zh": "市民否決公帑方案後，泰勒家族私募在聯合車站旁建成 CityPark，2022年11月16日啟用。2023年3月4日聖路易斯城美職主場首秀，2025年勁量電池接手冠名。"
     },
     "architecture": {
-      "en": "Energizer Park lists about 22,500 seats for football.",
-      "zh": "勁量公園球場設有足球用草皮與環繞看台，登錄容量約22,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The bowl sinks 12 metres below Market Street with a clear canopy, every seat within 37 metres of the grass, plus a 3,000-plus safe-standing north end.",
+      "zh": "主看台沉於市場街下約12公尺，透明雨棚覆蓋，各席距草皮37公尺內，北端逾三千人安全站立區。"
     },
     "moments": {
-      "en": "Energizer Park hosts MLS fixtures per the league schedule.",
-      "zh": "勁量公園球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "St. Louis City SC set attendance records in their expansion season, and the venue will host 2028 Olympic soccer plus CONCACAF Gold Cup knockout fixtures.",
+      "zh": "聖路易斯城擴軍季多次寫上上座紀錄；場館將承辦2028年奧運足球與金盃淘汰賽。"
     },
     "homeTeam": {
-      "en": "St. Louis City SC list Energizer Park as a home venue in the MLS.",
-      "zh": "聖路易城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "St. Louis City SC and St. Louis City 2 play MLS and Next Pro home matches here.",
+      "zh": "聖路易斯城一隊與二隊在此進行美職與 Next Pro 主場。"
     },
     "visiting": {
-      "en": "The ground is in Philadelphia.",
-      "zh": "球場位於費城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Downtown West site honors Mill Creek Valley with the Pillars of the Valley memorial at the Union Station metro stop.",
+      "zh": "城西址區設「山谷之柱」紀念曾存在的米勒克里克谷社區，鄰近聯合車站捷運。"
     }
-  },
-  "nameZh": "勁量公園球場",
-  "nameZhAliases": [
-    "勁量公園"
-  ]
+  }
 }

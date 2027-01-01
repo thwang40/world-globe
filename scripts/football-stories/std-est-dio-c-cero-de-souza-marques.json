@@ -1,53 +1,53 @@
 {
   "stadiumId": "std-est-dio-c-cero-de-souza-marques",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
-  ],
-  "claims": [
-    {
-      "text": "Estádio Cícero de Souza Marques (https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques)",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
-    },
-    {
-      "text": "Opened 1954",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
-    },
-    {
-      "text": "Capacity 15966",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
-    },
-    {
-      "text": "Home: Red Bull Bragantino",
-      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
-    }
-  ],
-  "sections": {
-    "history": {
-      "en": "Estádio Cícero de Souza Marques opened in 1954 in Bragança Paulista.",
-      "zh": "西西羅·德索薩·馬克斯球場於1954年在布拉幹薩-保利斯塔啟用，是Série A常用比賽場地。公開資料登錄足球容量約15,966席。"
-    },
-    "architecture": {
-      "en": "Estádio Cícero de Souza Marques lists about 15,966 seats for football.",
-      "zh": "西西羅·德索薩·馬克斯球場ádio Cícero de Souza Marques設有足球用草皮與環繞看台，登錄容量約15,966席。媒體席與看台配置依聯賽安全規範維護。"
-    },
-    "moments": {
-      "en": "Estádio Cícero de Souza Marques hosts Série A fixtures per the league schedule.",
-      "zh": "西西羅·德索薩·馬克斯球場ádio Cícero de Souza Marques依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
-    },
-    "homeTeam": {
-      "en": "Red Bull Bragantino, Remo, Santos list Estádio Cícero de Souza Marques as a home venue in the Série A.",
-      "zh": "巴拉干天奴紅牛、雷莫、桑托斯在Série A以此為主場之一，賽季排程以聯賽官網為準。"
-    },
-    "visiting": {
-      "en": "The ground is in Bragança Paulista.",
-      "zh": "球場位於布拉幹薩-保利斯塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
-    }
-  },
   "nameZh": "西西羅·德索薩·馬克斯球場",
   "nameZhAliases": [
     "西西羅·德索薩·馬克斯",
     "西西羅",
     "德索薩",
     "馬克斯球場"
-  ]
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+  ],
+  "claims": [
+    {
+      "text": "Municipal stadium operated by Red Bull Bragantino",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+    },
+    {
+      "text": "Rebuild finished April 2025 during Nabizão replacement",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+    },
+    {
+      "text": "First match 5 May 2025 vs Mirassol 1–0",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+    },
+    {
+      "text": "Capacity about 15,966",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Cícero_de_Souza_Marques"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estádio Cícero de Souza Marques reopened in April 2025 so Red Bull Bragantino could leave the aging Nabi Abi Chedid while planning a new arena.",
+      "zh": "西西羅·德索薩·馬克斯球場2025年4月重啟，讓紅牛布拉干蒂諾暫離納比宗老場。"
+    },
+    "architecture": {
+      "en": "Bragança Paulista owns the 105 by 68 metre grass pitch while Red Bull funded upgrades for about 15,966 seats.",
+      "zh": "市政府擁有105乘68公尺草皮，紅牛整修後約15,966席。"
+    },
+    "moments": {
+      "en": "Bragantino beat Mirassol 1–0 on 5 May 2025 in the stadium’s first Série A match after construction ended.",
+      "zh": "2025年5月5日紅牛一比零勝米拉斯荷，為翻新後首場巴西甲賽事。"
+    },
+    "homeTeam": {
+      "en": "Red Bull Bragantino list Cícero de Souza Marques for Série A while the Nabizão is demolished.",
+      "zh": "紅牛布拉干蒂諾在拆除舊納比場期間以此為巴西甲主場。"
+    },
+    "visiting": {
+      "en": "The ground lies in Bragança Paulista north of the São Paulo state capital.",
+      "zh": "球場在聖保羅州府以北的布拉干薩-保利斯塔市。"
+    }
+  }
 }

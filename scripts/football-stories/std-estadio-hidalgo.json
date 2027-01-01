@@ -1,50 +1,54 @@
 {
   "stadiumId": "std-estadio-hidalgo",
+  "nameZh": "伊達爾戈球場",
+  "nameZhAliases": [
+    "伊達爾戈"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
   ],
   "claims": [
     {
-      "text": "Estadio Hidalgo (https://en.wikipedia.org/wiki/Estadio_Hidalgo)",
+      "text": "Estadio Hidalgo is in Pachuca, Hidalgo, and hosts Pachuca and Pachuca Femenil.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "Opened 1993",
+      "text": "It opened in 1993 with about 25,922 seats and is nicknamed El Huracán.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "Capacity 30000",
+      "text": "The stadium honours independence leader Miguel Hidalgo y Costilla.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     },
     {
-      "text": "Home: Pachuca",
+      "text": "Grupo Pachuca reopened a modernized venue on 1 August 2004.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
+    },
+    {
+      "text": "Nine matches of the 2011 FIFA U-17 World Cup were played here.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Hidalgo opened in 1993 in Pachuca.",
-      "zh": "伊達爾戈球場於1993年在帕丘卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
+      "en": "Estadio Hidalgo opened in Pachuca in 1993 with about 30,000 seats, nicknamed El Huracán for Pachuca’s home dominance. Grupo Pachuca reopened a remodeled stadium on 1 August 2004, and nine 2011 FIFA U-17 World Cup matches were staged here.",
+      "zh": "伊達爾戈球場1993年在帕丘卡啟用，約30,000席，暱稱「颶風」；名稱紀念伊達爾戈。2004年8月1日帕丘卡集團完成現代化重開，2011年U-17世界盃在此進行九場比賽。"
     },
     "architecture": {
-      "en": "Estadio Hidalgo lists about 30,000 seats for football.",
-      "zh": "伊達爾戈球場設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio Hidalgo hosts Liga MX fixtures per the league schedule.",
-      "zh": "伊達爾戈球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Pachuca list Estadio Hidalgo as a home venue in the Liga MX.",
-      "zh": "帕丘卡在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Pachuca.",
-      "zh": "球場位於帕丘卡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "伊達爾戈球場",
-  "nameZhAliases": [
-    "伊達爾戈"
-  ]
+  }
 }

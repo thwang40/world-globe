@@ -1,51 +1,52 @@
 {
   "stadiumId": "std-mercedes-benz-stadium",
+  "nameZh": "梅賽德斯-賓士體育場",
+  "nameZhAliases": [
+    "梅賽德斯-賓士",
+    "梅賽德斯",
+    "賓士體育場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
   ],
   "claims": [
     {
-      "text": "Mercedes-Benz Stadium (https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium)",
+      "text": "Opened 26 August 2017 replacing the Georgia Dome; shared by Falcons and Atlanta United",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
     },
     {
-      "text": "Opened 2017",
+      "text": "Retractable roof and 360-degree halo video board",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
     },
     {
-      "text": "Capacity 71000",
+      "text": "2018 MLS Cup drew 73,019; hosted 2024 Copa América opener and 2026 World Cup semifinal",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
     },
     {
-      "text": "Home: Atlanta United FC",
+      "text": "State-owned venue in downtown Atlanta",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Mercedes-Benz Stadium opened in 2017 in Atlanta.",
-      "zh": "梅賽德斯-賓士體育場於2017年在亞特蘭大啟用，是MLS常用比賽場地。公開資料登錄足球容量約71,000席。"
+      "en": "Mercedes-Benz Stadium opened on 26 August 2017 in downtown Atlanta as the Georgia-owned replacement for the Georgia Dome, shared by the NFL Falcons and MLS side Atlanta United.",
+      "zh": "梅賽德斯-賓士體育場2017年8月26日在亞特蘭大市中心啟用，為佐治亞州府擁有的單體育場，取代舊喬治亞巨蛋，由NFL獵鷹與大聯盟阿特蘭大聯共用。"
     },
     "architecture": {
-      "en": "Mercedes-Benz Stadium lists about 71,000 seats for football.",
-      "zh": "梅賽德斯-賓士體育場設有足球用草皮與環繞看台，登錄容量約71,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "HOK designed the building around a pinwheel retractable roof and a ring-shaped halo board that circles the bowl.",
+      "zh": "HOK設計的場館配有可開合屋頂與環繞看台的Halo環形螢幕，開合結構形似風車模組。"
     },
     "moments": {
-      "en": "Mercedes-Benz Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "梅賽德斯-賓士體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Atlanta United's 2018 MLS Cup win over Portland drew 73,019, an MLS single-game record at the time. The stadium also opened the 2024 Copa América and hosted a 2026 World Cup semifinal.",
+      "zh": "2018年大聯盟盃決賽71,000人入場，創當時聯盟單場紀錄；2024年美洲盃開幕戰與2026年世界盃準決賽亦在此舉行。"
     },
     "homeTeam": {
-      "en": "Atlanta United FC list Mercedes-Benz Stadium as a home venue in the MLS.",
-      "zh": "阿特蘭大聯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlanta United schedule their MLS home dates at Mercedes-Benz Stadium alongside the Falcons' NFL calendar.",
+      "zh": "阿特蘭大聯依大聯盟賽程在梅賽德斯-賓士體育場主場出賽，與獵鷹隊NFL檔期共用同一場館。"
     },
     "visiting": {
-      "en": "The ground is in Atlanta.",
-      "zh": "球場位於亞特蘭大，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "MARTA rail serves Mercedes-Benz Stadium station on matchdays in downtown Atlanta.",
+      "zh": "亞特蘭大MARTA地鐵設有體育場站服務賽日人潮，市中心步行動線需預留安檢時間。"
     }
-  },
-  "nameZh": "梅賽德斯-賓士體育場",
-  "nameZhAliases": [
-    "梅賽德斯-賓士",
-    "梅賽德斯"
-  ]
+  }
 }

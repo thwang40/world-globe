@@ -1,52 +1,52 @@
 {
   "stadiumId": "std-estadio-mario-alberto-kempes",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
-  ],
-  "claims": [
-    {
-      "text": "Estadio Mario Alberto Kempes (https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
-    },
-    {
-      "text": "Opened 1978",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
-    },
-    {
-      "text": "Capacity 60000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
-    },
-    {
-      "text": "Home: Talleres (C)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
-    }
-  ],
-  "sections": {
-    "history": {
-      "en": "Estadio Mario Alberto Kempes opened in 1978 in Córdoba.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場於1978年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約60,000席。"
-    },
-    "architecture": {
-      "en": "Estadio Mario Alberto Kempes lists about 60,000 seats for football.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場設有足球用草皮與環繞看台，登錄容量約60,000席。媒體席與看台配置依聯賽安全規範維護。"
-    },
-    "moments": {
-      "en": "Estadio Mario Alberto Kempes hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "馬里奧·阿爾韋託·肯佩斯體育場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
-    },
-    "homeTeam": {
-      "en": "Talleres (C) list Estadio Mario Alberto Kempes as a home venue in the Liga Profesional.",
-      "zh": "泰拿尼斯在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
-    },
-    "visiting": {
-      "en": "The ground is in Córdoba.",
-      "zh": "球場位於科爾多巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
-    }
-  },
   "nameZh": "馬里奧·阿爾韋託·肯佩斯體育場",
   "nameZhAliases": [
     "馬里奧·阿爾韋託·肯佩斯",
     "馬里奧",
     "阿爾韋託"
-  ]
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+  ],
+  "claims": [
+    {
+      "text": "Opened 1978 for the FIFA World Cup in Chateau Carreras, Córdoba",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    },
+    {
+      "text": "Renamed October 2010 for 1978 World Cup top scorer Mario Kempes",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    },
+    {
+      "text": "Province-owned; used by Talleres and Argentina national team",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    },
+    {
+      "text": "Re-inaugurated 26 July 2011 after 2011 Copa América refurbishment",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Córdoba Province opened Estadio Chateau Carreras for the 1978 World Cup and later took Kempes’s name in October 2010 to honor the Córdoba-born hero of that tournament.",
+      "zh": "科爾多瓦為1978年世界盃建成沙托卡雷拉斯體育場，2010年10月改名馬里奧·阿爾韋託·肯佩斯體育場紀念本土世界盃金靴。"
+    },
+    "architecture": {
+      "en": "The multi-sport bowl lists about 60,000 seats for football on provincial land in Chateau Carreras.",
+      "zh": "馬里奧·阿爾韋託·肯佩斯體育場足球登錄約六萬席，座落省立沙托卡雷拉斯園區。"
+    },
+    "moments": {
+      "en": "World Cup group games arrived in 1978, and the stadium reopened on 26 July 2011 after renovations ahead of the Copa América.",
+      "zh": "1978年世界盃小組賽在此上演；2011年7月26日美洲盃前整修後重新啟用。"
+    },
+    "homeTeam": {
+      "en": "Talleres and other Córdoba clubs rent the provincial stadium for big Liga Profesional fixtures.",
+      "zh": "塔勒雷斯等科爾多瓦球隊在重要甲級賽事常租用這座省立場館。"
+    },
+    "visiting": {
+      "en": "The complex lies in Córdoba’s Chateau Carreras district southwest of the city centre.",
+      "zh": "場館在科爾多瓦市西南沙托卡雷拉斯區。"
+    }
+  }
 }

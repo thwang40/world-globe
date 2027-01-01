@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-bmo-stadium",
+  "nameZh": "BMO體育場",
+  "nameZhAliases": [
+    "BMO Stadium",
+    "Banc of California Stadium"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/BMO_Stadium"
   ],
   "claims": [
     {
-      "text": "BMO Stadium (https://en.wikipedia.org/wiki/BMO_Stadium)",
+      "text": "Opened 18 April 2018 on the former Los Angeles Memorial Sports Arena site",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Opened 2018",
+      "text": "Gensler design; $350 million, 22,000-seat soccer-specific stadium",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Capacity 22000",
+      "text": "First open-air major stadium built in Los Angeles since Dodger Stadium (1962)",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     },
     {
-      "text": "Home: Los Angeles FC",
+      "text": "3252 supporters section named for its seat count in the north safe-standing end",
+      "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
+    },
+    {
+      "text": "BMO naming rights announced January 2023",
       "url": "https://en.wikipedia.org/wiki/BMO_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "BMO Stadium opened in 2018 in Los Angeles.",
-      "zh": "BMO體育場體育場體育場體育場體育場於2018年在洛杉磯啟用，是MLS常用比賽場地。公開資料登錄足球容量約22,000席。"
+      "en": "LAFC demolished the Sports Arena in Exposition Park and opened Banc of California Stadium on 18 April 2018 before a 22,000-capacity crowd saw Laurent Ciman score in stoppage time against Seattle on 29 April. BMO Bank became naming sponsor in 2023.",
+      "zh": "BMO體育場前身加州銀行體育場於2018年4月18日啟用；4月29日對西雅圖勞倫特·奇曼補時絕殺滿座。2023年BMO銀行接手冠名。"
     },
     "architecture": {
-      "en": "BMO Stadium lists about 22,000 seats for football.",
-      "zh": "BMO體育場體育場體育場體育場體育場設有足球用草皮與環繞看台，登錄容量約22,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Gensler’s steep 34-degree seating places every seat within 135 feet of the pitch under an ETFE roof; the north end’s 3252 safe-standing section includes a rollercoaster-style rail and supporter bar.",
+      "zh": "Gensler 設計34度陡看台，各席距球場135英尺內，ETFE 屋頂覆蓋；北端3252站立區附雲霄飛車式扶手與支持者酒吧。"
     },
     "moments": {
-      "en": "BMO Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "BMO體育場體育場體育場體育場體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The stadium hosted 2019 CONCACAF Gold Cup fixtures, the 2021 MLS All-Star Game, and serves as a 2028 Olympics venue for flag football and lacrosse.",
+      "zh": "場館承辦2019年金盃、2021年美職全明星賽，並列入2028年奧運腰旗足球與袋棍球場地。"
     },
     "homeTeam": {
-      "en": "Los Angeles FC list BMO Stadium as a home venue in the MLS.",
-      "zh": "洛杉磯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Los Angeles FC and Angel City FC share the Exposition Park ground.",
+      "zh": "洛杉磯FC與天使城女足共用博覽公園主場。"
     },
     "visiting": {
-      "en": "The ground is in Los Angeles.",
-      "zh": "球場位於洛杉磯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The arena block sits across Figueroa Street from USC and beside the Coliseum, with Expo Park/USC light rail.",
+      "zh": "場館位於博覽公園，南加州大學對街、紀念競技場旁，可搭 Expo Park/USC 輕軌。"
     }
-  },
-  "nameZh": "BMO體育場",
-  "nameZhAliases": [
-    "BMO"
-  ]
+  }
 }

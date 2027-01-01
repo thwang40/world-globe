@@ -1,51 +1,51 @@
 {
   "stadiumId": "std-estadio-marcelo-bielsa",
+  "nameZh": "馬塞洛·貝爾薩球場",
+  "nameZhAliases": [
+    "馬塞洛·貝爾薩",
+    "馬塞洛"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
   ],
   "claims": [
     {
-      "text": "Estadio Marcelo Bielsa (https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa)",
+      "text": "Opened 1911 inside Parque de la Independencia, Rosario",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     },
     {
-      "text": "Opened 1911",
+      "text": "Renamed 22 December 2009 for former coach Marcelo Bielsa",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     },
     {
-      "text": "Capacity 49000",
+      "text": "Nicknamed El Coloso del Parque before the official Bielsa title",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     },
     {
-      "text": "Home: Newell's Old Boys",
+      "text": "Home of Newell's Old Boys; capacity about 49,000",
       "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Marcelo Bielsa opened in 1911 in Rosario.",
-      "zh": "馬塞洛·貝爾薩球場於1911年在羅薩裡奧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,000席。"
+      "en": "Newell’s Old Boys have played in Parque de la Independencia since 1911. Supporters still say El Coloso del Parque, though the city formally renamed it for Marcelo Bielsa on 22 December 2009.",
+      "zh": "紐維爾舊生自1911年在獨立公園主場比賽；2009年12月22日官方改名馬塞洛·貝爾薩球場，球迷仍稱「公園巨像」。"
     },
     "architecture": {
-      "en": "Estadio Marcelo Bielsa lists about 49,000 seats for football.",
-      "zh": "馬塞洛·貝爾薩球場設有足球用草皮與環繞看台，登錄容量約49,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Repeated expansions raised capacity to roughly 49,000 on a tight urban site in central Rosario.",
+      "zh": "馬塞洛·貝爾薩球場歷次擴建至今約四萬九席，位於羅薩里奧市中心。"
     },
     "moments": {
-      "en": "Estadio Marcelo Bielsa hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "馬塞洛·貝爾薩球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Bielsa coached Newell’s here before his European fame, and clásico rosarino dates against Rosario Central still fill the colossus.",
+      "zh": "貝爾薩曾在此執教紐維爾，與中央隊的羅薩里奧德比仍常坐滿看台。"
     },
     "homeTeam": {
-      "en": "Newell's Old Boys list Estadio Marcelo Bielsa as a home venue in the Liga Profesional.",
-      "zh": "紐維爾老男孩在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Newell's Old Boys list Estadio Marcelo Bielsa as their Liga Profesional home.",
+      "zh": "紐維爾舊生在阿根廷甲級聯賽以此為主場。"
     },
     "visiting": {
-      "en": "The ground is in Rosario.",
-      "zh": "球場位於羅薩裡奧，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The ground sits inside Parque de la Independencia in Rosario, Santa Fe province.",
+      "zh": "球場位於聖菲省羅薩里奧獨立公園內。"
     }
-  },
-  "nameZh": "馬塞洛·貝爾薩球場",
-  "nameZhAliases": [
-    "馬塞洛·貝爾薩",
-    "馬塞洛"
-  ]
+  }
 }

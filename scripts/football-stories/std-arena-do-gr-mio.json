@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-arena-do-gr-mio",
+  "nameZh": "格雷米奧競技場",
+  "nameZhAliases": [
+    "Arena do Grêmio",
+    "格雷米奧"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
+    "https://en.wikipedia.org/wiki/Arena_do_Gr%C3%AAmio"
   ],
   "claims": [
     {
-      "text": "Arena do Grêmio (https://en.wikipedia.org/wiki/Arena_do_Grêmio)",
-      "url": "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
+      "text": "Opened 8 December 2012 with a friendly against Hamburger SV (60,540)",
+      "url": "https://en.wikipedia.org/wiki/Arena_do_Gr%C3%AAmio"
     },
     {
-      "text": "Opened 2012",
-      "url": "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
+      "text": "Architect PLARQ; built by OAS at about €205 million",
+      "url": "https://en.wikipedia.org/wiki/Arena_do_Gr%C3%AAmio"
     },
     {
-      "text": "Capacity 60540",
-      "url": "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
+      "text": "Only Brazilian ground rated UEFA Category Four",
+      "url": "https://en.wikipedia.org/wiki/Arena_do_Gr%C3%AAmio"
     },
     {
-      "text": "Home: Grêmio",
-      "url": "https://en.wikipedia.org/wiki/Arena_do_Grêmio"
+      "text": "Hosted five matches at the 2019 Copa América",
+      "url": "https://en.wikipedia.org/wiki/Arena_do_Gr%C3%AAmio"
+    },
+    {
+      "text": "2017 Copa Libertadores final first leg versus Lanús played here",
+      "url": "https://en.wikipedia.org/wiki/Arena_do_Gr%C3%AAmio"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena do Grêmio opened in 2012 in Porto Alegre.",
-      "zh": "格雷米奧競技場於2012年在阿雷格里港啟用，是Série A常用比賽場地。公開資料登錄足球容量約60,540席。"
+      "en": "Grêmio left the Estádio Olímpico Monumental for Arena do Grêmio, inaugurated on 8 December 2012 beside Porto Alegre’s airport road. The project aimed at a FIFA-standard, club-owned venue after studies showed the Olímpico was too costly to maintain.",
+      "zh": "格雷米奧2012年12月8日在阿雷格里港機場大道旁啟用競技場，取代奧林匹克紀念球場。可行性研究認為舊場維護成本過高，新館按國際足總標準自建。"
     },
     "architecture": {
-      "en": "Arena do Grêmio lists about 60,540 seats for football.",
-      "zh": "格雷米奧競技場設有足球用草皮與環繞看台，登錄容量約60,540席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "PLARQ designed the 60,540-capacity bowl on Desso GrassMaster grass with 135 executive suites, part of a planned mixed-use precinct.",
+      "zh": "PLARQ 設計約60,540席、135間包廂的場館，草皮為 Desso GrassMaster，並規劃商辦與酒店等複合開發。"
     },
     "moments": {
-      "en": "Arena do Grêmio hosts Série A fixtures per the league schedule.",
-      "zh": "格雷米奧競技場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The arena held Brazil’s 2019 Copa América quarter-final shootout win over Paraguay, the 2017 Libertadores final first leg, and a 5–0 Grenal derby rout of Internacional in 2015.",
+      "zh": "場館承辦2019年美洲盃八強點球淘汰巴拉圭、2017年解放者盃決賽首回合，以及2015年格雷納爾德比五比零大勝國際。"
     },
     "homeTeam": {
-      "en": "Grêmio, Mirassol list Arena do Grêmio as a home venue in the Série A.",
-      "zh": "甘美奧阿雷格里港、米拉索在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "Grêmio have played home Série A and Copa matches at the arena since 2013.",
+      "zh": "格雷米奧自2013年起在此進行巴甲與盃賽主場。"
     },
     "visiting": {
-      "en": "The ground is in Porto Alegre.",
-      "zh": "球場位於阿雷格里港，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium stands in Porto Alegre’s Humaitá area on Padre Leopoldo Brentano Avenue.",
+      "zh": "球場位於阿雷格里港，布倫塔諾神父大道旁。"
     }
-  },
-  "nameZh": "格雷米奧競技場",
-  "nameZhAliases": [
-    "格雷米奧"
-  ]
+  }
 }

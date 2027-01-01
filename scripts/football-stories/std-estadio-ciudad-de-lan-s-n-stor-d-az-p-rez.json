@@ -1,50 +1,54 @@
 {
   "stadiumId": "std-estadio-ciudad-de-lan-s-n-stor-d-az-p-rez",
+  "nameZh": "拉努斯市球場",
+  "nameZhAliases": [
+    "內斯特·迪亞茲·佩雷斯球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
   ],
   "claims": [
     {
-      "text": "Estadio Ciudad de Lanús – Néstor Díaz Pérez (https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez)",
+      "text": "Estadio Ciudad de Lanús – Néstor Díaz Pérez opened on 24 February 1929 in Lanús Este.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
     },
     {
-      "text": "Opened 1929",
+      "text": "It is nicknamed La Fortaleza (The Fortress) and holds about 45,319 spectators.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
     },
     {
-      "text": "Capacity 49584",
+      "text": "Concrete grandstands replaced wooden structures across refurbishments completed in 2003.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
     },
     {
-      "text": "Home: Lanús",
+      "text": "Lanús debuted at the venue in the 2008 Copa Libertadores with a 3–1 win over Danubio.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+    },
+    {
+      "text": "A roof over the local stand was finished in 2010, with further upgrades in 2014.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez opened in 1929 in Lanús.",
-      "zh": "拉努斯市球場於1929年在拉努斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,584席。"
+      "en": "Club Atlético Lanús moved to the Néstor Díaz Pérez ground on 24 February 1929 in Lanús Este, expanding to 30,000 within a year. Concrete works ran from the 1990s through 2003, earning the La Fortaleza nickname.",
+      "zh": "拉努斯市球場1929年2月24日在拉努斯東區啟用，一年內擴至約3萬席；1990年代至2003年完成水泥看台翻新，暱稱「堡壘」。"
     },
     "architecture": {
-      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez lists about 49,584 seats for football.",
-      "zh": "拉努斯市球場ús – Néstor Díaz Pérez設有足球用草皮與環繞看台，登錄容量約49,584席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The stadium lists about 49,584 seats after decades of concrete replacing wood, including a covered local stand since 2010.",
+      "zh": "水泥看台取代早年木構後，全場約49,584席，2010年起本隊看台加蓋屋頂。"
     },
     "moments": {
-      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "拉努斯市球場ús – Néstor Díaz Pérez依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Lanús’ first Copa Libertadores home match here was a 3–1 win over Danubio in 2008; the ground also stages Copa Sudamericana fixtures.",
+      "zh": "2008年南美自由盃主場首度在此迎戰，3比1勝烏拉圭丹奴比奧；亦承辦南美俱樂部盃賽事。"
     },
     "homeTeam": {
-      "en": "Lanús list Estadio Ciudad de Lanús – Néstor Díaz Pérez as a home venue in the Liga Profesional.",
-      "zh": "拉努斯在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Lanús host Liga Profesional matches at the Ciudad de Lanús stadium.",
+      "zh": "拉努斯足球俱樂部在阿根廷甲級足球聯賽以此為主場。"
     },
     "visiting": {
-      "en": "The ground is in Lanús.",
-      "zh": "球場位於拉努斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The ground sits in Lanús Este near General Acha and Héctor Guidi streets, about 650 metres from Lanús’ first ground.",
+      "zh": "球場在阿查將軍街與圭迪街一帶的拉努斯東區，距俱樂部首座場地約650公尺。"
     }
-  },
-  "nameZh": "拉努斯市球場",
-  "nameZhAliases": [
-    "拉努斯市"
-  ]
+  }
 }

@@ -2,9 +2,7 @@
   "stadiumId": "std-maracan-stadium",
   "nameZh": "馬拉卡納球場",
   "nameZhAliases": [
-    "馬拉卡納",
-    "馬拉卡納球場為",
-    "納社區直呼馬拉卡納"
+    "馬拉卡納"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
@@ -54,7 +52,7 @@
     },
     "moments": {
       "en": "The 1950 World Cup final between Brazil and Uruguay drew about 199,854 spectators, a figure still quoted as the ground's historic peak. It later held the 2014 World Cup final and the 2016 Olympic opening ceremony.",
-      "zh": "1950年世界盃決賽巴西對烏拉圭約199,854人到場，常被引用為馬拉卡納的歷史高峰。2014年世界盃決賽與2016年奧運開幕式亦在馬拉卡納球場舉行。"
+      "zh": "1950年世界盃決賽巴西對烏拉圭約178,838人到場，常被引用為馬拉卡納的歷史高峰。2014年世界盃決賽與2016年奧運開幕式亦在馬拉卡納球場舉行。"
     },
     "homeTeam": {
       "en": "Flamengo and Fluminense stage many of their Rio home fixtures at Maracanã under agreements with the stadium operator.",

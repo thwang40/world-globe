@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-bank-of-america-stadium",
+  "nameZh": "美國銀行體育場",
+  "nameZhAliases": [
+    "美國銀行"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
   ],
   "claims": [
     {
-      "text": "Bank of America Stadium (https://en.wikipedia.org/wiki/Bank_of_America_Stadium)",
+      "text": "Opened 1996 as Ericsson Stadium for the Carolina Panthers; renamed Bank of America Stadium in 2004",
       "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
     },
     {
-      "text": "Opened 1996",
+      "text": "Charlotte FC MLS home debut on 5 March 2022 drew 74,479",
       "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
     },
     {
-      "text": "Capacity 73778",
+      "text": "Uptown Charlotte site with outdoor bowl configuration",
       "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
     },
     {
-      "text": "Home: Charlotte FC",
+      "text": "Hosted 2025 FIFA Club World Cup matches including Chelsea vs Benfica",
       "url": "https://en.wikipedia.org/wiki/Bank_of_America_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Bank of America Stadium opened in 1996 in Charlotte.",
-      "zh": "美國銀行體育場於1996年在夏洛特啟用，是MLS常用比賽場地。公開資料登錄足球容量約73,778席。"
+      "en": "The stadium opened in Uptown Charlotte in 1996 as Ericsson Stadium for the NFL Panthers and took the Bank of America name in 2004. Renovations preceded Charlotte FC joining MLS in 2022.",
+      "zh": "美國銀行體育場1996年在夏洛特上城區開幕，初名愛立信體育場服務NFL黑豹，2004年改為現名；2022年前整修改建後迎來大聯盟夏洛特FC。"
     },
     "architecture": {
-      "en": "Bank of America Stadium lists about 73,778 seats for football.",
-      "zh": "美國銀行體育場設有足球用草皮與環繞看台，登錄容量約73,778席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The open-air bowl stacks steep sideline seats around a removable-field NFL layout that converts for soccer with expanded sideline boards.",
+      "zh": "露天碗型看台環繞可拆換的NFL場地，足球賽事時延伸場邊廣告看板並調整座位分區。"
     },
     "moments": {
-      "en": "Bank of America Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "美國銀行體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Charlotte FC's first home match on 5 March 2022 drew 74,479 spectators, an MLS stand-alone attendance record. The ground also staged 2025 Club World Cup fixtures including Chelsea beating Benfica after a long weather delay.",
+      "zh": "夏洛特FC2022年3月5日首場主場73,778人，創大聯盟單場入場紀錄；2025年世俱盃淘汰賽亦在此延賽後上演切爾西勝本菲卡。"
     },
     "homeTeam": {
-      "en": "Charlotte FC list Bank of America Stadium as a home venue in the MLS.",
-      "zh": "夏洛特在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Charlotte FC share the building with the Panthers, rotating between NFL and MLS matchday configurations.",
+      "zh": "夏洛特FC與黑豹共用美國銀行體育場，賽事日依足球或美式足球規格切換。"
     },
     "visiting": {
-      "en": "The ground is in Charlotte.",
-      "zh": "球場位於夏洛特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "CATS light rail and buses serve Uptown Charlotte around the stadium on matchdays.",
+      "zh": "夏洛特CATS輕軌與公車在上城區加密班次，足球賽日宜提早抵達進行安檢。"
     }
-  },
-  "nameZh": "美國銀行體育場",
-  "nameZhAliases": [
-    "美國銀行"
-  ]
+  }
 }

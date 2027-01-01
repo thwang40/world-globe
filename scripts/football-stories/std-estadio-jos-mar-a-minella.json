@@ -1,53 +1,54 @@
 {
   "stadiumId": "std-estadio-jos-mar-a-minella",
+  "nameZh": "何塞·瑪利亞·米內利亞球場",
+  "nameZhAliases": [
+    "米內利亞球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
   ],
   "claims": [
     {
-      "text": "Estadio José María Minella (https://en.wikipedia.org/wiki/Estadio_José_María_Minella)",
+      "text": "Estadio José María Minella is in Mar del Plata, Argentina.",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Opened 1978",
+      "text": "It opened for the 1978 FIFA World Cup and seats about 50,180.",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Capacity 50180",
+      "text": "The municipality owns the stadium; Alvarado and Aldosivi play home matches here.",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     },
     {
-      "text": "Home: Aldosivi",
+      "text": "It is named for Mar del Plata footballer and manager José María Minella.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
+    },
+    {
+      "text": "Minella Stadium S.A. has administered the venue since August 2025.",
       "url": "https://en.wikipedia.org/wiki/Estadio_José_María_Minella"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio José María Minella opened in 1978 in Mar del Plata.",
-      "zh": "何塞·瑪利亞·米內利亞球場於1978年在馬德普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,180席。"
+      "en": "Estadio José María Minella was built in Mar del Plata for the 1978 FIFA World Cup and seats about 50,180. The city owns the ground named for local icon José María Minella.",
+      "zh": "何塞·瑪利亞·米內利亞球場為1978年世界盃而建，位於馬德普拉塔，約50,180席，紀念當地名宿米內利亞，市府擁有產權。"
     },
     "architecture": {
-      "en": "Estadio José María Minella lists about 50,180 seats for football.",
-      "zh": "何塞·瑪利亞·米內利亞球場é María Minella設有足球用草皮與環繞看台，登錄容量約50,180席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The municipally owned bowl holds roughly 50,180 spectators on the Atlantic coast.",
+      "zh": "市立場館坐落大西洋岸，容量約50,180席。"
     },
     "moments": {
-      "en": "Estadio José María Minella hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "何塞·瑪利亞·米內利亞球場é María Minella依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The stadium debuted as a 1978 World Cup venue and continues to host Liga Profesional matches for Aldosivi and Alvarado.",
+      "zh": "1978年世界盃期間啟用，現由阿爾多西維與阿爾瓦拉多等隊在此出賽。"
     },
     "homeTeam": {
-      "en": "Aldosivi list Estadio José María Minella as a home venue in the Liga Profesional.",
-      "zh": "阿爾多希維在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Aldosivi and Alvarado use Estadio José María Minella for home fixtures.",
+      "zh": "阿爾多西維與阿爾瓦拉多在此踢主場。"
     },
     "visiting": {
-      "en": "The ground is in Mar del Plata.",
-      "zh": "球場位於馬德普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Mar del Plata lies on Argentina’s Atlantic coast in Buenos Aires Province.",
+      "zh": "球場位於布宜諾斯艾利斯省海岸城市馬德普拉塔。"
     }
-  },
-  "nameZh": "何塞·瑪利亞·米內利亞球場",
-  "nameZhAliases": [
-    "何塞·瑪利亞·米內利亞",
-    "何塞",
-    "瑪利亞",
-    "米內利亞球場"
-  ]
+  }
 }

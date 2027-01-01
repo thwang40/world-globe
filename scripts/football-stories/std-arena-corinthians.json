@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-arena-corinthians",
+  "nameZh": "哥林多人競技場",
+  "nameZhAliases": [
+    "哥林多人"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Arena_Corinthians"
   ],
   "claims": [
     {
-      "text": "Arena Corinthians (https://en.wikipedia.org/wiki/Arena_Corinthians)",
+      "text": "Neo Química Arena opened in Itaquera, São Paulo in May 2014 for SC Corinthians Paulista",
       "url": "https://en.wikipedia.org/wiki/Arena_Corinthians"
     },
     {
-      "text": "Opened 2014",
+      "text": "Hosted six 2014 FIFA World Cup matches including the opening game and third-place match",
       "url": "https://en.wikipedia.org/wiki/Arena_Corinthians"
     },
     {
-      "text": "Capacity 68034",
+      "text": "Football capacity about 68,034 for domestic fixtures",
       "url": "https://en.wikipedia.org/wiki/Arena_Corinthians"
     },
     {
-      "text": "Home: Corinthians",
+      "text": "Football-specific bowl in the east zone of São Paulo",
       "url": "https://en.wikipedia.org/wiki/Arena_Corinthians"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena Corinthians opened in 2014 in São Paulo.",
-      "zh": "哥林多人競技場於2014年在聖保羅啟用，是Série A常用比賽場地。公開資料登錄足球容量約68,034席。"
+      "en": "Arena Corinthians, branded Neo Química Arena, opened in Itaquera in May 2014 as a new football-specific home for SC Corinthians Paulista in eastern São Paulo.",
+      "zh": "哥林多人競技場2014年5月在聖保羅伊塔克拉開幕，由哥連泰斯保利斯塔足球俱樂部作為巴西甲級足球聯賽新主場，原名新季胺體育場現以企業贊助稱呼。"
     },
     "architecture": {
-      "en": "Arena Corinthians lists about 68,034 seats for football.",
-      "zh": "哥林多人競技場設有足球用草皮與環繞看台，登錄容量約68,034席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The ground is laid out as a compact football bowl with seating scaled up for World Cup requirements and listed at about 68,034 for club football.",
+      "zh": "球場為緊湊式足球碗型看台，世界盃期間擴增席次，聯賽賽事登錄約68,034席，屋蓋覆蓋部分看台。"
     },
     "moments": {
-      "en": "Arena Corinthians hosts Série A fixtures per the league schedule.",
-      "zh": "哥林多人競技場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged the 2014 World Cup opening match and third-place game among six tournament fixtures, and is slated to host games at the 2027 Women's World Cup.",
+      "zh": "2014年世界盃開幕戰與季軍戰等六場比賽在此進行，場館亦列入2027年女子世界盃賽程規劃。"
     },
     "homeTeam": {
-      "en": "Corinthians, Coritiba, Cruzeiro list Arena Corinthians as a home venue in the Série A.",
-      "zh": "哥連泰斯保利斯塔、科里蒂巴、高士路在Série A以此為主場之一，賽季排程以聯賽官網為準。"
+      "en": "Corinthians play their Série A home schedule here, and the stadium has also welcomed other Brazilian sides for major fixtures.",
+      "zh": "哥連泰斯保利斯塔的巴甲主場賽事固定在哥林多人競技場上演，其他巴西球隊的重大盃賽亦曾借用。"
     },
     "visiting": {
-      "en": "The ground is in São Paulo.",
-      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Itaquera sits on São Paulo's east side with CPTM commuter rail and bus corridors feeding match-day crowds.",
+      "zh": "伊塔克拉位於聖保羅東區，可搭配CPTM通勤鐵路與公車動線進場，賽日人潮應預留轉乘時間。"
     }
-  },
-  "nameZh": "哥林多人競技場",
-  "nameZhAliases": [
-    "哥林多人"
-  ]
+  }
 }

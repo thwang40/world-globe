@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-nubank-parque",
+  "nameZh": "安聯公園",
+  "nameZhAliases": [
+    "安聯"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Nubank_Parque"
   ],
   "claims": [
     {
-      "text": "Allianz Parque (https://en.wikipedia.org/wiki/Nubank_Parque)",
+      "text": "Construction 2010–November 2014 on Palestra Itália site in Água Branca, São Paulo",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "Opened 2014",
+      "text": "Designed by Tomás Taveira; built by WTorre Properties",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "Capacity 43713",
+      "text": "43,713 capacity for football and 55,000 for concerts; FIFA-standard facilities",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     },
     {
-      "text": "Home: Palmeiras",
+      "text": "Branded Allianz Parque from 2014 until Nubank Parque renaming",
       "url": "https://en.wikipedia.org/wiki/Nubank_Parque"
     }
   ],
   "sections": {
     "history": {
-      "en": "Allianz Parque opened in 2014 in São Paulo.",
-      "zh": "安聯公園於2014年在聖保羅啟用，是Série A常用比賽場地。公開資料登錄足球容量約43,713席。"
+      "en": "Palmeiras' new São Paulo ground rose from 2010 to November 2014 on the old Palestra Itália footprint in Água Branca. Sponsorship first called it Allianz Parque until the Nubank naming deal.",
+      "zh": "安聯公園2010年在聖保羅白水區、舊帕萊斯特拉義大利球場原址動工，2014年11月落成；2014年至2026年間曾名安聯公園，後改為 Nubank Parque。"
     },
     "architecture": {
-      "en": "Allianz Parque lists about 43,713 seats for football.",
-      "zh": "安聯公園設有足球用草皮與環繞看台，登錄容量約43,713席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Tomás Taveira's multipurpose bowl seats 43,713 for football with concert layouts up to 55,000 and FIFA-certified media facilities.",
+      "zh": "安聯公園由 Tomás Taveira 設計，足球賽約43,713席、演唱會可達43,713人，並符合國際足總賽事標準。"
     },
     "moments": {
-      "en": "Allianz Parque hosts Série A fixtures per the league schedule.",
-      "zh": "安聯公園依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Palmeiras won domestic and Copa Libertadores titles at the Água Branca bowl after moving from Parque Antarctica.",
+      "zh": "彭美拉斯遷入安聯公園後在此奪得巴甲與解放者盃等多座冠軍。"
     },
     "homeTeam": {
-      "en": "Palmeiras list Allianz Parque as a home venue in the Série A.",
-      "zh": "彭美拉斯在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "SE Palmeiras stage Série A home matches at Nubank Parque.",
+      "zh": "彭美拉斯巴西甲級聯賽主場設於安聯公園（Nubank Parque）。"
     },
     "visiting": {
-      "en": "The ground is in São Paulo.",
-      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Água Branca sits in western São Paulo with Barra Funda metro and bus connections.",
+      "zh": "安聯公園在聖保羅西側白水區，可經 Barra Funda 捷運與公車轉乘抵達。"
     }
-  },
-  "nameZh": "安聯公園",
-  "nameZhAliases": [
-    "安聯"
-  ]
+  }
 }

@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-bc-place",
+  "nameZh": "卑詩體育館",
+  "nameZhAliases": [
+    "卑詩"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/BC_Place"
   ],
   "claims": [
     {
-      "text": "BC Place (https://en.wikipedia.org/wiki/BC_Place)",
+      "text": "Retractable-roof stadium on False Creek in Vancouver; reopened 2011 after renovation",
       "url": "https://en.wikipedia.org/wiki/BC_Place"
     },
     {
-      "text": "Opened 1983",
+      "text": "Vancouver Whitecaps FC play MLS home matches here",
       "url": "https://en.wikipedia.org/wiki/BC_Place"
     },
     {
-      "text": "Capacity 54500",
+      "text": "Hosted 2015 FIFA Women's World Cup final and 2010 Winter Olympics opening ceremony",
       "url": "https://en.wikipedia.org/wiki/BC_Place"
     },
     {
-      "text": "Home: Vancouver Whitecaps FC",
+      "text": "SkyTrain Stadium–Chinatown station beside the arena",
       "url": "https://en.wikipedia.org/wiki/BC_Place"
     }
   ],
   "sections": {
     "history": {
-      "en": "BC Place opened in 1983 in Vancouver.",
-      "zh": "卑詩體育館於1983年在溫哥華啟用，是MLS常用比賽場地。公開資料登錄足球容量約54,500席。"
+      "en": "BC Place opened in 1983 on False Creek in Vancouver. A later renovation added a retractable fabric roof ahead of the Vancouver Whitecaps' MLS era.",
+      "zh": "卑詩體育館1983年在溫哥華福溪啟用，2011年完成大規模改建並新增可開合屋頂，為溫哥華白帽大聯盟時期提供新主場。"
     },
     "architecture": {
-      "en": "BC Place lists about 54,500 seats for football.",
-      "zh": "卑詩體育館設有足球用草皮與環繞看台，登錄容量約54,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The venue combines an indoor bowl with a cable-supported roof that can close over the pitch for rain while keeping a single seating bowl.",
+      "zh": "場館為室內單環看台，鋼索屋頂可在雨天閉合覆蓋球場，仍維持同一座席坡度。"
     },
     "moments": {
-      "en": "BC Place hosts MLS fixtures per the league schedule.",
-      "zh": "卑詩體育館依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The stadium hosted the 2010 Winter Olympics opening ceremony, the 2015 Women's World Cup final, and Whitecaps playoff nights with near-capacity crowds.",
+      "zh": "2010年冬季奧運開幕式與2015年女子世界盃決賽在此舉行，白帽季後賽亦多次接近滿座。"
     },
     "homeTeam": {
-      "en": "Vancouver Whitecaps FC list BC Place as a home venue in the MLS.",
-      "zh": "溫哥華白浪在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The Vancouver name has a long tie to the building: NASL Whitecaps faced Seattle in 1983, and today's MLS Whitecaps still call BC Place home.",
+      "zh": "溫哥華足球與這座館淵源深遠，從1983年NASL白帽對西雅圖到今日大聯盟白帽，主場仍定於卑詩體育館。"
     },
     "visiting": {
-      "en": "The ground is in Vancouver.",
-      "zh": "球場位於溫哥華，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "TransLink's Stadium–Chinatown SkyTrain station sits beside the False Creek entrances.",
+      "zh": "大溫哥華TransLink天車Stadium–Chinatown站鄰近福溪入口，賽日比賽結束後月台人潮擁擠。"
     }
-  },
-  "nameZh": "卑詩體育館",
-  "nameZhAliases": [
-    "卑詩"
-  ]
+  }
 }

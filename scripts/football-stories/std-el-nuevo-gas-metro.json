@@ -1,51 +1,55 @@
 {
   "stadiumId": "std-el-nuevo-gas-metro",
+  "nameZh": "佩德羅·比德蓋恩球場",
+  "nameZhAliases": [
+    "Nuevo Gasómetro",
+    "新煤氣廠球場"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
+    "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
   ],
   "claims": [
     {
-      "text": "Estadio Pedro Bidegain (https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro)",
-      "url": "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
+      "text": "Opened 16 December 1993; San Lorenzo beat Universidad Católica 2–1 in a friendly",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
     },
     {
-      "text": "Opened 1993",
-      "url": "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
+      "text": "Architects Claudio Pando, Claudio Grimoldi, Roberto Pando; cost about $15 million",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
     },
     {
-      "text": "Capacity 50000",
-      "url": "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
+      "text": "2014 Copa Libertadores final second leg: San Lorenzo 1–0 Nacional",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
     },
     {
-      "text": "Home: San Lorenzo",
-      "url": "https://en.wikipedia.org/wiki/El_Nuevo_Gasómetro"
+      "text": "Largest professional pitch in Argentina at 110 by 70 metres",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
+    },
+    {
+      "text": "Capacity about 47,964 in Flores, Buenos Aires",
+      "url": "https://es.wikipedia.org/wiki/Estadio_Pedro_Bidegain"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Pedro Bidegain opened in 1993 in Buenos Aires.",
-      "zh": "佩德羅·比德蓋恩球場於1993年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約50,000席。"
+      "en": "San Lorenzo built Estadio Pedro Bidegain in 52 weeks after losing the old Gasómetro, inaugurating it on 16 December 1993 versus Universidad Católica. The Flores ground is nicknamed Nuevo Gasómetro for that predecessor.",
+      "zh": "佩德羅·比德蓋恩球場在聖羅倫索失去舊煤氣廠後花五十二週建成，1993年12月16日對智利天主教大學友誼賽揭幕，暱稱新煤氣廠。"
     },
     "architecture": {
-      "en": "Estadio Pedro Bidegain lists about 50,000 seats for football.",
-      "zh": "佩德羅·比德蓋恩球場設有足球用草皮與環繞看台，登錄容量約50,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Pando and Grimoldi’s concrete bowl includes a 110-by-70-metre pitch, the widest regulation field among Argentina’s top-flight clubs.",
+      "zh": "潘多與格里莫爾迪設計的混凝土看台包覆110乘70公尺球場，為阿根廷頂級聯賽最大比賽區。"
     },
     "moments": {
-      "en": "Estadio Pedro Bidegain hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "佩德羅·比德蓋恩球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "San Lorenzo lifted the 2014 Libertadores here by beating Nacional 1–0 in the second leg, and the stadium hosted Sudamericana and Recopa finals.",
+      "zh": "聖羅倫索2014年解放者盃次回合一比零擊敗國民隊奪冠；場館亦承辦南美盃與南美優勝者盃決賽。"
     },
     "homeTeam": {
-      "en": "San Lorenzo list Estadio Pedro Bidegain as a home venue in the Liga Profesional.",
-      "zh": "阿爾馬格羅聖羅倫素在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Club Atlético San Lorenzo de Almagro list the Nuevo Gasómetro as their permanent home.",
+      "zh": "聖羅倫索德阿爾馬格羅長期以新煤氣廠為固定主場。"
     },
     "visiting": {
-      "en": "The ground is in Buenos Aires.",
-      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium lies on Avenida Perito Moreno in the Flores barrio with Premetro Balbastro and Villa Soldati train links nearby.",
+      "zh": "球場在弗洛雷斯區佩里托·莫雷諾大道，附近有普雷地鐵巴爾巴斯特羅站與維拉索爾達蒂火車站。"
     }
-  },
-  "nameZh": "佩德羅·比德蓋恩球場",
-  "nameZhAliases": [
-    "佩德羅·比德蓋恩",
-    "佩德羅"
-  ]
+  }
 }

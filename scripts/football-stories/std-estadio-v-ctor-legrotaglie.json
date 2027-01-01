@@ -1,50 +1,48 @@
 {
   "stadiumId": "std-estadio-v-ctor-legrotaglie",
+  "nameZh": "維克多·萊格羅塔列球場",
+  "nameZhAliases": ["維克多·萊格羅塔列", "萊格羅塔列球場"],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+    "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
   ],
   "claims": [
     {
-      "text": "Estadio Víctor Legrotaglie (https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "text": "Opened 25 March 1934 in General San Martín Park, Mendoza",
+      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     },
     {
-      "text": "Opened 1934",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "text": "Named 1975 for club idol Víctor Legrotaglie",
+      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     },
     {
-      "text": "Capacity 11500",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "text": "First Mendoza ground with full lighting, inaugurated 13 February 1943",
+      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     },
     {
-      "text": "Home: Gimnasia y Esgrima (M)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+      "text": "Capacity about 11,000 after 2011 refurbishment",
+      "url": "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Víctor Legrotaglie opened in 1934 in Mendoza.",
-      "zh": "維克托·萊格羅塔列球場於1934年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約11,500席。"
+      "en": "Gimnasia y Esgrima Mendoza opened their General San Martín Park stadium on 25 March 1934 and renamed it for midfielder idol Víctor Legrotaglie in 1975 after decades of expansions and Mendoza’s first floodlit match in 1943.",
+      "zh": "維克多·萊格羅塔列球場1934年3月25日啟用（門多薩體操擊劍主場），1975年改以傳奇中場命名；1943年率先在全城裝設照明。"
     },
     "architecture": {
-      "en": "Estadio Víctor Legrotaglie lists about 11,500 seats for football.",
-      "zh": "維克托·萊格羅塔列球場íctor Legrotaglie設有足球用草皮與環繞看台，登錄容量約11,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio Víctor Legrotaglie hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "維克托·萊格羅塔列球場íctor Legrotaglie依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Gimnasia y Esgrima (M) list Estadio Víctor Legrotaglie as a home venue in the Liga Profesional.",
-      "zh": "維克托·萊格羅塔列球場(M)在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Mendoza.",
-      "zh": "球場位於門多薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "維克多·萊格羅塔列球場",
-  "nameZhAliases": [
-    "萊格羅塔列球場"
-  ]
+  }
 }

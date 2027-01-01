@@ -1,50 +1,54 @@
 {
   "stadiumId": "std-estadio-bbva",
+  "nameZh": "BBVA體育場",
+  "nameZhAliases": [
+    "BBVA"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_BBVA"
   ],
   "claims": [
     {
-      "text": "Estadio BBVA (https://en.wikipedia.org/wiki/Estadio_BBVA)",
+      "text": "Estadio BBVA sits in Guadalupe east of Monterrey and is nicknamed El Gigante de Acero (The Steel Giant).",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     },
     {
-      "text": "Opened 2015",
+      "text": "It replaced Estadio Tecnológico as home of C.F. Monterrey in 2015, ending a 63-year tenure at the old ground.",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     },
     {
-      "text": "Capacity 53500",
+      "text": "The stadium opened on 2 August 2015 with the Eusébio Cup, where Monterrey beat Benfica 3–0.",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     },
     {
-      "text": "Home: Monterrey",
+      "text": "Capacity is about 53,500 for football.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
+    },
+    {
+      "text": "During the 2026 FIFA World Cup it hosted four matches and was temporarily called Estadio Monterrey.",
       "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio BBVA opened in 2015 in Guadalupe.",
-      "zh": "BBVA體育場體育場體育場體育場體育場於2015年在瓜達盧佩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約53,500席。"
+      "en": "Estadio BBVA opened in Guadalupe in 2015 as Monterrey’s El Gigante de Acero, replacing the Estadio Tecnológico after 63 years. BBVA Mexico branding names the venue.",
+      "zh": "BBVA體育場2015年在蒙特雷東側瓜達盧佩啟用，暱稱「鋼鐵巨人」，取代使用了63年的科技體育場，場館由墨西哥BBVA銀行冠名。"
     },
     "architecture": {
-      "en": "Estadio BBVA lists about 53,500 seats for football.",
-      "zh": "BBVA體育場體育場體育場體育場體育場設有足球用草皮與環繞看台，登錄容量約53,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The bowl holds roughly 53,500 spectators for Liga MX and was designed as Monterrey’s main football landmark.",
+      "zh": "全座席看台可容納約53,500名觀眾，為蒙特雷一帶代表性的足球場館。"
     },
     "moments": {
-      "en": "Estadio BBVA hosts Liga MX fixtures per the league schedule.",
-      "zh": "BBVA體育場體育場體育場體育場體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Inauguration day featured the 2015 Eusébio Cup win over Benfica, and the ground later hosted four 2026 FIFA World Cup fixtures under the Estadio Monterrey name.",
+      "zh": "開幕日以2015年尤西比奧盃3比0勝本菲卡亮相，2026年世界盃期間在此舉行四場比賽並暫名蒙特雷球場。"
     },
     "homeTeam": {
-      "en": "Monterrey list Estadio BBVA as a home venue in the Liga MX.",
-      "zh": "蒙特雷在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "C.F. Monterrey play their Liga MX home matches at Estadio BBVA.",
+      "zh": "CF蒙特雷在墨西哥足球超級聯賽以此為主場。"
     },
     "visiting": {
-      "en": "The ground is in Guadalupe.",
-      "zh": "球場位於瓜達盧佩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Guadalupe lies just east of Monterrey in Nuevo León; match-day traffic peaks around kickoff.",
+      "zh": "場館位於新萊昂州瓜達盧佩，緊鄰蒙特雷都會東側，開賽前交通較為繁忙。"
     }
-  },
-  "nameZh": "BBVA體育場",
-  "nameZhAliases": [
-    "BBVA"
-  ]
+  }
 }

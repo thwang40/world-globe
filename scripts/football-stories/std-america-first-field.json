@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-america-first-field",
+  "nameZh": "美國第一球場",
+  "nameZhAliases": [
+    "America First Field",
+    "里奧廷托球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/America_First_Field"
   ],
   "claims": [
     {
-      "text": "America First Field (https://en.wikipedia.org/wiki/America_First_Field)",
+      "text": "Opened 9 October 2008 as Rio Tinto Stadium for Real Salt Lake",
       "url": "https://en.wikipedia.org/wiki/America_First_Field"
     },
     {
-      "text": "Opened 2008",
+      "text": "Rossetti Architects designed the $110 million soccer-specific venue in Sandy, Utah",
       "url": "https://en.wikipedia.org/wiki/America_First_Field"
     },
     {
-      "text": "Capacity 20213",
+      "text": "Capacity about 20,213 at roughly 4,450 feet elevation",
       "url": "https://en.wikipedia.org/wiki/America_First_Field"
     },
     {
-      "text": "Home: Real Salt Lake",
+      "text": "Hosted 2009 MLS All-Star Game and second leg of 2011 CONCACAF Champions League final",
+      "url": "https://en.wikipedia.org/wiki/America_First_Field"
+    },
+    {
+      "text": "Renamed America First Field in September 2022 under a credit-union naming deal",
       "url": "https://en.wikipedia.org/wiki/America_First_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "America First Field opened in 2008 in Sandy.",
-      "zh": "美國第一球場於2008年在桑迪啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,213席。"
+      "en": "Real Salt Lake opened Rio Tinto Stadium on 9 October 2008 after a contentious public-finance debate in Salt Lake County, ending years at Rice-Eccles Stadium. America First Credit Union replaced Rio Tinto branding in 2022.",
+      "zh": "皇家鹽湖城在鹽湖縣融資爭議後於2008年10月9日啟用里奧廷托球場，告別賴斯-埃克爾斯體育場。2022年美國第一信用合作社接手冠名，更名美國第一球場。"
     },
     "architecture": {
-      "en": "America First Field lists about 20,213 seats for football.",
-      "zh": "美國第一球場設有足球用草皮與環繞看台，登錄容量約20,213席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The soccer-only stadium in Sandy holds about 20,213 on Kentucky bluegrass with a 120-by-75-yard field, one of MLS’s highest-elevation venues.",
+      "zh": "桑迪市的足球專用場以肯塔基藍草鋪就約120乘75碼球場，約20,213席，屬美職海拔較高的主場之一。"
     },
     "moments": {
-      "en": "America First Field hosts MLS fixtures per the league schedule.",
-      "zh": "美國第一球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "It staged the 2009 MLS All-Star Game, the 2011 CONCACAF Champions League final second leg, 2013 Lamar Hunt U.S. Open Cup final, and 2013 and 2015 CONCACAF Gold Cup fixtures.",
+      "zh": "場館曾承辦2009年美職全明星賽、2011年中北美冠軍聯賽決賽次回合、2013年美國公開盃決賽，以及2013與2015年金盃賽事。"
     },
     "homeTeam": {
-      "en": "Real Salt Lake list America First Field as a home venue in the MLS.",
-      "zh": "皇家鹽湖城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Real Salt Lake and Utah Royals share the ground; Vancouver Whitecaps FC also staged 2021 home matches here during Canadian border restrictions.",
+      "zh": "皇家鹽湖城與猶他王室在此主場出賽；2021年溫哥華白浪也因跨境限制暫借此地。"
     },
     "visiting": {
-      "en": "The ground is in Sandy.",
-      "zh": "球場位於桑迪，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The venue lies south of downtown Salt Lake City on State Street with TRAX Sandy Expo light-rail service nearby.",
+      "zh": "場館位於州街、鹽湖城南郊，鄰近 TRAX 桑迪博覽輕軌站。"
     }
-  },
-  "nameZh": "美國第一球場",
-  "nameZhAliases": [
-    "美國第一"
-  ]
+  }
 }

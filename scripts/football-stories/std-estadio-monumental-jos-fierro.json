@@ -1,52 +1,52 @@
 {
   "stadiumId": "std-estadio-monumental-jos-fierro",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
-  ],
-  "claims": [
-    {
-      "text": "Estadio Monumental José Fierro (https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
-    },
-    {
-      "text": "Opened 1922",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
-    },
-    {
-      "text": "Capacity 40000",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
-    },
-    {
-      "text": "Home: Atlético Tucumán",
-      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
-    }
-  ],
-  "sections": {
-    "history": {
-      "en": "Estadio Monumental José Fierro opened in 1922 in San Miguel de Tucumán.",
-      "zh": "荷西·菲爾羅紀念球場於1922年在聖米格爾-德相簿曼啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約40,000席。"
-    },
-    "architecture": {
-      "en": "Estadio Monumental José Fierro lists about 40,000 seats for football.",
-      "zh": "荷西·菲爾羅紀念球場é Fierro設有足球用草皮與環繞看台，登錄容量約40,000席。媒體席與看台配置依聯賽安全規範維護。"
-    },
-    "moments": {
-      "en": "Estadio Monumental José Fierro hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "荷西·菲爾羅紀念球場é Fierro依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
-    },
-    "homeTeam": {
-      "en": "Atlético Tucumán list Estadio Monumental José Fierro as a home venue in the Liga Profesional.",
-      "zh": "圖庫曼競技在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
-    },
-    "visiting": {
-      "en": "The ground is in San Miguel de Tucumán.",
-      "zh": "球場位於聖米格爾-德相簿曼，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
-    }
-  },
   "nameZh": "荷西·菲爾羅紀念球場",
   "nameZhAliases": [
     "荷西·菲爾羅紀念",
     "荷西",
     "菲爾羅紀念球場"
-  ]
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+  ],
+  "claims": [
+    {
+      "text": "Opened 21 May 1922; first roofed stadium in Tucumán",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    },
+    {
+      "text": "Architect José Graña; original name Grand Stadium",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    },
+    {
+      "text": "Hosted Argentina rugby tests including Scotland 2010 and France",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    },
+    {
+      "text": "Capacity about 35,200 after 2019 refurbishments",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Atlético Tucumán opened the Grand Stadium on 21 May 1922 and later renamed it for founding president José Fierro. It was northern Argentina’s first covered football ground.",
+      "zh": "圖庫曼競技1922年5月21日啟用「大球場」，後改紀念創辦人荷西·菲爾羅，為北部首座有屋頂的足球場。"
+    },
+    "architecture": {
+      "en": "Spanish architect José Graña set concrete stands on a 105 by 70 metre pitch; VIP boxes added in 2009 and 2016 pushed capacity to about 35,200.",
+      "zh": "建築師格拉尼亞設計混凝土看台，球場105乘70公尺，2009與2016年增建包廂後約40,000席。"
+    },
+    "moments": {
+      "en": "Los Pumas lost their first Test at home here when Scotland won 24–16 in June 2010, ending a long winning run on the Monumental turf.",
+      "zh": "2010年6月蘇格蘭在此24比16擊敗阿根廷橄欖球隊，終結主場長勝紀錄。"
+    },
+    "homeTeam": {
+      "en": "Club Atlético Tucumán have played in San Miguel de Tucumán at the Monumental since 1922.",
+      "zh": "圖庫曼競技自1922年起在聖米格爾-德-圖庫曼的荷西·菲爾羅紀念球場主場出賽。"
+    },
+    "visiting": {
+      "en": "The ground stands at 25 de Mayo 1351 in San Miguel de Tucumán, Tucumán Province.",
+      "zh": "球場位於圖庫曼省聖米格爾-德-圖庫曼五月二十五日大道1351號。"
+    }
+  }
 }

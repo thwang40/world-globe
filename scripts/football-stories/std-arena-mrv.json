@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-arena-mrv",
+  "nameZh": "MRV競技場",
+  "nameZhAliases": [
+    "Arena MRV",
+    "MRV"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Arena_MRV"
   ],
   "claims": [
     {
-      "text": "Arena MRV (https://en.wikipedia.org/wiki/Arena_MRV)",
+      "text": "Opened 15 April 2023; first Série A match 27 August 2023 versus Santos",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     },
     {
-      "text": "Opened 2023",
+      "text": "Architect Bernardo Farkasvölgyi; capacity 44,892",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     },
     {
-      "text": "Capacity 44892",
+      "text": "MRV Engenharia naming rights and land donation anchored financing",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     },
     {
-      "text": "Home: Atlético Mineiro",
+      "text": "Record attendance 44,870 for Atlético Mineiro 3–0 River Plate on 22 October 2024",
+      "url": "https://en.wikipedia.org/wiki/Arena_MRV"
+    },
+    {
+      "text": "Paul McCartney played sold-out concerts in December 2023",
       "url": "https://en.wikipedia.org/wiki/Arena_MRV"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena MRV opened in 2023 in Belo Horizonte.",
-      "zh": "MRV競技場競技場競技場競技場於2023年在貝洛奧裡藏特啟用，是Série A常用比賽場地。公開資料登錄足球容量約44,892席。"
+      "en": "Atlético Mineiro’s council approved a private stadium in 2017; ground broke on 20 April 2020 during the COVID-19 pandemic. The arena opened symbolically on 15 April 2023, and Paulinho scored the first goal in the 27 August league debut against Santos.",
+      "zh": "明尼路理事會2017年通過專屬球場計畫，2020年4月20日動工。2023年4月15日象徵性啟用，8月27日對山度士巴甲首秀由保利尼奧攻入首球。"
     },
     "architecture": {
-      "en": "Arena MRV lists about 44,892 seats for football.",
-      "zh": "MRV競技場競技場競技場競技場設有足球用草皮與環繞看台，登錄容量約44,892席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Bernardo Farkasvölgyi’s design on 56,000 square metres in Belo Horizonte’s California neighborhood seats 44,892 on synthetic turf near Eldorado metro.",
+      "zh": "法爾卡什沃爾基在貝洛奧里藏特加利福尼亞區5.6萬平方公尺用地設計約44,892席，鋪人工草並鄰近埃爾多拉多地鐵。"
     },
     "moments": {
-      "en": "Arena MRV hosts Série A fixtures per the league schedule.",
-      "zh": "MRV競技場競技場競技場競技場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "A record 44,870 watched Atlético beat River Plate 3–0 in October 2024, and Paul McCartney sold out two December 2023 concerts on the Got Back tour.",
+      "zh": "2024年10月對河床三比零的上座約44,870創紀錄；2023年12月保羅·麥卡尼在 Got Back 巡演連演兩場售罄。"
     },
     "homeTeam": {
-      "en": "Atlético Mineiro list Arena MRV as a home venue in the Série A.",
-      "zh": "明尼路在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Clube Atlético Mineiro moved Série A home games from Independência to Arena MRV in 2023.",
+      "zh": "明尼路自2023年起將巴甲主場由獨立競技場遷至MRV競技場。"
     },
     "visiting": {
-      "en": "The ground is in Belo Horizonte.",
-      "zh": "球場位於貝洛奧裡藏特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium fronts Avenida Presidente Juscelino Kubitschek in northwest Belo Horizonte.",
+      "zh": "球場位於貝洛奧里藏特西北區，庫比契克總統大道旁。"
     }
-  },
-  "nameZh": "MRV競技場",
-  "nameZhAliases": [
-    "MRV"
-  ]
+  }
 }

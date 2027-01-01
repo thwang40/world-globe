@@ -1,50 +1,54 @@
 {
   "stadiumId": "std-estadio-caliente",
+  "nameZh": "火熱球場",
+  "nameZhAliases": [
+    "火熱"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Caliente"
   ],
   "claims": [
     {
-      "text": "Estadio Caliente (https://en.wikipedia.org/wiki/Estadio_Caliente)",
+      "text": "Estadio Caliente is in Tijuana, Baja California, across the Tijuana River from the U.S. border.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "Opened 2006",
+      "text": "Club Tijuana of Liga MX is the primary tenant; the venue also hosted Galgos de Tijuana of the LFA.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "Capacity 27333",
+      "text": "It opened in November 2007 with about 13,333 seats and has been expanded toward a planned 33,333 capacity.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     },
     {
-      "text": "Home: Tijuana",
+      "text": "Architect Héctor Troncoso-Parraga led the design for owner Jorge Hank Rhon.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
+    },
+    {
+      "text": "The stadium hosted the 2009 CONCACAF Men’s Under-17 Championship.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Caliente opened in 2006 in Tijuana.",
-      "zh": "火熱球場於2006年在提華納啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約27,333席。"
+      "en": "Estadio Caliente opened in Tijuana in November 2007 beside the U.S. border for owner Jorge Hank Rhon’s Liga MX project. Phased expansion later brought listed football capacity to about 27,333 seats.",
+      "zh": "火熱球場2007年11月在提華納啟用，隔提華納河即美墨邊界，為漢克·羅恩推動的聯賽主隊而建。分期擴建後，現今聯賽賽事約可容納27,333名觀眾。"
     },
     "architecture": {
-      "en": "Estadio Caliente lists about 27,333 seats for football.",
-      "zh": "火熱球場設有足球用草皮與環繞看台，登錄容量約27,333席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio Caliente hosts Liga MX fixtures per the league schedule.",
-      "zh": "火熱球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Tijuana list Estadio Caliente as a home venue in the Liga MX.",
-      "zh": "迪祖亞拿在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Tijuana.",
-      "zh": "球場位於提華納，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "火熱球場",
-  "nameZhAliases": [
-    "火熱"
-  ]
+  }
 }

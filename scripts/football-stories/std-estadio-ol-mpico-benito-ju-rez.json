@@ -1,51 +1,51 @@
 {
   "stadiumId": "std-estadio-ol-mpico-benito-ju-rez",
+  "nameZh": "貝尼託華雷斯奧林匹克運動場",
+  "nameZhAliases": [
+    "貝尼託華雷斯奧林匹克",
+    "貝尼託華雷斯奧林匹克運動"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
   ],
   "claims": [
     {
-      "text": "Estadio Olímpico Benito Juárez (https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez)",
+      "text": "Opened 12 May 1981 in Ciudad Juárez on Chamizal parkland",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
     },
     {
-      "text": "Opened 1981",
+      "text": "Owned by UACJ; rented by FC Juárez since 2015",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
     },
     {
-      "text": "Capacity 22300",
+      "text": "Smallest listed Liga MX capacity at about 19,703 seats",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
     },
     {
-      "text": "Home: Juárez",
+      "text": "First match drew 23,000 for Mexico vs Atlético Madrid in 1981",
       "url": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Olímpico Benito Juárez opened in 1981 in Ciudad Juárez.",
-      "zh": "貝尼託華雷斯奧林匹克運動場於1981年在華雷斯城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約22,300席。"
+      "en": "President José López Portillo backed the Olímpico Benito Juárez beside Chamizal Park; Mexico drew 0–0 with Atlético Madrid on 12 May 1981 in front of 23,000 fans.",
+      "zh": "華雷斯城貝尼託華雷斯奧林匹克運動場1981年5月12日首賽，墨西哥對馬德里競技零比零，逾兩萬人到場。"
     },
     "architecture": {
-      "en": "Estadio Olímpico Benito Juárez lists about 22,300 seats for football.",
-      "zh": "貝尼託華雷斯奧林匹克運動場設有足球用草皮與環繞看台，登錄容量約22,300席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The UACJ-owned bowl combines a running track with a 105 by 68 metre grass pitch and lists about 22,300 seats, Liga MX’s smallest registered total.",
+      "zh": "自治大學擁有的田徑跑道環繞105乘68公尺草皮，墨超登錄約22,300席，為聯賽最小。"
     },
     "moments": {
-      "en": "Estadio Olímpico Benito Juárez hosts Liga MX fixtures per the league schedule.",
-      "zh": "貝尼託華雷斯奧林匹克運動場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Pope Francis celebrated mass near the stadium in February 2016, and FC Juárez hosted Eintracht Frankfurt in a 2024 friendly on the border ground.",
+      "zh": "2016年教宗方濟各在場館旁主持彌撒；2024年尤文圖德對法蘭克福友誼賽亦在此上演。"
     },
     "homeTeam": {
-      "en": "Juárez list Estadio Olímpico Benito Juárez as a home venue in the Liga MX.",
-      "zh": "貝尼託華雷斯奧林匹克運動場árez在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "FC Juárez rent the university stadium for Liga MX since their 2015 founding.",
+      "zh": "FC華雷斯自2015年起租用此場作為墨超主場。"
     },
     "visiting": {
-      "en": "The ground is in Ciudad Juárez.",
-      "zh": "球場位於華雷斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Chamizal Federal Park lies about 2.5 kilometres from the El Paso, Texas border crossing.",
+      "zh": "查米薩爾聯邦公園距美國德州厄爾帕索口岸約2.5公里。"
     }
-  },
-  "nameZh": "貝尼託華雷斯奧林匹克運動場",
-  "nameZhAliases": [
-    "貝尼託華雷斯奧林匹克",
-    "貝尼託華雷斯奧林匹克運動"
-  ]
+  }
 }

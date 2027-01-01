@@ -1,50 +1,51 @@
 {
   "stadiumId": "std-inter-co-stadium",
+  "nameZh": "Inter&Co體育場",
+  "nameZhAliases": [
+    "Inter&Co"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+    "https://en.wikipedia.org/wiki/Inter%26Co_Stadium",
+    "https://en.wikipedia.org/wiki/Exploria_Stadium"
   ],
   "claims": [
     {
-      "text": "Inter.co Stadium (https://en.wikipedia.org/wiki/Inter&Co_Stadium)",
-      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+      "text": "Downtown Orlando soccer-specific stadium opened for the 2017 MLS home opener on 5 March",
+      "url": "https://en.wikipedia.org/wiki/Inter%26Co_Stadium"
     },
     {
-      "text": "Opened 2017",
-      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+      "text": "Home to Orlando City SC, Orlando Pride, and Orlando Storm",
+      "url": "https://en.wikipedia.org/wiki/Inter%26Co_Stadium"
     },
     {
-      "text": "Capacity 25500",
-      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+      "text": "Located on West Church Street in the Parramore neighborhood west of downtown",
+      "url": "https://en.wikipedia.org/wiki/Inter%26Co_Stadium"
     },
     {
-      "text": "Home: Orlando City SC",
-      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+      "text": "Former names Orlando City Stadium and Exploria Stadium",
+      "url": "https://en.wikipedia.org/wiki/Exploria_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Inter.co Stadium opened in 2017 in Orlando.",
-      "zh": "Inter&Co體育場體育場體育場體育場體育場於2017年在奧蘭多啟用，是MLS常用比賽場地。公開資料登錄足球容量約25,500席。"
+      "en": "Orlando City Stadium opened on 5 March 2017 after the club's Citrus Bowl era, bringing MLS permanently downtown. Later naming deals rebranded the bowl as Exploria Stadium and Inter&Co Stadium.",
+      "zh": "Inter&Co體育場體育場2017年3月5日啟用，結束奧蘭多城在柑橘碗的過渡期；其後先後更名Exploria與Inter&Co體育場。"
     },
     "architecture": {
-      "en": "Inter.co Stadium lists about 25,500 seats for football.",
-      "zh": "Inter&Co體育場體育場體育場體育場體育場設有足球用草皮與環繞看台，登錄容量約25,500席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The 25,500-seat soccer-specific stadium fills a Parramore block along West Church Street west of central Orlando.",
+      "zh": "Inter&Co體育場體育場為約25,500席足球專用場，坐落在市中心西側Parramore、教堂西街地塊。"
     },
     "moments": {
-      "en": "Inter.co Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "Inter&Co體育場體育場體育場體育場體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The March 2017 opener launched Orlando City's downtown era; Orlando Pride joined as permanent NWSL tenants the same year.",
+      "zh": "2017年3月開幕戰象徵奧蘭多城進駐市中心；奧蘭多榮耀同年以此為女子聯賽固定主場。"
     },
     "homeTeam": {
-      "en": "Orlando City SC list Inter.co Stadium as a home venue in the MLS.",
-      "zh": "奧蘭多城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Orlando City SC and Orlando Pride both stage home matches at Inter&Co Stadium.",
+      "zh": "奧蘭多城與奧蘭多榮耀均以Inter&Co體育場為主場。"
     },
     "visiting": {
-      "en": "The ground is in Orlando.",
-      "zh": "球場位於奧蘭多，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "West Church Street connects Parramore to downtown Orlando with SunRail and local bus service on match nights.",
+      "zh": "Inter&Co體育場體育場在奧蘭多市中心西側，比賽日可搭SunRail與市區公車前往Parramore一帶。"
     }
-  },
-  "nameZh": "Inter&Co體育場",
-  "nameZhAliases": [
-    "Inter&Co"
-  ]
+  }
 }

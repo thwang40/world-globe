@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-lumen-field",
+  "nameZh": "流明球場",
   "sources": [
     "https://en.wikipedia.org/wiki/Lumen_Field"
   ],
   "claims": [
     {
-      "text": "Lumen Field (https://en.wikipedia.org/wiki/Lumen_Field)",
+      "text": "Built 2000-2002 in SoDo on the Kingdome site; designed by Ellerbe Becket with LMN Architects",
       "url": "https://en.wikipedia.org/wiki/Lumen_Field"
     },
     {
-      "text": "Opened 2002",
+      "text": "Roof covers 70% of seats and leaves the field open; Paul Allen wanted an open-air venue",
       "url": "https://en.wikipedia.org/wiki/Lumen_Field"
     },
     {
-      "text": "Capacity 67000",
+      "text": "Sounders FC began MLS play here in 2009; MLS Cup 2009 and 2019, the latter drawing 69,274",
       "url": "https://en.wikipedia.org/wiki/Lumen_Field"
     },
     {
-      "text": "Home: Seattle Sounders FC",
+      "text": "Six matches at the 2026 FIFA World Cup",
+      "url": "https://en.wikipedia.org/wiki/Lumen_Field"
+    },
+    {
+      "text": "Link light rail Stadium station (1 Line) and International District/Chinatown station (1 and 2 Lines); King Street Station",
       "url": "https://en.wikipedia.org/wiki/Lumen_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "Lumen Field opened in 2002 in Seattle.",
-      "zh": "流明球場於2002年在西雅圖啟用，是MLS常用比賽場地。公開資料登錄足球容量約67,000席。"
+      "en": "Lumen Field was built between 2000 and 2002 in Seattle's SoDo district, on the site of the demolished Kingdome. Seahawks owner Paul Allen pushed for an open-air venue with an intimate feel, and Seattle Sounders FC began their MLS life here in 2009.",
+      "zh": "流明球場2000年至2002年在已拆除的金穹體育場原址、SoDo區興建，源於1997年州民授權的公共場館計畫；海鷹隊東主保羅·艾倫強調露天而緊湊的布局，海灣者2009年加入美職。"
     },
     "architecture": {
-      "en": "Lumen Field lists about 67,000 seats for football.",
-      "zh": "流明球場設有足球用草皮與環繞看台，登錄容量約67,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Ellerbe Becket and Seattle's LMN Architects designed it. A roof spanning about 220 metres between concrete pylons shelters roughly 70 percent of the seats while leaving the pitch open to the sky, and friction pendulum dampers protect it against earthquakes.",
+      "zh": "由Ellerbe Becket與西雅圖LMN事務所設計；跨距約220公尺的屋頂遮蔽約七成座位、球場上方敞開，並以摩擦擺式阻尼系統因應地震。"
     },
     "moments": {
-      "en": "Lumen Field hosts MLS fixtures per the league schedule.",
-      "zh": "流明球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The ground staged the MLS Cup in 2009 and 2019, the second drawing a stadium record 69,274, and the Sounders sealed the 2022 CONCACAF Champions League here. It held six matches at the 2026 World Cup.",
+      "zh": "2009與2019年大聯盟盃決賽在此舉行，後者67,000人寫下球場紀錄；海灣者2022年也在這裡拿下中北美冠軍聯賽，2026年世界盃則在此進行六場比賽。"
     },
     "homeTeam": {
-      "en": "Seattle Sounders FC list Lumen Field as a home venue in the MLS.",
-      "zh": "西雅圖海灣者在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "The Sounders have set tournament attendance records with each U.S. Open Cup and continental final leg they have staged at Lumen Field.",
+      "zh": "海灣者在流明球場舉辦的美國公開賽盃與洲際決賽，每次都刷新該賽事的進場紀錄。"
     },
     "visiting": {
-      "en": "The ground is in Seattle.",
-      "zh": "球場位於西雅圖，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Link light rail serves Stadium station by the south entrances on the 1 Line and International District/Chinatown station by the north entrances on the 1 and 2 Lines; Amtrak trains stop at nearby King Street Station.",
+      "zh": "南側入口可搭Link輕軌1號線至Stadium站，北側入口可搭1、2號線至International District/Chinatown站；Amtrak列車停靠鄰近的King Street車站。"
     }
   },
-  "nameZh": "流明球場",
   "nameZhAliases": [
-    "流明"
+    "流明",
+    "流明球場位於西雅圖"
   ]
 }

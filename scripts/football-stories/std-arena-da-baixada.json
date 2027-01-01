@@ -1,50 +1,56 @@
 {
   "stadiumId": "std-arena-da-baixada",
+  "nameZh": "拜沙達競技場",
+  "nameZhAliases": [
+    "Mario Celso Petraglia",
+    "Ligga Arena",
+    "拜沙達"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Arena_da_Baixada"
   ],
   "claims": [
     {
-      "text": "Arena da Baixada (https://en.wikipedia.org/wiki/Arena_da_Baixada)",
+      "text": "Current arena opened 24 June 1999; roots on the site date to 1914",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "Opened 1914",
+      "text": "2012–14 expansion brought capacity to 42,372 for the 2014 FIFA World Cup",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "Capacity 42372",
+      "text": "First South American stadium with a retractable roof, completed 2015",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     },
     {
-      "text": "Home: Athletico Paranaense",
+      "text": "Hosted 2018 Copa Sudamericana final won by Athletico Paranaense",
+      "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
+    },
+    {
+      "text": "Renamed Estádio Mario Celso Petraglia in February 2024",
       "url": "https://en.wikipedia.org/wiki/Arena_da_Baixada"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena da Baixada opened in 1914 in Curitiba.",
-      "zh": "拜沙達競技場於1914年在庫裡蒂巴啟用，是Série A常用比賽場地。公開資料登錄足球容量約42,372席。"
+      "en": "Athletico Paranaense’s ground in Curitiba was rebuilt in 1999 on the Baixada site used since 1914. A 2012–14 overhaul for the 2014 World Cup raised capacity to 42,372, and the club renamed the stadium for president Mario Celso Petraglia in 2024.",
+      "zh": "帕拉尼恩斯在庫里蒂巴的拜沙達址自1914年即有球場，1999年重建啟用。為2014年世界盃於2012至2014年擴至約42,372席，2024年更名副總裁馬里奧·塞爾索·佩特拉利亞之名。"
     },
     "architecture": {
-      "en": "Arena da Baixada lists about 42,372 seats for football.",
-      "zh": "拜沙達競技場設有足球用草皮與環繞看台，登錄容量約42,372席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The horseshoe bowl in Água Verde gained a partial retractable roof in 2015, cited as the first of its kind in South America, and now uses artificial turf on a 105-by-68-metre pitch.",
+      "zh": "阿古阿韋爾德場館2015年增設局部開合屋頂，被視為南美首座此類設計，草皮為人工草坪，球場105乘68公尺。"
     },
     "moments": {
-      "en": "Arena da Baixada hosts Série A fixtures per the league schedule.",
-      "zh": "拜沙達競技場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Four 2014 World Cup group matches were played here, and a record football crowd saw Athletico beat Junior on penalties in the 2018 Copa Sudamericana final.",
+      "zh": "2014年世界盃小組賽在此進行四場；2018年南美盃決賽帕拉尼恩斯與青年隊十二碼大戰也寫下場館足球上座紀錄。"
     },
     "homeTeam": {
-      "en": "Athletico Paranaense list Arena da Baixada as a home venue in the Série A.",
-      "zh": "帕拉尼恩斯在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Club Athletico Paranaense own and stage Série A home fixtures at the arena.",
+      "zh": "帕拉尼恩斯俱樂部擁有並在此舉行巴甲主場賽事。"
     },
     "visiting": {
-      "en": "The ground is in Curitiba.",
-      "zh": "球場位於庫裡蒂巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium lies near central Curitiba in the Água Verde district.",
+      "zh": "球場位於庫里蒂巴市中心附近的阿古阿韋爾德區。"
     }
-  },
-  "nameZh": "拜沙達競技場",
-  "nameZhAliases": [
-    "拜沙達"
-  ]
+  }
 }

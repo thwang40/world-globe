@@ -1,50 +1,51 @@
 {
   "stadiumId": "std-arena-cond",
+  "nameZh": "孔達競技場",
+  "nameZhAliases": [
+    "Arena Condá",
+    "孔達"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Arena_Condá"
+    "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
   ],
   "claims": [
     {
-      "text": "Arena Condá (https://en.wikipedia.org/wiki/Arena_Condá)",
-      "url": "https://en.wikipedia.org/wiki/Arena_Condá"
+      "text": "Opened 1 February 2009 after renovation costing about R$25 million",
+      "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
     },
     {
-      "text": "Opened 1976",
-      "url": "https://en.wikipedia.org/wiki/Arena_Condá"
+      "text": "Capacity 20,089 for football in Chapecó, Santa Catarina",
+      "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
     },
     {
-      "text": "Capacity 22600",
-      "url": "https://en.wikipedia.org/wiki/Arena_Condá"
+      "text": "Record crowd 19,175 versus Grêmio on 11 May 2014",
+      "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
     },
     {
-      "text": "Home: Chapecoense",
-      "url": "https://en.wikipedia.org/wiki/Arena_Condá"
+      "text": "Home ground of Chapecoense since the 1970s Estádio Índio Condá era",
+      "url": "https://en.wikipedia.org/wiki/Arena_Cond%C3%A1"
     }
   ],
   "sections": {
     "history": {
-      "en": "Arena Condá opened in 1976 in Chapecó.",
-      "zh": "孔達競技場於1976年在沙佩科啟用，是Série A常用比賽場地。公開資料登錄足球容量約22,600席。"
+      "en": "Arena Condá in Chapecó opened on 1 February 2009 after a 2008 renovation; Chapecoense have played Série A home matches there since.",
+      "zh": "沙佩科恩斯的孔達競技場2008年整修後於2009年2月1日啟用，查比高恩斯自此在巴甲以此為主場。"
     },
     "architecture": {
-      "en": "Arena Condá lists about 22,600 seats for football.",
-      "zh": "孔達競技場á設有足球用草皮與環繞看台，登錄容量約22,600席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Arena Condá hosts Série A fixtures per the league schedule.",
-      "zh": "孔達競技場á依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Chapecoense list Arena Condá as a home venue in the Série A.",
-      "zh": "查比高恩斯在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Chapecó.",
-      "zh": "球場位於沙佩科，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "孔達競技場",
-  "nameZhAliases": [
-    "孔達"
-  ]
+  }
 }

@@ -1,50 +1,46 @@
 {
   "stadiumId": "std-soldier-field",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Soldier_Field"
-  ],
+  "nameZh": "士兵球場",
+  "nameZhAliases": ["士兵"],
+  "sources": ["https://en.wikipedia.org/wiki/Soldier_Field"],
   "claims": [
     {
-      "text": "Soldier Field (https://en.wikipedia.org/wiki/Soldier_Field)",
+      "text": "Opened 1924 on Chicago Near South Side lakefront",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "Opened 1924",
+      "text": "Chicago Fire FC MLS tenant since 2020",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "Capacity 24955",
+      "text": "2002–2003 interior rebuild lowered capacity; delisted as National Historic Landmark 2006",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     },
     {
-      "text": "Home: Chicago Fire FC",
+      "text": "Hosted 1994 FIFA World Cup and 1999 FIFA Women's World Cup",
       "url": "https://en.wikipedia.org/wiki/Soldier_Field"
     }
   ],
   "sections": {
     "history": {
-      "en": "Soldier Field opened in 1924 in Chicago.",
-      "zh": "士兵球場——軍人球場於1924年在芝加哥啟用，是MLS常用比賽場地。公開資料登錄足球容量約24,955席。"
+      "en": "Soldier Field opened in 1924 on the Lake Michigan lakefront. The Bears arrived in 1971 and Chicago Fire FC returned downtown in 2020 after the 2002–2003 bowl reconstruction.",
+      "zh": "士兵球場1924年在密西根湖畔啟用；芝加哥熊1971年進駐，芝加哥火焰2020年回到市中心，此前2002至2003年內部重建降低了容量。"
     },
     "architecture": {
-      "en": "Soldier Field lists about 24,955 seats for football.",
-      "zh": "軍人球場設有足球用草皮與環繞看台，登錄容量約24,955席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Classical colonnades frame a modern inserted bowl; MLS soccer layouts use about 24,955 seats.",
+      "zh": "士兵球場古典柱廊包覆現代看台；美職賽事採用約24,955席的足球配置。"
     },
     "moments": {
-      "en": "Soldier Field hosts MLS fixtures per the league schedule.",
-      "zh": "軍人球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The ground held 1994 men's and 1999 women's World Cup fixtures plus CONCACAF Gold Cup finals before Fire's 2020 return.",
+      "zh": "士兵球場曾辦1994年男子、1999年女子世界盃與多場金盃決賽；火焰2020年重返後亦在此主場出賽。"
     },
     "homeTeam": {
-      "en": "Chicago Fire FC list Soldier Field as a home venue in the MLS.",
-      "zh": "芝加哥火焰在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Chicago Fire FC share Soldier Field with the NFL Bears for MLS dates.",
+      "zh": "芝加哥火焰以士兵球場為美職主場，與NFL芝加哥熊共用場館。"
     },
     "visiting": {
-      "en": "The ground is in Chicago.",
-      "zh": "球場位於芝加哥，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium sits in the Museum Campus Near South Side near Van Buren Street Metra and Roosevelt CTA.",
+      "zh": "士兵球場位於博物館校園近南區，可至Van Buren Metra與Roosevelt地鐵站。"
     }
-  },
-  "nameZh": "士兵球場",
-  "nameZhAliases": [
-    "士兵"
-  ]
+  }
 }

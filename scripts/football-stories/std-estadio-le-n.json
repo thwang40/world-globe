@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-estadio-le-n",
+  "nameZh": "萊昂球場",
+  "nameZhAliases": [
+    "萊昂",
+    "Nou Camp"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Estadio_León"
+    "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
   ],
   "claims": [
     {
-      "text": "Estadio León (https://en.wikipedia.org/wiki/Estadio_León)",
-      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+      "text": "Opened 1 March 1967 in León, Guanajuato; nicknamed Nou Camp",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
     },
     {
-      "text": "Opened 1967",
-      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+      "text": "Inaugural match Santos 2–1 River Plate; home of Club León",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
     },
     {
-      "text": "Capacity 27432",
-      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+      "text": "Hosted 1968 Olympics football and 1970 and 1986 World Cup matches",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
     },
     {
-      "text": "Home: León",
-      "url": "https://en.wikipedia.org/wiki/Estadio_León"
+      "text": "Grupo Pachuca purchased the stadium in July 2021",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
+    },
+    {
+      "text": "Capacity about 31,297 seats",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Le%C3%B3n"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio León opened in 1967 in León.",
-      "zh": "萊昂球場ón於1967年在Leon啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約27,432席。"
+      "en": "Construction ran from August 1965 through 1966, and Estadio León opened on 1 March 1967 when Santos beat River Plate 2–1. Grupo Pachuca announced the purchase in July 2021 after years of ownership disputes.",
+      "zh": "萊昂球場1965年8月動工，1967年3月1日開幕戰山度士二比一勝河床。歷經產權爭議後，帕丘卡集團2021年7月宣布收購。"
     },
     "architecture": {
-      "en": "Estadio León lists about 27,432 seats for football.",
-      "zh": "萊昂球場ón設有足球用草皮與環繞看台，登錄容量約27,432席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The bowl lists about 27,432 seats on a 105 by 68 metre grass pitch in central Mexico's Bajío region.",
+      "zh": "位於墨西哥中部巴希奧地區，105乘68公尺草皮看台約27,432席。"
     },
     "moments": {
-      "en": "Estadio León hosts Liga MX fixtures per the league schedule.",
-      "zh": "萊昂球場ón依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "West Germany edged England 3–2 after extra time in a 1970 World Cup quarter-final here, and the ground also staged Olympic football in 1968 plus group and knockout ties in 1986.",
+      "zh": "1970年世界盃八強西德加時三比二勝英格蘭；另曾承辦1968奧運足球與1986世界盃多場賽事。"
     },
     "homeTeam": {
-      "en": "León list Estadio León as a home venue in the Liga MX.",
-      "zh": "萊昂在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Liga MX side Club León have played at Nou Camp since 1967.",
+      "zh": "墨超萊昂自1967年起以萊昂球場為家。"
     },
     "visiting": {
-      "en": "The ground is in León.",
-      "zh": "球場位於Leon，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The stadium lies in León, Guanajuato, in the Bajío industrial corridor west of Mexico City.",
+      "zh": "球場在瓜納華托州萊昂市，位於墨西哥城西側巴希奧工業帶。"
     }
-  },
-  "nameZh": "萊昂球場",
-  "nameZhAliases": [
-    "萊昂"
-  ]
+  }
 }

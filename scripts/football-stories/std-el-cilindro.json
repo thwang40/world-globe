@@ -1,50 +1,56 @@
 {
   "stadiumId": "std-el-cilindro",
+  "nameZh": "柱體球場",
+  "nameZhAliases": [
+    "El Cilindro",
+    "佩隆總統球場",
+    "柱體"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/El_Cilindro"
+    "https://es.wikipedia.org/wiki/El_Cilindro"
   ],
   "claims": [
     {
-      "text": "El Cilindro (https://en.wikipedia.org/wiki/El_Cilindro)",
-      "url": "https://en.wikipedia.org/wiki/El_Cilindro"
+      "text": "Opened 3 September 1950; Racing beat Vélez 1–0 in the inaugural Primera match",
+      "url": "https://es.wikipedia.org/wiki/El_Cilindro"
     },
     {
-      "text": "Opened 1950",
-      "url": "https://en.wikipedia.org/wiki/El_Cilindro"
+      "text": "Architect Eduardo E. Baumeister; built by Geopé at a cost of about ARS 11 million",
+      "url": "https://es.wikipedia.org/wiki/El_Cilindro"
     },
     {
-      "text": "Capacity 55880",
-      "url": "https://en.wikipedia.org/wiki/El_Cilindro"
+      "text": "1967 Intercontinental Final versus Celtic drew an estimated 120,000 fans",
+      "url": "https://es.wikipedia.org/wiki/El_Cilindro"
     },
     {
-      "text": "Home: Racing",
-      "url": "https://en.wikipedia.org/wiki/El_Cilindro"
+      "text": "Hosted 1951 Pan American Games and Libertadores finals including 1967",
+      "url": "https://es.wikipedia.org/wiki/El_Cilindro"
+    },
+    {
+      "text": "Current authorized capacity about 55,880 in Avellaneda",
+      "url": "https://es.wikipedia.org/wiki/El_Cilindro"
     }
   ],
   "sections": {
     "history": {
-      "en": "El Cilindro opened in 1950 in Avellaneda.",
-      "zh": "圓柱體球場於1950年在阿韋利亞內達 (阿根廷)啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約55,880席。"
+      "en": "Racing Club moved from Alsina y Colón to Estadio Presidente Perón, opened 3 September 1950 with a 1–0 win over Vélez. State loans under Juan Perón financed the Geopé-built cylinder that fans call El Cilindro.",
+      "zh": "競賽會1950年9月3日啟用佩隆總統球場，對韋勒茲一比零開幕，取代阿爾西納與科隆舊址。貝隆政府貸款由 Geopé 承建圓柱外觀，球迷稱「柱體」。"
     },
     "architecture": {
-      "en": "El Cilindro lists about 55,880 seats for football.",
-      "zh": "圓柱體球場設有足球用草皮與環繞看台，登錄容量約55,880席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Eduardo Baumeister rotated the pitch perpendicular to the old ground and placed an obelisk whose shadow marked club anniversaries at midday.",
+      "zh": "建築師鮑邁斯特將球場軸線轉向與舊場垂直，並立方尖碑，正午影子對準俱樂部紀念日。"
     },
     "moments": {
-      "en": "El Cilindro hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "圓柱體球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The Intercontinental decider against Celtic in 1967 set Argentina’s attendance record, and the stadium later hosted Libertadores, Sudamericana, and Recopa finals.",
+      "zh": "1967年對凱爾特人的洲際盃決賽創阿根廷上座紀錄；場館亦承辦解放者盃、南美盃與南美優勝者盃決賽。"
     },
     "homeTeam": {
-      "en": "Racing list El Cilindro as a home venue in the Liga Profesional.",
-      "zh": "競賽會在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Racing Club have staged Avellaneda home fixtures at El Cilindro since 1950.",
+      "zh": "競賽會自1950年起在阿韋亞內達柱體球場主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Avellaneda.",
-      "zh": "球場位於阿韋利亞內達 (阿根廷)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The ground sits 300 metres west of Independiente’s Libertadores de América stadium on Mozart and Corbatta streets.",
+      "zh": "球場在莫札特與科巴塔街，距獨立隊解放者球場約三百公尺，阿韋亞內達德比步行可達。"
     }
-  },
-  "nameZh": "圓柱體球場",
-  "nameZhAliases": [
-    "圓柱體"
-  ]
+  }
 }

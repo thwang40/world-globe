@@ -1,50 +1,46 @@
 {
   "stadiumId": "std-providence-park",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Providence_Park"
-  ],
+  "nameZh": "普羅維登斯公園",
+  "nameZhAliases": ["普羅維登斯"],
+  "sources": ["https://en.wikipedia.org/wiki/Providence_Park"],
   "claims": [
     {
-      "text": "Providence Park (https://en.wikipedia.org/wiki/Providence_Park)",
+      "text": "Timbers roots since 1975; site used since 1893 and stadium completed 1926",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     },
     {
-      "text": "Opened 1926",
+      "text": "Hosted 1999 and 2003 Women's World Cup, 2014 MLS All-Star Game, MLS Cup 2021",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     },
     {
-      "text": "Capacity 25218",
+      "text": "Home to Portland Timbers and Portland Thorns FC",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     },
     {
-      "text": "Home: Portland Timbers",
+      "text": "Capacity about 25,000 after 2019 expansion for MLS",
       "url": "https://en.wikipedia.org/wiki/Providence_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Providence Park opened in 1926 in Portland.",
-      "zh": "普羅維登斯公園於1926年在波特蘭啟用，是MLS常用比賽場地。公開資料登錄足球容量約25,218席。"
+      "en": "Multnomah Athletic Club laid out Goose Hollow grounds in 1893 and completed the upper bowl in 1926. The Timbers have played here since their 1975 NASL era, long before MLS.",
+      "zh": "普羅維登斯公園源流可追溯至1893年鵝巢區場地，1926年擴建成完整體育場；伐木者自1975年北美足球聯賽時期即以這裡為家。"
     },
     "architecture": {
-      "en": "Providence Park lists about 25,218 seats for football.",
-      "zh": "普羅維登斯公園設有足球用草皮與環繞看台，登錄容量約25,218席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Wooden benches and the 1926 upper deck remain inside the oldest MLS-configured soccer stadium in the league.",
+      "zh": "普羅維登斯公園仍保留1926年上層看台與木製長椅，為美職現役最古老足球專用配置球場之一。"
     },
     "moments": {
-      "en": "Providence Park hosts MLS fixtures per the league schedule.",
-      "zh": "普羅維登斯公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The park held 1999 and 2003 Women's World Cup ties, Soccer Bowl '77, the 2014 MLS All-Star Game, and MLS Cup 2021.",
+      "zh": "普羅維登斯公園曾辦1999年、2003年女子世界盃、1977年足球碗、2014年美職全明星賽與2021年美職總決賽。"
     },
     "homeTeam": {
-      "en": "Portland Timbers list Providence Park as a home venue in the MLS.",
-      "zh": "波特蘭伐木者在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Portland Timbers and Portland Thorns FC share Providence Park in Goose Hollow.",
+      "zh": "波特蘭伐木者與荊棘隊在鵝巢區的普羅維登斯公園共用主場。"
     },
     "visiting": {
-      "en": "The ground is in Portland.",
-      "zh": "球場位於波特蘭，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "MAX Light Rail stops at Providence Park and SW Morrison Street west of downtown Portland.",
+      "zh": "普羅維登斯公園在波特蘭市中心西側，普羅維登斯公園MAX站與Morrison街線可達。"
     }
-  },
-  "nameZh": "普羅維登斯公園",
-  "nameZhAliases": [
-    "普羅維登斯"
-  ]
+  }
 }

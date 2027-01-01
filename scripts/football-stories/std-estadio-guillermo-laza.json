@@ -1,19 +1,27 @@
 {
   "stadiumId": "std-estadio-guillermo-laza",
+  "nameZh": "吉列爾莫·拉薩球場",
+  "nameZhAliases": [
+    "吉列爾莫·拉薩"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
   ],
   "claims": [
     {
-      "text": "Estadio Guillermo Laza (https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza)",
+      "text": "Guillermo Laza Stadium is in the Villa Soldati neighbourhood of Buenos Aires.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
     },
     {
-      "text": "Opened 1944",
+      "text": "Deportivo Riestra owns the 3,000-capacity ground with one seated stand.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
     },
     {
-      "text": "Capacity 3000",
+      "text": "Facilities include press cabins, a training field and an indoor hall.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
+    },
+    {
+      "text": "Deportivo Riestra inaugurated the venue in 1993.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Laza"
     },
     {
@@ -23,29 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Guillermo Laza opened in 1944 in Buenos Aires.",
-      "zh": "吉列爾莫·拉薩球場於1944年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約3,000席。"
+      "en": "Deportivo Riestra’s Guillermo Laza Stadium in Villa Soldati seats about 3,000 across three stands and opened in its current form in 1993, with press cabins and a training pitch on site.",
+      "zh": "吉列爾莫·拉薩球場位於布宜諾斯艾利斯索拉蒂村，裡埃斯特拉隊自有，三面看台約3,000席（含座席區），1993年啟用現址並附記者席與訓練場。"
     },
     "architecture": {
-      "en": "Estadio Guillermo Laza lists about 3,000 seats for football.",
-      "zh": "吉列爾莫·拉薩球場設有足球用草皮與環繞看台，登錄容量約3,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio Guillermo Laza hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "吉列爾莫·拉薩球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Deportivo Riestra list Estadio Guillermo Laza as a home venue in the Liga Profesional.",
-      "zh": "吉列爾莫·拉薩球場在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Buenos Aires.",
-      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "吉列爾莫·拉薩球場",
-  "nameZhAliases": [
-    "吉列爾莫·拉薩",
-    "吉列爾莫"
-  ]
+  }
 }

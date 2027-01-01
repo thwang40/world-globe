@@ -1,50 +1,55 @@
 {
   "stadiumId": "std-dick-s-sporting-goods-park",
+  "nameZh": "迪克體育用品公園",
+  "nameZhAliases": [
+    "Dick's Sporting Goods Park",
+    "DSG Park"
+  ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+    "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
   ],
   "claims": [
     {
-      "text": "Dick's Sporting Goods Park (https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park)",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "Opened 7 April 2007; Colorado Rapids beat D.C. United 2–1 in the inaugural MLS match",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     },
     {
-      "text": "Opened 2007",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "HOK Sport (Populous) design; construction cost $64.5 million",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     },
     {
-      "text": "Capacity 17424",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "About 18,061 seats at roughly 5,200 feet elevation",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     },
     {
-      "text": "Home: Colorado Rapids",
-      "url": "https://en.wikipedia.org/wiki/Dick's_Sporting_Goods_Park"
+      "text": "Hosted 2007 MLS All-Star Game and SnowClásico World Cup qualifier in March 2013",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
+    },
+    {
+      "text": "Owned by Commerce City; operated by Kroenke Sports & Entertainment",
+      "url": "https://en.wikipedia.org/wiki/Dick%27s_Sporting_Goods_Park"
     }
   ],
   "sections": {
     "history": {
-      "en": "Dick's Sporting Goods Park opened in 2007 in Commerce City.",
-      "zh": "迪克體育用品公園於2007年在科默斯城啟用，是MLS常用比賽場地。公開資料登錄足球容量約17,424席。"
+      "en": "Commerce City voters funded infrastructure for the Rapids’ soccer-specific home, which opened 7 April 2007 near the Rocky Mountain Arsenal. Dick’s Sporting Goods bought 20-year naming rights in November 2006.",
+      "zh": "迪克體育用品公園由科默斯城選民為急流隊融資，2007年4月7日在落磯山軍火庫旁啟用；2006年11月迪克體育用品購買二十年冠名權。"
     },
     "architecture": {
-      "en": "Dick's Sporting Goods Park lists about 17,424 seats for football.",
-      "zh": "迪克體育用品公園設有足球用草皮與環繞看台，登錄容量約17,424席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Populous (then HOK Sport) built an 18,061-seat Kentucky bluegrass bowl that remains one of MLS’s highest-altitude venues.",
+      "zh": "Populous（時稱 HOK Sport）建造17,424席肯塔基藍草場，為美職海拔最高的主場之一。"
     },
     "moments": {
-      "en": "Dick's Sporting Goods Park hosts MLS fixtures per the league schedule.",
-      "zh": "迪克體育用品公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "The 2007 MLS All-Star Game and the blizzard-marched March 2013 World Cup qualifier dubbed SnowClásico were played here; U.S. men’s and women’s national teams visit often.",
+      "zh": "2007年美職全明星賽與2013年暴雪中的「雪地經典」世界盃資格賽在此舉行，美國男女足亦常造訪。"
     },
     "homeTeam": {
-      "en": "Colorado Rapids list Dick's Sporting Goods Park as a home venue in the MLS.",
-      "zh": "科羅拉多急流在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Colorado Rapids have listed Dick’s Sporting Goods Park as their home since 2007.",
+      "zh": "科羅拉多急流自2007年起以此為主場。"
     },
     "visiting": {
-      "en": "The ground is in Commerce City.",
-      "zh": "球場位於科默斯城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The park is in Commerce City northeast of downtown Denver on Victory Way.",
+      "zh": "球場位於丹佛東北的科默斯城勝利路上。"
     }
-  },
-  "nameZh": "迪克體育用品公園",
-  "nameZhAliases": [
-    "迪克體育用品"
-  ]
+  }
 }

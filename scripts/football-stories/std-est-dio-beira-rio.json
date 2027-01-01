@@ -1,50 +1,56 @@
 {
   "stadiumId": "std-est-dio-beira-rio",
+  "nameZh": "河岸球場",
+  "nameZhAliases": [
+    "河岸",
+    "吉甘特達河岸"
+  ],
   "sources": [
+    "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio",
     "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
   ],
   "claims": [
     {
-      "text": "Estádio Beira-Rio (https://en.wikipedia.org/wiki/Estádio_Beira-Rio)",
+      "text": "Opened 6 April 1969 beside the Guaíba River in Porto Alegre",
       "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "Opened 1969",
+      "text": "Named for engineer José Pinheiro Borda who died before completion",
       "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "Capacity 49055",
+      "text": "Hosted five matches at the 2014 FIFA World Cup after 2013 renovation",
       "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     },
     {
-      "text": "Home: Internacional",
+      "text": "Record attendance 106,554 in June 1972",
+      "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
+    },
+    {
+      "text": "Capacity about 50,848 after remodel",
       "url": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estádio Beira-Rio opened in 1969 in Porto Alegre.",
-      "zh": "河岸球場於1969年在阿雷格里港啟用，是Série A常用比賽場地。公開資料登錄足球容量約49,055席。"
+      "en": "Sport Club Internacional filled waterfront land from 1956 and inaugurated Estádio Beira-Rio on 6 April 1969, naming it for Portuguese engineer José Pinheiro Borda who died in 1965 before the Gigante opened. A R$330 million facelift prepared five 2014 World Cup fixtures.",
+      "zh": "國際體育會自1956年在瓜伊巴河岸填土，1969年4月6日啟用河岸球場，紀念未能見證落成的博達工程師。2013年三億三千萬雷亞爾翻新後承辦2014年世界盃五場賽事。"
     },
     "architecture": {
-      "en": "Estádio Beira-Rio lists about 49,055 seats for football.",
-      "zh": "河岸球場設有足球用草皮與環繞看台，登錄容量約49,055席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Hype Studio led the 2013 renovation with TifGrand grass, 125 suites, two 100-square-metre video boards, and listed capacity near 50,848.",
+      "zh": "2013年由Hype Studio主持，草皮為TifGrand，設125間包廂與兩面百平方公尺影像看板，容量約49,055席。"
     },
     "moments": {
-      "en": "Estádio Beira-Rio hosts Série A fixtures per the league schedule.",
-      "zh": "河岸球場依Série A賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Internacional debuted with a crowd over 100,000 on 6 April 1969, and Beira-Rio later hosted five 2014 World Cup ties including France’s run in Porto Alegre.",
+      "zh": "1969年開幕日逾十萬人到場；2014年世界盃期間在此進行五場比賽，包括法國隊在阿雷格里港的賽程。"
     },
     "homeTeam": {
-      "en": "Internacional list Estádio Beira-Rio as a home venue in the Série A.",
-      "zh": "國際在Série A以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Internacional returned to Beira-Rio in 2014 after temporary closure and continue to list the riverside ground as their Série A base.",
+      "zh": "國際2014年整修後重返河岸球場，至今以此為巴西甲級主場。"
     },
     "visiting": {
-      "en": "The ground is in Porto Alegre.",
-      "zh": "球場位於阿雷格里港，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Av. Padre Cacique 621–1571 in Praia de Belas sits on the Guaíba waterfront south of downtown Porto Alegre.",
+      "zh": "卡基克神父大道621至1571號位於阿雷格里港市中心以南貝拉斯海灘瓜伊巴河畔。"
     }
-  },
-  "nameZh": "河岸球場",
-  "nameZhAliases": [
-    "河岸"
-  ]
+  }
 }

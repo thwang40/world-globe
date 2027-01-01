@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-estadio-libertad-financiera",
+  "nameZh": "金融自由球場",
+  "nameZhAliases": [
+    "金融自由"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
   ],
   "claims": [
     {
-      "text": "Estadio Libertad Financiera (https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera)",
+      "text": "Opened 2002 in San Luis Potosí; sponsored name Libertad Financiera",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "Opened 2002",
+      "text": "Formerly Alfonso Lastras Ramírez; nickname El Coloso de Valle Dorado",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "Capacity 25709",
+      "text": "Hosted Mexico vs Trinidad and Tobago in 2018 World Cup qualifying",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     },
     {
-      "text": "Home: Atlético San Luis",
+      "text": "Home of Atlético San Luis; capacity about 25,709",
       "url": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera"
     }
   ],
   "sections": {
     "history": {
-      "en": "Estadio Libertad Financiera opened in 2002 in San Luis Potosí City.",
-      "zh": "金融自由球場於2002年在聖路易斯波託西啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約25,709席。"
+      "en": "Estadio Alfonso Lastras opened in 2002 for San Luis F.C. and now carries the Libertad Financiera sponsorship while Atlético San Luis plays Liga MX here.",
+      "zh": "金融自由球場2002年啟用，原名阿方索·拉斯特拉斯，現因贊助稱金融自由，聖路易斯競技為現任墨超事主。"
     },
     "architecture": {
-      "en": "Estadio Libertad Financiera lists about 25,709 seats for football.",
-      "zh": "金融自由球場設有足球用草皮與環繞看台，登錄容量約25,709席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Supporters call the Valle Dorado colossus a grass stadium holding about 25,709 seats.",
+      "zh": "球迷稱「黃金谷巨像」，天然草皮約25,709席。"
     },
     "moments": {
-      "en": "Estadio Libertad Financiera hosts Liga MX fixtures per the league schedule.",
-      "zh": "金融自由球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Mexico faced Trinidad and Tobago in a 2018 World Cup qualifier at the Coloso.",
+      "zh": "2018年世預賽墨西哥對千里達及多巴哥在此進行。"
     },
     "homeTeam": {
-      "en": "Atlético San Luis list Estadio Libertad Financiera as a home venue in the Liga MX.",
-      "zh": "聖路易斯在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "Atlético San Luis list Estadio Libertad Financiera as their Liga MX home.",
+      "zh": "聖路易斯競技以金融自由球場為墨超主場。"
     },
     "visiting": {
-      "en": "The ground is in San Luis Potosí City.",
-      "zh": "球場位於聖路易斯波託西，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "The ground sits in San Luis Potosí city in north-central Mexico.",
+      "zh": "球場在墨西哥中北部聖路易斯波托西市。"
     }
-  },
-  "nameZh": "金融自由球場",
-  "nameZhAliases": [
-    "金融自由"
-  ]
+  }
 }

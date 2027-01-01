@@ -1,19 +1,27 @@
 {
   "stadiumId": "std-estadio-diego-armando-maradona",
+  "nameZh": "馬拉度納球場",
+  "nameZhAliases": [
+    "迪亞哥·馬拉度納球場"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
   ],
   "claims": [
     {
-      "text": "Estadio Diego Armando Maradona (https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona)",
+      "text": "Estadio Diego Armando Maradona is in Villa General Mitre, Buenos Aires.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
-      "text": "Opened 1940",
+      "text": "Argentinos Juniors play home matches at the 25,110-seat ground.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
-      "text": "Capacity 24000",
+      "text": "It was renamed in 2004 for Diego Maradona, who debuted professionally here in 1976.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "The renaming coincided with stadium refurbishment and the club’s centenary.",
       "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
     },
     {
@@ -23,28 +31,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Estadio Diego Armando Maradona opened in 1940 in Buenos Aires.",
-      "zh": "馬拉度納球場於1940年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約24,000席。"
+      "en": "Argentinos Juniors’ Estadio Diego Armando Maradona sits in Villa General Mitre. The 25,110-seat venue took Maradona’s name in 2004 after his 1976 professional debut there and a centenary-year refurbishment.",
+      "zh": "馬拉度納球場位於布宜諾斯艾利斯米特雷將軍村，為阿根廷青年主場，約24,000席。2004年整修並更名，紀念1976年在此披甲出道的迪亞哥·馬拉度納與俱樂部百年。"
     },
     "architecture": {
-      "en": "Estadio Diego Armando Maradona lists about 24,000 seats for football.",
-      "zh": "馬拉度納球場設有足球用草皮與環繞看台，登錄容量約24,000席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "",
+      "zh": ""
     },
     "moments": {
-      "en": "Estadio Diego Armando Maradona hosts Liga Profesional fixtures per the league schedule.",
-      "zh": "馬拉度納球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "",
+      "zh": ""
     },
     "homeTeam": {
-      "en": "Argentinos Juniors list Estadio Diego Armando Maradona as a home venue in the Liga Profesional.",
-      "zh": "阿根廷青年人在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "",
+      "zh": ""
     },
     "visiting": {
-      "en": "The ground is in Buenos Aires.",
-      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "",
+      "zh": ""
     }
-  },
-  "nameZh": "馬拉度納球場",
-  "nameZhAliases": [
-    "馬拉度納"
-  ]
+  }
 }

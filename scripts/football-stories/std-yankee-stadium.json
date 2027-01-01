@@ -1,50 +1,46 @@
 {
   "stadiumId": "std-yankee-stadium",
-  "sources": [
-    "https://en.wikipedia.org/wiki/Yankee_Stadium"
-  ],
+  "nameZh": "洋基球場",
+  "nameZhAliases": ["洋基"],
+  "sources": ["https://en.wikipedia.org/wiki/Yankee_Stadium"],
   "claims": [
     {
-      "text": "Yankee Stadium (https://en.wikipedia.org/wiki/Yankee_Stadium)",
+      "text": "Opened April 2009 on Macombs Dam Park site north of 1923 Yankee Stadium",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "Opened 2009",
+      "text": "New York City FC MLS co-tenant since 2015 with temporary grass pitch",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "Capacity 49642",
+      "text": "$2.3 billion project included $1.2 billion public subsidies",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     },
     {
-      "text": "Home: New York City FC",
+      "text": "Hosted 2009 and 2024 World Series for Yankees",
       "url": "https://en.wikipedia.org/wiki/Yankee_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Yankee Stadium opened in 2009 in The Bronx.",
-      "zh": "洋基體育場於2009年在布朗克斯啟用，是MLS常用比賽場地。公開資料登錄足球容量約49,642席。"
+      "en": "The current Yankee Stadium opened in April 2009 on the Macombs Dam Park block, replacing the 1923 ballpark. New York City FC joined as tenants in 2015, laying grass over the diamond for MLS dates.",
+      "zh": "洋基球場2009年4月在麥康伯斯丹公園原址啟用，取代1923年舊場；紐約城2015年起租用，賽日將草地鋪設於棒球內野上。"
     },
     "architecture": {
-      "en": "Yankee Stadium lists about 49,642 seats for football.",
-      "zh": "洋基體育場設有足球用草皮與環繞看台，登錄容量約49,642席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "Populous and HOK reproduced the frieze and limestone look of the original with larger concourses; MLS uses a reduced soccer capacity inside the baseball shell.",
+      "zh": "洋基球場復刻舊場外立面與飛簷線條並擴大中庭；美職賽事在棒球場骨架下採縮減足球容量。"
     },
     "moments": {
-      "en": "Yankee Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "洋基體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Yankee Stadium hosted the 2009 and 2024 World Series, and NYCFC played CONCACAF Champions Cup knockout fixtures here in the 2020s.",
+      "zh": "洋基球場曾辦2009年、2024年世界大賽；紐約城2020年代亦在此進行中北美冠軍盃淘汰賽。"
     },
     "homeTeam": {
-      "en": "New York City FC list Yankee Stadium as a home venue in the MLS.",
-      "zh": "紐約城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "New York City FC list Yankee Stadium as their MLS home while planning a future soccer-specific venue.",
+      "zh": "紐約城現以洋基球場為美職主場，並規劃未來專用足球場。"
     },
     "visiting": {
-      "en": "The ground is in The Bronx.",
-      "zh": "球場位於布朗克斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "161st Street–Yankee Stadium subway stops on the B, D, and 4 lines serve the Bronx site.",
+      "zh": "洋基球場毗鄰161街洋基球場地鐵站，可乘B、D、4號線抵達布朗克斯。"
     }
-  },
-  "nameZh": "洋基球場",
-  "nameZhAliases": [
-    "洋基"
-  ]
+  }
 }

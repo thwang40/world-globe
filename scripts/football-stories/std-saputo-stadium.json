@@ -1,50 +1,50 @@
 {
   "stadiumId": "std-saputo-stadium",
+  "nameZh": "薩普託體育場",
+  "nameZhAliases": [
+    "薩普託"
+  ],
   "sources": [
     "https://en.wikipedia.org/wiki/Saputo_Stadium"
   ],
   "claims": [
     {
-      "text": "Saputo Stadium (https://en.wikipedia.org/wiki/Saputo_Stadium)",
+      "text": "Opened 21 May 2008 at Montreal Olympic Park beside Olympic Stadium tower",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
-      "text": "Opened 2008",
+      "text": "Built on 1976 Olympic practice track site; 19,619 capacity, second-largest Canadian soccer-specific stadium",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
-      "text": "Capacity 19619",
+      "text": "Home of CF Montréal",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     },
     {
-      "text": "Home: CF Montréal",
+      "text": "Hosted matches for the 2015 FIFA Women's World Cup",
       "url": "https://en.wikipedia.org/wiki/Saputo_Stadium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Saputo Stadium opened in 2008 in Mercier–Hochelaga-Maisonneuve.",
-      "zh": "薩普託體育場於2008年在蒙特利爾啟用，是MLS常用比賽場地。公開資料登錄足球容量約19,619席。"
+      "en": "CF Montréal opened Stade Saputo on 21 May 2008, leaving the Olympic Stadium interior for a soccer-specific bowl on the 1976 Olympic Park practice field.",
+      "zh": "薩普託體育場2008年5月21日啟用，蒙特利爾隊從奧運主場館移師1976年奧運公園舊田徑練習場原址。"
     },
     "architecture": {
-      "en": "Saputo Stadium lists about 19,619 seats for football.",
-      "zh": "薩普託體育場設有足球用草皮與環繞看台，登錄容量約19,619席。媒體席與看台配置依聯賽安全規範維護。"
+      "en": "The east sideline faces Olympic Stadium's inclined tower; 19,619 seats rank second among Canadian soccer-specific venues after Toronto's BMO Field.",
+      "zh": "薩普託體育場東側看台可見奧運體育場斜塔；約19,619席為加拿大第二大足球專用場。"
     },
     "moments": {
-      "en": "Saputo Stadium hosts MLS fixtures per the league schedule.",
-      "zh": "薩普託體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+      "en": "Montreal hosted CONCACAF Champions League semifinals and MLS playoff legs after opening Saputo Stadium.",
+      "zh": "遷入薩普託體育場後蒙特利爾隊曾在此進行中北美冠軍聯賽四強與美職季後賽。"
     },
     "homeTeam": {
-      "en": "CF Montréal list Saputo Stadium as a home venue in the MLS.",
-      "zh": "蒙特利爾在MLS以此為主場，主場賽事資訊以球會公告為準。"
+      "en": "CF Montréal stage MLS home matches at Saputo Stadium.",
+      "zh": "薩普託體育場蒙特利爾在薩普託體育場主場出賽。"
     },
     "visiting": {
-      "en": "The ground is in Mercier–Hochelaga-Maisonneuve.",
-      "zh": "球場位於蒙特利爾，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+      "en": "Pie-IX metro on the Green Line serves Olympic Park a short walk from the soccer bowl.",
+      "zh": "綠線Pie-IX捷運站服務奧運公園，步行可達薩普託體育場。"
     }
-  },
-  "nameZh": "薩普託體育場",
-  "nameZhAliases": [
-    "薩普託"
-  ]
+  }
 }
