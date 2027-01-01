@@ -51,6 +51,7 @@ jobs:
           python3 scripts/merge-cycling-stories.py --validate-only
           python3 scripts/build-marathon-data.py --validate-only
           python3 scripts/merge-marathon-stories.py --validate-only
+          python3 scripts/build-badminton-data.py --validate-only
           python3 scripts/build-motogp-data.py --validate-only
           python3 scripts/merge-motogp-stories.py --validate-only
           python3 scripts/build-hosts-data.py --validate-only
