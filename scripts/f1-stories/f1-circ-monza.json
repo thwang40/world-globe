@@ -1,0 +1,33 @@
+{
+  "stadiumId": "f1-circ-monza",
+  "sources": ["https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"],
+  "claims": [
+    {"text": "Opened 3 September 1922; home of Italian Grand Prix since 1950 championship", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
+    {"text": "Royal Park setting with long straights and Parabolica; length about 5.793 km", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
+    {"text": "Lap record 1:20.901 Lando Norris 2025", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
+    {"text": "Chicanes added after 1960s accidents to cut top speeds", "url": "https://en.wikipedia.org/wiki/Autodromo_Nazionale_di_Monza"},
+    {"text": "Tifosi fill grandstands especially for Ferrari", "url": "https://en.wikipedia.org/wiki/Italian_Grand_Prix"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The Autodromo Nazionale di Monza opened on 3 September 1922 in the Royal Villa park north of Milan, making it one of the world’s oldest permanent speed venues. Italy’s round of the first world championship in 1950 was held here, and only a handful of seasons since have skipped Monza. The circuit mixed high-speed banked loops with forest straights until safety evolution slowly removed the most extreme sections while keeping the Temple of Speed identity.",
+      "zh": "蒙札國家賽車場1922年9月3日在米蘭北側皇家別墅公園揭幕，屬全球最古老的高速賽場之一。1950年第一屆世界冠軍賽的義大利站就在此舉行，此後僅極少賽季缺席蒙札。早年結合傾斜環道與林中直道，隨安全要求逐步拆除最激烈區段，仍保留「速度殿堂」名號。"
+    },
+    "architecture": {
+      "en": "Today’s lap pairs the Curva Grande and Lesmo bends with kilometre-long straights interrupted by the Ascari chicane and the final Parabolica onto the pit straight. Teams run trimmed rear wings because drag is punished for only a few seconds before the next braking zone. The asphalt sits among woodland, so autumn light and slipstreaming packs define racing more than technical corners.",
+      "zh": "現行佈局以 Curva Grande、Lesmo 彎搭配數百米直道，Ascari 減速彎與終點 Parabolica 再接起跑直道。車隊多半使用低阻尾翼，因為全油門時間遠多於煞車點。賽道穿梭在林間，秋日光影與強烈牽引氣流形成的車陣，比複雜彎道更決定戰局。"
+    },
+    "moments": {
+      "en": "Rubens Barrichello’s 2004 lap record still symbolises the V10 low-downforce era. Fatal accidents in the 1960s and 1970s reshaped the track, yet tifosi celebrations continue whenever a Ferrari leads on Sunday. Slipstreaming duels down the main straight into the first chicane remain the signature passing zone, often decided in metres at 350 km/h.",
+      "zh": "2004年巴里切羅創下的單圈紀錄仍是 V10 低阻時代的象徵。1960與1970年代的意外促使賽道改線，但只要紅色賽車領跑，義大利車迷仍會沸騰。主直道衝進一號彎的牽引氣流攻防是經典超車點，常在時速三百五十公里下以公尺定勝負。"
+    },
+    "homeTeam": {
+      "en": "Ferrari’s factory in Maranello lies three hours south, so Monza functions as the Scuderia’s de facto home round even though the Automobile Club of Milan operates the facility. Alfa Romeo, Maserati and numerous private Italian entrants wrote early history here before Formula One concentrated on the world championship layout.",
+      "zh": "法拉利馬拉內羅工廠位於南方，蒙札因而像法拉利的「半主場」，儘管設施由米蘭汽車俱樂部營運。 Alfa Romeo、瑪莎拉蒂與早期私人車隊都在此寫下義大利賽車史，世界冠軍賽年代則固定使用現行佈局。"
+    },
+    "visiting": {
+      "en": "Regional trains stop at Biassono-Lesmo or Monza on the Milan–Chiasso line, with shuttle buses on race weekends. General admission fans walk the park paths inside the Royal Villa to reach grassy banks along the Lesmo curves. Milano Centrale is roughly half an hour away by rail before the post-race exodus jams the autostrada.",
+      "zh": "區域鐵路在比亞松諾—Lesmo或蒙札站停靠，賽事週末有接駁巴士。草地入場觀眾常沿皇家公園步道前往 Lesmo 彎坡地。米蘭中央車站約半小時車程，賽後散場時公路容易回堵，宜預留轉乘時間。"
+    }
+  }
+}

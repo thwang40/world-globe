@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-portimao",
+  "sources": ["https://en.wikipedia.org/wiki/Algarve_International_Circuit"],
+  "claims": [
+    {"text": "Opened 2008; F1 Portuguese GP 2020 and 2021 pandemic rounds", "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"},
+    {"text": "Elevation changes and blind crest Turn 3", "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"},
+    {"text": "Lap record 1:18.750 Lewis Hamilton 2020", "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"},
+    {"text": "Located in Portimão, Algarve region", "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"},
+    {"text": "Also hosts WorldSBK and GT events", "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Formula One first raced at the Algarve International Circuit in 2020 when the pandemic calendar needed extra European slots, then returned in 2021 to revive Portugal’s championship round absent since the 1990s.",
+      "zh": "阿爾加維國際賽道在2020年疫情加賽程時首次承辦 F1，2021年再訪，填補1990年代後葡萄牙站的空白。"
+    },
+    "architecture": {
+      "en": "Blind crests into Turn 3 and the long parabolica disturb ride height and aero platforms, making it a workshop for understanding porpoising on newer ground-effect cars.",
+      "zh": "三號彎盲頂與長拋物線彎擾亂車身高度與空力平台，成為地效賽車研究海豚跳的實驗場。"
+    },
+    "moments": {
+      "en": "Lewis Hamilton claimed his record-breaking 92nd win at the 2020 Portuguese Grand Prix with tyre management on a slippery new surface.",
+      "zh": "2020年葡萄牙站，漢密爾頓在磨損路面上以胎耗管理贏得第92勝，刷新紀錄。"
+    },
+    "visiting": {
+      "en": "Faro airport serves rental-car drives to the circuit amid Algarve coastal tourism.",
+      "zh": "法魯機場租車可抵賽道，順道享受阿爾加維海岸旅遊。"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-lusail",
+  "sources": ["https://en.wikipedia.org/wiki/Lusail_International_Circuit"],
+  "claims": [
+    {"text": "Built 2004 for MotoGP; F1 Qatar GP from 2021", "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"},
+    {"text": "Night race with abrasive asphalt wears rear tyres", "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"},
+    {"text": "Lap record 1:22.384 Lando Norris 2024", "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"},
+    {"text": "Located in Lusail new town north of Doha", "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"},
+    {"text": "MotoGP still headlines annual November events", "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Formula One’s Qatar Grand Prix joined the calendar in 2021 at Lusail International Circuit, using the existing desert venue that already hosted MotoGP under permanent lighting towers.",
+      "zh": "魯薩爾國際賽道於2021年列入 F1 卡達夜賽，延用早已承辦摩托 GP 的沙漠場館與永久燈塔設施。"
+    },
+    "architecture": {
+      "en": "Flowing esses built for bikes reward smooth inputs but the abrasive aggregate chews through rear tyres over sixty-six-lap distances.",
+      "zh": "為摩托設計的連續彎講求流暢，但磨耗性瀝青在長距離賽程中快速吃掉後輪。"
+    },
+    "moments": {
+      "en": "Max Verstappen’s early Qatar wins highlighted how sprint weekends and tyre allocation rules magnify mistakes under the permanent lighting towers.",
+      "zh": "維斯塔潘在卡達連勝展示：衝刺週末與胎數規則在泛光燈塔下放大任何失誤。"
+    },
+    "visiting": {
+      "en": "Hamad International Airport connects to Lusail tram lines that reach the circuit boulevard lined with desert landscaping.",
+      "zh": "哈馬德機場轉魯薩爾電車，終點大道以沙漠造景通往賽場。"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "stadiumId": "f1-circ-spa",
+  "sources": ["https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"],
+  "claims": [
+    {"text": "Original 14 km road course shortened; modern GP lap about 7.004 km", "url": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"},
+    {"text": "Eau Rouge-Raidillon compression remains signature section", "url": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"},
+    {"text": "Belgian GP on calendar since 1950 at Spa apart from brief hiatuses", "url": "https://en.wikipedia.org/wiki/Belgian_Grand_Prix"},
+    {"text": "Microclimates in Ardennes forest cause sudden rain", "url": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"},
+    {"text": "Lap record 1:44.701 Sergio Pérez 2024", "url": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Belgian races through the Ardennes began on public roads in the 1920s, linking Francorchamps, Malmedy and Stavelot villages in a fearsome triangle. Spa-Francorchamps joined the first world championship in 1950 and was repeatedly shortened after fatalities until today’s 7-kilometre ribbon stayed within forest boundaries. The circuit manager keeps mythic names—Eau Rouge, Pouhon, Blanchimont—even as runoff and TecPro barriers modernised the edges.",
+      "zh": "1920年代比利時阿登森林便以公路連接弗蘭匈雄、馬爾梅迪與斯塔韋洛，舉辦長距離街道賽。斯帕-弗朗科尚自1950年列入世界冠軍賽，幾度因事故縮短後，現行約七公里賽道仍在林區內。管理者保留 Eau Rouge、Pouhon、Blanchimont 等傳奇彎名，同時以緩衝區與 TecPro 護欄現代化邊界。"
+    },
+    "architecture": {
+      "en": "Elevation shifts more than a hundred metres between the uphill esses and Kemmel Straight, letting cars compress through Eau Rouge-Raidillon before flat-out blasts toward Les Combes. Pouhon’s long left-hander punishes tyres, while Bus Stop chicane revisions moved the finish zone closer to the pits. Low-drag rear wings still need enough downforce to survive Raidillon’s lateral loads in the wet.",
+      "zh": "斯帕-弗朗科尚賽道海拔落差逾百米，上坡連續彎後接 Kemmel 直道，Eau Rouge-Raidillon 的壓縮彎是全場焦點。Pouhon 長左彎磨損輪胎，Bus Stop 減速彎改線則把終點拉近維修區。即便追求低阻，尾翼仍須撐住 Raidillon 在雨地的橫向負載。"
+    },
+    "moments": {
+      "en": "Ayrton Senna’s wet mastery and Michael Schumacher’s seven Belgian wins anchor Spa highlight reels. The 1998 start pile-up involved more than a dozen cars in fog, and recent years revived championship swings when rain hit only half the lap. Radio calls about “weather at Stavelot” remain iconic because storms often stay localised inside the forest.",
+      "zh": "洗拿雨戰神話與舒馬克七度在比利時奪冠，構成斯帕經典畫面。1998年濃霧起跑撞車涉及十餘輛賽車；近年亦常出現「半場下雨」的冠軍插曲。車隊無線電裡「斯塔韋洛那邊天氣如何」已成梗，因為暴雨常只落在一小片森林。"
+    },
+    "homeTeam": {
+      "en": "Spa-Francorchamps SA operates the track for both Formula One and the 24 Hours of Spa endurance classic, sharing infrastructure between spring and August weekends. No factory sits trackside, but Belgian fans treat the Ardennes round as their national motorsport holiday regardless of which marquee wins.",
+      "zh": "斯帕賽道公司同時營運 F1 與斯帕二十四小時耐力賽，春末與八月共享設施。雖無車廠座落旁邊，比利時車迷仍把阿登分站當成國定賽車假期，不論最終由哪支豪門奪冠。"
+    },
+    "visiting": {
+      "en": "Charleroi and Liège airports feed hire cars toward the village of Francorchamps, where general admission walks up to the Kemmel slope or Eau Rouge viewing mounds. Trains reach Verviers or Liège with bus transfers on race Sunday. Camping in farmers’ fields is part of the ritual, mud included when Ardennes drizzle arrives.",
+      "zh": "觀眾多從沙勒羅瓦或列日機場租車前往弗朗科尚村，再步行至 Kemmel 坡或 Eau Rouge 觀景土丘。鐵路可至韋爾維耶或列日，決賽日需轉巴士。在農田露營是傳統，阿登細雨時泥濘也成體驗一部份。"
+    }
+  }
+}

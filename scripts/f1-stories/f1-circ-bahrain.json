@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-bahrain",
+  "sources": ["https://en.wikipedia.org/wiki/Bahrain_International_Circuit"],
+  "claims": [
+    {"text": "Built on former camel farm; first GP April 2004", "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"},
+    {"text": "Crown Prince Shaikh Salman bin Hamad Al Khalifa led Bahraini bid", "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"},
+    {"text": "Outer loop layout used for some races including 2020 Sakhir GP", "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"},
+    {"text": "Night race lighting from 2014 season opener", "url": "https://en.wikipedia.org/wiki/Bahrain_Grand_Prix"},
+    {"text": "Length about 5.412 km with 15 corners", "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The Bahrain International Circuit rose from a Sakhir camel farm in 2004 as the Gulf’s first purpose-built Formula One venue, hosting the season-opening Grand Prix that April in daylight. Crown Prince Salman championed the project to diversify the economy beyond oil; night racing arrived from 2014. A secondary outer-loop layout staged the 2020 Sakhir Grand Prix when two Bahrain rounds were needed in one season.",
+      "zh": "巴林國際賽道2004年自薩基爾駱駝農場改建成波斯灣首座 F1 專用場，四月日間揭幕戰標誌中東現代賽車時代，2014年起改為夜賽。王儲薩勒曼推動計畫以分散經濟。2020年曾啟用外圈舉辦薩基爾大獎賽，同季連辦兩場巴林站。"
+    },
+    "architecture": {
+      "en": "Desert wind blows sand onto the asphalt, so grip evolves session to session despite sprinkler dust control. Long straights into tight hairpins stress rear tyres, while the outer circuit adds a flat-out kink that rewards low drag.",
+      "zh": "沙漠風會把沙吹上巴林國際賽道路面，即使灑水控塵，抓地力仍隨練習進化。長直道接髮夾磨後輪，外圈則以全油門彎考驗低阻設定。"
+    },
+    "moments": {
+      "en": "Fernando Alonso won the inaugural race for Renault in 2004, and Lewis Hamilton’s fire extinguisher mishap in 2014 became a meme. George Russell’s standout Mercedes loan drive in the Sakhir outer-loop race showed how layout changes flip competitive order.",
+      "zh": "2004年阿隆索為雷諾奪得首屆冠軍；2014年漢密爾頓滅火器意外走紅網路。2020年羅素代駕賓士在外圈賽道嶄露頭角，說明改線能顛覆實力排序。"
+    },
+    "visiting": {
+      "en": "Bahrain International Airport sits minutes from the paddock gate, and many teams stay in Manama hotels with highway transfers to Sakhir grandstands.",
+      "zh": "巴林國際機場距圍場僅數分鐘車程，車迷多住麥納瑪飯店，再沿公路前往薩基爾看台。"
+    }
+  }
+}

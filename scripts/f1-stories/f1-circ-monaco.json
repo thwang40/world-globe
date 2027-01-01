@@ -1,0 +1,36 @@
+{
+  "stadiumId": "f1-circ-monaco",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
+    "https://en.wikipedia.org/wiki/Monaco_Grand_Prix"
+  ],
+  "claims": [
+    {"text": "First Monaco Grand Prix 14 April 1929; world championship from 1950", "url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"},
+    {"text": "Current F1 layout about 3.337 km and 19 corners; lap record 1:12.909 Lewis Hamilton 2021", "url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"},
+    {"text": "Tunnel, Nouvelle Chicane and Swimming Pool complex define modern layout revisions", "url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"},
+    {"text": "Ayrton Senna won six Monaco GPs; Graham Hill was Mr Monaco with five", "url": "https://en.wikipedia.org/wiki/Monaco_Grand_Prix"},
+    {"text": "Automobile Club de Monaco runs the race on public streets closed each May", "url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Antony Noghès persuaded Prince Louis II to host a street race in 1929, and the Automobile Club de Monaco laid out a harbour-side course that became a world championship round from 1950. The track shrank and shifted over the decades—Tabac, the tunnel portal, and the Nouvelle Chicane replaced older waterfront sections after safety reviews. Despite perpetual calls to move somewhere wider, Formula One keeps returning because the principality’s prestige and television images are unmatched.",
+      "zh": "1929年安東尼·諾蓋斯說服路易二世親王舉辦街道賽，摩納哥汽車俱樂部沿港口闢設賽道，自1950年起列入世界冠軍賽。數十年間賽道多次改線，隧道口、新安彎與泳池彎取代舊海濱路段以符合安全標準。儘管常被建議遷往更寬敞場地，F1仍年年回到這座公國，因為摩納哥賽道的電視畫面與身分象徵無可取代。"
+    },
+    "architecture": {
+      "en": "The lap threads past Casino Square, dives into the Fairmont hairpin, bursts through the tunnel toward the chicane, and snakes along the harbour swimming-pool section with Armco millimetres from the wheels. At roughly 3.3 kilometres it is the shortest and slowest average-speed grand prix on the calendar, trading straights for constant steering corrections. Elevation change is modest but sight lines are brutal: barriers replace run-off almost everywhere.",
+      "zh": "摩納哥賽道繞過賭場廣場、沉入費爾蒙特髮夾彎、穿越隧道衝向彎道區，再沿港邊泳池路段蛇行，護欄幾乎貼著輪胎。全長約3.3公里，是賽季最短、平均速度最低的分站，幾乎沒有長直道卻充滿方向修正。起伏不大，但視野苛刻：絕大多數路段以護欄取代緩衝區，容錯近乎為零。"
+    },
+    "moments": {
+      "en": "Ayrton Senna’s six wins between 1987 and 1993 turned the Principality into his private theatre, especially the unreal qualifying laps through the walls. In 1984 a sudden cloudburst left Alain Prost leading when clerk of the course stopped the race after 31 laps; Senna had been catching fast in second. Olivier Panis survived chaos in 1996 to win for Ligier, and recent years still reward perfect qualifying because overtaking remains a luxury on the narrow map.",
+      "zh": "艾爾頓·洗拿在1987至1993年六度奪冠，把這條街道變成他的專屬舞台，尤其排位在護欄之間的不可思議單圈。1984年驟雨中裁判在第31圈終止賽事時，普羅斯特仍以領先位置結束，洗拿緊追在後拿下第二。1996年奧利維爾·帕尼斯在混亂中為利吉爾取勝；近年依舊是「排位定生死」的賽道，超車仍是奢侈。"
+    },
+    "homeTeam": {
+      "en": "The Automobile Club de Monaco still promotes the race each May, closing city streets and rebuilding barriers for two weeks. No single constructor owns the venue; instead every team treats it as the calendar’s most visible showcase where sponsors expect yachts and hospitality suites along the quay.",
+      "zh": "摩納哥汽車俱樂部每年五月封閉街道、搭建護欄兩週，承辦大獎賽。沒有單一車隊「擁有」賽道，但所有層級都把此站當成贊助商最在意的秀場，碼頭游艇與接待區是賽事文化的一部分。"
+    },
+    "visiting": {
+      "en": "Spectators usually reach Monte Carlo via Nice Côte d’Azur Airport and the SNCF line to Monaco-Monte-Carlo station, then climb to grandstands above the Tabac or Swimming Pool sectors. Trackside viewing on the harbour requires early general-admission access because walkways narrow quickly once practice starts.",
+      "zh": "觀眾多半由尼斯機場轉搭鐵路至摩納哥—蒙特卡洛站，再攀登至 Tabac 或泳池區看臺。港邊步道賽事日極度擁擠，想站位看練習或排位須盡早進場，公開觀賽區域也會在維修區出口前迅速收窄。"
+    }
+  }
+}

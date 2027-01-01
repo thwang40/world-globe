@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-madring",
+  "sources": ["https://en.wikipedia.org/wiki/Madring"],
+  "claims": [
+    {"text": "Announced 2024; Spanish GP from 2026 at IFEMA Madrid", "url": "https://en.wikipedia.org/wiki/Madring"},
+    {"text": "La Monumental banked bend at 24% incline", "url": "https://en.wikipedia.org/wiki/Madring"},
+    {"text": "Replaces Barcelona-Catalunya on F1 calendar", "url": "https://en.wikipedia.org/wiki/Spanish_Grand_Prix"},
+    {"text": "About 5.414 km and 22 corners", "url": "https://en.wikipedia.org/wiki/Madring"},
+    {"text": "Lap record 1:35.587 George Russell 2026", "url": "https://en.wikipedia.org/wiki/Madring"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The Madring is Madrid’s IFEMA exhibition-ground circuit, scheduled to host the Spanish Grand Prix from 2026 onward as Formula One shifts the country’s flagship from Montmeló to the capital’s northeastern corridor.",
+      "zh": "馬德里 Madring 賽道位於 IFEMA 展覽園區，自2026年起承接西班牙大獎賽，把國字號分站自蒙塞拉特—加泰隆尼亞賽道遷回首都產業帶。"
+    },
+    "architecture": {
+      "en": "La Monumental’s 550-metre banked section at roughly twenty-four per cent incline is designed flat-out for about six seconds, a rarity in modern FIA Grade 1 layouts.",
+      "zh": "La Monumental 以約24%傾角、550公尺長外傾彎為特色，設計上全油門可持續約六秒，在現代一級賽道少見。"
+    },
+    "moments": {
+      "en": "The venue inherits Barcelona’s long Spanish Grand Prix lineage even though actual races at Madring will begin in the 2026 season per current sporting announcements.",
+      "zh": "Madring 承接巴塞隆納長年西班牙大獎賽傳統，實際辦賽則依目前賽程自2026賽季起算。"
+    },
+    "visiting": {
+      "en": "Madrid-Barajas airport and Metro Line 8 connections reach IFEMA halls that morph into paddock lanes each June.",
+      "zh": "馬德里巴拉哈斯機場與地鐵8號線可至 IFEMA，每年六月展館變身維修區通道。"
+    }
+  }
+}

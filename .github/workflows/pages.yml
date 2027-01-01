@@ -36,6 +36,7 @@ jobs:
           pip install opencc-python-reimplemented -q
           python3 scripts/build-football-data.py --validate-only
           python3 scripts/build-f1-data.py --validate-only
+          python3 scripts/merge-f1-stories.py --validate-only
           python3 scripts/build-tennis-data.py --validate-only
           python3 scripts/build-nfl-data.py --validate-only
           python3 scripts/build-nhl-data.py --validate-only

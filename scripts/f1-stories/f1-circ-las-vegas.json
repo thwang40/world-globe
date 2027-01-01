@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-las-vegas",
+  "sources": ["https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"],
+  "claims": [
+    {"text": "Return to Las Vegas GP November 2023 on Strip layout", "url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"},
+    {"text": "Cold night temperatures challenge tyre warm-up", "url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"},
+    {"text": "6.201 km including Las Vegas Boulevard straight", "url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"},
+    {"text": "Lap record 1:33.365 Max Verstappen 2025", "url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"},
+    {"text": "Paddock beside Sphere arena and resort corridor", "url": "https://en.wikipedia.org/wiki/Las_Vegas_Grand_Prix"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The Las Vegas Strip Circuit revived Formula One in Sin City for 2023 after the 1982 Caesars Palace parking-lot experiment, closing Boulevard resort fronts for a midnight timetable.",
+      "zh": "拉斯維加斯大道賽道2023年讓 F1 重返賭城，有別於1982年凱撒宮停車場版本，此次封閉大道飯店門面並在深夜開跑。"
+    },
+    "architecture": {
+      "en": "A long flat-out section parallels the lit casinos, then cars duck behind paddocks built near the Sphere venue where November air struggles to heat tyres.",
+      "zh": "長直道與霓虹飯店並行，再切入 Sphere 附近圍場，十一月冷空氣讓輪胎難以進工作溫區。"
+    },
+    "moments": {
+      "en": "Max Verstappen won the 2023 inaugural race ahead of pole-sitter Charles Leclerc, while Fernando Alonso called the surreal sight of casinos from the cockpit unforgettable.",
+      "zh": "2023年首屆大獎賽由桿位發車的勒克萊爾領跑，終點線前卻由維斯塔潘奪冠；阿隆索稱從駕駛艙看賭場天際線如夢似幻。"
+    },
+    "visiting": {
+      "en": "Harry Reid International Airport feeds monorails and walking crowds along the Strip, so hotel keys double as grandstand access for many packages.",
+      "zh": "哈里·瑞德機場接單軌與步行人潮，許多套餐以飯店房卡兼看台入場。"
+    }
+  }
+}

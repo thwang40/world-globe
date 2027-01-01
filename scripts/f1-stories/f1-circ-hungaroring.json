@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-hungaroring",
+  "sources": ["https://en.wikipedia.org/wiki/Hungaroring"],
+  "claims": [
+    {"text": "Built 1986; first F1 race behind Iron Curtain", "url": "https://en.wikipedia.org/wiki/Hungaroring"},
+    {"text": "Dusty track with few straights; overtaking difficult", "url": "https://en.wikipedia.org/wiki/Hungaroring"},
+    {"text": "Lap record 1:16.627 Lewis Hamilton 2020", "url": "https://en.wikipedia.org/wiki/Hungaroring"},
+    {"text": "Located in Mogyoród valley near Budapest", "url": "https://en.wikipedia.org/wiki/Hungaroring"},
+    {"text": "Title decider rains like 2014 Hamilton recovery", "url": "https://en.wikipedia.org/wiki/Hungarian_Grand_Prix"}
+  ],
+  "sections": {
+    "history": {
+      "en": "The Hungaroring opened in 1986 as Formula One’s first Eastern Bloc venture, carved into a dusty valley north of Budapest to prove Grand Prix racing could cross the curtain peacefully.",
+      "zh": "匈格羅寧賽道1986年啟用，是 F1 首次進入東歐社會主義陣營的嘗試，位於布達佩斯北方山谷，象徵鐵幕後的和平辦賽。"
+    },
+    "architecture": {
+      "en": "Fourteen corners string together with short straights, overheating tyres when cars follow closely in summer heat.",
+      "zh": "十四個彎角由短直道串連，夏日跟車易使輪胎過熱，被稱為超車困難賽道。"
+    },
+    "moments": {
+      "en": "Jenson Button won from the back in the 2011 rain with McLaren strategy magic, while Lewis Hamilton has more Hungarian wins than any other driver.",
+      "zh": "2011年暴雨中巴頓靠麥拉倫策略從隊尾奪冠；漢密爾頓在此勝場數領先群雄。"
+    },
+    "visiting": {
+      "en": "Budapest trams and buses run special services to Mogyoród on race Sunday with paprika-scented concessions in the fan zone.",
+      "zh": "週日有專車往返莫久羅德，球迷區瀰漫辣椒香料小吃氣味。"
+    }
+  }
+}

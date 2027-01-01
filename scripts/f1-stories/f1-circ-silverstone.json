@@ -1,0 +1,33 @@
+{
+  "stadiumId": "f1-circ-silverstone",
+  "sources": ["https://en.wikipedia.org/wiki/Silverstone_Circuit"],
+  "claims": [
+    {"text": "RAF bomber station runways hosted first 1948 British GP; 1950 inaugural F1 title race", "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"},
+    {"text": "Maggotts, Becketts and Chapel complex among fastest corner sequences", "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"},
+    {"text": "Arena layout introduced 2010 with Wellington Straight", "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"},
+    {"text": "Lap record 1:27.097 Max Verstappen 2020", "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"},
+    {"text": "BRDC owns circuit; British GP contract renewed for long term", "url": "https://en.wikipedia.org/wiki/British_Grand_Prix"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Silverstone began as RAF Silverstone’s triangular runways before the Royal Automobile Club organised the 1948 British Grand Prix on the perimeter roads. When the world drivers’ championship debuted in 1950, the same Northamptonshire airfield hosted round one. Farm fields still border much of the property, and the British Racing Drivers’ Club later took ownership, funding pits and spectator banks that turned a wartime relic into the UK’s anchoring race.",
+      "zh": "銀石賽道原是 RAF 銀石三角跑道，1948年皇家汽車俱樂部沿周邊道路舉辦英國大獎賽。1950年世界車手冠軍賽首戰也在此開跑。農地仍圍繞大片場域，英國賽車手俱樂部接手後增建圍場與看台，把戰時遺跡變成英國賽車地標。"
+    },
+    "architecture": {
+      "en": "The modern Grand Prix loop sends cars flat through Maggotts, Becketts and Chapel before Hammer down onto the old Hangar straight. The 2010 Arena infield added a stadium loop and the Wellington Straight, mixing low-speed hairpins with 300 km/h sweeps. Silverstone’s open layout exaggerates crosswinds, so teams trade rear wing level lap after lap when gusts swing.",
+      "zh": "現行大獎賽圈讓賽車全油門穿過 Maggotts、Becketts 與 Chapel，再俯衝至舊機庫直道。2010年 Arena 內圈加入體育場繞行與 Wellington 直道，慢速髮夾與時速三百公里彎並存。開闊地形放大側風，車隊常依陣風調整尾翼設定。"
+    },
+    "moments": {
+      "en": "Lewis Hamilton’s eight British Grand Prix wins at Silverstone make him the most successful driver in the race’s history. The 2021 weekend introduced sprint qualifying and featured the Copse first-lap collision with Verstappen before Hamilton recovered from a time penalty to win. Rain showers often split strategies, producing undercut dramas into the high-speed complexes.",
+      "zh": "路易斯·漢密爾頓八度在銀石贏得英國大獎賽，為該站歷史最多勝場。2021年週末首度舉辦衝刺排位，Copse 彎首圈與維斯塔潘相撞後，漢密爾頓仍靠爭議性的十秒罰後追回奪冠。陣雨也常切裂策略，在高速彎區掀起換胎博弈。"
+    },
+    "homeTeam": {
+      "en": "Seven of the ten current teams base factories within two hours’ drive across the Motorsport Valley corridor, so Silverstone doubles as the home crowd for Mercedes, Red Bull, McLaren and others even without a named home race. Development aero packages often debut here because wind-tunnel correlation tests happen on UK runways minutes from the factories.",
+      "zh": "現役十支車隊中有七支工廠落在兩小時車程的「賽車谷」，銀石因而像多隊共同的主場，即便沒有正式冠名。新空力套件常在此亮相，因為風洞數據與英國跑道試跑距離工廠極近。"
+    },
+    "visiting": {
+      "en": "Silverstone village lies off the A43 with coach parks and a new Experience Centre next to the Wellington Straight. The nearest railway stations are Wolverton or Milton Keynes Central, both requiring a shuttle or taxi on grand prix weekend. Campers occupy the surrounding fields, walking through farm gates to general admission hills at Becketts.",
+      "zh": "銀石村坐落在 A43 旁，賽事週末有大型巴士停車場與 Wellington 直道旁的體驗中心。最近鐵路站為 Wolverton 或米爾頓凱恩斯中央，需再轉接駁或計程車。許多車迷在週邊農田露營，經田埂步行至 Becketts 坡地公開區。"
+    }
+  }
+}

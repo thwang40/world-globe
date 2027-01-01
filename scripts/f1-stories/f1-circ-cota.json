@@ -1,0 +1,33 @@
+{
+  "stadiumId": "f1-circ-cota",
+  "sources": ["https://en.wikipedia.org/wiki/Circuit_of_the_Americas"],
+  "claims": [
+    {"text": "Facility opened 2012 for first United States GP in Austin", "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"},
+    {"text": "Tavo Hellmund and Hermann Tilke design with Turn 1 hill climb", "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"},
+    {"text": "Observatory tower and Austin360 amphitheatre in venue", "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"},
+    {"text": "Lap record 1:36.169 Charles Leclerc 2019", "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"},
+    {"text": "Also hosts MotoGP, NASCAR and music festivals", "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Circuit of the Americas was carved out of southeast Travis County scrubland to give Formula One a permanent U.S. home after years of street and oval experiments. The first United States Grand Prix in Austin ran in November 2012 with a purpose-built pit complex and trademark uphill Turn 1. State grants and event taxes helped finance the build, and the venue now rotates MotoGP, NASCAR and major concerts between F1 weekends.",
+      "zh": "美洲賽道在土廢斯郡東南郊開挖建成，為 F1 在美國找到常設據點，結束多年街道與橢圓場實驗。2012年11月首屆奧斯汀美國大獎賽在此舉行，配有專用維修區與標誌性上坡一號彎。州補助與賽事稅支撐興建，其間 MotoGP、NASCAR 與音樂節輪番進駐。"
+    },
+    "architecture": {
+      "en": "Drivers climb forty metres before braking into Turn 1, then tackle an esses section deliberately reminiscent of Suzuka. A stadium horseshoe funnels spectators over the back straight, while the long straight toward Turn 12 allows DRS passes into a heavy braking zone. The asphalt is smooth but bumpier each year as Texas clay shifts underneath.",
+      "zh": "一號彎前爬升約四十公尺再重煞，接著 S 彎致敬鈴鹿節奏。體育場馬蹄形看台跨過後直道，十二號彎前長直道搭配 DRS 形成主要超車點。路面本身光滑，但德州黏土建物逐年微幅起伏。"
+    },
+    "moments": {
+      "en": "Lewis Hamilton’s 2015 dominance and Max Verstappen’s 2021 pursuit battles reignited American interest. Hamilton won the inaugural 2012 United States Grand Prix for McLaren; Jenson Button took the team’s final win later that year in Brazil. Rain is rare yet dramatic when it arrives because the undulating drainage sends rivers across kerbs at the esses.",
+      "zh": "2015年漢密爾頓橫掃與2021年維斯塔潘追逐戰，把美國車迷熱情再度點燃。2012年首屆奧斯汀站由漢密爾頓為麥拉倫奪冠；同年巴西站巴頓則拿下麥拉倫最後一勝。雨水罕見卻戲劇性，起伏排水會在 S 彎路肩形成溪流。"
+    },
+    "homeTeam": {
+      "en": "No Formula One team lists COTA as a factory address, but Haas’s U.S. ownership and Cadillac’s future entry lean on Austin for marketing. IndyCar and NASCAR crossover fans fill campgrounds, making the weekend a broader American motorsport festival rather than a single-team home race.",
+      "zh": "沒有 F1 車隊把工廠設在美洲賽道旁，但哈斯的美系身分與未來凯迪拉克參賽計畫都借奧斯汀行銷。IndyCar 與 NASCAR 粉絲同場露營，使週末像美國賽車嘉年華而非單隊主場。"
+    },
+    "visiting": {
+      "en": "Austin-Bergstrom International Airport lies twenty minutes south-east, with shuttles and rideshares climbing to the circuit off FM 812. The COTA metro rail shuttle runs on race weekend from downtown, though many visitors stay on Rainey Street and South Congress for nightlife between sessions.",
+      "zh": "伯格斯特姆機場在東南約廿分鐘車程，接駁與共乘車沿 FM 812 上山。賽事週末市區有輕軌接駁至美洲賽道，旅客常在 Rainey 街與 South Congress 住宿，賽事空檔體驗現場音樂。"
+    }
+  }
+}

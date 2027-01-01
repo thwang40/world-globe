@@ -1,0 +1,33 @@
+{
+  "stadiumId": "f1-circ-yas-marina",
+  "sources": ["https://en.wikipedia.org/wiki/Yas_Marina_Circuit"],
+  "claims": [
+    {"text": "First Abu Dhabi GP 1 November 2009; twilight-to-night race", "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"},
+    {"text": "Yas Hotel bridge straddles track between Turns 18-19", "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"},
+    {"text": "2021 title finale between Hamilton and Verstappen under safety car", "url": "https://en.wikipedia.org/wiki/2021_Abu_Dhabi_Grand_Prix"},
+    {"text": "Chicane revisions for 2021 removed slow hairpin for overtaking", "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"},
+    {"text": "Lap record 1:25.637 Kevin Magnussen 2024", "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Yas Marina Circuit opened in 2009 as the anchor of Abu Dhabi’s Yas Island leisure district, giving the Emirates a twilight finale to the Formula One season. Hermann Tilke’s original layout threaded past a marina and beneath the LED-clad Yas Hotel bridge. Organisers later shaved the slow hairpin for 2021 after years of processional racing complaints, hoping to keep championship deciders exciting under floodlights.",
+      "zh": "亞斯港賽道2009年隨亞斯島娛樂區落成，讓阿聯酋擁有黃昏開跑的 F1 季末舞台。蒂爾克設計的版本繞行碼頭並穿過 LED 亞斯酒店橋。2021年為改善超車，移除遲緩髮夾彎，盼讓冠軍決戰在泛光燈下仍有懸念。"
+    },
+    "architecture": {
+      "en": "The lap mixes two long straights with a tight stadium sector near the marina, where yachts sit metres from the track wall. Drivers pass under the asymmetrical hotel bridge before the penultimate chicane complex. Surface grip is high but tyre wear tends toward rears because traction zones follow slow corners into short bursts.",
+      "zh": "賽道以雙長直道夾著碼頭旁體育場區，游艇近距離停靠護牆。終段先穿過不對稱酒店橋，再接倒數減速彎。抓地力高但後輪磨耗明顯，因慢彎後接短加速區。終點線與維修區近在咫尺。"
+    },
+    "moments": {
+      "en": "The 2021 Abu Dhabi Grand Prix ended with a one-lap restart that let Max Verstappen pass Lewis Hamilton on fresh tyres, deciding the title amid weeks of appeals. Sebastian Vettel took his 2010 crown here under fireworks, and Kimi Räikkönen’s 2012 win is remembered for his radio line about leaving him alone. Early seasons featured day-to-night lighting transitions now copied elsewhere.",
+      "zh": "2021年阿布達比大獎賽在安全車後單圈重啟，維斯塔潘以新胎超越漢密爾頓，扭轉冠軍並引發長週爭議。2010年維泰爾在此煙火下封王；2012年萊科寧的「讓我一個人」名言亦出自此站。早年黃昏轉夜燈的儀式感，後來被其他夜賽仿效。"
+    },
+    "homeTeam": {
+      "en": "Abu Dhabi’s government-backed entities promote Yas Island year-round, using the grand prix to market tourism more than a local constructor. Still, the paddock treats the weekend as a gala send-off where teams launch sponsor stunts along the marina promenade.",
+      "zh": "阿布達比官方以亞斯島推廣旅遊，大獎賽定位在觀光而非本土車隊主場。圍場仍把此站當閉幕晚宴，贊助商活動沿碼頭步行街展開。"
+    },
+    "visiting": {
+      "en": "Zayed International Airport feeds taxis directly to Yas Island hotels, and many spectators stay within walking distance of the circuit gates. Post-race concerts on the amphitheatre lawn extend the night after the chequered flag. Dress codes are relaxed but desert evenings cool quickly once the sun drops behind the hotel.",
+      "zh": "扎耶德機場有計程車直達亞斯島飯店，不少觀眾步行即可進場。決賽後草地演唱會延長夜晚。著裝自由，但沙漠入夜降溫快，太陽落山後宜加外套。"
+    }
+  }
+}

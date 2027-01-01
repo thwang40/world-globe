@@ -1,0 +1,29 @@
+{
+  "stadiumId": "f1-circ-baku",
+  "sources": ["https://en.wikipedia.org/wiki/Baku_City_Circuit"],
+  "claims": [
+    {"text": "European GP 2016 then Azerbaijan GP from 2017", "url": "https://en.wikipedia.org/wiki/Baku_City_Circuit"},
+    {"text": "Medieval old town section and 2.2 km main straight", "url": "https://en.wikipedia.org/wiki/Baku_City_Circuit"},
+    {"text": "Lap record 1:43.009 Charles Leclerc 2019", "url": "https://en.wikipedia.org/wiki/Baku_City_Circuit"},
+    {"text": "Castle section walls millimetres from cars", "url": "https://en.wikipedia.org/wiki/Baku_City_Circuit"},
+    {"text": "Hosted first F1 race in Baku June 2016", "url": "https://en.wikipedia.org/wiki/European_Grand_Prix"}
+  ],
+  "sections": {
+    "history": {
+      "en": "Baku City Circuit debuted as the 2016 European Grand Prix before adopting the Azerbaijan title in 2017, threading past Icherisheher’s stone walls and along the Caspian Sea boulevard financed by state oil revenues.",
+      "zh": "巴庫城市賽道2016年先以歐洲大獎賽亮相，2017年起定名亞塞拜疆站，穿越舊城石牆並沿裏海大道，仰賴國營能源資金支撐。"
+    },
+    "architecture": {
+      "en": "Sector one winds through alleys barely wider than a car, then opens to the longest flat-out straight on the calendar toward the government house braking zone.",
+      "zh": "首段巷弄比車寬僅略大，轉眼接到賽程最長全油門直道，在政府大樓前猛煞。"
+    },
+    "moments": {
+      "en": "Daniel Ricciardo’s 2017 win and subsequent Red Bull mechanical dramas highlighted how one mistake in the castle deletes a weekend instantly.",
+      "zh": "2017年裏卡多奪冠與紅牛後續機械戲碼說明：古城區一次失誤就能毀掉整個週末。"
+    },
+    "visiting": {
+      "en": "Heydar Aliyev International Airport feeds fans to seaside general admission zones beside the Caspian promenade.",
+      "zh": "蓋達爾·阿利耶夫機場轉濱海步行區，裏海步道旁設公開觀賽帶。"
+    }
+  }
+}
