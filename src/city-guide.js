@@ -132,18 +132,36 @@ function renderSection(section, guide) {
 
 function renderPinCard(pin, guide) {
   if (!pin) {
-    return `<p class="muted">${escapeHtml(t("Tap a map pin for a sight or food stop.", "點選地圖標記查看景點或美食站點。"))}</p>`;
+    return `<p class="muted city-guide-pin-hint">${escapeHtml(t("Tap a map pin for a sight or food stop.", "點選地圖標記查看景點或美食站點。"))}</p>`;
   }
   const name = zh() ? pin.nameZh : pin.nameEn;
   const summary = zh() ? pin.summaryZh : pin.summaryEn;
   const transit = zh() ? pin.transitZh : pin.transitEn;
   return `
     <article class="city-guide-pin-card">
+      <button type="button" class="city-guide-pin-close" data-pin-close aria-label="${escapeHtml(t("Close", "關閉"))}">✕</button>
       <h4>${escapeHtml(name)}</h4>
       <p>${escapeHtml(summary || "")}</p>
       <p><strong>${escapeHtml(t("Getting there", "交通方式"))}</strong> ${escapeHtml(transit || "")}</p>
       <button type="button" class="text-link" data-explore-pin>${escapeHtml(t("Open on globe", "在地圖上開啟"))}</button>
     </article>`;
+}
+
+function scrollGuideSection(root, sectionId) {
+  const target = root.querySelector(`#guide-${sectionId}`);
+  if (!target) return;
+  const mobile = window.matchMedia("(max-width: 768px)").matches;
+  if (mobile) {
+    const view = document.querySelector("#city-guide-view");
+    const chips = root.querySelector(".city-guide-chips");
+    const offset = (chips?.getBoundingClientRect().height || 0) + 6;
+    if (view) {
+      const top = target.getBoundingClientRect().top - view.getBoundingClientRect().top + view.scrollTop - offset;
+      view.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+      return;
+    }
+  }
+  target.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function renderGuide(guide) {
@@ -156,28 +174,51 @@ function renderGuide(guide) {
     })
     .join("");
   const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
+  const pinOpen = Boolean(pin);
   return `
     <div class="city-guide-layout">
       <aside class="city-guide-panel">
         <header class="city-guide-head">
           <p class="city-guide-kicker">${escapeHtml(t("City guide", "城市指南"))}</p>
           <h2>${escapeHtml(name)}</h2>
-          <nav class="city-guide-chips" aria-label="${escapeHtml(t("Sections", "章節"))}">${chips}</nav>
         </header>
+        <nav class="city-guide-chips" aria-label="${escapeHtml(t("Sections", "章節"))}">${chips}</nav>
         <div class="city-guide-scroll">${sections}</div>
         <img class="city-guide-zoom" hidden data-zoom-overlay alt="" />
       </aside>
-      <div class="city-guide-map-col">
+      <div class="city-guide-map-col${pinOpen ? " is-pin-open" : ""}">
+        <button type="button" class="city-guide-pin-backdrop" data-pin-close${pinOpen ? "" : " hidden"} aria-label="${escapeHtml(t("Close", "關閉"))}"></button>
         <div class="city-guide-pin-panel" data-pin-panel>${renderPinCard(pin, guide)}</div>
         <div id="city-guide-map" class="city-guide-map"></div>
       </div>
     </div>`;
 }
 
+function syncPinChrome(root, pin) {
+  const col = root.querySelector(".city-guide-map-col");
+  const backdrop = root.querySelector(".city-guide-pin-backdrop");
+  if (col) col.classList.toggle("is-pin-open", Boolean(pin));
+  if (backdrop) backdrop.hidden = !pin;
+}
+
+function bindPinActions(root, guide) {
+  const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
+  syncPinChrome(root, pin);
+  root.querySelectorAll("[data-pin-close]").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.selectedPinId = "";
+      void render();
+    });
+  });
+  root.querySelector("[data-explore-pin]")?.addEventListener("click", () => {
+    if (pin && exploreHandler) exploreHandler({ lat: pin.lat, lng: pin.lng, countryId: guide.countryId });
+  });
+}
+
 function bindUi(root, guide) {
   root.querySelectorAll("[data-scroll]").forEach((button) => {
     button.addEventListener("click", () => {
-      root.querySelector(`#guide-${button.dataset.scroll}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      scrollGuideSection(root, button.dataset.scroll);
     });
   });
   root.querySelectorAll("[data-zoom]").forEach((button) => {
@@ -194,10 +235,7 @@ function bindUi(root, guide) {
       e.target.removeAttribute("src");
     }
   });
-  root.querySelector("[data-explore-pin]")?.addEventListener("click", () => {
-    const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
-    if (pin && exploreHandler) exploreHandler({ lat: pin.lat, lng: pin.lng, countryId: guide.countryId });
-  });
+  bindPinActions(root, guide);
 }
 
 async function render() {
@@ -217,9 +255,7 @@ async function render() {
     if (panel) {
       const pin = (guide.pins || []).find((p) => p.id === state.selectedPinId);
       panel.innerHTML = renderPinCard(pin, guide);
-      panel.querySelector("[data-explore-pin]")?.addEventListener("click", () => {
-        if (pin && exploreHandler) exploreHandler({ lat: pin.lat, lng: pin.lng, countryId: guide.countryId });
-      });
+      bindPinActions(root, guide);
     } else bindUi(root, guide);
     paintCityGuidePins(guide.pins, state.selectedPinId);
     const pin = guide.pins.find((p) => p.id === state.selectedPinId);

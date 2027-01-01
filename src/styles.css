@@ -1904,10 +1904,177 @@ dialog::backdrop { background: rgba(7, 20, 28, 0.64); }
 }
 .learn-city-guide-link, .learn-city-guide-banner a { color: #0f5c62; font-weight: 600; }
 .learn-city-guide-banner { font-size: 13px; margin: 8px 0 12px; line-height: 1.45; }
-@media (max-width: 960px) {
+@media (max-width: 960px) and (min-width: 769px) {
   .city-guide-layout { grid-template-columns: 1fr; grid-template-rows: minmax(220px, 38vh) minmax(0, 1fr); }
   .city-guide-panel { border-right: 0; border-top: 1px solid #e4d9c8; order: 2; }
   .city-guide-map-col { order: 1; }
+}
+@media (max-width: 768px) {
+  #city-guide-view {
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+  }
+  .city-guide-layout {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: min-content;
+  }
+  .city-guide-map-col {
+    order: -1;
+    flex: none;
+    position: relative;
+    display: block;
+    min-height: 0;
+  }
+  .city-guide-map {
+    flex: none;
+    height: 190px;
+    min-height: 190px;
+  }
+  .city-guide-pin-panel {
+    position: fixed;
+    z-index: 28;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-height: min(52dvh, 420px);
+    overflow: auto;
+    padding: 12px 14px calc(14px + env(safe-area-inset-bottom));
+    border: 0;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -12px 40px rgba(7, 20, 28, 0.22);
+    display: none;
+  }
+  .city-guide-map-col.is-pin-open .city-guide-pin-panel { display: block; }
+  .city-guide-pin-hint { display: none; }
+  .city-guide-pin-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 27;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    background: rgba(7, 20, 28, 0.45);
+    cursor: pointer;
+  }
+  .city-guide-pin-backdrop[hidden] { display: none !important; }
+  .city-guide-pin-card { position: relative; padding-top: 4px; }
+  .city-guide-pin-close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 999px;
+    background: #efe6d6;
+    color: #14202b;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .city-guide-panel {
+    flex: none;
+    min-height: 0;
+    border-right: 0;
+    border-top: 1px solid #e4d9c8;
+    display: flex;
+    flex-direction: column;
+  }
+  .city-guide-head {
+    padding: 12px 16px 6px;
+    border-bottom: 0;
+  }
+  .city-guide-head h2 { font-size: 22px; margin-bottom: 0; }
+  .city-guide-chips {
+    position: sticky;
+    top: 0;
+    z-index: 6;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+    margin: 0;
+    padding: 8px 16px 10px;
+    background: #fffdf8;
+    border-bottom: 1px solid #e4d9c8;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .city-guide-chips::-webkit-scrollbar { display: none; }
+  .city-guide-chips button { flex: 0 0 auto; white-space: nowrap; }
+  .city-guide-scroll {
+    overflow: visible;
+    flex: none;
+    padding: 12px 16px calc(24px + env(safe-area-inset-bottom));
+  }
+  .city-guide-section { scroll-margin-top: 48px; }
+  #app:has(#city-guide-view:not([hidden])) .topbar {
+    flex-wrap: nowrap;
+    gap: 6px;
+    padding: calc(6px + env(safe-area-inset-top)) 10px 6px;
+  }
+  #app:has(#city-guide-view:not([hidden])) #about-btn { display: none; }
+  #app:has(#city-guide-view:not([hidden])) .brand { flex: 0 1 auto; min-width: 0; }
+  #app:has(#city-guide-view:not([hidden])) .brand strong { font-size: 0.95rem; }
+  #app:has(#city-guide-view:not([hidden])) #back {
+    flex: none;
+    padding: 6px 10px;
+    min-height: 36px;
+    font-size: 13px;
+  }
+  #app:has(#city-guide-view:not([hidden])) .views {
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  #app:has(#city-guide-view:not([hidden])) .views::-webkit-scrollbar { display: none; }
+  #app:has(#city-guide-view:not([hidden])) .views button {
+    flex: 0 0 auto;
+    padding: 6px 10px;
+    min-height: 36px;
+    font-size: 13px;
+  }
+  #app:has(#city-guide-view:not([hidden])) .lang button {
+    min-height: 36px;
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+  #sports-view {
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+  }
+  .sports-shell {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: min-content;
+  }
+  .sports-map-wrap {
+    order: -1;
+    flex: none;
+    height: 190px;
+    min-height: 190px;
+    position: relative;
+  }
+  .sports-side {
+    overflow: visible;
+    flex: none;
+  }
+}
+@media (min-width: 769px) {
+  .city-guide-pin-backdrop,
+  .city-guide-pin-close { display: none; }
 }
 @media (max-width: 860px) {
   .learn-shell { grid-template-columns: 1fr; grid-template-rows: minmax(240px, 42vh) minmax(0, 1fr); }
