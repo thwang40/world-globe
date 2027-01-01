@@ -68,21 +68,21 @@
       "country": "GB"
     },
     {
-      "id": "epl-burnley-f-c",
-      "league": "EPL",
-      "season": "2026–27",
-      "name": "Burnley",
-      "nameZh": "伯恩利",
-      "stadiumId": "std-turf-moor",
-      "country": "GB"
-    },
-    {
       "id": "epl-chelsea-f-c",
       "league": "EPL",
       "season": "2026–27",
       "name": "Chelsea",
       "nameZh": "切爾西",
       "stadiumId": "std-stamford-bridge-stadium",
+      "country": "GB"
+    },
+    {
+      "id": "epl-coventry-city-f-c",
+      "league": "EPL",
+      "season": "2026–27",
+      "name": "Coventry City",
+      "nameZh": "考文垂",
+      "stadiumId": "std-coventry-building-society-arena",
       "country": "GB"
     },
     {
@@ -110,6 +110,24 @@
       "name": "Fulham",
       "nameZh": "富勒姆",
       "stadiumId": "std-craven-cottage",
+      "country": "GB"
+    },
+    {
+      "id": "epl-hull-city-a-f-c",
+      "league": "EPL",
+      "season": "2026–27",
+      "name": "Hull City",
+      "nameZh": "赫尔城",
+      "stadiumId": "std-mkm-stadium",
+      "country": "GB"
+    },
+    {
+      "id": "epl-ipswich-town-f-c",
+      "league": "EPL",
+      "season": "2026–27",
+      "name": "Ipswich Town",
+      "nameZh": "伊普斯威奇",
+      "stadiumId": "std-portman-road",
       "country": "GB"
     },
     {
@@ -185,24 +203,6 @@
       "country": "GB"
     },
     {
-      "id": "epl-west-ham-united-f-c",
-      "league": "EPL",
-      "season": "2026–27",
-      "name": "West Ham United",
-      "nameZh": "西漢姆聯",
-      "stadiumId": "std-london-stadium",
-      "country": "GB"
-    },
-    {
-      "id": "epl-wolverhampton-wanderers-f-c",
-      "league": "EPL",
-      "season": "2026–27",
-      "name": "Wolverhampton Wanderers",
-      "nameZh": "狼隊",
-      "stadiumId": "std-molineux-stadium",
-      "country": "GB"
-    },
-    {
       "id": "laliga-deportivo-alav-s",
       "league": "LaLiga",
       "season": "2026–27",
@@ -248,6 +248,15 @@
       "country": "ES"
     },
     {
+      "id": "laliga-deportivo-de-a-coru-a",
+      "league": "LaLiga",
+      "season": "2026–27",
+      "name": "Deportivo A Coruña",
+      "nameZh": "皇家拉科鲁尼亚体育",
+      "stadiumId": "std-estadio-riazor",
+      "country": "ES"
+    },
+    {
       "id": "laliga-elche-cf",
       "league": "LaLiga",
       "season": "2026–27",
@@ -271,16 +280,7 @@
       "season": "2026–27",
       "name": "Getafe",
       "nameZh": "赫塔費",
-      "stadiumId": "std-coliseum-stadium",
-      "country": "ES"
-    },
-    {
-      "id": "laliga-girona-fc",
-      "league": "LaLiga",
-      "season": "2026–27",
-      "name": "Girona",
-      "nameZh": "赫罗纳",
-      "stadiumId": "std-estadi-montilivi",
+      "stadiumId": "std-estadio-coliseum",
       "country": "ES"
     },
     {
@@ -289,16 +289,16 @@
       "season": "2026–27",
       "name": "Levante",
       "nameZh": "萊萬特體育聯盟",
-      "stadiumId": "std-estadio-ciutat-de-val-ncia",
+      "stadiumId": "std-estadi-ciutat-de-val-ncia",
       "country": "ES"
     },
     {
-      "id": "laliga-rcd-mallorca",
+      "id": "laliga-m-laga-cf",
       "league": "LaLiga",
       "season": "2026–27",
-      "name": "Mallorca",
-      "nameZh": "皇家馬略卡",
-      "stadiumId": "std-estadi-mallorca-son-moix",
+      "name": "Málaga",
+      "nameZh": "馬拉加",
+      "stadiumId": "std-estadio-la-rosaleda",
       "country": "ES"
     },
     {
@@ -311,12 +311,12 @@
       "country": "ES"
     },
     {
-      "id": "laliga-real-oviedo",
+      "id": "laliga-racing-de-santander",
       "league": "LaLiga",
       "season": "2026–27",
-      "name": "Oviedo",
-      "nameZh": "皇家奥维耶多",
-      "stadiumId": "std-estadio-carlos-tartiere",
+      "name": "Racing Santander",
+      "nameZh": "桑坦德競賽",
+      "stadiumId": "std-campos-de-sport-de-el-sardinero",
       "country": "ES"
     },
     {
@@ -325,7 +325,7 @@
       "season": "2026–27",
       "name": "Rayo Vallecano",
       "nameZh": "巴列卡诺闪电",
-      "stadiumId": "std-campo-de-f-tbol-de-vallecas",
+      "stadiumId": "std-butarque-stadium",
       "country": "ES"
     },
     {
@@ -352,7 +352,7 @@
       "season": "2026–27",
       "name": "Real Sociedad",
       "nameZh": "皇家蘇斯達",
-      "stadiumId": "std-reale-arena",
+      "stadiumId": "std-anoeta-stadium",
       "country": "ES"
     },
     {
@@ -419,6 +419,15 @@
       "country": "DE"
     },
     {
+      "id": "bundesliga-sv-elversberg",
+      "league": "Bundesliga",
+      "season": "2026–27",
+      "name": "SV Elversberg",
+      "nameZh": "埃尔沃斯贝格体育联合会",
+      "stadiumId": "std-waldstadion-an-der-kaiserlinde",
+      "country": "DE"
+    },
+    {
       "id": "bundesliga-eintracht-frankfurt",
       "league": "Bundesliga",
       "season": "2026–27",
@@ -443,15 +452,6 @@
       "name": "Hamburger SV",
       "nameZh": "汉堡体育",
       "stadiumId": "std-volksparkstadion",
-      "country": "DE"
-    },
-    {
-      "id": "bundesliga-1-fc-heidenheim",
-      "league": "Bundesliga",
-      "season": "2026–27",
-      "name": "1. FC Heidenheim",
-      "nameZh": "海登海姆",
-      "stadiumId": "std-voith-arena",
       "country": "DE"
     },
     {
@@ -518,12 +518,21 @@
       "country": "DE"
     },
     {
-      "id": "bundesliga-fc-st-pauli",
+      "id": "bundesliga-sc-paderborn-07",
       "league": "Bundesliga",
       "season": "2026–27",
-      "name": "FC St. Pauli",
-      "nameZh": "聖保利",
-      "stadiumId": "std-millerntor-stadion",
+      "name": "SC Paderborn",
+      "nameZh": "柏達邦07",
+      "stadiumId": "std-home-deluxe-arena",
+      "country": "DE"
+    },
+    {
+      "id": "bundesliga-fc-schalke-04",
+      "league": "Bundesliga",
+      "season": "2026–27",
+      "name": "Schalke 04",
+      "nameZh": "沙尔克04",
+      "stadiumId": "std-arena-aufschalke",
       "country": "DE"
     },
     {
@@ -536,21 +545,12 @@
       "country": "DE"
     },
     {
-      "id": "bundesliga-vfl-wolfsburg",
-      "league": "Bundesliga",
-      "season": "2026–27",
-      "name": "VfL Wolfsburg",
-      "nameZh": "沃爾夫斯堡",
-      "stadiumId": "std-volkswagen-arena",
-      "country": "DE"
-    },
-    {
       "id": "serie-a-atalanta-bc",
       "league": "Serie A",
       "season": "2026–27",
       "name": "Atalanta",
       "nameZh": "亞特蘭大",
-      "stadiumId": "std-stadio-atleti-azzurri-d-italia",
+      "stadiumId": "std-stadio-di-bergamo",
       "country": "IT"
     },
     {
@@ -581,21 +581,21 @@
       "country": "IT"
     },
     {
-      "id": "serie-a-us-cremonese",
-      "league": "Serie A",
-      "season": "2026–27",
-      "name": "Cremonese",
-      "nameZh": "克雷莫納",
-      "stadiumId": "std-stadio-giovanni-zini",
-      "country": "IT"
-    },
-    {
       "id": "serie-a-acf-fiorentina",
       "league": "Serie A",
       "season": "2026–27",
       "name": "Fiorentina",
       "nameZh": "佛罗伦萨",
       "stadiumId": "std-stadio-artemio-franchi",
+      "country": "IT"
+    },
+    {
+      "id": "serie-a-frosinone-calcio",
+      "league": "Serie A",
+      "season": "2026–27",
+      "name": "Frosinone",
+      "nameZh": "弗羅西諾內",
+      "stadiumId": "std-stadio-benito-stirpe",
       "country": "IT"
     },
     {
@@ -608,30 +608,12 @@
       "country": "IT"
     },
     {
-      "id": "serie-a-hellas-verona-fc",
-      "league": "Serie A",
-      "season": "2026–27",
-      "name": "Hellas Verona",
-      "nameZh": "赫拉斯維羅納",
-      "stadiumId": "std-stadio-marcantonio-bentegodi",
-      "country": "IT"
-    },
-    {
-      "id": "serie-a-ac-milan",
-      "league": "Serie A",
-      "season": "2026–27",
-      "name": "AC Milan",
-      "nameZh": "AC米蘭",
-      "stadiumId": "std-san-siro",
-      "country": "IT"
-    },
-    {
       "id": "serie-a-inter-milan",
       "league": "Serie A",
       "season": "2026–27",
       "name": "Inter Milan",
       "nameZh": "國際米蘭",
-      "stadiumId": "std-san-siro",
+      "stadiumId": "std-stadio-giuseppe-meazza",
       "country": "IT"
     },
     {
@@ -653,21 +635,30 @@
       "country": "IT"
     },
     {
-      "id": "serie-a-as-roma",
-      "league": "Serie A",
-      "season": "2026–27",
-      "name": "Roma",
-      "nameZh": "羅馬",
-      "stadiumId": "std-stadio-olimpico",
-      "country": "IT"
-    },
-    {
       "id": "serie-a-us-lecce",
       "league": "Serie A",
       "season": "2026–27",
       "name": "Lecce",
       "nameZh": "萊切",
       "stadiumId": "std-stadio-via-del-mare",
+      "country": "IT"
+    },
+    {
+      "id": "serie-a-ac-milan",
+      "league": "Serie A",
+      "season": "2026–27",
+      "name": "AC Milan",
+      "nameZh": "AC米蘭",
+      "stadiumId": "std-san-siro",
+      "country": "IT"
+    },
+    {
+      "id": "serie-a-ac-monza",
+      "league": "Serie A",
+      "season": "2026–27",
+      "name": "Monza",
+      "nameZh": "蒙扎",
+      "stadiumId": "std-stadio-brianteo",
       "country": "IT"
     },
     {
@@ -689,12 +680,12 @@
       "country": "IT"
     },
     {
-      "id": "serie-a-pisa-sc",
+      "id": "serie-a-as-roma",
       "league": "Serie A",
       "season": "2026–27",
-      "name": "Pisa",
-      "nameZh": "比薩",
-      "stadiumId": "std-arena-garibaldi-stadio-romeo-anconetani",
+      "name": "Roma",
+      "nameZh": "羅馬",
+      "stadiumId": "std-stadio-olimpico",
       "country": "IT"
     },
     {
@@ -722,6 +713,15 @@
       "name": "Udinese",
       "nameZh": "乌迪内斯",
       "stadiumId": "std-stadio-friuli",
+      "country": "IT"
+    },
+    {
+      "id": "serie-a-venezia-fc",
+      "league": "Serie A",
+      "season": "2026–27",
+      "name": "Venezia",
+      "nameZh": "威尼斯",
+      "stadiumId": "std-stadio-pier-luigi-penzo",
       "country": "IT"
     },
     {
@@ -758,6 +758,15 @@
       "name": "Le Havre",
       "nameZh": "勒阿弗尔竞技",
       "stadiumId": "std-stade-oc-ane",
+      "country": "FR"
+    },
+    {
+      "id": "ligue-1-le-mans-fc",
+      "league": "Ligue 1",
+      "season": "2026–27",
+      "name": "Le Mans",
+      "nameZh": "勒芒",
+      "stadiumId": "std-stade-marie-marvingt",
       "country": "FR"
     },
     {
@@ -806,30 +815,12 @@
       "country": "FR"
     },
     {
-      "id": "ligue-1-fc-metz",
-      "league": "Ligue 1",
-      "season": "2026–27",
-      "name": "Metz",
-      "nameZh": "梅斯",
-      "stadiumId": "std-stade-saint-symphorien",
-      "country": "FR"
-    },
-    {
       "id": "ligue-1-as-monaco-fc",
       "league": "Ligue 1",
       "season": "2026–27",
       "name": "Monaco",
       "nameZh": "摩纳哥体育协会",
       "stadiumId": "std-stade-louis-ii",
-      "country": "FR"
-    },
-    {
-      "id": "ligue-1-fc-nantes",
-      "league": "Ligue 1",
-      "season": "2026–27",
-      "name": "Nantes",
-      "nameZh": "南特",
-      "stadiumId": "std-stade-de-la-beaujoire",
       "country": "FR"
     },
     {
@@ -887,12 +878,30 @@
       "country": "FR"
     },
     {
+      "id": "ligue-1-es-troyes-ac",
+      "league": "Ligue 1",
+      "season": "2026–27",
+      "name": "Troyes",
+      "nameZh": "特魯瓦",
+      "stadiumId": "std-stade-de-l-aube",
+      "country": "FR"
+    },
+    {
+      "id": "primeira-liga-acad-mico-de-viseu-f-c",
+      "league": "Primeira Liga",
+      "season": "2026–27",
+      "name": "Académico de Viseu",
+      "nameZh": "維塞烏學院",
+      "stadiumId": "std-est-dio-do-fontelo",
+      "country": "PT"
+    },
+    {
       "id": "primeira-liga-f-c-alverca",
       "league": "Primeira Liga",
       "season": "2026–27",
       "name": "Alverca",
       "nameZh": "Alverca",
-      "stadiumId": "std-complexo-desportivo-fc-alverca",
+      "stadiumId": "std-est-dio-do-fontelo",
       "country": "PT"
     },
     {
@@ -902,15 +911,6 @@
       "name": "Arouca",
       "nameZh": "阿洛卡",
       "stadiumId": "std-est-dio-municipal-de-arouca",
-      "country": "PT"
-    },
-    {
-      "id": "primeira-liga-avs-futebol-sad",
-      "league": "Primeira Liga",
-      "season": "2026–27",
-      "name": "AVS",
-      "nameZh": "AVS",
-      "stadiumId": "std-est-dio-do-cd-aves",
       "country": "PT"
     },
     {
@@ -977,6 +977,15 @@
       "country": "PT"
     },
     {
+      "id": "primeira-liga-c-s-mar-timo",
+      "league": "Primeira Liga",
+      "season": "2026–27",
+      "name": "Marítimo",
+      "nameZh": "馬里迪莫",
+      "stadiumId": "std-est-dio-do-mar-timo",
+      "country": "PT"
+    },
+    {
       "id": "primeira-liga-moreirense-f-c",
       "league": "Primeira Liga",
       "season": "2026–27",
@@ -1031,15 +1040,6 @@
       "country": "PT"
     },
     {
-      "id": "primeira-liga-c-d-tondela",
-      "league": "Primeira Liga",
-      "season": "2026–27",
-      "name": "Tondela",
-      "nameZh": "唐迪拉",
-      "stadiumId": "std-est-dio-jo-o-cardoso",
-      "country": "PT"
-    },
-    {
       "id": "primeira-liga-vit-ria-s-c",
       "league": "Primeira Liga",
       "season": "2026–27",
@@ -1047,6 +1047,15 @@
       "nameZh": "维多利亚体育俱乐部 (葡萄牙)",
       "stadiumId": "std-est-dio-d-afonso-henriques",
       "country": "PT"
+    },
+    {
+      "id": "eredivisie-ado-den-haag",
+      "league": "Eredivisie",
+      "season": "2026–27",
+      "name": "ADO Den Haag",
+      "nameZh": "ADO海牙",
+      "stadiumId": "std-ado-den-haag-stadium",
+      "country": "NL"
     },
     {
       "id": "eredivisie-afc-ajax",
@@ -1064,6 +1073,15 @@
       "name": "AZ",
       "nameZh": "阿爾克馬爾贊斯特雷克",
       "stadiumId": "std-afas-stadion",
+      "country": "NL"
+    },
+    {
+      "id": "eredivisie-sc-cambuur",
+      "league": "Eredivisie",
+      "season": "2026–27",
+      "name": "Cambuur",
+      "nameZh": "SC甘堡爾",
+      "stadiumId": "std-kooi-stadion",
       "country": "NL"
     },
     {
@@ -1121,28 +1139,10 @@
       "country": "NL"
     },
     {
-      "id": "eredivisie-heracles-almelo",
-      "league": "Eredivisie",
-      "season": "2026–27",
-      "name": "Heracles Almelo",
-      "nameZh": "艾美路荷華高斯",
-      "stadiumId": "std-asito-stadion",
-      "country": "NL"
-    },
-    {
-      "id": "eredivisie-nac-breda",
-      "league": "Eredivisie",
-      "season": "2026–27",
-      "name": "NAC Breda",
-      "nameZh": "NAC比達",
-      "stadiumId": "std-rat-verlegh-stadion",
-      "country": "NL"
-    },
-    {
       "id": "eredivisie-nec-nijmegen",
       "league": "Eredivisie",
       "season": "2026–27",
-      "name": "NEC",
+      "name": "N.E.C.",
       "nameZh": "NEC奈梅亨",
       "stadiumId": "std-goffertstadion",
       "country": "NL"
@@ -1160,7 +1160,7 @@
       "id": "eredivisie-psv-eindhoven",
       "league": "Eredivisie",
       "season": "2026–27",
-      "name": "PSV Eindhoven",
+      "name": "PSV",
       "nameZh": "埃因霍溫",
       "stadiumId": "std-philips-stadion",
       "country": "NL"
@@ -1202,47 +1202,56 @@
       "country": "NL"
     },
     {
-      "id": "eredivisie-fc-volendam",
+      "id": "eredivisie-willem-ii-tilburg",
       "league": "Eredivisie",
       "season": "2026–27",
-      "name": "Volendam",
-      "nameZh": "禾寧丹",
-      "stadiumId": "std-kras-stadion",
+      "name": "Willem II",
+      "nameZh": "威廉二世 (足球會)",
+      "stadiumId": "std-koning-willem-ii-stadion",
       "country": "NL"
     },
     {
-      "id": "pro-league-r-s-c-anderlecht",
+      "id": "pro-league-rsc-anderlecht",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Anderlecht",
-      "nameZh": "Anderlecht",
+      "nameZh": "安德萊赫特",
       "stadiumId": "std-constant-vanden-stock-stadium",
       "country": "BE"
     },
     {
-      "id": "pro-league-royal-antwerp-f-c",
+      "id": "pro-league-royal-antwerp-fc",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Antwerp",
-      "nameZh": "Antwerp",
+      "nameZh": "皇家安特卫普",
       "stadiumId": "std-bosuilstadion",
       "country": "BE"
     },
     {
-      "id": "pro-league-cercle-brugge-k-s-v",
+      "id": "pro-league-sk-beveren",
+      "league": "Pro League",
+      "season": "2026–27",
+      "name": "Beveren",
+      "nameZh": "比華倫",
+      "stadiumId": "std-freethiel-stadion",
+      "country": "BE"
+    },
+    {
+      "id": "pro-league-cercle-brugge-ksv",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Cercle Brugge",
-      "nameZh": "Cercle Brugge",
+      "nameZh": "布魯日舒高皇家",
       "stadiumId": "std-jan-breydel-stadium",
       "country": "BE"
     },
     {
-      "id": "pro-league-royal-charleroi-s-c",
+      "id": "pro-league-royal-charleroi-sc",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Charleroi",
-      "nameZh": "Charleroi",
+      "nameZh": "皇家沙勒罗瓦体育",
       "stadiumId": "std-stade-du-pays-de-charleroi",
       "country": "BE"
     },
@@ -1256,30 +1265,30 @@
       "country": "BE"
     },
     {
-      "id": "pro-league-f-c-v-dender-e-h",
-      "league": "Pro League",
-      "season": "2026–27",
-      "name": "Dender EH",
-      "nameZh": "Dender EH",
-      "stadiumId": "std-van-roystadion",
-      "country": "BE"
-    },
-    {
-      "id": "pro-league-k-r-c-genk",
+      "id": "pro-league-krc-genk",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Genk",
-      "nameZh": "Genk",
+      "nameZh": "皇家亨克",
       "stadiumId": "std-cegeka-arena",
       "country": "BE"
     },
     {
-      "id": "pro-league-k-a-a-gent",
+      "id": "pro-league-kaa-gent",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Gent",
-      "nameZh": "Gent",
+      "nameZh": "皇家根特",
       "stadiumId": "std-planet-group-arena",
+      "country": "BE"
+    },
+    {
+      "id": "pro-league-kv-kortrijk",
+      "league": "Pro League",
+      "season": "2026–27",
+      "name": "Kortrijk",
+      "nameZh": "皇家哥積克",
+      "stadiumId": "std-guldensporen-stadion",
       "country": "BE"
     },
     {
@@ -1292,11 +1301,20 @@
       "country": "BE"
     },
     {
-      "id": "pro-league-k-v-mechelen",
+      "id": "pro-league-lommel-sk",
+      "league": "Pro League",
+      "season": "2026–27",
+      "name": "Lommel SK",
+      "nameZh": "洛默爾體育",
+      "stadiumId": "std-soevereinstadion",
+      "country": "BE"
+    },
+    {
+      "id": "pro-league-kv-mechelen",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Mechelen",
-      "nameZh": "Mechelen",
+      "nameZh": "皇家梅赫倫",
       "stadiumId": "std-achter-de-kazerne",
       "country": "BE"
     },
@@ -1310,11 +1328,11 @@
       "country": "BE"
     },
     {
-      "id": "pro-league-sint-truidense-v-v",
+      "id": "pro-league-sint-truidense-vv",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Sint-Truiden",
-      "nameZh": "Sint-Truiden",
+      "nameZh": "皇家聖圖爾登",
       "stadiumId": "std-stayen",
       "country": "BE"
     },
@@ -1337,20 +1355,20 @@
       "country": "BE"
     },
     {
-      "id": "pro-league-k-v-c-westerlo",
+      "id": "pro-league-kvc-westerlo",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Westerlo",
-      "nameZh": "Westerlo",
+      "nameZh": "皇家韋斯達路",
       "stadiumId": "std-het-kuipje",
       "country": "BE"
     },
     {
-      "id": "pro-league-s-v-zulte-waregem",
+      "id": "pro-league-sv-zulte-waregem",
       "league": "Pro League",
       "season": "2026–27",
       "name": "Zulte Waregem",
-      "nameZh": "Zulte Waregem",
+      "nameZh": "華雷根祖爾特",
       "stadiumId": "std-elindus-arena",
       "country": "BE"
     },
@@ -1427,15 +1445,6 @@
       "country": "GB"
     },
     {
-      "id": "premiership-livingston-f-c",
-      "league": "Premiership",
-      "season": "2026–27",
-      "name": "Livingston",
-      "nameZh": "利文斯顿",
-      "stadiumId": "std-almondvale-stadium",
-      "country": "GB"
-    },
-    {
       "id": "premiership-motherwell-f-c",
       "league": "Premiership",
       "season": "2026–27",
@@ -1451,6 +1460,15 @@
       "name": "Rangers",
       "nameZh": "流浪者",
       "stadiumId": "std-ibrox-stadium",
+      "country": "GB"
+    },
+    {
+      "id": "premiership-st-johnstone-f-c",
+      "league": "Premiership",
+      "season": "2026–27",
+      "name": "St Johnstone",
+      "nameZh": "圣约翰斯顿",
+      "stadiumId": "std-mcdiarmid-park",
       "country": "GB"
     },
     {
@@ -1472,12 +1490,12 @@
       "country": "TR"
     },
     {
-      "id": "s-per-lig-antalyaspor",
+      "id": "s-per-lig-amed-s-f-k",
       "league": "Süper Lig",
       "season": "2026–27",
-      "name": "Antalyaspor",
-      "nameZh": "Antalyaspor",
-      "stadiumId": "std-antalya-stadium",
+      "name": "Amed",
+      "nameZh": "Amed",
+      "stadiumId": "std-diyarbak-r-stadium",
       "country": "TR"
     },
     {
@@ -1499,21 +1517,30 @@
       "country": "TR"
     },
     {
+      "id": "s-per-lig-orum-f-k",
+      "league": "Süper Lig",
+      "season": "2026–27",
+      "name": "Çorum",
+      "nameZh": "Çorum",
+      "stadiumId": "std-orum-city-stadium",
+      "country": "TR"
+    },
+    {
+      "id": "s-per-lig-erzurumspor-f-k",
+      "league": "Süper Lig",
+      "season": "2026–27",
+      "name": "Erzurumspor",
+      "nameZh": "Erzurumspor",
+      "stadiumId": "std-kaz-m-karabekir-stadium",
+      "country": "TR"
+    },
+    {
       "id": "s-per-lig-ey-pspor",
       "league": "Süper Lig",
       "season": "2026–27",
       "name": "Eyüpspor",
       "nameZh": "Eyüpspor",
-      "stadiumId": "std-recep-tayyip-erdo-an-stadium",
-      "country": "TR"
-    },
-    {
-      "id": "s-per-lig-fatih-karag-mr-k-s-k",
-      "league": "Süper Lig",
-      "season": "2026–27",
-      "name": "{{nowrap|Fatih Karagümrük}}",
-      "nameZh": "法蒂赫卡拉古拉克",
-      "stadiumId": "std-atat-rk-olympic-stadium",
+      "stadiumId": "std-esenyurt-necmi-kad-o-lu-stadium",
       "country": "TR"
     },
     {
@@ -1568,15 +1595,6 @@
       "name": "Kasımpaşa",
       "nameZh": "卡森柏沙",
       "stadiumId": "std-recep-tayyip-erdo-an-stadium",
-      "country": "TR"
-    },
-    {
-      "id": "s-per-lig-kayserispor",
-      "league": "Süper Lig",
-      "season": "2026–27",
-      "name": "Kayserispor",
-      "nameZh": "卡塞利",
-      "stadiumId": "std-kadir-has-stadium",
       "country": "TR"
     },
     {
@@ -3355,11 +3373,11 @@
       "wiki": "Emirates Stadium",
       "name": "Emirates Stadium",
       "nameZh": "Emirates Stadium",
-      "city": "data-sort-value=\"London Holloway\" |London",
-      "cityZh": "data-sort-value=\"London Holloway\" |London",
+      "city": "London",
+      "cityZh": "London",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 60704,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3370,8 +3388,8 @@
       "wiki": "Villa Park",
       "name": "Villa Park",
       "nameZh": "Villa Park",
-      "city": "data-sort-value=\"Birmingham\" |Birmingham",
-      "cityZh": "data-sort-value=\"Birmingham\" |Birmingham",
+      "city": "Birmingham",
+      "cityZh": "Birmingham",
       "country": "GB",
       "opened": null,
       "capacity": null,
@@ -3400,11 +3418,11 @@
       "wiki": "Brentford Community Stadium",
       "name": "Brentford Community Stadium",
       "nameZh": "Brentford Community Stadium",
-      "city": "data-sort-value=\"London Brentford\" |London",
-      "cityZh": "data-sort-value=\"London Brentford\" |London",
+      "city": "London",
+      "cityZh": "London",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 17250,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3419,22 +3437,7 @@
       "cityZh": "Falmer",
       "country": "GB",
       "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-turf-moor",
-      "league": "EPL",
-      "wiki": "Turf Moor",
-      "name": "Turf Moor",
-      "nameZh": "Turf Moor",
-      "city": "Burnley",
-      "cityZh": "Burnley",
-      "country": "GB",
-      "opened": null,
-      "capacity": null,
+      "capacity": 32176,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3445,11 +3448,26 @@
       "wiki": "Stamford Bridge (stadium)",
       "name": "Stamford Bridge",
       "nameZh": "Stamford Bridge",
-      "city": "data-sort-value=\"London Fulham\" |London",
-      "cityZh": "data-sort-value=\"London Fulham\" |London",
+      "city": "London",
+      "cityZh": "London",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 40044,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-coventry-building-society-arena",
+      "league": "EPL",
+      "wiki": "Coventry Building Society Arena",
+      "name": "Coventry Building Society Arena",
+      "nameZh": "Coventry Building Society Arena",
+      "city": "Coventry",
+      "cityZh": "Coventry",
+      "country": "GB",
+      "opened": null,
+      "capacity": 32609,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3464,7 +3482,7 @@
       "cityZh": "London",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 25194,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3475,11 +3493,11 @@
       "wiki": "Hill Dickinson Stadium",
       "name": "Hill Dickinson Stadium",
       "nameZh": "Hill Dickinson Stadium",
-      "city": "data-sort-value=\"Liverpool Vauxhall\" |Liverpool",
-      "cityZh": "data-sort-value=\"Liverpool Vauxhall\" |Liverpool",
+      "city": "Liverpool",
+      "cityZh": "Liverpool",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 52769,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3490,11 +3508,41 @@
       "wiki": "Craven Cottage",
       "name": "Craven Cottage",
       "nameZh": "Craven Cottage",
-      "city": "data-sort-value=\"London Fulham\" |London",
-      "cityZh": "data-sort-value=\"London Fulham\" |London",
+      "city": "London",
+      "cityZh": "London",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 28107,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-mkm-stadium",
+      "league": "EPL",
+      "wiki": "MKM Stadium",
+      "name": "MKM Stadium",
+      "nameZh": "MKM Stadium",
+      "city": "Kingston upon Hull",
+      "cityZh": "Kingston upon Hull",
+      "country": "GB",
+      "opened": null,
+      "capacity": 24983,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-portman-road",
+      "league": "EPL",
+      "wiki": "Portman Road",
+      "name": "Portman Road",
+      "nameZh": "Portman Road",
+      "city": "Ipswich",
+      "cityZh": "Ipswich",
+      "country": "GB",
+      "opened": null,
+      "capacity": 30056,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3509,7 +3557,7 @@
       "cityZh": "Leeds",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 37633,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3535,11 +3583,11 @@
       "wiki": "Etihad Stadium",
       "name": "City of Manchester Stadium",
       "nameZh": "City of Manchester Stadium",
-      "city": "data-sort-value=\"Manchester Bradford\" |Manchester",
-      "cityZh": "data-sort-value=\"Manchester Bradford\" |Manchester",
+      "city": "Manchester",
+      "cityZh": "Manchester",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 61038,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3550,11 +3598,11 @@
       "wiki": "Old Trafford",
       "name": "Old Trafford",
       "nameZh": "Old Trafford",
-      "city": "data-sort-value=\"Manchester Trafford\" |Manchester",
-      "cityZh": "data-sort-value=\"Manchester Trafford\" |Manchester",
+      "city": "Manchester",
+      "cityZh": "Manchester",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 74158,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3565,11 +3613,11 @@
       "wiki": "St James' Park",
       "name": "St James' Park",
       "nameZh": "St James' Park",
-      "city": "data-sort-value=\"Newcastle upon Tyne\" |Newcastle upon Tyne",
-      "cityZh": "data-sort-value=\"Newcastle upon Tyne\" |Newcastle upon Tyne",
+      "city": "Newcastle upon Tyne",
+      "cityZh": "Newcastle upon Tyne",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 52729,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3580,11 +3628,11 @@
       "wiki": "City Ground",
       "name": "City Ground",
       "nameZh": "City Ground",
-      "city": "data-sort-value=\"West Bridgford\" |West Bridgford",
-      "cityZh": "data-sort-value=\"West Bridgford\" |West Bridgford",
+      "city": "West Bridgford",
+      "cityZh": "West Bridgford",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 31212,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3595,11 +3643,11 @@
       "wiki": "Stadium of Light",
       "name": "Stadium of Light",
       "nameZh": "Stadium of Light",
-      "city": "data-sort-value=\"Sunderland\" |Sunderland",
-      "cityZh": "data-sort-value=\"Sunderland\" |Sunderland",
+      "city": "Sunderland",
+      "cityZh": "Sunderland",
       "country": "GB",
       "opened": null,
-      "capacity": null,
+      "capacity": 48095,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3610,41 +3658,11 @@
       "wiki": "Tottenham Hotspur Stadium",
       "name": "Tottenham Hotspur Stadium",
       "nameZh": "Tottenham Hotspur Stadium",
-      "city": "data-sort-value=\"London Tottenham\" |London",
-      "cityZh": "data-sort-value=\"London Tottenham\" |London",
+      "city": "(Tottenham)}}",
+      "cityZh": "(Tottenham)}}",
       "country": "GB",
       "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-london-stadium",
-      "league": "EPL",
-      "wiki": "London Stadium",
-      "name": "London Stadium",
-      "nameZh": "London Stadium",
-      "city": "data-sort-value=\"London Stratford\" |London",
-      "cityZh": "data-sort-value=\"London Stratford\" |London",
-      "country": "GB",
-      "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-molineux-stadium",
-      "league": "EPL",
-      "wiki": "Molineux Stadium",
-      "name": "Molineux Stadium",
-      "nameZh": "Molineux Stadium",
-      "city": "data-sort-value=\"Wolverhampton\" |Wolverhampton",
-      "cityZh": "data-sort-value=\"Wolverhampton\" |Wolverhampton",
-      "country": "GB",
-      "opened": null,
-      "capacity": null,
+      "capacity": 62850,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3698,10 +3716,10 @@
       "id": "std-camp-nou",
       "league": "LaLiga",
       "wiki": "Camp Nou",
-      "name": "Sant Joan Despí",
-      "nameZh": "Sant Joan Despí",
-      "city": "",
-      "cityZh": "",
+      "name": "Spotify Camp Nou",
+      "nameZh": "Spotify Camp Nou",
+      "city": "Barcelona",
+      "cityZh": "Barcelona",
       "country": "ES",
       "opened": null,
       "capacity": null,
@@ -3717,6 +3735,21 @@
       "nameZh": "Estadio ABANCA Balaídos",
       "city": "Vigo",
       "cityZh": "Vigo",
+      "country": "ES",
+      "opened": null,
+      "capacity": 24870,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-estadio-riazor",
+      "league": "LaLiga",
+      "wiki": "Estadio Riazor",
+      "name": "Estadio ABANCA-Riazor",
+      "nameZh": "Estadio ABANCA-Riazor",
+      "city": "A Coruña",
+      "cityZh": "A Coruña",
       "country": "ES",
       "opened": null,
       "capacity": null,
@@ -3743,8 +3776,8 @@
       "id": "std-rcde-stadium",
       "league": "LaLiga",
       "wiki": "RCDE Stadium",
-      "name": "RCDE Stadium",
-      "nameZh": "RCDE Stadium",
+      "name": "Estadi Cornellà-El Prat",
+      "nameZh": "Estadi Cornellà-El Prat",
       "city": "Cornellà de Llobregat",
       "cityZh": "Cornellà de Llobregat",
       "country": "ES",
@@ -3755,9 +3788,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-coliseum-stadium",
+      "id": "std-estadio-coliseum",
       "league": "LaLiga",
-      "wiki": "Coliseum Stadium",
+      "wiki": "Estadio Coliseum",
       "name": "Estadio Coliseum",
       "nameZh": "Estadio Coliseum",
       "city": "Getafe",
@@ -3770,26 +3803,11 @@
       "sharedVenue": false
     },
     {
-      "id": "std-estadi-montilivi",
+      "id": "std-estadi-ciutat-de-val-ncia",
       "league": "LaLiga",
-      "wiki": "Estadi Montilivi",
-      "name": "Estadio Municipal de Montilivi",
-      "nameZh": "Estadio Municipal de Montilivi",
-      "city": "Girona",
-      "cityZh": "Girona",
-      "country": "ES",
-      "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-estadio-ciutat-de-val-ncia",
-      "league": "LaLiga",
-      "wiki": "Estadio Ciutat de València",
-      "name": "Estadio Ciutat de València",
-      "nameZh": "Estadio Ciutat de València",
+      "wiki": "Estadi Ciutat de València",
+      "name": "Estadi Ciutat de València",
+      "nameZh": "Estadi Ciutat de València",
       "city": "Valencia",
       "cityZh": "Valencia",
       "country": "ES",
@@ -3800,13 +3818,13 @@
       "sharedVenue": false
     },
     {
-      "id": "std-estadi-mallorca-son-moix",
+      "id": "std-estadio-la-rosaleda",
       "league": "LaLiga",
-      "wiki": "Estadi Mallorca Son Moix",
-      "name": "Estadi Mallorca Son Moix",
-      "nameZh": "Estadi Mallorca Son Moix",
-      "city": "Palma de Mallorca",
-      "cityZh": "Palma de Mallorca",
+      "wiki": "Estadio La Rosaleda",
+      "name": "Estadio La Rosaleda",
+      "nameZh": "Estadio La Rosaleda",
+      "city": "Málaga",
+      "cityZh": "Málaga",
       "country": "ES",
       "opened": null,
       "capacity": null,
@@ -3830,13 +3848,13 @@
       "sharedVenue": false
     },
     {
-      "id": "std-estadio-carlos-tartiere",
+      "id": "std-campos-de-sport-de-el-sardinero",
       "league": "LaLiga",
-      "wiki": "Estadio Carlos Tartiere",
-      "name": "Estadio Carlos Tartiere",
-      "nameZh": "Estadio Carlos Tartiere",
-      "city": "Oviedo",
-      "cityZh": "Oviedo",
+      "wiki": "Campos de Sport de El Sardinero",
+      "name": "Campos de Sport de El Sardinero",
+      "nameZh": "Campos de Sport de El Sardinero",
+      "city": "Santander, Spain",
+      "cityZh": "Santander, Spain",
       "country": "ES",
       "opened": null,
       "capacity": null,
@@ -3845,16 +3863,16 @@
       "sharedVenue": false
     },
     {
-      "id": "std-campo-de-f-tbol-de-vallecas",
+      "id": "std-butarque-stadium",
       "league": "LaLiga",
-      "wiki": "Campo de Fútbol de Vallecas",
-      "name": "El Campo de Fútbol de Vallecas",
-      "nameZh": "El Campo de Fútbol de Vallecas",
+      "wiki": "Butarque Stadium",
+      "name": "Estadio Ontime Butarque",
+      "nameZh": "Estadio Ontime Butarque",
       "city": "Madrid",
       "cityZh": "Madrid",
       "country": "ES",
       "opened": null,
-      "capacity": null,
+      "capacity": 14708,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -3863,8 +3881,8 @@
       "id": "std-estadio-de-la-cartuja",
       "league": "LaLiga",
       "wiki": "Estadio de La Cartuja",
-      "name": "Estadio Olímpico de la Cartuja",
-      "nameZh": "Estadio Olímpico de la Cartuja",
+      "name": "Estadio La Cartuja de Sevilla",
+      "nameZh": "Estadio La Cartuja de Sevilla",
       "city": "Seville",
       "cityZh": "Seville",
       "country": "ES",
@@ -3877,9 +3895,9 @@
     {
       "id": "std-bernab-u-stadium",
       "league": "LaLiga",
-      "wiki": "Bernabéu Stadium",
-      "name": "Bernabéu Stadium",
-      "nameZh": "Bernabéu Stadium",
+      "wiki": "Bernabéu (stadium)",
+      "name": "Bernabéu",
+      "nameZh": "Bernabéu",
       "city": "Madrid",
       "cityZh": "Madrid",
       "country": "ES",
@@ -3890,9 +3908,9 @@
       "sharedVenue": false
     },
     {
-      "id": "std-reale-arena",
+      "id": "std-anoeta-stadium",
       "league": "LaLiga",
-      "wiki": "Reale Arena",
+      "wiki": "Anoeta Stadium",
       "name": "Reale Arena",
       "nameZh": "Reale Arena",
       "city": "San Sebastián",
@@ -4010,6 +4028,21 @@
       "sharedVenue": false
     },
     {
+      "id": "std-waldstadion-an-der-kaiserlinde",
+      "league": "Bundesliga",
+      "wiki": "Waldstadion an der Kaiserlinde",
+      "name": "Waldstadion an der Kaiserlinde",
+      "nameZh": "Waldstadion an der Kaiserlinde",
+      "city": "Spiesen-Elversberg",
+      "cityZh": "Spiesen-Elversberg",
+      "country": "DE",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
       "id": "std-waldstadion-frankfurt",
       "league": "Bundesliga",
       "wiki": "Waldstadion (Frankfurt)",
@@ -4050,21 +4083,6 @@
       "country": "DE",
       "opened": null,
       "capacity": 57000,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-voith-arena",
-      "league": "Bundesliga",
-      "wiki": "Voith-Arena",
-      "name": "Voith-Arena",
-      "nameZh": "Voith-Arena",
-      "city": "Heidenheim an der Brenz",
-      "cityZh": "Heidenheim an der Brenz",
-      "country": "DE",
-      "opened": null,
-      "capacity": 15000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4169,22 +4187,37 @@
       "cityZh": "Munich",
       "country": "DE",
       "opened": null,
-      "capacity": 75024,
+      "capacity": 75000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
     },
     {
-      "id": "std-millerntor-stadion",
+      "id": "std-home-deluxe-arena",
       "league": "Bundesliga",
-      "wiki": "Millerntor-Stadion",
-      "name": "Millerntor-Stadion",
-      "nameZh": "Millerntor-Stadion",
-      "city": "Hamburg",
-      "cityZh": "Hamburg",
+      "wiki": "Home Deluxe Arena",
+      "name": "Home Deluxe Arena",
+      "nameZh": "Home Deluxe Arena",
+      "city": "Paderborn",
+      "cityZh": "Paderborn",
       "country": "DE",
       "opened": null,
-      "capacity": 29546,
+      "capacity": 15000,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-arena-aufschalke",
+      "league": "Bundesliga",
+      "wiki": "Arena AufSchalke",
+      "name": "Veltins-Arena",
+      "nameZh": "Veltins-Arena",
+      "city": "Gelsenkirchen",
+      "cityZh": "Gelsenkirchen",
+      "country": "DE",
+      "opened": null,
+      "capacity": 62271,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4205,31 +4238,16 @@
       "sharedVenue": false
     },
     {
-      "id": "std-volkswagen-arena",
-      "league": "Bundesliga",
-      "wiki": "Volkswagen Arena",
-      "name": "Volkswagen Arena",
-      "nameZh": "Volkswagen Arena",
-      "city": "Wolfsburg",
-      "cityZh": "Wolfsburg",
-      "country": "DE",
-      "opened": null,
-      "capacity": 30000,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-stadio-atleti-azzurri-d-italia",
+      "id": "std-stadio-di-bergamo",
       "league": "Serie A",
-      "wiki": "Stadio Atleti Azzurri d'Italia",
-      "name": "Stadio di Bergamo",
-      "nameZh": "Stadio di Bergamo",
+      "wiki": "Stadio di Bergamo",
+      "name": "New Balance Arena",
+      "nameZh": "New Balance Arena",
       "city": "Bergamo",
       "cityZh": "Bergamo",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 23439,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4244,7 +4262,7 @@
       "cityZh": "Bologna",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 38279,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4259,7 +4277,7 @@
       "cityZh": "Cagliari",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 16416,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4274,22 +4292,7 @@
       "cityZh": "Como",
       "country": "IT",
       "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-stadio-giovanni-zini",
-      "league": "Serie A",
-      "wiki": "Stadio Giovanni Zini",
-      "name": "Stadio Giovanni Zini",
-      "nameZh": "Stadio Giovanni Zini",
-      "city": "Cremona",
-      "cityZh": "Cremona",
-      "country": "IT",
-      "opened": null,
-      "capacity": null,
+      "capacity": 13602,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4304,7 +4307,22 @@
       "cityZh": "Florence",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 43118,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-stadio-benito-stirpe",
+      "league": "Serie A",
+      "wiki": "Stadio Benito Stirpe",
+      "name": "Stadio Benito Stirpe",
+      "nameZh": "Stadio Benito Stirpe",
+      "city": "Frosinone",
+      "cityZh": "Frosinone",
+      "country": "IT",
+      "opened": null,
+      "capacity": 16227,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4319,40 +4337,25 @@
       "cityZh": "Genoa",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 33205,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
     },
     {
-      "id": "std-stadio-marcantonio-bentegodi",
+      "id": "std-stadio-giuseppe-meazza",
       "league": "Serie A",
-      "wiki": "Stadio Marcantonio Bentegodi",
-      "name": "Stadio Marcantonio Bentegodi",
-      "nameZh": "Stadio Marcantonio Bentegodi",
-      "city": "Verona",
-      "cityZh": "Verona",
+      "wiki": "Stadio Giuseppe Meazza",
+      "name": "Stadio Giuseppe Meazza",
+      "nameZh": "Stadio Giuseppe Meazza",
+      "city": "Milan",
+      "cityZh": "Milan",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 75710,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
-    },
-    {
-      "id": "std-san-siro",
-      "league": "Serie A",
-      "wiki": "San Siro",
-      "name": "San Siro",
-      "nameZh": "San Siro",
-      "city": "rowspan=\"2\" | Milan",
-      "cityZh": "rowspan=\"2\" | Milan",
-      "country": "IT",
-      "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": true
     },
     {
       "id": "std-juventus-stadium",
@@ -4364,7 +4367,7 @@
       "cityZh": "Turin",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 41507,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4375,11 +4378,11 @@
       "wiki": "Stadio Olimpico",
       "name": "Stadio Olimpico",
       "nameZh": "Stadio Olimpico",
-      "city": "rowspan=\"2\" | Rome",
-      "cityZh": "rowspan=\"2\" | Rome",
+      "city": "Rome",
+      "cityZh": "Rome",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 70634,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": true
@@ -4394,7 +4397,37 @@
       "cityZh": "Lecce",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 30354,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-san-siro",
+      "league": "Serie A",
+      "wiki": "San Siro",
+      "name": "San Siro",
+      "nameZh": "San Siro",
+      "city": "Milan",
+      "cityZh": "Milan",
+      "country": "IT",
+      "opened": null,
+      "capacity": 75710,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-stadio-brianteo",
+      "league": "Serie A",
+      "wiki": "Stadio Brianteo",
+      "name": "Stadio Brianteo",
+      "nameZh": "Stadio Brianteo",
+      "city": "Monza",
+      "cityZh": "Monza",
+      "country": "IT",
+      "opened": null,
+      "capacity": 17102,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4409,7 +4442,7 @@
       "cityZh": "Naples",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 54732,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4424,22 +4457,7 @@
       "cityZh": "Parma",
       "country": "IT",
       "opened": null,
-      "capacity": null,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-arena-garibaldi-stadio-romeo-anconetani",
-      "league": "Serie A",
-      "wiki": "Arena Garibaldi – Stadio Romeo Anconetani",
-      "name": "Cetilar Arena",
-      "nameZh": "Cetilar Arena",
-      "city": "Pisa",
-      "cityZh": "Pisa",
-      "country": "IT",
-      "opened": null,
-      "capacity": null,
+      "capacity": 22352,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4450,11 +4468,11 @@
       "wiki": "Mapei Stadium – Città del Tricolore",
       "name": "Mapei Stadium – Città del Tricolore",
       "nameZh": "Mapei Stadium – Città del Tricolore",
-      "city": "Sassuolo",
-      "cityZh": "Sassuolo",
+      "city": "Reggio Emilia",
+      "cityZh": "Reggio Emilia",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 21515,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4469,7 +4487,7 @@
       "cityZh": "Turin",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 28177,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4484,7 +4502,22 @@
       "cityZh": "Udine",
       "country": "IT",
       "opened": null,
-      "capacity": null,
+      "capacity": 25132,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-stadio-pier-luigi-penzo",
+      "league": "Serie A",
+      "wiki": "Stadio Pier Luigi Penzo",
+      "name": "Stadio Pier Luigi Penzo",
+      "nameZh": "Stadio Pier Luigi Penzo",
+      "city": "Venice",
+      "cityZh": "Venice",
+      "country": "IT",
+      "opened": null,
+      "capacity": 12048,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4499,7 +4532,7 @@
       "cityZh": "Angers",
       "country": "FR",
       "opened": null,
-      "capacity": 18752,
+      "capacity": 19,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4514,7 +4547,7 @@
       "cityZh": "Auxerre",
       "country": "FR",
       "opened": null,
-      "capacity": 21379,
+      "capacity": 17,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4529,7 +4562,7 @@
       "cityZh": "Brest, France",
       "country": "FR",
       "opened": null,
-      "capacity": 15931,
+      "capacity": 15220,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4538,13 +4571,28 @@
       "id": "std-stade-oc-ane",
       "league": "Ligue 1",
       "wiki": "Stade Océane",
-      "name": "Stade Océane",
-      "nameZh": "Stade Océane",
+      "name": "Stade CMA CGM Océane",
+      "nameZh": "Stade CMA CGM Océane",
       "city": "Le Havre",
       "cityZh": "Le Havre",
       "country": "FR",
       "opened": null,
-      "capacity": 25178,
+      "capacity": 25181,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-stade-marie-marvingt",
+      "league": "Ligue 1",
+      "wiki": "Stade Marie-Marvingt",
+      "name": "Stade Marie-Marvingt",
+      "nameZh": "Stade Marie-Marvingt",
+      "city": "Le Mans",
+      "cityZh": "Le Mans",
+      "country": "FR",
+      "opened": null,
+      "capacity": 25064,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4559,7 +4607,7 @@
       "cityZh": "Lens, Pas-de-Calais",
       "country": "FR",
       "opened": null,
-      "capacity": 37705,
+      "capacity": 38223,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4568,8 +4616,8 @@
       "id": "std-stade-pierre-mauroy",
       "league": "Ligue 1",
       "wiki": "Stade Pierre-Mauroy",
-      "name": "Stade Pierre-Mauroy",
-      "nameZh": "Stade Pierre-Mauroy",
+      "name": "Decathlon Arena – Stade Pierre-Mauroy",
+      "nameZh": "Decathlon Arena – Stade Pierre-Mauroy",
       "city": "Villeneuve-d'Ascq",
       "cityZh": "Villeneuve-d'Ascq",
       "country": "FR",
@@ -4589,7 +4637,7 @@
       "cityZh": "Lorient",
       "country": "FR",
       "opened": null,
-      "capacity": 18890,
+      "capacity": 18110,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4613,28 +4661,13 @@
       "id": "std-stade-v-lodrome",
       "league": "Ligue 1",
       "wiki": "Stade Vélodrome",
-      "name": "Stade Vélodrome",
-      "nameZh": "Stade Vélodrome",
+      "name": "CEPAC Vélodrome",
+      "nameZh": "CEPAC Vélodrome",
       "city": "Marseille",
       "cityZh": "Marseille",
       "country": "FR",
       "opened": null,
       "capacity": 67394,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-stade-saint-symphorien",
-      "league": "Ligue 1",
-      "wiki": "Stade Saint-Symphorien",
-      "name": "Stade Saint-Symphorien",
-      "nameZh": "Stade Saint-Symphorien",
-      "city": "Longeville-lès-Metz",
-      "cityZh": "Longeville-lès-Metz",
-      "country": "FR",
-      "opened": null,
-      "capacity": 28786,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4649,22 +4682,7 @@
       "cityZh": "Monaco}}",
       "country": "FR",
       "opened": null,
-      "capacity": 18523,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-stade-de-la-beaujoire",
-      "league": "Ligue 1",
-      "wiki": "Stade de la Beaujoire",
-      "name": "Stade de la Beaujoire",
-      "nameZh": "Stade de la Beaujoire",
-      "city": "Nantes",
-      "cityZh": "Nantes",
-      "country": "FR",
-      "opened": null,
-      "capacity": 35322,
+      "capacity": 16360,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4679,7 +4697,7 @@
       "cityZh": "Nice",
       "country": "FR",
       "opened": null,
-      "capacity": 35624,
+      "capacity": 36178,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4739,7 +4757,7 @@
       "cityZh": "Strasbourg",
       "country": "FR",
       "opened": null,
-      "capacity": 29230,
+      "capacity": 32000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4760,19 +4778,34 @@
       "sharedVenue": false
     },
     {
-      "id": "std-complexo-desportivo-fc-alverca",
+      "id": "std-stade-de-l-aube",
+      "league": "Ligue 1",
+      "wiki": "Stade de l'Aube",
+      "name": "Stade de l'Aube",
+      "nameZh": "Stade de l'Aube",
+      "city": "Troyes",
+      "cityZh": "Troyes",
+      "country": "FR",
+      "opened": null,
+      "capacity": 21877,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-est-dio-do-fontelo",
       "league": "Primeira Liga",
-      "wiki": "Complexo Desportivo FC Alverca",
-      "name": "Complexo Desportivo FC Alverca",
-      "nameZh": "Complexo Desportivo FC Alverca",
+      "wiki": "Estádio do Fontelo",
+      "name": "Estádio Municipal do Fontelo",
+      "nameZh": "Estádio Municipal do Fontelo",
       "city": "",
       "cityZh": "",
       "country": "PT",
       "opened": null,
-      "capacity": 6932,
+      "capacity": 6912,
       "surface": "grass",
       "roof": "open",
-      "sharedVenue": false
+      "sharedVenue": true
     },
     {
       "id": "std-est-dio-municipal-de-arouca",
@@ -4785,21 +4818,6 @@
       "country": "PT",
       "opened": null,
       "capacity": 5000,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-est-dio-do-cd-aves",
-      "league": "Primeira Liga",
-      "wiki": "Estádio do CD Aves",
-      "name": "Estádio do Clube Desportivo das Aves",
-      "nameZh": "Estádio do Clube Desportivo das Aves",
-      "city": "",
-      "cityZh": "",
-      "country": "PT",
-      "opened": null,
-      "capacity": 6230,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -4910,6 +4928,21 @@
       "sharedVenue": false
     },
     {
+      "id": "std-est-dio-do-mar-timo",
+      "league": "Primeira Liga",
+      "wiki": "Estádio do Marítimo",
+      "name": "Estádio do Marítimo",
+      "nameZh": "Estádio do Marítimo",
+      "city": "",
+      "cityZh": "",
+      "country": "PT",
+      "opened": null,
+      "capacity": 10600,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
       "id": "std-parque-de-jogos-comendador-joaquim-de-almeida-freitas",
       "league": "Primeira Liga",
       "wiki": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
@@ -5000,21 +5033,6 @@
       "sharedVenue": false
     },
     {
-      "id": "std-est-dio-jo-o-cardoso",
-      "league": "Primeira Liga",
-      "wiki": "Estádio João Cardoso",
-      "name": "Estádio João Cardoso",
-      "nameZh": "Estádio João Cardoso",
-      "city": "",
-      "cityZh": "",
-      "country": "PT",
-      "opened": null,
-      "capacity": 5000,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
       "id": "std-est-dio-d-afonso-henriques",
       "league": "Primeira Liga",
       "wiki": "Estádio D. Afonso Henriques",
@@ -5025,6 +5043,21 @@
       "country": "PT",
       "opened": null,
       "capacity": 30029,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-ado-den-haag-stadium",
+      "league": "Eredivisie",
+      "wiki": "ADO Den Haag Stadium",
+      "name": "Werktalent Stadion",
+      "nameZh": "Werktalent Stadion",
+      "city": "The Hague",
+      "cityZh": "The Hague",
+      "country": "NL",
+      "opened": null,
+      "capacity": 15000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5055,6 +5088,21 @@
       "country": "NL",
       "opened": null,
       "capacity": 19478,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-kooi-stadion",
+      "league": "Eredivisie",
+      "wiki": "Kooi Stadion",
+      "name": "Kooi Stadion",
+      "nameZh": "Kooi Stadion",
+      "city": "Leeuwarden",
+      "cityZh": "Leeuwarden",
+      "country": "NL",
+      "opened": null,
+      "capacity": 15000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5099,7 +5147,7 @@
       "cityZh": "Sittard",
       "country": "NL",
       "opened": null,
-      "capacity": 10300,
+      "capacity": 12000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5144,37 +5192,7 @@
       "cityZh": "Heerenveen",
       "country": "NL",
       "opened": null,
-      "capacity": 27224,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-asito-stadion",
-      "league": "Eredivisie",
-      "wiki": "Asito Stadion",
-      "name": "Asito Stadion",
-      "nameZh": "Asito Stadion",
-      "city": "Almelo",
-      "cityZh": "Almelo",
-      "country": "NL",
-      "opened": null,
-      "capacity": 12080,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-rat-verlegh-stadion",
-      "league": "Eredivisie",
-      "wiki": "Rat Verlegh Stadion",
-      "name": "Rat Verlegh Stadion",
-      "nameZh": "Rat Verlegh Stadion",
-      "city": "Breda",
-      "cityZh": "Breda",
-      "country": "NL",
-      "opened": null,
-      "capacity": 19000,
+      "capacity": 26100,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5189,7 +5207,7 @@
       "cityZh": "Nijmegen",
       "country": "NL",
       "opened": null,
-      "capacity": 12500,
+      "capacity": 12650,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5197,14 +5215,14 @@
     {
       "id": "std-mac-park-stadion",
       "league": "Eredivisie",
-      "wiki": "MAC³PARK Stadion",
-      "name": "MAC³PARK Stadion",
-      "nameZh": "MAC³PARK Stadion",
+      "wiki": "MAC³PARK stadion",
+      "name": "MAC³PARK stadion",
+      "nameZh": "MAC³PARK stadion",
       "city": "Zwolle",
       "cityZh": "Zwolle",
       "country": "NL",
       "opened": null,
-      "capacity": 13250,
+      "capacity": 14000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5219,7 +5237,7 @@
       "cityZh": "Eindhoven",
       "country": "NL",
       "opened": null,
-      "capacity": 36500,
+      "capacity": 35000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5228,13 +5246,13 @@
       "id": "std-sparta-stadion-het-kasteel",
       "league": "Eredivisie",
       "wiki": "Sparta Stadion Het Kasteel",
-      "name": "Spartastadion Het Kasteel",
-      "nameZh": "Spartastadion Het Kasteel",
+      "name": "Sparta Stadion",
+      "nameZh": "Sparta Stadion",
       "city": "Rotterdam",
       "cityZh": "Rotterdam",
       "country": "NL",
       "opened": null,
-      "capacity": 11000,
+      "capacity": 11026,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5285,16 +5303,16 @@
       "sharedVenue": false
     },
     {
-      "id": "std-kras-stadion",
+      "id": "std-koning-willem-ii-stadion",
       "league": "Eredivisie",
-      "wiki": "Kras Stadion",
-      "name": "Kras Stadion",
-      "nameZh": "Kras Stadion",
-      "city": "Volendam",
-      "cityZh": "Volendam",
+      "wiki": "Koning Willem II Stadion",
+      "name": "Koning Willem II Stadion",
+      "nameZh": "Koning Willem II Stadion",
+      "city": "Tilburg",
+      "cityZh": "Tilburg",
       "country": "NL",
       "opened": null,
-      "capacity": 7384,
+      "capacity": 15220,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5324,7 +5342,22 @@
       "cityZh": "Antwerp",
       "country": "BE",
       "opened": null,
-      "capacity": 16144,
+      "capacity": 21000,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-freethiel-stadion",
+      "league": "Pro League",
+      "wiki": "Freethiel Stadion",
+      "name": "Freethiel Stadion",
+      "nameZh": "Freethiel Stadion",
+      "city": "Beveren",
+      "cityZh": "Beveren",
+      "country": "BE",
+      "opened": null,
+      "capacity": 8190,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5360,21 +5393,6 @@
       "sharedVenue": false
     },
     {
-      "id": "std-van-roystadion",
-      "league": "Pro League",
-      "wiki": "Van Roystadion",
-      "name": "Van Roystadion",
-      "nameZh": "Van Roystadion",
-      "city": "Denderleeuw",
-      "cityZh": "Denderleeuw",
-      "country": "BE",
-      "opened": null,
-      "capacity": 6429,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
       "id": "std-cegeka-arena",
       "league": "Pro League",
       "wiki": "Cegeka Arena",
@@ -5405,6 +5423,21 @@
       "sharedVenue": false
     },
     {
+      "id": "std-guldensporen-stadion",
+      "league": "Pro League",
+      "wiki": "Guldensporen Stadion",
+      "name": "Guldensporen Stadion",
+      "nameZh": "Guldensporen Stadion",
+      "city": "Kortrijk",
+      "cityZh": "Kortrijk",
+      "country": "BE",
+      "opened": null,
+      "capacity": 9399,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
       "id": "std-easi-arena",
       "league": "Pro League",
       "wiki": "Easi Arena",
@@ -5415,6 +5448,21 @@
       "country": "BE",
       "opened": null,
       "capacity": 8050,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-soevereinstadion",
+      "league": "Pro League",
+      "wiki": "Soevereinstadion",
+      "name": "Soevereinstadion",
+      "nameZh": "Soevereinstadion",
+      "city": "Lommel",
+      "cityZh": "Lommel",
+      "country": "BE",
+      "opened": null,
+      "capacity": 8000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5549,7 +5597,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 200,
+      "capacity": null,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5564,7 +5612,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 200,
+      "capacity": null,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5579,7 +5627,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 200,
+      "capacity": null,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5594,7 +5642,7 @@
       "cityZh": "",
       "country": "GB",
       "opened": null,
-      "capacity": 200,
+      "capacity": null,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5624,22 +5672,7 @@
       "cityZh": "Easter Road",
       "country": "GB",
       "opened": null,
-      "capacity": 200,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": false
-    },
-    {
-      "id": "std-almondvale-stadium",
-      "league": "Premiership",
-      "wiki": "Almondvale Stadium",
-      "name": "Almondvale Stadium",
-      "nameZh": "Almondvale Stadium",
-      "city": "Easter Road",
-      "cityZh": "Easter Road",
-      "country": "GB",
-      "opened": null,
-      "capacity": 200,
+      "capacity": null,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5669,7 +5702,22 @@
       "cityZh": "Easter Road",
       "country": "GB",
       "opened": null,
-      "capacity": 200,
+      "capacity": null,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-mcdiarmid-park",
+      "league": "Premiership",
+      "wiki": "McDiarmid Park",
+      "name": "McDiarmid Park",
+      "nameZh": "McDiarmid Park",
+      "city": "Easter Road",
+      "cityZh": "Easter Road",
+      "country": "GB",
+      "opened": null,
+      "capacity": null,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5684,7 +5732,7 @@
       "cityZh": "Easter Road",
       "country": "GB",
       "opened": null,
-      "capacity": 200,
+      "capacity": null,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5705,16 +5753,16 @@
       "sharedVenue": false
     },
     {
-      "id": "std-antalya-stadium",
+      "id": "std-diyarbak-r-stadium",
       "league": "Süper Lig",
-      "wiki": "Antalya Stadium",
-      "name": "Corendon Airlines Park",
-      "nameZh": "Corendon Airlines Park",
-      "city": "Antalya",
-      "cityZh": "Antalya",
+      "wiki": "Diyarbakır Stadium",
+      "name": "Diyarbakır Stadium",
+      "nameZh": "Diyarbakır Stadium",
+      "city": "Diyarbakır",
+      "cityZh": "Diyarbakır",
       "country": "TR",
       "opened": null,
-      "capacity": 29307,
+      "capacity": 30480,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5744,37 +5792,52 @@
       "cityZh": "Beşiktaş",
       "country": "TR",
       "opened": null,
-      "capacity": 42445,
+      "capacity": 42684,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
     },
     {
-      "id": "std-recep-tayyip-erdo-an-stadium",
+      "id": "std-orum-city-stadium",
       "league": "Süper Lig",
-      "wiki": "Recep Tayyip Erdoğan Stadium",
-      "name": "Recep Tayyip Erdoğan Stadium",
-      "nameZh": "Recep Tayyip Erdoğan Stadium",
+      "wiki": "Çorum City Stadium",
+      "name": "Çorum City Stadium",
+      "nameZh": "Çorum City Stadium",
+      "city": "Çorum",
+      "cityZh": "Çorum",
+      "country": "TR",
+      "opened": null,
+      "capacity": 13119,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-kaz-m-karabekir-stadium",
+      "league": "Süper Lig",
+      "wiki": "Kazım Karabekir Stadium",
+      "name": "Kazım Karabekir Stadium",
+      "nameZh": "Kazım Karabekir Stadium",
+      "city": "Erzurum",
+      "cityZh": "Erzurum",
+      "country": "TR",
+      "opened": null,
+      "capacity": 20347,
+      "surface": "grass",
+      "roof": "open",
+      "sharedVenue": false
+    },
+    {
+      "id": "std-esenyurt-necmi-kad-o-lu-stadium",
+      "league": "Süper Lig",
+      "wiki": "Esenyurt Necmi Kadıoğlu Stadium",
+      "name": "Esenyurt Necmi Kadıoğlu Stadium",
+      "nameZh": "Esenyurt Necmi Kadıoğlu Stadium",
       "city": "Eyüpsultan",
       "cityZh": "Eyüpsultan",
       "country": "TR",
       "opened": null,
-      "capacity": 13797,
-      "surface": "grass",
-      "roof": "open",
-      "sharedVenue": true
-    },
-    {
-      "id": "std-atat-rk-olympic-stadium",
-      "league": "Süper Lig",
-      "wiki": "Atatürk Olympic Stadium",
-      "name": "Atatürk Olympic Stadium",
-      "nameZh": "Atatürk Olympic Stadium",
-      "city": "Fatih",
-      "cityZh": "Fatih",
-      "country": "TR",
-      "opened": null,
-      "capacity": 77563,
+      "capacity": 4274,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5789,7 +5852,7 @@
       "cityZh": "Kadıköy",
       "country": "TR",
       "opened": null,
-      "capacity": 47430,
+      "capacity": 47911,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5804,7 +5867,7 @@
       "cityZh": "Sarıyer",
       "country": "TR",
       "opened": null,
-      "capacity": 53978,
+      "capacity": 53387,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5834,7 +5897,7 @@
       "cityZh": "Yenimahalle, Ankara",
       "country": "TR",
       "opened": null,
-      "capacity": 20000,
+      "capacity": 20672,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5849,22 +5912,22 @@
       "cityZh": "Göztepe, Konak",
       "country": "TR",
       "opened": null,
-      "capacity": 20756,
+      "capacity": 23376,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
     },
     {
-      "id": "std-kadir-has-stadium",
+      "id": "std-recep-tayyip-erdo-an-stadium",
       "league": "Süper Lig",
-      "wiki": "Kadir Has Stadium",
-      "name": "RHG Enertürk Enerji Stadium",
-      "nameZh": "RHG Enertürk Enerji Stadium",
-      "city": "Kayseri",
-      "cityZh": "Kayseri",
+      "wiki": "Recep Tayyip Erdoğan Stadium",
+      "name": "Recep Tayyip Erdoğan Stadium",
+      "nameZh": "Recep Tayyip Erdoğan Stadium",
+      "city": "Kasımpaşa, Beyoğlu",
+      "cityZh": "Kasımpaşa, Beyoğlu",
       "country": "TR",
       "opened": null,
-      "capacity": 32856,
+      "capacity": 13797,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5894,7 +5957,7 @@
       "cityZh": "Konya",
       "country": "TR",
       "opened": null,
-      "capacity": 41600,
+      "capacity": 41135,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5909,7 +5972,7 @@
       "cityZh": "Rize",
       "country": "TR",
       "opened": null,
-      "capacity": 14850,
+      "capacity": 14879,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -5924,7 +5987,7 @@
       "cityZh": "Samsun",
       "country": "TR",
       "opened": null,
-      "capacity": 33303,
+      "capacity": 34346,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -6025,8 +6088,8 @@
       "wiki": "Maracanã Stadium",
       "name": "Maracanã",
       "nameZh": "Maracanã",
-      "city": "rowspan=\"2\"|Rio de Janeiro",
-      "cityZh": "rowspan=\"2\"|Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "cityZh": "Rio de Janeiro",
       "country": "BR",
       "opened": null,
       "capacity": 78838,
@@ -6040,8 +6103,8 @@
       "wiki": "Arena do Grêmio",
       "name": "Arena do Grêmio",
       "nameZh": "Arena do Grêmio",
-      "city": "rowspan=\"2\"|Porto Alegre",
-      "cityZh": "rowspan=\"2\"|Porto Alegre",
+      "city": "Porto Alegre",
+      "cityZh": "Porto Alegre",
       "country": "BR",
       "opened": null,
       "capacity": 60540,
@@ -6055,8 +6118,8 @@
       "wiki": "Estádio Beira-Rio",
       "name": "Beira-Rio",
       "nameZh": "Beira-Rio",
-      "city": "rowspan=\"2\"|Porto Alegre",
-      "cityZh": "rowspan=\"2\"|Porto Alegre",
+      "city": "Porto Alegre",
+      "cityZh": "Porto Alegre",
       "country": "BR",
       "opened": null,
       "capacity": 49055,
@@ -6160,8 +6223,8 @@
       "wiki": "Estadio Florencio Sola",
       "name": "Banfield",
       "nameZh": "Banfield",
-      "city": "Banfield, Buenos Aires",
-      "cityZh": "Banfield, Buenos Aires",
+      "city": "San Miguel de Tucumán",
+      "cityZh": "San Miguel de Tucumán",
       "country": "AR",
       "opened": null,
       "capacity": 21820,
@@ -6220,8 +6283,8 @@
       "wiki": "Estadio Único Madre de Ciudades",
       "name": "Único Madre de Ciudades",
       "nameZh": "Único Madre de Ciudades",
-      "city": "rowspan=2| Santiago del Estero",
-      "cityZh": "rowspan=2| Santiago del Estero",
+      "city": "Santiago del Estero",
+      "cityZh": "Santiago del Estero",
       "country": "AR",
       "opened": null,
       "capacity": 34000,
@@ -7015,8 +7078,8 @@
       "wiki": "Estadio Azteca",
       "name": "Azteca",
       "nameZh": "Azteca",
-      "city": "rowspan=2|Mexico City",
-      "cityZh": "rowspan=2|Mexico City",
+      "city": "Mexico City",
+      "cityZh": "Mexico City",
       "country": "MX",
       "opened": null,
       "capacity": 87523,
@@ -7259,7 +7322,7 @@
       "cityZh": "Abha",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 5000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7274,7 +7337,7 @@
       "cityZh": "Jeddah",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 60342,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": true
@@ -7289,7 +7352,7 @@
       "cityZh": "Dammam",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 12984,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7304,7 +7367,7 @@
       "cityZh": "Harmah",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 7000,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": true
@@ -7319,7 +7382,7 @@
       "cityZh": "Majmaah",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 6843,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7334,7 +7397,7 @@
       "cityZh": "Ar Rass",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 5100,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": true
@@ -7349,7 +7412,7 @@
       "cityZh": "Riyadh",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 26090,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7364,7 +7427,7 @@
       "cityZh": "Saihat",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 22042,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": true
@@ -7379,7 +7442,7 @@
       "cityZh": "Diriyah",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 13537,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7394,7 +7457,7 @@
       "cityZh": "Tabuk, Saudi Arabia",
       "country": "SA",
       "opened": null,
-      "capacity": null,
+      "capacity": 151203,
       "surface": "grass",
       "roof": "open",
       "sharedVenue": false
@@ -7405,8 +7468,8 @@
       "wiki": "Kashima Soccer Stadium",
       "name": "Mercari Stadium",
       "nameZh": "Mercari Stadium",
-      "city": "rowspan=\"2\"|Ibaraki Prefecture",
-      "cityZh": "rowspan=\"2\"|Ibaraki Prefecture",
+      "city": "Ibaraki Prefecture",
+      "cityZh": "Ibaraki Prefecture",
       "country": "JP",
       "opened": null,
       "capacity": 39095,
@@ -7450,8 +7513,8 @@
       "wiki": "Fukuda Denshi Arena",
       "name": "Fukuda Denshi Arena",
       "nameZh": "Fukuda Denshi Arena",
-      "city": "rowspan=\"2\"|Chiba Prefecture",
-      "cityZh": "rowspan=\"2\"|Chiba Prefecture",
+      "city": "Chiba Prefecture",
+      "cityZh": "Chiba Prefecture",
       "country": "JP",
       "opened": null,
       "capacity": 19470,
@@ -7480,8 +7543,8 @@
       "wiki": "Ajinomoto Stadium",
       "name": "Ajinomoto Stadium",
       "nameZh": "Ajinomoto Stadium",
-      "city": "rowspan=\"3\"|Tokyo",
-      "cityZh": "rowspan=\"3\"|Tokyo",
+      "city": "Tokyo",
+      "cityZh": "Tokyo",
       "country": "JP",
       "opened": null,
       "capacity": 47851,
@@ -7510,8 +7573,8 @@
       "wiki": "Uvance Todoroki Stadium by Fujitsu",
       "name": "Uvance Todoroki Stadium by Fujitsu",
       "nameZh": "Uvance Todoroki Stadium by Fujitsu",
-      "city": "rowspan=\"2\" |Kanagawa Prefecture",
-      "cityZh": "rowspan=\"2\" |Kanagawa Prefecture",
+      "city": "Kanagawa Prefecture",
+      "cityZh": "Kanagawa Prefecture",
       "country": "JP",
       "opened": null,
       "capacity": 26827,
@@ -7585,8 +7648,8 @@
       "wiki": "Suita City Football Stadium",
       "name": "Panasonic Stadium Suita",
       "nameZh": "Panasonic Stadium Suita",
-      "city": "rowspan=\"2\" |Osaka Prefecture",
-      "cityZh": "rowspan=\"2\" |Osaka Prefecture",
+      "city": "Osaka Prefecture",
+      "cityZh": "Osaka Prefecture",
       "country": "JP",
       "opened": null,
       "capacity": 39694,
@@ -7945,8 +8008,8 @@
       "wiki": "TEDA Soccer Stadium",
       "name": "TEDA Soccer Stadium",
       "nameZh": "TEDA Soccer Stadium",
-      "city": "rowspan=2|Tianjin",
-      "cityZh": "rowspan=2|Tianjin",
+      "city": "Tianjin",
+      "cityZh": "Tianjin",
       "country": "CN",
       "opened": null,
       "capacity": 36390,
@@ -8095,8 +8158,8 @@
       "wiki": "Longxing Football Stadium",
       "name": "Longxing Football Stadium",
       "nameZh": "Longxing Football Stadium",
-      "city": "rowspan=2|Chongqing",
-      "cityZh": "rowspan=2|Chongqing",
+      "city": "Chongqing",
+      "cityZh": "Chongqing",
       "country": "CN",
       "opened": null,
       "capacity": 60295,
@@ -8140,8 +8203,8 @@
       "wiki": "Lang Park",
       "name": "Suncorp Stadium",
       "nameZh": "Suncorp Stadium",
-      "city": "rowspan=\"2\"|Brisbane",
-      "cityZh": "rowspan=\"2\"|Brisbane",
+      "city": "Brisbane",
+      "cityZh": "Brisbane",
       "country": "AU",
       "opened": null,
       "capacity": 52500,
@@ -8257,7 +8320,7 @@
     {
       "id": "std-te-kaha-stadium",
       "league": "A-League Men",
-      "wiki": "Wellington Regional Stadium",
+      "wiki": "Te Kaha (stadium)",
       "name": "One New Zealand Stadium",
       "nameZh": "One New Zealand Stadium",
       "city": "",
@@ -8338,7 +8401,7 @@
     {
       "id": "std-xitun-football-field",
       "league": "TFPL",
-      "wiki": "Taiyuan Football Field",
+      "wiki": "Xitun Football Field",
       "name": "Xitun Football Field",
       "nameZh": "西屯足球場",
       "city": "Taichung City",
@@ -8437,11 +8500,11 @@
     "std-american-express-stadium": [
       "epl-brighton-hove-albion-f-c"
     ],
-    "std-turf-moor": [
-      "epl-burnley-f-c"
-    ],
     "std-stamford-bridge-stadium": [
       "epl-chelsea-f-c"
+    ],
+    "std-coventry-building-society-arena": [
+      "epl-coventry-city-f-c"
     ],
     "std-selhurst-park": [
       "epl-crystal-palace-f-c"
@@ -8451,6 +8514,12 @@
     ],
     "std-craven-cottage": [
       "epl-fulham-f-c"
+    ],
+    "std-mkm-stadium": [
+      "epl-hull-city-a-f-c"
+    ],
+    "std-portman-road": [
+      "epl-ipswich-town-f-c"
     ],
     "std-elland-road": [
       "epl-leeds-united-f-c"
@@ -8476,12 +8545,6 @@
     "std-tottenham-hotspur-stadium": [
       "epl-tottenham-hotspur-f-c"
     ],
-    "std-london-stadium": [
-      "epl-west-ham-united-f-c"
-    ],
-    "std-molineux-stadium": [
-      "epl-wolverhampton-wanderers-f-c"
-    ],
     "std-mendizorrotza-stadium": [
       "laliga-deportivo-alav-s"
     ],
@@ -8497,31 +8560,31 @@
     "std-bala-dos-stadium": [
       "laliga-rc-celta-de-vigo"
     ],
+    "std-estadio-riazor": [
+      "laliga-deportivo-de-a-coru-a"
+    ],
     "std-estadio-mart-nez-valero": [
       "laliga-elche-cf"
     ],
     "std-rcde-stadium": [
       "laliga-rcd-espanyol"
     ],
-    "std-coliseum-stadium": [
+    "std-estadio-coliseum": [
       "laliga-getafe-cf"
     ],
-    "std-estadi-montilivi": [
-      "laliga-girona-fc"
-    ],
-    "std-estadio-ciutat-de-val-ncia": [
+    "std-estadi-ciutat-de-val-ncia": [
       "laliga-levante-ud"
     ],
-    "std-estadi-mallorca-son-moix": [
-      "laliga-rcd-mallorca"
+    "std-estadio-la-rosaleda": [
+      "laliga-m-laga-cf"
     ],
     "std-el-sadar-stadium": [
       "laliga-ca-osasuna"
     ],
-    "std-estadio-carlos-tartiere": [
-      "laliga-real-oviedo"
+    "std-campos-de-sport-de-el-sardinero": [
+      "laliga-racing-de-santander"
     ],
-    "std-campo-de-f-tbol-de-vallecas": [
+    "std-butarque-stadium": [
       "laliga-rayo-vallecano"
     ],
     "std-estadio-de-la-cartuja": [
@@ -8530,7 +8593,7 @@
     "std-bernab-u-stadium": [
       "laliga-real-madrid-cf"
     ],
-    "std-reale-arena": [
+    "std-anoeta-stadium": [
       "laliga-real-sociedad"
     ],
     "std-ram-n-s-nchez-pizju-n-stadium": [
@@ -8554,6 +8617,9 @@
     "std-westfalenstadion": [
       "bundesliga-borussia-dortmund"
     ],
+    "std-waldstadion-an-der-kaiserlinde": [
+      "bundesliga-sv-elversberg"
+    ],
     "std-waldstadion-frankfurt": [
       "bundesliga-eintracht-frankfurt"
     ],
@@ -8562,9 +8628,6 @@
     ],
     "std-volksparkstadion": [
       "bundesliga-hamburger-sv"
-    ],
-    "std-voith-arena": [
-      "bundesliga-1-fc-heidenheim"
     ],
     "std-rhein-neckar-arena": [
       "bundesliga-tsg-1899-hoffenheim"
@@ -8587,16 +8650,16 @@
     "std-allianz-arena": [
       "bundesliga-fc-bayern-munich"
     ],
-    "std-millerntor-stadion": [
-      "bundesliga-fc-st-pauli"
+    "std-home-deluxe-arena": [
+      "bundesliga-sc-paderborn-07"
+    ],
+    "std-arena-aufschalke": [
+      "bundesliga-fc-schalke-04"
     ],
     "std-mhparena": [
       "bundesliga-vfb-stuttgart"
     ],
-    "std-volkswagen-arena": [
-      "bundesliga-vfl-wolfsburg"
-    ],
-    "std-stadio-atleti-azzurri-d-italia": [
+    "std-stadio-di-bergamo": [
       "serie-a-atalanta-bc"
     ],
     "std-stadio-renato-dall-ara": [
@@ -8608,20 +8671,16 @@
     "std-stadio-giuseppe-sinigaglia": [
       "serie-a-como-1907"
     ],
-    "std-stadio-giovanni-zini": [
-      "serie-a-us-cremonese"
-    ],
     "std-stadio-artemio-franchi": [
       "serie-a-acf-fiorentina"
+    ],
+    "std-stadio-benito-stirpe": [
+      "serie-a-frosinone-calcio"
     ],
     "std-stadio-luigi-ferraris": [
       "serie-a-genoa-cfc"
     ],
-    "std-stadio-marcantonio-bentegodi": [
-      "serie-a-hellas-verona-fc"
-    ],
-    "std-san-siro": [
-      "serie-a-ac-milan",
+    "std-stadio-giuseppe-meazza": [
       "serie-a-inter-milan"
     ],
     "std-juventus-stadium": [
@@ -8634,14 +8693,17 @@
     "std-stadio-via-del-mare": [
       "serie-a-us-lecce"
     ],
+    "std-san-siro": [
+      "serie-a-ac-milan"
+    ],
+    "std-stadio-brianteo": [
+      "serie-a-ac-monza"
+    ],
     "std-stadio-diego-armando-maradona": [
       "serie-a-ssc-napoli"
     ],
     "std-stadio-ennio-tardini": [
       "serie-a-parma-calcio-1913"
-    ],
-    "std-arena-garibaldi-stadio-romeo-anconetani": [
-      "serie-a-pisa-sc"
     ],
     "std-mapei-stadium-citt-del-tricolore": [
       "serie-a-us-sassuolo-calcio"
@@ -8651,6 +8713,9 @@
     ],
     "std-stadio-friuli": [
       "serie-a-udinese-calcio"
+    ],
+    "std-stadio-pier-luigi-penzo": [
+      "serie-a-venezia-fc"
     ],
     "std-stade-raymond-kopa": [
       "ligue-1-angers-sco"
@@ -8663,6 +8728,9 @@
     ],
     "std-stade-oc-ane": [
       "ligue-1-le-havre-ac"
+    ],
+    "std-stade-marie-marvingt": [
+      "ligue-1-le-mans-fc"
     ],
     "std-stade-bollaert-delelis": [
       "ligue-1-rc-lens"
@@ -8679,14 +8747,8 @@
     "std-stade-v-lodrome": [
       "ligue-1-olympique-de-marseille"
     ],
-    "std-stade-saint-symphorien": [
-      "ligue-1-fc-metz"
-    ],
     "std-stade-louis-ii": [
       "ligue-1-as-monaco-fc"
-    ],
-    "std-stade-de-la-beaujoire": [
-      "ligue-1-fc-nantes"
     ],
     "std-allianz-riviera": [
       "ligue-1-ogc-nice"
@@ -8706,14 +8768,15 @@
     "std-stadium-de-toulouse": [
       "ligue-1-toulouse-fc"
     ],
-    "std-complexo-desportivo-fc-alverca": [
+    "std-stade-de-l-aube": [
+      "ligue-1-es-troyes-ac"
+    ],
+    "std-est-dio-do-fontelo": [
+      "primeira-liga-acad-mico-de-viseu-f-c",
       "primeira-liga-f-c-alverca"
     ],
     "std-est-dio-municipal-de-arouca": [
       "primeira-liga-f-c-arouca"
-    ],
-    "std-est-dio-do-cd-aves": [
-      "primeira-liga-avs-futebol-sad"
     ],
     "std-est-dio-da-luz": [
       "primeira-liga-s-l-benfica"
@@ -8736,6 +8799,9 @@
     "std-est-dio-cidade-de-barcelos": [
       "primeira-liga-gil-vicente-f-c"
     ],
+    "std-est-dio-do-mar-timo": [
+      "primeira-liga-c-s-mar-timo"
+    ],
     "std-parque-de-jogos-comendador-joaquim-de-almeida-freitas": [
       "primeira-liga-moreirense-f-c"
     ],
@@ -8754,17 +8820,20 @@
     "std-est-dio-jos-alvalade": [
       "primeira-liga-sporting-cp"
     ],
-    "std-est-dio-jo-o-cardoso": [
-      "primeira-liga-c-d-tondela"
-    ],
     "std-est-dio-d-afonso-henriques": [
       "primeira-liga-vit-ria-s-c"
+    ],
+    "std-ado-den-haag-stadium": [
+      "eredivisie-ado-den-haag"
     ],
     "std-johan-cruyff-arena": [
       "eredivisie-afc-ajax"
     ],
     "std-afas-stadion": [
       "eredivisie-az-alkmaar"
+    ],
+    "std-kooi-stadion": [
+      "eredivisie-sc-cambuur"
     ],
     "std-van-donge-de-roo-stadion": [
       "eredivisie-excelsior-rotterdam"
@@ -8783,12 +8852,6 @@
     ],
     "std-abe-lenstra-stadion": [
       "eredivisie-sc-heerenveen"
-    ],
-    "std-asito-stadion": [
-      "eredivisie-heracles-almelo"
-    ],
-    "std-rat-verlegh-stadion": [
-      "eredivisie-nac-breda"
     ],
     "std-goffertstadion": [
       "eredivisie-nec-nijmegen"
@@ -8811,42 +8874,48 @@
     "std-stadion-galgenwaard": [
       "eredivisie-fc-utrecht"
     ],
-    "std-kras-stadion": [
-      "eredivisie-fc-volendam"
+    "std-koning-willem-ii-stadion": [
+      "eredivisie-willem-ii-tilburg"
     ],
     "std-constant-vanden-stock-stadium": [
-      "pro-league-r-s-c-anderlecht"
+      "pro-league-rsc-anderlecht"
     ],
     "std-bosuilstadion": [
-      "pro-league-royal-antwerp-f-c"
+      "pro-league-royal-antwerp-fc"
+    ],
+    "std-freethiel-stadion": [
+      "pro-league-sk-beveren"
     ],
     "std-jan-breydel-stadium": [
-      "pro-league-cercle-brugge-k-s-v",
+      "pro-league-cercle-brugge-ksv",
       "pro-league-club-brugge-kv"
     ],
     "std-stade-du-pays-de-charleroi": [
-      "pro-league-royal-charleroi-s-c"
-    ],
-    "std-van-roystadion": [
-      "pro-league-f-c-v-dender-e-h"
+      "pro-league-royal-charleroi-sc"
     ],
     "std-cegeka-arena": [
-      "pro-league-k-r-c-genk"
+      "pro-league-krc-genk"
     ],
     "std-planet-group-arena": [
-      "pro-league-k-a-a-gent"
+      "pro-league-kaa-gent"
+    ],
+    "std-guldensporen-stadion": [
+      "pro-league-kv-kortrijk"
     ],
     "std-easi-arena": [
       "pro-league-raal-la-louvi-re"
     ],
+    "std-soevereinstadion": [
+      "pro-league-lommel-sk"
+    ],
     "std-achter-de-kazerne": [
-      "pro-league-k-v-mechelen"
+      "pro-league-kv-mechelen"
     ],
     "std-den-dreef": [
       "pro-league-oud-heverlee-leuven"
     ],
     "std-stayen": [
-      "pro-league-sint-truidense-v-v"
+      "pro-league-sint-truidense-vv"
     ],
     "std-stade-maurice-dufrasne": [
       "pro-league-standard-li-ge"
@@ -8855,10 +8924,10 @@
       "pro-league-royale-union-saint-gilloise"
     ],
     "std-het-kuipje": [
-      "pro-league-k-v-c-westerlo"
+      "pro-league-kvc-westerlo"
     ],
     "std-elindus-arena": [
-      "pro-league-s-v-zulte-waregem"
+      "pro-league-sv-zulte-waregem"
     ],
     "std-pittodrie-stadium": [
       "premiership-aberdeen-f-c"
@@ -8882,14 +8951,14 @@
     "std-rugby-park": [
       "premiership-kilmarnock-f-c"
     ],
-    "std-almondvale-stadium": [
-      "premiership-livingston-f-c"
-    ],
     "std-fir-park": [
       "premiership-motherwell-f-c"
     ],
     "std-ibrox-stadium": [
       "premiership-rangers-f-c"
+    ],
+    "std-mcdiarmid-park": [
+      "premiership-st-johnstone-f-c"
     ],
     "std-st-mirren-park": [
       "premiership-st-mirren-f-c"
@@ -8897,8 +8966,8 @@
     "std-alanya-oba-stadium": [
       "s-per-lig-alanyaspor"
     ],
-    "std-antalya-stadium": [
-      "s-per-lig-antalyaspor"
+    "std-diyarbak-r-stadium": [
+      "s-per-lig-amed-s-f-k"
     ],
     "std-ba-ak-ehir-fatih-terim-stadium": [
       "s-per-lig-i-stanbul-ba-ak-ehir-f-k"
@@ -8906,12 +8975,14 @@
     "std-be-ikta-stadium": [
       "s-per-lig-be-ikta-j-k"
     ],
-    "std-recep-tayyip-erdo-an-stadium": [
-      "s-per-lig-ey-pspor",
-      "s-per-lig-kas-mpa-a-s-k"
+    "std-orum-city-stadium": [
+      "s-per-lig-orum-f-k"
     ],
-    "std-atat-rk-olympic-stadium": [
-      "s-per-lig-fatih-karag-mr-k-s-k"
+    "std-kaz-m-karabekir-stadium": [
+      "s-per-lig-erzurumspor-f-k"
+    ],
+    "std-esenyurt-necmi-kad-o-lu-stadium": [
+      "s-per-lig-ey-pspor"
     ],
     "std-kr-saraco-lu-stadium": [
       "s-per-lig-fenerbah-e-s-k-football"
@@ -8928,8 +8999,8 @@
     "std-g-rsel-aksel-stadium": [
       "s-per-lig-g-ztepe-s-k"
     ],
-    "std-kadir-has-stadium": [
-      "s-per-lig-kayserispor"
+    "std-recep-tayyip-erdo-an-stadium": [
+      "s-per-lig-kas-mpa-a-s-k"
     ],
     "std-kocaeli-stadium": [
       "s-per-lig-kocaelispor"

@@ -34,11 +34,7 @@ jobs:
       - name: Validate football data
         run: |
           pip install opencc-python-reimplemented -q
-          python3 scripts/gen_football_catalog.py
-          python3 scripts/fetch-football-wiki.py
-          python3 scripts/fetch-football-wiki-facts.py
-          python3 scripts/generate_football_stadium_labels.py
-          python3 scripts/build-football-data.py
+          python3 scripts/build-football-data.py --validate-only
       - name: Build
         run: npm run build
         env:

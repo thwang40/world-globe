@@ -9,7 +9,7 @@
   {
     "stadium": "std-emirates-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 60704,
     "new": 60338,
     "wiki": "Emirates Stadium"
   },
@@ -107,7 +107,7 @@
   {
     "stadium": "std-brentford-community-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 17250,
     "new": 20000,
     "wiki": "Brentford Community Stadium"
   },
@@ -142,7 +142,7 @@
   {
     "stadium": "std-american-express-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 32176,
     "new": 31800,
     "wiki": "American Express Stadium"
   },
@@ -168,41 +168,6 @@
     "wiki": "American Express Stadium"
   },
   {
-    "stadium": "std-turf-moor",
-    "field": "opened",
-    "old": null,
-    "new": 1883,
-    "wiki": "Turf Moor"
-  },
-  {
-    "stadium": "std-turf-moor",
-    "field": "capacity",
-    "old": null,
-    "new": 22546,
-    "wiki": "Turf Moor"
-  },
-  {
-    "stadium": "std-turf-moor",
-    "field": "nameZh",
-    "old": "Turf Moor",
-    "new": "摩亞球場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-turf-moor",
-    "field": "cityZh",
-    "old": "Burnley",
-    "new": "伯恩利",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-turf-moor",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1883",
-    "wiki": "Turf Moor"
-  },
-  {
     "stadium": "std-stamford-bridge-stadium",
     "field": "opened",
     "old": null,
@@ -212,16 +177,9 @@
   {
     "stadium": "std-stamford-bridge-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 40044,
     "new": 41875,
     "wiki": "Stamford Bridge (stadium)"
-  },
-  {
-    "stadium": "std-stamford-bridge-stadium",
-    "field": "name",
-    "old": "Stamford Bridge",
-    "new": "Stamford Bridge (stadium)",
-    "wiki": "labels"
   },
   {
     "stadium": "std-stamford-bridge-stadium",
@@ -245,6 +203,34 @@
     "wiki": "Stamford Bridge (stadium)"
   },
   {
+    "stadium": "std-coventry-building-society-arena",
+    "field": "opened",
+    "old": null,
+    "new": 2005,
+    "wiki": "Coventry Building Society Arena"
+  },
+  {
+    "stadium": "std-coventry-building-society-arena",
+    "field": "nameZh",
+    "old": "Coventry Building Society Arena",
+    "new": "高雲地利建房合作社運動場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-coventry-building-society-arena",
+    "field": "cityZh",
+    "old": "Coventry",
+    "new": "考文垂",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-coventry-building-society-arena",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=2005",
+    "wiki": "Coventry Building Society Arena"
+  },
+  {
     "stadium": "std-selhurst-park",
     "field": "opened",
     "old": null,
@@ -254,7 +240,7 @@
   {
     "stadium": "std-selhurst-park",
     "field": "capacity",
-    "old": null,
+    "old": 25194,
     "new": 26255,
     "wiki": "Selhurst Park"
   },
@@ -281,13 +267,6 @@
   },
   {
     "stadium": "std-hill-dickinson-stadium",
-    "field": "capacity",
-    "old": null,
-    "new": 52769,
-    "wiki": "Hill Dickinson Stadium"
-  },
-  {
-    "stadium": "std-hill-dickinson-stadium",
     "field": "nameZh",
     "old": "Hill Dickinson Stadium",
     "new": "艾佛頓體育場",
@@ -310,7 +289,7 @@
   {
     "stadium": "std-craven-cottage",
     "field": "capacity",
-    "old": null,
+    "old": 28107,
     "new": 25700,
     "wiki": "Craven Cottage"
   },
@@ -336,6 +315,69 @@
     "wiki": "Craven Cottage"
   },
   {
+    "stadium": "std-mkm-stadium",
+    "field": "opened",
+    "old": null,
+    "new": 2002,
+    "wiki": "MKM Stadium"
+  },
+  {
+    "stadium": "std-mkm-stadium",
+    "field": "capacity",
+    "old": 24983,
+    "new": 25400,
+    "wiki": "MKM Stadium"
+  },
+  {
+    "stadium": "std-mkm-stadium",
+    "field": "nameZh",
+    "old": "MKM Stadium",
+    "new": "MKM球場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-mkm-stadium",
+    "field": "cityZh",
+    "old": "Kingston upon Hull",
+    "new": "赫爾",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-mkm-stadium",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=2002",
+    "wiki": "MKM Stadium"
+  },
+  {
+    "stadium": "std-portman-road",
+    "field": "opened",
+    "old": null,
+    "new": 1884,
+    "wiki": "Portman Road"
+  },
+  {
+    "stadium": "std-portman-road",
+    "field": "capacity",
+    "old": 30056,
+    "new": 30311,
+    "wiki": "Portman Road"
+  },
+  {
+    "stadium": "std-portman-road",
+    "field": "nameZh",
+    "old": "Portman Road",
+    "new": "樸文路球場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-portman-road",
+    "field": "cityZh",
+    "old": "Ipswich",
+    "new": "伊普斯威奇",
+    "wiki": "labels"
+  },
+  {
     "stadium": "std-elland-road",
     "field": "opened",
     "old": null,
@@ -345,7 +387,7 @@
   {
     "stadium": "std-elland-road",
     "field": "capacity",
-    "old": null,
+    "old": 37633,
     "new": 37890,
     "wiki": "Elland Road"
   },
@@ -408,7 +450,7 @@
   {
     "stadium": "std-etihad-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 61038,
     "new": 55017,
     "wiki": "Etihad Stadium"
   },
@@ -450,7 +492,7 @@
   {
     "stadium": "std-old-trafford",
     "field": "capacity",
-    "old": null,
+    "old": 74158,
     "new": 75731,
     "wiki": "Old Trafford"
   },
@@ -485,7 +527,7 @@
   {
     "stadium": "std-st-james-park",
     "field": "capacity",
-    "old": null,
+    "old": 52729,
     "new": 52305,
     "wiki": "St James' Park"
   },
@@ -513,7 +555,7 @@
   {
     "stadium": "std-city-ground",
     "field": "capacity",
-    "old": null,
+    "old": 31212,
     "new": 30404,
     "wiki": "City Ground"
   },
@@ -555,7 +597,7 @@
   {
     "stadium": "std-stadium-of-light",
     "field": "capacity",
-    "old": null,
+    "old": 48095,
     "new": 48339,
     "wiki": "Stadium of Light"
   },
@@ -582,13 +624,6 @@
   },
   {
     "stadium": "std-tottenham-hotspur-stadium",
-    "field": "capacity",
-    "old": null,
-    "new": 62850,
-    "wiki": "Tottenham Hotspur Stadium"
-  },
-  {
-    "stadium": "std-tottenham-hotspur-stadium",
     "field": "nameZh",
     "old": "Tottenham Hotspur Stadium",
     "new": "托特納姆熱刺球場",
@@ -596,80 +631,17 @@
   },
   {
     "stadium": "std-tottenham-hotspur-stadium",
+    "field": "city",
+    "old": "(Tottenham)}}",
+    "new": "London",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-tottenham-hotspur-stadium",
     "field": "cityZh",
-    "old": "London",
+    "old": "(Tottenham)}}",
     "new": "倫敦",
     "wiki": "labels"
-  },
-  {
-    "stadium": "std-london-stadium",
-    "field": "opened",
-    "old": null,
-    "new": 2012,
-    "wiki": "London Stadium"
-  },
-  {
-    "stadium": "std-london-stadium",
-    "field": "capacity",
-    "old": null,
-    "new": 62500,
-    "wiki": "London Stadium"
-  },
-  {
-    "stadium": "std-london-stadium",
-    "field": "nameZh",
-    "old": "London Stadium",
-    "new": "倫敦球場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-london-stadium",
-    "field": "cityZh",
-    "old": "London",
-    "new": "倫敦",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-london-stadium",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=2012",
-    "wiki": "London Stadium"
-  },
-  {
-    "stadium": "std-molineux-stadium",
-    "field": "opened",
-    "old": null,
-    "new": 1889,
-    "wiki": "Molineux Stadium"
-  },
-  {
-    "stadium": "std-molineux-stadium",
-    "field": "capacity",
-    "old": null,
-    "new": 30852,
-    "wiki": "Molineux Stadium"
-  },
-  {
-    "stadium": "std-molineux-stadium",
-    "field": "nameZh",
-    "old": "Molineux Stadium",
-    "new": "莫利紐球場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-molineux-stadium",
-    "field": "cityZh",
-    "old": "Wolverhampton",
-    "new": "伍爾弗漢普頓",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-molineux-stadium",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1889",
-    "wiki": "Molineux Stadium"
   },
   {
     "stadium": "std-mendizorrotza-stadium",
@@ -724,7 +696,7 @@
     "stadium": "std-san-mam-s-stadium",
     "field": "name",
     "old": "Estadio San Mamés",
-    "new": "San Mamés Stadium (2013)",
+    "new": "San Mamés Stadium",
     "wiki": "labels"
   },
   {
@@ -800,28 +772,21 @@
   {
     "stadium": "std-camp-nou",
     "field": "name",
-    "old": "Sant Joan Despí",
+    "old": "Spotify Camp Nou",
     "new": "Camp Nou",
     "wiki": "labels"
   },
   {
     "stadium": "std-camp-nou",
     "field": "nameZh",
-    "old": "Sant Joan Despí",
+    "old": "Spotify Camp Nou",
     "new": "諾坎普球場",
     "wiki": "labels"
   },
   {
     "stadium": "std-camp-nou",
-    "field": "city",
-    "old": "",
-    "new": "Barcelona",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-camp-nou",
     "field": "cityZh",
-    "old": "",
+    "old": "Barcelona",
     "new": "巴塞隆納",
     "wiki": "labels"
   },
@@ -842,7 +807,7 @@
   {
     "stadium": "std-bala-dos-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 24870,
     "new": 31000,
     "wiki": "Balaídos Stadium"
   },
@@ -873,6 +838,41 @@
     "old": "scrubbed",
     "new": "opened=1928",
     "wiki": "Balaídos Stadium"
+  },
+  {
+    "stadium": "std-estadio-riazor",
+    "field": "opened",
+    "old": null,
+    "new": 1944,
+    "wiki": "Estadio Riazor"
+  },
+  {
+    "stadium": "std-estadio-riazor",
+    "field": "capacity",
+    "old": null,
+    "new": 32490,
+    "wiki": "Estadio Riazor"
+  },
+  {
+    "stadium": "std-estadio-riazor",
+    "field": "name",
+    "old": "Estadio ABANCA-Riazor",
+    "new": "Estadio Riazor",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-estadio-riazor",
+    "field": "nameZh",
+    "old": "Estadio ABANCA-Riazor",
+    "new": "里亞索球場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-estadio-riazor",
+    "field": "cityZh",
+    "old": "A Coruña",
+    "new": "拉科魯尼亞",
+    "wiki": "labels"
   },
   {
     "stadium": "std-estadio-mart-nez-valero",
@@ -918,8 +918,15 @@
   },
   {
     "stadium": "std-rcde-stadium",
+    "field": "name",
+    "old": "Estadi Cornellà-El Prat",
+    "new": "RCDE Stadium",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-rcde-stadium",
     "field": "nameZh",
-    "old": "RCDE Stadium",
+    "old": "Estadi Cornellà-El Prat",
     "new": "RCDE球場",
     "wiki": "labels"
   },
@@ -938,129 +945,94 @@
     "wiki": "RCDE Stadium"
   },
   {
-    "stadium": "std-coliseum-stadium",
+    "stadium": "std-estadio-coliseum",
     "field": "opened",
     "old": null,
     "new": 1998,
-    "wiki": "Coliseum Stadium"
+    "wiki": "Estadio Coliseum"
   },
   {
-    "stadium": "std-coliseum-stadium",
+    "stadium": "std-estadio-coliseum",
     "field": "capacity",
     "old": null,
     "new": 16500,
-    "wiki": "Coliseum Stadium"
+    "wiki": "Estadio Coliseum"
   },
   {
-    "stadium": "std-coliseum-stadium",
+    "stadium": "std-estadio-coliseum",
     "field": "nameZh",
     "old": "Estadio Coliseum",
     "new": "體育館球場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-coliseum-stadium",
+    "stadium": "std-estadio-coliseum",
     "field": "cityZh",
     "old": "Getafe",
     "new": "赫塔費",
     "wiki": "labels"
   },
   {
-    "stadium": "std-estadi-montilivi",
-    "field": "opened",
-    "old": null,
-    "new": 1970,
-    "wiki": "Estadi Montilivi"
-  },
-  {
-    "stadium": "std-estadi-montilivi",
-    "field": "capacity",
-    "old": null,
-    "new": 14624,
-    "wiki": "Estadi Montilivi"
-  },
-  {
-    "stadium": "std-estadi-montilivi",
-    "field": "nameZh",
-    "old": "Estadio Municipal de Montilivi",
-    "new": "蒙蒂利維球場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-estadi-montilivi",
-    "field": "cityZh",
-    "old": "Girona",
-    "new": "赫羅納",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-estadi-montilivi",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1970",
-    "wiki": "Estadi Montilivi"
-  },
-  {
-    "stadium": "std-estadio-ciutat-de-val-ncia",
+    "stadium": "std-estadi-ciutat-de-val-ncia",
     "field": "opened",
     "old": null,
     "new": 1969,
-    "wiki": "Estadio Ciutat de València"
+    "wiki": "Estadi Ciutat de València"
   },
   {
-    "stadium": "std-estadio-ciutat-de-val-ncia",
+    "stadium": "std-estadi-ciutat-de-val-ncia",
     "field": "capacity",
     "old": null,
     "new": 26354,
-    "wiki": "Estadio Ciutat de València"
+    "wiki": "Estadi Ciutat de València"
   },
   {
-    "stadium": "std-estadio-ciutat-de-val-ncia",
+    "stadium": "std-estadi-ciutat-de-val-ncia",
     "field": "nameZh",
-    "old": "Estadio Ciutat de València",
+    "old": "Estadi Ciutat de València",
     "new": "巴倫西亞城市球場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-estadio-ciutat-de-val-ncia",
+    "stadium": "std-estadi-ciutat-de-val-ncia",
     "field": "cityZh",
     "old": "Valencia",
     "new": "瓦倫西亞",
     "wiki": "labels"
   },
   {
-    "stadium": "std-estadio-ciutat-de-val-ncia",
+    "stadium": "std-estadi-ciutat-de-val-ncia",
     "field": "intro",
     "old": "scrubbed",
     "new": "opened=1969",
-    "wiki": "Estadio Ciutat de València"
+    "wiki": "Estadi Ciutat de València"
   },
   {
-    "stadium": "std-estadi-mallorca-son-moix",
+    "stadium": "std-estadio-la-rosaleda",
     "field": "opened",
     "old": null,
-    "new": 1999,
-    "wiki": "Estadi Mallorca Son Moix"
+    "new": 1941,
+    "wiki": "Estadio La Rosaleda"
   },
   {
-    "stadium": "std-estadi-mallorca-son-moix",
+    "stadium": "std-estadio-la-rosaleda",
     "field": "capacity",
     "old": null,
-    "new": 23142,
-    "wiki": "Estadi Mallorca Son Moix"
+    "new": 30778,
+    "wiki": "Estadio La Rosaleda"
   },
   {
-    "stadium": "std-estadi-mallorca-son-moix",
+    "stadium": "std-estadio-la-rosaleda",
     "field": "nameZh",
-    "old": "Estadi Mallorca Son Moix",
-    "new": "馬略卡松莫什體育場",
+    "old": "Estadio La Rosaleda",
+    "new": "玫瑰園球場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-estadi-mallorca-son-moix",
+    "stadium": "std-estadio-la-rosaleda",
     "field": "cityZh",
-    "old": "Palma de Mallorca",
-    "new": "帕爾馬 (西班牙)",
+    "old": "Málaga",
+    "new": "馬拉加",
     "wiki": "labels"
   },
   {
@@ -1099,81 +1071,67 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-estadio-carlos-tartiere",
+    "stadium": "std-campos-de-sport-de-el-sardinero",
     "field": "opened",
     "old": null,
-    "new": 2000,
-    "wiki": "Estadio Carlos Tartiere"
+    "new": 1988,
+    "wiki": "Campos de Sport de El Sardinero"
   },
   {
-    "stadium": "std-estadio-carlos-tartiere",
+    "stadium": "std-campos-de-sport-de-el-sardinero",
     "field": "capacity",
     "old": null,
-    "new": 30500,
-    "wiki": "Estadio Carlos Tartiere"
+    "new": 23051,
+    "wiki": "Campos de Sport de El Sardinero"
   },
   {
-    "stadium": "std-estadio-carlos-tartiere",
-    "field": "nameZh",
-    "old": "Estadio Carlos Tartiere",
-    "new": "卡洛斯·塔爾蒂耶雷球場",
+    "stadium": "std-campos-de-sport-de-el-sardinero",
+    "field": "city",
+    "old": "Santander, Spain",
+    "new": "Santander",
     "wiki": "labels"
   },
   {
-    "stadium": "std-estadio-carlos-tartiere",
+    "stadium": "std-campos-de-sport-de-el-sardinero",
     "field": "cityZh",
-    "old": "Oviedo",
-    "new": "奧維耶多",
+    "old": "Santander, Spain",
+    "new": "桑坦德",
     "wiki": "labels"
   },
   {
-    "stadium": "std-estadio-carlos-tartiere",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=2000",
-    "wiki": "Estadio Carlos Tartiere"
-  },
-  {
-    "stadium": "std-campo-de-f-tbol-de-vallecas",
+    "stadium": "std-butarque-stadium",
     "field": "opened",
     "old": null,
-    "new": 1976,
-    "wiki": "Campo de Fútbol de Vallecas"
+    "new": 1998,
+    "wiki": "Butarque Stadium"
   },
   {
-    "stadium": "std-campo-de-f-tbol-de-vallecas",
+    "stadium": "std-butarque-stadium",
     "field": "capacity",
-    "old": null,
-    "new": 14708,
-    "wiki": "Campo de Fútbol de Vallecas"
+    "old": 14708,
+    "new": 11454,
+    "wiki": "Butarque Stadium"
   },
   {
-    "stadium": "std-campo-de-f-tbol-de-vallecas",
+    "stadium": "std-butarque-stadium",
     "field": "name",
-    "old": "El Campo de Fútbol de Vallecas",
-    "new": "Vallecas Stadium",
+    "old": "Estadio Ontime Butarque",
+    "new": "Butarque Stadium",
     "wiki": "labels"
   },
   {
-    "stadium": "std-campo-de-f-tbol-de-vallecas",
+    "stadium": "std-butarque-stadium",
     "field": "nameZh",
-    "old": "El Campo de Fútbol de Vallecas",
-    "new": "巴列卡斯球場",
+    "old": "Estadio Ontime Butarque",
+    "new": "布塔克爾市政球場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-campo-de-f-tbol-de-vallecas",
+    "stadium": "std-butarque-stadium",
     "field": "cityZh",
     "old": "Madrid",
     "new": "馬德里",
     "wiki": "labels"
-  },
-  {
-    "stadium": "std-campo-de-f-tbol-de-vallecas",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1976",
-    "wiki": "Campo de Fútbol de Vallecas"
   },
   {
     "stadium": "std-estadio-de-la-cartuja",
@@ -1192,14 +1150,14 @@
   {
     "stadium": "std-estadio-de-la-cartuja",
     "field": "name",
-    "old": "Estadio Olímpico de la Cartuja",
+    "old": "Estadio La Cartuja de Sevilla",
     "new": "Estadio de La Cartuja",
     "wiki": "labels"
   },
   {
     "stadium": "std-estadio-de-la-cartuja",
     "field": "nameZh",
-    "old": "Estadio Olímpico de la Cartuja",
+    "old": "Estadio La Cartuja de Sevilla",
     "new": "拉卡圖哈體育場",
     "wiki": "labels"
   },
@@ -1222,26 +1180,26 @@
     "field": "opened",
     "old": null,
     "new": 1947,
-    "wiki": "Bernabéu Stadium"
+    "wiki": "Bernabéu (stadium)"
   },
   {
     "stadium": "std-bernab-u-stadium",
     "field": "capacity",
     "old": null,
     "new": 83186,
-    "wiki": "Bernabéu Stadium"
+    "wiki": "Bernabéu (stadium)"
   },
   {
     "stadium": "std-bernab-u-stadium",
     "field": "name",
-    "old": "Bernabéu Stadium",
+    "old": "Bernabéu",
     "new": "Santiago Bernabéu Stadium",
     "wiki": "labels"
   },
   {
     "stadium": "std-bernab-u-stadium",
     "field": "nameZh",
-    "old": "Bernabéu Stadium",
+    "old": "Bernabéu",
     "new": "伯納烏球場",
     "wiki": "labels"
   },
@@ -1257,49 +1215,49 @@
     "field": "intro",
     "old": "scrubbed",
     "new": "opened=1947",
-    "wiki": "Bernabéu Stadium"
+    "wiki": "Bernabéu (stadium)"
   },
   {
-    "stadium": "std-reale-arena",
+    "stadium": "std-anoeta-stadium",
     "field": "opened",
     "old": null,
     "new": 1993,
-    "wiki": "Reale Arena"
+    "wiki": "Anoeta Stadium"
   },
   {
-    "stadium": "std-reale-arena",
+    "stadium": "std-anoeta-stadium",
     "field": "capacity",
     "old": null,
     "new": 42247,
-    "wiki": "Reale Arena"
+    "wiki": "Anoeta Stadium"
   },
   {
-    "stadium": "std-reale-arena",
+    "stadium": "std-anoeta-stadium",
     "field": "name",
     "old": "Reale Arena",
     "new": "Anoeta Stadium",
     "wiki": "labels"
   },
   {
-    "stadium": "std-reale-arena",
+    "stadium": "std-anoeta-stadium",
     "field": "nameZh",
     "old": "Reale Arena",
     "new": "阿諾埃塔體育場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-reale-arena",
+    "stadium": "std-anoeta-stadium",
     "field": "cityZh",
     "old": "San Sebastián",
     "new": "聖塞瓦斯蒂安",
     "wiki": "labels"
   },
   {
-    "stadium": "std-reale-arena",
+    "stadium": "std-anoeta-stadium",
     "field": "intro",
     "old": "scrubbed",
     "new": "opened=1993",
-    "wiki": "Reale Arena"
+    "wiki": "Anoeta Stadium"
   },
   {
     "stadium": "std-ram-n-s-nchez-pizju-n-stadium",
@@ -1526,6 +1484,27 @@
     "wiki": "labels"
   },
   {
+    "stadium": "std-waldstadion-an-der-kaiserlinde",
+    "field": "opened",
+    "old": null,
+    "new": 1983,
+    "wiki": "Waldstadion an der Kaiserlinde"
+  },
+  {
+    "stadium": "std-waldstadion-an-der-kaiserlinde",
+    "field": "nameZh",
+    "old": "Waldstadion an der Kaiserlinde",
+    "new": "帝王椴森林體育場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-waldstadion-an-der-kaiserlinde",
+    "field": "cityZh",
+    "old": "Spiesen-Elversberg",
+    "new": "施皮森-埃爾弗斯貝格",
+    "wiki": "labels"
+  },
+  {
     "stadium": "std-waldstadion-frankfurt",
     "field": "opened",
     "old": null,
@@ -1603,41 +1582,6 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-voith-arena",
-    "field": "opened",
-    "old": null,
-    "new": 1972,
-    "wiki": "Voith-Arena"
-  },
-  {
-    "stadium": "std-voith-arena",
-    "field": "capacity",
-    "old": 15000,
-    "new": 10001,
-    "wiki": "Voith-Arena"
-  },
-  {
-    "stadium": "std-voith-arena",
-    "field": "nameZh",
-    "old": "Voith-Arena",
-    "new": "福伊特競技場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-voith-arena",
-    "field": "cityZh",
-    "old": "Heidenheim an der Brenz",
-    "new": "海登海姆",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-voith-arena",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1972",
-    "wiki": "Voith-Arena"
-  },
-  {
     "stadium": "std-rhein-neckar-arena",
     "field": "opened",
     "old": null,
@@ -1713,13 +1657,6 @@
     "old": 47800,
     "new": 42000,
     "wiki": "Red Bull Arena (Leipzig)"
-  },
-  {
-    "stadium": "std-red-bull-arena-leipzig",
-    "field": "name",
-    "old": "Red Bull Arena",
-    "new": "Red Bull Arena (Leipzig)",
-    "wiki": "labels"
   },
   {
     "stadium": "std-red-bull-arena-leipzig",
@@ -1850,7 +1787,7 @@
   {
     "stadium": "std-allianz-arena",
     "field": "capacity",
-    "old": 75024,
+    "old": 75000,
     "new": 66000,
     "wiki": "Allianz Arena"
   },
@@ -1876,25 +1813,67 @@
     "wiki": "Allianz Arena"
   },
   {
-    "stadium": "std-millerntor-stadion",
+    "stadium": "std-home-deluxe-arena",
     "field": "opened",
     "old": null,
-    "new": 1963,
-    "wiki": "Millerntor-Stadion"
+    "new": 2008,
+    "wiki": "Home Deluxe Arena"
   },
   {
-    "stadium": "std-millerntor-stadion",
+    "stadium": "std-home-deluxe-arena",
     "field": "nameZh",
-    "old": "Millerntor-Stadion",
-    "new": "米勒門體育場",
+    "old": "Home Deluxe Arena",
+    "new": "豪華家競技場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-millerntor-stadion",
+    "stadium": "std-home-deluxe-arena",
     "field": "cityZh",
-    "old": "Hamburg",
-    "new": "漢堡",
+    "old": "Paderborn",
+    "new": "帕德博恩",
     "wiki": "labels"
+  },
+  {
+    "stadium": "std-home-deluxe-arena",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=2008",
+    "wiki": "Home Deluxe Arena"
+  },
+  {
+    "stadium": "std-arena-aufschalke",
+    "field": "opened",
+    "old": null,
+    "new": 2001,
+    "wiki": "Arena AufSchalke"
+  },
+  {
+    "stadium": "std-arena-aufschalke",
+    "field": "name",
+    "old": "Veltins-Arena",
+    "new": "Arena AufSchalke",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-arena-aufschalke",
+    "field": "nameZh",
+    "old": "Veltins-Arena",
+    "new": "費爾廷斯競技場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-arena-aufschalke",
+    "field": "cityZh",
+    "old": "Gelsenkirchen",
+    "new": "蓋爾森基興",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-arena-aufschalke",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=2001",
+    "wiki": "Arena AufSchalke"
   },
   {
     "stadium": "std-mhparena",
@@ -1918,67 +1897,39 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-volkswagen-arena",
-    "field": "opened",
-    "old": null,
-    "new": 2002,
-    "wiki": "Volkswagen Arena"
-  },
-  {
-    "stadium": "std-volkswagen-arena",
-    "field": "nameZh",
-    "old": "Volkswagen Arena",
-    "new": "大眾汽車競技場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-volkswagen-arena",
-    "field": "cityZh",
-    "old": "Wolfsburg",
-    "new": "沃爾夫斯堡",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-volkswagen-arena",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=2002",
-    "wiki": "Volkswagen Arena"
-  },
-  {
-    "stadium": "std-stadio-atleti-azzurri-d-italia",
+    "stadium": "std-stadio-di-bergamo",
     "field": "opened",
     "old": null,
     "new": 1928,
-    "wiki": "Stadio Atleti Azzurri d'Italia"
+    "wiki": "Stadio di Bergamo"
   },
   {
-    "stadium": "std-stadio-atleti-azzurri-d-italia",
+    "stadium": "std-stadio-di-bergamo",
     "field": "capacity",
-    "old": null,
+    "old": 23439,
     "new": 24950,
-    "wiki": "Stadio Atleti Azzurri d'Italia"
+    "wiki": "Stadio di Bergamo"
   },
   {
-    "stadium": "std-stadio-atleti-azzurri-d-italia",
+    "stadium": "std-stadio-di-bergamo",
     "field": "nameZh",
-    "old": "Stadio di Bergamo",
+    "old": "New Balance Arena",
     "new": "貝加莫體育場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-stadio-atleti-azzurri-d-italia",
+    "stadium": "std-stadio-di-bergamo",
     "field": "cityZh",
     "old": "Bergamo",
     "new": "貝加莫",
     "wiki": "labels"
   },
   {
-    "stadium": "std-stadio-atleti-azzurri-d-italia",
+    "stadium": "std-stadio-di-bergamo",
     "field": "intro",
     "old": "scrubbed",
     "new": "opened=1928",
-    "wiki": "Stadio Atleti Azzurri d'Italia"
+    "wiki": "Stadio di Bergamo"
   },
   {
     "stadium": "std-stadio-renato-dall-ara",
@@ -1990,7 +1941,7 @@
   {
     "stadium": "std-stadio-renato-dall-ara",
     "field": "capacity",
-    "old": null,
+    "old": 38279,
     "new": 36462,
     "wiki": "Stadio Renato Dall'Ara"
   },
@@ -2013,13 +1964,6 @@
     "field": "opened",
     "old": null,
     "new": 2017,
-    "wiki": "Unipol Domus"
-  },
-  {
-    "stadium": "std-unipol-domus",
-    "field": "capacity",
-    "old": null,
-    "new": 16416,
     "wiki": "Unipol Domus"
   },
   {
@@ -2052,13 +1996,6 @@
   },
   {
     "stadium": "std-stadio-giuseppe-sinigaglia",
-    "field": "capacity",
-    "old": null,
-    "new": 13602,
-    "wiki": "Stadio Giuseppe Sinigaglia"
-  },
-  {
-    "stadium": "std-stadio-giuseppe-sinigaglia",
     "field": "nameZh",
     "old": "Stadio Giuseppe Sinigaglia",
     "new": "朱塞佩·西尼加利亞球場",
@@ -2072,34 +2009,6 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-stadio-giovanni-zini",
-    "field": "opened",
-    "old": null,
-    "new": 1919,
-    "wiki": "Stadio Giovanni Zini"
-  },
-  {
-    "stadium": "std-stadio-giovanni-zini",
-    "field": "capacity",
-    "old": null,
-    "new": 15191,
-    "wiki": "Stadio Giovanni Zini"
-  },
-  {
-    "stadium": "std-stadio-giovanni-zini",
-    "field": "cityZh",
-    "old": "Cremona",
-    "new": "克雷莫納",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stadio-giovanni-zini",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1919",
-    "wiki": "Stadio Giovanni Zini"
-  },
-  {
     "stadium": "std-stadio-artemio-franchi",
     "field": "opened",
     "old": null,
@@ -2109,7 +2018,7 @@
   {
     "stadium": "std-stadio-artemio-franchi",
     "field": "capacity",
-    "old": null,
+    "old": 43118,
     "new": 43325,
     "wiki": "Stadio Artemio Franchi"
   },
@@ -2128,17 +2037,38 @@
     "wiki": "labels"
   },
   {
+    "stadium": "std-stadio-benito-stirpe",
+    "field": "opened",
+    "old": null,
+    "new": 2017,
+    "wiki": "Stadio Benito Stirpe"
+  },
+  {
+    "stadium": "std-stadio-benito-stirpe",
+    "field": "nameZh",
+    "old": "Stadio Benito Stirpe",
+    "new": "貝尼託·斯蒂爾佩球場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stadio-benito-stirpe",
+    "field": "cityZh",
+    "old": "Frosinone",
+    "new": "弗羅西諾內",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stadio-benito-stirpe",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=2017",
+    "wiki": "Stadio Benito Stirpe"
+  },
+  {
     "stadium": "std-stadio-luigi-ferraris",
     "field": "opened",
     "old": null,
     "new": 1911,
-    "wiki": "Stadio Luigi Ferraris"
-  },
-  {
-    "stadium": "std-stadio-luigi-ferraris",
-    "field": "capacity",
-    "old": null,
-    "new": 33205,
     "wiki": "Stadio Luigi Ferraris"
   },
   {
@@ -2156,56 +2086,35 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-stadio-marcantonio-bentegodi",
-    "field": "opened",
-    "old": null,
-    "new": 1963,
-    "wiki": "Stadio Marcantonio Bentegodi"
-  },
-  {
-    "stadium": "std-stadio-marcantonio-bentegodi",
-    "field": "capacity",
-    "old": null,
-    "new": 31045,
-    "wiki": "Stadio Marcantonio Bentegodi"
-  },
-  {
-    "stadium": "std-stadio-marcantonio-bentegodi",
-    "field": "nameZh",
-    "old": "Stadio Marcantonio Bentegodi",
-    "new": "本特戈蒂體育場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stadio-marcantonio-bentegodi",
-    "field": "cityZh",
-    "old": "Verona",
-    "new": "維羅納",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-san-siro",
+    "stadium": "std-stadio-giuseppe-meazza",
     "field": "opened",
     "old": null,
     "new": 1926,
-    "wiki": "San Siro"
+    "wiki": "Stadio Giuseppe Meazza"
   },
   {
-    "stadium": "std-san-siro",
+    "stadium": "std-stadio-giuseppe-meazza",
     "field": "capacity",
-    "old": null,
+    "old": 75710,
     "new": 75817,
-    "wiki": "San Siro"
+    "wiki": "Stadio Giuseppe Meazza"
   },
   {
-    "stadium": "std-san-siro",
-    "field": "nameZh",
-    "old": "San Siro",
-    "new": "聖西羅球場",
+    "stadium": "std-stadio-giuseppe-meazza",
+    "field": "name",
+    "old": "Stadio Giuseppe Meazza",
+    "new": "San Siro",
     "wiki": "labels"
   },
   {
-    "stadium": "std-san-siro",
+    "stadium": "std-stadio-giuseppe-meazza",
+    "field": "nameZh",
+    "old": "Stadio Giuseppe Meazza",
+    "new": "聖西路球場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stadio-giuseppe-meazza",
     "field": "cityZh",
     "old": "Milan",
     "new": "米蘭",
@@ -2221,7 +2130,7 @@
   {
     "stadium": "std-juventus-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 41507,
     "new": 41700,
     "wiki": "Juventus Stadium"
   },
@@ -2262,13 +2171,6 @@
   },
   {
     "stadium": "std-stadio-olimpico",
-    "field": "capacity",
-    "old": null,
-    "new": 70634,
-    "wiki": "Stadio Olimpico"
-  },
-  {
-    "stadium": "std-stadio-olimpico",
     "field": "nameZh",
     "old": "Stadio Olimpico",
     "new": "羅馬奧林匹克體育場",
@@ -2291,7 +2193,7 @@
   {
     "stadium": "std-stadio-via-del-mare",
     "field": "capacity",
-    "old": null,
+    "old": 30354,
     "new": 31461,
     "wiki": "Stadio Via del mare"
   },
@@ -2324,6 +2226,69 @@
     "wiki": "Stadio Via del mare"
   },
   {
+    "stadium": "std-san-siro",
+    "field": "opened",
+    "old": null,
+    "new": 1926,
+    "wiki": "San Siro"
+  },
+  {
+    "stadium": "std-san-siro",
+    "field": "capacity",
+    "old": 75710,
+    "new": 75817,
+    "wiki": "San Siro"
+  },
+  {
+    "stadium": "std-san-siro",
+    "field": "nameZh",
+    "old": "San Siro",
+    "new": "聖西羅球場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-san-siro",
+    "field": "cityZh",
+    "old": "Milan",
+    "new": "米蘭",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stadio-brianteo",
+    "field": "opened",
+    "old": null,
+    "new": 1988,
+    "wiki": "Stadio Brianteo"
+  },
+  {
+    "stadium": "std-stadio-brianteo",
+    "field": "capacity",
+    "old": 17102,
+    "new": 15039,
+    "wiki": "Stadio Brianteo"
+  },
+  {
+    "stadium": "std-stadio-brianteo",
+    "field": "nameZh",
+    "old": "Stadio Brianteo",
+    "new": "布里安特奧球場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stadio-brianteo",
+    "field": "cityZh",
+    "old": "Monza",
+    "new": "蒙扎",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stadio-brianteo",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=1988",
+    "wiki": "Stadio Brianteo"
+  },
+  {
     "stadium": "std-stadio-diego-armando-maradona",
     "field": "opened",
     "old": null,
@@ -2333,7 +2298,7 @@
   {
     "stadium": "std-stadio-diego-armando-maradona",
     "field": "capacity",
-    "old": null,
+    "old": 54732,
     "new": 76000,
     "wiki": "Stadio Diego Armando Maradona"
   },
@@ -2367,13 +2332,6 @@
   },
   {
     "stadium": "std-stadio-ennio-tardini",
-    "field": "capacity",
-    "old": null,
-    "new": 22352,
-    "wiki": "Stadio Ennio Tardini"
-  },
-  {
-    "stadium": "std-stadio-ennio-tardini",
     "field": "nameZh",
     "old": "Stadio Ennio Tardini",
     "new": "泰甸尼球場",
@@ -2394,41 +2352,6 @@
     "wiki": "Stadio Ennio Tardini"
   },
   {
-    "stadium": "std-arena-garibaldi-stadio-romeo-anconetani",
-    "field": "opened",
-    "old": null,
-    "new": 1919,
-    "wiki": "Arena Garibaldi – Stadio Romeo Anconetani"
-  },
-  {
-    "stadium": "std-arena-garibaldi-stadio-romeo-anconetani",
-    "field": "capacity",
-    "old": null,
-    "new": 10442,
-    "wiki": "Arena Garibaldi – Stadio Romeo Anconetani"
-  },
-  {
-    "stadium": "std-arena-garibaldi-stadio-romeo-anconetani",
-    "field": "name",
-    "old": "Cetilar Arena",
-    "new": "Arena Garibaldi – Stadio Romeo Anconetani",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-arena-garibaldi-stadio-romeo-anconetani",
-    "field": "nameZh",
-    "old": "Cetilar Arena",
-    "new": "Arena Garibaldi – Stadio Romeo Anconetani",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-arena-garibaldi-stadio-romeo-anconetani",
-    "field": "cityZh",
-    "old": "Pisa",
-    "new": "比薩",
-    "wiki": "labels"
-  },
-  {
     "stadium": "std-mapei-stadium-citt-del-tricolore",
     "field": "opened",
     "old": null,
@@ -2438,7 +2361,7 @@
   {
     "stadium": "std-mapei-stadium-citt-del-tricolore",
     "field": "capacity",
-    "old": null,
+    "old": 21515,
     "new": 21525,
     "wiki": "Mapei Stadium – Città del Tricolore"
   },
@@ -2452,8 +2375,8 @@
   {
     "stadium": "std-mapei-stadium-citt-del-tricolore",
     "field": "cityZh",
-    "old": "Sassuolo",
-    "new": "薩索洛",
+    "old": "Reggio Emilia",
+    "new": "雷焦艾米利亞",
     "wiki": "labels"
   },
   {
@@ -2466,7 +2389,7 @@
   {
     "stadium": "std-stadio-olimpico-grande-torino",
     "field": "capacity",
-    "old": null,
+    "old": 28177,
     "new": 27958,
     "wiki": "Stadio Olimpico Grande Torino"
   },
@@ -2501,7 +2424,7 @@
   {
     "stadium": "std-stadio-friuli",
     "field": "capacity",
-    "old": null,
+    "old": 25132,
     "new": 25312,
     "wiki": "Stadio Friuli"
   },
@@ -2527,17 +2450,45 @@
     "wiki": "Stadio Friuli"
   },
   {
+    "stadium": "std-stadio-pier-luigi-penzo",
+    "field": "opened",
+    "old": null,
+    "new": 1913,
+    "wiki": "Stadio Pier Luigi Penzo"
+  },
+  {
+    "stadium": "std-stadio-pier-luigi-penzo",
+    "field": "capacity",
+    "old": 12048,
+    "new": 10500,
+    "wiki": "Stadio Pier Luigi Penzo"
+  },
+  {
+    "stadium": "std-stadio-pier-luigi-penzo",
+    "field": "nameZh",
+    "old": "Stadio Pier Luigi Penzo",
+    "new": "皮埃爾·路易吉·彭佐球場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stadio-pier-luigi-penzo",
+    "field": "cityZh",
+    "old": "Venice",
+    "new": "威尼斯",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stadio-pier-luigi-penzo",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=1913",
+    "wiki": "Stadio Pier Luigi Penzo"
+  },
+  {
     "stadium": "std-stade-raymond-kopa",
     "field": "opened",
     "old": null,
     "new": 1912,
-    "wiki": "Stade Raymond Kopa"
-  },
-  {
-    "stadium": "std-stade-raymond-kopa",
-    "field": "capacity",
-    "old": 18752,
-    "new": 18000,
     "wiki": "Stade Raymond Kopa"
   },
   {
@@ -2566,13 +2517,6 @@
     "field": "opened",
     "old": null,
     "new": 1918,
-    "wiki": "Stade Abbé Deschamps"
-  },
-  {
-    "stadium": "std-stade-abb-deschamps",
-    "field": "capacity",
-    "old": 21379,
-    "new": 18541,
     "wiki": "Stade Abbé Deschamps"
   },
   {
@@ -2613,7 +2557,7 @@
   {
     "stadium": "std-stade-francis-le-bl",
     "field": "capacity",
-    "old": 15931,
+    "old": 15220,
     "new": 15097,
     "wiki": "Stade Francis-Le Blé"
   },
@@ -2647,8 +2591,22 @@
   },
   {
     "stadium": "std-stade-oc-ane",
+    "field": "capacity",
+    "old": 25181,
+    "new": 25178,
+    "wiki": "Stade Océane"
+  },
+  {
+    "stadium": "std-stade-oc-ane",
+    "field": "name",
+    "old": "Stade CMA CGM Océane",
+    "new": "Stade Océane",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stade-oc-ane",
     "field": "nameZh",
-    "old": "Stade Océane",
+    "old": "Stade CMA CGM Océane",
     "new": "海洋球場",
     "wiki": "labels"
   },
@@ -2667,6 +2625,27 @@
     "wiki": "Stade Océane"
   },
   {
+    "stadium": "std-stade-marie-marvingt",
+    "field": "opened",
+    "old": null,
+    "new": 2011,
+    "wiki": "Stade Marie-Marvingt"
+  },
+  {
+    "stadium": "std-stade-marie-marvingt",
+    "field": "capacity",
+    "old": 25064,
+    "new": 25000,
+    "wiki": "Stade Marie-Marvingt"
+  },
+  {
+    "stadium": "std-stade-marie-marvingt",
+    "field": "cityZh",
+    "old": "Le Mans",
+    "new": "勒芒",
+    "wiki": "labels"
+  },
+  {
     "stadium": "std-stade-bollaert-delelis",
     "field": "opened",
     "old": null,
@@ -2676,7 +2655,7 @@
   {
     "stadium": "std-stade-bollaert-delelis",
     "field": "capacity",
-    "old": 37705,
+    "old": 38223,
     "new": 38058,
     "wiki": "Stade Bollaert-Delelis"
   },
@@ -2717,8 +2696,15 @@
   },
   {
     "stadium": "std-stade-pierre-mauroy",
+    "field": "name",
+    "old": "Decathlon Arena – Stade Pierre-Mauroy",
+    "new": "Stade Pierre-Mauroy",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stade-pierre-mauroy",
     "field": "nameZh",
-    "old": "Stade Pierre-Mauroy",
+    "old": "Decathlon Arena – Stade Pierre-Mauroy",
     "new": "皮埃爾·莫魯瓦球場",
     "wiki": "labels"
   },
@@ -2746,7 +2732,7 @@
   {
     "stadium": "std-stade-du-moustoir",
     "field": "capacity",
-    "old": 18890,
+    "old": 18110,
     "new": 18500,
     "wiki": "Stade du Moustoir"
   },
@@ -2801,8 +2787,15 @@
   },
   {
     "stadium": "std-stade-v-lodrome",
+    "field": "name",
+    "old": "CEPAC Vélodrome",
+    "new": "Stade Vélodrome",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stade-v-lodrome",
     "field": "nameZh",
-    "old": "Stade Vélodrome",
+    "old": "CEPAC Vélodrome",
     "new": "韋洛德羅姆球場",
     "wiki": "labels"
   },
@@ -2821,45 +2814,17 @@
     "wiki": "Stade Vélodrome"
   },
   {
-    "stadium": "std-stade-saint-symphorien",
-    "field": "opened",
-    "old": null,
-    "new": 1923,
-    "wiki": "Stade Saint-Symphorien"
-  },
-  {
-    "stadium": "std-stade-saint-symphorien",
-    "field": "capacity",
-    "old": 28786,
-    "new": 26671,
-    "wiki": "Stade Saint-Symphorien"
-  },
-  {
-    "stadium": "std-stade-saint-symphorien",
-    "field": "nameZh",
-    "old": "Stade Saint-Symphorien",
-    "new": "聖桑福裡安球場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stade-saint-symphorien",
-    "field": "cityZh",
-    "old": "Longeville-lès-Metz",
-    "new": "隆日維萊萊梅斯",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stade-saint-symphorien",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1923",
-    "wiki": "Stade Saint-Symphorien"
-  },
-  {
     "stadium": "std-stade-louis-ii",
     "field": "opened",
     "old": null,
     "new": 1985,
+    "wiki": "Stade Louis II"
+  },
+  {
+    "stadium": "std-stade-louis-ii",
+    "field": "capacity",
+    "old": 16360,
+    "new": 18523,
     "wiki": "Stade Louis II"
   },
   {
@@ -2884,52 +2849,10 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-stade-de-la-beaujoire",
-    "field": "opened",
-    "old": null,
-    "new": 1984,
-    "wiki": "Stade de la Beaujoire"
-  },
-  {
-    "stadium": "std-stade-de-la-beaujoire",
-    "field": "capacity",
-    "old": 35322,
-    "new": 35318,
-    "wiki": "Stade de la Beaujoire"
-  },
-  {
-    "stadium": "std-stade-de-la-beaujoire",
-    "field": "nameZh",
-    "old": "Stade de la Beaujoire",
-    "new": "博茹瓦爾球場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stade-de-la-beaujoire",
-    "field": "cityZh",
-    "old": "Nantes",
-    "new": "南特",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stade-de-la-beaujoire",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1984",
-    "wiki": "Stade de la Beaujoire"
-  },
-  {
     "stadium": "std-allianz-riviera",
     "field": "opened",
     "old": null,
     "new": 2013,
-    "wiki": "Allianz Riviera"
-  },
-  {
-    "stadium": "std-allianz-riviera",
-    "field": "capacity",
-    "old": 35624,
-    "new": 36178,
     "wiki": "Allianz Riviera"
   },
   {
@@ -2959,20 +2882,6 @@
     "old": null,
     "new": 1925,
     "wiki": "Stade Jean-Bouin (Paris)"
-  },
-  {
-    "stadium": "std-stade-jean-bouin-paris",
-    "field": "name",
-    "old": "Stade Jean-Bouin",
-    "new": "Stade Jean-Bouin (Paris)",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-stade-jean-bouin-paris",
-    "field": "nameZh",
-    "old": "Stade Jean-Bouin",
-    "new": "Stade Jean-Bouin (Paris)",
-    "wiki": "labels"
   },
   {
     "stadium": "std-stade-jean-bouin-paris",
@@ -3054,7 +2963,7 @@
   {
     "stadium": "std-stade-de-la-meinau",
     "field": "capacity",
-    "old": 29230,
+    "old": 32000,
     "new": 26109,
     "wiki": "Stade de la Meinau"
   },
@@ -3094,31 +3003,73 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-complexo-desportivo-fc-alverca",
+    "stadium": "std-stade-de-l-aube",
     "field": "opened",
     "old": null,
-    "new": 2023,
-    "wiki": "manual"
+    "new": 1925,
+    "wiki": "Stade de l'Aube"
   },
   {
-    "stadium": "std-complexo-desportivo-fc-alverca",
+    "stadium": "std-stade-de-l-aube",
+    "field": "capacity",
+    "old": 21877,
+    "new": 20400,
+    "wiki": "Stade de l'Aube"
+  },
+  {
+    "stadium": "std-stade-de-l-aube",
     "field": "nameZh",
-    "old": "Complexo Desportivo FC Alverca",
-    "new": "阿爾韋卡足球綜合設施",
+    "old": "Stade de l'Aube",
+    "new": "奧布球場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-complexo-desportivo-fc-alverca",
+    "stadium": "std-stade-de-l-aube",
+    "field": "cityZh",
+    "old": "Troyes",
+    "new": "特魯瓦",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-stade-de-l-aube",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=1925",
+    "wiki": "Stade de l'Aube"
+  },
+  {
+    "stadium": "std-est-dio-do-fontelo",
+    "field": "opened",
+    "old": null,
+    "new": 1928,
+    "wiki": "Estádio do Fontelo"
+  },
+  {
+    "stadium": "std-est-dio-do-fontelo",
+    "field": "name",
+    "old": "Estádio Municipal do Fontelo",
+    "new": "Estádio do Fontelo",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-est-dio-do-fontelo",
+    "field": "nameZh",
+    "old": "Estádio Municipal do Fontelo",
+    "new": "Estádio do Fontelo",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-est-dio-do-fontelo",
     "field": "city",
     "old": "",
-    "new": "Alverca do Ribatejo",
+    "new": "Viseu",
     "wiki": "labels"
   },
   {
-    "stadium": "std-complexo-desportivo-fc-alverca",
+    "stadium": "std-est-dio-do-fontelo",
     "field": "cityZh",
     "old": "",
-    "new": "阿爾韋卡",
+    "new": "維塞烏",
     "wiki": "labels"
   },
   {
@@ -3155,41 +3106,6 @@
     "old": "scrubbed",
     "new": "opened=2006",
     "wiki": "Estádio Municipal de Arouca"
-  },
-  {
-    "stadium": "std-est-dio-do-cd-aves",
-    "field": "opened",
-    "old": null,
-    "new": 1981,
-    "wiki": "Estádio do CD Aves"
-  },
-  {
-    "stadium": "std-est-dio-do-cd-aves",
-    "field": "name",
-    "old": "Estádio do Clube Desportivo das Aves",
-    "new": "Estádio do CD Aves",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-est-dio-do-cd-aves",
-    "field": "nameZh",
-    "old": "Estádio do Clube Desportivo das Aves",
-    "new": "Estádio do CD Aves",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-est-dio-do-cd-aves",
-    "field": "city",
-    "old": "",
-    "new": "Vila das Aves",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-est-dio-do-cd-aves",
-    "field": "cityZh",
-    "old": "",
-    "new": "阿維斯",
-    "wiki": "labels"
   },
   {
     "stadium": "std-est-dio-da-luz",
@@ -3388,6 +3304,34 @@
     "wiki": "labels"
   },
   {
+    "stadium": "std-est-dio-do-mar-timo",
+    "field": "opened",
+    "old": null,
+    "new": 1957,
+    "wiki": "Estádio do Marítimo"
+  },
+  {
+    "stadium": "std-est-dio-do-mar-timo",
+    "field": "city",
+    "old": "",
+    "new": "Funchal",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-est-dio-do-mar-timo",
+    "field": "cityZh",
+    "old": "",
+    "new": "豐沙爾",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-est-dio-do-mar-timo",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=1957",
+    "wiki": "Estádio do Marítimo"
+  },
+  {
     "stadium": "std-parque-de-jogos-comendador-joaquim-de-almeida-freitas",
     "field": "opened",
     "old": null,
@@ -3515,13 +3459,6 @@
   },
   {
     "stadium": "std-est-dio-de-s-o-miguel-ponta-delgada",
-    "field": "name",
-    "old": "Estádio de São Miguel",
-    "new": "Estádio de São Miguel (Ponta Delgada)",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-est-dio-de-s-o-miguel-ponta-delgada",
     "field": "nameZh",
     "old": "Estádio de São Miguel",
     "new": "聖米格爾球場 (蓬塔德爾加達)",
@@ -3570,34 +3507,6 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-est-dio-jo-o-cardoso",
-    "field": "opened",
-    "old": null,
-    "new": 2008,
-    "wiki": "Estádio João Cardoso"
-  },
-  {
-    "stadium": "std-est-dio-jo-o-cardoso",
-    "field": "city",
-    "old": "",
-    "new": "Tondela",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-est-dio-jo-o-cardoso",
-    "field": "cityZh",
-    "old": "",
-    "new": "通德拉",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-est-dio-jo-o-cardoso",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=2008",
-    "wiki": "Estádio João Cardoso"
-  },
-  {
     "stadium": "std-est-dio-d-afonso-henriques",
     "field": "opened",
     "old": null,
@@ -3623,6 +3532,34 @@
     "field": "cityZh",
     "old": "",
     "new": "吉馬朗伊什",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-ado-den-haag-stadium",
+    "field": "opened",
+    "old": null,
+    "new": 2007,
+    "wiki": "ADO Den Haag Stadium"
+  },
+  {
+    "stadium": "std-ado-den-haag-stadium",
+    "field": "name",
+    "old": "Werktalent Stadion",
+    "new": "ADO Den Haag Stadium",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-ado-den-haag-stadium",
+    "field": "nameZh",
+    "old": "Werktalent Stadion",
+    "new": "海牙體育場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-ado-den-haag-stadium",
+    "field": "cityZh",
+    "old": "The Hague",
+    "new": "海牙",
     "wiki": "labels"
   },
   {
@@ -3686,6 +3623,13 @@
     "field": "cityZh",
     "old": "Alkmaar",
     "new": "阿爾克馬爾",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-kooi-stadion",
+    "field": "cityZh",
+    "old": "Leeuwarden",
+    "new": "呂伐登",
     "wiki": "labels"
   },
   {
@@ -3761,7 +3705,7 @@
   {
     "stadium": "std-fortuna-sittard-stadion",
     "field": "capacity",
-    "old": 10300,
+    "old": 12000,
     "new": 12500,
     "wiki": "Fortuna Sittard Stadion"
   },
@@ -3844,13 +3788,6 @@
   },
   {
     "stadium": "std-abe-lenstra-stadion",
-    "field": "capacity",
-    "old": 27224,
-    "new": 26100,
-    "wiki": "Abe Lenstra Stadion"
-  },
-  {
-    "stadium": "std-abe-lenstra-stadion",
     "field": "nameZh",
     "old": "Abe Lenstra Stadion",
     "new": "阿貝倫斯特拉體育場",
@@ -3871,45 +3808,17 @@
     "wiki": "Abe Lenstra Stadion"
   },
   {
-    "stadium": "std-asito-stadion",
-    "field": "opened",
-    "old": null,
-    "new": 1999,
-    "wiki": "Asito Stadion"
-  },
-  {
-    "stadium": "std-asito-stadion",
-    "field": "nameZh",
-    "old": "Asito Stadion",
-    "new": "波曼體育場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-asito-stadion",
-    "field": "cityZh",
-    "old": "Almelo",
-    "new": "阿爾默洛",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-rat-verlegh-stadion",
-    "field": "opened",
-    "old": null,
-    "new": 1996,
-    "wiki": "Rat Verlegh Stadion"
-  },
-  {
-    "stadium": "std-rat-verlegh-stadion",
-    "field": "cityZh",
-    "old": "Breda",
-    "new": "佈雷達",
-    "wiki": "labels"
-  },
-  {
     "stadium": "std-goffertstadion",
     "field": "opened",
     "old": null,
     "new": 1939,
+    "wiki": "Goffertstadion"
+  },
+  {
+    "stadium": "std-goffertstadion",
+    "field": "capacity",
+    "old": 12650,
+    "new": 12500,
     "wiki": "Goffertstadion"
   },
   {
@@ -3931,26 +3840,26 @@
     "field": "opened",
     "old": null,
     "new": 2009,
-    "wiki": "MAC³PARK Stadion"
+    "wiki": "MAC³PARK stadion"
   },
   {
     "stadium": "std-mac-park-stadion",
     "field": "capacity",
-    "old": 13250,
+    "old": 14000,
     "new": 12500,
-    "wiki": "MAC³PARK Stadion"
+    "wiki": "MAC³PARK stadion"
   },
   {
     "stadium": "std-mac-park-stadion",
     "field": "name",
-    "old": "MAC³PARK Stadion",
+    "old": "MAC³PARK stadion",
     "new": "MAC3PARK Stadion",
     "wiki": "labels"
   },
   {
     "stadium": "std-mac-park-stadion",
     "field": "nameZh",
-    "old": "MAC³PARK Stadion",
+    "old": "MAC³PARK stadion",
     "new": "MAC³PARK運動場",
     "wiki": "labels"
   },
@@ -3966,13 +3875,20 @@
     "field": "intro",
     "old": "scrubbed",
     "new": "opened=2009",
-    "wiki": "MAC³PARK Stadion"
+    "wiki": "MAC³PARK stadion"
   },
   {
     "stadium": "std-philips-stadion",
     "field": "opened",
     "old": null,
     "new": 1913,
+    "wiki": "Philips Stadion"
+  },
+  {
+    "stadium": "std-philips-stadion",
+    "field": "capacity",
+    "old": 35000,
+    "new": 36500,
     "wiki": "Philips Stadion"
   },
   {
@@ -4005,22 +3921,15 @@
   },
   {
     "stadium": "std-sparta-stadion-het-kasteel",
-    "field": "capacity",
-    "old": 11000,
-    "new": 11026,
-    "wiki": "Sparta Stadion Het Kasteel"
-  },
-  {
-    "stadium": "std-sparta-stadion-het-kasteel",
     "field": "name",
-    "old": "Spartastadion Het Kasteel",
+    "old": "Sparta Stadion",
     "new": "Sparta Stadion Het Kasteel",
     "wiki": "labels"
   },
   {
     "stadium": "std-sparta-stadion-het-kasteel",
     "field": "nameZh",
-    "old": "Spartastadion Het Kasteel",
+    "old": "Sparta Stadion",
     "new": "斯巴達城堡運動場",
     "wiki": "labels"
   },
@@ -4130,32 +4039,32 @@
     "wiki": "Stadion Galgenwaard"
   },
   {
-    "stadium": "std-kras-stadion",
+    "stadium": "std-koning-willem-ii-stadion",
     "field": "opened",
     "old": null,
-    "new": 1975,
-    "wiki": "Kras Stadion"
+    "new": 1995,
+    "wiki": "Koning Willem II Stadion"
   },
   {
-    "stadium": "std-kras-stadion",
+    "stadium": "std-koning-willem-ii-stadion",
     "field": "capacity",
-    "old": 7384,
-    "new": 6200,
-    "wiki": "Kras Stadion"
+    "old": 15220,
+    "new": 14637,
+    "wiki": "Koning Willem II Stadion"
   },
   {
-    "stadium": "std-kras-stadion",
-    "field": "nameZh",
-    "old": "Kras Stadion",
-    "new": "卡拉斯運動場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-kras-stadion",
+    "stadium": "std-koning-willem-ii-stadion",
     "field": "cityZh",
-    "old": "Volendam",
-    "new": "福倫丹",
+    "old": "Tilburg",
+    "new": "蒂爾堡",
     "wiki": "labels"
+  },
+  {
+    "stadium": "std-koning-willem-ii-stadion",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=1995",
+    "wiki": "Koning Willem II Stadion"
   },
   {
     "stadium": "std-constant-vanden-stock-stadium",
@@ -4195,7 +4104,7 @@
   {
     "stadium": "std-bosuilstadion",
     "field": "capacity",
-    "old": 16144,
+    "old": 21000,
     "new": 16649,
     "wiki": "Bosuilstadion"
   },
@@ -4219,6 +4128,34 @@
     "old": "scrubbed",
     "new": "opened=1923",
     "wiki": "Bosuilstadion"
+  },
+  {
+    "stadium": "std-freethiel-stadion",
+    "field": "opened",
+    "old": null,
+    "new": 1938,
+    "wiki": "Freethiel Stadion"
+  },
+  {
+    "stadium": "std-freethiel-stadion",
+    "field": "capacity",
+    "old": 8190,
+    "new": 13290,
+    "wiki": "Freethiel Stadion"
+  },
+  {
+    "stadium": "std-freethiel-stadion",
+    "field": "nameZh",
+    "old": "Freethiel Stadion",
+    "new": "弗裡蒂爾體育場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-freethiel-stadion",
+    "field": "cityZh",
+    "old": "Beveren",
+    "new": "貝弗倫",
+    "wiki": "labels"
   },
   {
     "stadium": "std-jan-breydel-stadium",
@@ -4284,48 +4221,6 @@
     "wiki": "Stade du Pays de Charleroi"
   },
   {
-    "stadium": "std-van-roystadion",
-    "field": "opened",
-    "old": null,
-    "new": 1997,
-    "wiki": "Van Roystadion"
-  },
-  {
-    "stadium": "std-van-roystadion",
-    "field": "capacity",
-    "old": 6429,
-    "new": 12000,
-    "wiki": "Van Roystadion"
-  },
-  {
-    "stadium": "std-van-roystadion",
-    "field": "name",
-    "old": "Van Roystadion",
-    "new": "Dender Football Complex",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-van-roystadion",
-    "field": "nameZh",
-    "old": "Van Roystadion",
-    "new": "Dender Football Complex",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-van-roystadion",
-    "field": "cityZh",
-    "old": "Denderleeuw",
-    "new": "登德爾萊烏",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-van-roystadion",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1997",
-    "wiki": "Van Roystadion"
-  },
-  {
     "stadium": "std-cegeka-arena",
     "field": "opened",
     "old": null,
@@ -4375,6 +4270,27 @@
     "wiki": "Planet Group Arena"
   },
   {
+    "stadium": "std-guldensporen-stadion",
+    "field": "opened",
+    "old": null,
+    "new": 1947,
+    "wiki": "Guldensporen Stadion"
+  },
+  {
+    "stadium": "std-guldensporen-stadion",
+    "field": "nameZh",
+    "old": "Guldensporen Stadion",
+    "new": "金馬刺體育場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-guldensporen-stadion",
+    "field": "cityZh",
+    "old": "Kortrijk",
+    "new": "科特賴克",
+    "wiki": "labels"
+  },
+  {
     "stadium": "std-easi-arena",
     "field": "opened",
     "old": null,
@@ -4386,6 +4302,20 @@
     "field": "cityZh",
     "old": "La Louvière",
     "new": "拉盧維耶爾",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-soevereinstadion",
+    "field": "capacity",
+    "old": 8000,
+    "new": 12911,
+    "wiki": "Soevereinstadion"
+  },
+  {
+    "stadium": "std-soevereinstadion",
+    "field": "cityZh",
+    "old": "Lommel",
+    "new": "洛默爾",
     "wiki": "labels"
   },
   {
@@ -4621,6 +4551,13 @@
   },
   {
     "stadium": "std-celtic-park",
+    "field": "capacity",
+    "old": null,
+    "new": 60355,
+    "wiki": "Celtic Park"
+  },
+  {
+    "stadium": "std-celtic-park",
     "field": "nameZh",
     "old": "Celtic Park",
     "new": "些路迪公園",
@@ -4652,6 +4589,13 @@
     "field": "opened",
     "old": null,
     "new": 1899,
+    "wiki": "Dens Park"
+  },
+  {
+    "stadium": "std-dens-park",
+    "field": "capacity",
+    "old": null,
+    "new": 11506,
     "wiki": "Dens Park"
   },
   {
@@ -4691,6 +4635,13 @@
   },
   {
     "stadium": "std-tannadice-park",
+    "field": "capacity",
+    "old": null,
+    "new": 14229,
+    "wiki": "Tannadice Park"
+  },
+  {
+    "stadium": "std-tannadice-park",
     "field": "nameZh",
     "old": "Tannadice Park",
     "new": "坦納迪斯公園球場",
@@ -4711,17 +4662,17 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-tannadice-park",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1882",
-    "wiki": "Tannadice Park"
-  },
-  {
     "stadium": "std-falkirk-stadium",
     "field": "opened",
     "old": null,
     "new": 2004,
+    "wiki": "Falkirk Stadium"
+  },
+  {
+    "stadium": "std-falkirk-stadium",
+    "field": "capacity",
+    "old": null,
+    "new": 8750,
     "wiki": "Falkirk Stadium"
   },
   {
@@ -4789,6 +4740,13 @@
   },
   {
     "stadium": "std-rugby-park",
+    "field": "capacity",
+    "old": null,
+    "new": 18128,
+    "wiki": "Rugby Park"
+  },
+  {
+    "stadium": "std-rugby-park",
     "field": "nameZh",
     "old": "Rugby Park",
     "new": "橄欖球公園球場",
@@ -4814,34 +4772,6 @@
     "old": "scrubbed",
     "new": "opened=1899",
     "wiki": "Rugby Park"
-  },
-  {
-    "stadium": "std-almondvale-stadium",
-    "field": "opened",
-    "old": null,
-    "new": 1995,
-    "wiki": "Almondvale Stadium"
-  },
-  {
-    "stadium": "std-almondvale-stadium",
-    "field": "city",
-    "old": "Easter Road",
-    "new": "Edinburgh",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-almondvale-stadium",
-    "field": "cityZh",
-    "old": "Easter Road",
-    "new": "愛丁堡",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-almondvale-stadium",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=1995",
-    "wiki": "Almondvale Stadium"
   },
   {
     "stadium": "std-fir-park",
@@ -4873,6 +4803,13 @@
   },
   {
     "stadium": "std-ibrox-stadium",
+    "field": "capacity",
+    "old": null,
+    "new": 51700,
+    "wiki": "Ibrox Stadium"
+  },
+  {
+    "stadium": "std-ibrox-stadium",
     "field": "nameZh",
     "old": "Ibrox Stadium",
     "new": "埃布羅克斯球場",
@@ -4900,10 +4837,45 @@
     "wiki": "Ibrox Stadium"
   },
   {
+    "stadium": "std-mcdiarmid-park",
+    "field": "opened",
+    "old": null,
+    "new": 1989,
+    "wiki": "McDiarmid Park"
+  },
+  {
+    "stadium": "std-mcdiarmid-park",
+    "field": "capacity",
+    "old": null,
+    "new": 10696,
+    "wiki": "McDiarmid Park"
+  },
+  {
+    "stadium": "std-mcdiarmid-park",
+    "field": "city",
+    "old": "Easter Road",
+    "new": "Edinburgh",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-mcdiarmid-park",
+    "field": "cityZh",
+    "old": "Easter Road",
+    "new": "愛丁堡",
+    "wiki": "labels"
+  },
+  {
     "stadium": "std-st-mirren-park",
     "field": "opened",
     "old": null,
     "new": 2009,
+    "wiki": "St Mirren Park"
+  },
+  {
+    "stadium": "std-st-mirren-park",
+    "field": "capacity",
+    "old": null,
+    "new": 8023,
     "wiki": "St Mirren Park"
   },
   {
@@ -4935,38 +4907,24 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-antalya-stadium",
+    "stadium": "std-diyarbak-r-stadium",
     "field": "opened",
     "old": null,
-    "new": 2015,
-    "wiki": "Antalya Stadium"
+    "new": 2018,
+    "wiki": "Diyarbakır Stadium"
   },
   {
-    "stadium": "std-antalya-stadium",
+    "stadium": "std-diyarbak-r-stadium",
     "field": "capacity",
-    "old": 29307,
-    "new": 41703,
-    "wiki": "Antalya Stadium"
+    "old": 30480,
+    "new": 33000,
+    "wiki": "Diyarbakır Stadium"
   },
   {
-    "stadium": "std-antalya-stadium",
-    "field": "name",
-    "old": "Corendon Airlines Park",
-    "new": "Antalya Stadium",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-antalya-stadium",
-    "field": "nameZh",
-    "old": "Corendon Airlines Park",
-    "new": "Antalya Stadium",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-antalya-stadium",
+    "stadium": "std-diyarbak-r-stadium",
     "field": "cityZh",
-    "old": "Antalya",
-    "new": "安塔利亞",
+    "old": "Diyarbakır",
+    "new": "迪亞巴克爾",
     "wiki": "labels"
   },
   {
@@ -5000,7 +4958,7 @@
   {
     "stadium": "std-be-ikta-stadium",
     "field": "capacity",
-    "old": 42445,
+    "old": 42684,
     "new": 41903,
     "wiki": "Beşiktaş Stadium"
   },
@@ -5026,67 +4984,81 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-recep-tayyip-erdo-an-stadium",
+    "stadium": "std-orum-city-stadium",
     "field": "opened",
     "old": null,
-    "new": 2005,
-    "wiki": "Recep Tayyip Erdoğan Stadium"
+    "new": 2020,
+    "wiki": "Çorum City Stadium"
   },
   {
-    "stadium": "std-recep-tayyip-erdo-an-stadium",
+    "stadium": "std-orum-city-stadium",
     "field": "capacity",
-    "old": 13797,
-    "new": 14234,
-    "wiki": "Recep Tayyip Erdoğan Stadium"
+    "old": 13119,
+    "new": 15000,
+    "wiki": "Çorum City Stadium"
   },
   {
-    "stadium": "std-recep-tayyip-erdo-an-stadium",
-    "field": "nameZh",
-    "old": "Recep Tayyip Erdoğan Stadium",
-    "new": "雷傑普·塔伊普·艾爾多安體育場",
+    "stadium": "std-orum-city-stadium",
+    "field": "cityZh",
+    "old": "Çorum",
+    "new": "喬魯姆",
     "wiki": "labels"
   },
   {
-    "stadium": "std-recep-tayyip-erdo-an-stadium",
+    "stadium": "std-orum-city-stadium",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=2020",
+    "wiki": "Çorum City Stadium"
+  },
+  {
+    "stadium": "std-kaz-m-karabekir-stadium",
+    "field": "opened",
+    "old": null,
+    "new": 1968,
+    "wiki": "Kazım Karabekir Stadium"
+  },
+  {
+    "stadium": "std-kaz-m-karabekir-stadium",
+    "field": "capacity",
+    "old": 20347,
+    "new": 23700,
+    "wiki": "Kazım Karabekir Stadium"
+  },
+  {
+    "stadium": "std-kaz-m-karabekir-stadium",
+    "field": "nameZh",
+    "old": "Kazım Karabekir Stadium",
+    "new": "Kazım Karabekir體育場",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-kaz-m-karabekir-stadium",
+    "field": "cityZh",
+    "old": "Erzurum",
+    "new": "埃爾祖魯姆",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-kaz-m-karabekir-stadium",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=1968",
+    "wiki": "Kazım Karabekir Stadium"
+  },
+  {
+    "stadium": "std-esenyurt-necmi-kad-o-lu-stadium",
+    "field": "opened",
+    "old": null,
+    "new": 2012,
+    "wiki": "Esenyurt Necmi Kadıoğlu Stadium"
+  },
+  {
+    "stadium": "std-esenyurt-necmi-kad-o-lu-stadium",
     "field": "cityZh",
     "old": "Eyüpsultan",
     "new": "埃於普蘇丹",
     "wiki": "labels"
-  },
-  {
-    "stadium": "std-atat-rk-olympic-stadium",
-    "field": "opened",
-    "old": null,
-    "new": 2002,
-    "wiki": "Atatürk Olympic Stadium"
-  },
-  {
-    "stadium": "std-atat-rk-olympic-stadium",
-    "field": "capacity",
-    "old": 77563,
-    "new": 80597,
-    "wiki": "Atatürk Olympic Stadium"
-  },
-  {
-    "stadium": "std-atat-rk-olympic-stadium",
-    "field": "nameZh",
-    "old": "Atatürk Olympic Stadium",
-    "new": "阿塔圖克奧林匹克體育場",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-atat-rk-olympic-stadium",
-    "field": "cityZh",
-    "old": "Fatih",
-    "new": "法蒂赫",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-atat-rk-olympic-stadium",
-    "field": "intro",
-    "old": "scrubbed",
-    "new": "opened=2002",
-    "wiki": "Atatürk Olympic Stadium"
   },
   {
     "stadium": "std-kr-saraco-lu-stadium",
@@ -5098,7 +5070,7 @@
   {
     "stadium": "std-kr-saraco-lu-stadium",
     "field": "capacity",
-    "old": 47430,
+    "old": 47911,
     "new": 50530,
     "wiki": "Şükrü Saracoğlu Stadium"
   },
@@ -5128,13 +5100,6 @@
     "field": "opened",
     "old": null,
     "new": 2011,
-    "wiki": "Rams Park"
-  },
-  {
-    "stadium": "std-rams-park",
-    "field": "capacity",
-    "old": 53978,
-    "new": 53387,
     "wiki": "Rams Park"
   },
   {
@@ -5217,7 +5182,7 @@
   {
     "stadium": "std-g-rsel-aksel-stadium",
     "field": "capacity",
-    "old": 20756,
+    "old": 23376,
     "new": 20040,
     "wiki": "Gürsel Aksel Stadium"
   },
@@ -5236,38 +5201,38 @@
     "wiki": "labels"
   },
   {
-    "stadium": "std-kadir-has-stadium",
+    "stadium": "std-recep-tayyip-erdo-an-stadium",
     "field": "opened",
     "old": null,
-    "new": 2009,
-    "wiki": "Kadir Has Stadium"
+    "new": 2005,
+    "wiki": "Recep Tayyip Erdoğan Stadium"
   },
   {
-    "stadium": "std-kadir-has-stadium",
+    "stadium": "std-recep-tayyip-erdo-an-stadium",
     "field": "capacity",
-    "old": 32856,
-    "new": 32864,
-    "wiki": "Kadir Has Stadium"
+    "old": 13797,
+    "new": 14234,
+    "wiki": "Recep Tayyip Erdoğan Stadium"
   },
   {
-    "stadium": "std-kadir-has-stadium",
-    "field": "name",
-    "old": "RHG Enertürk Enerji Stadium",
-    "new": "Kadir Has Stadium",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-kadir-has-stadium",
+    "stadium": "std-recep-tayyip-erdo-an-stadium",
     "field": "nameZh",
-    "old": "RHG Enertürk Enerji Stadium",
-    "new": "Kadir Has Stadium",
+    "old": "Recep Tayyip Erdoğan Stadium",
+    "new": "雷傑普·塔伊普·艾爾多安體育場",
     "wiki": "labels"
   },
   {
-    "stadium": "std-kadir-has-stadium",
+    "stadium": "std-recep-tayyip-erdo-an-stadium",
+    "field": "city",
+    "old": "Kasımpaşa, Beyoğlu",
+    "new": "Kasımpaşa",
+    "wiki": "labels"
+  },
+  {
+    "stadium": "std-recep-tayyip-erdo-an-stadium",
     "field": "cityZh",
-    "old": "Kayseri",
-    "new": "開塞利",
+    "old": "Kasımpaşa, Beyoğlu",
+    "new": "卡西姆帕沙",
     "wiki": "labels"
   },
   {
@@ -5301,7 +5266,7 @@
   {
     "stadium": "std-konya-metropolitan-municipality-stadium",
     "field": "capacity",
-    "old": 41600,
+    "old": 41135,
     "new": 42276,
     "wiki": "Konya Metropolitan Municipality Stadium"
   },
@@ -5322,7 +5287,7 @@
   {
     "stadium": "std-rize-city-stadium",
     "field": "capacity",
-    "old": 14850,
+    "old": 14879,
     "new": 15558,
     "wiki": "Rize City Stadium"
   },
@@ -5343,7 +5308,7 @@
   {
     "stadium": "std-samsun-19-may-s-stadium",
     "field": "capacity",
-    "old": 33303,
+    "old": 34346,
     "new": 33919,
     "wiki": "Samsun 19 Mayıs Stadium"
   },
@@ -5882,14 +5847,14 @@
   {
     "stadium": "std-estadio-florencio-sola",
     "field": "city",
-    "old": "Banfield, Buenos Aires",
+    "old": "San Miguel de Tucumán",
     "new": "Banfield",
     "wiki": "labels"
   },
   {
     "stadium": "std-estadio-florencio-sola",
     "field": "cityZh",
-    "old": "Banfield, Buenos Aires",
+    "old": "San Miguel de Tucumán",
     "new": "班菲爾德",
     "wiki": "labels"
   },
@@ -6604,7 +6569,7 @@
     "stadium": "std-estadio-monumental-buenos-aires",
     "field": "name",
     "old": "Monumental",
-    "new": "Estadio Monumental (Buenos Aires)",
+    "new": "Estadio Mas Monumental",
     "wiki": "labels"
   },
   {
@@ -7264,13 +7229,6 @@
     "old": null,
     "new": 2005,
     "wiki": "Toyota Stadium (Texas)"
-  },
-  {
-    "stadium": "std-toyota-stadium-texas",
-    "field": "name",
-    "old": "Toyota Stadium",
-    "new": "Toyota Stadium (Texas)",
-    "wiki": "labels"
   },
   {
     "stadium": "std-toyota-stadium-texas",
@@ -8564,14 +8522,14 @@
     "stadium": "std-estadio-universitario-uanl",
     "field": "name",
     "old": "Universitario",
-    "new": "Estadio Universitario (UANL)",
+    "new": "Estadio Universitario",
     "wiki": "labels"
   },
   {
     "stadium": "std-estadio-universitario-uanl",
     "field": "nameZh",
     "old": "Universitario",
-    "new": "Estadio Universitario (UANL)",
+    "new": "Estadio Universitario",
     "wiki": "labels"
   },
   {
@@ -8688,13 +8646,6 @@
   },
   {
     "stadium": "std-prince-sultan-bin-abdulaziz-sports-city-stadium",
-    "field": "capacity",
-    "old": null,
-    "new": 20000,
-    "wiki": "Prince Sultan bin Abdulaziz Sports City Stadium"
-  },
-  {
-    "stadium": "std-prince-sultan-bin-abdulaziz-sports-city-stadium",
     "field": "name",
     "old": "Al-Mahalah Stadium",
     "new": "Prince Sultan bin Abdulaziz Sports City Stadium",
@@ -8715,6 +8666,13 @@
     "wiki": "labels"
   },
   {
+    "stadium": "std-prince-sultan-bin-abdulaziz-sports-city-stadium",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=1984",
+    "wiki": "Prince Sultan bin Abdulaziz Sports City Stadium"
+  },
+  {
     "stadium": "std-king-abdullah-sports-city-stadium",
     "field": "opened",
     "old": null,
@@ -8724,7 +8682,7 @@
   {
     "stadium": "std-king-abdullah-sports-city-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 60342,
     "new": 62345,
     "wiki": "King Abdullah Sports City Stadium"
   },
@@ -8752,7 +8710,7 @@
   {
     "stadium": "std-al-ettifaq-club-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 12984,
     "new": 15000,
     "wiki": "Al-Ettifaq Club Stadium"
   },
@@ -8786,13 +8744,6 @@
   },
   {
     "stadium": "std-al-majma-ah-sports-city-stadium",
-    "field": "capacity",
-    "old": null,
-    "new": 7000,
-    "wiki": "Al-Majma'ah Sports City Stadium"
-  },
-  {
-    "stadium": "std-al-majma-ah-sports-city-stadium",
     "field": "name",
     "old": "Al-Majma'ah Sports City Stadium",
     "new": "Majmaah Sports City Stadium",
@@ -8822,7 +8773,7 @@
   {
     "stadium": "std-majmaah-sports-city-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 6843,
     "new": 7000,
     "wiki": "Majmaah Sports City Stadium"
   },
@@ -8843,7 +8794,7 @@
   {
     "stadium": "std-al-hazem-club-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 5100,
     "new": 3000,
     "wiki": "Al-Hazem Club Stadium"
   },
@@ -8863,13 +8814,6 @@
   },
   {
     "stadium": "std-kingdom-arena",
-    "field": "capacity",
-    "old": null,
-    "new": 26000,
-    "wiki": "manual"
-  },
-  {
-    "stadium": "std-kingdom-arena",
     "field": "nameZh",
     "old": "Kingdom Arena",
     "new": "王國競技場",
@@ -8885,7 +8829,7 @@
   {
     "stadium": "std-prince-mohamed-bin-fahd-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 22042,
     "new": 35000,
     "wiki": "Prince Mohamed bin Fahd Stadium"
   },
@@ -8920,7 +8864,7 @@
   {
     "stadium": "std-al-shabab-club-stadium",
     "field": "capacity",
-    "old": null,
+    "old": 13537,
     "new": 10000,
     "wiki": "Al-Shabab Club Stadium"
   },
@@ -8954,13 +8898,6 @@
   },
   {
     "stadium": "std-king-khalid-sport-city-stadium",
-    "field": "capacity",
-    "old": null,
-    "new": 12000,
-    "wiki": "King Khalid Sport City Stadium"
-  },
-  {
-    "stadium": "std-king-khalid-sport-city-stadium",
     "field": "name",
     "old": "King Khalid Sport City Stadium",
     "new": "King Khalid Sports City Stadium",
@@ -8986,6 +8923,13 @@
     "old": "Tabuk, Saudi Arabia",
     "new": "塔布克",
     "wiki": "labels"
+  },
+  {
+    "stadium": "std-king-khalid-sport-city-stadium",
+    "field": "intro",
+    "old": "scrubbed",
+    "new": "opened=1987",
+    "wiki": "King Khalid Sport City Stadium"
   },
   {
     "stadium": "std-kashima-soccer-stadium",
@@ -9297,13 +9241,6 @@
   },
   {
     "stadium": "std-nissan-stadium-yokohama",
-    "field": "name",
-    "old": "Nissan Stadium",
-    "new": "Nissan Stadium (Yokohama)",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-nissan-stadium-yokohama",
     "field": "nameZh",
     "old": "Nissan Stadium",
     "new": "日產體育場 (橫濱市)",
@@ -9371,13 +9308,6 @@
     "old": 42753,
     "new": 44380,
     "wiki": "Toyota Stadium (Japan)"
-  },
-  {
-    "stadium": "std-toyota-stadium-japan",
-    "field": "name",
-    "old": "Toyota Stadium",
-    "new": "Toyota Stadium (Japan)",
-    "wiki": "labels"
   },
   {
     "stadium": "std-toyota-stadium-japan",
@@ -10837,13 +10767,6 @@
   },
   {
     "stadium": "std-sydney-football-stadium-2022",
-    "field": "name",
-    "old": "Allianz Stadium",
-    "new": "Sydney Football Stadium (2022)",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-sydney-football-stadium-2022",
     "field": "nameZh",
     "old": "Allianz Stadium",
     "new": "雪梨足球場 (2022年)",
@@ -10874,7 +10797,7 @@
     "stadium": "std-wellington-regional-stadium",
     "field": "name",
     "old": "Hnry Stadium",
-    "new": "Wellington Regional Stadium",
+    "new": "One New Zealand Stadium",
     "wiki": "labels"
   },
   {
@@ -10900,16 +10823,9 @@
   },
   {
     "stadium": "std-te-kaha-stadium",
-    "field": "name",
-    "old": "One New Zealand Stadium",
-    "new": "Te Kaha (stadium)",
-    "wiki": "labels"
-  },
-  {
-    "stadium": "std-te-kaha-stadium",
     "field": "nameZh",
     "old": "One New Zealand Stadium",
-    "new": "Te Kaha (stadium)",
+    "new": "One New Zealand 體育場",
     "wiki": "labels"
   },
   {
