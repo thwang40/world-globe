@@ -289,6 +289,7 @@ EXTRA_COORDS = {
     "Suwon KT Sonicboom Arena": (37.299778, 127.009667),
     "Suzhou Sports Center Gymnasium": (31.298, 120.742),
     "Taichung Intercontinental Basketball Stadium": (24.19972222, 120.685),
+    "Taichung Intercontinental Mini Egg": (24.19972222, 120.685),
     "Taipei Heping Basketball Gymnasium": (25.042, 121.558),
     "Tianhe Gymnasium": (23.14, 113.324),
     "Toyota Arena Tokyo": (35.658611, 139.9025),

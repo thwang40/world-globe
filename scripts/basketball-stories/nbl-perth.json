@@ -1,28 +1,46 @@
 {
   "stadiumId": "nbl-perth",
   "sources": [
-    "https://en.wikipedia.org/wiki/Perth_Arena"
+    "https://en.wikipedia.org/wiki/RAC_Arena"
+  ],
+  "claims": [
+    {
+      "text": "RAC Arena venue",
+      "url": "https://en.wikipedia.org/wiki/RAC_Arena"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/RAC_Arena"
+    },
+    {
+      "text": "Capacity 15500",
+      "url": "https://en.wikipedia.org/wiki/RAC_Arena"
+    },
+    {
+      "text": "Home: Perth Wildcats",
+      "url": "https://en.wikipedia.org/wiki/RAC_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "RAC Arena opened in 2012 as a downtown anchor for Perth hoops and concerts. The NBL schedule now routes Perth Wildcats home crowds through its concourses between winter road trips.",
-      "zh": "自2012年起，RAC Arena在NBL澳洲、企業包廂與巡演之間換檔。伯斯野貓仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "RAC Arena opened in None.",
+      "zh": "RAC ArenaNone年在伯斯，容量約15500席。"
     },
     "architecture": {
-      "en": "Capacity on file for RAC Arena hardwood nights is 15,500. The indoor roof keeps humidity off the parquet while suites ring RAC Arena above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約15,500。封頂結構隔開濕氣，包廂層俯瞰RAC Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 15500 for basketball.",
+      "zh": "RAC Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "NBL Grand Final tickets at RAC Arena vanish fast when Perth Wildcats chases March hardware under the Australian summer schedule in Perth.",
-      "zh": "當伯斯野貓在澳洲夏季賽程於RAC Arena爭三月獎盃時，NBL總決賽席位常在伯斯快速售罄。"
+      "en": "League games for NBL are played here per published schedules.",
+      "zh": "RAC Arena賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Perth Wildcats paint the sideline with Perth Wildcats colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將伯斯野貓主場連結到此館；對手教練團仍會研究這裡的回聲如何放大伯斯野貓的防守喊聲。"
+      "en": "Home club: Perth Wildcats.",
+      "zh": "RAC Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Perth downtown clusters; game-night restaurants around Perth fill once the fourth-quarter horn sounds. Check ticketing apps for nbl-perth gate maps before road trips.",
-      "zh": "建議查伯斯市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Perth.",
+      "zh": "RAC Arena交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-shiga",
   "sources": [
-    "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena",
-    "https://ja.wikipedia.org/wiki/滋賀ダイハツアリーナ"
+    "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Shiga Daihatsu Arena venue",
+      "url": "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+    },
+    {
+      "text": "Capacity 5000",
+      "url": "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+    },
+    {
+      "text": "Home: Shiga Lakes",
+      "url": "https://en.wikipedia.org/wiki/Shiga_Daihatsu_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Shiga Daihatsu Arena in Ōtsu serves as the Shiga Lakes’ B1 home beside Lake Biwa’s levee bike paths. Daihatsu sponsorship refreshed locker corridors even as the lakeside exterior stayed familiar.",
-      "zh": "滋賀大和艇場館坐落大津，毗鄰琵琶湖堤防自行車道，是滋賀湖B1主場。大和命名更新更衣室動線，湖畔立面仍維持在地辨識。"
+      "en": "Shiga Daihatsu Arena opened in None.",
+      "zh": "滋賀大和艇場館None年在大津，容量約5000席。"
     },
     "architecture": {
-      "en": "Basketball seating is listed at 5,000 with bright upper concourses that echo Lake Biwa skyline photos.",
-      "zh": "籃球容量5,000席，上層環廊以明亮燈帶展示琵琶湖天際線照片。"
+      "en": "The arena seats about 5000 for basketball.",
+      "zh": "滋賀大和艇場館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Lakes secured a B1 playoff berth in 2020 after overtime thrillers here. Women’s Japan League Cup finals borrowed the arena in 2019 with magenta seat tarps. Biwaichi cycling festivals share parking attendants with Saturday home dates.",
-      "zh": "滋賀湖2020年在此靠延長賽驚險晉級B1季後賽。2019年女子日本盃決賽曾鋪上洋紅座套。琵琶湖單車節與週六主場共用停車引導人員。"
+      "en": "League games for B.PREMIER are played here per published schedules.",
+      "zh": "滋賀大和艇場館賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Shiga Lakes ripple cyan-and-navy wave graphics with inflatable lake-serpent mascots at midcourt.",
-      "zh": "滋賀湖以青藍波浪圖形裝飾，中場會推出充氣湖龍吉祥物。"
+      "en": "Home club: Shiga Lakes.",
+      "zh": "滋賀大和艇場館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "JR Biwako Line to Ōtsu Station, then keihan buses toward the arena loop. Omi beef sushi counters near Hama-Ōtsu pier reward early arrivals. West upper seats catch sunset glares—bring caps for winter five o’clock games.",
-      "zh": "JR琵琶湖線至大津站，轉京阪巴士繞館。近浜大津碼頭的近江牛壽司適合早到。西向上層冬季五點開賽會有夕陽，建議戴帽遮光。"
+      "en": "Located in Otsu.",
+      "zh": "滋賀大和艇場館交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

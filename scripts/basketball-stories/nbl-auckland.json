@@ -1,28 +1,46 @@
 {
   "stadiumId": "nbl-auckland",
   "sources": [
-    "https://en.wikipedia.org/wiki/Spark_Arena"
+    "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Auckland City Arena venue",
+      "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+    },
+    {
+      "text": "Capacity 9740",
+      "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+    },
+    {
+      "text": "Home: New Zealand Breakers",
+      "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Auckland City Arena opened in 2009 as a downtown anchor for Auckland hoops and concerts. The NBL schedule now routes New Zealand Breakers home crowds through its concourses between winter road trips.",
-      "zh": "自2009年起，奧克蘭體育館在NBL澳洲、企業包廂與巡演之間換檔。紐西蘭破壞者仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "Auckland City Arena opened in None.",
+      "zh": "奧克蘭體育館None年在奧克蘭，容量約9740席。"
     },
     "architecture": {
-      "en": "Hoops configurations at Auckland City Arena top out at 9,000 spectators here. The indoor roof keeps humidity off the parquet while suites ring Auckland City Arena above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約9,000。封頂結構隔開濕氣，包廂層俯瞰奧克蘭體育館邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 9740 for basketball.",
+      "zh": "奧克蘭體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "NBL Grand Final tickets at Auckland City Arena vanish fast when New Zealand Breakers chases March hardware under the Australian summer schedule in Auckland.",
-      "zh": "當紐西蘭破壞者在澳洲夏季賽程於奧克蘭體育館爭三月獎盃時，NBL總決賽席位常在奧克蘭快速售罄。"
+      "en": "League games for NBL are played here per published schedules.",
+      "zh": "奧克蘭體育館賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "New Zealand Breakers paint the sideline with New Zealand Breakers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將紐西蘭破壞者主場連結到此館；對手教練團仍會研究這裡的回聲如何放大紐西蘭破壞者的防守喊聲。"
+      "en": "Home club: New Zealand Breakers.",
+      "zh": "奧克蘭體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Auckland downtown clusters; game-night restaurants around Auckland fill once the fourth-quarter horn sounds. Check ticketing apps for nbl-auckland gate maps before road trips.",
-      "zh": "建議查奧克蘭市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Auckland.",
+      "zh": "奧克蘭體育館交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Palau_Blaugrana"
   ],
+  "claims": [
+    {
+      "text": "Palau Blaugrana Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
+    },
+    {
+      "text": "Catalog capacity 7585",
+      "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
+    },
+    {
+      "text": "FC Barcelona plays here",
+      "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Palau Blaugrana debuted in 1971, Barcelona gained a sealed hardwood bowl sized for EuroLeague travel cycles. FC Barcelona eventually stamped the address as its catalog home.",
-      "zh": "1971年落成後，巴塞隆納多了一座密閉硬木地板館服務歐洲聯賽。目錄將巴塞隆納與帕勞聖喬治宮綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "Palau Blaugrana in Barcelona hosts EuroLeague basketball; the building is associated with the Palau Blaugrana article.",
+      "zh": "帕勞聖喬治宮為EuroLeague球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "This catalog counts roughly 7,585 chairs at Palau Blaugrana for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Palau Blaugrana above sideline broadcast positions.",
-      "zh": "此館在專案中的籃球席位上限約7,585。封頂結構隔開濕氣，包廂層俯瞰帕勞聖喬治宮邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The 7,585 seating capacity arena is home to the basketball, handball, roller hockey, and futsal divisions of FC Barcelona.",
+      "zh": "帕勞聖喬治宮館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Palau Blaugrana when FC Barcelona chases Final Four berths from Barcelona.",
-      "zh": "當巴塞隆納從巴塞隆納衝擊四強時，歐洲聯賽客場與國內盃重賽常在帕勞聖喬治宮外排起長龍。"
+      "en": "The venue has hosted major basketball events cited in the Palau Blaugrana article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "FC Barcelona paint the sideline with FC Barcelona colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將巴塞隆納主場連結到此館；對手教練團仍會研究這裡的回聲如何放大巴塞隆納的防守喊聲。"
+      "en": "Home team(s): FC Barcelona.",
+      "zh": "帕勞聖喬治宮主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Barcelona downtown clusters; game-night restaurants around Barcelona fill once the fourth-quarter horn sounds. Check ticketing apps for el-palau gate maps before road trips.",
-      "zh": "建議查巴塞隆納市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Palau Blaugrana is located in the same complex that houses the Camp Nou stadium.",
+      "zh": "館址在巴塞隆納，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

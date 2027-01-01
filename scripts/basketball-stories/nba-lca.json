@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
   ],
+  "claims": [
+    {
+      "text": "Little Caesars Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
+    },
+    {
+      "text": "Catalog opened 2017",
+      "url": "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
+    },
+    {
+      "text": "Catalog capacity 20332",
+      "url": "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
+    },
+    {
+      "text": "Detroit Pistons plays here",
+      "url": "https://en.wikipedia.org/wiki/Little_Caesars_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Since 2017, Little Caesars Arena has rotated between NBA tenants, corporate suites, and touring acts in Detroit. Renovation cycles keep the bowl modern without erasing Detroit Pistons sightlines.",
-      "zh": "Little Caesars Arena於2017年啟用，成為底特律NBA與演唱會的重要據點。底特律活塞後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "Opening in September 2017, the arena, which cost $862.9 million to construct, replaced Joe Louis Arena and the Palace of Auburn Hills as the home of the Detroit Red Wings of the National Hockey League (NHL) and the Detroit Pistons of the National Basketball Association (NBA), respectively.",
+      "zh": "Little Caesars Arena2017年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "This catalog counts roughly 20,332 chairs at Little Caesars Arena for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Little Caesars Arena above sideline broadcast positions.",
-      "zh": "資料庫所列硬木地板場次容量為20,332席。封頂結構隔開濕氣，包廂層俯瞰Little Caesars Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 20332 for basketball.",
+      "zh": "Little Caesars Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Conference-final clinchers and cup parades have marched across the Little Caesars Arena concourse after Detroit Pistons home dates that linger past midnight local.",
-      "zh": "分區決賽封王與遊行起點曾從Little Caesars Arena外廊出發，底特律活塞午夜場散場仍有人在市中心拍照。"
+      "en": "Opening in September 2017, the arena, which cost $862.9 million to construct, replaced Joe Louis Arena and the Palace of Auburn Hills as the home of the Detroit Red Wings of the National Hockey League (NHL) and the Detroit Pistons of the National Basketball Association (NBA), respectively.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Detroit Pistons paint the sideline with Detroit Pistons colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將底特律活塞主場連結到此館；對手教練團仍會研究這裡的回聲如何放大底特律活塞的防守喊聲。"
+      "en": "Home team(s): Detroit Pistons.",
+      "zh": "Little Caesars Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "The QLINE streetcar stitches Little Caesars Arena to Midtown coffee shops; parking structures on Woodward fill for Red Wings split schedules. Check ticketing apps for nba-lca gate maps before road trips.",
-      "zh": "QLINE路面電車串起小凱薩與中城咖啡；Woodward停車場在紅翼共檔週很快滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "It was designed to be the flagship of a new $2.1 billion 650,000-square-foot (60,000 m2) sports and entertainment district, the District Detroit, with mixed-use neighborhoods with new residential and retail outlets located around the Cass Corridor, Ford Field, and Comerica Park.",
+      "zh": "館址在底特律，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

@@ -1,29 +1,53 @@
 {
   "stadiumId": "tpbl-taichung",
   "sources": [
-    "https://zh.wikipedia.org/wiki/%E8%87%BA%E4%B8%AD%E6%B4%B2%E9%9A%9B%E6%A3%92%E7%90%83%E5%A0%B4",
-    "https://tpbl.basketball/"
+    "https://news.ltn.com.tw/news/life/breakingnews/2140662",
+    "https://www.cna.com.tw/news/aspt/202410190126.aspx",
+    "https://www.formosadreamers.com/pages/%E6%96%B0%E7%9A%84%E5%88%86%E9%A0%81-20",
+    "https://dreamers.tpbl.basketball/about"
+  ],
+  "claims": [
+    {
+      "text": "2017年7月23日迷你蛋對外開放，三樓約三千席",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/2140662"
+    },
+    {
+      "text": "地址臺中市北屯區崇德路三段833號3樓",
+      "url": "https://www.formosadreamers.com/pages/%E6%96%B0%E7%9A%84%E5%88%86%E9%A0%81-20"
+    },
+    {
+      "text": "2024–25季起夢想家主場全在迷你蛋",
+      "url": "https://www.cna.com.tw/news/aspt/202410190126.aspx"
+    },
+    {
+      "text": "捷運文心崇德站轉12、58、58副、71、701至臺中洲際棒球場站",
+      "url": "https://www.formosadreamers.com/pages/%E6%96%B0%E7%9A%84%E5%88%86%E9%A0%81-20"
+    },
+    {
+      "text": "福爾摩沙夢想家主場為臺中洲際迷你蛋",
+      "url": "https://dreamers.tpbl.basketball/about"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Taichung Intercontinental Basketball Stadium shares the Intercontinental sports zone that opened in 2006 for baseball and indoor events. The basketball configuration lists 16,000 seats in this dataset—one of the largest pro hoops bowls in Taiwan. TPBL schedules the Formosa Dreamers here in 2026–27.",
-      "zh": "臺中洲際籃球館與2006年啟用的洲際運動園區棒球場同一園區，本資料登錄容量16,000席，是臺灣少數能容納上萬人的籃球館。2026–27季TPBL福爾摩沙夢想家把主場設在此。"
+      "en": "The Intercontinental Mini Egg at Taichung Intercontinental Baseball Creative Park opened on 23 July 2017 with about 3,000 seats on its third-floor multipurpose court. The Formosa Dreamers moved their TPBL home schedule here after sharing other halls.",
+      "zh": "臺中洲際棒球文創園區「迷你蛋」2017年7月23日開放，三樓多功能場約3,000席。福爾摩沙夢想家後來把TPBL主場排在此處。"
     },
     "architecture": {
-      "en": "The retractable concert stage panels can shrink sight lines when basketball is active. Upper-bowl sections rise in a single wave from midcourt. HVAC keeps summer humidity tolerable for August playoff runs.",
-      "zh": "演唱會舞台設備可收起，籃球賽時上層看台仍略遠。上層看台自場中一口氣拔高，夏季空調讓八月的季後賽不致悶熱。"
+      "en": "Basketball is played on the third floor above banquet space on lower levels. The oval shell was built beside Taichung Intercontinental Baseball Stadium in Beitun.",
+      "zh": "籃球場在迷你蛋三樓，樓下為宴會與展演空間。蛋形館體緊鄰北屯洲際棒球場。"
     },
     "moments": {
-      "en": "Regional invitational tournaments and national-team friendlies appeared here before TPBL. Dreamers’ home openers bring light shows across the long sideline ribbon boards.",
-      "zh": "職業化前這裡承接邀請賽與國家隊熱身。夢想家開幕戰常在邊線LED帶打光秀，把洲際園區夜間點亮。"
+      "en": "The 2024–25 TPBL season opener was the league’s inaugural game in Taichung with the Dreamers hosting New Taipei CTBC DEA, as reported at opening tip on 19 October 2024.",
+      "zh": "2024年10月19日TPBL開幕戰由福爾摩沙夢想家在臺中主場迎戰新北中信特攻，為聯盟歷史性首戰場次。"
     },
     "homeTeam": {
-      "en": "The Formosa Dreamers anchor TPBL nights in Taichung with mint-and-purple branding on the glass. Bench-side drums face the team tunnel under Section 113 in most layouts.",
-      "zh": "福爾摩沙夢想家主場以薄荷綠與紫配色佔滿記分台。應援鼓陣多半守在讓球隊進場的隧道口一側。"
+      "en": "TPBL lists the Formosa Dreamers with the Taichung Intercontinental Mini Egg as their home arena.",
+      "zh": "TPBL福爾摩沙夢想家官方主場為臺中洲際迷你蛋。"
     },
     "visiting": {
-      "en": "Take TRA to Taichung Station, then Taichung Metro Green Line toward Beitun to Fengping or nearby stops and walk the sports park. Driving uses Century Boulevard lots; allow time when baseball and basketball double-book the zone.",
-      "zh": "台鐵到臺中站後轉臺中捷運綠線往豐原方向，在豐平或周邊站下車步行進園區。開車可走世紀路周邊停車場；棒球與籃球同週賽事時車位較緊。"
+      "en": "Take MRT Green Line to Wenxin Chongde Station, then buses 12, 58, 58副, 71, or 701 to Taichung Intercontinental Baseball Stadium stop and walk about one minute. From Taichung Railway Station, buses 65 (rear station) or 58 (front station) also reach the same stop.",
+      "zh": "捷運綠線至文心崇德站，轉乘12、58、58副、71、701路公車至「臺中洲際棒球場」站步行約1分鐘。臺中火車站後站可搭65路、前站可搭58路崇德幹線到同站。出發前請查球隊或場館交通公告。"
     }
   }
 }

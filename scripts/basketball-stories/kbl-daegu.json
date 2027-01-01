@@ -1,30 +1,46 @@
 {
   "stadiumId": "kbl-daegu",
   "sources": [
-    "https://en.wikipedia.org/wiki/Daegu_Gymnasium",
-    "https://ko.wikipedia.org/wiki/%EB%8C%80%EA%B5%AC%EC%B2%B4%EC%9C%A1%EA%B4%80",
-    "https://en.wikipedia.org/wiki/Daegu_KOGAS_Pegasus"
+    "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Daegu Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 3867",
+      "url": "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+    },
+    {
+      "text": "Daegu KOGAS Pegasus plays here",
+      "url": "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Daegu_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Daegu Gymnasium sits in the Suseong sports cluster that also feeds Daegu FC and baseball crowds. Daegu KOGAS Pegasus schedule home dates here after the Tongyang Orions lineage left the city, keeping pro hoops alive in Korea’s fourth-largest metro.",
-      "zh": "大邱體育館位在壽城體育園區，與足球、棒球場共用周邊動線。大邱KOGAS飛馬承接東陽系血脈後在此排主場，維持韓國第四大都會的職業籃球能見度。"
+      "en": "Daegu Gymnasium in Daegu hosts KBL basketball; the building is associated with the Daegu Gymnasium article.",
+      "zh": "大邱體育館為KBL球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Listed capacity is 3,867 seats—the tightest permanent KBL floor in this dataset. Baseline stacks feel arm’s-length from inbound plays, so officials hear every complaint from the first row.",
-      "zh": "資料登錄容量3,867席，是本資料庫最迷你KBL主場之一。底線看台幾乎貼界外球，第一排便能把質疑吼到裁判耳裡。"
+      "en": "The building seats about 3867 for basketball.",
+      "zh": "大邱體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "The building hosted Tongyang Orions playoff runs before KOGAS branding arrived. Pegasus reached the 2018–19 finals but fell 4–1 to Ulsan Mobis; the 2001–02 Tongyang club also won a league title during its Daegu era.",
-      "zh": "東陽時代曾在這裡打季後賽。KOGAS於2018–19進決賽但以1比4不敵蔚山摩比斯；更早的2001–02東陽雌獅也在大邱年代拿過聯盟冠軍。"
+      "en": "The venue has hosted major basketball events cited in the Daegu Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "KOGAS sky-blue jerseys pair with Pegasus wing logos on the shot clocks. Student drummers pound the south baseline during free throws, a Daegu tradition carried over from college rivalries.",
-      "zh": "KOGAS主場天藍球衣搭配計時器上的飛馬翼標。罰球時南側底線學生鼓陣猛敲，延續大邱大學恩怨帶來的應援習性。"
+      "en": "Home team(s): Daegu KOGAS Pegasus.",
+      "zh": "大邱體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Daegu Metro Line 3 stops at Suseongmot Station; walk ten minutes along the reservoir path to the gymnasium. Line 2 Banwoldang also feeds buses toward Suseong. Try naengmyeon or pork-cutlet alleys near Dongseong-ro after late tip-offs.",
-      "zh": "大邱地鐵3號線壽城湖站下車，沿湖步道步行約十分鐘。2號線中央路站也可轉公車往壽城。晚場結束後可到東城路一帶吃冷麵或炸豬排定食。"
+      "en": "The arena stands in Daegu; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在大邱，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

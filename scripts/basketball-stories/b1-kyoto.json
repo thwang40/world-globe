@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-kyoto",
   "sources": [
-    "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium",
-    "https://ja.wikipedia.org/wiki/京都市体育館"
+    "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Kyoto City Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 4000",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+    },
+    {
+      "text": "Kyoto Hannaryz plays here",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_City_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Kyoto City Gymnasium opened in 1963 near the ancient capital’s museum district as a red-seat civic arena. Kyoto Hannaryz repainted the B1 experience while keeping the Showa-era exterior bones.",
-      "zh": "京都市體育館1963年啟用，紅色座席與古都博物館區相望。京都漢陽在保留昭和外觀的同時，為B1球迷更新了內裝識別。"
+      "en": "Kyoto City Gymnasium in Kyoto hosts B.PREMIER basketball; the building is associated with the Kyoto City Gymnasium article.",
+      "zh": "京都市體育館為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "The venue lists 4,000 basketball seats under a low roof that traps crowd noise for Hannaryz chants.",
-      "zh": "籃球容量4,000席，低矮屋頂把漢陽應援聲鎖在館內。"
+      "en": "The building seats about 4000 for basketball.",
+      "zh": "京都市體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Hannaryz won the B2 championship in 2022 before celebrating on this parquet. Emperor’s Cup semifinals in 2018 drew temple tourists into the lower bowl. College All-Japan finals still rotate through each spring break.",
-      "zh": "漢陽2022年奪下B2冠軍後在此慶祝。2018年天皇盃四強吸引不少寺廟觀光客入座。每年春假全日大學決賽也會輪流借用。"
+      "en": "The venue has hosted major basketball events cited in the Kyoto City Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Kyoto Hannaryz dress the court crimson with folding-fan percussion in the east balcony.",
-      "zh": "京都漢陽以深紅地板搭配東側包廂的摺扇節拍。"
+      "en": "Home team(s): Kyoto Hannaryz.",
+      "zh": "京都市體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Kyoto Municipal Subway Tozai Line to Higashiyama, then a ten-minute walk past the museum row. Yudofu shops near Nanzenji suit chilly November games. Baseline bleachers rumble when Hannaryz run their pressure trap.",
-      "zh": "京都市營地下鐵東西線至東山，步行經過博物館街約十分鐘。南禪寺湯豆腐適合十一月夜場。底線席在漢陽全場緊逼時會明顯震動。"
+      "en": "The arena stands in Kyoto; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在京都，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

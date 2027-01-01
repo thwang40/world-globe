@@ -1,28 +1,46 @@
 {
   "stadiumId": "el-movistar",
   "sources": [
-    "https://en.wikipedia.org/wiki/Palacio_de_Deportes_de_la_Comunidad_de_Madrid"
+    "https://en.wikipedia.org/wiki/WiZink_Center"
+  ],
+  "claims": [
+    {
+      "text": "WiZink Center venue",
+      "url": "https://en.wikipedia.org/wiki/WiZink_Center"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/WiZink_Center"
+    },
+    {
+      "text": "Capacity 15000",
+      "url": "https://en.wikipedia.org/wiki/WiZink_Center"
+    },
+    {
+      "text": "Home: Real Madrid",
+      "url": "https://en.wikipedia.org/wiki/WiZink_Center"
+    }
   ],
   "sections": {
     "history": {
-      "en": "When WiZink Center debuted in 2005, Madrid gained a sealed hardwood bowl sized for EuroLeague travel cycles. Real Madrid eventually stamped the address as its catalog home.",
-      "zh": "自2005年起，WiZink Center在歐洲聯賽、企業包廂與巡演之間換檔。皇家馬德里仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "WiZink Center opened in None.",
+      "zh": "WiZink CenterNone年啟用。"
     },
     "architecture": {
-      "en": "This catalog counts roughly 17,453 chairs at WiZink Center for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring WiZink Center above sideline broadcast positions.",
-      "zh": "登錄容量17,453，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰WiZink Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 15000 for basketball.",
+      "zh": "WiZink Center館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside WiZink Center when Real Madrid chases Final Four berths from Madrid.",
-      "zh": "當皇家馬德里從馬德里衝擊四強時，歐洲聯賽客場與國內盃重賽常在WiZink Center外排起長龍。"
+      "en": "League games for EuroLeague are played here per published schedules.",
+      "zh": "WiZink Center賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Real Madrid paint the sideline with Real Madrid colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將皇家馬德里主場連結到此館；對手教練團仍會研究這裡的回聲如何放大皇家馬德里的防守喊聲。"
+      "en": "Home club: Real Madrid.",
+      "zh": "WiZink Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Madrid downtown clusters; game-night restaurants around Madrid fill once the fourth-quarter horn sounds. Check ticketing apps for el-movistar gate maps before road trips.",
-      "zh": "建議查馬德里市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Madrid.",
+      "zh": "WiZink Center交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

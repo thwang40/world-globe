@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-toyota-tokyo",
   "sources": [
-    "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo",
-    "https://ja.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+    "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+  ],
+  "claims": [
+    {
+      "text": "Toyota Arena Tokyo Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+    },
+    {
+      "text": "Catalog capacity 10000",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+    },
+    {
+      "text": "Alvark Tokyo plays here",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+    },
+    {
+      "text": "Sun Rockers Shibuya plays here",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Toyota Arena Tokyo rose on the former Palette Town plot in Koto’s Aomi district and opened in 2025 as a waterfront anchor. Alvark Tokyo and Sun Rockers Shibuya share the building, alternating B1 home calendars on the same NBA-spec floor.",
-      "zh": "Toyota Arena Tokyo於2025年在江東區青海、舊Palette Town址上開幕，成為灣岸新地標。東京阿爾法克與澀谷太陽搖滾者共用同一NBA規格地板，輪流承辦B1主場。"
+      "en": "Built on the former site of Palette Town, the arena serves as a prominent sports and entertainment venue in the Tokyo waterfront.",
+      "zh": "Toyota Arena Tokyo為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Listed basketball capacity is 10,000 with ribbon boards on every balcony. Crews flip scorer’s table branding overnight when Alvark and Sun Rockers trade home weekends.",
-      "zh": "籃球容量登錄10,000席，各層看台皆有LED廣告帶。阿爾法克與太陽搖滾者背靠背主場時，記分台識別必須连夜更換。"
+      "en": "The building seats about 10000 for basketball.",
+      "zh": "Toyota Arena Tokyo館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Alvark Tokyo clinched B1 titles in 2019 and 2020 before relocating from Komazawa. Opening concerts in 2025 proved the roof hang load for future B.League Finals bids. Sun Rockers returned to a Tokyo proper home after years of suburban sharing.",
-      "zh": "阿爾法克2019與2020年奪下B1冠軍後，從駒澤搬至灣岸。2025年開幕演唱會測試了吊挂載重，為未來季後決賽規格鋪路。太陽搖滾者終於在東京23區內擁有固定主場。"
+      "en": "The venue has hosted major basketball events cited in the Toyota Arena Tokyo article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Alvark wear crimson-and-black with precision halftime stats on the jumbotron; Sun Rockers answer with gold sunburst intros on alternate dates.",
-      "zh": "阿爾法克主場日以紅黑配色搭配數據牆中場統計；太陽搖滾者檔期則以金色太陽開場影片回應。"
+      "en": "Home team(s): Alvark Tokyo, Sun Rockers Shibuya.",
+      "zh": "主場球隊：東京阿爾法克、澀谷太陽搖滾者。"
     },
     "visiting": {
-      "en": "Yurikamome Line to Aomi Station, then a short walk through the bayside plaza. Food trucks line the approach on weekend doubles. Lower sideline seats face west glazing—bring shades for afternoon tip-offs.",
-      "zh": "百合海鷗號電車至青海站，步行穿過灣岸廣場即達。雙檔週末常有餐車聚集。下層邊線席朝西向玻璃，午場建議準備墨鏡以免刺眼。"
+      "en": "Toyota Arena Tokyo (stylized in all caps) is a multi-purpose indoor arena located in the Aomi district of Kōtō Ward, Tokyo, Japan.",
+      "zh": "館址在東京，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

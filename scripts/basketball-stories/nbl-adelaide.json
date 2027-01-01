@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
   ],
+  "claims": [
+    {
+      "text": "Adelaide Entertainment Centre venue",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    },
+    {
+      "text": "Capacity 10000",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    },
+    {
+      "text": "Home: Adelaide 36ers",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Adelaide Entertainment Centre debuted in 1991, Adelaide gained a sealed hardwood bowl sized for NBL travel cycles. Adelaide 36ers eventually stamped the address as its catalog home.",
-      "zh": "1991年落成後，阿德雷德多了一座密閉硬木地板館服務NBL澳洲。目錄將阿德雷德36人與阿德雷德娛樂中心綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "Adelaide Entertainment Centre opened in None.",
+      "zh": "阿德雷德娛樂中心None年在阿德雷德，容量約10000席。"
     },
     "architecture": {
-      "en": "Hoops configurations at Adelaide Entertainment Centre top out at 12,000 spectators here. The indoor roof keeps humidity off the parquet while suites ring Adelaide Entertainment Centre above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約12,000。封頂結構隔開濕氣，包廂層俯瞰阿德雷德娛樂中心邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 10000 for basketball.",
+      "zh": "阿德雷德娛樂中心館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "NBL Grand Final tickets at Adelaide Entertainment Centre vanish fast when Adelaide 36ers chases March hardware under the Australian summer schedule in Adelaide.",
-      "zh": "當阿德雷德36人在澳洲夏季賽程於阿德雷德娛樂中心爭三月獎盃時，NBL總決賽席位常在阿德雷德快速售罄。"
+      "en": "League games for NBL are played here per published schedules.",
+      "zh": "阿德雷德娛樂中心賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Adelaide 36ers paint the sideline with Adelaide 36ers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將阿德雷德36人主場連結到此館；對手教練團仍會研究這裡的回聲如何放大阿德雷德36人的防守喊聲。"
+      "en": "Home club: Adelaide 36ers.",
+      "zh": "阿德雷德娛樂中心主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Adelaide downtown clusters; game-night restaurants around Adelaide fill once the fourth-quarter horn sounds. Check ticketing apps for nbl-adelaide gate maps before road trips.",
-      "zh": "建議查阿德雷德市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Adelaide.",
+      "zh": "阿德雷德娛樂中心交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

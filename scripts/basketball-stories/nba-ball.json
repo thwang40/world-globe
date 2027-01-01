@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ball_Arena"
   ],
+  "claims": [
+    {
+      "text": "Ball Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Ball_Arena"
+    },
+    {
+      "text": "Catalog opened 1999",
+      "url": "https://en.wikipedia.org/wiki/Ball_Arena"
+    },
+    {
+      "text": "Catalog capacity 19520",
+      "url": "https://en.wikipedia.org/wiki/Ball_Arena"
+    },
+    {
+      "text": "Denver Nuggets plays here",
+      "url": "https://en.wikipedia.org/wiki/Ball_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Ball Arena debuted in 1999, Denver gained a sealed hardwood bowl sized for NBA travel cycles. Denver Nuggets eventually stamped the address as its catalog home.",
-      "zh": "1999年落成後，丹佛多了一座密閉硬木地板館服務NBA。目錄將丹佛金塊與Ball Arena綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "Opened in 1999, it is the home arena of the Denver Nuggets of the National Basketball Association (NBA), the Colorado Avalanche of the National Hockey League (NHL) and the Colorado Mammoth of the National Lacrosse League (NLL).",
+      "zh": "Ball Arena1999年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Ball Arena carries 19,155 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Ball Arena above sideline broadcast positions.",
-      "zh": "資料庫所列硬木地板場次容量為19,155席。封頂結構隔開濕氣，包廂層俯瞰Ball Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 19520 for basketball.",
+      "zh": "Ball Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Draft-lottery parties and All-Star footprints still dot Ball Arena social feeds whenever Denver Nuggets sells late-season home pushes in 1999s-vintage sightlines.",
-      "zh": "樂透秀與明星週花絮常在Ball Arena社群出現，丹佛金塊賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+      "en": "Opened in 1999, it is the home arena of the Denver Nuggets of the National Basketball Association (NBA), the Colorado Avalanche of the National Hockey League (NHL) and the Colorado Mammoth of the National Lacrosse League (NLL).",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Denver Nuggets paint the sideline with Denver Nuggets colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將丹佛金塊主場連結到此館；對手教練團仍會研究這裡的回聲如何放大丹佛金塊的防守喊聲。"
+      "en": "Home team(s): Denver Nuggets.",
+      "zh": "Ball Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "RTD light rail stops at Pepsi Center–Elitch Gardens; altitude-friendly hydration matters before walking from the 16th Street Mall shuttle. Check ticketing apps for nba-ball gate maps before road trips.",
-      "zh": "RTD輕軌在百事中心／Elitch Gardens停靠；自16街免費接駁走來記得補水適應海拔。出遠門前先在票證App核對本館入口公告。"
+      "en": "Ball Arena (formerly Pepsi Center) is a multi-purpose indoor arena located in Denver, Colorado, United States.",
+      "zh": "館址在丹佛，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

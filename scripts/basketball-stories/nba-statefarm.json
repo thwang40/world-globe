@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/State_Farm_Arena"
   ],
+  "claims": [
+    {
+      "text": "State Farm Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
+    },
+    {
+      "text": "Catalog opened 1999",
+      "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
+    },
+    {
+      "text": "Catalog capacity 17044",
+      "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
+    },
+    {
+      "text": "Atlanta Hawks plays here",
+      "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "State Farm Arena opened in 1999 as a downtown anchor for Atlanta hoops and concerts. The NBA schedule now routes Atlanta Hawks home crowds through its concourses between winter road trips.",
-      "zh": "State Farm Arena於1999年啟用，成為亞特蘭大NBA與演唱會的重要據點。亞特蘭大老鷹後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "It also served as home to the Atlanta Thrashers of the National Hockey League (NHL) from 1999 to 2011, before the team moved to Winnipeg and was renamed to the Winnipeg Jets, as well as the Atlanta Dream of the Women's National Basketball Association (WNBA) from 2008 to 2016 and 2019, and the temporary home of Georgia Tech basketball in 2011.",
+      "zh": "State Farm Arena1999年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Hoops configurations at State Farm Arena top out at 19,445 spectators here. The indoor roof keeps humidity off the parquet while suites ring State Farm Arena above sideline broadcast positions.",
-      "zh": "專案檔案以19,445席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰State Farm Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 17044 for basketball.",
+      "zh": "State Farm Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Conference-final clinchers and cup parades have marched across the State Farm Arena concourse after Atlanta Hawks home dates that linger past midnight local.",
-      "zh": "分區決賽封王與遊行起點曾從State Farm Arena外廊出發，亞特蘭大老鷹午夜場散場仍有人在市中心拍照。"
+      "en": "The arena serves as the home venue for the Atlanta Hawks of the National Basketball Association (NBA).",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Atlanta Hawks paint the sideline with Atlanta Hawks colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將亞特蘭大老鷹主場連結到此館；對手教練團仍會研究這裡的回聲如何放大亞特蘭大老鷹的防守喊聲。"
+      "en": "Home team(s): Atlanta Hawks.",
+      "zh": "State Farm Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "State Farm Arena sits above Philips Plaza—MARTA Five Points to Dome/GWCC/West End walk beats gameday surface lots. Check ticketing apps for nba-statefarm gate maps before road trips.",
-      "zh": "MARTA五站走到State Farm Arena比開車划算；鷹隊夜場廣場活動會改變封街。出遠門前先在票證App核對本館入口公告。"
+      "en": "State Farm Arena is an indoor arena located in Atlanta, Georgia, United States.",
+      "zh": "館址在亞特蘭大，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

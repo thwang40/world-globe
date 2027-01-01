@@ -1,28 +1,46 @@
 {
   "stadiumId": "cba-urumqi",
   "sources": [
-    "https://en.wikipedia.org/wiki/Ürümqi_Olympic_Sports_Center"
+    "https://en.wikipedia.org/wiki/Urumqi_Olympic_Sports_Center"
+  ],
+  "claims": [
+    {
+      "text": "Urumqi Olympic Sports Center venue",
+      "url": "https://en.wikipedia.org/wiki/Urumqi_Olympic_Sports_Center"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Urumqi_Olympic_Sports_Center"
+    },
+    {
+      "text": "Capacity 12000",
+      "url": "https://en.wikipedia.org/wiki/Urumqi_Olympic_Sports_Center"
+    },
+    {
+      "text": "Home: Xinjiang Flying Tigers",
+      "url": "https://en.wikipedia.org/wiki/Urumqi_Olympic_Sports_Center"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Since None, Urumqi Olympic Sports Center has rotated between CBA tenants, corporate suites, and touring acts in Ürümqi. Renovation cycles keep the bowl modern without erasing Xinjiang Flying Tigers sightlines.",
-      "zh": "None年落成後，烏魯木齊多了一座密閉硬木地板館服務CBA。目錄將新疆飛虎與烏魯木齊奧體綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "Urumqi Olympic Sports Center opened in None.",
+      "zh": "烏魯木齊奧體None年在烏魯木齊，容量約12000席。"
     },
     "architecture": {
-      "en": "Capacity on file for Urumqi Olympic Sports Center hardwood nights is 12,000. The indoor roof keeps humidity off the parquet while suites ring Urumqi Olympic Sports Center above sideline broadcast positions.",
-      "zh": "資料庫所列硬木地板場次容量為12,000席。封頂結構隔開濕氣，包廂層俯瞰烏魯木齊奧體邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 12000 for basketball.",
+      "zh": "烏魯木齊奧體館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "CBA playoff runs and summer NBA touring stops have sold out Urumqi Olympic Sports Center in Ürümqi when Xinjiang Flying Tigers guards trade buckets with visiting American imports.",
-      "zh": "當新疆飛虎在烏魯木齊與來訪外援對飆時，CBA季後賽與夏日NBA巡演常在烏魯木齊奧體封館售票。"
+      "en": "League games for CBA are played here per published schedules.",
+      "zh": "烏魯木齊奧體賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Xinjiang Flying Tigers paint the sideline with Xinjiang Flying Tigers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將新疆飛虎主場連結到此館；對手教練團仍會研究這裡的回聲如何放大新疆飛虎的防守喊聲。"
+      "en": "Home club: Xinjiang Flying Tigers.",
+      "zh": "烏魯木齊奧體主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Ürümqi downtown clusters; game-night restaurants around Ürümqi fill once the fourth-quarter horn sounds. Check ticketing apps for cba-urumqi gate maps before road trips.",
-      "zh": "建議查烏魯木齊市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Ürümqi.",
+      "zh": "烏魯木齊奧體交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

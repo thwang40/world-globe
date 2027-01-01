@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-saga",
   "sources": [
-    "https://en.wikipedia.org/wiki/Saga_Arena",
-    "https://ja.wikipedia.org/wiki/SAGAアリーナ"
+    "https://en.wikipedia.org/wiki/Saga_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Saga Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Saga_Arena"
+    },
+    {
+      "text": "Catalog capacity 8400",
+      "url": "https://en.wikipedia.org/wiki/Saga_Arena"
+    },
+    {
+      "text": "Saga Ballooners plays here",
+      "url": "https://en.wikipedia.org/wiki/Saga_Arena"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Saga_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "SAGA Arena opened in 2023 inside Sunrise Park as Kyushu’s newest large dome for sports and touring shows. Saga Ballooners immediately anchored B1 schedules on the fresh hardwood.",
-      "zh": "SAGA Arena於2023年在Sunrise Park開幕，是九州最新的大型圓頂。佐賀氣球人隨即把B1主場遷入全新木地板。"
+      "en": "The arena opened on 13 May 2023 and is used for sporting competitions, concerts, exhibitions and other entertainment events.",
+      "zh": "Saga Arena為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "The main hall lists 8,400 basketball seats beneath concentric roof rings built for quick concert resets.",
-      "zh": "主館籃球容量8,400席，同心圓屋頂利於演唱會快速換場。"
+      "en": "The arena has a maximum capacity of approximately 8,400 spectators in its main hall, making it one of the largest multi-purpose indoor arenas in the Kyushu region.",
+      "zh": "Saga Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Opening day in May 2023 launched hot-air balloon glows outside while Ballooners scrimmaged inside. B.League expansion marketing stops featured the dome on national broadcasts in 2024. Regional high-school championships christened the rims that summer.",
-      "zh": "2023年5月開幕夜，館外熱氣球亮燈、館內氣球人打練習賽。2024年B聯賽推廣列車在全國轉播露出穹頂。同年夏天高中區決賽也為籃框揭幕。"
+      "en": "The arena opened on 13 May 2023 and is used for sporting competitions, concerts, exhibitions and other entertainment events.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Saga Ballooners hoist orange balloon mascots with kids’ chalk-art tunnels at halftime.",
-      "zh": "佐賀氣球人 halftime 安排兒童粉筆畫通道，橙色熱氣球吉祥物會升空。"
+      "en": "Home team(s): Saga Ballooners.",
+      "zh": "Saga Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "JR Nagasaki Line to Balloon Saga Station on event days, or taxis from Saga Station. Sicilian rice burgers near the park entrance suit early arrivals. Mid-lower seats keep balloon launch videos in peripheral view.",
-      "zh": "賽日可搭JR長崎線至Balloon Saga站，或從佐賀站搭計程車。園區入口的西西里飯漢堡適合提早入場。中下層視角可同時看到熱氣球影片與場內戰況。"
+      "en": "SAGA Arena is a multi-purpose indoor arena located in Saga, Saga Prefecture, Japan.",
+      "zh": "館址在佐賀，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

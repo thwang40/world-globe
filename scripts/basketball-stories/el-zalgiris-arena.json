@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Žalgirio_Arena"
   ],
+  "claims": [
+    {
+      "text": "Žalgirio Arena venue",
+      "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
+    },
+    {
+      "text": "Capacity 15415",
+      "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
+    },
+    {
+      "text": "Home: Žalgiris",
+      "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Since 2011, Žalgirio Arena has rotated between EuroLeague tenants, corporate suites, and touring acts in Kaunas. Renovation cycles keep the bowl modern without erasing Žalgiris sightlines.",
-      "zh": "Žalgirio Arena於2011年啟用，成為考納斯歐洲聯賽與演唱會的重要據點。Žalgiris後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "Žalgirio Arena opened in None.",
+      "zh": "Žalgirio ArenaNone年啟用。"
     },
     "architecture": {
-      "en": "Hoops configurations at Žalgirio Arena top out at 15,688 spectators here. The indoor roof keeps humidity off the parquet while suites ring Žalgirio Arena above sideline broadcast positions.",
-      "zh": "資料庫所列硬木地板場次容量為15,688席。封頂結構隔開濕氣，包廂層俯瞰Žalgirio Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 15415 for basketball.",
+      "zh": "Žalgirio Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Žalgirio Arena when Žalgiris chases Final Four berths from Kaunas.",
-      "zh": "當Žalgiris從考納斯衝擊四強時，歐洲聯賽客場與國內盃重賽常在Žalgirio Arena外排起長龍。"
+      "en": "League games for EuroLeague are played here per published schedules.",
+      "zh": "Žalgirio Arena賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Žalgiris paint the sideline with Žalgiris colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將Žalgiris主場連結到此館；對手教練團仍會研究這裡的回聲如何放大Žalgiris的防守喊聲。"
+      "en": "Home club: Žalgiris.",
+      "zh": "Žalgirio Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Kaunas downtown clusters; game-night restaurants around Kaunas fill once the fourth-quarter horn sounds. Check ticketing apps for el-zalgiris-arena gate maps before road trips.",
-      "zh": "建議查考納斯市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Kaunas.",
+      "zh": "Žalgirio Arena交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

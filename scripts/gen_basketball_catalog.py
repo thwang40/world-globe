@@ -135,16 +135,16 @@ for tid, name, name_zh, conf, sid in nba_rows:
 arena(
     "tpbl-taichung",
     "TPBL",
-    "Taichung Intercontinental Basketball Stadium",
-    "Taichung Intercontinental Basketball Stadium",
-    "臺中洲際籃球館",
+    "Taichung Intercontinental Mini Egg",
+    "Taichung Intercontinental Mini Egg",
+    "臺中洲際迷你蛋",
     "Taichung",
     "臺中",
     "TW",
-    2006,
-    16000,
-    intro_en="Taichung Intercontinental Basketball Stadium hosts TPBL games including the Formosa Dreamers’ home games in the 2026–27 season.",
-    intro_zh="臺中洲際籃球館在 2026–27 季是 TPBL 賽事場地，也是福爾摩沙夢想家的主場。",
+    2017,
+    3000,
+    intro_en="The Taichung Intercontinental Mini Egg (multipurpose hall on the third floor of the Intercontinental Baseball Creative Park) opened in July 2017 with about 3,000 seats. In the 2026–27 TPBL season the Formosa Dreamers play their home games here.",
+    intro_zh="臺中洲際迷你蛋位於洲際棒球文創園區三樓多功能館，2017年7月啟用，約3,000席。2026–27季TPBL福爾摩沙夢想家主場在此舉行。",
 )
 arena(
     "tpbl-hsinchu",

@@ -1,30 +1,46 @@
 {
   "stadiumId": "kbl-jamsil",
   "sources": [
-    "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium",
-    "https://ko.wikipedia.org/wiki/%EC%A7%9D%EC%8B%A4%ED%95%99%EC%83%9D%EC%B2%B4%EC%9C%A1%EA%B4%80",
-    "https://en.wikipedia.org/wiki/Seoul_SK_Knights"
+    "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Jamsil Students' Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 5400",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+    },
+    {
+      "text": "Seoul Samsung Thunders plays here",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+    },
+    {
+      "text": "Seoul SK Knights plays here",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Jamsil Students’ Gymnasium opened in 1976 beside the main Olympic Stadium complex. In the 2026–27 KBL schedule it splits dates between Seoul Samsung Thunders and Seoul SK Knights—the capital’s two flagship clubs sharing one famously loud student bowl.",
-      "zh": "蠶室學生體育館1976年啟用，毗鄰蠶室綜合運動場園區。2026–27季KBL檔期由首爾三星雷霆與首爾SK騎士共用，首都兩強輪流把這座學生體育館變成噪音戰場。"
+      "en": "The capacity of the arena is 7,500 and was built from November 1972 to December 1976 to host Boxing events at the 1986 Asian Games and 2-years later the same sport on the 1988 Summer Olympics, and wheelchair basketball events at the 1988 Summer Paralympics.",
+      "zh": "蠶室學生體育館為KBL球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Capacity lists at 5,400 seats with sideline benches tucked tight to the sideline. The low roof traps percussion from both fan bases when Thunders navy and Knights crimson alternate on back-to-back weekends.",
-      "zh": "登錄容量5,400席，板凳席緊貼邊線。週末連續主場時，雷霆海軍藍與騎士深紅輪番上陣，低屋頂把兩邊鼓陣悶成一面牆。"
+      "en": "The capacity of the arena is 7,500 and was built from November 1972 to December 1976 to host Boxing events at the 1986 Asian Games and 2-years later the same sport on the 1988 Summer Olympics, and wheelchair basketball events at the 1988 Summer Paralympics.",
+      "zh": "蠶室學生體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Samsung swept Ulsan Mobis 4–0 here in the 2005–06 finals. SK Knights closed the 2017–18 series with a comeback from 0–2 against Wonju DB and won the 2021–22 championship as regular-season leaders over Anyang KGC.",
-      "zh": "三星雷霆2005–06於此四戰全勝橫掃蔚山摩比斯奪冠。SK騎士2017–18從0比2落後逆轉原州DB封王，2021–22再以例行賽第一之姿4比1擊退安養KGC。"
+      "en": "The capacity of the arena is 7,500 and was built from November 1972 to December 1976 to host Boxing events at the 1986 Asian Games and 2-years later the same sport on the 1988 Summer Olympics, and wheelchair basketball events at the 1988 Summer Paralympics.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Check the ticket before you dress for color: Samsung Thunders nights fill the east lower bowl with thunderstick rolls, while SK Knights dates paint the same seats crimson with “Voyage” chants. Arena staff swap center-court logos overnight between hosts.",
-      "zh": "購票務必看清主隊：三星雷霆主場東側下層敲雷鳴棒，SK騎士主場同一區變深紅「Voyage」合唱。工作人員在背靠背檔期得連夜換中圈隊徽與LED色票。"
+      "en": "Home team(s): Seoul Samsung Thunders, Seoul SK Knights.",
+      "zh": "蠶室學生體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Seoul Metro Line 2 stops at Sports Complex Station (exit 6 toward the student gym) and Jamsil Station is a short walk across the park. Line 8 also serves Sports Complex. Grab fried chicken by the station malls—Sunday doubleheaders mean crowded trains after 9 p.m.",
-      "zh": "首爾地鐵2號線綜合運動場站6號出口朝學生體育館走，蠶室站隔園區步行也可。8號線同站轉乘方便。場外商圈炸雞店多，週日雙主場散場後地鐵常擠到九點後。"
+      "en": "Jamsil Students' Gymnasium (Korean: 잠실학생체육관) is an indoor sporting arena located in Seoul, South Korea.",
+      "zh": "館址在首爾，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

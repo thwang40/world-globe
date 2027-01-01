@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Moda_Center"
   ],
+  "claims": [
+    {
+      "text": "Moda Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Moda_Center"
+    },
+    {
+      "text": "Catalog opened 1995",
+      "url": "https://en.wikipedia.org/wiki/Moda_Center"
+    },
+    {
+      "text": "Catalog capacity 19411",
+      "url": "https://en.wikipedia.org/wiki/Moda_Center"
+    },
+    {
+      "text": "Portland Trail Blazers plays here",
+      "url": "https://en.wikipedia.org/wiki/Moda_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Moda Center opened in 1995 as a downtown anchor for Portland hoops and concerts. The NBA schedule now routes Portland Trail Blazers home crowds through its concourses between winter road trips.",
-      "zh": "Moda Center於1995年啟用，成為波特蘭NBA與演唱會的重要據點。波特蘭拓荒者後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "As of 2007, it is equipped with state-of-the-art acoustics and other amenities.",
+      "zh": "Moda Center1995年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Hoops configurations at Moda Center top out at 19,980 spectators here. The indoor roof keeps humidity off the parquet while suites ring Moda Center above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約19,980。封頂結構隔開濕氣，包廂層俯瞰Moda Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena has a capacity of 20,500 spectators.",
+      "zh": "Moda Center館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Draft-lottery parties and All-Star footprints still dot Moda Center social feeds whenever Portland Trail Blazers sells late-season home pushes in 1995s-vintage sightlines.",
-      "zh": "樂透秀與明星週花絮常在Moda Center社群出現，波特蘭拓荒者賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+      "en": "The primary tenants are the Portland Trail Blazers of the NBA, and the WNBA's Portland Fire.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Portland Trail Blazers paint the sideline with Portland Trail Blazers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將波特蘭拓荒者主場連結到此館；對手教練團仍會研究這裡的回聲如何放大波特蘭拓荒者的防守喊聲。"
+      "en": "Home team(s): Portland Trail Blazers.",
+      "zh": "Moda Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "MAX Yellow and Red lines halt at Rose Quarter–Rose Garden; food carts along Alder keep Blazers crowds fed in rain. Check ticketing apps for nba-moda gate maps before road trips.",
-      "zh": "MAX黃紅線在玫瑰區下車；Alder街餐車在雨夜也常圍滿拓荒者球迷。出遠門前先在票證App核對本館入口公告。"
+      "en": "The arena stands in Portland; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在波特蘭，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

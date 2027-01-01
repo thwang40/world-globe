@@ -1,29 +1,46 @@
 {
   "stadiumId": "cba-guoxin",
   "sources": [
-    "https://zh.wikipedia.org/wiki/%E5%9B%BD%E4%BF%A1%E4%BD%93%E8%82%B2%E9%A4%A8",
-    "https://en.wikipedia.org/wiki/Qingdao_Guoxin_Stadium"
+    "https://en.wikipedia.org/wiki/Guoxin_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Guoxin Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Guoxin_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 10000",
+      "url": "https://en.wikipedia.org/wiki/Guoxin_Gymnasium"
+    },
+    {
+      "text": "Qingdao Eagles plays here",
+      "url": "https://en.wikipedia.org/wiki/Guoxin_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Guoxin_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Guoxin Gymnasium opened in 2009 as the diamond-roof centerpiece of Qingdao’s Tongan Road sports park, hosting national short-track and figure-skating tests ahead of the 2009 National Games. Qingdao Eagles moved their CBA operations into the arena once the building proved it could flip between ice sheets and hardwood.",
-      "zh": "國信體育館2009年在嶗山同安路園區啟用，鑽石折面屋頂成為十一運冰上項目試賽場。青島雄鷹在館內驗證冰地轉換可行後，便把CBA主場固定在此。"
+      "en": "Guoxin Gymnasium in Qingdao hosts CBA basketball; the building is associated with the Guoxin Gymnasium article.",
+      "zh": "國信體育館為CBA球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Listed capacity is 12,500 under the faceted “diamond” lid with roughly 48,000 square meters of built area. Bowl geometry keeps upper-deck fans above the three-point arc while floor crews swap hockey refrigerant pipes for basketball goals between event weeks.",
-      "zh": "登錄容量12,500席，折面屋頂像一枚藍色鑽石，總建築面積約4.8萬平方公尺。上層看台仍俯視三分線弧頂，工作人員能在不同檔期間拆除冰場管線、換上籃架。"
+      "en": "The building seats about 10000 for basketball.",
+      "zh": "國信體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "The 2009 National Games packed the new building for skating and table-tennis finals before most locals had memorized the bus stops. International badminton mixed-team championships later used the same concourses, and CBA playoff pushes now sell courtside tables that overlook Laoshan district rooftops.",
-      "zh": "十一運當年，民眾尚在熟悉公車動線，館內已辦完速滑與乒乓決賽。後續國際羽球混合團體賽沿用同一環廊，如今季後搶位時，場邊桌能眺望嶗山方向天際。"
+      "en": "The venue has hosted major basketball events cited in the Guoxin Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Qingdao Eagles paint the floor in coastal blues for CBA seasons, leaning on student sections from nearby universities when tip-offs fall on weeknights. Visiting wings hear seagull-themed cues that match the club’s harbor-city marketing.",
-      "zh": "青島雄鷹以海藍色調主場地板，平日賽事常有近距離大學生區塊。客隊側翼會聽見與海港城市行銷呼應的海鷗節拍與口號。"
+      "en": "Home team(s): Qingdao Eagles.",
+      "zh": "國信體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Ride Metro Line 2 to Qingdao Sport Center Station and follow signs east toward Tongan Road. Mall kitchens along the sports park perimeter serve beer-braised seafood; ride-hail pickup points move when national skating tours load trucks on the loading dock.",
-      "zh": "搭地鐵2號線到青島體育中心站，沿同安路標示往東走到北側門禁。園區外商圈有蛤蜊與啤酒蝦，若館同時有冰上巡迴裝卸，臨停上客點會改到東側空地。"
+      "en": "The arena stands in Qingdao; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在青島，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

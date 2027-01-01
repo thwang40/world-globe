@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-xebio",
   "sources": [
-    "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai",
-    "https://ja.wikipedia.org/wiki/ゼビオアリーナ仙台"
+    "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+  ],
+  "claims": [
+    {
+      "text": "Xebio Arena Sendai Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+    },
+    {
+      "text": "Catalog capacity 5038",
+      "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+    },
+    {
+      "text": "Sendai 89ers plays here",
+      "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Xebio Arena Sendai opened in 2012 in Miyagi as a multi-sport hall now famous for convertible ice layouts. Sendai 89ers settled their B1 identity here after years of civic gym hops.",
-      "zh": "仙台Xebio體育館2012年啟用，以可鋪冰面的轉換設計聞名。仙台89人自2012年起在此穩定舉辦B聯賽主場，告別早年四處借館。"
+      "en": "Since July 2025, Xebio Arena Sendai is housing a permanent skating rink.",
+      "zh": "Xebio Arena Sendai為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Basketball listings show 5,038 seats with insulated ice slabs hidden beneath removable hardwood panels.",
-      "zh": "籃球登錄容量5,038席，冰面隔熱層上再鋪活動木地板，轉場需一整夜。"
+      "en": "The building seats about 5038 for basketball.",
+      "zh": "Xebio Arena Sendai館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "A permanent skating rink installation in 2025 forced tighter turnarounds before 89ers home stands. B.League All-Star voting events visited Sendai in 2019 with dunk contests on this floor. Tohoku disaster-relief charity games used the bowl in 2012.",
-      "zh": "2025年常設滑冰場啟用後，89人賽後拆冰的時間表更緊。2019年B聯賽明星票選活動在此辦灌籃賽。2012年也曾舉辦東北賑災慈善賽。"
+      "en": "The venue has hosted major basketball events cited in the Xebio Arena Sendai article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Sendai 89ers run green-and-black intros with hip-hop D.J. breaks in the north end zone.",
-      "zh": "仙台89人主場以墨綠黑配色搭配北端嘻哈DJ過場。"
+      "en": "Home team(s): Sendai 89ers.",
+      "zh": "Xebio Arena Sendai主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "JR Tohoku Shinkansen and Senseki Line converge at Sendai Station; loople buses serve arena stops. Gyutan grills line Ichibancho for postgame protein. Lower corners hug the baseline for rebound crashes.",
-      "zh": "JR東北新幹線與仙石線在仙台站交會，循環巴士有體育館站。一番町牛舌燒是賽後熱門。下層底角席最接近籃板衝撞。"
+      "en": "Xebio Arena Sendai (ゼビオアリーナ仙台) is an arena located in the city of Sendai in Miyagi Prefecture, Japan.",
+      "zh": "館址在仙台，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

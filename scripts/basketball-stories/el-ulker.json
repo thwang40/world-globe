@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
   ],
+  "claims": [
+    {
+      "text": "Ülker Sports and Event Hall venue",
+      "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
+    },
+    {
+      "text": "Capacity 13000",
+      "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
+    },
+    {
+      "text": "Home: Fenerbahçe",
+      "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Since 2012, Ülker Sports and Event Hall has rotated between EuroLeague tenants, corporate suites, and touring acts in Istanbul. Renovation cycles keep the bowl modern without erasing Fenerbahçe sightlines.",
-      "zh": "自2012年起，烏爾克體育館在歐洲聯賽、企業包廂與巡演之間換檔。費內巴切仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "Ülker Sports and Event Hall opened in None.",
+      "zh": "烏爾克體育館None年在伊斯坦堡，容量約13000席。"
     },
     "architecture": {
-      "en": "This catalog counts roughly 13,800 chairs at Ülker Sports and Event Hall for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Ülker Sports and Event Hall above sideline broadcast positions.",
-      "zh": "登錄容量13,800，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰烏爾克體育館邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 13000 for basketball.",
+      "zh": "烏爾克體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Ülker Sports and Event Hall when Fenerbahçe chases Final Four berths from Istanbul.",
-      "zh": "當費內巴切從伊斯坦堡衝擊四強時，歐洲聯賽客場與國內盃重賽常在烏爾克體育館外排起長龍。"
+      "en": "League games for EuroLeague are played here per published schedules.",
+      "zh": "烏爾克體育館賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Fenerbahçe paint the sideline with Fenerbahçe colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將費內巴切主場連結到此館；對手教練團仍會研究這裡的回聲如何放大費內巴切的防守喊聲。"
+      "en": "Home club: Fenerbahçe.",
+      "zh": "烏爾克體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Istanbul downtown clusters; game-night restaurants around Istanbul fill once the fourth-quarter horn sounds. Check ticketing apps for el-ulker gate maps before road trips.",
-      "zh": "建議查伊斯坦堡市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Istanbul.",
+      "zh": "烏爾克體育館交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
   ],
+  "claims": [
+    {
+      "text": "Derwent Entertainment Centre venue",
+      "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
+    },
+    {
+      "text": "Capacity 4340",
+      "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
+    },
+    {
+      "text": "Home: Tasmania JackJumpers",
+      "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Since 1989, Derwent Entertainment Centre has rotated between NBL tenants, corporate suites, and touring acts in Hobart. Renovation cycles keep the bowl modern without erasing Tasmania JackJumpers sightlines.",
-      "zh": "自1989年起，德文特娛樂中心在NBL澳洲、企業包廂與巡演之間換檔。塔斯馬尼亞跳跳虎仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "Derwent Entertainment Centre opened in None.",
+      "zh": "德文特娛樂中心None年在荷巴特，容量約4340席。"
     },
     "architecture": {
-      "en": "Capacity on file for Derwent Entertainment Centre hardwood nights is 7,500. The indoor roof keeps humidity off the parquet while suites ring Derwent Entertainment Centre above sideline broadcast positions.",
-      "zh": "此館在專案中的籃球席位上限約7,500。封頂結構隔開濕氣，包廂層俯瞰德文特娛樂中心邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 4340 for basketball.",
+      "zh": "德文特娛樂中心館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "NBL Grand Final tickets at Derwent Entertainment Centre vanish fast when Tasmania JackJumpers chases March hardware under the Australian summer schedule in Hobart.",
-      "zh": "當塔斯馬尼亞跳跳虎在澳洲夏季賽程於德文特娛樂中心爭三月獎盃時，NBL總決賽席位常在荷巴特快速售罄。"
+      "en": "League games for NBL are played here per published schedules.",
+      "zh": "德文特娛樂中心賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Tasmania JackJumpers paint the sideline with Tasmania JackJumpers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將塔斯馬尼亞跳跳虎主場連結到此館；對手教練團仍會研究這裡的回聲如何放大塔斯馬尼亞跳跳虎的防守喊聲。"
+      "en": "Home club: Tasmania JackJumpers.",
+      "zh": "德文特娛樂中心主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Hobart downtown clusters; game-night restaurants around Hobart fill once the fourth-quarter horn sounds. Check ticketing apps for nbl-hobart gate maps before road trips.",
-      "zh": "建議查荷巴特市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Hobart.",
+      "zh": "德文特娛樂中心交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

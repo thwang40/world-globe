@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-kitayell",
   "sources": [
-    "https://en.wikipedia.org/wiki/Hokkai_Kitayell",
-    "https://ja.wikipedia.org/wiki/北海道立総合体育センター"
+    "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+  ],
+  "claims": [
+    {
+      "text": "Hokkai Kitayell Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+    },
+    {
+      "text": "Catalog capacity 8000",
+      "url": "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+    },
+    {
+      "text": "Levanga Hokkaido plays here",
+      "url": "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Hokkai_Kitayell"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Hokkaido Prefectural Sports Center opened in 1999 in Sapporo’s Toyohira ward, nicknamed Kitayell for its twin domes. Levanga Hokkaido anchor winter B1 schedules here when snow makes road trips costly.",
-      "zh": "北海道立綜合體育中心1999年在札幌豐平區啟用，暱稱Kitayell的雙圓頂是當地地標。北海道雷班加在漫長冬季以此為B1主場，減少雪地交通風險。"
+      "en": "It hosted some of the group games for the 2006 FIBA World Championship and also for the 2006 Women's Volleyball World Championship.",
+      "zh": "北小樽檢瓶斗體育館為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "The main dome lists 8,000 basketball seats beside a smaller secondary arena for training expos.",
-      "zh": "主圓頂籃球容量8,000席，副館則承接訓練與展示活動，動線標示需留意。"
+      "en": "Sometimes called Kitayell, the capacity of the main arena is 8,000.",
+      "zh": "北小樽檢瓶斗體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Group games of the 2006 FIBA World Championship spilled chants into Kitayell’s outer plaza. Levanga B1 playoff nights in 2019 froze nearby souvenir lanes with ramen warm-up tents. Women’s volleyball worlds also tested floor padding here in 2006.",
-      "zh": "2006年FIBA世界盃分組賽在此掀起觀眾浪潮。雷班加2019年季後賽夜，外廣場還設拉麵帳篷禦寒。同年女子排球世界錦標賽也驗證了地板緩衝規格。"
+      "en": "It hosted some of the group games for the 2006 FIBA World Championship and also for the 2006 Women's Volleyball World Championship.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Levanga Hokkaido drape the sideline in snowflake motifs with deer mascot skits at halftime.",
-      "zh": "北海道雷班加以雪花圖樣裝飾邊線，中場常有鹿吉祥物短劇。"
+      "en": "Home team(s): Levanga Hokkaido.",
+      "zh": "北小樽檢瓶斗體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Sapporo Municipal Subway Tozai Line to Shiroishi Station, then bus 14 or 106 toward Kitayell. Soup curry stalls dominate postgame dining. Upper ring seats stay warm but far from baseline action.",
-      "zh": "札幌市營地下鐵東西線至白石站，轉14或106號公車。賽後湯咖哩是當地必吃。上層環狀席較暖和但離底線較遠。"
+      "en": "Hokkaido Prefectural Sports Center (北海道立総合体育センター, Hokkaidō-ritsu Sōgō Taiiku Sentā) is an indoor sporting arena located in Toyohira-ku, Sapporo, Japan.",
+      "zh": "館址在札幌，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

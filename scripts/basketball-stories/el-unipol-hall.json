@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Unipol_Hall"
   ],
+  "claims": [
+    {
+      "text": "Unipol Hall venue",
+      "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
+    },
+    {
+      "text": "Capacity 11000",
+      "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
+    },
+    {
+      "text": "Home: Virtus Bologna",
+      "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Unipol Hall debuted in 2026, Bologna gained a sealed hardwood bowl sized for EuroLeague travel cycles. Virtus Bologna eventually stamped the address as its catalog home.",
-      "zh": "自2026年起，Unipol Hall在歐洲聯賽、企業包廂與巡演之間換檔。維圖斯博洛尼亞仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "Unipol Hall opened in None.",
+      "zh": "Unipol HallNone年在博洛尼亞，容量約11000席。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for Unipol Hall reach about 11,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Unipol Hall above sideline broadcast positions.",
-      "zh": "資料庫所列硬木地板場次容量為11,000席。封頂結構隔開濕氣，包廂層俯瞰Unipol Hall邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 11000 for basketball.",
+      "zh": "Unipol Hall館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Unipol Hall when Virtus Bologna chases Final Four berths from Bologna.",
-      "zh": "當維圖斯博洛尼亞從博洛尼亞衝擊四強時，歐洲聯賽客場與國內盃重賽常在Unipol Hall外排起長龍。"
+      "en": "League games for EuroLeague are played here per published schedules.",
+      "zh": "Unipol Hall賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Virtus Bologna paint the sideline with Virtus Bologna colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將維圖斯博洛尼亞主場連結到此館；對手教練團仍會研究這裡的回聲如何放大維圖斯博洛尼亞的防守喊聲。"
+      "en": "Home club: Virtus Bologna.",
+      "zh": "Unipol Hall主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Bologna downtown clusters; game-night restaurants around Bologna fill once the fourth-quarter horn sounds. Check ticketing apps for el-unipol-hall gate maps before road trips.",
-      "zh": "建議查博洛尼亞市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Bologna.",
+      "zh": "Unipol Hall交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

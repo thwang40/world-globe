@@ -1,28 +1,46 @@
 {
   "stadiumId": "pba-moa",
   "sources": [
-    "https://en.wikipedia.org/wiki/SM_Mall_of_Asia_Arena"
+    "https://en.wikipedia.org/wiki/Mall_of_Asia_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Mall of Asia Arena venue",
+      "url": "https://en.wikipedia.org/wiki/Mall_of_Asia_Arena"
+    },
+    {
+      "text": "Opened 2012",
+      "url": "https://en.wikipedia.org/wiki/Mall_of_Asia_Arena"
+    },
+    {
+      "text": "Capacity 20000",
+      "url": "https://en.wikipedia.org/wiki/Mall_of_Asia_Arena"
+    },
+    {
+      "text": "PBA schedule",
+      "url": "https://en.wikipedia.org/wiki/Mall_of_Asia_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Mall of Asia Arena opened in 2012 as a downtown anchor for Pasay hoops and concerts. The PBA schedule now routes TNT Tropang 5G home crowds through its concourses between winter road trips.",
-      "zh": "2012年落成後，帕賽多了一座密閉硬木地板館服務PBA菲律賓。目錄將TNT熱電與MOA競技館綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "Mall of Asia Arena opened in 2012.",
+      "zh": "MOA競技館2012年在帕賽，容量約20000席。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for Mall of Asia Arena reach about 18,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Mall of Asia Arena above sideline broadcast positions.",
-      "zh": "專案檔案以18,000席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰MOA競技館邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 20000 for basketball.",
+      "zh": "MOA競技館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "PBA Philippine Cup twin bills at Mall of Asia Arena still color Pasay social feeds when TNT Tropang 5G swaps walk-up sections with rival banners inside the same week.",
-      "zh": "PBA菲律賓盃雙賽在MOA競技館仍會洗版Pasay社群，同一週TNT熱電與對手換海報時臨場席最搶手。"
+      "en": "League games for PBA are played here per published schedules.",
+      "zh": "MOA競技館賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Multiple tenants—TNT Tropang 5G, Meralco Bolts, and Phoenix Super LPG Fuel Masters—rotate center-court logos on this floor; ticket art must confirm which roster owns the night before you pick a jersey. Arena operators at Mall of Asia Arena swap baseline decals overnight between tenants.",
-      "zh": "此館由TNT熱電、馬尼拉電力、鳳凰燃料大師等多隊輪流使用；購票前務必核對當晚主隊標誌再決定球衣顏色。MOA競技館工作人員會在背靠背檔連夜更換籃下廣告。"
+      "en": "PBA tenants.",
+      "zh": "MOA競技館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Pasay downtown clusters; game-night restaurants around Pasay fill once the fourth-quarter horn sounds. Check ticketing apps for pba-moa gate maps before road trips.",
-      "zh": "建議查帕賽市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Pasay.",
+      "zh": "MOA競技館交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

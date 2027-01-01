@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Barclays_Center"
   ],
+  "claims": [
+    {
+      "text": "Barclays Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Barclays_Center"
+    },
+    {
+      "text": "Catalog opened 2012",
+      "url": "https://en.wikipedia.org/wiki/Barclays_Center"
+    },
+    {
+      "text": "Catalog capacity 17732",
+      "url": "https://en.wikipedia.org/wiki/Barclays_Center"
+    },
+    {
+      "text": "Brooklyn Nets plays here",
+      "url": "https://en.wikipedia.org/wiki/Barclays_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Since 2012, Barclays Center has rotated between NBA tenants, corporate suites, and touring acts in Brooklyn. Renovation cycles keep the bowl modern without erasing Brooklyn Nets sightlines.",
-      "zh": "2012年落成後，布魯克林多了一座密閉硬木地板館服務NBA。目錄將布魯克林籃網與Barclays Center綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "The arena opened on September 28, 2012 and its naming rights are held by Barclays.",
+      "zh": "Barclays Center2012年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Hoops configurations at Barclays Center top out at 17,732 spectators here. The indoor roof keeps humidity off the parquet while suites ring Barclays Center above sideline broadcast positions.",
-      "zh": "登錄容量17,732，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰Barclays Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 17732 for basketball.",
+      "zh": "Barclays Center館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Conference-final clinchers and cup parades have marched across the Barclays Center concourse after Brooklyn Nets home dates that linger past midnight local.",
-      "zh": "分區決賽封王與遊行起點曾從Barclays Center外廊出發，布魯克林籃網午夜場散場仍有人在市中心拍照。"
+      "en": "The arena is home to the Brooklyn Nets of the National Basketball Association (NBA) and the New York Liberty of the Women's National Basketball Association (WNBA).",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Brooklyn Nets paint the sideline with Brooklyn Nets colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將布魯克林籃網主場連結到此館；對手教練團仍會研究這裡的回聲如何放大布魯克林籃網的防守喊聲。"
+      "en": "Home team(s): Brooklyn Nets.",
+      "zh": "Barclays Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Atlantic Avenue–Barclays Center on the Atlantic Avenue subway complex brings every line family; arrive early when Islanders or concerts share the block. Check ticketing apps for nba-barclays gate maps before road trips.",
-      "zh": "大西洋大道－巴克萊中心站匯聚多線地鐵；冰球或演唱會同日檔宜提早進場。出遠門前先在票證App核對本館入口公告。"
+      "en": "It is part of the Pacific Park complex at Atlantic Avenue, next to the Atlantic Avenue–Barclays Center subway station and directly above the LIRR's Atlantic Terminal.",
+      "zh": "館址在布魯克林，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

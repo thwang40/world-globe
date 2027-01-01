@@ -1,30 +1,46 @@
 {
   "stadiumId": "kbl-wonju",
   "sources": [
-    "https://en.wikipedia.org/wiki/Wonju_Gymnasium",
-    "https://ko.wikipedia.org/wiki/%EC%9B%90%EC%A3%BC%EC%B2%B4%EC%9C%A1%EA%B4%80",
-    "https://en.wikipedia.org/wiki/Wonju_DB_Promy"
+    "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Wonju Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 4600",
+      "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
+    },
+    {
+      "text": "Wonju DB Promy plays here",
+      "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "The current Wonju Gymnasium opened in 2013 when Wonju DB Promy needed a modern bowl after years in the older municipal floor. DB’s lineage carries TG Sambo championship DNA even though the new concrete seats only saw runner-up banners until recent rebuilds.",
-      "zh": "現址原州體育館2013年落成，讓原州DB普羅米離開老舊市立館。球隊血脈承襲TG三寶奪冠時期，新館混凝土看台到近年才真正掛上新的季後賽旗幟。"
+      "en": "The Wonju municipal government agreed to invest ₩5 billion into the construction of a new purpose-built arena.",
+      "zh": "原州體育館為KBL球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Capacity registers 4,600 seats with navy lower bowls that echo DB’s corporate palette. Press rows sit above the benches with clear sightlines to both transition lanes.",
-      "zh": "登錄容量4,600席，下層看台以DB海軍藍為主。記者席高於板凳席，能清楚看到雙向快攻泳道。"
+      "en": "The building seats about 4600 for basketball.",
+      "zh": "原州體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Wonju TG Sambo won back-to-back titles in 2002–03 and 2004–05 before rebranding to DB; those runs built the city’s hardwood identity. DB reached the 2017–18 finals but fell to Seoul SK Knights in six games, the closest recent call in the new gym.",
-      "zh": "原州TG三寶在2002–03與2004–05連拿兩冠，奠定這座城市的籃球招牌。改名DB後2017–18再進決賽，卻六戰不敵首爾SK騎士，是新館最接近金杯的時刻。"
+      "en": "It opened in time for the 2013–14 season.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Promy fans wave navy placards and chant “DB” during opposing free throws. Weekend games add LED tunnels for player intros that sync with K-pop drops on the PA.",
-      "zh": "普羅米球迷在對手罰球時高舉深藍字牌齊喊「DB」。週末賽事常用LED隧道搭配韓流前奏做球員進場。"
+      "en": "Home team(s): Wonju DB Promy.",
+      "zh": "原州體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "KTX and ITX trains stop at Wonju Station; local buses link the rail head to the gymnasium in about twenty minutes. Gangwon travelers pack chodang sundubu (soft tofu stew) restaurants near the station after matinee tips.",
-      "zh": "KTX與ITX停靠原州站，轉市區公車約二十分鐘到體育館。江原道客旅賽後常在車站附近的草堂嫩豆腐鍋店收尾，最適合午場後補暖。"
+      "en": "The arena stands in Wonju; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在原州，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

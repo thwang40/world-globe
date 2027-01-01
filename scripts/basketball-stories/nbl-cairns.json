@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
   ],
+  "claims": [
+    {
+      "text": "Cairns Convention Centre venue",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
+    },
+    {
+      "text": "Capacity 5300",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
+    },
+    {
+      "text": "Home: Cairns Taipans",
+      "url": "https://en.wikipedia.org/wiki/Cairns_Convention_Centre"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Cairns Convention Centre opened in 1996 as a downtown anchor for Cairns hoops and concerts. The NBL schedule now routes Cairns Taipans home crowds through its concourses between winter road trips.",
-      "zh": "凱恩斯會展中心於1996年啟用，成為凱恩斯NBL澳洲與演唱會的重要據點。凱恩斯蟒蛇後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "Cairns Convention Centre opened in None.",
+      "zh": "凱恩斯會展中心None年在凱恩斯，容量約5300席。"
     },
     "architecture": {
-      "en": "Cairns Convention Centre carries 5,300 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Cairns Convention Centre above sideline broadcast positions.",
-      "zh": "登錄容量5,300，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰凱恩斯會展中心邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 5300 for basketball.",
+      "zh": "凱恩斯會展中心館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "NBL Grand Final tickets at Cairns Convention Centre vanish fast when Cairns Taipans chases March hardware under the Australian summer schedule in Cairns.",
-      "zh": "當凱恩斯蟒蛇在澳洲夏季賽程於凱恩斯會展中心爭三月獎盃時，NBL總決賽席位常在凱恩斯快速售罄。"
+      "en": "League games for NBL are played here per published schedules.",
+      "zh": "凱恩斯會展中心賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Cairns Taipans paint the sideline with Cairns Taipans colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將凱恩斯蟒蛇主場連結到此館；對手教練團仍會研究這裡的回聲如何放大凱恩斯蟒蛇的防守喊聲。"
+      "en": "Home club: Cairns Taipans.",
+      "zh": "凱恩斯會展中心主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Cairns downtown clusters; game-night restaurants around Cairns fill once the fourth-quarter horn sounds. Check ticketing apps for nbl-cairns gate maps before road trips.",
-      "zh": "建議查凱恩斯市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Cairns.",
+      "zh": "凱恩斯會展中心交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

@@ -1,30 +1,46 @@
 {
   "stadiumId": "kbl-anyang",
   "sources": [
-    "https://en.wikipedia.org/wiki/Anyang_Gymnasium",
-    "https://ko.wikipedia.org/wiki/%EC%95%88%EC%96%91%EC%B2%B4%EC%9C%A1%EA%B4%80",
-    "https://en.wikipedia.org/wiki/Korean_Basketball_League"
+    "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Anyang Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 6690",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+    },
+    {
+      "text": "Anyang Jung Kwan Jang Red Boosters plays here",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Anyang Gymnasium opened in 2000 beside Anyang Art Park, giving Gyeonggi’s southwest corner a purpose-built KBL bowl. Anyang Jung Kwan Jang Red Boosters (formerly KGC) anchored the schedule once the club settled in the city after earlier Cheongju and Bucheon chapters.",
-      "zh": "安養體育館2000年在安養藝術公園旁啟用，讓京畿西南有了專職籃球館。安養正官庄（前身KGC）落腳本市後，這裡成為KBL定番主場，球季帶動周邊商圈夜間人潮。"
+      "en": "Anyang Gymnasium in Anyang hosts KBL basketball; the building is associated with the Anyang Gymnasium article.",
+      "zh": "安養體育館為KBL球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Listed capacity is 6,690 seats in a steep indoor bowl that keeps chanting tight around the floor. Lower rows sit close enough that visiting benches hear drum lines from the north baseline.",
-      "zh": "資料登錄容量6,690席，陡坡看台把喊聲悶在木地板上。下層席距場邊近，客隊板凳常聽得見北側底線鼓陣節奏。"
+      "en": "The building seats about 6690 for basketball.",
+      "zh": "安養體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Anyang KGC lifted the 2011–12 championship here under Oh Se-keun’s interior play, then added crowns in 2016–17, 2020–21 (a 4–0 sweep of Jeonju KCC), and 2022–23 when Oh’s putback sealed a 4–3 win over Seoul SK Knights.",
-      "zh": "安養KGC曾於2011–12在這裡奪冠，2016–17、2020–21再稱王；2020–21更以四連勝橫掃全州KCC。2022–23季後賽奧塞根關鍵補籃，七戰四勝擊退首爾SK騎士完成第四冠。"
+      "en": "The venue has hosted major basketball events cited in the Anyang Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Jung Kwan Jang home nights paint the aisles red with ginseng-branding and “Boosters” callouts. Fans time clap cadences to the shot clock in the fourth when coaches shorten the bench.",
-      "zh": "正官庄主場夜以紅色應援與人蔘品牌視覺為主，「Boosters」口號貫穿全場。第四節教練縮短輪替時，看台會對著24秒倒數拍節奏。"
+      "en": "Home team(s): Anyang Jung Kwan Jang Red Boosters.",
+      "zh": "安養體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Ride Seoul Metro Line 4 to Anyang Station (exit 1) or Indeogwon Station, then bus or a ten-minute walk toward Art Park. Street stalls sell hotteok and tteokbokki near the arena; grab kimbap if you need a quick pre-game bite.",
-      "zh": "搭首爾地鐵4號線到安養站1號出口，或仁德院站轉公車步行約十分鐘抵藝術公園方向。館外常見熱糖餅、辣炒年糕小攤，賽前可買飯捲墊胃。"
+      "en": "The arena stands in Anyang; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在安養，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

@@ -83,6 +83,12 @@ ICONIC = {
     "kbo-jamsil",
     "cpbl-taipei-dome",
     "cpbl-intercontinental",
+    "nba-msg",
+    "nba-chase",
+    "tpbl-xinzhuang",
+    "tpbl-heping-tpbl",
+    "tpbl-taichung",
+    "el-sef",
 }
 
 WIKI_ARTIFACT_RE = re.compile(
@@ -95,6 +101,13 @@ WIKI_ARTIFACT_RE = re.compile(
 
 BANNED_ZH_PHRASES = re.compile(
     r"(互聯網|互联网|讯息|信息|解决方案|部分用户|\d+\s*米(?!表)|米\s*高)",
+)
+
+BANNED_META_PHRASES = re.compile(
+    r"(本專案|本資料|本資料登錄|依本專案|this project|this dataset|"
+    r"in this project|in this dataset|this catalog|listed capacity is [\d,]+ for this dataset|"
+    r"listed seating capacity is|sports globe catalog|see .+ on wikipedia for location)",
+    re.I,
 )
 
 
@@ -174,6 +187,11 @@ def assert_detail_zh_traditional(stadiums):
                 errors.append(
                     {"id": rec["id"], "section": key, "sample": z[:80], "issue": "non-TW wording"}
                 )
+        for key in STORY_SECTION_IDS:
+            for lang in ("en", "zh"):
+                t = (sections.get(key) or {}).get(lang) or ""
+                if BANNED_META_PHRASES.search(t):
+                    errors.append({"id": rec["id"], "section": key, "lang": lang, "issue": "meta phrase"})
     if errors:
         raise SystemExit(
             "detail 繁中 validation failed:\n"
@@ -181,15 +199,15 @@ def assert_detail_zh_traditional(stadiums):
         )
 
 
-def assert_detail_zh_length(stadiums):
+def assert_detail_zh_length(stadiums, *, zh_min_chars=STORY_ZH_MIN_CHARS, iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS):
     errors = []
     for rec in stadiums:
         zh_all = detail_section_text(rec, "zh")
         n = len(re.sub(r"\s", "", zh_all))
         if rec["id"] in ICONIC:
-            if n < STORY_ZH_ICONIC_MIN_CHARS:
+            if n < iconic_min_chars:
                 errors.append({"id": rec["id"], "chars": n, "issue": "iconic too brief"})
-        elif n < STORY_ZH_MIN_CHARS:
+        elif n < zh_min_chars:
             errors.append({"id": rec["id"], "chars": n, "issue": "too brief"})
     if errors:
         raise SystemExit(
@@ -327,11 +345,11 @@ def assert_no_repeated_detail_sentences(stadiums, min_len=30, min_venues=3):
         )
 
 
-def validate_stadium_stories(stadiums, *, sport_label="stadium"):
+def validate_stadium_stories(stadiums, *, sport_label="stadium", zh_min_chars=STORY_ZH_MIN_CHARS, iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS):
     assert_detail_shape(stadiums, sport_label=sport_label)
     assert_no_wiki_artifacts(stadiums)
     assert_detail_zh_traditional(stadiums)
-    assert_detail_zh_length(stadiums)
+    assert_detail_zh_length(stadiums, zh_min_chars=zh_min_chars, iconic_min_chars=iconic_min_chars)
     assert_section_distinct_within_venue(stadiums)
     assert_detail_opened_years(stadiums)
     assert_detail_capacity(stadiums)

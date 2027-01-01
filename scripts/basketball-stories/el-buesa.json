@@ -1,28 +1,46 @@
 {
   "stadiumId": "el-buesa",
   "sources": [
-    "https://en.wikipedia.org/wiki/Fernando_Buesa_Arena"
+    "https://en.wikipedia.org/wiki/Buesa_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Buesa Arena venue",
+      "url": "https://en.wikipedia.org/wiki/Buesa_Arena"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Buesa_Arena"
+    },
+    {
+      "text": "Capacity 15431",
+      "url": "https://en.wikipedia.org/wiki/Buesa_Arena"
+    },
+    {
+      "text": "Home: Baskonia",
+      "url": "https://en.wikipedia.org/wiki/Buesa_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Buesa Arena opened in 1991 as a downtown anchor for Vitoria-Gasteiz hoops and concerts. The EuroLeague schedule now routes Baskonia home crowds through its concourses between winter road trips.",
-      "zh": "Buesa Arena於1991年啟用，成為維多利亞歐洲聯賽與演唱會的重要據點。巴斯克尼亞後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "Buesa Arena opened in None.",
+      "zh": "Buesa ArenaNone年在維多利亞，容量約15431席。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for Buesa Arena reach about 15,716 fans on file. The indoor roof keeps humidity off the parquet while suites ring Buesa Arena above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約15,716。封頂結構隔開濕氣，包廂層俯瞰Buesa Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 15431 for basketball.",
+      "zh": "Buesa Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Buesa Arena when Baskonia chases Final Four berths from Vitoria-Gasteiz.",
-      "zh": "當巴斯克尼亞從維多利亞衝擊四強時，歐洲聯賽客場與國內盃重賽常在Buesa Arena外排起長龍。"
+      "en": "League games for EuroLeague are played here per published schedules.",
+      "zh": "Buesa Arena賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Baskonia paint the sideline with Baskonia colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將巴斯克尼亞主場連結到此館；對手教練團仍會研究這裡的回聲如何放大巴斯克尼亞的防守喊聲。"
+      "en": "Home club: Baskonia.",
+      "zh": "Buesa Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Vitoria-Gasteiz downtown clusters; game-night restaurants around Vitoria-Gasteiz fill once the fourth-quarter horn sounds. Check ticketing apps for el-buesa gate maps before road trips.",
-      "zh": "建議查維多利亞市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Vitoria-Gasteiz.",
+      "zh": "Buesa Arena交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

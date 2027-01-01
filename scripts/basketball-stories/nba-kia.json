@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Kia_Center"
   ],
+  "claims": [
+    {
+      "text": "Kia Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Kia_Center"
+    },
+    {
+      "text": "Catalog opened 2010",
+      "url": "https://en.wikipedia.org/wiki/Kia_Center"
+    },
+    {
+      "text": "Catalog capacity 18846",
+      "url": "https://en.wikipedia.org/wiki/Kia_Center"
+    },
+    {
+      "text": "Orlando Magic plays here",
+      "url": "https://en.wikipedia.org/wiki/Kia_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Kia Center debuted in 2010, Orlando gained a sealed hardwood bowl sized for NBA travel cycles. Orlando Magic eventually stamped the address as its catalog home.",
-      "zh": "Kia Center於2010年啟用，成為奧蘭多NBA與演唱會的重要據點。奧蘭多魔術後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "The arena is home to the Orlando Magic of the National Basketball Association (NBA), the Orlando Solar Bears of the ECHL, and formerly the home of the Orlando Predators of the National Arena League and Arena Football League (2024).",
+      "zh": "Kia Center2010年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "This catalog counts roughly 18,846 chairs at Kia Center for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Kia Center above sideline broadcast positions.",
-      "zh": "登錄容量18,846，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰Kia Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 18846 for basketball.",
+      "zh": "Kia Center館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Draft-lottery parties and All-Star footprints still dot Kia Center social feeds whenever Orlando Magic sells late-season home pushes in 2010s-vintage sightlines.",
-      "zh": "Kia Center在全國轉播的加班夜曾讓奧蘭多魔術主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+      "en": "The arena is home to the Orlando Magic of the National Basketball Association (NBA), the Orlando Solar Bears of the ECHL, and formerly the home of the Orlando Predators of the National Arena League and Arena Football League (2024).",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Orlando Magic paint the sideline with Orlando Magic colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將奧蘭多魔術主場連結到此館；對手教練團仍會研究這裡的回聲如何放大奧蘭多魔術的防守喊聲。"
+      "en": "Home team(s): Orlando Magic.",
+      "zh": "Kia Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "SunRail and Lynx routes stop near Church Street; Disney-bound tourists mix with locals hunting Magic City wings on DIVISION nights. Check ticketing apps for nba-kia gate maps before road trips.",
-      "zh": "SunRail與Lynx在Church街一帶換乘；迪士尼旅客與在地人在魔術夜搶同一排炸雞店。出遠門前先在票證App核對本館入口公告。"
+      "en": "Kia Center (formerly Amway Center) is a multi-purpose indoor arena located in the downtown core of Orlando, Florida.",
+      "zh": "館址在奧蘭多，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

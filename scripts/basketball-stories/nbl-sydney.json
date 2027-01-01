@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Sydney_SuperDome"
   ],
+  "claims": [
+    {
+      "text": "Sydney SuperDome venue",
+      "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
+    },
+    {
+      "text": "Capacity 18000",
+      "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
+    },
+    {
+      "text": "Home: Sydney Kings",
+      "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Sydney SuperDome opened in 1999 as a downtown anchor for Sydney hoops and concerts. The NBL schedule now routes Sydney Kings home crowds through its concourses between winter road trips.",
-      "zh": "雪梨超級巨蛋於1999年啟用，成為雪梨NBL澳洲與演唱會的重要據點。雪梨國王後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "Sydney SuperDome opened in None.",
+      "zh": "雪梨超級巨蛋None年在雪梨，容量約18000席。"
     },
     "architecture": {
-      "en": "Hoops configurations at Sydney SuperDome top out at 21,000 spectators here. The indoor roof keeps humidity off the parquet while suites ring Sydney SuperDome above sideline broadcast positions.",
-      "zh": "專案檔案以21,000席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰雪梨超級巨蛋邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 18000 for basketball.",
+      "zh": "雪梨超級巨蛋館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "NBL Grand Final tickets at Sydney SuperDome vanish fast when Sydney Kings chases March hardware under the Australian summer schedule in Sydney.",
-      "zh": "當雪梨國王在澳洲夏季賽程於雪梨超級巨蛋爭三月獎盃時，NBL總決賽席位常在雪梨快速售罄。"
+      "en": "League games for NBL are played here per published schedules.",
+      "zh": "雪梨超級巨蛋賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Sydney Kings paint the sideline with Sydney Kings colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將雪梨國王主場連結到此館；對手教練團仍會研究這裡的回聲如何放大雪梨國王的防守喊聲。"
+      "en": "Home club: Sydney Kings.",
+      "zh": "雪梨超級巨蛋主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Sydney downtown clusters; game-night restaurants around Sydney fill once the fourth-quarter horn sounds. Check ticketing apps for nbl-sydney gate maps before road trips.",
-      "zh": "建議查雪梨市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Sydney.",
+      "zh": "雪梨超級巨蛋交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

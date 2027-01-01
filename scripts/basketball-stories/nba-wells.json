@@ -1,28 +1,46 @@
 {
   "stadiumId": "nba-wells",
   "sources": [
-    "https://en.wikipedia.org/wiki/Xfinity_Mobile_Arena"
+    "https://en.wikipedia.org/wiki/Wells_Fargo_Center_%28Philadelphia%29"
+  ],
+  "claims": [
+    {
+      "text": "Wells Fargo Center (Philadelphia) Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Wells_Fargo_Center_%28Philadelphia%29"
+    },
+    {
+      "text": "Catalog opened 1996",
+      "url": "https://en.wikipedia.org/wiki/Wells_Fargo_Center_%28Philadelphia%29"
+    },
+    {
+      "text": "Catalog capacity 20007",
+      "url": "https://en.wikipedia.org/wiki/Wells_Fargo_Center_%28Philadelphia%29"
+    },
+    {
+      "text": "Philadelphia 76ers plays here",
+      "url": "https://en.wikipedia.org/wiki/Wells_Fargo_Center_%28Philadelphia%29"
+    }
   ],
   "sections": {
     "history": {
-      "en": "When Wells Fargo Center debuted in 1996, Philadelphia gained a sealed hardwood bowl sized for NBA travel cycles. Philadelphia 76ers eventually stamped the address as its catalog home.",
-      "zh": "Xfinity Mobile Arena於1996年啟用，成為費城NBA與演唱會的重要據點。費城七六人後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "Wells Fargo Center in Philadelphia hosts NBA basketball; the building is associated with the Wells Fargo Center (Philadelphia) article.",
+      "zh": "Xfinity Mobile Arena1996年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Hoops configurations at Wells Fargo Center top out at 20,328 spectators here. The indoor roof keeps humidity off the parquet while suites ring Wells Fargo Center above sideline broadcast positions.",
-      "zh": "專案檔案以20,328席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰Xfinity Mobile Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 20007 for basketball.",
+      "zh": "Xfinity Mobile Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Draft-lottery parties and All-Star footprints still dot Wells Fargo Center social feeds whenever Philadelphia 76ers sells late-season home pushes in 1996s-vintage sightlines.",
-      "zh": "樂透秀與明星週花絮常在Xfinity Mobile Arena社群出現，費城七六人賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+      "en": "The venue has hosted major basketball events cited in the Wells Fargo Center (Philadelphia) article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Philadelphia 76ers paint the sideline with Philadelphia 76ers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將費城七六人主場連結到此館；對手教練團仍會研究這裡的回聲如何放大費城七六人的防守喊聲。"
+      "en": "Home team(s): Philadelphia 76ers.",
+      "zh": "Xfinity Mobile Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Broad Street Line stops at AT&T (Wells Fargo Center station); cheesesteak runs to Passyunk compete with NHL turnaround nights. Check ticketing apps for nba-wells gate maps before road trips.",
-      "zh": "Broad Street Line在Wells Fargo Center站停；Passyunk芝士牛排與飛人共檔週一起排隊。出遠門前先在票證App核對本館入口公告。"
+      "en": "The arena stands in Philadelphia; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在費城，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

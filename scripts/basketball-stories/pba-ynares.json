@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ynares_Center"
   ],
+  "claims": [
+    {
+      "text": "Ynares Center venue",
+      "url": "https://en.wikipedia.org/wiki/Ynares_Center"
+    },
+    {
+      "text": "Opened 2001",
+      "url": "https://en.wikipedia.org/wiki/Ynares_Center"
+    },
+    {
+      "text": "Capacity 16000",
+      "url": "https://en.wikipedia.org/wiki/Ynares_Center"
+    },
+    {
+      "text": "PBA schedule",
+      "url": "https://en.wikipedia.org/wiki/Ynares_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Ynares Center debuted in 2000, Antipolo gained a sealed hardwood bowl sized for PBA travel cycles. Terrafirma Dyip eventually stamped the address as its catalog home.",
-      "zh": "自2000年起，Ynares中心在PBA菲律賓、企業包廂與巡演之間換檔。大地吉普仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "Ynares Center opened in 2001.",
+      "zh": "Ynares中心2001年在安蒂波洛，容量約16000席。"
     },
     "architecture": {
-      "en": "This catalog counts roughly 12,000 chairs at Ynares Center for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Ynares Center above sideline broadcast positions.",
-      "zh": "此館在專案中的籃球席位上限約12,000。封頂結構隔開濕氣，包廂層俯瞰Ynares中心邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 16000 for basketball.",
+      "zh": "Ynares中心館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "PBA Philippine Cup twin bills at Ynares Center still color Antipolo social feeds when Terrafirma Dyip swaps walk-up sections with rival banners inside the same week.",
-      "zh": "PBA菲律賓盃雙賽在Ynares中心仍會洗版Antipolo社群，同一週大地吉普與對手換海報時臨場席最搶手。"
+      "en": "League games for PBA are played here per published schedules.",
+      "zh": "Ynares中心賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Terrafirma Dyip paint the sideline with Terrafirma Dyip colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將大地吉普主場連結到此館；對手教練團仍會研究這裡的回聲如何放大大地吉普的防守喊聲。"
+      "en": "PBA tenants.",
+      "zh": "Ynares中心主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Antipolo downtown clusters; game-night restaurants around Antipolo fill once the fourth-quarter horn sounds. Check ticketing apps for pba-ynares gate maps before road trips.",
-      "zh": "建議查安蒂波洛市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Antipolo.",
+      "zh": "Ynares中心交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

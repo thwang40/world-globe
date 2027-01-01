@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Fiserv_Forum"
   ],
+  "claims": [
+    {
+      "text": "Fiserv Forum Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
+    },
+    {
+      "text": "Catalog opened 2018",
+      "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
+    },
+    {
+      "text": "Catalog capacity 17341",
+      "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
+    },
+    {
+      "text": "Milwaukee Bucks plays here",
+      "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Since 2018, Fiserv Forum has rotated between NBA tenants, corporate suites, and touring acts in Milwaukee. Renovation cycles keep the bowl modern without erasing Milwaukee Bucks sightlines.",
-      "zh": "自2018年起，Fiserv Forum在NBA、企業包廂與巡演之間換檔。密爾瓦基公鹿仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "Construction began in 2016, with the arena officially opening its doors in 2018.",
+      "zh": "Fiserv Forum2018年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Fiserv Forum carries 17,341 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Fiserv Forum above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約17,341。封頂結構隔開濕氣，包廂層俯瞰Fiserv Forum邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 17341 for basketball.",
+      "zh": "Fiserv Forum館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Draft-lottery parties and All-Star footprints still dot Fiserv Forum social feeds whenever Milwaukee Bucks sells late-season home pushes in 2018s-vintage sightlines.",
-      "zh": "分區決賽封王與遊行起點曾從Fiserv Forum外廊出發，密爾瓦基公鹿午夜場散場仍有人在市中心拍照。"
+      "en": "It is the home of the Milwaukee Bucks of the National Basketball Association (NBA) and the Marquette Golden Eagles men's basketball team of Marquette University.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Milwaukee Bucks paint the sideline with Milwaukee Bucks colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將密爾瓦基公鹿主場連結到此館；對手教練團仍會研究這裡的回聲如何放大密爾瓦基公鹿的防守喊聲。"
+      "en": "Home team(s): Milwaukee Bucks.",
+      "zh": "Fiserv Forum主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "The Hop streetcar links the Deer District to downtown hotels; Wisconsin Avenue breweries crowd up after buzzer-beaters in the cold. Check ticketing apps for nba-fiserv gate maps before road trips.",
-      "zh": "路面電車串起鹿區與飯店；威斯康辛大道啤酒館在絕殺後很快客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Fiserv Forum (; stylized as fiserv.forum) is a multi-purpose arena located in downtown Milwaukee, Wisconsin.",
+      "zh": "館址在密爾瓦基，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

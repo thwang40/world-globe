@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/FedExForum"
   ],
+  "claims": [
+    {
+      "text": "FedExForum Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/FedExForum"
+    },
+    {
+      "text": "Catalog opened 2004",
+      "url": "https://en.wikipedia.org/wiki/FedExForum"
+    },
+    {
+      "text": "Catalog capacity 17794",
+      "url": "https://en.wikipedia.org/wiki/FedExForum"
+    },
+    {
+      "text": "Memphis Grizzlies plays here",
+      "url": "https://en.wikipedia.org/wiki/FedExForum"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Since 2004, FedExForum has rotated between NBA tenants, corporate suites, and touring acts in Memphis. Renovation cycles keep the bowl modern without erasing Memphis Grizzlies sightlines.",
-      "zh": "自2004年起，FedExForum在NBA、企業包廂與巡演之間換檔。曼菲斯灰熊仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "The arena officially opened in September 2004 after much debate and also a derecho wind storm on July 22, 2003, that nearly brought down the cranes that were building it near the famed Beale Street.",
+      "zh": "FedExForum2004年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for FedExForum reach about 18,119 fans on file. The indoor roof keeps humidity off the parquet while suites ring FedExForum above sideline broadcast positions.",
-      "zh": "登錄容量18,119，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰FedExForum邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 17794 for basketball.",
+      "zh": "FedExForum館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "National-TV overtime spells at FedExForum have trapped Memphis Grizzlies fans when playoff pushes collide with Christmas slates in the Memphis market.",
-      "zh": "樂透秀與明星週花絮常在FedExForum社群出現，曼菲斯灰熊賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+      "en": "It is the home of the Memphis Grizzlies of the National Basketball Association (NBA) and the NCAA Division I men's basketball program of the University of Memphis, both of whom previously played home games at the Memphis Pyramid.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Memphis Grizzlies paint the sideline with Memphis Grizzlies colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將曼菲斯灰熊主場連結到此館；對手教練團仍會研究這裡的回聲如何放大曼菲斯灰熊的防守喊聲。"
+      "en": "Home team(s): Memphis Grizzlies.",
+      "zh": "FedExForum主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Ride the Main Street trolley loop through Beale Street before walking south; Gus’s fried chicken lines compete with FedExForum club queues. Check ticketing apps for nba-fedex gate maps before road trips.",
-      "zh": "主街電車繞Beale街後步行南下；Gus’s炸雞與俱樂部餐席常同時排隊。出遠門前先在票證App核對本館入口公告。"
+      "en": "FedExForum is a multi-purpose indoor arena located in Downtown Memphis, Tennessee.",
+      "zh": "館址在曼菲斯，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

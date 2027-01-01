@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-nagoya",
   "sources": [
-    "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium",
-    "https://ja.wikipedia.org/wiki/愛知県体育館"
+    "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Aichi Prefectural Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 17000",
+      "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+    },
+    {
+      "text": "Nagoya Diamond Dolphins plays here",
+      "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Aichi Prefectural Gymnasium opened in 1964 beside Nagoya Castle as the Dolphins’ longtime B1 address. Recent renovations added hospitality decks without moving the castle-side footprint.",
-      "zh": "愛知縣體育館1964年啟用，緊鄰名古屋城，是名古屋鑽石海豚多年的B1主場。近期整修增設接待層，仍維持城堡旁同一基地。"
+      "en": "Aichi Prefectural Gymnasium (愛知県体育館, Aichi-ken Taiikukan) was a multi-purpose gymnasium in Nagoya, Japan, built in 1964.",
+      "zh": "愛知縣體育館為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Basketball listings show 7,514 seats with sightlines cleared for volleyball nets when the Dolphins travel.",
-      "zh": "籃球容量登錄7,514席，海豚客場週仍保留排球網高度調整空間。"
+      "en": "The building seats about 17000 for basketball.",
+      "zh": "愛知縣體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Dolphins reached the B1 Finals in 2020 before falling in Game 7 on the road. All-Japan corporate league title games used the castle view concourse in 2015. Nagoya hosted B.League Cup knockout cards here in 2019.",
-      "zh": "海豚2020年打進B1總決賽，第七戰客場惜敗。2015年企業聯賽決賽也曾在此利用城堡景觀環廊。2019年B聯賽盃淘汰賽同樣選址這座館。"
+      "en": "The venue has hosted major basketball events cited in the Aichi Prefectural Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Nagoya Diamond Dolphins flash teal diamond graphics with cheerleaders launching mini balls into the lower bowl.",
-      "zh": "名古屋鑽石海豚以青綠鑽石圖形刷屏，啦啦隊會把迷你球拋進下層看台。"
+      "en": "Home team(s): Nagoya Diamond Dolphins.",
+      "zh": "愛知縣體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Meijo Subway Line to Shiyakusho Station, then a five-minute walk along the castle moat. Misokatsu counters near Osu Kannon stay open for late tip-offs. Press-level seats above the benches expose coaching tablet tweaks.",
-      "zh": "名古屋市營地下鐵名城線至市役所站，沿護城河步行五分鐘。大須觀音附近味噌炸豬排店適合晚場。板凳上方記者席可看見教練平板戰術調整。"
+      "en": "The arena stands in Nagoya; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在名古屋，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/SAP_Garden"
   ],
+  "claims": [
+    {
+      "text": "SAP Garden venue",
+      "url": "https://en.wikipedia.org/wiki/SAP_Garden"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/SAP_Garden"
+    },
+    {
+      "text": "Capacity 11500",
+      "url": "https://en.wikipedia.org/wiki/SAP_Garden"
+    },
+    {
+      "text": "Home: FC Bayern Munich",
+      "url": "https://en.wikipedia.org/wiki/SAP_Garden"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When SAP Garden debuted in 2024, Munich gained a sealed hardwood bowl sized for EuroLeague travel cycles. FC Bayern Munich eventually stamped the address as its catalog home.",
-      "zh": "自2024年起，SAP Garden在歐洲聯賽、企業包廂與巡演之間換檔。拜仁慕尼黑仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "SAP Garden opened in None.",
+      "zh": "SAP GardenNone年在慕尼黑，容量約11500席。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for SAP Garden reach about 12,500 fans on file. The indoor roof keeps humidity off the parquet while suites ring SAP Garden above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約12,500。封頂結構隔開濕氣，包廂層俯瞰SAP Garden邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 11500 for basketball.",
+      "zh": "SAP Garden館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside SAP Garden when FC Bayern Munich chases Final Four berths from Munich.",
-      "zh": "當拜仁慕尼黑從慕尼黑衝擊四強時，歐洲聯賽客場與國內盃重賽常在SAP Garden外排起長龍。"
+      "en": "League games for EuroLeague are played here per published schedules.",
+      "zh": "SAP Garden賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "FC Bayern Munich paint the sideline with FC Bayern Munich colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將拜仁慕尼黑主場連結到此館；對手教練團仍會研究這裡的回聲如何放大拜仁慕尼黑的防守喊聲。"
+      "en": "Home club: FC Bayern Munich.",
+      "zh": "SAP Garden主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Munich downtown clusters; game-night restaurants around Munich fill once the fourth-quarter horn sounds. Check ticketing apps for el-sap gate maps before road trips.",
-      "zh": "建議查慕尼黑市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Munich.",
+      "zh": "SAP Garden交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

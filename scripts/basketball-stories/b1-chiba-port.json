@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-chiba-port",
   "sources": [
-    "https://en.wikipedia.org/wiki/Chiba_Port_Arena",
-    "https://ja.wikipedia.org/wiki/千葉ポートアリーナ"
+    "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Chiba Port Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
+    },
+    {
+      "text": "Catalog capacity 7512",
+      "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
+    },
+    {
+      "text": "Altiri Chiba plays here",
+      "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Chiba Port Arena opened in 1991 beside Tokyo Bay freight yards as a regional indoor hall. Altiri Chiba schedules high-demand B1 dates here while the Jets concentrate primary home games at LaLa arena TOKYO-BAY.",
-      "zh": "千葉港體育館1991年啟用，毗鄰東京灣港區。千葉阿爾提瑞在售票火熱的B1檔期會安排至此，噴射機隊則以幕張海濱的LaLa館為主要主場。"
+      "en": "Chiba Port Arena in Chiba hosts B.PREMIER basketball; the building is associated with the Chiba Port Arena article.",
+      "zh": "Chiba Port Arena為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "The arena lists 7,512 seats for basketball. A single concourse rings the bowl, so port breezes reach the upper exits after games.",
-      "zh": "籃球配置登錄7,512席。單層環形通道讓海風在賽後整理時灌進上層出口，夏季夜場需注意戶外溫差。"
+      "en": "The building seats about 7512 for basketball.",
+      "zh": "Chiba Port Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "B.League opening-night traffic in 2016 tested port-side parking plans here. Altiri derby games against Chiba Jets draw split crowds when both clubs schedule nearby dates. The hall still hosts volleyball and concert load-ins between hardwood weeks.",
-      "zh": "2016年B聯賽首季曾在這裡壓力測試港區停車動線。阿爾提瑞對上噴射機的關東內戰，每逢檔期接近常出現分庭抗禮的票房。非籃球週則輪流承接排球與演唱會進場。"
+      "en": "The venue has hosted major basketball events cited in the Chiba Port Arena article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Altiri Chiba bring teal road energy to a navy home court with aircraft-style pregame light cues.",
-      "zh": "千葉阿爾提瑞主場以青綠燈光與飛行主題開場，死忠區會配合節奏揮舞旗幟。"
+      "en": "Home team(s): Altiri Chiba.",
+      "zh": "Chiba Port Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "JR Keiyo or Musashino Line stops at Kaihin-Makuhari for bus links toward the port. Convenience-store bentos beat long concession lines. Corner upper seats stay steep but clear for baseline three-point barrages.",
-      "zh": "可搭JR京葉線或武藏野線至海濱幕張，再轉公車往港區。便利商店便當可避開熱門品項排隊。角落上層視角陡但適合盯底角三分雨。"
+      "en": "The arena stands in Chiba; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在千葉，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-velca",
   "sources": [
-    "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena",
-    "https://ja.wikipedia.org/wiki/ホテルヨーロッパ ハウステンボス"
+    "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Huis Ten Bosch Ocean Dome Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+    },
+    {
+      "text": "Catalog capacity 6000",
+      "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+    },
+    {
+      "text": "Nagasaki Velca plays here",
+      "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "The Ocean Dome steel shell at Huis Ten Bosch theme park now hosts Nagasaki Velca when basketball caravans reach Kyushu’s north coast. The fixed dome replaced an earlier retractable water-park experiment but keeps carnival lights outside the turnstiles.",
-      "zh": "豪斯登堡海洋巨蛋的鋼構穹頂現為長崎Velca主場，球迷進館前仍會穿過主題樂園燈海。穹頂改為固定結構後，內部專注承辦籃球與大型秀場。"
+      "en": "Huis Ten Bosch Ocean Dome Arena in Nagasaki hosts B.PREMIER basketball; the building is associated with the Huis Ten Bosch Ocean Dome Arena article.",
+      "zh": "豪斯登堡海洋巨蛋為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Basketball seating is listed at 6,000 inside the dome’s ribbed ceiling that once hid weather machines.",
-      "zh": "籃球配置登錄6,000席，肋狀穹頂曾容納造浪設備，如今改為聲光桁架。"
+      "en": "The building seats about 6000 for basketball.",
+      "zh": "豪斯登堡海洋巨蛋館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Velca playoff games in 2023 introduced sparkler tunnels under the dome ribs. B.League preseason tours stopped here in 2018 with Dutch-style street acts outside. FIBA Asia cup qualifiers borrowed the floor when Nagasaki hosted in 2021.",
-      "zh": "Velca2023年季後賽在穹頂下新增煙火通道。2018年B聯賽季前賽於此停留，園區外仍有荷式街頭表演。2021年亞洲盃資格賽也曾改用這片地板。"
+      "en": "The venue has hosted major basketball events cited in the Huis Ten Bosch Ocean Dome Arena article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Nagasaki Velca splash orange-and-blue court decals with sailboat mascots greeting ferry fans.",
-      "zh": "長崎Velca以橘藍甲板貼紙迎接渡輪遠征球迷，帆船吉祥物在中圈打卡。"
+      "en": "Home team(s): Nagasaki Velca.",
+      "zh": "豪斯登堡海洋巨蛋主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "JR Seaside Liner to Huis Ten Bosch Station, then park shuttles to the dome gate. Champon noodles in Sasebo are worth the extra ride after road wins. Upper dome seats echo—bring earplugs for drumlines.",
-      "zh": "JR海濱快線至豪斯登堡站，再轉園區接駁車。賽後可搭車到佐世保吃長崎乾拌麵。穹頂上層回音大，建議準備耳塞面對鼓陣。"
+      "en": "The arena stands in Nagasaki; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在長崎，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

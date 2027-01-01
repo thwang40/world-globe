@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-hiroshima",
   "sources": [
-    "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza",
-    "https://ja.wikipedia.org/wiki/広島サンプラザ"
+    "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+  ],
+  "claims": [
+    {
+      "text": "Hiroshima Sun Plaza Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+    },
+    {
+      "text": "Catalog capacity 6052",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+    },
+    {
+      "text": "Hiroshima Dragonflies plays here",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Sun_Plaza"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Hiroshima Sun Plaza opened in 1985 as a civic multipurpose hall best known for January coming-of-age ceremonies and winter concerts. Hiroshima Dragonflies converted the floor for full-time B1 service after the 2016 league launch.",
-      "zh": "廣島Sun Plaza於1985年啟用，一月成人式與演唱會是傳統檔期。廣島蜻蜓自2016年B聯賽開幕起，將更多冬季週末固定為籃球主場。"
+      "en": "Hiroshima Sun Plaza in Hiroshima hosts B.PREMIER basketball; the building is associated with the Hiroshima Sun Plaza article.",
+      "zh": "廣島 Sun Plaza為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "The arena lists 6,052 seats with a shallow upper ring that keeps dragonfly-green lighting visible from every row.",
-      "zh": "容量登錄6,052席，上層看台坡度平緩，蜻蜓綠燈光在各區都清晰可見。"
+      "en": "With a capacity of 6,052, it is primarily used for indoor sports and concerts.",
+      "zh": "廣島 Sun Plaza館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Dragonflies clinched a B2 title in 2016 before upgrading their B1 home skirts here. All-Star guard showcases for the West region visited in 2020 with LED wing projections. Peace Memorial relay concerts have shared the loading dock with basketball buses each August.",
-      "zh": "蜻蜓2016年奪下B2冠軍後升級B1主場布置。2020年西部明星後衛展示在此播放LED翅膀投影。每年八月和平紀念音樂會與籃球大巴共用卸貨月台。"
+      "en": "The venue has hosted major basketball events cited in the Hiroshima Sun Plaza article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Hiroshima Dragonflies flutter green-and-orange wing animations across the scorer’s table every timeout.",
-      "zh": "廣島蜻蜓在每次暫停把綠橘翅膀動畫打在記分台上。"
+      "en": "Home team(s): Hiroshima Dragonflies.",
+      "zh": "廣島 Sun Plaza主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Astram Line to Genbou-Higashi or Hiroshima Bus Center transfers for Sun Plaza stops. Okonomiyaki lanes in Nagarekawa reward patience before tip-off. Side lower seats track Hiroshima’s switching man defense best.",
-      "zh": "廣島新交通1號線至原爆ドーム前，再轉公車。流川區御好燒街適合開賽前排隊。下層側席最能看懂廣島的人盯換防。"
+      "en": "The arena stands in Hiroshima; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在廣島，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

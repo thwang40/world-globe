@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-sanen",
   "sources": [
-    "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium",
-    "https://ja.wikipedia.org/wiki/豊橋市総合体育館"
+    "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Toyohashi City General Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 3500",
+      "url": "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+    },
+    {
+      "text": "San-en NeoPhoenix plays here",
+      "url": "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Toyohashi_City_General_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Toyohashi City General Gymnasium opened in 1989 as eastern Aichi’s workhorse arena. San-en NeoPhoenix rely on it for B1 home dates while marketing tri-city support across Aichi and Shizuoka.",
-      "zh": "豐橋市體育館1989年啟用，是愛知東部的多功能巨蛋。三遠新星以此為B1主場，同時經營愛知與靜岡三城的球迷網絡。"
+      "en": "Toyohashi City General Gymnasium in Toyohashi hosts B.PREMIER basketball; the building is associated with the Toyohashi City General Gymnasium article.",
+      "zh": "豐橋市體育館為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Basketball mode seats 3,500 with a single upper balcony that keeps sightlines honest for half-court sets.",
-      "zh": "籃球容量3,500席，單層樓座讓半場戰術閱讀相當直接。"
+      "en": "The building seats about 3500 for basketball.",
+      "zh": "豐橋市體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "NeoPhoenix playoff pushes in 2021 sold out weekday tip-offs against Mikawa. Corporate league all-stars visited in 2018 with magenta LED strips testing the scorer’s table. Winter high-school nationals qualifiers still pack the gym each February.",
-      "zh": "新星2021年季後賽平日開打對上海馬仍售罄。2018年企業明星賽測試洋紅LED記分台。每年二月高中冬季選手權也在此挤滿人。"
+      "en": "The venue has hosted major basketball events cited in the Toyohashi City General Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "San-en NeoPhoenix burn magenta-and-black visuals with phoenix-wing props during player intros.",
-      "zh": "三遠新星以洋紅黑視覺搭配鳳凰翅膀道具入場。"
+      "en": "Home team(s): San-en NeoPhoenix.",
+      "zh": "豐橋市體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "JR Tokaido Main Line to Toyohashi Station, then city buses heading to Fukushi Center. Toyohashi curry udon shops open late near the station mall. Baseline seats vibrate when NeoPhoenix run their frantic press.",
-      "zh": "JR東海道本線至豐橋站，轉往福祉中心的市營公車。車站商場的咖哩烏龍常營業至深夜。底線席在三遠全場緊逼時震感明顯。"
+      "en": "The arena stands in Toyohashi; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在豐橋，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

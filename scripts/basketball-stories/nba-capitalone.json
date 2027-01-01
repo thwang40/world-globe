@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Capital_One_Arena"
   ],
+  "claims": [
+    {
+      "text": "Capital One Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
+    },
+    {
+      "text": "Catalog opened 1997",
+      "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
+    },
+    {
+      "text": "Catalog capacity 20333",
+      "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
+    },
+    {
+      "text": "Washington Wizards plays here",
+      "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Capital One Arena debuted in 1997, Washington, D.C. gained a sealed hardwood bowl sized for NBA travel cycles. Washington Wizards eventually stamped the address as its catalog home.",
-      "zh": "1997年落成後，華盛頓多了一座密閉硬木地板館服務NBA。目錄將華盛頓巫師與Capital One Arena綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "The arena opened on December 2, 1997, as MCI Center, and was renamed Verizon Center in 2006 after MCI was acquired by Verizon Communications.",
+      "zh": "Capital One Arena1997年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Capital One Arena carries 20,674 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Capital One Arena above sideline broadcast positions.",
-      "zh": "資料庫所列硬木地板場次容量為20,674席。封頂結構隔開濕氣，包廂層俯瞰Capital One Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 20333 for basketball.",
+      "zh": "Capital One Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Conference-final clinchers and cup parades have marched across the Capital One Arena concourse after Washington Wizards home dates that linger past midnight local.",
-      "zh": "分區決賽封王與遊行起點曾從Capital One Arena外廊出發，華盛頓巫師午夜場散場仍有人在市中心拍照。"
+      "en": "The arena opened on December 2, 1997, as MCI Center, and was renamed Verizon Center in 2006 after MCI was acquired by Verizon Communications.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Washington Wizards paint the sideline with Washington Wizards colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將華盛頓巫師主場連結到此館；對手教練團仍會研究這裡的回聲如何放大華盛頓巫師的防守喊聲。"
+      "en": "Home team(s): Washington Wizards.",
+      "zh": "Capital One Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Gallery Place–Chinatown Metro sits directly below the concourse; Metro after Wizards games stacks up toward Union Station. Check ticketing apps for nba-capitalone gate maps before road trips.",
-      "zh": "地鐵Gallery Place－唐人街站位於館下；巫師夜場散場往聯合車站方向月台常擠。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in the Chinatown section of the larger Penn Quarter neighborhood, the arena sits atop the Gallery Place rapid transit station of the Washington Metro.",
+      "zh": "館址在華盛頓，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

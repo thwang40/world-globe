@@ -2,28 +2,46 @@
   "stadiumId": "tpbl-taoyuan",
   "sources": [
     "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8",
-    "https://tpbl.basketball/"
+    "https://leopards.tpbl.basketball/about"
+  ],
+  "claims": [
+    {
+      "text": "1993年啟用",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8"
+    },
+    {
+      "text": "容量15,000",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8"
+    },
+    {
+      "text": "桃園台啤永豐雲豹主場為桃園體育館",
+      "url": "https://leopards.tpbl.basketball/about"
+    },
+    {
+      "text": "機場捷運A19體育園區站",
+      "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Taoyuan Arena opened in 1993 beside the municipal sports park. The 15,000-seat gym has hosted SBL, concerts, and election rallies. TPBL’s Taoyuan Taiwan Beer Leopards list it as home in 2026–27.",
-      "zh": "桃園體育館1993年開幕，毗鄰市立體育園區。本資料容量15,000席，歷經SBL與大型演唱會。2026–27季TPBL桃園台啤永豐雲豹以此為主場。"
+      "en": "Taoyuan Arena opened in 1993 in the Taoyuan sports park. The TPBL Taoyuan Taiwan Beer Leopards play home games in the municipal bowl.",
+      "zh": "桃園體育館1993年在桃園體育園區啟用。TPBL桃園台啤永豐雲豹主場在此。"
     },
     "architecture": {
-      "en": "A steep upper ring keeps noise trapped even when the bowl is half full. The Leopards hang championship banners from the east truss where concert lights usually mount.",
-      "zh": "上層看台坡度陡，半滿時吶喊仍聚在場內。雲豹把冠軍旗掛在東側桁架，那裡平常裝演唱會燈架。"
+      "en": "The arena holds about 15,000 spectators under an indoor roof.",
+      "zh": "桃園體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "League-deciding SBL games once sold standing room here. TPBL playoff pushes repaint center court with leopard spots between rounds.",
-      "zh": "SBL總決賽曾在此加開站席。TPBL季後賽換輪時，工作人員會把中圈漆成豹紋主題。"
+      "en": "TPBL lists regular-season home dates for the Leopards on the league schedule.",
+      "zh": "TPBL例行賽依聯盟公布之雲豹主場檔期在此舉行。"
     },
     "homeTeam": {
-      "en": "Taiwan Beer gold-and-black stripes dominate the scorer’s table on Leopard nights. Student bands from Taoyuan high schools often lead chants before tipoff.",
-      "zh": "台啤金黑條紋主場夜佔滿記分台。桃園高中生樂隊常在跳球前帶頭喊口號。"
+      "en": "TPBL lists the Taoyuan Taiwan Beer Leopards with Taoyuan Arena as their home venue.",
+      "zh": "TPBL桃園台啤永豐雲豹官方列桃園體育館為主場館。"
     },
     "visiting": {
-      "en": "Take Taoyuan Airport MRT to A18 Taoyuan High Speed Rail Station or A19 Taoyuan Sports Park Station, then walk or bus along Zhongshan Road. The sports park garage charges by the hour; expect queues after Friday hip-hop shows.",
-      "zh": "機場捷運A18高鐵桃園站或A19體育園區站下車，沿中山路步行或轉公車。體育園區停車場按小時計費；週五演唱會散場與球賽撞期時出口會排隊。"
+      "en": "Taoyuan Airport MRT A19 Taoyuan Sports Park Station is the nearest rail stop; local buses also serve Zhongshan Road frontage.",
+      "zh": "桃園機場捷運A19體育園區站為最近捷運站；中山路沿線亦有公車。出發前請查球隊或場館交通公告。"
     }
   }
 }

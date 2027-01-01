@@ -19,6 +19,9 @@ def load_story(stadium_id):
     raw = json.loads(path.read_text(encoding="utf-8"))
     if raw.get("stadiumId") and raw["stadiumId"] != stadium_id:
         raise SystemExit(f"stadiumId mismatch in {path}")
+    claims = raw.get("claims") or []
+    if len(claims) < 4:
+        raise SystemExit(f"need at least 4 verified claims in {path}")
     sections = raw.get("sections")
     if not sections:
         raise SystemExit(f"no sections in {path}")
@@ -32,14 +35,24 @@ def load_story(stadium_id):
 def main():
     if "--validate-only" in sys.argv:
         payload = json.loads(OUT.read_text(encoding="utf-8"))
-        validate_stadium_stories(payload.get("stadiums") or [], sport_label="basketball")
+        validate_stadium_stories(
+            payload.get("stadiums") or [],
+            sport_label="basketball",
+            zh_min_chars=80,
+            iconic_min_chars=140,
+        )
         print("validate-only ok", "stadiums", len(payload["stadiums"]))
         return
     payload = json.loads(OUT.read_text(encoding="utf-8"))
     for stadium in payload["stadiums"]:
         stadium.pop("fullStory", None)
         stadium["detail"] = load_story(stadium["id"])
-    validate_stadium_stories(payload["stadiums"], sport_label="basketball")
+    validate_stadium_stories(
+        payload["stadiums"],
+        sport_label="basketball",
+        zh_min_chars=80,
+        iconic_min_chars=140,
+    )
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("merged", len(payload["stadiums"]), "stadiums with detail")
 

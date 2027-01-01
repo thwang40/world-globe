@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-toyama",
   "sources": [
-    "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium",
-    "https://ja.wikipedia.org/wiki/富山市総合体育館"
+    "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Toyama City Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 5006",
+      "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+    },
+    {
+      "text": "Toyama Grouses plays here",
+      "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Toyama City Gymnasium opened in 1999 as the prefecture’s indoor hub for volleyball and basketball. Toyama Grouses bring B1 traffic each winter after gold-and-black rebrands from their JBL roots.",
-      "zh": "富山市體育館1999年啟用，是北陸重大室內賽事據點。富山群馬自B聯賽時代起固定在此打一冬季主場，隊色仍保有黑金傳統。"
+      "en": "It hosted some of the group games for the 2003 FIVB Volleyball Men's World Cup.",
+      "zh": "富山市體育館為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "The bowl lists 4,650 basketball seats with sightlines tuned for international volleyball height.",
-      "zh": "籃球容量登錄4,650席，看台高度曾配合世界排球賽調整，視野開闊。"
+      "en": "The capacity of the arena is 5,000 people.",
+      "zh": "富山市體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "The 2003 FIVB Men’s World Cup rented this floor before FIBA tourists arrived for Grouses games. B1 promotion playoffs in 2017 saw Toyama fans chant through overtime against Chiba. Masters amateur tournaments still book December mornings.",
-      "zh": "2003年男子排球世界盃曾使用此地板。2017年B1升降級附加賽，富山球迷與千葉對戰至延長。十二月的業餘大師賽仍會占用上午時段。"
+      "en": "The venue has hosted major basketball events cited in the Toyama City Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Toyama Grouses highlight gold trim with local drum corps marching baseline laps.",
-      "zh": "富山群馬以金色細節搭配在地鼓隊沿底線遊行。"
+      "en": "Home team(s): Toyama Grouses.",
+      "zh": "富山市體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "JR Ainokaze Toyama Railway to Toyama Station, then tram or bus toward the gym block. Toyama bay sushi counters open late on Saturday home dates. Midcourt upper tier avoids ceiling-hung camera shadows.",
-      "zh": "愛之風富山鐵路至富山站，再轉路面電車或公車。富山灣壽司店在週六夜場常延長營業。中線上層較能避開吊掛攝影機陰影。"
+      "en": "Toyama City Gymnasium is an indoor sporting arena located in Toyama, Japan.",
+      "zh": "館址在富山，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

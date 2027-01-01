@@ -1,29 +1,46 @@
 {
   "stadiumId": "cba-shandong",
   "sources": [
-    "https://en.wikipedia.org/wiki/Shandong_Arena",
-    "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E9%AB%98%E9%80%9F%E9%BE%8D"
+    "https://en.wikipedia.org/wiki/Shandong_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Shandong Arena venue",
+      "url": "https://en.wikipedia.org/wiki/Shandong_Arena"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Shandong_Arena"
+    },
+    {
+      "text": "Capacity 12000",
+      "url": "https://en.wikipedia.org/wiki/Shandong_Arena"
+    },
+    {
+      "text": "Home: Shandong Hi-Speed Kirin",
+      "url": "https://en.wikipedia.org/wiki/Shandong_Arena"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Shandong Arena opened in 1979 within Jinan’s provincial sports center south of Jingshi Road, anchoring decades of volleyball and basketball before CBA branding boards arrived. Shandong Hi-Speed Kirin identity now wraps the same rink-style bowl that hosted a Cinderella run to the 2013 CBA Finals.",
-      "zh": "山東體育館1979年在濟南省體園區、經十路以南落成，早年承辦排球與籃球，CBA標語板後來才掛上牆。山東麒麟沿用同一座館，2013年黑馬之旅也把總決賽氛圍帶回泉城。"
+      "en": "Shandong Arena opened in None.",
+      "zh": "山東體育館None年在濟南，容量約12000席。"
     },
     "architecture": {
-      "en": "Capacity is 8,800 in a low, broad cylinder tucked beside Ma’anshan Hill greenery. The footprint predates luxury suites, so most fans sit in steep sideline chairs with minimal buffer between row one and the scorer’s table.",
-      "zh": "容量8,800席，建築低矮寬敞，背倚馬鞍山綠帶。欠缺高層包廂，大部分座位在陡立側邊，第一排幾乎貼著記分台。"
+      "en": "The arena seats about 12000 for basketball.",
+      "zh": "山東體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "The 2013 CBA Finals opened multiple games here before Guangdong finished a sweep, yet the Jinan nights proved the province could stage league-wide spotlight games. Crowds also return whenever Shandong climbs back into the semifinals, turning the old gym into a pressure cooker for young playmakers.",
-      "zh": "2013年總決賽數場在濟南開打，雖最終被廣東橫掃，已證明省體能承擔全聯盟焦點戰。其後每逢山東再進四強，老館仍會把年輕後衛逼在熱鍋般的音量裡。"
+      "en": "League games for CBA are played here per published schedules.",
+      "zh": "山東體育館賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Shandong Hi-Speed Kirin fans treat the provincial gym like a second living room—drum corps, goat horns, and chants about Mount Tai pride. The club still schedules occasional road-home games elsewhere in Shandong, but Jinan remains the address on season-ticket art.",
-      "zh": "山東麒麟球迷把省體當成客廳延伸：鼓陣、牛角號、泰山梗隨處可見。球隊偶爾到省内其他城市辦主場，季票海報仍以濟南這座館為住址。"
+      "en": "Home club: Shandong Hi-Speed Kirin.",
+      "zh": "山東體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Enter through the provincial sports center gates off Jingshi Road; Line 4 coaches pass the nearby Guihe shopping belt. Street vendors sell sweet potato noodles before night games, and taxis queue on Yufu Road because the internal loop road bottlenecks after the fourth quarter.",
-      "zh": "由經十路省體園區正門進館，地鐵4號線在貴和商圈有出口可轉公車。夜場前可買地瓜粉絲當點心，第四節結束請改到玉函路排隊叫車，內圈環道常塞車。"
+      "en": "Located in Jinan.",
+      "zh": "山東體育館交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

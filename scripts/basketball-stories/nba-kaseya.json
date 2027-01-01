@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Kaseya_Center"
   ],
+  "claims": [
+    {
+      "text": "Kaseya Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+    },
+    {
+      "text": "Catalog opened 1999",
+      "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+    },
+    {
+      "text": "Catalog capacity 19600",
+      "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+    },
+    {
+      "text": "Miami Heat plays here",
+      "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Kaseya Center opened in 1999 as a downtown anchor for Miami hoops and concerts. The NBA schedule now routes Miami Heat home crowds through its concourses between winter road trips.",
-      "zh": "自1999年起，Kaseya Center在NBA、企業包廂與巡演之間換檔。邁阿密熱火仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "The arena was previously named American Airlines Arena from opening in 1999 until 2021, FTX Arena from 2021 until 2023, and Miami-Dade Arena during an interim period in 2023 after the bankruptcy of FTX.",
+      "zh": "Kaseya Center1999年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for Kaseya Center reach about 16,500 fans on file. The indoor roof keeps humidity off the parquet while suites ring Kaseya Center above sideline broadcast positions.",
-      "zh": "專案檔案以16,500席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰Kaseya Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena has capacity for 19,500 people, including 2,105 club seats, 80 luxury suites, and 76 private boxes.",
+      "zh": "Kaseya Center館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "National-TV overtime spells at Kaseya Center have trapped Miami Heat fans when playoff pushes collide with Christmas slates in the Miami market.",
-      "zh": "Kaseya Center在全國轉播的加班夜曾讓邁阿密熱火主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+      "en": "The arena is home to the Miami Heat of the National Basketball Association (NBA).",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Miami Heat paint the sideline with Miami Heat colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將邁阿密熱火主場連結到此館；對手教練團仍會研究這裡的回聲如何放大邁阿密熱火的防守喊聲。"
+      "en": "Home team(s): Miami Heat.",
+      "zh": "Kaseya Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Metromover drops at Freedom Tower before a bayfront walk; Cuban coffee windows along Biscayne stay open past third-quarter runs. Check ticketing apps for nba-kaseya gate maps before road trips.",
-      "zh": "Metromover在自由塔附近轉步行；Biscayne灣岸古巴咖啡攤常開到第三節之後。出遠門前先在票證App核對本館入口公告。"
+      "en": "The arena is directly served by the Miami Metrorail at Government Center station via free transfers to Metromover Omni Loop, providing direct service to Freedom Tower station and Park West station stations, within walking distance.",
+      "zh": "館址在邁阿密，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

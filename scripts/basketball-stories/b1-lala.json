@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-lala",
   "sources": [
-    "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY",
-    "https://ja.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+    "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+  ],
+  "claims": [
+    {
+      "text": "LaLa arena TOKYO-BAY Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+    },
+    {
+      "text": "Catalog capacity 11000",
+      "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+    },
+    {
+      "text": "Chiba Jets plays here",
+      "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
+    }
   ],
   "sections": {
     "history": {
-      "en": "LaLa arena TOKYO-BAY anchors Chiba Jets’ Makuhari Messe waterfront campus as the club’s primary B1 address. The Jets keep secondary dates at Chiba Port Arena when the bay schedule stacks conventions.",
-      "zh": "LaLa arena TOKYO-BAY是千葉噴射機在幕張海濱的主場核心，承辦大多數B1賽事。當會展中心檔期衝突時，部分場次仍會分流至千葉港體育館。"
+      "en": "LaLa arena TOKYO-BAY in Funabashi hosts B.PREMIER basketball; the building is associated with the LaLa arena TOKYO-BAY article.",
+      "zh": "LaLa arena TOKYO-BAY為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "The venue lists 11,000 seats in basketball mode with a show-grade lighting truss above center court.",
-      "zh": "籃球模式登錄11,000席，場心上方保留演唱會級燈架，轉播升降速度很快。"
+      "en": "The building seats about 11000 for basketball.",
+      "zh": "LaLa arena TOKYO-BAY館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Chiba Jets captured the B1 championship in 2023 after riding this building’s home-court surge. B.League playoff semis have used the larger bowl instead of the older port gym. All-Star weekend merchandise pop-ups have filled the plaza between sessions.",
-      "zh": "噴射機2023年靠此館主場氣勢奪下B1冠軍。季後四強曾固定使用較新的大館而非舊港區館。明星賽周邊快閃店常在廣場接力營業。"
+      "en": "The venue has hosted major basketball events cited in the LaLa arena TOKYO-BAY article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Chiba Jets paint the floor navy blue with jet-engine sound effects and T-shirt cannons aimed at the family sections.",
-      "zh": "千葉噴射機主場 navy 配色搭配噴射引擎音效，家庭區常接到T恤加農炮空投。"
+      "en": "Home team(s): Chiba Jets.",
+      "zh": "LaLa arena TOKYO-BAY主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "JR Keiyo Line to Kaihin-Makuhari Station feeds a covered walk to the arena. Makuhari ramen shops stay open late for overtime crowds. Balcony corners trade proximity for full-court tactical views.",
-      "zh": "JR京葉線海濱幕張站有遮雨步行道連到館體。周邊拉麵店賽後常營業至延長賽結束。包廂層角落座位離場較遠但能看完整戰術輪轉。"
+      "en": "The arena stands in Funabashi; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在船橋，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

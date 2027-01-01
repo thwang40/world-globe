@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Chase_Center"
   ],
+  "claims": [
+    {
+      "text": "Chase Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+      "text": "Catalog opened 2019",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+      "text": "Catalog capacity 18064",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+      "text": "Golden State Warriors plays here",
+      "url": "https://en.wikipedia.org/wiki/Chase_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Chase Center debuted in 2019, San Francisco gained a sealed hardwood bowl sized for NBA travel cycles. Golden State Warriors eventually stamped the address as its catalog home.",
-      "zh": "2019年落成後，舊金山多了一座密閉硬木地板館服務NBA。目錄將金州勇士與Chase Center綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "Chase Center opened on September 6, 2019, and seats 18,064 for basketball games.",
+      "zh": "Chase Center2019年啟用，舉辦NBA賽事。舊金山拉古納陳宮隊主場，2019年啟用。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for Chase Center reach about 18,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Chase Center above sideline broadcast positions.",
-      "zh": "資料庫所列硬木地板場次容量為18,000席。封頂結構隔開濕氣，包廂層俯瞰Chase Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "Chase Center opened on September 6, 2019, and seats 18,064 for basketball games.",
+      "zh": "Chase Center館體資訊請以聯盟與球隊官網為準。金州勇士主場館，座位約18,064。"
     },
     "moments": {
-      "en": "Conference-final clinchers and cup parades have marched across the Chase Center concourse after Golden State Warriors home dates that linger past midnight local.",
-      "zh": "Chase Center在全國轉播的加班夜曾讓金州勇士主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+      "en": "It is the home of the Golden State Warriors of the National Basketball Association (NBA), Golden State Valkyries of the Women's National Basketball Association (WNBA), and occasionally for the University of San Francisco men's and women's basketball teams in the National Collegiate Athletic Association (NCAA).",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Golden State Warriors paint the sideline with Golden State Warriors colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將金州勇士主場連結到此館；對手教練團仍會研究這裡的回聲如何放大金州勇士的防守喊聲。"
+      "en": "Home team(s): Golden State Warriors.",
+      "zh": "Chase Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "UCSF/Chase Center tram and Mission Bay shuttles serve the waterfront bowl; fog-layer hoodies beat arena HVAC for night exits toward Third Street. Check ticketing apps for nba-chase gate maps before road trips.",
-      "zh": "Mission Bay有電車與接駁車服務大通中心；夜霧厚時寧可加一件外套再走Third Street。出遠門前先在票證App核對本館入口公告。"
+      "en": "The Warriors, who have been located in the San Francisco Bay Area since 1962, played their home games at Oakland Arena in Oakland from 1971 to 2019 (except 1996–97, when the franchise temporarily relocated to the SAP Center in San Jose while the Oakland Arena was under renovation).",
+      "zh": "館址在舊金山，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

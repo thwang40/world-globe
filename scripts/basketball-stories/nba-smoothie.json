@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Smoothie_King_Center"
   ],
+  "claims": [
+    {
+      "text": "Smoothie King Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
+    },
+    {
+      "text": "Catalog opened 1999",
+      "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
+    },
+    {
+      "text": "Catalog capacity 16867",
+      "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
+    },
+    {
+      "text": "New Orleans Pelicans plays here",
+      "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Since 1999, Smoothie King Center has rotated between NBA tenants, corporate suites, and touring acts in New Orleans. Renovation cycles keep the bowl modern without erasing New Orleans Pelicans sightlines.",
-      "zh": "自1999年起，Smoothie King Center在NBA、企業包廂與巡演之間換檔。紐奧良鵜鶘仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "The arena opened in 1999 as New Orleans Arena and has been home to the New Orleans Pelicans of the National Basketball Association (NBA) since 2002.",
+      "zh": "Smoothie King Center1999年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Capacity on file for Smoothie King Center hardwood nights is 17,805. The indoor roof keeps humidity off the parquet while suites ring Smoothie King Center above sideline broadcast positions.",
-      "zh": "此館在專案中的籃球席位上限約17,805。封頂結構隔開濕氣，包廂層俯瞰Smoothie King Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 16867 for basketball.",
+      "zh": "Smoothie King Center館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Conference-final clinchers and cup parades have marched across the Smoothie King Center concourse after New Orleans Pelicans home dates that linger past midnight local.",
-      "zh": "Smoothie King Center在全國轉播的加班夜曾讓紐奧良鵜鶘主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+      "en": "The arena opened in 1999 as New Orleans Arena and has been home to the New Orleans Pelicans of the National Basketball Association (NBA) since 2002.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "New Orleans Pelicans paint the sideline with New Orleans Pelicans colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將紐奧良鵜鶘主場連結到此館；對手教練團仍會研究這裡的回聲如何放大紐奧良鵜鶘的防守喊聲。"
+      "en": "Home team(s): New Orleans Pelicans.",
+      "zh": "Smoothie King Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Streetcars on Canal and Rampart bend toward Smoothie King Center; beignet lines on Bourbon collide with Pelicans buzzers. Check ticketing apps for nba-smoothie gate maps before road trips.",
-      "zh": "Canal與Rampart電車繞向Smoothie King中心；甜餅圈店與鵜鶘晚場常撞在一起。出遠門前先在票證App核對本館入口公告。"
+      "en": "It is located in the Central Business District, adjacent to the Caesars Superdome.",
+      "zh": "館址在紐奧良，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

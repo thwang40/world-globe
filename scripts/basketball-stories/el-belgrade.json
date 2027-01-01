@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Belgrade_Arena"
   ],
+  "claims": [
+    {
+      "text": "Belgrade Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
+    },
+    {
+      "text": "Catalog capacity 18386",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
+    },
+    {
+      "text": "Crvena zvezda plays here",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
+    },
+    {
+      "text": "Partizan plays here",
+      "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Belgrade Arena opened in 2004 as a downtown anchor for Belgrade hoops and concerts. The EuroLeague schedule now routes Crvena zvezda home crowds through its concourses between winter road trips.",
-      "zh": "自2004年起，貝爾格勒球館在歐洲聯賽、企業包廂與巡演之間換檔。紅星仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "Belgrade Arena in Belgrade hosts EuroLeague basketball; the building is associated with the Belgrade Arena article.",
+      "zh": "貝爾格勒球館為EuroLeague球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "This catalog counts roughly 18,386 chairs at Belgrade Arena for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Belgrade Arena above sideline broadcast positions.",
-      "zh": "登錄容量18,386，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰貝爾格勒球館邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena's capacity stands at 18,386.",
+      "zh": "貝爾格勒球館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Belgrade Arena when Crvena zvezda chases Final Four berths from Belgrade.",
-      "zh": "當紅星從貝爾格勒衝擊四強時，歐洲聯賽客場與國內盃重賽常在貝爾格勒球館外排起長龍。"
+      "en": "The venue has hosted major basketball events cited in the Belgrade Arena article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Multiple tenants—Crvena zvezda, and Partizan—rotate center-court logos on this floor; ticket art must confirm which roster owns the night before you pick a jersey. Arena operators at Belgrade Arena swap baseline decals overnight between tenants.",
-      "zh": "此館由紅星、游擊隊等多隊輪流使用；購票前務必核對當晚主隊標誌再決定球衣顏色。貝爾格勒球館工作人員會在背靠背檔連夜更換籃下廣告。"
+      "en": "Home team(s): Crvena zvezda, Partizan.",
+      "zh": "貝爾格勒球館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Belgrade downtown clusters; game-night restaurants around Belgrade fill once the fourth-quarter horn sounds. Check ticketing apps for el-belgrade gate maps before road trips.",
-      "zh": "建議查貝爾格勒市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "The Belgrade Arena (Serbian: Београдска арена / Beogradska arena) is a multi-purpose indoor arena located in Belgrade, Serbia.",
+      "zh": "館址在貝爾格勒，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

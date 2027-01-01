@@ -1,29 +1,46 @@
 {
   "stadiumId": "b1-shimane",
   "sources": [
-    "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium",
-    "https://ja.wikipedia.org/wiki/松江市総合体育館"
+    "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Matsue City General Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 4550",
+      "url": "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+    },
+    {
+      "text": "Shimane Susanoo Magic plays here",
+      "url": "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Matsue_City_General_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Matsue City General Gymnasium opened in 2016 as a replacement civic arena on the Sea of Japan side. Shimane Susanoo Magic finally stopped juggling distant gyms for B1 home weeks.",
-      "zh": "松江市體育館2016年啟用，取代山陰舊館成為日本海側新據點。島根須佐之男終於能固定在此打B1主場，不再遠征借館。"
+      "en": "Matsue City General Gymnasium in Matsue hosts B.PREMIER basketball; the building is associated with the Matsue City General Gymnasium article.",
+      "zh": "松江市體育館為B.PREMIER球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "The building lists 4,550 basketball seats with insulated walls cutting draft from coastal winds.",
-      "zh": "籃球容量4,550席，加厚外牆降低日本海側海風滲入。"
+      "en": "The building seats about 4550 for basketball.",
+      "zh": "松江市體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Susanoo Magic clinched their first B1 playoff spot in 2021 behind this crowd. National youth judo finals shared the mats in 2017 before hardwood returned. Magic fans organized bus caravans from Izumo Taisha weekends starting in 2018.",
-      "zh": "須佐之男2021年首度躋身B1季後賽，主場吶喊功不可沒。2017年全國少年柔道也在此鋪榻榻米，之後才還原木地板。2018年起即有球迷從出雲大社周末搭遊覽車遠征。"
+      "en": "The venue has hosted major basketball events cited in the Matsue City General Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Shimane Susanoo Magic swirl indigo storm flags with thunder-stick sections behind the away bench.",
-      "zh": "島根須佐之男揮舞靛色暴風旗，客隊板凳後方是雷鳴棒重災區。"
+      "en": "Home team(s): Shimane Susanoo Magic.",
+      "zh": "松江市體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Ichibata Railway to Matsue-Shinjiko-Onsen, then local buses toward the gym district. Izumo soba stands near the station satisfy long drives from Okayama. Northeast corners stay warmest when Sea of Japan gales hit.",
-      "zh": "一畑電車至松江新湯溫泉，再轉公車至體育館區。車站出雲蕎麥適合自岡山長途開車後補給。日本海強風時，東北角座位最保暖。"
+      "en": "The arena stands in Matsue; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在松江，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

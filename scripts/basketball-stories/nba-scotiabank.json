@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Scotiabank_Arena"
   ],
+  "claims": [
+    {
+      "text": "Scotiabank Arena Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    },
+    {
+      "text": "Catalog opened 1999",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    },
+    {
+      "text": "Catalog capacity 19800",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    },
+    {
+      "text": "Toronto Raptors plays here",
+      "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Scotiabank Arena opened in 1999 as a downtown anchor for Toronto hoops and concerts. The NBA schedule now routes Toronto Raptors home crowds through its concourses between winter road trips.",
-      "zh": "自1999年起，Scotiabank Arena在NBA、企業包廂與巡演之間換檔。多倫多暴龍仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "The building was constructed in 1941 as the Toronto Postal Delivery Building for postal deliveries and was temporarily used by the Department of National Defence during World War II.",
+      "zh": "Scotiabank Arena1999年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Scotiabank Arena carries 19,800 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Scotiabank Arena above sideline broadcast positions.",
-      "zh": "專案檔案以19,800席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰Scotiabank Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 19800 for basketball.",
+      "zh": "Scotiabank Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Conference-final clinchers and cup parades have marched across the Scotiabank Arena concourse after Toronto Raptors home dates that linger past midnight local.",
-      "zh": "樂透秀與明星週花絮常在Scotiabank Arena社群出現，多倫多暴龍賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+      "en": "It is the home of the Toronto Raptors of the National Basketball Association (NBA) and the Toronto Maple Leafs of the National Hockey League (NHL).",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Toronto Raptors paint the sideline with Toronto Raptors colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將多倫多暴龍主場連結到此館；對手教練團仍會研究這裡的回聲如何放大多倫多暴龍的防守喊聲。"
+      "en": "Home team(s): Toronto Raptors.",
+      "zh": "Scotiabank Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Union Station and PATH tunnels feed Scotiabank Arena; Lakeshore GO trains ride home late after Raptors marathons. Check ticketing apps for nba-scotiabank gate maps before road trips.",
-      "zh": "聯合車站與PATH地下道可進豐業銀行館；暴龍馬拉松賽後湖畔GO火車仍很擠。出遠門前先在票證App核對本館入口公告。"
+      "en": "Scotiabank Arena, formerly known as Air Canada Centre (ACC), is a multi-purpose arena located on Bay Street in downtown Toronto, Ontario, Canada.",
+      "zh": "館址在多倫多，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

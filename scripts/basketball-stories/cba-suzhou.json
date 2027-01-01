@@ -1,28 +1,46 @@
 {
   "stadiumId": "cba-suzhou",
   "sources": [
-    "https://en.wikipedia.org/wiki/Suzhou_Olympic_Sports_Centre"
+    "https://en.wikipedia.org/wiki/Suzhou_Sports_Center_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Suzhou Sports Center Gymnasium venue",
+      "url": "https://en.wikipedia.org/wiki/Suzhou_Sports_Center_Gymnasium"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Suzhou_Sports_Center_Gymnasium"
+    },
+    {
+      "text": "Capacity 8000",
+      "url": "https://en.wikipedia.org/wiki/Suzhou_Sports_Center_Gymnasium"
+    },
+    {
+      "text": "Home: Jiangsu Dragons",
+      "url": "https://en.wikipedia.org/wiki/Suzhou_Sports_Center_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Since 2018, Suzhou Sports Center Gymnasium has rotated between CBA tenants, corporate suites, and touring acts in Suzhou. Renovation cycles keep the bowl modern without erasing Jiangsu Dragons sightlines.",
-      "zh": "蘇州體育中心於2018年啟用，成為蘇州CBA與演唱會的重要據點。江蘇龍後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "Suzhou Sports Center Gymnasium opened in None.",
+      "zh": "蘇州體育中心None年在蘇州，容量約8000席。"
     },
     "architecture": {
-      "en": "Capacity on file for Suzhou Sports Center Gymnasium hardwood nights is 8,000. The indoor roof keeps humidity off the parquet while suites ring Suzhou Sports Center Gymnasium above sideline broadcast positions.",
-      "zh": "此館在專案中的籃球席位上限約8,000。封頂結構隔開濕氣，包廂層俯瞰蘇州體育中心邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 8000 for basketball.",
+      "zh": "蘇州體育中心館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "CBA playoff runs and summer NBA touring stops have sold out Suzhou Sports Center Gymnasium in Suzhou when Jiangsu Dragons guards trade buckets with visiting American imports.",
-      "zh": "當江蘇龍在蘇州與來訪外援對飆時，CBA季後賽與夏日NBA巡演常在蘇州體育中心封館售票。"
+      "en": "League games for CBA are played here per published schedules.",
+      "zh": "蘇州體育中心賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Jiangsu Dragons paint the sideline with Jiangsu Dragons colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將江蘇龍主場連結到此館；對手教練團仍會研究這裡的回聲如何放大江蘇龍的防守喊聲。"
+      "en": "Home club: Jiangsu Dragons.",
+      "zh": "蘇州體育中心主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Suzhou downtown clusters; game-night restaurants around Suzhou fill once the fourth-quarter horn sounds. Check ticketing apps for cba-suzhou gate maps before road trips.",
-      "zh": "建議查蘇州市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Suzhou.",
+      "zh": "蘇州體育中心交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

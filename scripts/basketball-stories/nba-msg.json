@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Madison_Square_Garden"
   ],
+  "claims": [
+    {
+      "text": "Current MSG opened in 1968",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    },
+    {
+      "text": "Located above Pennsylvania Station",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    },
+    {
+      "text": "Basketball capacity about 19,812",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    },
+    {
+      "text": "New York Knicks NBA home",
+      "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Madison Square Garden opened in 1968 as a downtown anchor for New York hoops and concerts. The NBA schedule now routes New York Knicks home crowds through its concourses between winter road trips.",
-      "zh": "自1968年起，麥迪遜廣場花園在NBA、企業包廂與巡演之間換檔。紐約尼克仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "The present Madison Square Garden opened in 1968; it is the fourth building to use the name and sits above Pennsylvania Station in Midtown Manhattan.",
+      "zh": "現代麥迪遜廣場花園1968年啟用，為第四代同名館，坐落在曼哈頓中城賓州車站上方。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for Madison Square Garden reach about 19,812 fans on file. The indoor roof keeps humidity off the parquet while suites ring Madison Square Garden above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約19,812。封頂結構隔開濕氣，包廂層俯瞰麥迪遜廣場花園邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The round bowl seats about 19,812 for NBA basketball. Column-free sightlines rise above Seventh and Eighth avenues between 31st and 33rd streets.",
+      "zh": "圓形看台NBA配置約19,812席。場館跨越第七與第八大道、31至33街。"
     },
     "moments": {
-      "en": "National-TV overtime spells at Madison Square Garden have trapped New York Knicks fans when playoff pushes collide with Christmas slates in the New York market.",
-      "zh": "分區決賽封王與遊行起點曾從麥迪遜廣場花園外廊出發，紐約尼克午夜場散場仍有人在市中心拍照。"
+      "en": "The Garden has hosted NBA Finals games and multiple All-Star weekends documented on the arena’s event list.",
+      "zh": "館內曾辦NBA總決賽與明星賽，賽事年份見場館紀錄。"
     },
     "homeTeam": {
-      "en": "New York Knicks paint the sideline with New York Knicks colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將紐約尼克主場連結到此館；對手教練團仍會研究這裡的回聲如何放大紐約尼克的防守喊聲。"
+      "en": "The New York Knicks list Madison Square Garden as their home arena.",
+      "zh": "麥迪遜廣場花園主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Penn Station commuters literally climb into MSG; buy Metro-North or LIRR returns before Knicks overtime spills into rush hour. Check ticketing apps for nba-msg gate maps before road trips.",
-      "zh": "賓州車站上方便是麥迪遜廣場花園入口；尼克加班場記得先買好回程票。出遠門前先在票證App核對本館入口公告。"
+      "en": "Take NJ Transit, LIRR, or subway to Pennsylvania Station and enter the arena from street-level concourses on 31st–33rd streets.",
+      "zh": "搭通勤鐵路或地鐵至賓州車站，由31至33街廊道進場。出發前請查球隊或場館交通公告。"
     }
   }
 }

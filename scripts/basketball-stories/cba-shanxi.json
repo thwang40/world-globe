@@ -1,29 +1,46 @@
 {
   "stadiumId": "cba-shanxi",
   "sources": [
-    "https://zh.wikipedia.org/wiki/%E5%B1%B1%E8%A5%BF%E4%BD%93%E8%82%B2%E4%B8%AD%E5%BF%83",
-    "https://en.wikipedia.org/wiki/Shanxi_Loongs"
+    "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Shanxi Sports Centre Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 10000",
+      "url": "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+    },
+    {
+      "text": "Shanxi Loongs plays here",
+      "url": "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Shanxi_Sports_Centre_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Shanxi Sports Centre Gymnasium opened in 2011 as the indoor sibling to Taiyuan’s “red lantern” outdoor stadium on Jinyuan district’s riverside campus. Shanxi Loongs settled into the main gym once the province consolidated elite training and CBA ticketing under one modern roof.",
-      "zh": "山西體育中心體育館2011年在太原晉源健康南街園區啟用，與戶外「紅燈籠」主場場相為表裡。山西猛龍在中心落成後把CBA主場固定於這座新館，與省隊訓練基地同園區。"
+      "en": "Shanxi Sports Centre Gymnasium in Taiyuan hosts CBA basketball; the building is associated with the Shanxi Sports Centre Gymnasium article.",
+      "zh": "山西體育中心為CBA球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Catalog capacity is 10,000 for basketball layouts inside the multi-venue sports city. Wide vomitories and LED ribbons mirror the scarlet aesthetic of the neighbouring football bowl, while lower bowls place rebound crews within earshot of the student horn section.",
-      "zh": "籃球配置登錄容量10,000席，屬大型體育中心室內主館。環廊寬敞，照明帶呼應隔壁足球場的紅色美學，下層看台讓籃板工與學生嗩吶區幾乎面對面。"
+      "en": "The building seats about 10000 for basketball.",
+      "zh": "山西體育中心館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "The 2019 National Youth Games drew opening optics to the broader centre, but CBA fans remember playoff sieges when the Loongs’ “devil’s home” reputation rattled higher seeds. Arena concerts from national pop tours now share loading docks with visiting teams on back-to-back weekends.",
-      "zh": "2019二青會開幕儀式讓整個體育中心登上全國轉播，本地球迷更記得季後「魔鬼主場」如何震懾高種子。近年流行演唱會與客隊大巴常在週末共用卸貨區，動線要盯官方通知。"
+      "en": "The venue has hosted major basketball events cited in the Shanxi Sports Centre Gymnasium article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Shanxi Loongs lean into Fen River grit: physical defense, endless rebound chants, and crowd density that makes the 10,000-seat count feel louder than coastal 15,000-capacity domes. Playoff tickets vanish the moment matchups drop on social apps.",
-      "zh": "山西猛龍主打汾河硬度：身體對抗、連續搶板口號，讓一萬席聽起來比沿海一萬五巨蛋更炸。季後對戰一出，票券常在社群秒空。"
+      "en": "Home team(s): Shanxi Loongs.",
+      "zh": "山西體育中心主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Buses along Jiankang South Street drop fans at the sports-centre gate south of the Fen River scenic belt. Ride-hail apps work better on the west service road because concert buses block the east VIP ramp on big weekends.",
-      "zh": "健康南街公車直達體育中心南門，毗鄰汾河景觀帶。大型活動週末東側貴賓坡道常被巡演大巴佔用，散場叫車宜改走西側服務道路。"
+      "en": "The arena stands in Taiyuan; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在太原，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

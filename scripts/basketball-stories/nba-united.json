@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/United_Center"
   ],
+  "claims": [
+    {
+      "text": "United Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/United_Center"
+    },
+    {
+      "text": "Catalog opened 1994",
+      "url": "https://en.wikipedia.org/wiki/United_Center"
+    },
+    {
+      "text": "Catalog capacity 20917",
+      "url": "https://en.wikipedia.org/wiki/United_Center"
+    },
+    {
+      "text": "Chicago Bulls plays here",
+      "url": "https://en.wikipedia.org/wiki/United_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When United Center debuted in 1994, Chicago gained a sealed hardwood bowl sized for NBA travel cycles. Chicago Bulls eventually stamped the address as its catalog home.",
-      "zh": "1994年落成後，芝加哥多了一座密閉硬木地板館服務NBA。目錄將芝加哥公牛與United Center綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "Opened in 1994, the United Center replaced the West Side's Chicago Stadium (\"the madhouse on Madison\"), which was opened in 1929 and located across Madison Street from the center.",
+      "zh": "United Center1994年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Hoops configurations at United Center top out at 23,500 spectators here. The indoor roof keeps humidity off the parquet while suites ring United Center above sideline broadcast positions.",
-      "zh": "此館在專案中的籃球席位上限約23,500。封頂結構隔開濕氣，包廂層俯瞰United Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "With a seating capacity of up to 23,500, the United Center is the largest arena by capacity in the NBA, and second largest arena by capacity in the NHL after the Bell Centre.",
+      "zh": "United Center館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Draft-lottery parties and All-Star footprints still dot United Center social feeds whenever Chicago Bulls sells late-season home pushes in 1994s-vintage sightlines.",
-      "zh": "樂透秀與明星週花絮常在United Center社群出現，芝加哥公牛賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+      "en": "It is home to the Chicago Bulls of the National Basketball Association (NBA) and the Chicago Blackhawks of the National Hockey League (NHL).",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Chicago Bulls paint the sideline with Chicago Bulls colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將芝加哥公牛主場連結到此館；對手教練團仍會研究這裡的回聲如何放大芝加哥公牛的防守喊聲。"
+      "en": "Home team(s): Chicago Bulls.",
+      "zh": "United Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "CTA Blue and Red lines converge around Monroe for United Center; West Loop taco windows stay busy after Bulls/Blackhawks doubles. Check ticketing apps for nba-united gate maps before road trips.",
-      "zh": "紅藍線在Monroe附近匯流；西環墨西哥捲餅攤在公牛／黑鷹共週特別擠。出遠門前先在票證App核對本館入口公告。"
+      "en": "Opened in 1994, the United Center replaced the West Side's Chicago Stadium (\"the madhouse on Madison\"), which was opened in 1929 and located across Madison Street from the center.",
+      "zh": "館址在芝加哥，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

@@ -1,29 +1,46 @@
 {
   "stadiumId": "cba-jinqiang",
   "sources": [
-    "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center",
-    "https://zh.wikipedia.org/wiki/%E9%87%91%E5%BC%BA%E5%9B%BD%E9%99%85%E8%B5%9B%E4%BA%8B%E4%B8%AD%E5%BF%83"
+    "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+  ],
+  "claims": [
+    {
+      "text": "Jinqiang International Event Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+    },
+    {
+      "text": "Catalog capacity 18000",
+      "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+    },
+    {
+      "text": "Sichuan Blue Whales plays here",
+      "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Jinqiang International Event Center opened in 2023 on Wenjiang’s Fengxi Avenue corridor, giving Sichuan Blue Whales a purpose-built home after years in smaller district gyms and the provincial stadium. The campus pairs the arena with retail pods so game nights feel like a southwestern entertainment district rather than a one-off warehouse.",
-      "zh": "金強國際賽事中心2023年在溫江鳳溪大道一帶啟用，讓四川鯨魚告別多年區體育館與省體的遷徙主場。場館與商業配套同園區，比賽夜像西南娛樂街區而非臨時倉庫。"
+      "en": "The arena opened in 2023 and is considered one of China's most modern and well-equipped arenas.",
+      "zh": "金強國際賽事中心為CBA球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Capacity is 15,000 across five levels with 32 VIP suites and an NBA-style center scoreboard stack. The exterior evokes a swimming blue whale, nodding to the club mascot and local fish-bird archaeological motifs while the interior catwalks hide concert rigging above the hardwood.",
-      "zh": "容量15,000席，分五層並含32間VIP包廂，中央懸浮斗屏達職業聯賽最高規格。外殼仿游動藍鯨，呼應球隊吉祥物與魚鳧文化紋樣；天橋上方藏演唱會吊臂，賽事週可快速收合。"
+      "en": "The Jinqiang International Event Center (Chinese: 金强国际赛事中心) is a 15,000-seat multi-purpose arena in Chengdu, Sichuan, China.",
+      "zh": "金強國際賽事中心館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Provincial “big ball” festival openers christened the floor in autumn 2023 before the CBA calendar shifted Sichuan’s home inventory here. The building’s first league winter tested sellouts as fans traded bus rides to downtown for Metro Line 19 stops at Wenquan Avenue.",
-      "zh": "2023年秋四川三大球揭幕戰為地板暖場，隨後CBA常規賽把主場庫存搬進新館。首個職業賽季冬天，球迷改搭地鐵19號線溫泉大道站，取代往市中心公交的長途折返。"
+      "en": "The arena opened in 2023 and is considered one of China's most modern and well-equipped arenas.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Sichuan Blue Whales finally market a whale-sized experience: holographic intros, noodle-soup concessions, and a student mob along the baseline that remembers the club’s 2016 championship even if that title predated this building.",
-      "zh": "四川鯨魚終於講得起「鯨魚級」主場體驗：開場光影、場邊小吃與底線學生區，仍會高唱2016年奪冠老梗，即便當年總決賽不在此館。"
+      "en": "Home team(s): Sichuan Blue Whales.",
+      "zh": "金強國際賽事中心主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Metro Line 19’s Wenquan Avenue Station sits beside Fengxi Avenue; follow whale murals to the south plaza. Night markets at the adjacent Fengxi sports field pop up after games—try rabbit-head snacks if you dare, then return via Line 19 toward Chengdu’s core.",
-      "zh": "地鐵19號線溫泉大道站緊鄰鳳溪大道，沿藍鯨彩繪走到南廣場。隔壁鳳溪運動場夜市賽後開張，想嚐川味可試兔頭；回程再搭19號線往成都主城方向。"
+      "en": "The arena stands in Chengdu; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在成都，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

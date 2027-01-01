@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
   ],
+  "claims": [
+    {
+      "text": "Bank of Dongguan Basketball Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
+    },
+    {
+      "text": "Catalog capacity 16000",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
+    },
+    {
+      "text": "Guangdong Southern Tigers plays here",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Bank of Dongguan Basketball Center debuted in 2014, Dongguan gained a sealed hardwood bowl sized for CBA travel cycles. Guangdong Southern Tigers eventually stamped the address as its catalog home.",
-      "zh": "東莞籃球中心於2014年啟用，成為東莞CBA與演唱會的重要據點。廣東宏遠後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+      "en": "Dongguan Basketball Center opened on 31 August 2014.",
+      "zh": "東莞籃球中心為CBA球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for Bank of Dongguan Basketball Center reach about 16,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Bank of Dongguan Basketball Center above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約16,000。封頂結構隔開濕氣，包廂層俯瞰東莞籃球中心邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The building seats about 16000 for basketball.",
+      "zh": "東莞籃球中心館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "CBA playoff runs and summer NBA touring stops have sold out Bank of Dongguan Basketball Center in Dongguan when Guangdong Southern Tigers guards trade buckets with visiting American imports.",
-      "zh": "當廣東宏遠在東莞與來訪外援對飆時，CBA季後賽與夏日NBA巡演常在東莞籃球中心封館售票。"
+      "en": "Dongguan Basketball Center opened on 31 August 2014.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Guangdong Southern Tigers paint the sideline with Guangdong Southern Tigers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將廣東宏遠主場連結到此館；對手教練團仍會研究這裡的回聲如何放大廣東宏遠的防守喊聲。"
+      "en": "Home team(s): Guangdong Southern Tigers.",
+      "zh": "東莞籃球中心主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Dongguan downtown clusters; game-night restaurants around Dongguan fill once the fourth-quarter horn sounds. Check ticketing apps for cba-dongguan gate maps before road trips.",
-      "zh": "建議查東莞市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "The Dongguan Basketball Centre (Chinese: 东莞篮球中心), also referred as Bank of Dongguan Basketball Centre (Chinese: 东莞银行篮球中心) for sponsorship reasons, is an indoor arena located in Dongguan, China.",
+      "zh": "館址在東莞，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

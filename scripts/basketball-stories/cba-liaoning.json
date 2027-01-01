@@ -1,29 +1,46 @@
 {
   "stadiumId": "cba-liaoning",
   "sources": [
-    "https://en.wikipedia.org/wiki/Liaoning_Gymnasium",
-    "https://zh.wikipedia.org/wiki/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2%E9%A4%A8"
+    "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Liaoning Gymnasium venue",
+      "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+    },
+    {
+      "text": "Capacity 12000",
+      "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+    },
+    {
+      "text": "Home: Liaoning Flying Leopards",
+      "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "The current Liaoning Gymnasium rose beside Shenyang’s Olympic Sports Center after the 1970s “big gym” downtown was demolished; the Hunnan site entered use with about 12,000 seats for FIBA-scale events. Liaoning Flying Leopards returned from a Liaoning-wide road schedule to make this their primary CBA home after a major 2018 retrofit.",
-      "zh": "現址遼寧體育館在瀋陽奧體中心旁興建，取代1970年代青年大街舊「大館」；渾南新館約12,000席，可辦國際籃球賽制。遼寧飛豹2018年完成改造後把主場正式落回此處，結束此前在省内多城輪流落戶的歲月。"
+      "en": "Liaoning Gymnasium opened in None.",
+      "zh": "遼寧體育館None年在瀋陽，容量約12000席。"
     },
     "architecture": {
-      "en": "Catalog capacity is 12,000 with a companion practice annex for shoot-arounds. The bowl sits in the Hunnan Central Business District matrix across from the Olympic soccer stadium, so concourses feel wide but parking fills early on weekend tip-offs.",
-      "zh": "登錄容量12,000席，副館提供熱身籃。主館座落渾南中路，與奧體足球場隔街相望，環廊寬敞，但週末開賽前停車位仍會一早排滿。"
+      "en": "The arena seats about 12000 for basketball.",
+      "zh": "遼寧體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "When the Flying Leopards ended a long championship drought in 2018, victory parades treated this gym as sacred ground again. Subsequent title seasons turned playoff nights into citywide watch parties, with fans arriving in army-green gear that matches the club’s road iconography.",
-      "zh": "飛豹2018年打破冠軍荒，慶祝車隊把遼寧體育館再度捧成聖地。其後多季奪冠，季後賽夜裡整城人穿軍綠應援服湧入渾南，館外道路像球迷嘉年華。"
+      "en": "League games for CBA are played here per published schedules.",
+      "zh": "遼寧體育館賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Liaoning Flying Leopards channel northeast pride: fast-transition basketball, crowd waves that start behind the opponent’s bench, and season tickets that span generations of Shenyang families. Visiting backcourts hear synchronized “Liao!” chants before the opening tip.",
-      "zh": "遼寧飛豹代表東北速度與驕傲，快攻節奏帶動對手板凳後方的浪式助威。季票常一家三代傳承，客隊後衛尚未開球就聽見整齊的「遼！」呼喊。"
+      "en": "Home club: Liaoning Flying Leopards.",
+      "zh": "遼寧體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Metro Line 9 serves the Olympic Sports Center stop in Hunnan; taxis from Shenyang South Railway Station ride straight down Hunzhong Road. Local grills sell skewers near the plazas after games—pair them with refrigerant-warm soda because late-spring dust blows across the wide boulevard.",
-      "zh": "地鐵9號線在渾南設奧體中心站，從瀋陽南站計程車沿渾南中路直行。賽後廣場旁燒烤攤可點肉串，晚春風沙大，記得帶外套與口罩。"
+      "en": "Located in Shenyang.",
+      "zh": "遼寧體育館交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

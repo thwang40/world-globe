@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
   ],
+  "claims": [
+    {
+      "text": "Coca-Cola Arena venue",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
+    },
+    {
+      "text": "Capacity 17000",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
+    },
+    {
+      "text": "Home: Dubai Basketball",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "When Coca-Cola Arena debuted in 2019, Dubai gained a sealed hardwood bowl sized for EuroLeague travel cycles. Dubai Basketball eventually stamped the address as its catalog home.",
-      "zh": "2019年落成後，杜拜多了一座密閉硬木地板館服務歐洲聯賽。目錄將杜拜籃球與可口可樂體育館綁在一起，轉播車常把鏡頭對準邊線席。"
+      "en": "Coca-Cola Arena opened in None.",
+      "zh": "可口可樂體育館None年在杜拜，容量約17000席。"
     },
     "architecture": {
-      "en": "Hardwood sellouts for Coca-Cola Arena reach about 17,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Coca-Cola Arena above sideline broadcast positions.",
-      "zh": "專案檔案以17,000席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰可口可樂體育館邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 17000 for basketball.",
+      "zh": "可口可樂體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Coca-Cola Arena when Dubai Basketball chases Final Four berths from Dubai.",
-      "zh": "當杜拜籃球從杜拜衝擊四強時，歐洲聯賽客場與國內盃重賽常在可口可樂體育館外排起長龍。"
+      "en": "League games for EuroLeague are played here per published schedules.",
+      "zh": "可口可樂體育館賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "Dubai Basketball paint the sideline with Dubai Basketball colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將杜拜籃球主場連結到此館；對手教練團仍會研究這裡的回聲如何放大杜拜籃球的防守喊聲。"
+      "en": "Home club: Dubai Basketball.",
+      "zh": "可口可樂體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Dubai downtown clusters; game-night restaurants around Dubai fill once the fourth-quarter horn sounds. Check ticketing apps for el-coca gate maps before road trips.",
-      "zh": "建議查杜拜市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Dubai.",
+      "zh": "可口可樂體育館交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

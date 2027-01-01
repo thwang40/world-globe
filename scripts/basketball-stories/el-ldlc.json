@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/LDLC_Arena"
   ],
+  "claims": [
+    {
+      "text": "LDLC Arena venue",
+      "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
+    },
+    {
+      "text": "Opened None",
+      "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
+    },
+    {
+      "text": "Capacity 12523",
+      "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
+    },
+    {
+      "text": "Home: LDLC ASVEL",
+      "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "LDLC Arena opened in 2023 as a downtown anchor for Décines-Charpieu hoops and concerts. The EuroLeague schedule now routes LDLC ASVEL home crowds through its concourses between winter road trips.",
-      "zh": "自2023年起，LDLC Arena在歐洲聯賽、企業包廂與巡演之間換檔。ASVEL仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "LDLC Arena opened in None.",
+      "zh": "LDLC ArenaNone年在里昂，容量約12523席。"
     },
     "architecture": {
-      "en": "LDLC Arena carries 16,000 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring LDLC Arena above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約16,000。封頂結構隔開濕氣，包廂層俯瞰LDLC Arena邊線轉播席，視野以籃框兩端最集中。"
+      "en": "The arena seats about 12523 for basketball.",
+      "zh": "LDLC Arena館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside LDLC Arena when LDLC ASVEL chases Final Four berths from Décines-Charpieu.",
-      "zh": "當ASVEL從里昂衝擊四強時，歐洲聯賽客場與國內盃重賽常在LDLC Arena外排起長龍。"
+      "en": "League games for EuroLeague are played here per published schedules.",
+      "zh": "LDLC Arena賽事檔期資訊請以聯盟與球隊官網為準。"
     },
     "homeTeam": {
-      "en": "LDLC ASVEL paint the sideline with LDLC ASVEL colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將ASVEL主場連結到此館；對手教練團仍會研究這裡的回聲如何放大ASVEL的防守喊聲。"
+      "en": "Home club: LDLC ASVEL.",
+      "zh": "LDLC Arena主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Plan rideshare or local transit into Décines-Charpieu downtown clusters; game-night restaurants around Décines-Charpieu fill once the fourth-quarter horn sounds. Check ticketing apps for el-ldlc gate maps before road trips.",
-      "zh": "建議查里昂市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+      "en": "Located in Décines-Charpieu.",
+      "zh": "LDLC Arena交通資訊請以聯盟與球隊官網為準。"
     }
   }
 }

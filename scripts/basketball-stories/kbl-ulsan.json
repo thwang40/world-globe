@@ -1,30 +1,46 @@
 {
   "stadiumId": "kbl-ulsan",
   "sources": [
-    "https://en.wikipedia.org/wiki/Dongchun_Gymnasium",
-    "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%B6%98%EC%B2%B4%EC%9C%A1%EA%B4%80",
-    "https://en.wikipedia.org/wiki/Ulsan_Hyundai_Mobis_Phoebus"
+    "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
+  ],
+  "claims": [
+    {
+      "text": "Dongchun Gymnasium Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
+    },
+    {
+      "text": "Catalog capacity 5831",
+      "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
+    },
+    {
+      "text": "Ulsan Hyundai Mobis Phoebus plays here",
+      "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
+    },
+    {
+      "text": "Venue fact line 4",
+      "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Dongchun Gymnasium opened in 2001 on Ulsan’s east side, giving Hyundai Mobis a permanent home after earlier student-gym swings. The Phoebus brand and seven league titles tie the building to Korea’s longest modern dynasty runs.",
-      "zh": "東春體育館2001年在蔚山東區啟用，讓現代摩比斯結束學生體育館流浪。飛火箭隊七座冠軍把這座館與韓國職籃最長的王朝連結在一起。"
+      "en": "It was opened in January 2001 after several setbacks and problems with its construction.",
+      "zh": "東春體育館為KBL球館，見英文維基條目記載。"
     },
     "architecture": {
-      "en": "Capacity lists at 5,535 seats with bleachers that stack behind both baskets. Rally towels in Hyundai blue routinely cover the floor after playoff clinchers.",
-      "zh": "登錄容量5,535席，雙向底線看台層層相疊。季後賽晉級夜常在地板上鋪滿現代藍色加油巾。"
+      "en": "The capacity of the arena is 5,831.",
+      "zh": "東春體育館館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Mobis swept Seoul SK Knights 4–0 in the 2012–13 finals, repeated 4–0 runs in 2014–15, and beat Incheon Electroland 4–1 in 2018–19—all closing at Dongchun. Yang Dong-geun’s jersey hangs in the rafters from those title runs.",
-      "zh": "摩比斯2012–13四戰全勝橫掃首爾SK，2014–15再以4比0封王，2018–19則4比1擊退仁川電子樂園。這幾季冠軍多用東春主場收官，梁東根球衣也高掛館頂。"
+      "en": "It was opened in January 2001 after several setbacks and problems with its construction.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Phoebus crowds answer every defensive stop with synchronized foot stomps that rattle the old bleacher bolts. Mobis family nights open the practice court for kids at halftime.",
-      "zh": "飛火箭球迷在每次防守成功時齊跺腳，老舊看台的螺栓跟著震。摩比斯家庭日是季中固定活動，中場可帶小孩到練習場投籃。"
+      "en": "Home team(s): Ulsan Hyundai Mobis Phoebus.",
+      "zh": "東春體育館主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Ulsan Metro Line 1 stops at Jung-gu Office Station; taxis or city buses finish the hop to Dongchun-dong in about ten minutes. Coastal visitors often detour for gwamegi (half-dried herring) grills near Ulsan’s old wharves before tip-off.",
-      "zh": "蔚山地鐵1號線中區廳站下車，轉計程車或市區公車約十分鐘到東春洞館區。賽前可先到老港一帶品嚐蔚山名物半乾青魚（瓜美吉），再搭車進館。"
+      "en": "Dongchun Gymnasium is a multi-purpose indoor sporting arena located in Jung-gu, Ulsan, South Korea.",
+      "zh": "館址在蔚山，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

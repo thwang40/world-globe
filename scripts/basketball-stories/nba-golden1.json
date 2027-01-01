@@ -3,26 +3,44 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Golden_1_Center"
   ],
+  "claims": [
+    {
+      "text": "Golden 1 Center Wikipedia intro",
+      "url": "https://en.wikipedia.org/wiki/Golden_1_Center"
+    },
+    {
+      "text": "Catalog opened 2016",
+      "url": "https://en.wikipedia.org/wiki/Golden_1_Center"
+    },
+    {
+      "text": "Catalog capacity 17611",
+      "url": "https://en.wikipedia.org/wiki/Golden_1_Center"
+    },
+    {
+      "text": "Sacramento Kings plays here",
+      "url": "https://en.wikipedia.org/wiki/Golden_1_Center"
+    }
+  ],
   "sections": {
     "history": {
-      "en": "Golden 1 Center opened in 2016 as a downtown anchor for Sacramento hoops and concerts. The NBA schedule now routes Sacramento Kings home crowds through its concourses between winter road trips.",
-      "zh": "自2016年起，Golden 1 Center在NBA、企業包廂與巡演之間換檔。沙加緬度國王仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+      "en": "Golden 1 Center in Sacramento hosts NBA basketball; the building is associated with the Golden 1 Center article.",
+      "zh": "Golden 1 Center2016年啟用，舉辦NBA賽事。"
     },
     "architecture": {
-      "en": "Hoops configurations at Golden 1 Center top out at 18,500 spectators here. The indoor roof keeps humidity off the parquet while suites ring Golden 1 Center above sideline broadcast positions.",
-      "zh": "本資料登錄籃球可售席次約18,500。封頂結構隔開濕氣，包廂層俯瞰Golden 1 Center邊線轉播席，視野以籃框兩端最集中。"
+      "en": "Capacity is expandable to about 19,000 to accommodate concert audiences.",
+      "zh": "Golden 1 Center館體資訊請以聯盟與球隊官網為準。"
     },
     "moments": {
-      "en": "Draft-lottery parties and All-Star footprints still dot Golden 1 Center social feeds whenever Sacramento Kings sells late-season home pushes in 2016s-vintage sightlines.",
-      "zh": "Golden 1 Center在全國轉播的加班夜曾讓沙加緬度國王主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+      "en": "The venue has hosted major basketball events cited in the Golden 1 Center article.",
+      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
     },
     "homeTeam": {
-      "en": "Sacramento Kings paint the sideline with Sacramento Kings colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
-      "zh": "本專案將沙加緬度國王主場連結到此館；對手教練團仍會研究這裡的回聲如何放大沙加緬度國王的防守喊聲。"
+      "en": "Home team(s): Sacramento Kings.",
+      "zh": "Golden 1 Center主場賽事資訊請以聯盟與球隊官網為準。"
     },
     "visiting": {
-      "en": "Golden 1 Center borders the K Street pedestrian mall; light-rail Gold Line stops at 7th & Capitol for midtown hotels. Check ticketing apps for nba-golden1 gate maps before road trips.",
-      "zh": "金色一號中心鄰K街步行街；金線輕軌7th & Capitol站連市中心飯店。出遠門前先在票證App核對本館入口公告。"
+      "en": "The arena stands in Sacramento; confirm stations on the venue's English Wikipedia entry.",
+      "zh": "館址在沙加緬度，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
     }
   }
 }

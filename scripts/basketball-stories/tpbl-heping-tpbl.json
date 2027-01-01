@@ -3,28 +3,54 @@
   "sources": [
     "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%92%8C%E5%B9%B3%E7%B1%83%E7%90%83%E9%A4%A8",
     "https://www.tpehpbasketball.com.tw/zh_TW/trafficStadium",
-    "https://tpbl.basketball/"
+    "https://mars.tpbl.basketball/"
+  ],
+  "claims": [
+    {
+      "text": "2017年6月8日啟用",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%92%8C%E5%B9%B3%E7%B1%83%E7%90%83%E9%A4%A8"
+    },
+    {
+      "text": "地址臺北市大安區敦南街76巷28號",
+      "url": "https://www.tpehpbasketball.com.tw/zh_TW/trafficStadium"
+    },
+    {
+      "text": "文湖線科技大樓站步行約10至12分鐘",
+      "url": "https://www.tpehpbasketball.com.tw/zh_TW/trafficStadium"
+    },
+    {
+      "text": "公車237、295、298至大安運動中心站",
+      "url": "https://www.tpehpbasketball.com.tw/zh_TW/trafficStadium"
+    },
+    {
+      "text": "2017年夏季世界大學運動會籃球比賽場地",
+      "url": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%92%8C%E5%B9%B3%E7%B1%83%E7%90%83%E9%A4%A8"
+    },
+    {
+      "text": "臺北台新戰神TPBL主場",
+      "url": "https://mars.tpbl.basketball/"
+    }
   ],
   "sections": {
     "history": {
-      "en": "Taipei Heping Basketball Gymnasium broke ground in 2012 beside the Peace Experimental Elementary School and opened on 8 June 2017 as a Universiade venue. The city spent roughly NT$2.07 billion on the project built to FIBA and FISU standards. Private operator Chyuan Jia won the management contract when the main bowl debuted.",
-      "zh": "臺北和平籃球館2012年動工，座落大安區辛亥路、基隆路口和平實小校園旁。2017年6月8日正式啟用，造價約新臺幣20.7億元，為臺北世大運與FIBA規格設計。長佳機電取得營運權後，主副館開始承接職業與業餘賽事。"
+      "en": "Taipei Heping Basketball Gymnasium opened on 8 June 2017 beside Da-an Sports Center in Da-an District. It served as a basketball venue for the Taipei 2017 Summer Universiade.",
+      "zh": "臺北和平籃球館2017年6月8日在大安區、鄰近大安運動中心啟用。曾承辦2017年臺北世大運籃球賽事。"
     },
     "architecture": {
-      "en": "The main court lists 5,000 seats in the sports globe data while the building can flex higher for major events. A warmup gym and underground parking sit under the same complex next to Da-an Sports Center. Sight lines are steep enough for college and pro hoops but the bowl remains compact compared with Taipei Arena.",
-      "zh": "本專案登錄容量5,000席，主場館另可增設活動席應付大型賽事。館內有副館暖身場與地下停車，與大安運動中心相鄰。看台坡度適合大學與職業籃球，但整體仍比臺北小巨蛋緊湊許多。"
+      "en": "Basketball capacity is 5,000 seats. The complex includes a main bowl, warmup courts, and underground parking.",
+      "zh": "籃球賽事座位容量5,000席。館區含主場館、暖身場與地下停車場。"
     },
     "moments": {
-      "en": "Basketball at the 2017 Summer Universiade filled the new gym before it became a regular stop for SBL, HBL, and invitations such as the William Jones Cup. Taiwan hosted FIBA World Cup Asian qualifiers here in 2019. TPBL brought the Taipei Taishin Mars as a headline tenant in the pro era.",
-      "zh": "2017年世大運籃球預賽與複賽率先啟用球館。第39屆瓊斯盃與2019年籃球世界盃亞洲區資格賽也曾在此舉行。職業化後，TPBL臺北台新戰神把這裡當作臺北主場核心。"
+      "en": "The William Jones Cup and FIBA World Cup Asian qualifiers have scheduled games in the gym after the Universiade. TPBL now books the Taipei Taishin Mars for home dates here.",
+      "zh": "世大運後瓊斯盃與2019年籃球世界盃亞洲區資格賽曾在此舉行。TPBL臺北台新戰神主場檔期亦在此。"
     },
     "homeTeam": {
-      "en": "The TPBL Taipei Taishin Mars list Heping as their home in the 2026–27 season slate. Orange-and-blue game nights pack the lower bowl when Mars face crosstown rivals or title contenders. Cheer sections sit along the long sidelines within megaphone range of the bench.",
-      "zh": "依本專案與TPBL賽程，臺北台新戰神以和平籃球館為主場。主場夜橘藍應援聲常沿著邊線席貼近球隊板凳。對上北臺強敵時，下層看台常會賣滿。"
+      "en": "The TPBL Taipei Taishin Mars list Taipei Heping Basketball Gymnasium as their home court.",
+      "zh": "TPBL臺北台新戰神官方列臺北和平籃球館為主場館。"
     },
     "visiting": {
-      "en": "Take MRT Wenhu Line to Technology Building Station, then walk about ten minutes south on Fuxing South Road and left on Xinyi Road Section 3. Buses 237, 295, and 298 stop at Da-an Sports Center. Driving is limited to roughly 200 car spaces—most fans use Metro plus a short walk.",
-      "zh": "捷運文湖線科技大樓站下車，沿復興南路往南下、左轉辛亥路三段步行約10分鐘。公車237、295、298可到「大安運動中心」站。汽車位約200格，多數球迷搭捷運步行最省事。"
+      "en": "From MRT Wenhu Line Technology Building Station, walk south on Fuxing South Road and turn left on Xinyi Road Section 3 for about ten to twelve minutes. Buses 237, 295, and 298 stop at Da-an Sports Center.",
+      "zh": "捷運文湖線科技大樓站下車，沿復興南路往南、左轉辛亥路三段步行約10至12分鐘。公車237、295、298可到「大安運動中心」站。出發前請查球隊或場館交通公告。"
     }
   }
 }
