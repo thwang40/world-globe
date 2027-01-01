@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "FedExForum Wikipedia intro",
+      "text": "FedExForum (https://en.wikipedia.org/wiki/FedExForum)",
       "url": "https://en.wikipedia.org/wiki/FedExForum"
     },
     {
-      "text": "Catalog opened 2004",
+      "text": "Opened 2004",
       "url": "https://en.wikipedia.org/wiki/FedExForum"
     },
     {
-      "text": "Catalog capacity 17794",
+      "text": "Capacity 18119",
       "url": "https://en.wikipedia.org/wiki/FedExForum"
     },
     {
-      "text": "Memphis Grizzlies plays here",
+      "text": "Home: Memphis Grizzlies",
       "url": "https://en.wikipedia.org/wiki/FedExForum"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena officially opened in September 2004 after much debate and also a derecho wind storm on July 22, 2003, that nearly brought down the cranes that were building it near the famed Beale Street.",
-      "zh": "FedExForum2004年啟用，舉辦NBA賽事。"
+      "en": "FedExForum opened in 2004 in Memphis.",
+      "zh": "FedExForum2004年在曼菲斯啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 17794 for basketball.",
-      "zh": "FedExForum館體資訊請以聯盟與球隊官網為準。"
+      "en": "FedExForum seats about 18,119 for basketball.",
+      "zh": "FedExForum籃球賽事座位約18,119席。"
     },
     "moments": {
-      "en": "It is the home of the Memphis Grizzlies of the National Basketball Association (NBA) and the NCAA Division I men's basketball program of the University of Memphis, both of whom previously played home games at the Memphis Pyramid.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "FedExForum hosts NBA regular-season games per the league schedule.",
+      "zh": "FedExForum依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Memphis Grizzlies.",
-      "zh": "FedExForum主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Memphis Grizzlies list FedExForum as a home venue in the NBA.",
+      "zh": "曼菲斯灰熊在NBA以此為主場。"
     },
     "visiting": {
-      "en": "FedExForum is a multi-purpose indoor arena located in Downtown Memphis, Tennessee.",
-      "zh": "館址在曼菲斯，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Memphis.",
+      "zh": "館址在曼菲斯。"
     }
   }
 }

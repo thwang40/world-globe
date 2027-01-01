@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Unipol Hall venue",
+      "text": "Unipol Hall (https://en.wikipedia.org/wiki/Unipol_Hall)",
       "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Unipol_Hall"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Unipol Hall opened in None.",
-      "zh": "Unipol HallNone年在博洛尼亞，容量約11000席。"
+      "en": "Unipol Hall hosts EuroLeague basketball in Bologna.",
+      "zh": "Unipol Hall位於博洛尼亞，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 11000 for basketball.",
-      "zh": "Unipol Hall館體資訊請以聯盟與球隊官網為準。"
+      "en": "Unipol Hall seats about 11,000 for basketball.",
+      "zh": "Unipol Hall籃球賽事座位約11,000席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "Unipol Hall賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Unipol Hall hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "Unipol Hall依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Virtus Bologna.",
-      "zh": "Unipol Hall主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Virtus Bologna list Unipol Hall as a home venue in the EuroLeague.",
+      "zh": "維圖斯博洛尼亞在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Bologna.",
-      "zh": "Unipol Hall交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Bologna.",
+      "zh": "館址在博洛尼亞。"
     }
   }
 }

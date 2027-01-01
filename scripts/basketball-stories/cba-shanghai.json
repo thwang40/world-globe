@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Shanghai Indoor Stadium venue",
+      "text": "Shanghai Indoor Stadium (https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium)",
       "url": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
     },
     {
-      "text": "Opened None",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
     },
     {
-      "text": "Capacity 13000",
+      "text": "Capacity 10000",
       "url": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Shanghai Indoor Stadium opened in None.",
-      "zh": "上海體育館None年在上海，容量約13000席。"
+      "en": "Shanghai Indoor Stadium hosts CBA basketball in Shanghai.",
+      "zh": "上海體育館位於上海，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 13000 for basketball.",
-      "zh": "上海體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Shanghai Indoor Stadium seats about 10,000 for basketball.",
+      "zh": "上海體育館籃球賽事座位約10,000席。"
     },
     "moments": {
-      "en": "League games for CBA are played here per published schedules.",
-      "zh": "上海體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Shanghai Indoor Stadium hosts CBA regular-season games per the league schedule.",
+      "zh": "上海體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Shanghai Sharks.",
-      "zh": "上海體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Shanghai Sharks list Shanghai Indoor Stadium as a home venue in the CBA.",
+      "zh": "上海大鯊魚在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Shanghai.",
-      "zh": "上海體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Shanghai.",
+      "zh": "館址在上海。"
     }
   }
 }

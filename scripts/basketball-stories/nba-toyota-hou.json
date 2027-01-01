@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Toyota Center Wikipedia intro",
+      "text": "Toyota Center (https://en.wikipedia.org/wiki/Toyota_Center)",
       "url": "https://en.wikipedia.org/wiki/Toyota_Center"
     },
     {
-      "text": "Catalog opened 2003",
+      "text": "Opened 2003",
       "url": "https://en.wikipedia.org/wiki/Toyota_Center"
     },
     {
-      "text": "Catalog capacity 18055",
+      "text": "Capacity 18023",
       "url": "https://en.wikipedia.org/wiki/Toyota_Center"
     },
     {
-      "text": "Houston Rockets plays here",
+      "text": "Home: Houston Rockets",
       "url": "https://en.wikipedia.org/wiki/Toyota_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena is home to the Houston Rockets of the National Basketball Association (NBA), and it was once the home of the Houston Aeros of the American Hockey League (AHL), and the original Houston Comets of the Women's National Basketball Association (WNBA) and it will be once again the home of the new Houston Comets of the Women's National Basketball Association (WNBA) beginning in the 2027 season.",
-      "zh": "Toyota Center2003年啟用，舉辦NBA賽事。"
+      "en": "Toyota Center opened in 2003 in Houston.",
+      "zh": "Toyota Center2003年在休士頓啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 18055 for basketball.",
-      "zh": "Toyota Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Toyota Center seats about 18,023 for basketball.",
+      "zh": "Toyota Center籃球賽事座位約18,023席。"
     },
     "moments": {
-      "en": "The arena is home to the Houston Rockets of the National Basketball Association (NBA), and it was once the home of the Houston Aeros of the American Hockey League (AHL), and the original Houston Comets of the Women's National Basketball Association (WNBA) and it will be once again the home of the new Houston Comets of the Women's National Basketball Association (WNBA) beginning in the 2027 season.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Toyota Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Toyota Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Houston Rockets.",
-      "zh": "Toyota Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Houston Rockets list Toyota Center as a home venue in the NBA.",
+      "zh": "休士頓火箭在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Toyota Center is an indoor arena located in Houston, Texas, United States.",
-      "zh": "館址在休士頓，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Houston.",
+      "zh": "館址在休士頓。"
     }
   }
 }

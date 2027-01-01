@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "American Airlines Center Wikipedia intro",
+      "text": "American Airlines Center (https://en.wikipedia.org/wiki/American_Airlines_Center)",
       "url": "https://en.wikipedia.org/wiki/American_Airlines_Center"
     },
     {
-      "text": "Catalog opened 2001",
+      "text": "Opened 2001",
       "url": "https://en.wikipedia.org/wiki/American_Airlines_Center"
     },
     {
-      "text": "Catalog capacity 19200",
+      "text": "Capacity 19200",
       "url": "https://en.wikipedia.org/wiki/American_Airlines_Center"
     },
     {
-      "text": "Dallas Mavericks plays here",
+      "text": "Home: Dallas Mavericks",
       "url": "https://en.wikipedia.org/wiki/American_Airlines_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "It opened on July 17, 2001, at a cost of $420 million.",
-      "zh": "American Airlines Center2001年啟用，舉辦NBA賽事。"
+      "en": "American Airlines Center opened in 2001 in Dallas.",
+      "zh": "American Airlines Center2001年在達拉斯啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 19200 for basketball.",
-      "zh": "American Airlines Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "American Airlines Center seats about 19,200 for basketball.",
+      "zh": "American Airlines Center籃球賽事座位約19,200席。"
     },
     "moments": {
-      "en": "The arena serves as the home of the Dallas Stars of the National Hockey League (NHL) and Dallas Mavericks of the National Basketball Association (NBA).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "American Airlines Center hosts NBA regular-season games per the league schedule.",
+      "zh": "American Airlines Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Dallas Mavericks.",
-      "zh": "American Airlines Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Dallas Mavericks list American Airlines Center as a home venue in the NBA.",
+      "zh": "達拉斯獨行俠在NBA以此為主場。"
     },
     "visiting": {
-      "en": "American Airlines Center (AAC) is a multi-purpose indoor arena located in the Victory Park neighborhood in downtown Dallas, Texas.",
-      "zh": "館址在達拉斯，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Dallas.",
+      "zh": "館址在達拉斯。"
     }
   }
 }

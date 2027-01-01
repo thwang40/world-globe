@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Hangzhou Gymnasium venue",
+      "text": "Hangzhou Gymnasium (https://en.wikipedia.org/wiki/Hangzhou_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Hangzhou_Gymnasium"
     },
     {
-      "text": "Opened None",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Hangzhou_Gymnasium"
     },
     {
-      "text": "Capacity 8000",
+      "text": "Capacity 5136",
       "url": "https://en.wikipedia.org/wiki/Hangzhou_Gymnasium"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Hangzhou Gymnasium opened in None.",
-      "zh": "杭州體育館None年在杭州，容量約8000席。"
+      "en": "Hangzhou Gymnasium hosts CBA basketball in Hangzhou.",
+      "zh": "杭州體育館位於杭州，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 8000 for basketball.",
-      "zh": "杭州體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Hangzhou Gymnasium seats about 5,136 for basketball.",
+      "zh": "杭州體育館籃球賽事座位約5,136席。"
     },
     "moments": {
-      "en": "League games for CBA are played here per published schedules.",
-      "zh": "杭州體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Hangzhou Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "杭州體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Zhejiang Guangsha Lions.",
-      "zh": "杭州體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Zhejiang Guangsha Lions list Hangzhou Gymnasium as a home venue in the CBA.",
+      "zh": "浙江廣廈在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Hangzhou.",
-      "zh": "杭州體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Hangzhou.",
+      "zh": "館址在杭州。"
     }
   }
 }

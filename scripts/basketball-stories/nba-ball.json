@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Ball Arena Wikipedia intro",
+      "text": "Ball Arena (https://en.wikipedia.org/wiki/Ball_Arena)",
       "url": "https://en.wikipedia.org/wiki/Ball_Arena"
     },
     {
-      "text": "Catalog opened 1999",
+      "text": "Opened 1999",
       "url": "https://en.wikipedia.org/wiki/Ball_Arena"
     },
     {
-      "text": "Catalog capacity 19520",
+      "text": "Capacity 19155",
       "url": "https://en.wikipedia.org/wiki/Ball_Arena"
     },
     {
-      "text": "Denver Nuggets plays here",
+      "text": "Home: Denver Nuggets",
       "url": "https://en.wikipedia.org/wiki/Ball_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Opened in 1999, it is the home arena of the Denver Nuggets of the National Basketball Association (NBA), the Colorado Avalanche of the National Hockey League (NHL) and the Colorado Mammoth of the National Lacrosse League (NLL).",
-      "zh": "Ball Arena1999年啟用，舉辦NBA賽事。"
+      "en": "Ball Arena opened in 1999 in Denver.",
+      "zh": "Ball Arena1999年在丹佛啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 19520 for basketball.",
-      "zh": "Ball Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Ball Arena seats about 19,155 for basketball.",
+      "zh": "Ball Arena籃球賽事座位約19,155席。"
     },
     "moments": {
-      "en": "Opened in 1999, it is the home arena of the Denver Nuggets of the National Basketball Association (NBA), the Colorado Avalanche of the National Hockey League (NHL) and the Colorado Mammoth of the National Lacrosse League (NLL).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Ball Arena hosts NBA regular-season games per the league schedule.",
+      "zh": "Ball Arena依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Denver Nuggets.",
-      "zh": "Ball Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Denver Nuggets list Ball Arena as a home venue in the NBA.",
+      "zh": "丹佛金塊在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Ball Arena (formerly Pepsi Center) is a multi-purpose indoor arena located in Denver, Colorado, United States.",
-      "zh": "館址在丹佛，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Denver.",
+      "zh": "館址在丹佛。"
     }
   }
 }

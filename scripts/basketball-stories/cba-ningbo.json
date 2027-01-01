@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Youngor Arena venue",
+      "text": "Youngor Arena (https://en.wikipedia.org/wiki/Youngor_Arena)",
       "url": "https://en.wikipedia.org/wiki/Youngor_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Youngor_Arena"
     },
     {
-      "text": "Capacity 8000",
+      "text": "Capacity 5000",
       "url": "https://en.wikipedia.org/wiki/Youngor_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Youngor Arena opened in None.",
-      "zh": "雅戈爾體育館None年在寧波，容量約8000席。"
+      "en": "Youngor Arena hosts CBA basketball in Ningbo.",
+      "zh": "雅戈爾體育館位於寧波，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 8000 for basketball.",
-      "zh": "雅戈爾體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Youngor Arena seats about 5,000 for basketball.",
+      "zh": "雅戈爾體育館籃球賽事座位約5,000席。"
     },
     "moments": {
-      "en": "League games for CBA are played here per published schedules.",
-      "zh": "雅戈爾體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Youngor Arena hosts CBA regular-season games per the league schedule.",
+      "zh": "雅戈爾體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Ningbo Rockets.",
-      "zh": "雅戈爾體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Ningbo Rockets list Youngor Arena as a home venue in the CBA.",
+      "zh": "寧波火箭在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Ningbo.",
-      "zh": "雅戈爾體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Ningbo.",
+      "zh": "館址在寧波。"
     }
   }
 }

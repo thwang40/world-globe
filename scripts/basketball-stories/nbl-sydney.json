@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Sydney SuperDome venue",
+      "text": "Sydney SuperDome (https://en.wikipedia.org/wiki/Sydney_SuperDome)",
       "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
     },
     {
-      "text": "Opened None",
+      "text": "NBL venue",
       "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
     },
     {
-      "text": "Capacity 18000",
+      "text": "Capacity 21000",
       "url": "https://en.wikipedia.org/wiki/Sydney_SuperDome"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Sydney SuperDome opened in None.",
-      "zh": "雪梨超級巨蛋None年在雪梨，容量約18000席。"
+      "en": "Sydney SuperDome hosts NBL basketball in Sydney.",
+      "zh": "雪梨超級巨蛋位於雪梨，舉辦NBL賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 18000 for basketball.",
-      "zh": "雪梨超級巨蛋館體資訊請以聯盟與球隊官網為準。"
+      "en": "Sydney SuperDome seats about 21,000 for basketball.",
+      "zh": "雪梨超級巨蛋籃球賽事座位約21,000席。"
     },
     "moments": {
-      "en": "League games for NBL are played here per published schedules.",
-      "zh": "雪梨超級巨蛋賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Sydney SuperDome hosts NBL regular-season games per the league schedule.",
+      "zh": "雪梨超級巨蛋依聯盟賽程舉行NBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Sydney Kings.",
-      "zh": "雪梨超級巨蛋主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Sydney Kings list Sydney SuperDome as a home venue in the NBL.",
+      "zh": "雪梨國王在NBL以此為主場。"
     },
     "visiting": {
-      "en": "Located in Sydney.",
-      "zh": "雪梨超級巨蛋交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Sydney.",
+      "zh": "館址在雪梨。"
     }
   }
 }

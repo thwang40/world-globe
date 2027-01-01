@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Saga Arena Wikipedia intro",
+      "text": "Saga Arena (https://en.wikipedia.org/wiki/Saga_Arena)",
       "url": "https://en.wikipedia.org/wiki/Saga_Arena"
     },
     {
-      "text": "Catalog capacity 8400",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Saga_Arena"
     },
     {
-      "text": "Saga Ballooners plays here",
+      "text": "Capacity 8400",
       "url": "https://en.wikipedia.org/wiki/Saga_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Saga Ballooners",
       "url": "https://en.wikipedia.org/wiki/Saga_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena opened on 13 May 2023 and is used for sporting competitions, concerts, exhibitions and other entertainment events.",
-      "zh": "Saga Arena為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Saga Arena hosts B.PREMIER basketball in Saga.",
+      "zh": "Saga Arena位於佐賀，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The arena has a maximum capacity of approximately 8,400 spectators in its main hall, making it one of the largest multi-purpose indoor arenas in the Kyushu region.",
-      "zh": "Saga Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Saga Arena seats about 8,400 for basketball.",
+      "zh": "Saga Arena籃球賽事座位約8,400席。"
     },
     "moments": {
-      "en": "The arena opened on 13 May 2023 and is used for sporting competitions, concerts, exhibitions and other entertainment events.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Saga Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "Saga Arena依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Saga Ballooners.",
-      "zh": "Saga Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Saga Ballooners list Saga Arena as a home venue in the B.PREMIER.",
+      "zh": "佐賀氣球人在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "SAGA Arena is a multi-purpose indoor arena located in Saga, Saga Prefecture, Japan.",
-      "zh": "館址在佐賀，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Saga.",
+      "zh": "館址在佐賀。"
     }
   }
 }

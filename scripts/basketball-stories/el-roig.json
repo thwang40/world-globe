@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Roig Arena Wikipedia intro",
+      "text": "Roig Arena (https://en.wikipedia.org/wiki/Roig_Arena)",
       "url": "https://en.wikipedia.org/wiki/Roig_Arena"
     },
     {
-      "text": "Catalog capacity 15600",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Roig_Arena"
     },
     {
-      "text": "Valencia Basket plays here",
+      "text": "Capacity 20000",
       "url": "https://en.wikipedia.org/wiki/Roig_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Valencia Basket",
       "url": "https://en.wikipedia.org/wiki/Roig_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Roig Arena (Valencian: [ˈrɔdʒ aˈɾena]), previously proposed as Casal España Arena or Valencia Arena, is a multi-purpose indoor arena in Valencia, Spain, that opened in September 2025.",
-      "zh": "Roig Arena為EuroLeague球館，見英文維基條目記載。"
+      "en": "Roig Arena hosts EuroLeague basketball in Valencia.",
+      "zh": "Roig Arena位於瓦倫西亞，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The building seats about 15600 for basketball.",
-      "zh": "Roig Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Roig Arena seats about 20,000 for basketball.",
+      "zh": "Roig Arena籃球賽事座位約20,000席。"
     },
     "moments": {
-      "en": "Roig Arena (Valencian: [ˈrɔdʒ aˈɾena]), previously proposed as Casal España Arena or Valencia Arena, is a multi-purpose indoor arena in Valencia, Spain, that opened in September 2025.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Roig Arena hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "Roig Arena依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Valencia Basket.",
-      "zh": "Roig Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Valencia Basket list Roig Arena as a home venue in the EuroLeague.",
+      "zh": "瓦倫西亞在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Valencia; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在瓦倫西亞，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Valencia.",
+      "zh": "館址在瓦倫西亞。"
     }
   }
 }

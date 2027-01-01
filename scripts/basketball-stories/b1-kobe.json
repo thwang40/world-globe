@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Kobe World Memorial Hall Wikipedia intro",
+      "text": "Kobe World Memorial Hall (https://en.wikipedia.org/wiki/Kobe_World_Memorial_Hall)",
       "url": "https://en.wikipedia.org/wiki/Kobe_World_Memorial_Hall"
     },
     {
-      "text": "Catalog capacity 10168",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Kobe_World_Memorial_Hall"
     },
     {
-      "text": "Kobe Storks plays here",
+      "text": "Capacity 8000",
       "url": "https://en.wikipedia.org/wiki/Kobe_World_Memorial_Hall"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Kobe Storks",
       "url": "https://en.wikipedia.org/wiki/Kobe_World_Memorial_Hall"
     }
   ],
   "sections": {
     "history": {
-      "en": "Kobe World Memorial Hall in Kobe hosts B.PREMIER basketball; the building is associated with the Kobe World Memorial Hall article.",
-      "zh": "神戶世界紀念大廳為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Kobe World Memorial Hall hosts B.PREMIER basketball in Kobe.",
+      "zh": "神戶世界紀念大廳位於神戶，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 10168 for basketball.",
-      "zh": "神戶世界紀念大廳館體資訊請以聯盟與球隊官網為準。"
+      "en": "Kobe World Memorial Hall seats about 8,000 for basketball.",
+      "zh": "神戶世界紀念大廳籃球賽事座位約8,000席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Kobe World Memorial Hall article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Kobe World Memorial Hall hosts B.League regular-season games per the league schedule.",
+      "zh": "神戶世界紀念大廳依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Kobe Storks.",
-      "zh": "神戶世界紀念大廳主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Kobe Storks list Kobe World Memorial Hall as a home venue in the B.PREMIER.",
+      "zh": "神戶鸛在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Kobe; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在神戶，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Kobe.",
+      "zh": "館址在神戶。"
     }
   }
 }

@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Huis Ten Bosch Ocean Dome Arena Wikipedia intro",
+      "text": "Huis Ten Bosch Ocean Dome Arena (https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena)",
       "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
     },
     {
-      "text": "Catalog capacity 6000",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
     },
     {
-      "text": "Nagasaki Velca plays here",
+      "text": "Capacity 6000",
       "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Nagasaki Velca",
       "url": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_Ocean_Dome_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Huis Ten Bosch Ocean Dome Arena in Nagasaki hosts B.PREMIER basketball; the building is associated with the Huis Ten Bosch Ocean Dome Arena article.",
-      "zh": "豪斯登堡海洋巨蛋為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Huis Ten Bosch Ocean Dome Arena hosts B.PREMIER basketball in Nagasaki.",
+      "zh": "豪斯登堡海洋巨蛋位於長崎，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 6000 for basketball.",
-      "zh": "豪斯登堡海洋巨蛋館體資訊請以聯盟與球隊官網為準。"
+      "en": "Huis Ten Bosch Ocean Dome Arena seats about 6,000 for basketball.",
+      "zh": "豪斯登堡海洋巨蛋籃球賽事座位約6,000席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Huis Ten Bosch Ocean Dome Arena article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Huis Ten Bosch Ocean Dome Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "豪斯登堡海洋巨蛋依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Nagasaki Velca.",
-      "zh": "豪斯登堡海洋巨蛋主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Nagasaki Velca list Huis Ten Bosch Ocean Dome Arena as a home venue in the B.PREMIER.",
+      "zh": "長崎維爾卡在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Nagasaki; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在長崎，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Nagasaki.",
+      "zh": "館址在長崎。"
     }
   }
 }

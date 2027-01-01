@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Goyang Gymnasium Wikipedia intro",
+      "text": "Goyang Gymnasium (https://en.wikipedia.org/wiki/Goyang_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
     },
     {
-      "text": "Catalog capacity 6216",
+      "text": "KBL venue",
       "url": "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
     },
     {
-      "text": "Goyang Sono Skygunners plays here",
+      "text": "Capacity 6216",
       "url": "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Goyang Sono Skygunners",
       "url": "https://en.wikipedia.org/wiki/Goyang_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The venue hosted fencing at the 2014 Asian Games.",
-      "zh": "高陽體育館為KBL球館，見英文維基條目記載。"
+      "en": "Goyang Gymnasium hosts KBL basketball in Goyang.",
+      "zh": "高陽體育館位於高陽，舉辦KBL賽事。"
     },
     "architecture": {
-      "en": "The capacity of the arena is 6,216 for basketball matches.",
-      "zh": "高陽體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Goyang Gymnasium seats about 6,216 for basketball.",
+      "zh": "高陽體育館籃球賽事座位約6,216席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Goyang Gymnasium article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Goyang Gymnasium hosts KBL regular-season games per the league schedule.",
+      "zh": "高陽體育館依聯盟賽程舉行KBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Goyang Sono Skygunners.",
-      "zh": "高陽體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Goyang Sono Skygunners list Goyang Gymnasium as a home venue in the KBL.",
+      "zh": "高陽索諾在KBL以此為主場。"
     },
     "visiting": {
-      "en": "It is part of Goyang Sports Complex, located in Goyang, South Korea.",
-      "zh": "館址在高陽，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Goyang.",
+      "zh": "館址在高陽。"
     }
   }
 }

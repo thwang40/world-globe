@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Kawasaki Todoroki Arena Wikipedia intro",
+      "text": "Kawasaki Todoroki Arena (https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena)",
       "url": "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
     },
     {
-      "text": "Catalog capacity 6500",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
     },
     {
-      "text": "Kawasaki Brave Thunders plays here",
+      "text": "Capacity 6500",
       "url": "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Kawasaki Brave Thunders",
       "url": "https://en.wikipedia.org/wiki/Kawasaki_Todoroki_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Kawasaki Todoroki Arena in Kawasaki hosts B.PREMIER basketball; the building is associated with the Kawasaki Todoroki Arena article.",
-      "zh": "川崎市立等々力體育館為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Kawasaki Todoroki Arena hosts B.PREMIER basketball in Kawasaki.",
+      "zh": "川崎市立等々力體育館位於川崎，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 6500 for basketball.",
-      "zh": "川崎市立等々力體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Kawasaki Todoroki Arena seats about 6,500 for basketball.",
+      "zh": "川崎市立等々力體育館籃球賽事座位約6,500席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Kawasaki Todoroki Arena article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Kawasaki Todoroki Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "川崎市立等々力體育館依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Kawasaki Brave Thunders.",
-      "zh": "川崎市立等々力體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Kawasaki Brave Thunders list Kawasaki Todoroki Arena as a home venue in the B.PREMIER.",
+      "zh": "川崎勇者雷霆在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Kawasaki; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在川崎，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Kawasaki.",
+      "zh": "館址在川崎。"
     }
   }
 }

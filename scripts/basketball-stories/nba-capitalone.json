@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Capital One Arena Wikipedia intro",
+      "text": "Capital One Arena (https://en.wikipedia.org/wiki/Capital_One_Arena)",
       "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
     },
     {
-      "text": "Catalog opened 1997",
+      "text": "Opened 1997",
       "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
     },
     {
-      "text": "Catalog capacity 20333",
+      "text": "Capacity 20674",
       "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
     },
     {
-      "text": "Washington Wizards plays here",
+      "text": "Home: Washington Wizards",
       "url": "https://en.wikipedia.org/wiki/Capital_One_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena opened on December 2, 1997, as MCI Center, and was renamed Verizon Center in 2006 after MCI was acquired by Verizon Communications.",
-      "zh": "Capital One Arena1997年啟用，舉辦NBA賽事。"
+      "en": "Capital One Arena opened in 1997 in Washington, D.C..",
+      "zh": "Capital One Arena1997年在華盛頓啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 20333 for basketball.",
-      "zh": "Capital One Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Capital One Arena seats about 20,674 for basketball.",
+      "zh": "Capital One Arena籃球賽事座位約20,674席。"
     },
     "moments": {
-      "en": "The arena opened on December 2, 1997, as MCI Center, and was renamed Verizon Center in 2006 after MCI was acquired by Verizon Communications.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Capital One Arena hosts NBA regular-season games per the league schedule.",
+      "zh": "Capital One Arena依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Washington Wizards.",
-      "zh": "Capital One Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Washington Wizards list Capital One Arena as a home venue in the NBA.",
+      "zh": "華盛頓巫師在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in the Chinatown section of the larger Penn Quarter neighborhood, the arena sits atop the Gallery Place rapid transit station of the Washington Metro.",
-      "zh": "館址在華盛頓，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Washington, D.C..",
+      "zh": "館址在華盛頓。"
     }
   }
 }

@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Frost Bank Center Wikipedia intro",
+      "text": "Frost Bank Center (https://en.wikipedia.org/wiki/Frost_Bank_Center)",
       "url": "https://en.wikipedia.org/wiki/Frost_Bank_Center"
     },
     {
-      "text": "Catalog opened 2002",
+      "text": "Opened 2002",
       "url": "https://en.wikipedia.org/wiki/Frost_Bank_Center"
     },
     {
-      "text": "Catalog capacity 18354",
+      "text": "Capacity 18581",
       "url": "https://en.wikipedia.org/wiki/Frost_Bank_Center"
     },
     {
-      "text": "San Antonio Spurs plays here",
+      "text": "Home: San Antonio Spurs",
       "url": "https://en.wikipedia.org/wiki/Frost_Bank_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Opened in 2002, the arena is the home of the San Antonio Spurs of the National Basketball Association (NBA) and is sponsored by Frost Bank.",
-      "zh": "Frost Bank Center2002年啟用，舉辦NBA賽事。"
+      "en": "Frost Bank Center opened in 2002 in San Antonio.",
+      "zh": "Frost Bank Center2002年在聖安東尼奧啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 18354 for basketball.",
-      "zh": "Frost Bank Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Frost Bank Center seats about 18,581 for basketball.",
+      "zh": "Frost Bank Center籃球賽事座位約18,581席。"
     },
     "moments": {
-      "en": "Opened in 2002, the arena is the home of the San Antonio Spurs of the National Basketball Association (NBA) and is sponsored by Frost Bank.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Frost Bank Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Frost Bank Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): San Antonio Spurs.",
-      "zh": "Frost Bank Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "San Antonio Spurs list Frost Bank Center as a home venue in the NBA.",
+      "zh": "聖安東尼奧馬刺在NBA以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in San Antonio; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在聖安東尼奧，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in San Antonio.",
+      "zh": "館址在聖安東尼奧。"
     }
   }
 }

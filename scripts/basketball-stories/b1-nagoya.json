@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Aichi Prefectural Gymnasium Wikipedia intro",
+      "text": "Aichi Prefectural Gymnasium (https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
     },
     {
-      "text": "Catalog capacity 17000",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
     },
     {
-      "text": "Nagoya Diamond Dolphins plays here",
+      "text": "Capacity 7514",
       "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Nagoya Diamond Dolphins",
       "url": "https://en.wikipedia.org/wiki/Aichi_Prefectural_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Aichi Prefectural Gymnasium (愛知県体育館, Aichi-ken Taiikukan) was a multi-purpose gymnasium in Nagoya, Japan, built in 1964.",
-      "zh": "愛知縣體育館為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Aichi Prefectural Gymnasium hosts B.PREMIER basketball in Nagoya.",
+      "zh": "愛知縣體育館位於名古屋，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 17000 for basketball.",
-      "zh": "愛知縣體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Aichi Prefectural Gymnasium seats about 7,514 for basketball.",
+      "zh": "愛知縣體育館籃球賽事座位約7,514席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Aichi Prefectural Gymnasium article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Aichi Prefectural Gymnasium hosts B.League regular-season games per the league schedule.",
+      "zh": "愛知縣體育館依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Nagoya Diamond Dolphins.",
-      "zh": "愛知縣體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Nagoya Diamond Dolphins list Aichi Prefectural Gymnasium as a home venue in the B.PREMIER.",
+      "zh": "名古屋鑽石海豚在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Nagoya; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在名古屋，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Nagoya.",
+      "zh": "館址在名古屋。"
     }
   }
 }

@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Chase Center Wikipedia intro",
+      "text": "Opened 6 September 2019",
       "url": "https://en.wikipedia.org/wiki/Chase_Center"
     },
     {
-      "text": "Catalog opened 2019",
+      "text": "Capacity 18000",
       "url": "https://en.wikipedia.org/wiki/Chase_Center"
     },
     {
-      "text": "Catalog capacity 18064",
+      "text": "Golden State Warriors home",
       "url": "https://en.wikipedia.org/wiki/Chase_Center"
     },
     {
-      "text": "Golden State Warriors plays here",
+      "text": "Mission Bay, San Francisco waterfront",
       "url": "https://en.wikipedia.org/wiki/Chase_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Chase Center opened on September 6, 2019, and seats 18,064 for basketball games.",
-      "zh": "大通中心2019年9月6日啟用，金州勇士NBA主場。"
+      "en": "Chase Center opened on 6 September 2019 on the Mission Bay waterfront in San Francisco, replacing Oakland for Warriors home dates.",
+      "zh": "大通中心2019年9月6日在舊金山Mission Bay海濱啟用，勇士隊主場自此遷回舊金山。"
     },
     "architecture": {
-      "en": "Chase Center opened on September 6, 2019, and seats 18,064 for basketball games.",
-      "zh": "籃球比賽座位約18,064席。"
+      "en": "Chase Center seats about 18,000 for basketball.",
+      "zh": "Chase Center籃球賽事座位約18,000席。"
     },
     "moments": {
-      "en": "It is the home of the Golden State Warriors of the National Basketball Association (NBA), Golden State Valkyries of the Women's National Basketball Association (WNBA), and occasionally for the University of San Francisco men's and women's basketball teams in the National Collegiate Athletic Association (NCAA).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Chase Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Chase Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Golden State Warriors.",
-      "zh": "Chase Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "The Golden State Warriors list Chase Center as their NBA home arena.",
+      "zh": "金州勇士NBA主場在大通中心。"
     },
     "visiting": {
-      "en": "The Warriors, who have been located in the San Francisco Bay Area since 1962, played their home games at Oakland Arena in Oakland from 1971 to 2019 (except 1996–97, when the franchise temporarily relocated to the SAP Center in San Jose while the Oakland Arena was under renovation).",
-      "zh": "館址在舊金山，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "Muni Metro T Third Street line stops at UCSF/Chase Center for game nights.",
+      "zh": "舊金山輕鐵T Third Street線UCSF/Chase Center站可抵達。"
     }
   }
 }

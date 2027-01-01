@@ -5,42 +5,46 @@
   ],
   "claims": [
     {
-      "text": "Crypto.com Arena Wikipedia intro",
+      "text": "Crypto.com Arena (https://en.wikipedia.org/wiki/Crypto.com_Arena)",
       "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
     },
     {
-      "text": "Catalog opened 1999",
+      "text": "Opened 1999",
       "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
     },
     {
-      "text": "Catalog capacity 18997",
+      "text": "Capacity 19060",
       "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
     },
     {
-      "text": "Los Angeles Lakers plays here",
+      "text": "Home: Los Angeles Lakers",
+      "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+    },
+    {
+      "text": "Opened 17 October 1999",
       "url": "https://en.wikipedia.org/wiki/Crypto.com_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Opened on October 17, 1999, it is located next to the Los Angeles Convention Center along Figueroa Street, and has since been considered a part of L.A.",
-      "zh": "Crypto.com Arena1999年啟用，舉辦NBA賽事。"
+      "en": "Crypto.com Arena opened on 17 October 1999 beside the Los Angeles Convention Center on Figueroa Street.",
+      "zh": "Crypto.com Arena於1999年10月17日啟用，毗鄰洛杉磯會議中心，位在Figueroa街一帶。"
     },
     "architecture": {
-      "en": "The building seats about 18997 for basketball.",
-      "zh": "Crypto.com Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Crypto.com Arena seats about 19,060 for basketball.",
+      "zh": "Crypto.com Arena籃球賽事座位約19,060席。"
     },
     "moments": {
-      "en": "Opened on October 17, 1999, it is located next to the Los Angeles Convention Center along Figueroa Street, and has since been considered a part of L.A.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "NBA Finals games for the Lakers were played here in 2000–2002 and 2009–2010 among other seasons.",
+      "zh": "湖人隊曾在2000–2002與2009–2010等球季於此打NBA總決賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Los Angeles Lakers.",
-      "zh": "Crypto.com Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "The Los Angeles Lakers and LA Clippers list Crypto.com Arena as their NBA home.",
+      "zh": "洛杉磯湖人與洛杉磯快艇NBA主場皆在Crypto.com Arena。"
     },
     "visiting": {
-      "en": "Opened on October 17, 1999, it is located next to the Los Angeles Convention Center along Figueroa Street, and has since been considered a part of L.A.",
-      "zh": "館址在洛杉磯，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "Figueroa Street and Pico Station on Metro serve the convention-center campus.",
+      "zh": "洛杉磯捷運Pico站與Figueroa街可抵達會展中心園區。"
     }
   }
 }

@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Okinawa Arena Wikipedia intro",
+      "text": "Okinawa Arena (https://en.wikipedia.org/wiki/Okinawa_Arena)",
       "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
     },
     {
-      "text": "Catalog capacity 10000",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
     },
     {
-      "text": "Ryukyu Golden Kings plays here",
+      "text": "Capacity 10000",
       "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Ryukyu Golden Kings",
       "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "It was opened in 2021 and is one of the venues of the 2023 FIBA Basketball World Cup.",
-      "zh": "沖繩體育館為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Okinawa Arena hosts B.PREMIER basketball in Okinawa.",
+      "zh": "沖繩體育館位於沖繩，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 10000 for basketball.",
-      "zh": "沖繩體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Okinawa Arena seats about 10,000 for basketball.",
+      "zh": "沖繩體育館籃球賽事座位約10,000席。"
     },
     "moments": {
-      "en": "It was opened in 2021 and is one of the venues of the 2023 FIBA Basketball World Cup.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Okinawa Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "沖繩體育館依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Ryukyu Golden Kings.",
-      "zh": "沖繩體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Ryukyu Golden Kings list Okinawa Arena as a home venue in the B.PREMIER.",
+      "zh": "琉球黃金國王在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Okinawa; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在沖繩，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Okinawa.",
+      "zh": "館址在沖繩。"
     }
   }
 }

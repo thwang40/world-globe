@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Intuit Dome Wikipedia intro",
+      "text": "Intuit Dome (https://en.wikipedia.org/wiki/Intuit_Dome)",
       "url": "https://en.wikipedia.org/wiki/Intuit_Dome"
     },
     {
-      "text": "Catalog opened 2024",
+      "text": "Opened 2024",
       "url": "https://en.wikipedia.org/wiki/Intuit_Dome"
     },
     {
-      "text": "Catalog capacity 18000",
+      "text": "Capacity 18000",
       "url": "https://en.wikipedia.org/wiki/Intuit_Dome"
     },
     {
-      "text": "Los Angeles Clippers plays here",
+      "text": "Home: Los Angeles Clippers",
       "url": "https://en.wikipedia.org/wiki/Intuit_Dome"
     }
   ],
   "sections": {
     "history": {
-      "en": "The Clippers previously played games at Crypto.com Arena, a venue the team shared with the Los Angeles Lakers of the NBA and the Los Angeles Kings of the National Hockey League (NHL), from the 1999–2000 season through the 2023–24 season.",
-      "zh": "Intuit Dome2024年啟用，舉辦NBA賽事。"
+      "en": "Intuit Dome opened in 2024 in Inglewood.",
+      "zh": "Intuit Dome2024年在英格伍德啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 18000 for basketball.",
-      "zh": "Intuit Dome館體資訊請以聯盟與球隊官網為準。"
+      "en": "Intuit Dome seats about 18,000 for basketball.",
+      "zh": "Intuit Dome籃球賽事座位約18,000席。"
     },
     "moments": {
-      "en": "It is the home venue of the Los Angeles Clippers of the National Basketball Association (NBA).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Intuit Dome hosts NBA regular-season games per the league schedule.",
+      "zh": "Intuit Dome依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Los Angeles Clippers.",
-      "zh": "Intuit Dome主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Los Angeles Clippers list Intuit Dome as a home venue in the NBA.",
+      "zh": "洛杉磯快艇在NBA以此為主場。"
     },
     "visiting": {
-      "en": "The arena is located south of the other major Inglewood sports venues, SoFi Stadium and the Kia Forum.",
-      "zh": "館址在英格伍德，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Inglewood.",
+      "zh": "館址在英格伍德。"
     }
   }
 }

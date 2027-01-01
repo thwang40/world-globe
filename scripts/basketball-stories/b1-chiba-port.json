@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Chiba Port Arena Wikipedia intro",
+      "text": "Chiba Port Arena (https://en.wikipedia.org/wiki/Chiba_Port_Arena)",
       "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
     },
     {
-      "text": "Catalog capacity 7512",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
     },
     {
-      "text": "Altiri Chiba plays here",
+      "text": "Capacity 7512",
       "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Altiri Chiba",
       "url": "https://en.wikipedia.org/wiki/Chiba_Port_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Chiba Port Arena in Chiba hosts B.PREMIER basketball; the building is associated with the Chiba Port Arena article.",
-      "zh": "Chiba Port Arena為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Chiba Port Arena hosts B.PREMIER basketball in Chiba.",
+      "zh": "Chiba Port Arena位於千葉，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 7512 for basketball.",
-      "zh": "Chiba Port Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Chiba Port Arena seats about 7,512 for basketball.",
+      "zh": "Chiba Port Arena籃球賽事座位約7,512席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Chiba Port Arena article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Chiba Port Arena hosts B.League regular-season games per the league schedule.",
+      "zh": "Chiba Port Arena依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Altiri Chiba.",
-      "zh": "Chiba Port Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Altiri Chiba list Chiba Port Arena as a home venue in the B.PREMIER.",
+      "zh": "千葉阿爾提瑞在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Chiba; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在千葉，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Chiba.",
+      "zh": "館址在千葉。"
     }
   }
 }

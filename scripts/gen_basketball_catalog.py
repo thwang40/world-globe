@@ -251,7 +251,7 @@ arena(
     1993,
     15000,
     intro_en="Taoyuan Arena is the Taoyuan Pauian Pilots’ P. LEAGUE+ home; the club has also used venues such as Banqiao for selected games.",
-    intro_zh="桃園體育館是 P. LEAGUE+ 桃園璏園領航猿主場；球隊部分賽事也曾使用板橋等場館。",
+    intro_zh="桃園體育館是 P. LEAGUE+ 桃園璞園領航猿主場；球隊部分賽事也曾使用板橋等場館。",
 )
 arena(
     "plg-hsinchu",
@@ -282,7 +282,7 @@ arena(
     intro_zh="成大中正堂是 PLG 台鋼獵鷹主場據點，部分賽事也使用高雄鳳山體育館。",
 )
 team("plg-braves", "PLG", "Taipei Fubon Braves", "臺北富邦勇士", "plg-heping")
-team("plg-pilots", "PLG", "Taoyuan Pauian Pilots", "桃園璏園領航猿", "plg-taoyuan")
+team("plg-pilots", "PLG", "Taoyuan Pauian Pilots", "桃園璞園領航猿", "plg-taoyuan")
 team("plg-ark", "PLG", "Yankey Ark", "洋基工程方舟", "plg-hsinchu")
 team("plg-ghosthawks", "PLG", "TSG GhostHawks", "台鋼獵鷹", "plg-ncku")
 

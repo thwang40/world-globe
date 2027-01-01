@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Busan Sajik Gymnasium Wikipedia intro",
+      "text": "Busan Sajik Gymnasium (https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
     },
     {
-      "text": "Catalog capacity 14099",
+      "text": "KBL venue",
       "url": "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
     },
     {
-      "text": "Busan KCC Egis plays here",
+      "text": "Capacity 14099",
       "url": "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Busan KCC Egis",
       "url": "https://en.wikipedia.org/wiki/Busan_Sajik_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Busan Sajik Gymnasium in Busan hosts KBL basketball; the building is associated with the Busan Sajik Gymnasium article.",
-      "zh": "釜山社稷體育館為KBL球館，見英文維基條目記載。"
+      "en": "Busan Sajik Gymnasium hosts KBL basketball in Busan.",
+      "zh": "釜山社稷體育館位於釜山，舉辦KBL賽事。"
     },
     "architecture": {
-      "en": "The building seats about 14099 for basketball.",
-      "zh": "釜山社稷體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Busan Sajik Gymnasium seats about 14,099 for basketball.",
+      "zh": "釜山社稷體育館籃球賽事座位約14,099席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Busan Sajik Gymnasium article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Busan Sajik Gymnasium hosts KBL regular-season games per the league schedule.",
+      "zh": "釜山社稷體育館依聯盟賽程舉行KBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Busan KCC Egis.",
-      "zh": "釜山社稷體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Busan KCC Egis list Busan Sajik Gymnasium as a home venue in the KBL.",
+      "zh": "釜山KCC在KBL以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Busan; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在釜山，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Busan.",
+      "zh": "館址在釜山。"
     }
   }
 }

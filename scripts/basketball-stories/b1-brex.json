@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Brex Arena Utsunomiya venue",
+      "text": "Brex Arena Utsunomiya (https://en.wikipedia.org/wiki/Brex_Arena_Utsunomiya)",
       "url": "https://en.wikipedia.org/wiki/Brex_Arena_Utsunomiya"
     },
     {
-      "text": "Opened None",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Brex_Arena_Utsunomiya"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Brex Arena Utsunomiya opened in None.",
-      "zh": "Brex Arena UtsunomiyaNone年啟用。"
+      "en": "Brex Arena Utsunomiya hosts B.PREMIER basketball in Utsunomiya.",
+      "zh": "Brex Arena Utsunomiya位於宇都宮，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 2900 for basketball.",
-      "zh": "Brex Arena Utsunomiya館體資訊請以聯盟與球隊官網為準。"
+      "en": "Brex Arena Utsunomiya seats about 2,900 for basketball.",
+      "zh": "Brex Arena Utsunomiya籃球賽事座位約2,900席。"
     },
     "moments": {
-      "en": "League games for B.PREMIER are played here per published schedules.",
-      "zh": "Brex Arena Utsunomiya賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Brex Arena Utsunomiya hosts B.League regular-season games per the league schedule.",
+      "zh": "Brex Arena Utsunomiya依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Utsunomiya Brex.",
-      "zh": "Brex Arena Utsunomiya主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Utsunomiya Brex list Brex Arena Utsunomiya as a home venue in the B.PREMIER.",
+      "zh": "宇都宮布雷克斯在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "Located in Utsunomiya.",
-      "zh": "Brex Arena Utsunomiya交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Utsunomiya.",
+      "zh": "館址在宇都宮。"
     }
   }
 }

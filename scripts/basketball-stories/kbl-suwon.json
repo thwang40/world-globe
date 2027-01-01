@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Suwon KT Sonicboom Arena Wikipedia intro",
+      "text": "Suwon KT Sonicboom Arena (https://en.wikipedia.org/wiki/Suwon_KT_Sonicboom_Arena)",
       "url": "https://en.wikipedia.org/wiki/Suwon_KT_Sonicboom_Arena"
     },
     {
-      "text": "Catalog capacity 3660",
+      "text": "KBL venue",
       "url": "https://en.wikipedia.org/wiki/Suwon_KT_Sonicboom_Arena"
     },
     {
-      "text": "Suwon KT Sonicboom plays here",
+      "text": "Capacity 5145",
       "url": "https://en.wikipedia.org/wiki/Suwon_KT_Sonicboom_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Suwon KT Sonicboom",
       "url": "https://en.wikipedia.org/wiki/Suwon_KT_Sonicboom_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Suwon KT Sonicboom Arena in Suwon hosts KBL basketball; the building is associated with the Suwon KT Sonicboom Arena article.",
-      "zh": "水原KT競技場為KBL球館，見英文維基條目記載。"
+      "en": "Suwon KT Sonicboom Arena hosts KBL basketball in Suwon.",
+      "zh": "水原KT競技場位於水原，舉辦KBL賽事。"
     },
     "architecture": {
-      "en": "The building seats about 3660 for basketball.",
-      "zh": "水原KT競技場館體資訊請以聯盟與球隊官網為準。"
+      "en": "Suwon KT Sonicboom Arena seats about 5,145 for basketball.",
+      "zh": "水原KT競技場籃球賽事座位約5,145席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Suwon KT Sonicboom Arena article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Suwon KT Sonicboom Arena hosts KBL regular-season games per the league schedule.",
+      "zh": "水原KT競技場依聯盟賽程舉行KBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Suwon KT Sonicboom.",
-      "zh": "水原KT競技場主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Suwon KT Sonicboom list Suwon KT Sonicboom Arena as a home venue in the KBL.",
+      "zh": "水原KT在KBL以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Suwon; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在水原，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Suwon.",
+      "zh": "館址在水原。"
     }
   }
 }

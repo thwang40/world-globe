@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Wonju Gymnasium Wikipedia intro",
+      "text": "Wonju Gymnasium (https://en.wikipedia.org/wiki/Wonju_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
     },
     {
-      "text": "Catalog capacity 4600",
+      "text": "KBL venue",
       "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
     },
     {
-      "text": "Wonju DB Promy plays here",
+      "text": "Capacity 4600",
       "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Wonju DB Promy",
       "url": "https://en.wikipedia.org/wiki/Wonju_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The Wonju municipal government agreed to invest ₩5 billion into the construction of a new purpose-built arena.",
-      "zh": "原州體育館為KBL球館，見英文維基條目記載。"
+      "en": "Wonju Gymnasium hosts KBL basketball in Wonju.",
+      "zh": "原州體育館位於原州，舉辦KBL賽事。"
     },
     "architecture": {
-      "en": "The building seats about 4600 for basketball.",
-      "zh": "原州體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Wonju Gymnasium seats about 4,600 for basketball.",
+      "zh": "原州體育館籃球賽事座位約4,600席。"
     },
     "moments": {
-      "en": "It opened in time for the 2013–14 season.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Wonju Gymnasium hosts KBL regular-season games per the league schedule.",
+      "zh": "原州體育館依聯盟賽程舉行KBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Wonju DB Promy.",
-      "zh": "原州體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Wonju DB Promy list Wonju Gymnasium as a home venue in the KBL.",
+      "zh": "原州DB在KBL以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Wonju; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在原州，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Wonju.",
+      "zh": "館址在原州。"
     }
   }
 }

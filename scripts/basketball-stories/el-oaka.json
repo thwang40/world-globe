@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Telekom Center Athens venue",
+      "text": "Telekom Center Athens (https://en.wikipedia.org/wiki/Telekom_Center_Athens)",
       "url": "https://en.wikipedia.org/wiki/Telekom_Center_Athens"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Telekom_Center_Athens"
     },
     {
-      "text": "Capacity 19250",
+      "text": "Capacity 17600",
       "url": "https://en.wikipedia.org/wiki/Telekom_Center_Athens"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Telekom Center Athens opened in None.",
-      "zh": "雅典奧體None年在雅典，容量約19250席。"
+      "en": "Telekom Center Athens hosts EuroLeague basketball in Athens.",
+      "zh": "雅典奧體位於雅典，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 19250 for basketball.",
-      "zh": "雅典奧體館體資訊請以聯盟與球隊官網為準。"
+      "en": "Telekom Center Athens seats about 17,600 for basketball.",
+      "zh": "雅典奧體籃球賽事座位約17,600席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "雅典奧體賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Telekom Center Athens hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "雅典奧體依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Panathinaikos.",
-      "zh": "雅典奧體主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Panathinaikos list Telekom Center Athens as a home venue in the EuroLeague.",
+      "zh": "帕納辛奈克斯在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Athens.",
-      "zh": "雅典奧體交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Athens.",
+      "zh": "館址在雅典。"
     }
   }
 }

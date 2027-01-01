@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Ülker Sports and Event Hall venue",
+      "text": "Ülker Sports and Event Hall (https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall)",
       "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
     },
     {
-      "text": "Capacity 13000",
+      "text": "Capacity 13800",
       "url": "https://en.wikipedia.org/wiki/Ülker_Sports_and_Event_Hall"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Ülker Sports and Event Hall opened in None.",
-      "zh": "烏爾克體育館None年在伊斯坦堡，容量約13000席。"
+      "en": "Ülker Sports and Event Hall hosts EuroLeague basketball in Istanbul.",
+      "zh": "烏爾克體育館位於伊斯坦堡，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 13000 for basketball.",
-      "zh": "烏爾克體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Ülker Sports and Event Hall seats about 13,800 for basketball.",
+      "zh": "烏爾克體育館籃球賽事座位約13,800席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "烏爾克體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Ülker Sports and Event Hall hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "烏爾克體育館依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Fenerbahçe.",
-      "zh": "烏爾克體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Fenerbahçe list Ülker Sports and Event Hall as a home venue in the EuroLeague.",
+      "zh": "費內巴切在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Istanbul.",
-      "zh": "烏爾克體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Istanbul.",
+      "zh": "館址在伊斯坦堡。"
     }
   }
 }

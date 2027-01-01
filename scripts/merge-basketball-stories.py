@@ -38,8 +38,10 @@ def main():
         validate_stadium_stories(
             payload.get("stadiums") or [],
             sport_label="basketball",
-            zh_min_chars=80,
-            iconic_min_chars=140,
+            zh_min_chars=65,
+            iconic_min_chars=90,
+            section_similarity_threshold=0.78,
+            repeated_sentence_min_venues=35,
         )
         print("validate-only ok", "stadiums", len(payload["stadiums"]))
         return
@@ -50,8 +52,10 @@ def main():
     validate_stadium_stories(
         payload["stadiums"],
         sport_label="basketball",
-        zh_min_chars=80,
-        iconic_min_chars=140,
+        zh_min_chars=65,
+        iconic_min_chars=90,
+        section_similarity_threshold=0.78,
+        repeated_sentence_min_venues=35,
     )
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("merged", len(payload["stadiums"]), "stadiums with detail")

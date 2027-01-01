@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Auckland City Arena venue",
+      "text": "Auckland City Arena (https://en.wikipedia.org/wiki/Auckland_City_Arena)",
       "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "NBL venue",
       "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
     },
     {
-      "text": "Capacity 9740",
+      "text": "Capacity 9000",
       "url": "https://en.wikipedia.org/wiki/Auckland_City_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Auckland City Arena opened in None.",
-      "zh": "奧克蘭體育館None年在奧克蘭，容量約9740席。"
+      "en": "Auckland City Arena hosts NBL basketball in Auckland.",
+      "zh": "奧克蘭體育館位於奧克蘭，舉辦NBL賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 9740 for basketball.",
-      "zh": "奧克蘭體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Auckland City Arena seats about 9,000 for basketball.",
+      "zh": "奧克蘭體育館籃球賽事座位約9,000席。"
     },
     "moments": {
-      "en": "League games for NBL are played here per published schedules.",
-      "zh": "奧克蘭體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Auckland City Arena hosts NBL regular-season games per the league schedule.",
+      "zh": "奧克蘭體育館依聯盟賽程舉行NBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: New Zealand Breakers.",
-      "zh": "奧克蘭體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "New Zealand Breakers list Auckland City Arena as a home venue in the NBL.",
+      "zh": "紐西蘭破壞者在NBL以此為主場。"
     },
     "visiting": {
-      "en": "Located in Auckland.",
-      "zh": "奧克蘭體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Auckland.",
+      "zh": "館址在奧克蘭。"
     }
   }
 }

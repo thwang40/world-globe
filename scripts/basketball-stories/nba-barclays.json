@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Barclays Center Wikipedia intro",
+      "text": "Barclays Center (https://en.wikipedia.org/wiki/Barclays_Center)",
       "url": "https://en.wikipedia.org/wiki/Barclays_Center"
     },
     {
-      "text": "Catalog opened 2012",
+      "text": "Opened 2012",
       "url": "https://en.wikipedia.org/wiki/Barclays_Center"
     },
     {
-      "text": "Catalog capacity 17732",
+      "text": "Capacity 17732",
       "url": "https://en.wikipedia.org/wiki/Barclays_Center"
     },
     {
-      "text": "Brooklyn Nets plays here",
+      "text": "Home: Brooklyn Nets",
       "url": "https://en.wikipedia.org/wiki/Barclays_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena opened on September 28, 2012 and its naming rights are held by Barclays.",
-      "zh": "Barclays Center2012年啟用，舉辦NBA賽事。"
+      "en": "Barclays Center opened in 2012 in Brooklyn.",
+      "zh": "Barclays Center2012年在布魯克林啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 17732 for basketball.",
-      "zh": "Barclays Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Barclays Center seats about 17,732 for basketball.",
+      "zh": "Barclays Center籃球賽事座位約17,732席。"
     },
     "moments": {
-      "en": "The arena is home to the Brooklyn Nets of the National Basketball Association (NBA) and the New York Liberty of the Women's National Basketball Association (WNBA).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Barclays Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Barclays Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Brooklyn Nets.",
-      "zh": "Barclays Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Brooklyn Nets list Barclays Center as a home venue in the NBA.",
+      "zh": "布魯克林籃網在NBA以此為主場。"
     },
     "visiting": {
-      "en": "It is part of the Pacific Park complex at Atlantic Avenue, next to the Atlantic Avenue–Barclays Center subway station and directly above the LIRR's Atlantic Terminal.",
-      "zh": "館址在布魯克林，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Brooklyn.",
+      "zh": "館址在布魯克林。"
     }
   }
 }

@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Shandong Arena venue",
+      "text": "Shandong Arena (https://en.wikipedia.org/wiki/Shandong_Arena)",
       "url": "https://en.wikipedia.org/wiki/Shandong_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Shandong_Arena"
     },
     {
-      "text": "Capacity 12000",
+      "text": "Capacity 8800",
       "url": "https://en.wikipedia.org/wiki/Shandong_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Shandong Arena opened in None.",
-      "zh": "山東體育館None年在濟南，容量約12000席。"
+      "en": "Shandong Arena hosts CBA basketball in Jinan.",
+      "zh": "山東體育館位於濟南，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 12000 for basketball.",
-      "zh": "山東體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Shandong Arena seats about 8,800 for basketball.",
+      "zh": "山東體育館籃球賽事座位約8,800席。"
     },
     "moments": {
-      "en": "League games for CBA are played here per published schedules.",
-      "zh": "山東體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Shandong Arena hosts CBA regular-season games per the league schedule.",
+      "zh": "山東體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Shandong Hi-Speed Kirin.",
-      "zh": "山東體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Shandong Hi-Speed Kirin list Shandong Arena as a home venue in the CBA.",
+      "zh": "山東麒麟在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Jinan.",
-      "zh": "山東體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Jinan.",
+      "zh": "館址在濟南。"
     }
   }
 }

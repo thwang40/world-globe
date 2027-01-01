@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Changwon Gymnasium venue",
+      "text": "Changwon Gymnasium (https://en.wikipedia.org/wiki/Changwon_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Changwon_Gymnasium"
     },
     {
-      "text": "Opened None",
+      "text": "KBL venue",
       "url": "https://en.wikipedia.org/wiki/Changwon_Gymnasium"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Changwon Gymnasium opened in None.",
-      "zh": "昌原體育館None年在昌原，容量約6000席。"
+      "en": "Changwon Gymnasium hosts KBL basketball in Changwon.",
+      "zh": "昌原體育館位於昌原，舉辦KBL賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 6000 for basketball.",
-      "zh": "昌原體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Changwon Gymnasium seats about 6,000 for basketball.",
+      "zh": "昌原體育館籃球賽事座位約6,000席。"
     },
     "moments": {
-      "en": "League games for KBL are played here per published schedules.",
-      "zh": "昌原體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Changwon Gymnasium hosts KBL regular-season games per the league schedule.",
+      "zh": "昌原體育館依聯盟賽程舉行KBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Changwon LG Sakers.",
-      "zh": "昌原體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Changwon LG Sakers list Changwon Gymnasium as a home venue in the KBL.",
+      "zh": "昌原LG在KBL以此為主場。"
     },
     "visiting": {
-      "en": "Located in Changwon.",
-      "zh": "昌原體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Changwon.",
+      "zh": "館址在昌原。"
     }
   }
 }

@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Wollongong Entertainment Centre venue",
+      "text": "Wollongong Entertainment Centre (https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre)",
       "url": "https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre"
     },
     {
-      "text": "Opened None",
+      "text": "NBL venue",
       "url": "https://en.wikipedia.org/wiki/Wollongong_Entertainment_Centre"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Wollongong Entertainment Centre opened in None.",
-      "zh": "臥龍崗娛樂中心None年在臥龍崗，容量約6000席。"
+      "en": "Wollongong Entertainment Centre hosts NBL basketball in Wollongong.",
+      "zh": "臥龍崗娛樂中心位於臥龍崗，舉辦NBL賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 6000 for basketball.",
-      "zh": "臥龍崗娛樂中心館體資訊請以聯盟與球隊官網為準。"
+      "en": "Wollongong Entertainment Centre seats about 6,000 for basketball.",
+      "zh": "臥龍崗娛樂中心籃球賽事座位約6,000席。"
     },
     "moments": {
-      "en": "League games for NBL are played here per published schedules.",
-      "zh": "臥龍崗娛樂中心賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Wollongong Entertainment Centre hosts NBL regular-season games per the league schedule.",
+      "zh": "臥龍崗娛樂中心依聯盟賽程舉行NBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Illawarra Hawks.",
-      "zh": "臥龍崗娛樂中心主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Illawarra Hawks list Wollongong Entertainment Centre as a home venue in the NBL.",
+      "zh": "伊拉瓦拉鷹在NBL以此為主場。"
     },
     "visiting": {
-      "en": "Located in Wollongong.",
-      "zh": "臥龍崗娛樂中心交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Wollongong.",
+      "zh": "館址在臥龍崗。"
     }
   }
 }

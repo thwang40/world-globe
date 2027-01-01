@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Dongchun Gymnasium Wikipedia intro",
+      "text": "Dongchun Gymnasium (https://en.wikipedia.org/wiki/Dongchun_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
     },
     {
-      "text": "Catalog capacity 5831",
+      "text": "KBL venue",
       "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
     },
     {
-      "text": "Ulsan Hyundai Mobis Phoebus plays here",
+      "text": "Capacity 5535",
       "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Ulsan Hyundai Mobis Phoebus",
       "url": "https://en.wikipedia.org/wiki/Dongchun_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "It was opened in January 2001 after several setbacks and problems with its construction.",
-      "zh": "東春體育館為KBL球館，見英文維基條目記載。"
+      "en": "Dongchun Gymnasium hosts KBL basketball in Ulsan.",
+      "zh": "東春體育館位於蔚山，舉辦KBL賽事。"
     },
     "architecture": {
-      "en": "The capacity of the arena is 5,831.",
-      "zh": "東春體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Dongchun Gymnasium seats about 5,535 for basketball.",
+      "zh": "東春體育館籃球賽事座位約5,535席。"
     },
     "moments": {
-      "en": "It was opened in January 2001 after several setbacks and problems with its construction.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Dongchun Gymnasium hosts KBL regular-season games per the league schedule.",
+      "zh": "東春體育館依聯盟賽程舉行KBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Ulsan Hyundai Mobis Phoebus.",
-      "zh": "東春體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Ulsan Hyundai Mobis Phoebus list Dongchun Gymnasium as a home venue in the KBL.",
+      "zh": "蔚山摩比斯在KBL以此為主場。"
     },
     "visiting": {
-      "en": "Dongchun Gymnasium is a multi-purpose indoor sporting arena located in Jung-gu, Ulsan, South Korea.",
-      "zh": "館址在蔚山，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Ulsan.",
+      "zh": "館址在蔚山。"
     }
   }
 }

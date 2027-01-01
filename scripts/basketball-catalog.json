@@ -300,7 +300,7 @@
       "id": "plg-pilots",
       "league": "PLG",
       "name": "Taoyuan Pauian Pilots",
-      "nameZh": "桃園璏園領航猿",
+      "nameZh": "桃園璞園領航猿",
       "stadiumId": "plg-taoyuan"
     },
     {
@@ -1899,7 +1899,7 @@
       "surface": "hardwood",
       "roof": "indoor",
       "introEn": "Taoyuan Arena is the Taoyuan Pauian Pilots’ P. LEAGUE+ home; the club has also used venues such as Banqiao for selected games.",
-      "introZh": "桃園體育館是 P. LEAGUE+ 桃園璏園領航猿主場；球隊部分賽事也曾使用板橋等場館。",
+      "introZh": "桃園體育館是 P. LEAGUE+ 桃園璞園領航猿主場；球隊部分賽事也曾使用板橋等場館。",
       "secondary": false,
       "sharedVenue": false,
       "noteEn": "",

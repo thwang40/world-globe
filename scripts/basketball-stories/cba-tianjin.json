@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Tianjin Arena Wikipedia intro",
+      "text": "Tianjin Arena (https://en.wikipedia.org/wiki/Tianjin_Arena)",
       "url": "https://en.wikipedia.org/wiki/Tianjin_Arena"
     },
     {
-      "text": "Catalog capacity 10000",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Tianjin_Arena"
     },
     {
-      "text": "Tianjin Pioneers plays here",
+      "text": "Capacity 10000",
       "url": "https://en.wikipedia.org/wiki/Tianjin_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Tianjin Pioneers",
       "url": "https://en.wikipedia.org/wiki/Tianjin_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "The hall hosted some for the 1999 World Artistic Gymnastics Championships.",
-      "zh": "天津體育館為CBA球館，見英文維基條目記載。"
+      "en": "Tianjin Arena hosts CBA basketball in Tianjin.",
+      "zh": "天津體育館位於天津，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The capacity of the arena is 10,000 spectators.",
-      "zh": "天津體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Tianjin Arena seats about 10,000 for basketball.",
+      "zh": "天津體育館籃球賽事座位約10,000席。"
     },
     "moments": {
-      "en": "The hall hosted some for the 1999 World Artistic Gymnastics Championships.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Tianjin Arena hosts CBA regular-season games per the league schedule.",
+      "zh": "天津體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Tianjin Pioneers.",
-      "zh": "天津體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Tianjin Pioneers list Tianjin Arena as a home venue in the CBA.",
+      "zh": "天津先行者在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Tianjin Arena (simplified Chinese: 天津体育馆; traditional Chinese: 天津體育館; pinyin: Tiānjīn Tǐyùguǎn) is an indoor sporting arena located in Tianjin Sports Center, Tianjin, China.",
-      "zh": "館址在天津，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Tianjin.",
+      "zh": "館址在天津。"
     }
   }
 }

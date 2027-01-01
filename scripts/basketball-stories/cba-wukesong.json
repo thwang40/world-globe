@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Wukesong Arena Wikipedia intro",
+      "text": "Wukesong Arena (https://en.wikipedia.org/wiki/Wukesong_Arena)",
       "url": "https://en.wikipedia.org/wiki/Wukesong_Arena"
     },
     {
-      "text": "Catalog capacity 14000",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Wukesong_Arena"
     },
     {
-      "text": "Beijing Ducks plays here",
+      "text": "Capacity 18000",
       "url": "https://en.wikipedia.org/wiki/Wukesong_Arena"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Beijing Ducks",
       "url": "https://en.wikipedia.org/wiki/Wukesong_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "It was originally built for the 2008 Summer Olympics basketball preliminaries and finals.",
-      "zh": "五棵松體育館為CBA球館，見英文維基條目記載。"
+      "en": "Wukesong Arena opened for the 2008 Beijing Olympics basketball tournament.",
+      "zh": "五棵松體育館為2008年北京奧運籃球賽事場地而啟用。"
     },
     "architecture": {
-      "en": "The stadium has a capacity of 19,000 and covers an area of 63,000 square metres.",
-      "zh": "五棵松體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Wukesong Arena seats about 18,000 for basketball.",
+      "zh": "五棵松體育館籃球賽事座位約18,000席。"
     },
     "moments": {
-      "en": "The Wukesong Arena (simplified Chinese: 五棵松体育馆; traditional Chinese: 五棵松體育館; pinyin: Wǔkēsōng Tǐyùguǎn), also known as the Bloomage Biotech Runbaiyan Center (simplified Chinese: 华熙生物·润百颜中心; traditional Chinese: 華熙生物·潤百顏中心; pinyin: Huáxī Shēngwù·Rùnbǎiyán Zhōngxīn) for sponsorship purposes, is a multipurpose indoor arena in Beijing.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "The 2008 Olympics medal rounds were played in this building before it became a regular CBA stop.",
+      "zh": "北京奧運男籃與女籃八強起賽事在此打完後，長期作為CBA北京賽區主場。"
     },
     "homeTeam": {
-      "en": "Home team(s): Beijing Ducks.",
-      "zh": "五棵松體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Beijing Ducks list Wukesong Arena as a home venue in the CBA.",
+      "zh": "北京首鋼在CBA以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Beijing; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在北京，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Beijing.",
+      "zh": "北京地鐵1號線五棵松站步行可至體育館。"
     }
   }
 }

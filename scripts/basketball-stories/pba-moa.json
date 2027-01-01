@@ -5,7 +5,7 @@
   ],
   "claims": [
     {
-      "text": "Mall of Asia Arena venue",
+      "text": "Mall of Asia Arena (https://en.wikipedia.org/wiki/Mall_of_Asia_Arena)",
       "url": "https://en.wikipedia.org/wiki/Mall_of_Asia_Arena"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://en.wikipedia.org/wiki/Mall_of_Asia_Arena"
     },
     {
-      "text": "Capacity 20000",
+      "text": "Capacity 18000",
       "url": "https://en.wikipedia.org/wiki/Mall_of_Asia_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Mall of Asia Arena opened in 2012.",
-      "zh": "MOA競技館2012年在帕賽，容量約20000席。"
+      "en": "Mall of Asia Arena opened in 2012 in Pasay.",
+      "zh": "MOA競技館2012年在帕賽啟用，為PBA比賽場地。"
     },
     "architecture": {
-      "en": "The arena seats about 20000 for basketball.",
-      "zh": "MOA競技館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Mall of Asia Arena seats about 18,000 for basketball.",
+      "zh": "MOA競技館籃球賽事座位約18,000席。"
     },
     "moments": {
-      "en": "League games for PBA are played here per published schedules.",
-      "zh": "MOA競技館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Mall of Asia Arena hosts PBA regular-season games per the league schedule.",
+      "zh": "MOA競技館依聯盟賽程舉行PBA例行賽。"
     },
     "homeTeam": {
-      "en": "PBA tenants.",
-      "zh": "MOA競技館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "PBA clubs host games here per the league calendar.",
+      "zh": "PBA球隊依賽程在此比賽。"
     },
     "visiting": {
-      "en": "Located in Pasay.",
-      "zh": "MOA競技館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Pasay.",
+      "zh": "館址在帕賽。"
     }
   }
 }

@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Palau Blaugrana Wikipedia intro",
+      "text": "Palau Blaugrana (https://en.wikipedia.org/wiki/Palau_Blaugrana)",
       "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
     },
     {
-      "text": "Catalog capacity 7585",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
     },
     {
-      "text": "FC Barcelona plays here",
+      "text": "Capacity 7585",
       "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: FC Barcelona",
       "url": "https://en.wikipedia.org/wiki/Palau_Blaugrana"
     }
   ],
   "sections": {
     "history": {
-      "en": "Palau Blaugrana in Barcelona hosts EuroLeague basketball; the building is associated with the Palau Blaugrana article.",
-      "zh": "帕勞聖喬治宮為EuroLeague球館，見英文維基條目記載。"
+      "en": "Palau Blaugrana hosts EuroLeague basketball in Barcelona.",
+      "zh": "帕勞聖喬治宮位於巴塞隆納，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The 7,585 seating capacity arena is home to the basketball, handball, roller hockey, and futsal divisions of FC Barcelona.",
-      "zh": "帕勞聖喬治宮館體資訊請以聯盟與球隊官網為準。"
+      "en": "Palau Blaugrana seats about 7,585 for basketball.",
+      "zh": "帕勞聖喬治宮籃球賽事座位約7,585席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Palau Blaugrana article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Palau Blaugrana hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "帕勞聖喬治宮依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): FC Barcelona.",
-      "zh": "帕勞聖喬治宮主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "FC Barcelona list Palau Blaugrana as a home venue in the EuroLeague.",
+      "zh": "巴塞隆納籃球隊歐洲聯賽主場設在帕勞聖喬治宮。"
     },
     "visiting": {
-      "en": "Palau Blaugrana is located in the same complex that houses the Camp Nou stadium.",
-      "zh": "館址在巴塞隆納，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Barcelona.",
+      "zh": "館址在巴塞隆納。"
     }
   }
 }

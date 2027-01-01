@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "CNA Arena Akita Wikipedia intro",
+      "text": "CNA Arena Akita (https://en.wikipedia.org/wiki/CNA_Arena_Akita)",
       "url": "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
     },
     {
-      "text": "Catalog capacity 5000",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
     },
     {
-      "text": "Akita Northern Happinets plays here",
+      "text": "Capacity 5000",
       "url": "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Akita Northern Happinets",
       "url": "https://en.wikipedia.org/wiki/CNA_Arena_Akita"
     }
   ],
   "sections": {
     "history": {
-      "en": "Cable Networks Akita (CNA) acquired its naming rights in 2015.",
-      "zh": "CNA Arena Akita為B.PREMIER球館，見英文維基條目記載。"
+      "en": "CNA Arena Akita hosts B.PREMIER basketball in Akita.",
+      "zh": "CNA Arena Akita位於秋田，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The gym has a dome-shaped 154 feet height ceiling, and added 2,088 extra seatings in 2016.",
-      "zh": "CNA Arena Akita館體資訊請以聯盟與球隊官網為準。"
+      "en": "CNA Arena Akita seats about 5,000 for basketball.",
+      "zh": "CNA Arena Akita籃球賽事座位約5,000席。"
     },
     "moments": {
-      "en": "The silver-colored building opened in 1994 and holds 5,000 people.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "CNA Arena Akita hosts B.League regular-season games per the league schedule.",
+      "zh": "CNA Arena Akita依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Akita Northern Happinets.",
-      "zh": "CNA Arena Akita主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Akita Northern Happinets list CNA Arena Akita as a home venue in the B.PREMIER.",
+      "zh": "秋田北部快船在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Akita; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在秋田，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Akita.",
+      "zh": "館址在秋田。"
     }
   }
 }

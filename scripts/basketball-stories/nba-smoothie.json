@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Smoothie King Center Wikipedia intro",
+      "text": "Smoothie King Center (https://en.wikipedia.org/wiki/Smoothie_King_Center)",
       "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
     },
     {
-      "text": "Catalog opened 1999",
+      "text": "Opened 1999",
       "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
     },
     {
-      "text": "Catalog capacity 16867",
+      "text": "Capacity 17805",
       "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
     },
     {
-      "text": "New Orleans Pelicans plays here",
+      "text": "Home: New Orleans Pelicans",
       "url": "https://en.wikipedia.org/wiki/Smoothie_King_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena opened in 1999 as New Orleans Arena and has been home to the New Orleans Pelicans of the National Basketball Association (NBA) since 2002.",
-      "zh": "Smoothie King Center1999年啟用，舉辦NBA賽事。"
+      "en": "Smoothie King Center opened in 1999 in New Orleans.",
+      "zh": "Smoothie King Center1999年在紐奧良啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 16867 for basketball.",
-      "zh": "Smoothie King Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Smoothie King Center seats about 17,805 for basketball.",
+      "zh": "Smoothie King Center籃球賽事座位約17,805席。"
     },
     "moments": {
-      "en": "The arena opened in 1999 as New Orleans Arena and has been home to the New Orleans Pelicans of the National Basketball Association (NBA) since 2002.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Smoothie King Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Smoothie King Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): New Orleans Pelicans.",
-      "zh": "Smoothie King Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "New Orleans Pelicans list Smoothie King Center as a home venue in the NBA.",
+      "zh": "紐奧良鵜鶘在NBA以此為主場。"
     },
     "visiting": {
-      "en": "It is located in the Central Business District, adjacent to the Caesars Superdome.",
-      "zh": "館址在紐奧良，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in New Orleans.",
+      "zh": "館址在紐奧良。"
     }
   }
 }

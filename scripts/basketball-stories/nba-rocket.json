@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Rocket Mortgage FieldHouse Wikipedia intro",
+      "text": "Rocket Arena (https://en.wikipedia.org/wiki/Rocket_Mortgage_FieldHouse)",
       "url": "https://en.wikipedia.org/wiki/Rocket_Mortgage_FieldHouse"
     },
     {
-      "text": "Catalog opened 1994",
+      "text": "Opened 1994",
       "url": "https://en.wikipedia.org/wiki/Rocket_Mortgage_FieldHouse"
     },
     {
-      "text": "Catalog capacity 19432",
+      "text": "Capacity 20562",
       "url": "https://en.wikipedia.org/wiki/Rocket_Mortgage_FieldHouse"
     },
     {
-      "text": "Cleveland Cavaliers plays here",
+      "text": "Home: Cleveland Cavaliers",
       "url": "https://en.wikipedia.org/wiki/Rocket_Mortgage_FieldHouse"
     }
   ],
   "sections": {
     "history": {
-      "en": "Rocket Arena in Cleveland hosts NBA basketball; the building is associated with the Rocket Mortgage FieldHouse article.",
-      "zh": "Rocket Arena1994年啟用，舉辦NBA賽事。"
+      "en": "Rocket Arena opened in 1994 in Cleveland.",
+      "zh": "Rocket Arena1994年在克里夫蘭啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 19432 for basketball.",
-      "zh": "Rocket Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Rocket Arena seats about 20,562 for basketball.",
+      "zh": "Rocket Arena籃球賽事座位約20,562席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Rocket Mortgage FieldHouse article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Rocket Arena hosts NBA regular-season games per the league schedule.",
+      "zh": "Rocket Arena依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Cleveland Cavaliers.",
-      "zh": "Rocket Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Cleveland Cavaliers list Rocket Arena as a home venue in the NBA.",
+      "zh": "克里夫蘭騎士在NBA以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Cleveland; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在克里夫蘭，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Cleveland.",
+      "zh": "館址在克里夫蘭。"
     }
   }
 }

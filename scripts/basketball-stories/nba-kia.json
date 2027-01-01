@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Kia Center Wikipedia intro",
+      "text": "Kia Center (https://en.wikipedia.org/wiki/Kia_Center)",
       "url": "https://en.wikipedia.org/wiki/Kia_Center"
     },
     {
-      "text": "Catalog opened 2010",
+      "text": "Opened 2010",
       "url": "https://en.wikipedia.org/wiki/Kia_Center"
     },
     {
-      "text": "Catalog capacity 18846",
+      "text": "Capacity 18846",
       "url": "https://en.wikipedia.org/wiki/Kia_Center"
     },
     {
-      "text": "Orlando Magic plays here",
+      "text": "Home: Orlando Magic",
       "url": "https://en.wikipedia.org/wiki/Kia_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena is home to the Orlando Magic of the National Basketball Association (NBA), the Orlando Solar Bears of the ECHL, and formerly the home of the Orlando Predators of the National Arena League and Arena Football League (2024).",
-      "zh": "Kia Center2010年啟用，舉辦NBA賽事。"
+      "en": "Kia Center opened in 2010 in Orlando.",
+      "zh": "Kia Center2010年在奧蘭多啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 18846 for basketball.",
-      "zh": "Kia Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Kia Center seats about 18,846 for basketball.",
+      "zh": "Kia Center籃球賽事座位約18,846席。"
     },
     "moments": {
-      "en": "The arena is home to the Orlando Magic of the National Basketball Association (NBA), the Orlando Solar Bears of the ECHL, and formerly the home of the Orlando Predators of the National Arena League and Arena Football League (2024).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Kia Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Kia Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Orlando Magic.",
-      "zh": "Kia Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Orlando Magic list Kia Center as a home venue in the NBA.",
+      "zh": "奧蘭多魔術在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Kia Center (formerly Amway Center) is a multi-purpose indoor arena located in the downtown core of Orlando, Florida.",
-      "zh": "館址在奧蘭多，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Orlando.",
+      "zh": "館址在奧蘭多。"
     }
   }
 }

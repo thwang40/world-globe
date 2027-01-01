@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Adidas Arena venue",
+      "text": "Adidas Arena (https://en.wikipedia.org/wiki/Adidas_Arena)",
       "url": "https://en.wikipedia.org/wiki/Adidas_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Adidas_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Adidas Arena opened in None.",
-      "zh": "Adidas ArenaNone年啟用。"
+      "en": "Adidas Arena hosts EuroLeague basketball in Paris.",
+      "zh": "Adidas Arena位於巴黎，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 8000 for basketball.",
-      "zh": "Adidas Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Adidas Arena seats about 8,000 for basketball.",
+      "zh": "Adidas Arena籃球賽事座位約8,000席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "Adidas Arena賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Adidas Arena hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "Adidas Arena依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Paris Basketball.",
-      "zh": "Adidas Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Paris Basketball list Adidas Arena as a home venue in the EuroLeague.",
+      "zh": "巴黎籃球在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Paris.",
-      "zh": "Adidas Arena交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Paris.",
+      "zh": "館址在巴黎。"
     }
   }
 }

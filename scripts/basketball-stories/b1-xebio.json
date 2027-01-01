@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Xebio Arena Sendai Wikipedia intro",
+      "text": "Xebio Arena Sendai (https://en.wikipedia.org/wiki/Xebio_Arena_Sendai)",
       "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
     },
     {
-      "text": "Catalog capacity 5038",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
     },
     {
-      "text": "Sendai 89ers plays here",
+      "text": "Capacity 5038",
       "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Sendai 89ers",
       "url": "https://en.wikipedia.org/wiki/Xebio_Arena_Sendai"
     }
   ],
   "sections": {
     "history": {
-      "en": "Since July 2025, Xebio Arena Sendai is housing a permanent skating rink.",
-      "zh": "Xebio Arena Sendai為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Xebio Arena Sendai hosts B.PREMIER basketball in Sendai.",
+      "zh": "Xebio Arena Sendai位於仙台，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 5038 for basketball.",
-      "zh": "Xebio Arena Sendai館體資訊請以聯盟與球隊官網為準。"
+      "en": "Xebio Arena Sendai seats about 5,038 for basketball.",
+      "zh": "Xebio Arena Sendai籃球賽事座位約5,038席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Xebio Arena Sendai article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Xebio Arena Sendai hosts B.League regular-season games per the league schedule.",
+      "zh": "Xebio Arena Sendai依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Sendai 89ers.",
-      "zh": "Xebio Arena Sendai主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Sendai 89ers list Xebio Arena Sendai as a home venue in the B.PREMIER.",
+      "zh": "仙台89人在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "Xebio Arena Sendai (ゼビオアリーナ仙台) is an arena located in the city of Sendai in Miyagi Prefecture, Japan.",
-      "zh": "館址在仙台，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Sendai.",
+      "zh": "館址在仙台。"
     }
   }
 }

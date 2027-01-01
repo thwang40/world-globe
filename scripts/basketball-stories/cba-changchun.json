@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Changchun Gymnasium Wikipedia intro",
+      "text": "Changchun Gymnasium (https://en.wikipedia.org/wiki/Changchun_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Changchun_Gymnasium"
     },
     {
-      "text": "Catalog capacity 8000",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Changchun_Gymnasium"
     },
     {
-      "text": "Jilin Northeast Tigers plays here",
+      "text": "Capacity 4299",
       "url": "https://en.wikipedia.org/wiki/Changchun_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Jilin Northeast Tigers",
       "url": "https://en.wikipedia.org/wiki/Changchun_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The capacity of the arena is 4,299 spectators and opened in 1957.",
-      "zh": "長春體育館為CBA球館，見英文維基條目記載。"
+      "en": "Changchun Gymnasium hosts CBA basketball in Changchun.",
+      "zh": "長春體育館位於長春，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The capacity of the arena is 4,299 spectators and opened in 1957.",
-      "zh": "長春體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Changchun Gymnasium seats about 4,299 for basketball.",
+      "zh": "長春體育館籃球賽事座位約4,299席。"
     },
     "moments": {
-      "en": "The capacity of the arena is 4,299 spectators and opened in 1957.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Changchun Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "長春體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Jilin Northeast Tigers.",
-      "zh": "長春體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Jilin Northeast Tigers list Changchun Gymnasium as a home venue in the CBA.",
+      "zh": "吉林東北虎在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Changchun Gymnasium is an indoor sporting arena located in Changchun, China.",
-      "zh": "館址在長春，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Changchun.",
+      "zh": "館址在長春。"
     }
   }
 }

@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Ookini Arena Maishima Wikipedia intro",
+      "text": "Ookini Arena Maishima (https://en.wikipedia.org/wiki/Ookini_Arena_Maishima)",
       "url": "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
     },
     {
-      "text": "Catalog capacity 7056",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
     },
     {
-      "text": "Osaka Evessa plays here",
+      "text": "Capacity 7056",
       "url": "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Osaka Evessa",
       "url": "https://en.wikipedia.org/wiki/Ookini_Arena_Maishima"
     }
   ],
   "sections": {
     "history": {
-      "en": "Since 2004, it has been the home arena and the practice facilities for the Osaka Evessa, a professional basketball team of the B.League.",
-      "zh": "Ookini Arena Maishima為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Ookini Arena Maishima hosts B.PREMIER basketball in Osaka.",
+      "zh": "Ookini Arena Maishima位於大阪，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The capacity of the arena is 7,000 people.",
-      "zh": "Ookini Arena Maishima館體資訊請以聯盟與球隊官網為準。"
+      "en": "Ookini Arena Maishima seats about 7,056 for basketball.",
+      "zh": "Ookini Arena Maishima籃球賽事座位約7,056席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Ookini Arena Maishima article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Ookini Arena Maishima hosts B.League regular-season games per the league schedule.",
+      "zh": "Ookini Arena Maishima依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Osaka Evessa.",
-      "zh": "Ookini Arena Maishima主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Osaka Evessa list Ookini Arena Maishima as a home venue in the B.PREMIER.",
+      "zh": "大阪Evessa在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "Ookini Arena Maishima is an indoor sporting arena located in Osaka, Japan.",
-      "zh": "館址在大阪，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Osaka.",
+      "zh": "館址在大阪。"
     }
   }
 }

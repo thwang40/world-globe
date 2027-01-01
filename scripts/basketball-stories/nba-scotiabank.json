@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Scotiabank Arena Wikipedia intro",
+      "text": "Scotiabank Arena (https://en.wikipedia.org/wiki/Scotiabank_Arena)",
       "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
     },
     {
-      "text": "Catalog opened 1999",
+      "text": "Opened 1999",
       "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
     },
     {
-      "text": "Catalog capacity 19800",
+      "text": "Capacity 19800",
       "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
     },
     {
-      "text": "Toronto Raptors plays here",
+      "text": "Home: Toronto Raptors",
       "url": "https://en.wikipedia.org/wiki/Scotiabank_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "The building was constructed in 1941 as the Toronto Postal Delivery Building for postal deliveries and was temporarily used by the Department of National Defence during World War II.",
-      "zh": "Scotiabank Arena1999年啟用，舉辦NBA賽事。"
+      "en": "Scotiabank Arena opened in 1999 in Toronto.",
+      "zh": "Scotiabank Arena1999年在多倫多啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 19800 for basketball.",
-      "zh": "Scotiabank Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Scotiabank Arena seats about 19,800 for basketball.",
+      "zh": "Scotiabank Arena籃球賽事座位約19,800席。"
     },
     "moments": {
-      "en": "It is the home of the Toronto Raptors of the National Basketball Association (NBA) and the Toronto Maple Leafs of the National Hockey League (NHL).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Scotiabank Arena hosts NBA regular-season games per the league schedule.",
+      "zh": "Scotiabank Arena依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Toronto Raptors.",
-      "zh": "Scotiabank Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Toronto Raptors list Scotiabank Arena as a home venue in the NBA.",
+      "zh": "多倫多暴龍在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Scotiabank Arena, formerly known as Air Canada Centre (ACC), is a multi-purpose arena located on Bay Street in downtown Toronto, Ontario, Canada.",
-      "zh": "館址在多倫多，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Toronto.",
+      "zh": "館址在多倫多。"
     }
   }
 }

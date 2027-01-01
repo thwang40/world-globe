@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Zuchang Gymnasium Wikipedia intro",
+      "text": "Zuchang Gymnasium (https://en.wikipedia.org/wiki/Zuchang_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
     },
     {
-      "text": "Catalog capacity 6000",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
     },
     {
-      "text": "Fujian Sturgeons plays here",
+      "text": "Capacity 6000",
       "url": "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Fujian Sturgeons",
       "url": "https://en.wikipedia.org/wiki/Zuchang_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The capacity of the arena is 6,000 spectators and opened in 2002.",
-      "zh": "祖昌體育館為CBA球館，見英文維基條目記載。"
+      "en": "Zuchang Gymnasium hosts CBA basketball in Jinjiang.",
+      "zh": "祖昌體育館位於晉江，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The capacity of the arena is 6,000 spectators and opened in 2002.",
-      "zh": "祖昌體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Zuchang Gymnasium seats about 6,000 for basketball.",
+      "zh": "祖昌體育館籃球賽事座位約6,000席。"
     },
     "moments": {
-      "en": "The capacity of the arena is 6,000 spectators and opened in 2002.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Zuchang Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "祖昌體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Fujian Sturgeons.",
-      "zh": "祖昌體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Fujian Sturgeons list Zuchang Gymnasium as a home venue in the CBA.",
+      "zh": "福建鱘在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Zuchang Gymnasium is an indoor sporting arena located in Jinjiang, Fujian, China.",
-      "zh": "館址在晉江，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Jinjiang.",
+      "zh": "館址在晉江。"
     }
   }
 }

@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Toyota Arena Tokyo Wikipedia intro",
+      "text": "Toyota Arena Tokyo (https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo)",
       "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
     },
     {
-      "text": "Catalog capacity 10000",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
     },
     {
-      "text": "Alvark Tokyo plays here",
+      "text": "Capacity 10000",
       "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
     },
     {
-      "text": "Sun Rockers Shibuya plays here",
+      "text": "Home: Alvark Tokyo",
       "url": "https://en.wikipedia.org/wiki/Toyota_Arena_Tokyo"
     }
   ],
   "sections": {
     "history": {
-      "en": "Built on the former site of Palette Town, the arena serves as a prominent sports and entertainment venue in the Tokyo waterfront.",
-      "zh": "Toyota Arena Tokyo為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Toyota Arena Tokyo hosts B.PREMIER basketball in Tokyo.",
+      "zh": "Toyota Arena Tokyo位於東京，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 10000 for basketball.",
-      "zh": "Toyota Arena Tokyo館體資訊請以聯盟與球隊官網為準。"
+      "en": "Toyota Arena Tokyo seats about 10,000 for basketball.",
+      "zh": "Toyota Arena Tokyo籃球賽事座位約10,000席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Toyota Arena Tokyo article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Toyota Arena Tokyo hosts B.League regular-season games per the league schedule.",
+      "zh": "Toyota Arena Tokyo依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Alvark Tokyo, Sun Rockers Shibuya.",
-      "zh": "主場球隊：東京阿爾法克、澀谷太陽搖滾者。"
+      "en": "Alvark Tokyo, Sun Rockers Shibuya list Toyota Arena Tokyo as a home venue in the B.PREMIER.",
+      "zh": "東京阿爾法克、澀谷太陽搖滾者在B.PREMIER以此為主場之一。"
     },
     "visiting": {
-      "en": "Toyota Arena Tokyo (stylized in all caps) is a multi-purpose indoor arena located in the Aomi district of Kōtō Ward, Tokyo, Japan.",
-      "zh": "館址在東京，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Tokyo.",
+      "zh": "館址在東京。"
     }
   }
 }

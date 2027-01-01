@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Kaseya Center Wikipedia intro",
+      "text": "Kaseya Center (https://en.wikipedia.org/wiki/Kaseya_Center)",
       "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
     },
     {
-      "text": "Catalog opened 1999",
+      "text": "Opened 1999",
       "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
     },
     {
-      "text": "Catalog capacity 19600",
+      "text": "Capacity 16500",
       "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
     },
     {
-      "text": "Miami Heat plays here",
+      "text": "Home: Miami Heat",
       "url": "https://en.wikipedia.org/wiki/Kaseya_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena was previously named American Airlines Arena from opening in 1999 until 2021, FTX Arena from 2021 until 2023, and Miami-Dade Arena during an interim period in 2023 after the bankruptcy of FTX.",
-      "zh": "Kaseya Center1999年啟用，舉辦NBA賽事。"
+      "en": "Kaseya Center opened in 1999 in Miami.",
+      "zh": "Kaseya Center1999年在邁阿密啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The arena has capacity for 19,500 people, including 2,105 club seats, 80 luxury suites, and 76 private boxes.",
-      "zh": "Kaseya Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Kaseya Center seats about 16,500 for basketball.",
+      "zh": "Kaseya Center籃球賽事座位約16,500席。"
     },
     "moments": {
-      "en": "The arena is home to the Miami Heat of the National Basketball Association (NBA).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Kaseya Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Kaseya Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Miami Heat.",
-      "zh": "Kaseya Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Miami Heat list Kaseya Center as a home venue in the NBA.",
+      "zh": "邁阿密熱火在NBA以此為主場。"
     },
     "visiting": {
-      "en": "The arena is directly served by the Miami Metrorail at Government Center station via free transfers to Metromover Omni Loop, providing direct service to Freedom Tower station and Park West station stations, within walking distance.",
-      "zh": "館址在邁阿密，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Miami.",
+      "zh": "館址在邁阿密。"
     }
   }
 }

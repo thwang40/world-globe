@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Tianhe Gymnasium venue",
+      "text": "Tianhe Gymnasium (https://en.wikipedia.org/wiki/Tianhe_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Tianhe_Gymnasium"
     },
     {
-      "text": "Opened None",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Tianhe_Gymnasium"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Tianhe Gymnasium opened in None.",
-      "zh": "天河體育館None年在廣州，容量約8000席。"
+      "en": "Tianhe Gymnasium hosts CBA basketball in Guangzhou.",
+      "zh": "天河體育館位於廣州，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 8000 for basketball.",
-      "zh": "天河體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Tianhe Gymnasium seats about 8,000 for basketball.",
+      "zh": "天河體育館籃球賽事座位約8,000席。"
     },
     "moments": {
-      "en": "League games for CBA are played here per published schedules.",
-      "zh": "天河體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Tianhe Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "天河體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Guangzhou Loong Lions.",
-      "zh": "天河體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Guangzhou Loong Lions list Tianhe Gymnasium as a home venue in the CBA.",
+      "zh": "廣州龍獅在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Guangzhou.",
-      "zh": "天河體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Guangzhou.",
+      "zh": "館址在廣州。"
     }
   }
 }

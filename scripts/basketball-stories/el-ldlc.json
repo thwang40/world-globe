@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "LDLC Arena venue",
+      "text": "LDLC Arena (https://en.wikipedia.org/wiki/LDLC_Arena)",
       "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
     },
     {
-      "text": "Capacity 12523",
+      "text": "Capacity 16000",
       "url": "https://en.wikipedia.org/wiki/LDLC_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "LDLC Arena opened in None.",
-      "zh": "LDLC ArenaNone年在里昂，容量約12523席。"
+      "en": "LDLC Arena hosts EuroLeague basketball in Décines-Charpieu.",
+      "zh": "LDLC Arena位於里昂，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 12523 for basketball.",
-      "zh": "LDLC Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "LDLC Arena seats about 16,000 for basketball.",
+      "zh": "LDLC Arena籃球賽事座位約16,000席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "LDLC Arena賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "LDLC Arena hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "LDLC Arena依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: LDLC ASVEL.",
-      "zh": "LDLC Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "LDLC ASVEL list LDLC Arena as a home venue in the EuroLeague.",
+      "zh": "ASVEL在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Décines-Charpieu.",
-      "zh": "LDLC Arena交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Décines-Charpieu.",
+      "zh": "館址在里昂。"
     }
   }
 }

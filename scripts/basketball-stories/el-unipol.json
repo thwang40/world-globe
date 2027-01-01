@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Unipol Forum venue",
+      "text": "Unipol Forum (https://en.wikipedia.org/wiki/Unipol_Forum)",
       "url": "https://en.wikipedia.org/wiki/Unipol_Forum"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Unipol_Forum"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Unipol Forum opened in None.",
-      "zh": "Unipol ForumNone年啟用。"
+      "en": "Unipol Forum hosts EuroLeague basketball in Milan.",
+      "zh": "Unipol Forum位於米蘭，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 12700 for basketball.",
-      "zh": "Unipol Forum館體資訊請以聯盟與球隊官網為準。"
+      "en": "Unipol Forum seats about 12,700 for basketball.",
+      "zh": "Unipol Forum籃球賽事座位約12,700席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "Unipol Forum賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Unipol Forum hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "Unipol Forum依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Olimpia Milano.",
-      "zh": "Unipol Forum主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Olimpia Milano list Unipol Forum as a home venue in the EuroLeague.",
+      "zh": "米蘭奧林匹亞在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Milan.",
-      "zh": "Unipol Forum交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Milan.",
+      "zh": "館址在米蘭。"
     }
   }
 }

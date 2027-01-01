@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Suzhou Sports Center Gymnasium venue",
+      "text": "Suzhou Sports Center Gymnasium (https://en.wikipedia.org/wiki/Suzhou_Sports_Center_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Suzhou_Sports_Center_Gymnasium"
     },
     {
-      "text": "Opened None",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Suzhou_Sports_Center_Gymnasium"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Suzhou Sports Center Gymnasium opened in None.",
-      "zh": "蘇州體育中心None年在蘇州，容量約8000席。"
+      "en": "Suzhou Sports Center Gymnasium hosts CBA basketball in Suzhou.",
+      "zh": "蘇州體育中心位於蘇州，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 8000 for basketball.",
-      "zh": "蘇州體育中心館體資訊請以聯盟與球隊官網為準。"
+      "en": "Suzhou Sports Center Gymnasium seats about 8,000 for basketball.",
+      "zh": "蘇州體育中心籃球賽事座位約8,000席。"
     },
     "moments": {
-      "en": "League games for CBA are played here per published schedules.",
-      "zh": "蘇州體育中心賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Suzhou Sports Center Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "蘇州體育中心依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Jiangsu Dragons.",
-      "zh": "蘇州體育中心主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Jiangsu Dragons list Suzhou Sports Center Gymnasium as a home venue in the CBA.",
+      "zh": "江蘇龍在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Suzhou.",
-      "zh": "蘇州體育中心交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Suzhou.",
+      "zh": "館址在蘇州。"
     }
   }
 }

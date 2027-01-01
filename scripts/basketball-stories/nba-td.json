@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "TD Garden Wikipedia intro",
+      "text": "TD Garden (https://en.wikipedia.org/wiki/TD_Garden)",
       "url": "https://en.wikipedia.org/wiki/TD_Garden"
     },
     {
-      "text": "Catalog opened 1995",
+      "text": "Opened 1995",
       "url": "https://en.wikipedia.org/wiki/TD_Garden"
     },
     {
-      "text": "Catalog capacity 19156",
+      "text": "Capacity 18624",
       "url": "https://en.wikipedia.org/wiki/TD_Garden"
     },
     {
-      "text": "Boston Celtics plays here",
+      "text": "Home: Boston Celtics",
       "url": "https://en.wikipedia.org/wiki/TD_Garden"
     }
   ],
   "sections": {
     "history": {
-      "en": "It is located directly above the MBTA's North Station, and it replaced the original Boston Garden upon opening in 1995.",
-      "zh": "TD Garden1995年啟用，舉辦NBA賽事。"
+      "en": "TD Garden opened in 1995 in Boston.",
+      "zh": "TD Garden1995年在波士頓啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 19156 for basketball.",
-      "zh": "TD Garden館體資訊請以聯盟與球隊官網為準。"
+      "en": "TD Garden seats about 18,624 for basketball.",
+      "zh": "TD Garden籃球賽事座位約18,624席。"
     },
     "moments": {
-      "en": "TD Garden is the home arena for the Boston Bruins of the National Hockey League (NHL) and the Boston Celtics of the National Basketball Association (NBA).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "TD Garden hosts NBA regular-season games per the league schedule.",
+      "zh": "TD Garden依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Boston Celtics.",
-      "zh": "TD Garden主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Boston Celtics list TD Garden as a home venue in the NBA.",
+      "zh": "波士頓塞爾提克在NBA以此為主場。"
     },
     "visiting": {
-      "en": "It is located directly above the MBTA's North Station, and it replaced the original Boston Garden upon opening in 1995.",
-      "zh": "館址在波士頓，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Boston.",
+      "zh": "館址在波士頓。"
     }
   }
 }

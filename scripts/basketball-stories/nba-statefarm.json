@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "State Farm Arena Wikipedia intro",
+      "text": "State Farm Arena (https://en.wikipedia.org/wiki/State_Farm_Arena)",
       "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
     },
     {
-      "text": "Catalog opened 1999",
+      "text": "Opened 1999",
       "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
     },
     {
-      "text": "Catalog capacity 17044",
+      "text": "Capacity 19445",
       "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
     },
     {
-      "text": "Atlanta Hawks plays here",
+      "text": "Home: Atlanta Hawks",
       "url": "https://en.wikipedia.org/wiki/State_Farm_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "It also served as home to the Atlanta Thrashers of the National Hockey League (NHL) from 1999 to 2011, before the team moved to Winnipeg and was renamed to the Winnipeg Jets, as well as the Atlanta Dream of the Women's National Basketball Association (WNBA) from 2008 to 2016 and 2019, and the temporary home of Georgia Tech basketball in 2011.",
-      "zh": "State Farm Arena1999年啟用，舉辦NBA賽事。"
+      "en": "State Farm Arena opened in 1999 in Atlanta.",
+      "zh": "State Farm Arena1999年在亞特蘭大啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 17044 for basketball.",
-      "zh": "State Farm Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "State Farm Arena seats about 19,445 for basketball.",
+      "zh": "State Farm Arena籃球賽事座位約19,445席。"
     },
     "moments": {
-      "en": "The arena serves as the home venue for the Atlanta Hawks of the National Basketball Association (NBA).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "State Farm Arena hosts NBA regular-season games per the league schedule.",
+      "zh": "State Farm Arena依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Atlanta Hawks.",
-      "zh": "State Farm Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Atlanta Hawks list State Farm Arena as a home venue in the NBA.",
+      "zh": "亞特蘭大老鷹在NBA以此為主場。"
     },
     "visiting": {
-      "en": "State Farm Arena is an indoor arena located in Atlanta, Georgia, United States.",
-      "zh": "館址在亞特蘭大，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Atlanta.",
+      "zh": "館址在亞特蘭大。"
     }
   }
 }

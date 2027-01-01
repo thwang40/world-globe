@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "John Cain Arena Wikipedia intro",
+      "text": "John Cain Arena (https://en.wikipedia.org/wiki/John_Cain_Arena)",
       "url": "https://en.wikipedia.org/wiki/John_Cain_Arena"
     },
     {
-      "text": "Catalog capacity 10300",
+      "text": "NBL venue",
       "url": "https://en.wikipedia.org/wiki/John_Cain_Arena"
     },
     {
-      "text": "Melbourne United plays here",
+      "text": "Capacity 10300",
       "url": "https://en.wikipedia.org/wiki/John_Cain_Arena"
     },
     {
-      "text": "South East Melbourne Phoenix plays here",
+      "text": "Home: Melbourne United",
       "url": "https://en.wikipedia.org/wiki/John_Cain_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "John Cain Arena in Melbourne hosts NBL basketball; the building is associated with the John Cain Arena article.",
-      "zh": "約翰凱恩體育館為NBL球館，見英文維基條目記載。"
+      "en": "John Cain Arena hosts NBL basketball in Melbourne.",
+      "zh": "約翰凱恩體育館位於墨爾本，舉辦NBL賽事。"
     },
     "architecture": {
-      "en": "The building seats about 10300 for basketball.",
-      "zh": "約翰凱恩體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "John Cain Arena seats about 10,300 for basketball.",
+      "zh": "約翰凱恩體育館籃球賽事座位約10,300席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the John Cain Arena article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "John Cain Arena hosts NBL regular-season games per the league schedule.",
+      "zh": "約翰凱恩體育館依聯盟賽程舉行NBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Melbourne United, South East Melbourne Phoenix.",
-      "zh": "約翰凱恩體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Melbourne United, South East Melbourne Phoenix list John Cain Arena as a home venue in the NBL.",
+      "zh": "墨爾本聯、東南墨爾本鳳凰在NBL以此為主場之一。"
     },
     "visiting": {
-      "en": "John Cain Arena is a multi-purpose sports and entertainment arena located within Melbourne Park in Melbourne, Victoria, Australia.",
-      "zh": "館址在墨爾本，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Melbourne.",
+      "zh": "館址在墨爾本。"
     }
   }
 }

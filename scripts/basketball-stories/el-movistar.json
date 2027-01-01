@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "WiZink Center venue",
+      "text": "WiZink Center (https://en.wikipedia.org/wiki/WiZink_Center)",
       "url": "https://en.wikipedia.org/wiki/WiZink_Center"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/WiZink_Center"
     },
     {
-      "text": "Capacity 15000",
+      "text": "Capacity 17453",
       "url": "https://en.wikipedia.org/wiki/WiZink_Center"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "WiZink Center opened in None.",
-      "zh": "WiZink CenterNone年啟用。"
+      "en": "WiZink Center hosts EuroLeague basketball in Madrid.",
+      "zh": "WiZink Center位於馬德里，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 15000 for basketball.",
-      "zh": "WiZink Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "WiZink Center seats about 17,453 for basketball.",
+      "zh": "WiZink Center籃球賽事座位約17,453席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "WiZink Center賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "WiZink Center hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "WiZink Center依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Real Madrid.",
-      "zh": "WiZink Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Real Madrid list WiZink Center as a home venue in the EuroLeague.",
+      "zh": "皇家馬德里在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Madrid.",
-      "zh": "WiZink Center交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Madrid.",
+      "zh": "館址在馬德里。"
     }
   }
 }

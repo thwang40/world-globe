@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Paycom Center Wikipedia intro",
+      "text": "Paycom Center (https://en.wikipedia.org/wiki/Paycom_Center)",
       "url": "https://en.wikipedia.org/wiki/Paycom_Center"
     },
     {
-      "text": "Catalog opened 2002",
+      "text": "Opened 2002",
       "url": "https://en.wikipedia.org/wiki/Paycom_Center"
     },
     {
-      "text": "Catalog capacity 18203",
+      "text": "Capacity 18203",
       "url": "https://en.wikipedia.org/wiki/Paycom_Center"
     },
     {
-      "text": "Oklahoma City Thunder plays here",
+      "text": "Home: Oklahoma City Thunder",
       "url": "https://en.wikipedia.org/wiki/Paycom_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Paycom Center (originally known as the Ford Center from 2002 to 2010, Oklahoma City Arena from 2010 to 2011, and Chesapeake Energy Arena from 2011 to 2021) is an arena located in downtown Oklahoma City, Oklahoma, United States.",
-      "zh": "Paycom Center2002年啟用，舉辦NBA賽事。"
+      "en": "Paycom Center opened in 2002 in Oklahoma City.",
+      "zh": "Paycom Center2002年在奧克拉荷馬市啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The arena is owned by the city and operated by the ASM Global property management company and has 18,203 seats in the basketball configuration, 15,152 for hockey, and can seat up to 16,591 for concerts.",
-      "zh": "Paycom Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Paycom Center seats about 18,203 for basketball.",
+      "zh": "Paycom Center籃球賽事座位約18,203席。"
     },
     "moments": {
-      "en": "It opened in 2002 and since 2008 has served as the home venue for the National Basketball Association (NBA)'s Oklahoma City Thunder, and NBA G League's Oklahoma City Blue.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Paycom Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Paycom Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Oklahoma City Thunder.",
-      "zh": "Paycom Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Oklahoma City Thunder list Paycom Center as a home venue in the NBA.",
+      "zh": "奧克拉荷馬城雷霆在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Paycom Center (originally known as the Ford Center from 2002 to 2010, Oklahoma City Arena from 2010 to 2011, and Chesapeake Energy Arena from 2011 to 2021) is an arena located in downtown Oklahoma City, Oklahoma, United States.",
-      "zh": "館址在奧克拉荷馬市，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Oklahoma City.",
+      "zh": "館址在奧克拉荷馬市。"
     }
   }
 }

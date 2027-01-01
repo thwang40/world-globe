@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Žalgirio Arena venue",
+      "text": "Žalgirio Arena (https://en.wikipedia.org/wiki/Žalgirio_Arena)",
       "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
     },
     {
-      "text": "Capacity 15415",
+      "text": "Capacity 15688",
       "url": "https://en.wikipedia.org/wiki/Žalgirio_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Žalgirio Arena opened in None.",
-      "zh": "Žalgirio ArenaNone年啟用。"
+      "en": "Žalgirio Arena hosts EuroLeague basketball in Kaunas.",
+      "zh": "Žalgirio Arena位於考納斯，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 15415 for basketball.",
-      "zh": "Žalgirio Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Žalgirio Arena seats about 15,688 for basketball.",
+      "zh": "Žalgirio Arena籃球賽事座位約15,688席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "Žalgirio Arena賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Žalgirio Arena hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "Žalgirio Arena依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Žalgiris.",
-      "zh": "Žalgirio Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Žalgiris list Žalgirio Arena as a home venue in the EuroLeague.",
+      "zh": "考納斯Žalgiris歐洲聯賽主場在Žalgirio Arena。"
     },
     "visiting": {
-      "en": "Located in Kaunas.",
-      "zh": "Žalgirio Arena交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Kaunas.",
+      "zh": "館址在考納斯。"
     }
   }
 }

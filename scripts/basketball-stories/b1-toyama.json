@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Toyama City Gymnasium Wikipedia intro",
+      "text": "Toyama City Gymnasium (https://en.wikipedia.org/wiki/Toyama_City_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
     },
     {
-      "text": "Catalog capacity 5006",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
     },
     {
-      "text": "Toyama Grouses plays here",
+      "text": "Capacity 4650",
       "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Toyama Grouses",
       "url": "https://en.wikipedia.org/wiki/Toyama_City_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "It hosted some of the group games for the 2003 FIVB Volleyball Men's World Cup.",
-      "zh": "富山市體育館為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Toyama City Gymnasium hosts B.PREMIER basketball in Toyama.",
+      "zh": "富山市體育館位於富山，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The capacity of the arena is 5,000 people.",
-      "zh": "富山市體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Toyama City Gymnasium seats about 4,650 for basketball.",
+      "zh": "富山市體育館籃球賽事座位約4,650席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Toyama City Gymnasium article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Toyama City Gymnasium hosts B.League regular-season games per the league schedule.",
+      "zh": "富山市體育館依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Toyama Grouses.",
-      "zh": "富山市體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Toyama Grouses list Toyama City Gymnasium as a home venue in the B.PREMIER.",
+      "zh": "富山群馬在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "Toyama City Gymnasium is an indoor sporting arena located in Toyama, Japan.",
-      "zh": "館址在富山，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Toyama.",
+      "zh": "館址在富山。"
     }
   }
 }

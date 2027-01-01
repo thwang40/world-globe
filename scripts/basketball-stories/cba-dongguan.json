@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Bank of Dongguan Basketball Center Wikipedia intro",
+      "text": "Bank of Dongguan Basketball Center (https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center)",
       "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
     },
     {
-      "text": "Catalog capacity 16000",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
     },
     {
-      "text": "Guangdong Southern Tigers plays here",
+      "text": "Capacity 16000",
       "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Guangdong Southern Tigers",
       "url": "https://en.wikipedia.org/wiki/Bank_of_Dongguan_Basketball_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Dongguan Basketball Center opened on 31 August 2014.",
-      "zh": "東莞籃球中心為CBA球館，見英文維基條目記載。"
+      "en": "Bank of Dongguan Basketball Center hosts CBA basketball in Dongguan.",
+      "zh": "東莞籃球中心位於東莞，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The building seats about 16000 for basketball.",
-      "zh": "東莞籃球中心館體資訊請以聯盟與球隊官網為準。"
+      "en": "Bank of Dongguan Basketball Center seats about 16,000 for basketball.",
+      "zh": "東莞籃球中心籃球賽事座位約16,000席。"
     },
     "moments": {
-      "en": "Dongguan Basketball Center opened on 31 August 2014.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Bank of Dongguan Basketball Center hosts CBA regular-season games per the league schedule.",
+      "zh": "東莞籃球中心依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Guangdong Southern Tigers.",
-      "zh": "東莞籃球中心主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Guangdong Southern Tigers list Bank of Dongguan Basketball Center as a home venue in the CBA.",
+      "zh": "廣東宏遠在CBA以此為主場。"
     },
     "visiting": {
-      "en": "The Dongguan Basketball Centre (Chinese: 东莞篮球中心), also referred as Bank of Dongguan Basketball Centre (Chinese: 东莞银行篮球中心) for sponsorship reasons, is an indoor arena located in Dongguan, China.",
-      "zh": "館址在東莞，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Dongguan.",
+      "zh": "館址在東莞。"
     }
   }
 }

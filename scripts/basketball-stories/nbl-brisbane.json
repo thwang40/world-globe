@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Brisbane Entertainment Centre venue",
+      "text": "Brisbane Entertainment Centre (https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre)",
       "url": "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
     },
     {
-      "text": "Opened None",
+      "text": "NBL venue",
       "url": "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
     },
     {
-      "text": "Capacity 10500",
+      "text": "Capacity 14500",
       "url": "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Brisbane Entertainment Centre opened in None.",
-      "zh": "布里斯本娛樂中心None年在布里斯本，容量約10500席。"
+      "en": "Brisbane Entertainment Centre hosts NBL basketball in Brisbane.",
+      "zh": "布里斯本娛樂中心位於布里斯本，舉辦NBL賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 10500 for basketball.",
-      "zh": "布里斯本娛樂中心館體資訊請以聯盟與球隊官網為準。"
+      "en": "Brisbane Entertainment Centre seats about 14,500 for basketball.",
+      "zh": "布里斯本娛樂中心籃球賽事座位約14,500席。"
     },
     "moments": {
-      "en": "League games for NBL are played here per published schedules.",
-      "zh": "布里斯本娛樂中心賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Brisbane Entertainment Centre hosts NBL regular-season games per the league schedule.",
+      "zh": "布里斯本娛樂中心依聯盟賽程舉行NBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Brisbane Bullets.",
-      "zh": "布里斯本娛樂中心主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Brisbane Bullets list Brisbane Entertainment Centre as a home venue in the NBL.",
+      "zh": "布里斯本子彈在NBL以此為主場。"
     },
     "visiting": {
-      "en": "Located in Brisbane.",
-      "zh": "布里斯本娛樂中心交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Brisbane.",
+      "zh": "館址在布里斯本。"
     }
   }
 }

@@ -1,46 +1,46 @@
 {
   "stadiumId": "kbl-jamsil",
   "sources": [
-    "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+    "https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium"
   ],
   "claims": [
     {
-      "text": "Jamsil Students' Gymnasium Wikipedia intro",
-      "url": "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+      "text": "Jamsil Students' Gymnasium (https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium)",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium"
     },
     {
-      "text": "Catalog capacity 5400",
-      "url": "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+      "text": "KBL venue",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium"
     },
     {
-      "text": "Seoul Samsung Thunders plays here",
-      "url": "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+      "text": "Capacity 5400",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium"
     },
     {
-      "text": "Seoul SK Knights plays here",
-      "url": "https://en.wikipedia.org/wiki/Jamsil_Students%27_Gymnasium"
+      "text": "Home: Seoul Samsung Thunders",
+      "url": "https://en.wikipedia.org/wiki/Jamsil_Students'_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "The capacity of the arena is 7,500 and was built from November 1972 to December 1976 to host Boxing events at the 1986 Asian Games and 2-years later the same sport on the 1988 Summer Olympics, and wheelchair basketball events at the 1988 Summer Paralympics.",
-      "zh": "蠶室學生體育館為KBL球館，見英文維基條目記載。"
+      "en": "Jamsil Students' Gymnasium hosts KBL basketball in Seoul.",
+      "zh": "蠶室學生體育館位於首爾，舉辦KBL賽事。"
     },
     "architecture": {
-      "en": "The capacity of the arena is 7,500 and was built from November 1972 to December 1976 to host Boxing events at the 1986 Asian Games and 2-years later the same sport on the 1988 Summer Olympics, and wheelchair basketball events at the 1988 Summer Paralympics.",
-      "zh": "蠶室學生體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Jamsil Students' Gymnasium seats about 5,400 for basketball.",
+      "zh": "蠶室學生體育館籃球賽事座位約5,400席。"
     },
     "moments": {
-      "en": "The capacity of the arena is 7,500 and was built from November 1972 to December 1976 to host Boxing events at the 1986 Asian Games and 2-years later the same sport on the 1988 Summer Olympics, and wheelchair basketball events at the 1988 Summer Paralympics.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Jamsil Students' Gymnasium hosts KBL regular-season games per the league schedule.",
+      "zh": "蠶室學生體育館依聯盟賽程舉行KBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Seoul Samsung Thunders, Seoul SK Knights.",
-      "zh": "蠶室學生體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Seoul Samsung Thunders, Seoul SK Knights list Jamsil Students' Gymnasium as a home venue in the KBL.",
+      "zh": "首爾三星雷霆、首爾SK騎士在KBL以此為主場之一。"
     },
     "visiting": {
-      "en": "Jamsil Students' Gymnasium (Korean: 잠실학생체육관) is an indoor sporting arena located in Seoul, South Korea.",
-      "zh": "館址在首爾，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Seoul.",
+      "zh": "館址在首爾。"
     }
   }
 }

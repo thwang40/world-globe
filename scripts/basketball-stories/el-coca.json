@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Coca-Cola Arena venue",
+      "text": "Coca-Cola Arena (https://en.wikipedia.org/wiki/Coca-Cola_Arena)",
       "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Coca-Cola_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Coca-Cola Arena opened in None.",
-      "zh": "可口可樂體育館None年在杜拜，容量約17000席。"
+      "en": "Coca-Cola Arena hosts EuroLeague basketball in Dubai.",
+      "zh": "可口可樂體育館位於杜拜，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 17000 for basketball.",
-      "zh": "可口可樂體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Coca-Cola Arena seats about 17,000 for basketball.",
+      "zh": "可口可樂體育館籃球賽事座位約17,000席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "可口可樂體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Coca-Cola Arena hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "可口可樂體育館依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Dubai Basketball.",
-      "zh": "可口可樂體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Dubai Basketball list Coca-Cola Arena as a home venue in the EuroLeague.",
+      "zh": "杜拜籃球在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Dubai.",
-      "zh": "可口可樂體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Dubai.",
+      "zh": "館址在杜拜。"
     }
   }
 }

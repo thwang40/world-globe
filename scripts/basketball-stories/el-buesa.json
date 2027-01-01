@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Buesa Arena venue",
+      "text": "Buesa Arena (https://en.wikipedia.org/wiki/Buesa_Arena)",
       "url": "https://en.wikipedia.org/wiki/Buesa_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Buesa_Arena"
     },
     {
-      "text": "Capacity 15431",
+      "text": "Capacity 15716",
       "url": "https://en.wikipedia.org/wiki/Buesa_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Buesa Arena opened in None.",
-      "zh": "Buesa ArenaNone年在維多利亞，容量約15431席。"
+      "en": "Buesa Arena hosts EuroLeague basketball in Vitoria-Gasteiz.",
+      "zh": "Buesa Arena位於維多利亞，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 15431 for basketball.",
-      "zh": "Buesa Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "Buesa Arena seats about 15,716 for basketball.",
+      "zh": "Buesa Arena籃球賽事座位約15,716席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "Buesa Arena賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Buesa Arena hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "Buesa Arena依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Baskonia.",
-      "zh": "Buesa Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Baskonia list Buesa Arena as a home venue in the EuroLeague.",
+      "zh": "巴斯克尼亞在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Vitoria-Gasteiz.",
-      "zh": "Buesa Arena交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Vitoria-Gasteiz.",
+      "zh": "館址在維多利亞。"
     }
   }
 }

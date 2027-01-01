@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Binjiang Gymnasium Wikipedia intro",
+      "text": "Binjiang Gymnasium (https://en.wikipedia.org/wiki/Binjiang_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
     },
     {
-      "text": "Catalog capacity 6000",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
     },
     {
-      "text": "Zhejiang Golden Bulls plays here",
+      "text": "Capacity 6000",
       "url": "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Zhejiang Golden Bulls",
       "url": "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Binjiang Gymnasium in Hangzhou hosts CBA basketball; the building is associated with the Binjiang Gymnasium article.",
-      "zh": "濱江體育館為CBA球館，見英文維基條目記載。"
+      "en": "Binjiang Gymnasium hosts CBA basketball in Hangzhou.",
+      "zh": "濱江體育館位於杭州，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The building seats about 6000 for basketball.",
-      "zh": "濱江體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Binjiang Gymnasium seats about 6,000 for basketball.",
+      "zh": "濱江體育館籃球賽事座位約6,000席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Binjiang Gymnasium article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Binjiang Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "濱江體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Zhejiang Golden Bulls.",
-      "zh": "濱江體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Zhejiang Golden Bulls list Binjiang Gymnasium as a home venue in the CBA.",
+      "zh": "浙江金牛在CBA以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Hangzhou; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在杭州，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Hangzhou.",
+      "zh": "館址在杭州。"
     }
   }
 }

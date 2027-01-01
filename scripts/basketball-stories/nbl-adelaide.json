@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Adelaide Entertainment Centre venue",
+      "text": "Adelaide Entertainment Centre (https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre)",
       "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
     },
     {
-      "text": "Opened None",
+      "text": "NBL venue",
       "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
     },
     {
-      "text": "Capacity 10000",
+      "text": "Capacity 12000",
       "url": "https://en.wikipedia.org/wiki/Adelaide_Entertainment_Centre"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Adelaide Entertainment Centre opened in None.",
-      "zh": "阿德雷德娛樂中心None年在阿德雷德，容量約10000席。"
+      "en": "Adelaide Entertainment Centre hosts NBL basketball in Adelaide.",
+      "zh": "阿德雷德娛樂中心位於阿德雷德，舉辦NBL賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 10000 for basketball.",
-      "zh": "阿德雷德娛樂中心館體資訊請以聯盟與球隊官網為準。"
+      "en": "Adelaide Entertainment Centre seats about 12,000 for basketball.",
+      "zh": "阿德雷德娛樂中心籃球賽事座位約12,000席。"
     },
     "moments": {
-      "en": "League games for NBL are played here per published schedules.",
-      "zh": "阿德雷德娛樂中心賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Adelaide Entertainment Centre hosts NBL regular-season games per the league schedule.",
+      "zh": "阿德雷德娛樂中心依聯盟賽程舉行NBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Adelaide 36ers.",
-      "zh": "阿德雷德娛樂中心主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Adelaide 36ers list Adelaide Entertainment Centre as a home venue in the NBL.",
+      "zh": "阿德雷德36人在NBL以此為主場。"
     },
     "visiting": {
-      "en": "Located in Adelaide.",
-      "zh": "阿德雷德娛樂中心交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Adelaide.",
+      "zh": "館址在阿德雷德。"
     }
   }
 }

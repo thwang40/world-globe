@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Fiserv Forum Wikipedia intro",
+      "text": "Fiserv Forum (https://en.wikipedia.org/wiki/Fiserv_Forum)",
       "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
     },
     {
-      "text": "Catalog opened 2018",
+      "text": "Opened 2018",
       "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
     },
     {
-      "text": "Catalog capacity 17341",
+      "text": "Capacity 17341",
       "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
     },
     {
-      "text": "Milwaukee Bucks plays here",
+      "text": "Home: Milwaukee Bucks",
       "url": "https://en.wikipedia.org/wiki/Fiserv_Forum"
     }
   ],
   "sections": {
     "history": {
-      "en": "Construction began in 2016, with the arena officially opening its doors in 2018.",
-      "zh": "Fiserv Forum2018年啟用，舉辦NBA賽事。"
+      "en": "Fiserv Forum opened in 2018 in Milwaukee.",
+      "zh": "Fiserv Forum2018年在密爾瓦基啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 17341 for basketball.",
-      "zh": "Fiserv Forum館體資訊請以聯盟與球隊官網為準。"
+      "en": "Fiserv Forum seats about 17,341 for basketball.",
+      "zh": "Fiserv Forum籃球賽事座位約17,341席。"
     },
     "moments": {
-      "en": "It is the home of the Milwaukee Bucks of the National Basketball Association (NBA) and the Marquette Golden Eagles men's basketball team of Marquette University.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Fiserv Forum hosts NBA regular-season games per the league schedule.",
+      "zh": "Fiserv Forum依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Milwaukee Bucks.",
-      "zh": "Fiserv Forum主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Milwaukee Bucks list Fiserv Forum as a home venue in the NBA.",
+      "zh": "密爾瓦基公鹿在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Fiserv Forum (; stylized as fiserv.forum) is a multi-purpose arena located in downtown Milwaukee, Wisconsin.",
-      "zh": "館址在密爾瓦基，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Milwaukee.",
+      "zh": "館址在密爾瓦基。"
     }
   }
 }

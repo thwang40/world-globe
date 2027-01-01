@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "LaLa arena TOKYO-BAY Wikipedia intro",
+      "text": "LaLa arena TOKYO-BAY (https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY)",
       "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
     },
     {
-      "text": "Catalog capacity 11000",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
     },
     {
-      "text": "Chiba Jets plays here",
+      "text": "Capacity 11000",
       "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Chiba Jets",
       "url": "https://en.wikipedia.org/wiki/LaLa_arena_TOKYO-BAY"
     }
   ],
   "sections": {
     "history": {
-      "en": "LaLa arena TOKYO-BAY in Funabashi hosts B.PREMIER basketball; the building is associated with the LaLa arena TOKYO-BAY article.",
-      "zh": "LaLa arena TOKYO-BAY為B.PREMIER球館，見英文維基條目記載。"
+      "en": "LaLa arena TOKYO-BAY hosts B.PREMIER basketball in Funabashi.",
+      "zh": "LaLa arena TOKYO-BAY位於船橋，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 11000 for basketball.",
-      "zh": "LaLa arena TOKYO-BAY館體資訊請以聯盟與球隊官網為準。"
+      "en": "LaLa arena TOKYO-BAY seats about 11,000 for basketball.",
+      "zh": "LaLa arena TOKYO-BAY籃球賽事座位約11,000席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the LaLa arena TOKYO-BAY article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "LaLa arena TOKYO-BAY hosts B.League regular-season games per the league schedule.",
+      "zh": "LaLa arena TOKYO-BAY依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Chiba Jets.",
-      "zh": "LaLa arena TOKYO-BAY主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Chiba Jets list LaLa arena TOKYO-BAY as a home venue in the B.PREMIER.",
+      "zh": "千葉噴射機在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Funabashi; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在船橋，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Funabashi.",
+      "zh": "館址在船橋。"
     }
   }
 }

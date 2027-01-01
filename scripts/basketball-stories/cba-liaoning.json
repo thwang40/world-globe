@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Liaoning Gymnasium venue",
+      "text": "Liaoning Gymnasium (https://en.wikipedia.org/wiki/Liaoning_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
     },
     {
-      "text": "Opened None",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Liaoning_Gymnasium"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Liaoning Gymnasium opened in None.",
-      "zh": "遼寧體育館None年在瀋陽，容量約12000席。"
+      "en": "Liaoning Gymnasium hosts CBA basketball in Shenyang.",
+      "zh": "遼寧體育館位於瀋陽，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 12000 for basketball.",
-      "zh": "遼寧體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Liaoning Gymnasium seats about 12,000 for basketball.",
+      "zh": "遼寧體育館籃球賽事座位約12,000席。"
     },
     "moments": {
-      "en": "League games for CBA are played here per published schedules.",
-      "zh": "遼寧體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Liaoning Gymnasium hosts CBA regular-season games per the league schedule.",
+      "zh": "遼寧體育館依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Liaoning Flying Leopards.",
-      "zh": "遼寧體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Liaoning Flying Leopards list Liaoning Gymnasium as a home venue in the CBA.",
+      "zh": "遼寧飛豹在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Shenyang.",
-      "zh": "遼寧體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Shenyang.",
+      "zh": "館址在瀋陽。"
     }
   }
 }

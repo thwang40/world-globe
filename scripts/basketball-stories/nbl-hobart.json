@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "Derwent Entertainment Centre venue",
+      "text": "Derwent Entertainment Centre (https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre)",
       "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
     },
     {
-      "text": "Opened None",
+      "text": "NBL venue",
       "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
     },
     {
-      "text": "Capacity 4340",
+      "text": "Capacity 7500",
       "url": "https://en.wikipedia.org/wiki/Derwent_Entertainment_Centre"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Derwent Entertainment Centre opened in None.",
-      "zh": "德文特娛樂中心None年在荷巴特，容量約4340席。"
+      "en": "Derwent Entertainment Centre hosts NBL basketball in Hobart.",
+      "zh": "德文特娛樂中心位於荷巴特，舉辦NBL賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 4340 for basketball.",
-      "zh": "德文特娛樂中心館體資訊請以聯盟與球隊官網為準。"
+      "en": "Derwent Entertainment Centre seats about 7,500 for basketball.",
+      "zh": "德文特娛樂中心籃球賽事座位約7,500席。"
     },
     "moments": {
-      "en": "League games for NBL are played here per published schedules.",
-      "zh": "德文特娛樂中心賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Derwent Entertainment Centre hosts NBL regular-season games per the league schedule.",
+      "zh": "德文特娛樂中心依聯盟賽程舉行NBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Tasmania JackJumpers.",
-      "zh": "德文特娛樂中心主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Tasmania JackJumpers list Derwent Entertainment Centre as a home venue in the NBL.",
+      "zh": "塔斯馬尼亞跳跳虎在NBL以此為主場。"
     },
     "visiting": {
-      "en": "Located in Hobart.",
-      "zh": "德文特娛樂中心交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Hobart.",
+      "zh": "館址在荷巴特。"
     }
   }
 }

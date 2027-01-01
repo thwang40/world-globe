@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Jinqiang International Event Center Wikipedia intro",
+      "text": "Jinqiang International Event Center (https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center)",
       "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
     },
     {
-      "text": "Catalog capacity 18000",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
     },
     {
-      "text": "Sichuan Blue Whales plays here",
+      "text": "Capacity 15000",
       "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Sichuan Blue Whales",
       "url": "https://en.wikipedia.org/wiki/Jinqiang_International_Event_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "The arena opened in 2023 and is considered one of China's most modern and well-equipped arenas.",
-      "zh": "金強國際賽事中心為CBA球館，見英文維基條目記載。"
+      "en": "Jinqiang International Event Center hosts CBA basketball in Chengdu.",
+      "zh": "金強國際賽事中心位於成都，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The Jinqiang International Event Center (Chinese: 金强国际赛事中心) is a 15,000-seat multi-purpose arena in Chengdu, Sichuan, China.",
-      "zh": "金強國際賽事中心館體資訊請以聯盟與球隊官網為準。"
+      "en": "Jinqiang International Event Center seats about 15,000 for basketball.",
+      "zh": "金強國際賽事中心籃球賽事座位約15,000席。"
     },
     "moments": {
-      "en": "The arena opened in 2023 and is considered one of China's most modern and well-equipped arenas.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Jinqiang International Event Center hosts CBA regular-season games per the league schedule.",
+      "zh": "金強國際賽事中心依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Sichuan Blue Whales.",
-      "zh": "金強國際賽事中心主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Sichuan Blue Whales list Jinqiang International Event Center as a home venue in the CBA.",
+      "zh": "四川鯨魚在CBA以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Chengdu; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在成都，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Chengdu.",
+      "zh": "館址在成都。"
     }
   }
 }

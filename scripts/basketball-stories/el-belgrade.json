@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Belgrade Arena Wikipedia intro",
+      "text": "Belgrade Arena (https://en.wikipedia.org/wiki/Belgrade_Arena)",
       "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
     },
     {
-      "text": "Catalog capacity 18386",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
     },
     {
-      "text": "Crvena zvezda plays here",
+      "text": "Capacity 18386",
       "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
     },
     {
-      "text": "Partizan plays here",
+      "text": "Home: Crvena zvezda",
       "url": "https://en.wikipedia.org/wiki/Belgrade_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "Belgrade Arena in Belgrade hosts EuroLeague basketball; the building is associated with the Belgrade Arena article.",
-      "zh": "貝爾格勒球館為EuroLeague球館，見英文維基條目記載。"
+      "en": "Belgrade Arena hosts EuroLeague basketball in Belgrade.",
+      "zh": "貝爾格勒球館位於貝爾格勒，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena's capacity stands at 18,386.",
-      "zh": "貝爾格勒球館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Belgrade Arena seats about 18,386 for basketball.",
+      "zh": "貝爾格勒球館籃球賽事座位約18,386席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Belgrade Arena article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Belgrade Arena hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "貝爾格勒球館依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Crvena zvezda, Partizan.",
-      "zh": "貝爾格勒球館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Crvena zvezda, Partizan list Belgrade Arena as a home venue in the EuroLeague.",
+      "zh": "紅星、游擊隊在EuroLeague以此為主場之一。"
     },
     "visiting": {
-      "en": "The Belgrade Arena (Serbian: Београдска арена / Beogradska arena) is a multi-purpose indoor arena located in Belgrade, Serbia.",
-      "zh": "館址在貝爾格勒，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Belgrade.",
+      "zh": "館址在貝爾格勒。"
     }
   }
 }

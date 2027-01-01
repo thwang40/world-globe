@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "PhilSports Arena venue",
+      "text": "PhilSports Arena (https://en.wikipedia.org/wiki/PhilSports_Arena)",
       "url": "https://en.wikipedia.org/wiki/PhilSports_Arena"
     },
     {
-      "text": "Opened 1980",
+      "text": "Opened 1985",
       "url": "https://en.wikipedia.org/wiki/PhilSports_Arena"
     },
     {
-      "text": "Capacity 25000",
+      "text": "Capacity 10000",
       "url": "https://en.wikipedia.org/wiki/PhilSports_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "PhilSports Arena opened in 1980.",
-      "zh": "菲體體育館1980年在帕西格，容量約25000席。"
+      "en": "PhilSports Arena opened in 1985 in Pasig.",
+      "zh": "菲體體育館1985年在帕西格啟用，為PBA比賽場地。"
     },
     "architecture": {
-      "en": "The arena seats about 25000 for basketball.",
-      "zh": "菲體體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "PhilSports Arena seats about 10,000 for basketball.",
+      "zh": "菲體體育館籃球賽事座位約10,000席。"
     },
     "moments": {
-      "en": "League games for PBA are played here per published schedules.",
-      "zh": "菲體體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "PhilSports Arena hosts PBA regular-season games per the league schedule.",
+      "zh": "菲體體育館依聯盟賽程舉行PBA例行賽。"
     },
     "homeTeam": {
-      "en": "PBA tenants.",
-      "zh": "菲體體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "PBA clubs host games here per the league calendar.",
+      "zh": "PBA球隊依賽程在此比賽。"
     },
     "visiting": {
-      "en": "Located in Pasig.",
-      "zh": "菲體體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Pasig.",
+      "zh": "館址在帕西格。"
     }
   }
 }

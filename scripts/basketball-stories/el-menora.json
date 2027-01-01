@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Menora Mivtachim Arena Wikipedia intro",
+      "text": "Menora Mivtachim Arena (https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena)",
       "url": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
     },
     {
-      "text": "Catalog capacity 10383",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
     },
     {
-      "text": "Hapoel Tel Aviv plays here",
+      "text": "Capacity 10383",
       "url": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
     },
     {
-      "text": "Maccabi Tel Aviv plays here",
+      "text": "Home: Hapoel Tel Aviv",
       "url": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
     }
   ],
   "sections": {
     "history": {
-      "en": "On 1 January 2015, the arena changed its name to Menora Mivtachim Arena.",
-      "zh": "梅諾拉體育館為EuroLeague球館，見英文維基條目記載。"
+      "en": "Menora Mivtachim Arena hosts EuroLeague basketball in Tel Aviv.",
+      "zh": "梅諾拉體育館位於特拉維夫，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The building seats about 10383 for basketball.",
-      "zh": "梅諾拉體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Menora Mivtachim Arena seats about 10,383 for basketball.",
+      "zh": "梅諾拉體育館籃球賽事座位約10,383席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Menora Mivtachim Arena article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Menora Mivtachim Arena hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "梅諾拉體育館依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Hapoel Tel Aviv, Maccabi Tel Aviv.",
-      "zh": "主場球隊：特拉維夫哈波爾、特拉維夫馬卡比。"
+      "en": "Hapoel Tel Aviv, Maccabi Tel Aviv list Menora Mivtachim Arena as a home venue in the EuroLeague.",
+      "zh": "特拉維夫哈波爾、特拉維夫馬卡比在EuroLeague以此為主場之一。"
     },
     "visiting": {
-      "en": "Yad Eliyahu Arena (Hebrew: היכל יד אליהו), known as the Menora Mivtachim Arena (Hebrew: היכל מנורה מבטחים) and formerly as the Nokia Arena (Hebrew: היכל נוקיה) for commercial reasons, is a large multi-purpose sports indoor arena located in southeastern Tel Aviv, Israel.",
-      "zh": "館址在特拉維夫，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Tel Aviv.",
+      "zh": "館址在特拉維夫。"
     }
   }
 }

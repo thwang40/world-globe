@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Footprint Center Wikipedia intro",
+      "text": "Footprint Center (https://en.wikipedia.org/wiki/Footprint_Center)",
       "url": "https://en.wikipedia.org/wiki/Footprint_Center"
     },
     {
-      "text": "Catalog opened 1992",
+      "text": "Opened 1992",
       "url": "https://en.wikipedia.org/wiki/Footprint_Center"
     },
     {
-      "text": "Catalog capacity 17071",
+      "text": "Capacity 19023",
       "url": "https://en.wikipedia.org/wiki/Footprint_Center"
     },
     {
-      "text": "Phoenix Suns plays here",
+      "text": "Home: Phoenix Suns",
       "url": "https://en.wikipedia.org/wiki/Footprint_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Footprint Center in Phoenix hosts NBA basketball; the building is associated with the Footprint Center article.",
-      "zh": "Mortgage Matchup Center1992年啟用，舉辦NBA賽事。"
+      "en": "Footprint Center opened in 1992 in Phoenix.",
+      "zh": "Mortgage Matchup Center1992年在鳳凰城啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 17071 for basketball.",
-      "zh": "Mortgage Matchup Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Footprint Center seats about 19,023 for basketball.",
+      "zh": "Mortgage Matchup Center籃球賽事座位約19,023席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Footprint Center article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Footprint Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Mortgage Matchup Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Phoenix Suns.",
-      "zh": "Mortgage Matchup Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Phoenix Suns list Footprint Center as a home venue in the NBA.",
+      "zh": "鳳凰城太陽在NBA以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Phoenix; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在鳳凰城，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Phoenix.",
+      "zh": "館址在鳳凰城。"
     }
   }
 }

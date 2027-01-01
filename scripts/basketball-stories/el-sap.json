@@ -5,15 +5,15 @@
   ],
   "claims": [
     {
-      "text": "SAP Garden venue",
+      "text": "SAP Garden (https://en.wikipedia.org/wiki/SAP_Garden)",
       "url": "https://en.wikipedia.org/wiki/SAP_Garden"
     },
     {
-      "text": "Opened None",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/SAP_Garden"
     },
     {
-      "text": "Capacity 11500",
+      "text": "Capacity 12500",
       "url": "https://en.wikipedia.org/wiki/SAP_Garden"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "SAP Garden opened in None.",
-      "zh": "SAP GardenNone年在慕尼黑，容量約11500席。"
+      "en": "SAP Garden hosts EuroLeague basketball in Munich.",
+      "zh": "SAP Garden位於慕尼黑，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 11500 for basketball.",
-      "zh": "SAP Garden館體資訊請以聯盟與球隊官網為準。"
+      "en": "SAP Garden seats about 12,500 for basketball.",
+      "zh": "SAP Garden籃球賽事座位約12,500席。"
     },
     "moments": {
-      "en": "League games for EuroLeague are played here per published schedules.",
-      "zh": "SAP Garden賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "SAP Garden hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "SAP Garden依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: FC Bayern Munich.",
-      "zh": "SAP Garden主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "FC Bayern Munich list SAP Garden as a home venue in the EuroLeague.",
+      "zh": "拜仁慕尼黑在EuroLeague以此為主場。"
     },
     "visiting": {
-      "en": "Located in Munich.",
-      "zh": "SAP Garden交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Munich.",
+      "zh": "館址在慕尼黑。"
     }
   }
 }

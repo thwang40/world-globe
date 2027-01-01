@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "Urumqi Olympic Sports Center venue",
+      "text": "Urumqi Olympic Sports Center (https://en.wikipedia.org/wiki/Urumqi_Olympic_Sports_Center)",
       "url": "https://en.wikipedia.org/wiki/Urumqi_Olympic_Sports_Center"
     },
     {
-      "text": "Opened None",
+      "text": "CBA venue",
       "url": "https://en.wikipedia.org/wiki/Urumqi_Olympic_Sports_Center"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Urumqi Olympic Sports Center opened in None.",
-      "zh": "烏魯木齊奧體None年在烏魯木齊，容量約12000席。"
+      "en": "Urumqi Olympic Sports Center hosts CBA basketball in Ürümqi.",
+      "zh": "烏魯木齊奧體位於烏魯木齊，舉辦CBA賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 12000 for basketball.",
-      "zh": "烏魯木齊奧體館體資訊請以聯盟與球隊官網為準。"
+      "en": "Urumqi Olympic Sports Center seats about 12,000 for basketball.",
+      "zh": "烏魯木齊奧體籃球賽事座位約12,000席。"
     },
     "moments": {
-      "en": "League games for CBA are played here per published schedules.",
-      "zh": "烏魯木齊奧體賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Urumqi Olympic Sports Center hosts CBA regular-season games per the league schedule.",
+      "zh": "烏魯木齊奧體依聯盟賽程舉行CBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Xinjiang Flying Tigers.",
-      "zh": "烏魯木齊奧體主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Xinjiang Flying Tigers list Urumqi Olympic Sports Center as a home venue in the CBA.",
+      "zh": "新疆飛虎在CBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Ürümqi.",
-      "zh": "烏魯木齊奧體交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Ürümqi.",
+      "zh": "館址在烏魯木齊。"
     }
   }
 }

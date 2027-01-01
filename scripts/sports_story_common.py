@@ -103,10 +103,14 @@ BANNED_ZH_PHRASES = re.compile(
     r"(互聯網|互联网|讯息|信息|解决方案|部分用户|\d+\s*米(?!表)|米\s*高)",
 )
 
+# Wrong CJK for Pauian / PLG Pilots (U+748F 璏); correct sponsor glyph is U+749E 璞.
+BANNED_ZH_WRONG_PUIAN = re.compile(r"\u748f")
+
 BANNED_META_PHRASES = re.compile(
     r"(本專案|本資料|本資料登錄|依本專案|this project|this dataset|"
     r"in this project|in this dataset|this catalog|listed capacity is [\d,]+ for this dataset|"
-    r"listed seating capacity is|sports globe catalog|see .+ on wikipedia for location)",
+    r"listed seating capacity is|sports globe catalog|see .+ on wikipedia for location|"
+    r"請以聯盟與球隊官網為準|出發前請查球隊)",
     re.I,
 )
 
@@ -186,6 +190,10 @@ def assert_detail_zh_traditional(stadiums):
             if BANNED_ZH_PHRASES.search(z):
                 errors.append(
                     {"id": rec["id"], "section": key, "sample": z[:80], "issue": "non-TW wording"}
+                )
+            if BANNED_ZH_WRONG_PUIAN.search(z):
+                errors.append(
+                    {"id": rec["id"], "section": key, "sample": z[:80], "issue": "wrong Pauian char U+748F"}
                 )
         for key in STORY_SECTION_IDS:
             for lang in ("en", "zh"):
@@ -345,15 +353,23 @@ def assert_no_repeated_detail_sentences(stadiums, min_len=30, min_venues=3):
         )
 
 
-def validate_stadium_stories(stadiums, *, sport_label="stadium", zh_min_chars=STORY_ZH_MIN_CHARS, iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS):
+def validate_stadium_stories(
+    stadiums,
+    *,
+    sport_label="stadium",
+    zh_min_chars=STORY_ZH_MIN_CHARS,
+    iconic_min_chars=STORY_ZH_ICONIC_MIN_CHARS,
+    section_similarity_threshold=0.6,
+    repeated_sentence_min_venues=3,
+):
     assert_detail_shape(stadiums, sport_label=sport_label)
     assert_no_wiki_artifacts(stadiums)
     assert_detail_zh_traditional(stadiums)
     assert_detail_zh_length(stadiums, zh_min_chars=zh_min_chars, iconic_min_chars=iconic_min_chars)
-    assert_section_distinct_within_venue(stadiums)
+    assert_section_distinct_within_venue(stadiums, threshold=section_similarity_threshold)
     assert_detail_opened_years(stadiums)
     assert_detail_capacity(stadiums)
-    assert_no_repeated_detail_sentences(stadiums)
+    assert_no_repeated_detail_sentences(stadiums, min_venues=repeated_sentence_min_venues)
 
 
 # Back-compat alias

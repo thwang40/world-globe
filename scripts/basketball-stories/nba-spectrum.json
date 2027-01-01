@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Spectrum Center Wikipedia intro",
+      "text": "Spectrum Center (https://en.wikipedia.org/wiki/Spectrum_Center)",
       "url": "https://en.wikipedia.org/wiki/Spectrum_Center"
     },
     {
-      "text": "Catalog opened 2005",
+      "text": "Opened 2005",
       "url": "https://en.wikipedia.org/wiki/Spectrum_Center"
     },
     {
-      "text": "Catalog capacity 19077",
+      "text": "Capacity 19077",
       "url": "https://en.wikipedia.org/wiki/Spectrum_Center"
     },
     {
-      "text": "Charlotte Hornets plays here",
+      "text": "Home: Charlotte Hornets",
       "url": "https://en.wikipedia.org/wiki/Spectrum_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Spectrum Center in Charlotte hosts NBA basketball; the building is associated with the Spectrum Center article.",
-      "zh": "Spectrum Center2005年啟用，舉辦NBA賽事。"
+      "en": "Spectrum Center opened in 2005 in Charlotte.",
+      "zh": "Spectrum Center2005年在夏洛特啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The arena seats 19,444 for NBA games, but can be expanded to 20,200 for college basketball games.",
-      "zh": "Spectrum Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Spectrum Center seats about 19,077 for basketball.",
+      "zh": "Spectrum Center籃球賽事座位約19,077席。"
     },
     "moments": {
-      "en": "Located in Uptown, it is owned by the city of Charlotte and operated by its only current tenant, the Charlotte Hornets of the National Basketball Association (NBA).",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Spectrum Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Spectrum Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Charlotte Hornets.",
-      "zh": "Spectrum Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Charlotte Hornets list Spectrum Center as a home venue in the NBA.",
+      "zh": "夏洛特黃蜂在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Located in Uptown, it is owned by the city of Charlotte and operated by its only current tenant, the Charlotte Hornets of the National Basketball Association (NBA).",
-      "zh": "館址在夏洛特，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Charlotte.",
+      "zh": "館址在夏洛特。"
     }
   }
 }

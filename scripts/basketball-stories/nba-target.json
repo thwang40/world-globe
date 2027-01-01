@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Target Center Wikipedia intro",
+      "text": "Target Center (https://en.wikipedia.org/wiki/Target_Center)",
       "url": "https://en.wikipedia.org/wiki/Target_Center"
     },
     {
-      "text": "Catalog opened 1990",
+      "text": "Opened 1990",
       "url": "https://en.wikipedia.org/wiki/Target_Center"
     },
     {
-      "text": "Catalog capacity 18024",
+      "text": "Capacity 19356",
       "url": "https://en.wikipedia.org/wiki/Target_Center"
     },
     {
-      "text": "Minnesota Timberwolves plays here",
+      "text": "Home: Minnesota Timberwolves",
       "url": "https://en.wikipedia.org/wiki/Target_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Target Center is a multi-purpose arena located in Minneapolis, Minnesota, United States, that opened in 1990.",
-      "zh": "Target Center1990年啟用，舉辦NBA賽事。"
+      "en": "Target Center opened in 1990 in Minneapolis.",
+      "zh": "Target Center1990年在明尼亞波利斯啟用，為NBA比賽場地。"
     },
     "architecture": {
-      "en": "The building seats about 18024 for basketball.",
-      "zh": "Target Center館體資訊請以聯盟與球隊官網為準。"
+      "en": "Target Center seats about 19,356 for basketball.",
+      "zh": "Target Center籃球賽事座位約19,356席。"
     },
     "moments": {
-      "en": "Target Center is a multi-purpose arena located in Minneapolis, Minnesota, United States, that opened in 1990.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Target Center hosts NBA regular-season games per the league schedule.",
+      "zh": "Target Center依聯盟賽程舉行NBA例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Minnesota Timberwolves.",
-      "zh": "Target Center主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Minnesota Timberwolves list Target Center as a home venue in the NBA.",
+      "zh": "明尼蘇達灰狼在NBA以此為主場。"
     },
     "visiting": {
-      "en": "Target Center is a multi-purpose arena located in Minneapolis, Minnesota, United States, that opened in 1990.",
-      "zh": "館址在明尼亞波利斯，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Minneapolis.",
+      "zh": "館址在明尼亞波利斯。"
     }
   }
 }

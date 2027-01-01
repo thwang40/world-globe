@@ -5,11 +5,11 @@
   ],
   "claims": [
     {
-      "text": "RAC Arena venue",
+      "text": "RAC Arena (https://en.wikipedia.org/wiki/RAC_Arena)",
       "url": "https://en.wikipedia.org/wiki/RAC_Arena"
     },
     {
-      "text": "Opened None",
+      "text": "NBL venue",
       "url": "https://en.wikipedia.org/wiki/RAC_Arena"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "RAC Arena opened in None.",
-      "zh": "RAC ArenaNone年在伯斯，容量約15500席。"
+      "en": "RAC Arena hosts NBL basketball in Perth.",
+      "zh": "RAC Arena位於伯斯，舉辦NBL賽事。"
     },
     "architecture": {
-      "en": "The arena seats about 15500 for basketball.",
-      "zh": "RAC Arena館體資訊請以聯盟與球隊官網為準。"
+      "en": "RAC Arena seats about 15,500 for basketball.",
+      "zh": "RAC Arena籃球賽事座位約15,500席。"
     },
     "moments": {
-      "en": "League games for NBL are played here per published schedules.",
-      "zh": "RAC Arena賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "RAC Arena hosts NBL regular-season games per the league schedule.",
+      "zh": "RAC Arena依聯盟賽程舉行NBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home club: Perth Wildcats.",
-      "zh": "RAC Arena主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Perth Wildcats list RAC Arena as a home venue in the NBL.",
+      "zh": "伯斯野貓在NBL以此為主場。"
     },
     "visiting": {
-      "en": "Located in Perth.",
-      "zh": "RAC Arena交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Perth.",
+      "zh": "館址在伯斯。"
     }
   }
 }

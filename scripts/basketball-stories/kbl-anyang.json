@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Anyang Gymnasium Wikipedia intro",
+      "text": "Anyang Gymnasium (https://en.wikipedia.org/wiki/Anyang_Gymnasium)",
       "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
     },
     {
-      "text": "Catalog capacity 6690",
+      "text": "KBL venue",
       "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
     },
     {
-      "text": "Anyang Jung Kwan Jang Red Boosters plays here",
+      "text": "Capacity 6690",
       "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: Anyang Jung Kwan Jang Red Boosters",
       "url": "https://en.wikipedia.org/wiki/Anyang_Gymnasium"
     }
   ],
   "sections": {
     "history": {
-      "en": "Anyang Gymnasium in Anyang hosts KBL basketball; the building is associated with the Anyang Gymnasium article.",
-      "zh": "安養體育館為KBL球館，見英文維基條目記載。"
+      "en": "Anyang Gymnasium hosts KBL basketball in Anyang.",
+      "zh": "安養體育館位於安養，舉辦KBL賽事。"
     },
     "architecture": {
-      "en": "The building seats about 6690 for basketball.",
-      "zh": "安養體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Anyang Gymnasium seats about 6,690 for basketball.",
+      "zh": "安養體育館籃球賽事座位約6,690席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Anyang Gymnasium article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Anyang Gymnasium hosts KBL regular-season games per the league schedule.",
+      "zh": "安養體育館依聯盟賽程舉行KBL例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Anyang Jung Kwan Jang Red Boosters.",
-      "zh": "安養體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Anyang Jung Kwan Jang Red Boosters list Anyang Gymnasium as a home venue in the KBL.",
+      "zh": "安養正官庄在KBL以此為主場。"
     },
     "visiting": {
-      "en": "The arena stands in Anyang; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在安養，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Anyang.",
+      "zh": "館址在安養。"
     }
   }
 }

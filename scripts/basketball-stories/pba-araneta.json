@@ -5,7 +5,7 @@
   ],
   "claims": [
     {
-      "text": "Smart Araneta Coliseum venue",
+      "text": "Smart Araneta Coliseum (https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum)",
       "url": "https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum"
     },
     {
@@ -13,7 +13,7 @@
       "url": "https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum"
     },
     {
-      "text": "Capacity 25000",
+      "text": "Capacity 22000",
       "url": "https://en.wikipedia.org/wiki/Smart_Araneta_Coliseum"
     },
     {
@@ -23,24 +23,24 @@
   ],
   "sections": {
     "history": {
-      "en": "Smart Araneta Coliseum opened in 1960.",
-      "zh": "亞利亞達體育館1960年在奎松市，容量約25000席。"
+      "en": "Smart Araneta Coliseum opened in 1960 in Quezon City.",
+      "zh": "亞利亞達體育館1960年在奎松市啟用，為PBA比賽場地。"
     },
     "architecture": {
-      "en": "The arena seats about 25000 for basketball.",
-      "zh": "亞利亞達體育館館體資訊請以聯盟與球隊官網為準。"
+      "en": "Smart Araneta Coliseum seats about 22,000 for basketball.",
+      "zh": "亞利亞達體育館籃球賽事座位約22,000席。"
     },
     "moments": {
-      "en": "League games for PBA are played here per published schedules.",
-      "zh": "亞利亞達體育館賽事檔期資訊請以聯盟與球隊官網為準。"
+      "en": "Smart Araneta Coliseum hosts PBA regular-season games per the league schedule.",
+      "zh": "亞利亞達體育館依聯盟賽程舉行PBA例行賽。"
     },
     "homeTeam": {
-      "en": "PBA tenants.",
-      "zh": "亞利亞達體育館主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "PBA clubs host games here per the league calendar.",
+      "zh": "PBA球隊依賽程在此比賽。"
     },
     "visiting": {
-      "en": "Located in Quezon City.",
-      "zh": "亞利亞達體育館交通資訊請以聯盟與球隊官網為準。"
+      "en": "The building is in Quezon City.",
+      "zh": "館址在奎松市。"
     }
   }
 }

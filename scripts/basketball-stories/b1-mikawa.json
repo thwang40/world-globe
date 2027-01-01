@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Wing Arena Kariya Wikipedia intro",
+      "text": "Wing Arena Kariya (https://en.wikipedia.org/wiki/Wing_Arena_Kariya)",
       "url": "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
     },
     {
-      "text": "Catalog capacity 2376",
+      "text": "B.PREMIER venue",
       "url": "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
     },
     {
-      "text": "SeaHorses Mikawa plays here",
+      "text": "Capacity 2376",
       "url": "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
     },
     {
-      "text": "Venue fact line 4",
+      "text": "Home: SeaHorses Mikawa",
       "url": "https://en.wikipedia.org/wiki/Wing_Arena_Kariya"
     }
   ],
   "sections": {
     "history": {
-      "en": "Wing Arena Kariya in Kariya hosts B.PREMIER basketball; the building is associated with the Wing Arena Kariya article.",
-      "zh": "Wing Arena Kariya為B.PREMIER球館，見英文維基條目記載。"
+      "en": "Wing Arena Kariya hosts B.PREMIER basketball in Kariya.",
+      "zh": "Wing Arena Kariya位於刈谷，舉辦B.PREMIER賽事。"
     },
     "architecture": {
-      "en": "The building seats about 2376 for basketball.",
-      "zh": "Wing Arena Kariya館體資訊請以聯盟與球隊官網為準。"
+      "en": "Wing Arena Kariya seats about 2,376 for basketball.",
+      "zh": "Wing Arena Kariya籃球賽事座位約2,376席。"
     },
     "moments": {
-      "en": "The venue has hosted major basketball events cited in the Wing Arena Kariya article.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Wing Arena Kariya hosts B.League regular-season games per the league schedule.",
+      "zh": "Wing Arena Kariya依聯盟賽程舉行B.League例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): SeaHorses Mikawa.",
-      "zh": "Wing Arena Kariya主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "SeaHorses Mikawa list Wing Arena Kariya as a home venue in the B.PREMIER.",
+      "zh": "三河海馬在B.PREMIER以此為主場。"
     },
     "visiting": {
-      "en": "It is located in Kariya City General Athletic Park.",
-      "zh": "館址在刈谷，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Kariya.",
+      "zh": "館址在刈谷。"
     }
   }
 }

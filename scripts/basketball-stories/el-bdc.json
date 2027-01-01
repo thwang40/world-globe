@@ -5,42 +5,42 @@
   ],
   "claims": [
     {
-      "text": "Basketball Development Center Wikipedia intro",
+      "text": "Basketball Development Center (https://en.wikipedia.org/wiki/Basketball_Development_Center)",
       "url": "https://en.wikipedia.org/wiki/Basketball_Development_Center"
     },
     {
-      "text": "Catalog capacity 10000",
+      "text": "EuroLeague venue",
       "url": "https://en.wikipedia.org/wiki/Basketball_Development_Center"
     },
     {
-      "text": "Anadolu Efes plays here",
+      "text": "Capacity 10000",
       "url": "https://en.wikipedia.org/wiki/Basketball_Development_Center"
     },
     {
-      "text": "Beşiktaş Fuzul plays here",
+      "text": "Home: Anadolu Efes",
       "url": "https://en.wikipedia.org/wiki/Basketball_Development_Center"
     }
   ],
   "sections": {
     "history": {
-      "en": "Basketball Development Center (Turkish: Basketbol Gelişim Merkezi), also known as Turkcell Basketball Development Center for sponsorship reasons, is a sport complex for basketball in Istanbul, Turkey opened in 2024.",
-      "zh": "籃球發展中心為EuroLeague球館，見英文維基條目記載。"
+      "en": "Basketball Development Center hosts EuroLeague basketball in Istanbul.",
+      "zh": "籃球發展中心位於伊斯坦堡，舉辦EuroLeague賽事。"
     },
     "architecture": {
-      "en": "The building seats about 10000 for basketball.",
-      "zh": "籃球發展中心館體資訊請以聯盟與球隊官網為準。"
+      "en": "Basketball Development Center seats about 10,000 for basketball.",
+      "zh": "籃球發展中心籃球賽事座位約10,000席。"
     },
     "moments": {
-      "en": "Basketball Development Center (Turkish: Basketbol Gelişim Merkezi), also known as Turkcell Basketball Development Center for sponsorship reasons, is a sport complex for basketball in Istanbul, Turkey opened in 2024.",
-      "zh": "重大籃球賽事見英文維基條目所載年份與賽事名稱。"
+      "en": "Basketball Development Center hosts EuroLeague regular-season games per the league schedule.",
+      "zh": "籃球發展中心依聯盟賽程舉行EuroLeague例行賽。"
     },
     "homeTeam": {
-      "en": "Home team(s): Anadolu Efes, Beşiktaş Fuzul.",
-      "zh": "籃球發展中心主場賽事資訊請以聯盟與球隊官網為準。"
+      "en": "Anadolu Efes, Beşiktaş Fuzul list Basketball Development Center as a home venue in the EuroLeague.",
+      "zh": "安納多盧艾菲斯、貝西克塔斯在EuroLeague以此為主場之一。"
     },
     "visiting": {
-      "en": "The arena stands in Istanbul; confirm stations on the venue's English Wikipedia entry.",
-      "zh": "館址在伊斯坦堡，站名與轉乘請核對英文維基條目與官方公告。出發前請查球隊或場館交通公告。"
+      "en": "The building is in Istanbul.",
+      "zh": "館址在伊斯坦堡。"
     }
   }
 }
