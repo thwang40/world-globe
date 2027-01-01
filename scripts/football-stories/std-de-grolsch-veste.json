@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-de-grolsch-veste",
+  "sources": [
+    "https://en.wikipedia.org/wiki/De_Grolsch_Veste"
+  ],
+  "claims": [
+    {
+      "text": "FC Twente’s home opened in 1998 beside the University of Twente, replacing the old Diekman Stadion.",
+      "url": "https://en.wikipedia.org/wiki/De_Grolsch_Veste"
+    },
+    {
+      "text": "It was called Arke Stadion until brewery Grolsch took the name in May 2008.",
+      "url": "https://en.wikipedia.org/wiki/De_Grolsch_Veste"
+    },
+    {
+      "text": "It was designed so that it could grow without pulling down whole stands, and an expansion ran from January to September 2008.",
+      "url": "https://en.wikipedia.org/wiki/De_Grolsch_Veste"
+    },
+    {
+      "text": "A promenade replaces fences around the stands.",
+      "url": "https://en.wikipedia.org/wiki/De_Grolsch_Veste"
+    },
+    {
+      "text": "The stadium hosted the final of the 2017 European Women’s Championship, won by the Dutch hosts.",
+      "url": "https://en.wikipedia.org/wiki/De_Grolsch_Veste"
+    },
+    {
+      "text": "FC Twente play here, with a sponsor whose brewery is based in Enschede, their home town.",
+      "url": "https://en.wikipedia.org/wiki/De_Grolsch_Veste"
+    },
+    {
+      "text": "The stadium is in the Business & Science Park in Enschede, close to the university campus and near the German border.",
+      "url": "https://en.wikipedia.org/wiki/De_Grolsch_Veste"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "FC Twente’s home opened in 1998 beside the University of Twente, replacing the old Diekman Stadion. It was called Arke Stadion until brewery Grolsch took the name in May 2008.",
+      "zh": "特溫特主場1998年啟用，位於特文特大學旁，取代舊 Diekman 球場；2008年5月由 Arke 改名赫羅爾斯城堡。"
+    },
+    "architecture": {
+      "en": "It was designed so that it could grow without pulling down whole stands, and an expansion ran from January to September 2008. A promenade replaces fences around the stands.",
+      "zh": "設計之初就考慮日後不拆看臺即可擴建，2008年1月至9月完成擴建；看臺四周以步道取代圍欄。"
+    },
+    "moments": {
+      "en": "The stadium hosted the final of the 2017 European Women’s Championship, won by the Dutch hosts.",
+      "zh": "2017年女子歐洲國家盃決賽在此舉行，地主荷蘭女足奪冠，是球場最輝煌的一夜。"
+    },
+    "homeTeam": {
+      "en": "FC Twente play here, with a sponsor whose brewery is based in Enschede, their home town.",
+      "zh": "特溫特以此為主場，冠名啤酒廠就位於球隊所在的恩斯赫德，地緣色彩濃厚。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Business & Science Park in Enschede, close to the university campus and near the German border.",
+      "zh": "球場位於恩斯赫德的商業科學園區、緊鄰大學校區，離德國邊界不遠。"
+    }
+  },
+  "nameZh": "赫羅爾斯城堡球場",
+  "nameZhAliases": [
+    "赫羅爾斯城堡",
+    "改名赫羅爾斯城堡"
+  ]
+}

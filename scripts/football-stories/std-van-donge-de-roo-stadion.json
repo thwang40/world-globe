@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-van-donge-de-roo-stadion",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Stadion_Woudestein",
+    "https://en.wikipedia.org/wiki/Van_Donge_&_De_Roo_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "Excelsior’s story at Woudestein began with the club’s founding in 1902 on ground by the Woudesteyn estate.",
+      "url": "https://nl.wikipedia.org/wiki/Stadion_Woudestein"
+    },
+    {
+      "text": "The players had to leave in 1907 when the city let the land for horse racing, returning after that venture failed.",
+      "url": "https://nl.wikipedia.org/wiki/Stadion_Woudestein"
+    },
+    {
+      "text": "One of the smallest professional grounds in the Netherlands, Woudestein has also carried sponsor names including Van Donge & De Roo Stadion.",
+      "url": "https://nl.wikipedia.org/wiki/Stadion_Woudestein"
+    },
+    {
+      "text": "A stand is named after Robin van Persie, who played in Excelsior’s youth academy from 1997 to 1999.",
+      "url": "https://en.wikipedia.org/wiki/Van_Donge_&_De_Roo_Stadion"
+    },
+    {
+      "text": "Excelsior’s men’s and women’s teams play their home matches at this intimate neighbourhood ground.",
+      "url": "https://en.wikipedia.org/wiki/Van_Donge_&_De_Roo_Stadion"
+    },
+    {
+      "text": "The stadium is in the Kralingen district of Rotterdam, separate from Feyenoord’s De Kuip.",
+      "url": "https://nl.wikipedia.org/wiki/Stadion_Woudestein"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Excelsior’s story at Woudestein began with the club’s founding in 1902 on ground by the Woudesteyn estate. The players had to leave in 1907 when the city let the land for horse racing, returning after that venture failed.",
+      "zh": "伍德斯廷公園運動場——精英隊1902年建隊時即在 Woudesteyn 莊園旁踢球；1907年市政府把土地租給賽馬業者而被迫遷離，賽馬失敗後才重返。"
+    },
+    "architecture": {
+      "en": "One of the smallest professional grounds in the Netherlands, Woudestein has also carried sponsor names including Van Donge & De Roo Stadion.",
+      "zh": "這是荷蘭職業足壇最小的球場之一，曾以 Van Donge & De Roo 等贊助名稱稱呼。"
+    },
+    "moments": {
+      "en": "A stand is named after Robin van Persie, who played in Excelsior’s youth academy from 1997 to 1999.",
+      "zh": "場內有一座看臺以范佩西命名，他1997至1999年曾在精英隊青訓踢球。"
+    },
+    "homeTeam": {
+      "en": "Excelsior’s men’s and women’s teams play their home matches at this intimate neighbourhood ground.",
+      "zh": "鹿特丹精英男女足都以這座溫馨的社區球場為主場，球迷與球員距離極近。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Kralingen district of Rotterdam, separate from Feyenoord’s De Kuip.",
+      "zh": "球場位於鹿特丹的 Kralingen 區，與費耶諾德的 De Kuip 是不同球場。"
+    }
+  },
+  "nameZh": "伍德斯廷公園運動場",
+  "nameZhAliases": [
+    "伍德斯廷公園"
+  ]
+}

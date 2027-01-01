@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-ado-den-haag-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Completed in 2007, the stadium replaced ADO’s much smaller Zuiderpark ground.",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+    },
+    {
+      "text": "It has been named Kyocera Stadion and later Bingoal Stadion, and is now WerkTalent Stadion.",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+    },
+    {
+      "text": "Zwarts & Jansma Architects designed the multi-use ground for football and field hockey.",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+    },
+    {
+      "text": "Storm Eunice damaged its roof on 18 February 2022.",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+    },
+    {
+      "text": "The stadium hosted the 2014 Hockey World Cup, and for five months of 2019 it served AZ Alkmaar after their own roof collapsed.",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+    },
+    {
+      "text": "ADO Den Haag’s men’s and women’s teams play their home matches here.",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+    },
+    {
+      "text": "The stadium is in The Hague.",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+    },
+    {
+      "text": "European competitions use the name ADO Den Haag Stadium, so signs may differ from the sponsor name.",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Completed in 2007, the stadium replaced ADO’s much smaller Zuiderpark ground. It has been named Kyocera Stadion and later Bingoal Stadion, and is now WerkTalent Stadion.",
+      "zh": "球場2007年完工，取代規模小得多的 Zuiderpark。冠名歷經 Kyocera、Bingoal，現名 WerkTalent Stadion。"
+    },
+    "architecture": {
+      "en": "Zwarts & Jansma Architects designed the multi-use ground for football and field hockey. Storm Eunice damaged its roof on 18 February 2022.",
+      "zh": "由 Zwarts & Jansma 建築事務所設計，兼供足球與曲棍球使用。2022年2月18日風暴 Eunice 曾毀損屋頂。"
+    },
+    "moments": {
+      "en": "The stadium hosted the 2014 Hockey World Cup, and for five months of 2019 it served AZ Alkmaar after their own roof collapsed.",
+      "zh": "2014年曲棍球世界盃在此舉行；2019年下半年 AZ 因自家球場屋頂坍塌，曾借用本場五個月。"
+    },
+    "homeTeam": {
+      "en": "ADO Den Haag’s men’s and women’s teams play their home matches here.",
+      "zh": "ADO海牙男女足一線隊都以此為主場，是海牙足球的大本營，也培育不少在地球員。"
+    },
+    "visiting": {
+      "en": "The stadium is in The Hague. European competitions use the name ADO Den Haag Stadium, so signs may differ from the sponsor name.",
+      "zh": "球場位於海牙。歐戰期間稱為 ADO Den Haag Stadium，標示可能與冠名不同。"
+    }
+  },
+  "nameZh": "海牙體育場",
+  "nameZhAliases": [
+    "海牙"
+  ]
+}

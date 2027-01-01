@@ -1,0 +1,54 @@
+{
+  "stadiumId": "std-esenyurt-necmi-kad-o-lu-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Esenyurt_Necmi_Kadıoğlu_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Opened on 23 April 2012 as Esenyurt’s second football stadium, it is named after Necmi Kadıoğlu, district mayor from 2004 to 2017.",
+      "url": "https://en.wikipedia.org/wiki/Esenyurt_Necmi_Kadıoğlu_Stadium"
+    },
+    {
+      "text": "The floodlit ground has a natural grass pitch measuring 105 by 68 metres, and is served by İETT city bus line 142K.",
+      "url": "https://en.wikipedia.org/wiki/Esenyurt_Necmi_Kadıoğlu_Stadium"
+    },
+    {
+      "text": "It staged Turkey’s Women’s World Cup qualifier against Bulgaria in 2021 and a Galatasaray women’s Champions League tie with Slavia Prague in 2024.",
+      "url": "https://en.wikipedia.org/wiki/Esenyurt_Necmi_Kadıoğlu_Stadium"
+    },
+    {
+      "text": "İstanbulspor have made it their home since 2018, and Fatih Karagümrük have also used it for some of their matches.",
+      "url": "https://en.wikipedia.org/wiki/Esenyurt_Necmi_Kadıoğlu_Stadium"
+    },
+    {
+      "text": "The stadium is in Esenyurt on the European side of Istanbul, a long way west of the historic centre.",
+      "url": "https://en.wikipedia.org/wiki/Esenyurt_Necmi_Kadıoğlu_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Opened on 23 April 2012 as Esenyurt’s second football stadium, it is named after Necmi Kadıoğlu, district mayor from 2004 to 2017.",
+      "zh": "埃森尤特球場——Esenyurt Necmi Kadıoğlu Stadium2012年4月23日啟用，是 Esenyurt 第二座足球場，以2004至2017年的區長 Necmi Kadıoğlu 命名。"
+    },
+    "architecture": {
+      "en": "The floodlit ground has a natural grass pitch measuring 105 by 68 metres, and is served by İETT city bus line 142K.",
+      "zh": "球場設有照明與105乘68公尺天然草皮，可搭伊斯坦堡市公車142K抵達。"
+    },
+    "moments": {
+      "en": "It staged Turkey’s Women’s World Cup qualifier against Bulgaria in 2021 and a Galatasaray women’s Champions League tie with Slavia Prague in 2024.",
+      "zh": "2021年土耳其女足世界盃資格賽對保加利亞、2024年加拉塔沙雷女足歐冠對布拉格斯拉維亞皆在此。"
+    },
+    "homeTeam": {
+      "en": "İstanbulspor have made it their home since 2018, and Fatih Karagümrük have also used it for some of their matches.",
+      "zh": "İstanbulspor 自2018年起以此為主場，Fatih Karagümrük 升上頂級聯賽後，部分主場賽事也曾借用這座球場。"
+    },
+    "visiting": {
+      "en": "The stadium is in Esenyurt on the European side of Istanbul, a long way west of the historic centre.",
+      "zh": "球場位於伊斯坦堡歐洲側西部的 Esenyurt 區，距舊城很遠，請提早出發。"
+    }
+  },
+  "nameZh": "埃森尤特球場",
+  "nameZhAliases": [
+    "埃森尤特"
+  ]
+}

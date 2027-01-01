@@ -1,0 +1,52 @@
+{
+  "stadiumId": "std-estadio-monumental-jos-fierro",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Monumental José Fierro (https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    },
+    {
+      "text": "Opened 1922",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    },
+    {
+      "text": "Capacity 40000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    },
+    {
+      "text": "Home: Atlético Tucumán",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_José_Fierro"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Monumental José Fierro opened in 1922 in San Miguel de Tucumán.",
+      "zh": "荷西·菲爾羅紀念球場——Estadio Monumental José Fierro於1922年在聖米格爾-德相簿曼啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約40,000席。"
+    },
+    "architecture": {
+      "en": "Estadio Monumental José Fierro lists about 40,000 seats for football.",
+      "zh": "Estadio Monumental José Fierro設有足球用草皮與環繞看台，登錄容量約40,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Monumental José Fierro hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Monumental José Fierro依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Atlético Tucumán list Estadio Monumental José Fierro as a home venue in the Liga Profesional.",
+      "zh": "圖庫曼競技在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in San Miguel de Tucumán.",
+      "zh": "球場位於聖米格爾-德相簿曼，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "荷西·菲爾羅紀念球場",
+  "nameZhAliases": [
+    "荷西·菲爾羅紀念",
+    "荷西",
+    "菲爾羅紀念球場"
+  ]
+}

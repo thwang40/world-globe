@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-nu-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nu_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Nu Stadium (https://en.wikipedia.org/wiki/Nu_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
+    },
+    {
+      "text": "Opened 2026",
+      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
+    },
+    {
+      "text": "Capacity 26700",
+      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
+    },
+    {
+      "text": "Home: Inter Miami CF",
+      "url": "https://en.wikipedia.org/wiki/Nu_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Nu Stadium opened in 2026 in Miami.",
+      "zh": "Nu體育場於2026年在邁阿密啟用，是MLS常用比賽場地。公開資料登錄足球容量約26,700席。"
+    },
+    "architecture": {
+      "en": "Nu Stadium lists about 26,700 seats for football.",
+      "zh": "Nu體育場設有足球用草皮與環繞看台，登錄容量約26,700席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Nu Stadium hosts MLS fixtures per the league schedule.",
+      "zh": "Nu體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Inter Miami CF list Nu Stadium as a home venue in the MLS.",
+      "zh": "邁阿密國際在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Miami.",
+      "zh": "球場位於邁阿密，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Nu體育場",
+  "nameZhAliases": [
+    "Nu"
+  ]
+}

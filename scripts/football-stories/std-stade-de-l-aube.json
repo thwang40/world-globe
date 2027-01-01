@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-stade-de-l-aube",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Stade_de_l%27Aube",
+    "https://en.wikipedia.org/wiki/Stade_de_l'Aube"
+  ],
+  "claims": [
+    {
+      "text": "Industrialist Marcel Vitoux built the ground in 1924 on a site called Le Labourat.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Aube"
+    },
+    {
+      "text": "It was renovated in 1956, bought by the city in 1961 and given an athletics track.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Aube"
+    },
+    {
+      "text": "New south, east and north stands went up in 1998–99, and between 2002 and 2004 a new main stand and two curved sections completed the modern enclosure.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Aube"
+    },
+    {
+      "text": "In June 2013 the Stade de l’Aube became the first stadium to lay a pitch with AirFibr hybrid turf, developed by French firm Natural Grass.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_l'Aube"
+    },
+    {
+      "text": "ES Troyes AC are the resident professional club, playing on the city’s principal football ground.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_l'Aube"
+    },
+    {
+      "text": "The stadium is in Troyes, in the Aube department that gives it its name.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_l'Aube"
+    },
+    {
+      "text": "It is a modest-sized ground that is easy to navigate.",
+      "url": "https://en.wikipedia.org/wiki/Stade_de_l'Aube"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Industrialist Marcel Vitoux built the ground in 1924 on a site called Le Labourat. It was renovated in 1956, bought by the city in 1961 and given an athletics track.",
+      "zh": "實業家 Marcel Vitoux 於1924年在名為 Le Labourat 的土地上建場；1956年整修，1961年由市政府收購並加設田徑跑道。"
+    },
+    "architecture": {
+      "en": "New south, east and north stands went up in 1998–99, and between 2002 and 2004 a new main stand and two curved sections completed the modern enclosure.",
+      "zh": "1998至1999年陸續興建南、東、北三座新看臺；2002至2004年間再建新主看臺與兩座彎角看臺，形成今日格局。"
+    },
+    "moments": {
+      "en": "In June 2013 the Stade de l’Aube became the first stadium to lay a pitch with AirFibr hybrid turf, developed by French firm Natural Grass.",
+      "zh": "2013年6月，本場成為首座鋪設法國 Natural Grass 公司 AirFibr 混合草皮的球場，在草皮技術上開風氣之先。"
+    },
+    "homeTeam": {
+      "en": "ES Troyes AC are the resident professional club, playing on the city’s principal football ground.",
+      "zh": "特魯瓦足球俱樂部是球場常駐球隊，在這座城市首要的足球場出賽，承載香檳區球迷的支持。"
+    },
+    "visiting": {
+      "en": "The stadium is in Troyes, in the Aube department that gives it its name. It is a modest-sized ground that is easy to navigate.",
+      "zh": "球場位於奧布省首府特魯瓦，球場即以省名命名。規模適中，入場動線容易掌握。"
+    }
+  },
+  "nameZh": "奧布球場",
+  "nameZhAliases": [
+    "奧布"
+  ]
+}

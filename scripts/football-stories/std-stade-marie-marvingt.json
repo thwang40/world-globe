@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-stade-marie-marvingt",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Stade_Marie-Marvingt",
+    "https://en.wikipedia.org/wiki/Stade_Marie-Marvingt"
+  ],
+  "claims": [
+    {
+      "text": "The ground opened in January 2011 as MMArena, replacing the Stade Léon-Bollée.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Marie-Marvingt"
+    },
+    {
+      "text": "It was France’s first stadium naming deal, with insurer MMA, and took Marie Marvingt’s name in 2022.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Marie-Marvingt"
+    },
+    {
+      "text": "Vinci’s subsidiary Le Mans Stadium holds a 35-year concession.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Marie-Marvingt"
+    },
+    {
+      "text": "The all-seated venue is the second-largest sports arena in the region.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Marie-Marvingt"
+    },
+    {
+      "text": "The stadium sits inside the famous Circuit de la Sarthe, beside the first right kink of the Mulsanne Straight used in the 24 Hours of Le Mans.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Marie-Marvingt"
+    },
+    {
+      "text": "Le Mans FC played here from 2011 until relegation to amateur football in 2013, returned in 2016–17, and now compete in Ligue 1.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Marie-Marvingt"
+    },
+    {
+      "text": "The stadium is south of Le Mans in the Pôle d’Excellence Sportive district.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Marie-Marvingt"
+    },
+    {
+      "text": "Race-week traffic can be heavy in this area.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Marie-Marvingt"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The ground opened in January 2011 as MMArena, replacing the Stade Léon-Bollée. It was France’s first stadium naming deal, with insurer MMA, and took Marie Marvingt’s name in 2022.",
+      "zh": "馬麗·馬爾万球場——Stade Marie-Marvingt2011年1月以 MMArena 啟用，取代 Léon-Bollée 球場；與保險公司 MMA 的合約是法國首例球場冠名，2022年改以 Marie Marvingt 命名。"
+    },
+    "architecture": {
+      "en": "Vinci’s subsidiary Le Mans Stadium holds a 35-year concession. The all-seated venue is the second-largest sports arena in the region.",
+      "zh": "由 Vinci 旗下 Le Mans Stadium 公司取得35年特許經營權。全座位設計，是地區第二大的體育場館。"
+    },
+    "moments": {
+      "en": "The stadium sits inside the famous Circuit de la Sarthe, beside the first right kink of the Mulsanne Straight used in the 24 Hours of Le Mans.",
+      "zh": "球場位在舉世聞名的薩爾特賽道範圍內，緊鄰利曼24小時耐力賽 Mulsanne 直道的第一個右彎。"
+    },
+    "homeTeam": {
+      "en": "Le Mans FC played here from 2011 until relegation to amateur football in 2013, returned in 2016–17, and now compete in Ligue 1.",
+      "zh": "勒芒足球俱樂部2011年進駐，2013年降至業餘級別，2016–17賽季重返此地，如今征戰法甲。"
+    },
+    "visiting": {
+      "en": "The stadium is south of Le Mans in the Pôle d’Excellence Sportive district. Race-week traffic can be heavy in this area.",
+      "zh": "球場位於勒芒南部的體育園區。賽車週期間周邊交通繁忙，請提早規劃。"
+    }
+  },
+  "nameZh": "馬麗·馬爾萬球場",
+  "nameZhAliases": [
+    "馬麗"
+  ]
+}

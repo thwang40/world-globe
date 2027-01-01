@@ -1,0 +1,74 @@
+{
+  "stadiumId": "std-craven-cottage",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Craven_Cottage"
+  ],
+  "claims": [
+    {
+      "text": "The land beside the Thames was once a royal hunting lodge, and the original cottage was built in 1780 by William Craven, the sixth Baron Craven.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "Fulham have played here since 1896.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "The ground sits between the river and Bishop’s Park, and the Johnny Haynes Stand is close to where the original cottage stood.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "An early wooden seating structure was nicknamed the “rabbit hutch”.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "The record attendance of 49,335 was set against Millwall in 1938.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "The ground also hosted football at the 1948 Olympics and is one of the last surviving venues from that tournament.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "Fulham’s more than century-long residence makes Craven Cottage inseparable from the club.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "National teams have used it too, as did the Fulham rugby league side.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "The nearest Underground station is Putney Bridge, from where fans walk through Bishop’s Park along a route of roughly a mile that they call “The Green Mile”.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    },
+    {
+      "text": "It is one of the more scenic approaches in English football.",
+      "url": "https://en.wikipedia.org/wiki/Craven_Cottage"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The land beside the Thames was once a royal hunting lodge, and the original cottage was built in 1780 by William Craven, the sixth Baron Craven. Fulham have played here since 1896.",
+      "zh": "克拉文農舍球場——泰晤士河畔這塊土地昔日是王室狩獵別館所在，原本的「小屋」由第六代克雷文男爵威廉·克雷文於1780年建造。富勒姆自1896年起在此比賽。"
+    },
+    "architecture": {
+      "en": "The ground sits between the river and Bishop’s Park, and the Johnny Haynes Stand is close to where the original cottage stood. An early wooden seating structure was nicknamed the “rabbit hutch”.",
+      "zh": "球場夾在河岸與主教公園之間，今日的 Johnny Haynes 看臺就在舊小屋附近。早年一座木造看臺因外形像箱子，被暱稱為「兔籠」。"
+    },
+    "moments": {
+      "en": "The record attendance of 49,335 was set against Millwall in 1938. The ground also hosted football at the 1948 Olympics and is one of the last surviving venues from that tournament.",
+      "zh": "最高觀眾紀錄是1938年對米爾沃爾的49,335人。這裡也舉辦過1948年奧運足球賽，是當年現存為數不多的比賽場地之一。"
+    },
+    "homeTeam": {
+      "en": "Fulham’s more than century-long residence makes Craven Cottage inseparable from the club. National teams have used it too, as did the Fulham rugby league side.",
+      "zh": "富勒姆在此超過一個世紀，球場與球會密不可分。多支國家隊曾借用這裡比賽，富勒姆的聯盟式橄欖球隊也一度以此為主場。"
+    },
+    "visiting": {
+      "en": "The nearest Underground station is Putney Bridge, from where fans walk through Bishop’s Park along a route of roughly a mile that they call “The Green Mile”. It is one of the more scenic approaches in English football.",
+      "zh": "最近的地鐵站是 Putney Bridge，球迷穿越主教公園步行約1.6公里入場，暱稱這段路為「綠色一哩」，是英格蘭足壇少見的優美進場路線。"
+    }
+  },
+  "nameZh": "克拉文農舍球場",
+  "nameZhAliases": [
+    "克拉文農舍"
+  ]
+}

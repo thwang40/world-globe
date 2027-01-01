@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-estadi-ciutat-de-val-ncia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+  ],
+  "claims": [
+    {
+      "text": "Levante’s home was built in 1969 and was renovated in 2020 with a new roof, video scoreboards and ambient lighting.",
+      "url": "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+    },
+    {
+      "text": "Villarreal borrowed it in late 2022 while their own ground was being worked on.",
+      "url": "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+    },
+    {
+      "text": "The 2020 upgrade is the most visible recent change to the bowl, which ranks as the fourth-largest stadium in the Valencian Community.",
+      "url": "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+    },
+    {
+      "text": "A 2004 friendly between Spain and Scotland was abandoned when lightning knocked out the floodlights at 1–1.",
+      "url": "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+    },
+    {
+      "text": "Spain began Euro 2016 qualifying here with a 5–1 win, and Ukraine played a home play-off against Sweden at the ground in 2026.",
+      "url": "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+    },
+    {
+      "text": "Levante UD play their league fixtures here, giving the city of Valencia a second professional football address alongside Mestalla.",
+      "url": "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+    },
+    {
+      "text": "The stadium is in the city of Valencia.",
+      "url": "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+    },
+    {
+      "text": "Because the city has two major grounds, make sure your route is for Levante’s stadium and not Valencia CF’s.",
+      "url": "https://en.wikipedia.org/wiki/Estadi_Ciutat_de_València"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Levante’s home was built in 1969 and was renovated in 2020 with a new roof, video scoreboards and ambient lighting. Villarreal borrowed it in late 2022 while their own ground was being worked on.",
+      "zh": "巴倫西亞城市球場——萊萬特的主場建於1969年，2020年翻修，加裝新屋頂、影像記分板與情境燈光。2022年底，比利亞雷亞爾主場施工期間曾借用此地。"
+    },
+    "architecture": {
+      "en": "The 2020 upgrade is the most visible recent change to the bowl, which ranks as the fourth-largest stadium in the Valencian Community.",
+      "zh": "2020年的更新是球場近年最明顯的改變。就規模而言，它在瓦倫西亞自治區的體育場中排名第四。"
+    },
+    "moments": {
+      "en": "A 2004 friendly between Spain and Scotland was abandoned when lightning knocked out the floodlights at 1–1. Spain began Euro 2016 qualifying here with a 5–1 win, and Ukraine played a home play-off against Sweden at the ground in 2026.",
+      "zh": "2004年西班牙與蘇格蘭友誼賽在1比1時因雷擊導致照明燈熄滅而中止。西班牙在此以5比1展開2016年歐洲盃資格賽；2026年烏克蘭因戰事借用本場迎戰瑞典。"
+    },
+    "homeTeam": {
+      "en": "Levante UD play their league fixtures here, giving the city of Valencia a second professional football address alongside Mestalla.",
+      "zh": "萊萬特在此舉行聯賽主場比賽，讓瓦倫西亞市在梅斯塔利亞之外，擁有另一處職業足球舞臺。"
+    },
+    "visiting": {
+      "en": "The stadium is in the city of Valencia. Because the city has two major grounds, make sure your route is for Levante’s stadium and not Valencia CF’s.",
+      "zh": "球場位於瓦倫西亞市內。由於市內有兩座主要足球場，出發前請確認路線通往萊萬特主場，而非瓦倫西亞隊的球場。"
+    }
+  },
+  "nameZh": "巴倫西亞城市球場",
+  "nameZhAliases": [
+    "巴倫西亞城市"
+  ]
+}

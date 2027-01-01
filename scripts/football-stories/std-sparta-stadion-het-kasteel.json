@@ -1,0 +1,74 @@
+{
+  "stadiumId": "std-sparta-stadion-het-kasteel",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+  ],
+  "claims": [
+    {
+      "text": "Sparta’s ground was built in the Spangen neighbourhood in 1916 as Stadion Spangen, to a plan by architects J.H. de Roos and W.F.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "Overeijnder.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "A near-total rebuild followed in 1998 and 1999.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "“The Castle” takes its name from a small twin-towered building behind the Kasteel stand, the only survivor of the original design.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "Zwarts & Jansma planned the modern stands around it.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "The ground staged two football matches of the 1928 Amsterdam Olympics.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "In November 1970 Feyenoord goalkeeper Eddy Treijtel famously struck down a passing seagull with a goal kick here.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "Sparta Rotterdam play their home games in this neighbourhood ground, where the old castle front links the modern team to its early history.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "The stadium is in Spangen, in the west of Rotterdam.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    },
+    {
+      "text": "Look out for the twin towers as you arrive.",
+      "url": "https://en.wikipedia.org/wiki/Sparta_Stadion_Het_Kasteel"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sparta’s ground was built in the Spangen neighbourhood in 1916 as Stadion Spangen, to a plan by architects J.H. de Roos and W.F. Overeijnder. A near-total rebuild followed in 1998 and 1999.",
+      "zh": "斯巴達球場1916年建於 Spangen 社區，原名 Spangen 球場，由建築師 de Roos 等人規劃；1998至1999年幾乎全部重建。"
+    },
+    "architecture": {
+      "en": "“The Castle” takes its name from a small twin-towered building behind the Kasteel stand, the only survivor of the original design. Zwarts & Jansma planned the modern stands around it.",
+      "zh": "「城堡」之名來自主看臺後方的雙塔小樓，是原始設計僅存的部分；現代看臺由 Zwarts & Jansma 圍繞它重新設計。"
+    },
+    "moments": {
+      "en": "The ground staged two football matches of the 1928 Amsterdam Olympics. In November 1970 Feyenoord goalkeeper Eddy Treijtel famously struck down a passing seagull with a goal kick here.",
+      "zh": "1928年阿姆斯特丹奧運的兩場足球賽在此舉行；1970年11月費耶諾德門將 Treijtel 開球門球時擊落飛過的海鷗，成為趣聞。"
+    },
+    "homeTeam": {
+      "en": "Sparta Rotterdam play their home games in this neighbourhood ground, where the old castle front links the modern team to its early history.",
+      "zh": "鹿特丹斯巴達以此為主場，城堡門樓讓今日球隊與百年歷史相連，是荷蘭最具辨識度的球場之一。"
+    },
+    "visiting": {
+      "en": "The stadium is in Spangen, in the west of Rotterdam. Look out for the twin towers as you arrive.",
+      "zh": "球場位於鹿特丹西部的 Spangen 區，抵達時不妨先欣賞那對醒目的塔樓。"
+    }
+  },
+  "nameZh": "斯巴達城堡運動場",
+  "nameZhAliases": [
+    "城堡"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "stadiumId": "std-old-trafford",
+  "sources": [
+    "https://www.manutd.com/en/club/history/history-by-decade/1910-1919",
+    "https://ir.manutd.com/company-information/history",
+    "https://en.wikipedia.org/wiki/Old_Trafford",
+    "https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final"
+  ],
+  "claims": [
+    {
+      "text": "Opening fixture 19 February 1910, Liverpool won 4–3; building work supervised by Archibald Leitch, funded by John Henry Davies",
+      "url": "https://www.manutd.com/en/club/history/history-by-decade/1910-1919"
+    },
+    {
+      "text": "Bomb damage on 11 March 1941; rebuilt and reopened 24 August 1949",
+      "url": "https://ir.manutd.com/company-information/history"
+    },
+    {
+      "text": "United shared Maine Road with Manchester City from 1941 to 1949",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+      "text": "North (United Road) stand rebuilt with cantilever roof for the 1966 World Cup, with private boxes",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+      "text": "North Stand renamed Sir Alex Ferguson Stand on 5 November 2011",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+      "text": "Hosted 2003 Champions League final, matches at the 1966 World Cup, Euro 96, 2012 Olympics and Women's Euro 2022",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+      "text": "Record crowd 76,962 at the 1939 FA Cup semi-final; all-seated record 76,098 in March 2007",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+      "text": "In March 2025 the club confirmed plans for a new 100,000-capacity stadium designed by Foster + Partners",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+      "text": "Metrolink stops Old Trafford, Wharfside and Exchange Quay are under ten minutes' walk",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+      "text": "West Stand / Stretford End is where hard-core fans are located and make the most noise",
+      "url": "https://en.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+      "text": "AC Milan beat Juventus on penalties in the 2003 Champions League final",
+      "url": "https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Chairman John Henry Davies paid for a new ground to replace the poor pitch at Bank Street, and United played their first match at Old Trafford on 19 February 1910, losing 4–3 to Liverpool. German air raids wrecked much of the stadium in March 1941. United shared Manchester City’s Maine Road until the rebuilt ground came back into use in August 1949.",
+      "zh": "主席約翰·亨利·戴維斯出資興建新球場，取代條件惡劣的 Bank Street 舊場地；曼聯於1910年2月19日在老特拉福德首次出賽，以3比4負於利物浦。1941年3月德軍空襲重創球場，球隊借用曼城的緬因路球場，直到1949年8月修復後的主場重新投入使用。"
+    },
+    "architecture": {
+      "en": "Scottish architect Archibald Leitch planned the original ground, and the 1960s brought a cantilevered north stand with unobstructed views and the first private boxes at a British football ground. That side is now the three-tier Sir Alex Ferguson Stand, renamed in 2011, while the single-tier Sir Bobby Charlton Stand opposite contains the dugouts beside the railway line. In March 2025 the club announced plans to replace the stadium with a new 100,000-capacity ground designed by Foster + Partners.",
+      "zh": "蘇格蘭建築師阿奇博爾德·利奇規劃了最初的球場；1960年代改建的北看臺採懸臂屋頂、視線無立柱阻擋，並設置英國足球場首批私人包廂。這座三層看臺2011年更名為弗格森爵士看臺；對面的單層波比·查爾頓爵士看臺緊鄰鐵路，教練席即設於此。2025年3月曼聯宣布，計畫興建由 Foster + Partners 設計、可容納10萬人的新球場取而代之。"
+    },
+    "moments": {
+      "en": "Old Trafford hosted group matches at the 1966 World Cup, fixtures at Euro 96 and the 2012 Olympics, and the 2003 Champions League final, which Milan won on penalties against Juventus. A crowd of 76,962 watched the 1939 FA Cup semi-final between Wolves and Grimsby, still the ground record. It has also staged the Super League Grand Final, making it a landmark for rugby league as well as football.",
+      "zh": "老特拉福德舉辦過1966年世界盃小組賽、1996年歐洲國家盃與2012年奧運賽事，以及2003年歐冠決賽——AC米蘭在點球大戰擊敗尤文圖斯。1939年狼隊對格林斯比的足總盃準決賽吸引76,962人，至今仍是球場最高紀錄。這裡也長年舉辦超級聯盟橄欖球總決賽，在聯盟式橄欖球界同樣地位特殊。"
+    },
+    "homeTeam": {
+      "en": "Manchester United have played here since 1910, and Sir Bobby Charlton’s nickname for the ground, the “Theatre of Dreams”, has stuck. A statue of Sir Matt Busby and memorials to the 1958 Munich air disaster, including the Munich Clock, connect matchday with the club’s history. The Stretford End, now the West Stand, remains the traditional home of the loudest support.",
+      "zh": "曼聯自1910年起以此為主場，波比·查爾頓爵士所取的「夢劇場」稱號沿用至今。馬特·巴斯比爵士銅像與紀念1958年慕尼黑空難的設施（包括慕尼黑時鐘），讓比賽日與球會歷史緊密相連。西看臺即著名的 Stretford End，向來是主場最熱烈歌聲的所在。"
+    },
+    "visiting": {
+      "en": "Metrolink stops at Old Trafford, Wharfside and Exchange Quay are each under ten minutes’ walk, and buses run from central Manchester towards Sir Matt Busby Way. The railway halt behind the Sir Bobby Charlton Stand should not be relied on, as matchday services there were stopped. The museum and stadium tour are worth booking separately from a match ticket.",
+      "zh": "Metrolink 輕軌的 Old Trafford、Wharfside 與 Exchange Quay 三站步行皆不到10分鐘，曼徹斯特市中心也有公車開往 Sir Matt Busby Way 一帶。波比·查爾頓爵士看臺後方的鐵路小站已停止比賽日服務，請勿依賴。球會博物館與球場導覽可另行預約，適合不看球的日子造訪。"
+    }
+  },
+  "nameZh": "老特拉福德球場",
+  "nameZhAliases": [
+    "老特拉福德"
+  ]
+}

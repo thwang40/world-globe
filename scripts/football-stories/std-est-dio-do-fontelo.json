@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-est-dio-do-fontelo",
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Municipal_do_Fontelo",
+    "https://en.wikipedia.org/wiki/Estádio_do_Fontelo"
+  ],
+  "claims": [
+    {
+      "text": "The municipal ground was inaugurated on 12 June 1928, with a symbolic first match on St Martin’s Day that November.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Municipal_do_Fontelo"
+    },
+    {
+      "text": "It once held around 30,000, mostly standing.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Municipal_do_Fontelo"
+    },
+    {
+      "text": "Nicknamed the “little Jamor” for its setting, it now offers 6,912 seats and a synthetic athletics track within the Fontelo municipal sports park.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Municipal_do_Fontelo"
+    },
+    {
+      "text": "The stadium hosted the final of the 2003 European Under-17 Championship, along with other matches of that tournament.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Fontelo"
+    },
+    {
+      "text": "Académico de Viseu play their home matches here, and the ground also serves municipal sporting events in the town.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Fontelo"
+    },
+    {
+      "text": "The ground is inside the Fontelo Municipal Sports Park in Viseu, beside natural and synthetic training pitches.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Municipal_do_Fontelo"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The municipal ground was inaugurated on 12 June 1928, with a symbolic first match on St Martin’s Day that November. It once held around 30,000, mostly standing.",
+      "zh": "豐特盧球場——市立球場於1928年6月12日啟用，同年11月11日聖馬丁節舉行象徵性首賽。昔日最多可容納約3萬人，多為站席。"
+    },
+    "architecture": {
+      "en": "Nicknamed the “little Jamor” for its setting, it now offers 6,912 seats and a synthetic athletics track within the Fontelo municipal sports park.",
+      "zh": "因地形環境而得「小哈莫爾」（Mini Jamor）暱稱，現有6,912個座位與人工合成田徑跑道，位於 Fontelo 市立運動公園內。"
+    },
+    "moments": {
+      "en": "The stadium hosted the final of the 2003 European Under-17 Championship, along with other matches of that tournament.",
+      "zh": "2003年歐洲 U17 錦標賽決賽在此舉行，球場也承辦該屆其他賽事，是維塞烏足球的高光時刻。"
+    },
+    "homeTeam": {
+      "en": "Académico de Viseu play their home matches here, and the ground also serves municipal sporting events in the town.",
+      "zh": "維塞烏學院以此為主場，場地同時供市政府舉辦各類體育活動，是地方運動生活的重要據點。"
+    },
+    "visiting": {
+      "en": "The ground is inside the Fontelo Municipal Sports Park in Viseu, beside natural and synthetic training pitches.",
+      "zh": "球場位於維塞烏的 Fontelo 市立運動公園內，旁邊設有天然草與人工草訓練場。"
+    }
+  },
+  "nameZh": "豐特盧球場",
+  "nameZhAliases": [
+    "豐特盧"
+  ]
+}

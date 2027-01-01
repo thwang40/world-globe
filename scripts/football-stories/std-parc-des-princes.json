@@ -1,0 +1,74 @@
+{
+  "stadiumId": "std-parc-des-princes",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Parc_des_Princes"
+  ],
+  "claims": [
+    {
+      "text": "The site was once woodland used for centuries as a hunting ground by the king’s sons, hence the name “Princes’ Park”.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "An earlier arena here was expanded in 1932, and President Georges Pompidou officially inaugurated the present stadium on 4 June 1972.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "Four covered all-seater stands surround the pitch: Auteuil, Paris, Borelli and Boulogne.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "The compact enclosed bowl sits in the 16th arrondissement, directly opposite the Stade Jean-Bouin.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "Paris Saint-Germain’s record crowd of 49,575 watched a 2–0 Cup Winners’ Cup win over Waterschei in 1983.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "France’s record here, 48,402, came in a 2–1 World Cup qualifying defeat to Bulgaria in 1993, a famous night of heartbreak for the national team.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "Paris Saint-Germain have played at the Parc since July 1974.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "For half a century it has been the setting for the club’s domestic and European matches, and the Boulogne and Auteuil ends are the names most associated with its support.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "The stadium is in the south-west of Paris within the 16th arrondissement.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    },
+    {
+      "text": "Follow the stand name on your ticket, as entrances differ between the four sides, and arrive early for security checks.",
+      "url": "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The site was once woodland used for centuries as a hunting ground by the king’s sons, hence the name “Princes’ Park”. An earlier arena here was expanded in 1932, and President Georges Pompidou officially inaugurated the present stadium on 4 June 1972.",
+      "zh": "這裡昔日是國王子嗣狩獵遊憩數百年的林地，「王子公園」之名由此而來。早期的舊場館曾在1932年擴建，現今球場則於1972年6月4日由龐畢度總統主持啟用。"
+    },
+    "architecture": {
+      "en": "Four covered all-seater stands surround the pitch: Auteuil, Paris, Borelli and Boulogne. The compact enclosed bowl sits in the 16th arrondissement, directly opposite the Stade Jean-Bouin.",
+      "zh": "球場由 Auteuil、Paris、Borelli 與 Boulogne 四座有頂全座位看臺圍繞，形成緊密的碗形空間，位於巴黎16區、正對 Jean-Bouin 球場。"
+    },
+    "moments": {
+      "en": "Paris Saint-Germain’s record crowd of 49,575 watched a 2–0 Cup Winners’ Cup win over Waterschei in 1983. France’s record here, 48,402, came in a 2–1 World Cup qualifying defeat to Bulgaria in 1993, a famous night of heartbreak for the national team.",
+      "zh": "巴黎聖日耳曼的最高觀眾紀錄是1983年歐洲盃賽冠軍盃2比0擊敗 Waterschei 的49,575人。法國隊在此的紀錄則是1993年世界盃資格賽1比2負於保加利亞的48,402人，那是法國足球史上著名的心碎之夜。"
+    },
+    "homeTeam": {
+      "en": "Paris Saint-Germain have played at the Parc since July 1974. For half a century it has been the setting for the club’s domestic and European matches, and the Boulogne and Auteuil ends are the names most associated with its support.",
+      "zh": "巴黎聖日耳曼自1974年7月起以王子公園為主場，半個世紀以來的國內與歐戰賽事都在這裡上演；Boulogne 與 Auteuil 兩端看臺是球迷文化最具代表性的名字。"
+    },
+    "visiting": {
+      "en": "The stadium is in the south-west of Paris within the 16th arrondissement. Follow the stand name on your ticket, as entrances differ between the four sides, and arrive early for security checks.",
+      "zh": "球場位於巴黎西南部的16區。四面看臺入口各自分開，請依門票上的看臺名稱前往，並提早抵達以通過安檢。"
+    }
+  },
+  "nameZh": "王子公園體育場",
+  "nameZhAliases": [
+    "王子公園"
+  ]
+}

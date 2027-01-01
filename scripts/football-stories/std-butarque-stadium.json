@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-butarque-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Butarque_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Butarque was inaugurated on 14 February 1998 with a game between Leganés and Xerez.",
+      "url": "https://en.wikipedia.org/wiki/Butarque_Stadium"
+    },
+    {
+      "text": "Its name is shared with a local stream, the town’s patron saint and a nearby park.",
+      "url": "https://en.wikipedia.org/wiki/Butarque_Stadium"
+    },
+    {
+      "text": "The ground began modestly and was enlarged after Leganés won promotion to La Liga in 2016, with seating divided into four sectors and later extended again.",
+      "url": "https://en.wikipedia.org/wiki/Butarque_Stadium"
+    },
+    {
+      "text": "Promotion in 2016 was the turning point for the venue, prompting the town’s mayor to propose further expansion and better access.",
+      "url": "https://en.wikipedia.org/wiki/Butarque_Stadium"
+    },
+    {
+      "text": "Concerts and the Festimad festival have also been held here.",
+      "url": "https://en.wikipedia.org/wiki/Butarque_Stadium"
+    },
+    {
+      "text": "The municipal stadium is the home of CD Leganés and is currently branded Ontime Butarque under a sponsorship arrangement.",
+      "url": "https://en.wikipedia.org/wiki/Butarque_Stadium"
+    },
+    {
+      "text": "The stadium is in Leganés, a city south-west of central Madrid.",
+      "url": "https://en.wikipedia.org/wiki/Butarque_Stadium"
+    },
+    {
+      "text": "Check your travel to Leganés specifically, not just to Madrid, when planning the visit.",
+      "url": "https://en.wikipedia.org/wiki/Butarque_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Butarque was inaugurated on 14 February 1998 with a game between Leganés and Xerez. Its name is shared with a local stream, the town’s patron saint and a nearby park.",
+      "zh": "布塔克爾市政球場——布塔克爾球場於1998年2月14日以萊加內斯對赫雷斯的比賽啟用。「Butarque」同時是當地溪流、城鎮主保聖人與鄰近公園的名稱。"
+    },
+    "architecture": {
+      "en": "The ground began modestly and was enlarged after Leganés won promotion to La Liga in 2016, with seating divided into four sectors and later extended again.",
+      "zh": "球場起初規模很小，2016年萊加內斯升上西甲後擴建，座席分為四個區域，其後又再度增加容量。"
+    },
+    "moments": {
+      "en": "Promotion in 2016 was the turning point for the venue, prompting the town’s mayor to propose further expansion and better access. Concerts and the Festimad festival have also been held here.",
+      "zh": "2016年升級是球場的轉捩點，市長隨即提議再擴建並改善聯外交通。這裡也舉辦過演唱會與 Festimad 音樂節。"
+    },
+    "homeTeam": {
+      "en": "The municipal stadium is the home of CD Leganés and is currently branded Ontime Butarque under a sponsorship arrangement.",
+      "zh": "這座市立球場是萊加內斯體育會的主場，目前依贊助協議稱為 Ontime Butarque。"
+    },
+    "visiting": {
+      "en": "The stadium is in Leganés, a city south-west of central Madrid. Check your travel to Leganés specifically, not just to Madrid, when planning the visit.",
+      "zh": "球場位於馬德里市中心西南方的萊加內斯市。安排行程時請以萊加內斯為目的地，而非僅查到馬德里市區。"
+    }
+  },
+  "nameZh": "布塔克爾市政球場",
+  "nameZhAliases": [
+    "布塔克爾市政"
+  ]
+}

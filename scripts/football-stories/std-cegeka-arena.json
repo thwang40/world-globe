@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-cegeka-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cegeka_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Genk’s football ground was first known as the Fenix Stadium, then Cristal Arena, Luminus Arena and, since 2021, Cegeka Arena.",
+      "url": "https://en.wikipedia.org/wiki/Cegeka_Arena"
+    },
+    {
+      "text": "The multi-purpose venue combines seated stands with a standing section for several thousand supporters.",
+      "url": "https://en.wikipedia.org/wiki/Cegeka_Arena"
+    },
+    {
+      "text": "A ten-year naming deal with an IT company secured its current name.",
+      "url": "https://en.wikipedia.org/wiki/Cegeka_Arena"
+    },
+    {
+      "text": "Belgium played three internationals here in 2009, including a World Cup qualifier against Bosnia and Herzegovina.",
+      "url": "https://en.wikipedia.org/wiki/Cegeka_Arena"
+    },
+    {
+      "text": "KRC Genk play their home matches here, and Heusden-Zolder borrowed it for their single top-flight season in 2003–04.",
+      "url": "https://en.wikipedia.org/wiki/Cegeka_Arena"
+    },
+    {
+      "text": "The stadium is in Genk, in the province of Limburg near the Dutch border.",
+      "url": "https://en.wikipedia.org/wiki/Cegeka_Arena"
+    },
+    {
+      "text": "Plan transport from the city in advance.",
+      "url": "https://en.wikipedia.org/wiki/Cegeka_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Genk’s football ground was first known as the Fenix Stadium, then Cristal Arena, Luminus Arena and, since 2021, Cegeka Arena.",
+      "zh": "瑟蓋卡競技場——亨克主場先後稱 Fenix、Cristal Arena、Luminus Arena，2021年起改為 Cegeka Arena。"
+    },
+    "architecture": {
+      "en": "The multi-purpose venue combines seated stands with a standing section for several thousand supporters. A ten-year naming deal with an IT company secured its current name.",
+      "zh": "這座多用途球場兼有座席與數千人站席；現名來自與資訊公司簽訂的十年冠名協議。"
+    },
+    "moments": {
+      "en": "Belgium played three internationals here in 2009, including a World Cup qualifier against Bosnia and Herzegovina.",
+      "zh": "2009年比利時國家隊在此踢了三場國際賽，包括對波士尼亞與赫塞哥維納的世界盃資格賽。"
+    },
+    "homeTeam": {
+      "en": "KRC Genk play their home matches here, and Heusden-Zolder borrowed it for their single top-flight season in 2003–04.",
+      "zh": "皇家亨克以此為主場，Heusden-Zolder 2003–04賽季唯一的頂級聯賽年度也曾借用。"
+    },
+    "visiting": {
+      "en": "The stadium is in Genk, in the province of Limburg near the Dutch border. Plan transport from the city in advance.",
+      "zh": "球場位於林堡省亨克市、鄰近荷蘭邊界，建議事先規劃交通。"
+    }
+  },
+  "nameZh": "瑟蓋卡競技場",
+  "nameZhAliases": [
+    "瑟蓋卡"
+  ]
+}

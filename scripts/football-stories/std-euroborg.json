@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-euroborg",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Euroborg"
+  ],
+  "claims": [
+    {
+      "text": "Euroborg became FC Groningen’s home in 2006.",
+      "url": "https://en.wikipedia.org/wiki/Euroborg"
+    },
+    {
+      "text": "Supporters know it as “the Green Hell” and “the Green Cathedral”, and a sponsor name was removed in 2021.",
+      "url": "https://en.wikipedia.org/wiki/Euroborg"
+    },
+    {
+      "text": "The stadium site is a mixed development with a casino, cinema, school, supermarket and fitness centre alongside the ground.",
+      "url": "https://en.wikipedia.org/wiki/Euroborg"
+    },
+    {
+      "text": "It hosted matches at the 2007 European Under-21 Championship, and 20,980 watched the Dutch women play Norway in a 2017 World Cup qualifier.",
+      "url": "https://en.wikipedia.org/wiki/Euroborg"
+    },
+    {
+      "text": "FC Groningen play their home games here, in green surroundings that match the club’s colours.",
+      "url": "https://en.wikipedia.org/wiki/Euroborg"
+    },
+    {
+      "text": "Groningen Europapark station is about 200 metres from the ground, with several trains and buses each hour.",
+      "url": "https://en.wikipedia.org/wiki/Euroborg"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Euroborg became FC Groningen’s home in 2006. Supporters know it as “the Green Hell” and “the Green Cathedral”, and a sponsor name was removed in 2021.",
+      "zh": "歐羅堡2006年成為格羅寧根主場，球迷稱它「綠色地獄」與「綠色大教堂」；冠名已於2021年撤除。"
+    },
+    "architecture": {
+      "en": "The stadium site is a mixed development with a casino, cinema, school, supermarket and fitness centre alongside the ground.",
+      "zh": "球場是一處複合開發的一部分，園區內還有賭場、電影院、學校、超市與健身中心。"
+    },
+    "moments": {
+      "en": "It hosted matches at the 2007 European Under-21 Championship, and 20,980 watched the Dutch women play Norway in a 2017 World Cup qualifier.",
+      "zh": "2007年 U21 歐錦賽在此舉行；2017年荷蘭女足對挪威的世界盃資格賽吸引20,980人。"
+    },
+    "homeTeam": {
+      "en": "FC Groningen play their home games here, in green surroundings that match the club’s colours.",
+      "zh": "格羅寧根以此為主場，滿場綠色呼應球隊代表色，主場氣勢十足。"
+    },
+    "visiting": {
+      "en": "Groningen Europapark station is about 200 metres from the ground, with several trains and buses each hour.",
+      "zh": "Groningen Europapark 車站距球場約200公尺，每小時有多班火車與公車。"
+    }
+  },
+  "nameZh": "歐羅堡球場",
+  "nameZhAliases": [
+    "歐羅堡"
+  ]
+}

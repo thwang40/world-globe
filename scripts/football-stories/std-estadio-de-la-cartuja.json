@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-estadio-de-la-cartuja",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was completed in 1999 for the World Championships in Athletics and was long known as the Olympic Stadium of Seville.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    },
+    {
+      "text": "It figured in the city’s unsuccessful bids for the 2004 and 2008 Olympics.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    },
+    {
+      "text": "It stands on the Isla de La Cartuja and was expanded in 2025.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    },
+    {
+      "text": "With the athletics era behind it, it is now used mostly for football.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    },
+    {
+      "text": "Celtic and Porto met here in the 2003 UEFA Cup final, when a light show illuminated the city during the UEFA festival.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    },
+    {
+      "text": "Real Betis are using La Cartuja as a temporary home while their own Estadio Benito Villamarín is renovated.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    },
+    {
+      "text": "The arrangement is not permanent.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    },
+    {
+      "text": "The ground is on the Isla de La Cartuja in Seville, away from Betis’s usual neighbourhood.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    },
+    {
+      "text": "Supporters should check the temporary venue on their ticket.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_de_La_Cartuja"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium was completed in 1999 for the World Championships in Athletics and was long known as the Olympic Stadium of Seville. It figured in the city’s unsuccessful bids for the 2004 and 2008 Olympics.",
+      "zh": "球場為1999年世界田徑錦標賽而建、同年完工，長期稱為塞維利亞奧林匹克球場，也曾納入該市申辦2004與2008年奧運的計畫，但均未成功。"
+    },
+    "architecture": {
+      "en": "It stands on the Isla de La Cartuja and was expanded in 2025. With the athletics era behind it, it is now used mostly for football.",
+      "zh": "球場坐落於 La Cartuja 島區，並在2025年擴建。告別以田徑為主的年代後，如今主要用於足球賽事。"
+    },
+    "moments": {
+      "en": "Celtic and Porto met here in the 2003 UEFA Cup final, when a light show illuminated the city during the UEFA festival.",
+      "zh": "2003年歐洲聯盟盃決賽由波爾圖與凱爾特人在此交手，賽事期間塞維利亞市區還舉行燈光秀慶祝歐足總嘉年華。"
+    },
+    "homeTeam": {
+      "en": "Real Betis are using La Cartuja as a temporary home while their own Estadio Benito Villamarín is renovated. The arrangement is not permanent.",
+      "zh": "皇家貝蒂斯在自家 Benito Villamarín 球場改建期間，暫以拉卡圖哈為主場；這是過渡安排，並非永久遷移。"
+    },
+    "visiting": {
+      "en": "The ground is on the Isla de La Cartuja in Seville, away from Betis’s usual neighbourhood. Supporters should check the temporary venue on their ticket.",
+      "zh": "球場位於塞維利亞的 La Cartuja 島區，不在貝蒂斯平日主場所在地。觀賽前務必確認門票上的臨時比賽場地。"
+    }
+  },
+  "nameZh": "拉卡圖哈體育場",
+  "nameZhAliases": [
+    "拉卡圖哈"
+  ]
+}

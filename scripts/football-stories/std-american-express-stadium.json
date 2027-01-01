@@ -1,0 +1,74 @@
+{
+  "stadiumId": "std-american-express-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/American_Express_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Developers handed the stadium over to Brighton & Hove Albion on 31 May 2011.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "The first competitive match was a Sussex Senior Cup final against Eastbourne Borough on 16 July that year.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "Often called the Amex or Falmer Stadium, it was designed to accommodate other sports and events as well as football.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "It ranks among the largest stadiums in South East England.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "Premier League football arrived in August 2017 after promotion, and European football followed on 21 September 2023 against AEK in the Europa League.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "The venue also staged 2015 Rugby World Cup and Women’s Euro 2022 matches.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "Brighton & Hove Albion have made the ground their base since 2011.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "Its arrival was followed within a few seasons by the club’s rise to the top flight.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "Falmer railway station, on the East Coastway Line, lies right next to the stadium.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    },
+    {
+      "text": "Taking the train from Brighton avoids the hunt for parking on the edge of the city.",
+      "url": "https://en.wikipedia.org/wiki/American_Express_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Developers handed the stadium over to Brighton & Hove Albion on 31 May 2011. The first competitive match was a Sussex Senior Cup final against Eastbourne Borough on 16 July that year.",
+      "zh": "法爾馬球場——2011年5月31日，開發商將球場交付布萊頓。首場正式比賽是同年7月16日的薩塞克斯高級盃決賽，對手為 Eastbourne Borough。"
+    },
+    "architecture": {
+      "en": "Often called the Amex or Falmer Stadium, it was designed to accommodate other sports and events as well as football. It ranks among the largest stadiums in South East England.",
+      "zh": "球場常被簡稱為 Amex 或法爾默球場，設計時即考慮承辦足球以外的運動與活動，規模在英格蘭東南部名列前茅。"
+    },
+    "moments": {
+      "en": "Premier League football arrived in August 2017 after promotion, and European football followed on 21 September 2023 against AEK in the Europa League. The venue also staged 2015 Rugby World Cup and Women’s Euro 2022 matches.",
+      "zh": "球隊升級後，2017年8月首度在此舉行英超比賽；2023年9月21日歐洲聯賽對 AEK 則是首場歐戰。球場也舉辦過2015年橄欖球世界盃與2022年女子歐洲盃賽事。"
+    },
+    "homeTeam": {
+      "en": "Brighton & Hove Albion have made the ground their base since 2011. Its arrival was followed within a few seasons by the club’s rise to the top flight.",
+      "zh": "布萊頓自2011年起以此為大本營。新球場落成後幾年間，球隊升上英格蘭頂級聯賽，並進一步踏上歐洲賽場。"
+    },
+    "visiting": {
+      "en": "Falmer railway station, on the East Coastway Line, lies right next to the stadium. Taking the train from Brighton avoids the hunt for parking on the edge of the city.",
+      "zh": "位於 East Coastway 鐵路線上的 Falmer 車站就在球場旁。從布萊頓搭火車前往，可省去在市郊尋找停車位的麻煩。"
+    }
+  },
+  "nameZh": "法爾馬球場",
+  "nameZhAliases": [
+    "法爾馬"
+  ]
+}

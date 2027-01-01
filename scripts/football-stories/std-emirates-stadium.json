@@ -1,0 +1,78 @@
+{
+  "stadiumId": "std-emirates-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Emirates_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Denied permission to enlarge Highbury, Arsenal explored a move from 1997 and bought an industrial and waste-disposal estate at Ashburton Grove in 2000.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "Financial difficulties delayed work until 2004, and the Emirates has been the club’s home since its completion in 2006.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "The old Highbury ground was redeveloped as the Highbury Square apartments.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "The all-seated bowl stands about 450 metres from Highbury on a far tighter urban site than many European grounds.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "Its pitch and groundsmanship have won international recognition, and supporters and broadcasters nicknamed the surface “the Carpet”.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "Arsène Wenger called the council-approved move the biggest decision in Arsenal’s history since Herbert Chapman was appointed in the 1920s.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "Beyond club football, the stadium hosts internationals, often serving as a European base for Brazil, as well as major concerts.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "Arsenal’s men have played here since 2006, and the women’s team made the stadium their home in 2024.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "The sponsorship name comes from the airline Emirates, although UEFA and FIFA competitions use the name Arsenal Stadium.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "The ground is in Holloway, north London.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+      "text": "Holloway Road, Drayton Park and Finsbury Park stations were earmarked for improvements to handle matchday crowds, and police restrict surrounding streets on match days, so arrive by public transport.",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Denied permission to enlarge Highbury, Arsenal explored a move from 1997 and bought an industrial and waste-disposal estate at Ashburton Grove in 2000. Financial difficulties delayed work until 2004, and the Emirates has been the club’s home since its completion in 2006. The old Highbury ground was redeveloped as the Highbury Square apartments.",
+      "zh": "兵工廠因海布里球場（Highbury）擴建申請遭伊斯林頓議會否決，1997年起研究搬遷，2000年買下 Ashburton Grove 的工業與廢棄物處理用地。資金困難使工程延至2004年才展開，2006年完工後成為球隊主場。舊海布里球場則改建為 Highbury Square 住宅社區。"
+    },
+    "architecture": {
+      "en": "The all-seated bowl stands about 450 metres from Highbury on a far tighter urban site than many European grounds. Its pitch and groundsmanship have won international recognition, and supporters and broadcasters nicknamed the surface “the Carpet”.",
+      "zh": "這座全座位的碗形球場距舊海布里約450公尺，建在倫敦寸土寸金的市區地塊上。球場草皮的養護水準屢獲國際肯定，球迷與媒體暱稱它為「地毯」（the Carpet）。"
+    },
+    "moments": {
+      "en": "Arsène Wenger called the council-approved move the biggest decision in Arsenal’s history since Herbert Chapman was appointed in the 1920s. Beyond club football, the stadium hosts internationals, often serving as a European base for Brazil, as well as major concerts.",
+      "zh": "溫格曾形容搬遷計畫是兵工廠自1920年代聘用赫伯特·查普曼以來最重大的決定。除了俱樂部賽事，酋長球場也舉辦國際賽，常被巴西國家隊當作在歐洲的臨時主場，並定期舉行大型演唱會。"
+    },
+    "homeTeam": {
+      "en": "Arsenal’s men have played here since 2006, and the women’s team made the stadium their home in 2024. The sponsorship name comes from the airline Emirates, although UEFA and FIFA competitions use the name Arsenal Stadium.",
+      "zh": "兵工廠男足自2006年起以此為主場，女足也在2024年正式進駐。球場名稱來自贊助商阿聯酋航空；在歐足總與國際足總的賽事中，則使用「Arsenal Stadium」的名稱。"
+    },
+    "visiting": {
+      "en": "The ground is in Holloway, north London. Holloway Road, Drayton Park and Finsbury Park stations were earmarked for improvements to handle matchday crowds, and police restrict surrounding streets on match days, so arrive by public transport.",
+      "zh": "球場位於倫敦北部的霍洛韋。興建時 Holloway Road、Drayton Park 與 Finsbury Park 三座車站規劃改善以疏運人潮；比賽日周邊街道實施交通管制，建議搭乘大眾運輸前往。"
+    }
+  },
+  "nameZh": "酋長球場",
+  "nameZhAliases": [
+    "酋長"
+  ]
+}

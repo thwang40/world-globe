@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-parque-de-jogos-comendador-joaquim-de-almeida-freitas",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Parque_de_Jogos_Comendador_Joaquim_de_Almeida_Freitas",
+    "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Comendador_Joaquim_de_Almeida_Freitas"
+  ],
+  "claims": [
+    {
+      "text": "The ground was built in 2002 after Moreirense won two promotions in a row, to stage their Primeira Liga matches in 2002–03.",
+      "url": "https://en.wikipedia.org/wiki/Parque_de_Jogos_Comendador_Joaquim_de_Almeida_Freitas"
+    },
+    {
+      "text": "Engineer Portilha designed the compact ground, which holds 6,150.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Comendador_Joaquim_de_Almeida_Freitas"
+    },
+    {
+      "text": "Early in its life safety concerns and the lighting towers drew criticism until it was cleared for use.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Comendador_Joaquim_de_Almeida_Freitas"
+    },
+    {
+      "text": "In 2025 plans emerged for a new 10,000-capacity stadium expected by 2030, with the present ground kept for training and reserve or under-23 matches.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Comendador_Joaquim_de_Almeida_Freitas"
+    },
+    {
+      "text": "Moreirense own and use the stadium, a sign of how a village club established itself at the highest level.",
+      "url": "https://en.wikipedia.org/wiki/Parque_de_Jogos_Comendador_Joaquim_de_Almeida_Freitas"
+    },
+    {
+      "text": "The stadium is in the town of Moreira de Cónegos in the municipality of Guimarães.",
+      "url": "https://en.wikipedia.org/wiki/Parque_de_Jogos_Comendador_Joaquim_de_Almeida_Freitas"
+    },
+    {
+      "text": "It is separate from Vitória’s ground in the city.",
+      "url": "https://en.wikipedia.org/wiki/Parque_de_Jogos_Comendador_Joaquim_de_Almeida_Freitas"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The ground was built in 2002 after Moreirense won two promotions in a row, to stage their Primeira Liga matches in 2002–03.",
+      "zh": "若阿金·德阿爾梅達·弗雷塔斯球場——莫雷拉人連續兩季升級後，於2002年建成本場，迎接2002–03賽季的葡超賽事。"
+    },
+    "architecture": {
+      "en": "Engineer Portilha designed the compact ground, which holds 6,150. Early in its life safety concerns and the lighting towers drew criticism until it was cleared for use.",
+      "zh": "由工程師 Portilha 設計，可容納6,150人。啟用初期照明塔與安全條件受批評，經審查後才獲准繼續使用。"
+    },
+    "moments": {
+      "en": "In 2025 plans emerged for a new 10,000-capacity stadium expected by 2030, with the present ground kept for training and reserve or under-23 matches.",
+      "zh": "2025年球會公布興建萬人新球場的計畫，目標是2030年前落實；現場地屆時留作訓練與預備隊比賽使用。"
+    },
+    "homeTeam": {
+      "en": "Moreirense own and use the stadium, a sign of how a village club established itself at the highest level.",
+      "zh": "莫雷拉人擁有並使用這座球場，見證一支村鎮球隊在頂級聯賽站穩腳步的歷程。"
+    },
+    "visiting": {
+      "en": "The stadium is in the town of Moreira de Cónegos in the municipality of Guimarães. It is separate from Vitória’s ground in the city.",
+      "zh": "球場位於吉馬朗伊什市轄下的莫雷拉德科尼戈斯鎮，與市區的維多利亞主場並非同一座。"
+    }
+  },
+  "nameZh": "若阿金·德阿爾梅達·弗雷塔斯球場",
+  "nameZhAliases": [
+    "若阿金·德阿爾梅達·弗雷塔斯",
+    "若阿金",
+    "德阿爾梅達",
+    "弗雷塔斯球場"
+  ]
+}

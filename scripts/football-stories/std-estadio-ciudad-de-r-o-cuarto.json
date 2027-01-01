@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-ciudad-de-r-o-cuarto",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Ciudad de Río Cuarto (https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
+    },
+    {
+      "text": "Opened 1938",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
+    },
+    {
+      "text": "Capacity 12000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
+    },
+    {
+      "text": "Home: Estudiantes (RC)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Río_Cuarto"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Ciudad de Río Cuarto opened in 1938 in Río Cuarto.",
+      "zh": "裡奧夸爾托市球場——里奧夸爾托市球場——Estadio Ciudad de Río Cuarto於1938年在裡奧誇爾託啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約12,000席。"
+    },
+    "architecture": {
+      "en": "Estadio Ciudad de Río Cuarto lists about 12,000 seats for football.",
+      "zh": "Estadio Ciudad de Río Cuarto設有足球用草皮與環繞看台，登錄容量約12,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Ciudad de Río Cuarto hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Ciudad de Río Cuarto依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Estudiantes (RC) list Estadio Ciudad de Río Cuarto as a home venue in the Liga Profesional.",
+      "zh": "Estudiantes (RC)在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Río Cuarto.",
+      "zh": "球場位於裡奧誇爾託，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "裡奧夸爾托市球場",
+  "nameZhAliases": [
+    "裡奧夸爾托市"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "stadiumId": "std-ram-n-s-nchez-pizju-n-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Sevilla’s stadium is named after former club president Ramón Sánchez-Pizjuán, who lived from 1900 to 1956.",
+      "url": "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+    },
+    {
+      "text": "Fans also call it La Bombonera de Nervión after the neighbourhood.",
+      "url": "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+    },
+    {
+      "text": "In May 2018 the club announced an expansion project intended to raise seating capacity to as much as 47,000, keeping the stadium on its Nervión site.",
+      "url": "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+    },
+    {
+      "text": "It staged the 1982 World Cup semi-final between West Germany and France and the 1986 European Cup final in which Steaua București beat Barcelona.",
+      "url": "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+    },
+    {
+      "text": "Spain’s national team has never lost an international here.",
+      "url": "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+    },
+    {
+      "text": "Sevilla FC make the ground their home, and its Bombonera nickname reflects the enclosed, intense character associated with their matches.",
+      "url": "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+    },
+    {
+      "text": "The stadium is in the Nervión district of Seville.",
+      "url": "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+    },
+    {
+      "text": "It is a different venue from La Cartuja and from Betis’s ground, so check which one your fixture uses.",
+      "url": "https://en.wikipedia.org/wiki/Ramón_Sánchez-Pizjuán_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Sevilla’s stadium is named after former club president Ramón Sánchez-Pizjuán, who lived from 1900 to 1956. Fans also call it La Bombonera de Nervión after the neighbourhood.",
+      "zh": "塞維利亞主場以前主席拉蒙·桑切斯·皮斯胡安（1900–1956）命名。球迷也依所在社區暱稱它為「內爾比翁的糖果盒」（La Bombonera de Nervión）。"
+    },
+    "architecture": {
+      "en": "In May 2018 the club announced an expansion project intended to raise seating capacity to as much as 47,000, keeping the stadium on its Nervión site.",
+      "zh": "球會在2018年5月公布擴建計畫，目標把座位數提高到最多約4.7萬，並留在內爾比翁原址。"
+    },
+    "moments": {
+      "en": "It staged the 1982 World Cup semi-final between West Germany and France and the 1986 European Cup final in which Steaua București beat Barcelona. Spain’s national team has never lost an international here.",
+      "zh": "這裡上演過1982年世界盃西德對法國的經典準決賽，以及1986年布加勒斯特星隊擊敗巴塞隆納的歐洲冠軍盃決賽。西班牙代表隊在此從未敗給外國對手。"
+    },
+    "homeTeam": {
+      "en": "Sevilla FC make the ground their home, and its Bombonera nickname reflects the enclosed, intense character associated with their matches.",
+      "zh": "塞維利亞隊以此為主場，「糖果盒」的暱稱也呼應了看臺緊密包圍、氣氛熾熱的比賽氛圍。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Nervión district of Seville. It is a different venue from La Cartuja and from Betis’s ground, so check which one your fixture uses.",
+      "zh": "球場位於塞維利亞的內爾比翁區。它與拉卡圖哈、貝蒂斯主場是不同場館，請確認賽事地點再出發。"
+    }
+  },
+  "nameZh": "拉蒙·桑切斯·皮斯胡安球場",
+  "nameZhAliases": [
+    "拉蒙·桑切斯·皮斯胡安",
+    "桑切斯",
+    "皮斯胡安"
+  ]
+}

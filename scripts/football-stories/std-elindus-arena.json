@@ -1,0 +1,60 @@
+{
+  "stadiumId": "std-elindus-arena",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Elindus_Arena",
+    "https://en.wikipedia.org/wiki/Elindus_Arena"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was created for the 1957 World Road Cycling Championships, when riders entered over a bridge across the Waregem ponds and Rik Van Steenbergen won the title.",
+      "url": "https://nl.wikipedia.org/wiki/Elindus_Arena"
+    },
+    {
+      "text": "Its former name, Rainbow Stadium, recalled the rainbow jersey of cycling’s world champions.",
+      "url": "https://en.wikipedia.org/wiki/Elindus_Arena"
+    },
+    {
+      "text": "The city owns it and Zulte Waregem use it on a long lease.",
+      "url": "https://en.wikipedia.org/wiki/Elindus_Arena"
+    },
+    {
+      "text": "The bridge and the stadium’s name are among the few surviving traces of that 1957 festival of cycling.",
+      "url": "https://nl.wikipedia.org/wiki/Elindus_Arena"
+    },
+    {
+      "text": "SV Zulte Waregem play here, and the ground has carried the sponsor name Elindus Arena since 2020–21.",
+      "url": "https://en.wikipedia.org/wiki/Elindus_Arena"
+    },
+    {
+      "text": "The stadium is in Waregem, near the Gaverbeek stream that gave it a local nickname.",
+      "url": "https://en.wikipedia.org/wiki/Elindus_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium was created for the 1957 World Road Cycling Championships, when riders entered over a bridge across the Waregem ponds and Rik Van Steenbergen won the title.",
+      "zh": "球場因1957年世界公路自行車錦標賽而生，車手經水塘上的橋進場，Rik Van Steenbergen 奪冠。"
+    },
+    "architecture": {
+      "en": "Its former name, Rainbow Stadium, recalled the rainbow jersey of cycling’s world champions. The city owns it and Zulte Waregem use it on a long lease.",
+      "zh": "舊名「彩虹球場」取自自行車世界冠軍的彩虹衫；產權屬瓦勒海姆市，球會長期承租使用。"
+    },
+    "moments": {
+      "en": "The bridge and the stadium’s name are among the few surviving traces of that 1957 festival of cycling.",
+      "zh": "當年的橋梁與球場名稱，是1957年自行車盛會僅存的少數遺跡，見證它的特殊起源。"
+    },
+    "homeTeam": {
+      "en": "SV Zulte Waregem play here, and the ground has carried the sponsor name Elindus Arena since 2020–21.",
+      "zh": "華雷根祖爾特以此為主場，2020–21賽季起冠名 Elindus Arena。"
+    },
+    "visiting": {
+      "en": "The stadium is in Waregem, near the Gaverbeek stream that gave it a local nickname.",
+      "zh": "球場位於瓦勒海姆，鄰近 Gaverbeek 溪，當地也以此溪名暱稱這塊場地。"
+    }
+  },
+  "nameZh": "彩虹體育場",
+  "nameZhAliases": [
+    "彩虹",
+    "彩虹球場"
+  ]
+}

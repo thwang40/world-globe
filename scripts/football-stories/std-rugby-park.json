@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-rugby-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rugby_Park"
+  ],
+  "claims": [
+    {
+      "text": "Kilmarnock moved to Dundonald Road in 1877, and the present Rugby Park opened in 1899 on former recreation and farming ground.",
+      "url": "https://en.wikipedia.org/wiki/Rugby_Park"
+    },
+    {
+      "text": "A major redevelopment in 1994–95 made it all-seated.",
+      "url": "https://en.wikipedia.org/wiki/Rugby_Park"
+    },
+    {
+      "text": "In August 2010 the West Stand was renamed for Frank Beattie, captain of the 1965 champions.",
+      "url": "https://en.wikipedia.org/wiki/Rugby_Park"
+    },
+    {
+      "text": "In May 1998 it hosted the last Ayrshire Cup final, in which Kilmarnock came from 2–0 down to beat Ayr United 4–2.",
+      "url": "https://en.wikipedia.org/wiki/Rugby_Park"
+    },
+    {
+      "text": "Kilmarnock play their home matches here, in a ground that has also staged rugby, concerts and international football.",
+      "url": "https://en.wikipedia.org/wiki/Rugby_Park"
+    },
+    {
+      "text": "The stadium is in the town of Kilmarnock in Ayrshire, south-west of Glasgow.",
+      "url": "https://en.wikipedia.org/wiki/Rugby_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Kilmarnock moved to Dundonald Road in 1877, and the present Rugby Park opened in 1899 on former recreation and farming ground.",
+      "zh": "橄欖球公園球場——基爾馬諾克1877年落腳 Dundonald Road，現今的 Rugby Park 於1899年在休閒與農地上啟用。"
+    },
+    "architecture": {
+      "en": "A major redevelopment in 1994–95 made it all-seated. In August 2010 the West Stand was renamed for Frank Beattie, captain of the 1965 champions.",
+      "zh": "1994至1995年大改建為全座位；2010年8月西看臺改名，紀念1965年奪冠隊長 Frank Beattie。"
+    },
+    "moments": {
+      "en": "In May 1998 it hosted the last Ayrshire Cup final, in which Kilmarnock came from 2–0 down to beat Ayr United 4–2.",
+      "zh": "1998年5月最後一屆 Ayrshire Cup 決賽在此舉行，Kilmarnock 落後兩球後4比2逆轉 Ayr United。"
+    },
+    "homeTeam": {
+      "en": "Kilmarnock play their home matches here, in a ground that has also staged rugby, concerts and international football.",
+      "zh": "基爾馬諾克以此為主場，球場也舉辦過橄欖球、演唱會與國際足球賽。"
+    },
+    "visiting": {
+      "en": "The stadium is in the town of Kilmarnock in Ayrshire, south-west of Glasgow.",
+      "zh": "球場位於格拉斯哥西南方艾爾郡的基爾馬諾克鎮，前往時請以該鎮為目的地。"
+    }
+  },
+  "nameZh": "橄欖球公園球場",
+  "nameZhAliases": [
+    "橄欖球公園"
+  ]
+}

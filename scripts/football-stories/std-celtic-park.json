@@ -1,0 +1,74 @@
+{
+  "stadiumId": "std-celtic-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Celtic_Park"
+  ],
+  "claims": [
+    {
+      "text": "Celtic opened their first Parkhead ground in 1888 and moved to the present site in 1892 after a steep rent rise.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "A journalist likened the move to leaving a graveyard for paradise.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "The North, Jock Stein and Lisbon Lions stands form a continuous two-tier arc around three sides, facing the Main Stand.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "The phased rebuild finished in August 1998.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "An Old Firm derby on 1 January 1938 drew the record 83,500.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "In 1894 the club built Britain’s first press box at a football ground.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "Celtic play here, and the East Stand honours the Lisbon Lions who won the 1967 European Cup.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "A section of rail seating was fitted in 2016.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "Celtic Park, nicknamed Paradise, is in Parkhead in the east end of Glasgow.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+      "text": "Allow time for the large crowd.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Celtic opened their first Parkhead ground in 1888 and moved to the present site in 1892 after a steep rent rise. A journalist likened the move to leaving a graveyard for paradise.",
+      "zh": "凱爾特公園球場——塞爾特人1888年在 Parkhead 啟用首座球場，因租金大漲於1892年遷至現址；記者形容如同離開墓園走進天堂。"
+    },
+    "architecture": {
+      "en": "The North, Jock Stein and Lisbon Lions stands form a continuous two-tier arc around three sides, facing the Main Stand. The phased rebuild finished in August 1998.",
+      "zh": "北看臺、Jock Stein 與 Lisbon Lions 看臺三面相連成雙層環形，對面是主看臺；分期重建1998年8月完成。"
+    },
+    "moments": {
+      "en": "An Old Firm derby on 1 January 1938 drew the record 83,500. In 1894 the club built Britain’s first press box at a football ground.",
+      "zh": "1938年元旦的老字號德比創下83,500人紀錄；1894年球會建成英國足球場首座記者席。"
+    },
+    "homeTeam": {
+      "en": "Celtic play here, and the East Stand honours the Lisbon Lions who won the 1967 European Cup. A section of rail seating was fitted in 2016.",
+      "zh": "塞爾特人以此為主場，東看臺紀念1967年奪得歐洲冠軍盃的「里斯本雄獅」；2016年增設安全站席座椅。"
+    },
+    "visiting": {
+      "en": "Celtic Park, nicknamed Paradise, is in Parkhead in the east end of Glasgow. Allow time for the large crowd.",
+      "zh": "球場暱稱「天堂」，位於格拉斯哥東區的 Parkhead，觀眾眾多，請提早出發。"
+    }
+  },
+  "nameZh": "凱爾特公園球場",
+  "nameZhAliases": [
+    "凱爾特公園"
+  ]
+}

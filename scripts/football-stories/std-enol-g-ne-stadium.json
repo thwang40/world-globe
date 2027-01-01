@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-enol-g-ne-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Şenol_Güneş_Stadium",
+    "https://tr.wikipedia.org/wiki/%C5%9Eenol_G%C3%BCne%C5%9F_Spor_Kompleksi"
+  ],
+  "claims": [
+    {
+      "text": "Opened to the public on 18 December 2016, it replaced Trabzonspor’s Hüseyin Avni Aker Stadium, built in 1951.",
+      "url": "https://en.wikipedia.org/wiki/Şenol_Güneş_Stadium"
+    },
+    {
+      "text": "It honours goalkeeper and coach Şenol Güneş.",
+      "url": "https://en.wikipedia.org/wiki/Şenol_Güneş_Stadium"
+    },
+    {
+      "text": "The stadium was built on reclaimed land by the sea at Akyazı, with construction lasting around three years.",
+      "url": "https://tr.wikipedia.org/wiki/%C5%9Eenol_G%C3%BCne%C5%9F_Spor_Kompleksi"
+    },
+    {
+      "text": "The first match, on 29 January 2017, saw Trabzonspor beat Gaziantepspor 4–0, with Fabián Castillo scoring the stadium’s opening goal.",
+      "url": "https://tr.wikipedia.org/wiki/%C5%9Eenol_G%C3%BCne%C5%9F_Spor_Kompleksi"
+    },
+    {
+      "text": "Trabzonspor play their Süper Lig home matches here, in a stadium carrying the name of one of the club’s greatest figures.",
+      "url": "https://en.wikipedia.org/wiki/Şenol_Güneş_Stadium"
+    },
+    {
+      "text": "The stadium is in the Akyazı neighbourhood of Ortahisar, Trabzon; a tram link to the city centre has been proposed.",
+      "url": "https://en.wikipedia.org/wiki/Şenol_Güneş_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Opened to the public on 18 December 2016, it replaced Trabzonspor’s Hüseyin Avni Aker Stadium, built in 1951. It honours goalkeeper and coach Şenol Güneş.",
+      "zh": "帕帕拉公園球場2016年12月18日啟用，取代1951年興建的舊主場；名稱紀念出身本隊的門將與名帥 Şenol Güneş。"
+    },
+    "architecture": {
+      "en": "The stadium was built on reclaimed land by the sea at Akyazı, with construction lasting around three years.",
+      "zh": "球場建在 Akyazı 海邊的填海土地上，工程歷時約三年，從海岸填出整塊建場用地。"
+    },
+    "moments": {
+      "en": "The first match, on 29 January 2017, saw Trabzonspor beat Gaziantepspor 4–0, with Fabián Castillo scoring the stadium’s opening goal.",
+      "zh": "2017年1月29日首戰，特拉布宗4比0擊敗 Gaziantepspor，Fabián Castillo 攻入球場首球。"
+    },
+    "homeTeam": {
+      "en": "Trabzonspor play their Süper Lig home matches here, in a stadium carrying the name of one of the club’s greatest figures.",
+      "zh": "特拉布宗以此出戰土超主場，球場以隊史最具代表性的人物之一命名。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Akyazı neighbourhood of Ortahisar, Trabzon; a tram link to the city centre has been proposed.",
+      "zh": "球場位於特拉布宗 Ortahisar 區的 Akyazı，通往市中心的輕軌仍在規劃中。"
+    }
+  },
+  "nameZh": "帕帕拉公園球場",
+  "nameZhAliases": [
+    "帕帕拉公園"
+  ]
+}

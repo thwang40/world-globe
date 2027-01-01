@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-stadion-galgenwaard",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadion_Galgenwaard"
+  ],
+  "claims": [
+    {
+      "text": "Galgenwaard has been FC Utrecht’s home since 1970 and an extensive facelift brought it back into use in 1982.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_Galgenwaard"
+    },
+    {
+      "text": "A fresh rebuild at the start of this century replaced the stands one by one.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_Galgenwaard"
+    },
+    {
+      "text": "The 1982 design was celebrated as one of the world’s most modern, chiefly because of a moat around the pitch.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_Galgenwaard"
+    },
+    {
+      "text": "The new main stand opened on the north side for 2001–02.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_Galgenwaard"
+    },
+    {
+      "text": "It staged the final of the 2005 World Youth Championship and four group matches of the 2017 Women’s European Championship.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_Galgenwaard"
+    },
+    {
+      "text": "FC Utrecht play here, and the Dutch national team has used the stadium for seven international matches.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_Galgenwaard"
+    },
+    {
+      "text": "The stadium is in Utrecht, a central city that is quick to reach by rail from Amsterdam.",
+      "url": "https://en.wikipedia.org/wiki/Stadion_Galgenwaard"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Galgenwaard has been FC Utrecht’s home since 1970 and an extensive facelift brought it back into use in 1982. A fresh rebuild at the start of this century replaced the stands one by one.",
+      "zh": "高根華德自1970年起為烏德勒支主場，1982年大整修後重開；本世紀初再次逐座重建看臺。"
+    },
+    "architecture": {
+      "en": "The 1982 design was celebrated as one of the world’s most modern, chiefly because of a moat around the pitch. The new main stand opened on the north side for 2001–02.",
+      "zh": "1982年的設計以環繞球場的壕溝聞名，被視為當時全球最現代的球場之一；新主看臺2001–02賽季在北側啟用。"
+    },
+    "moments": {
+      "en": "It staged the final of the 2005 World Youth Championship and four group matches of the 2017 Women’s European Championship.",
+      "zh": "2005年世界青年錦標賽決賽在此舉行，2017年女子歐洲盃也有四場小組賽落戶本場。"
+    },
+    "homeTeam": {
+      "en": "FC Utrecht play here, and the Dutch national team has used the stadium for seven international matches.",
+      "zh": "烏德勒支以此為主場，荷蘭國家隊也曾在此出戰七場國際賽，地位不僅限於俱樂部。"
+    },
+    "visiting": {
+      "en": "The stadium is in Utrecht, a central city that is quick to reach by rail from Amsterdam.",
+      "zh": "球場位於荷蘭中部的烏得勒支，從阿姆斯特丹搭火車很快就能抵達。"
+    }
+  },
+  "nameZh": "高根華德運動場",
+  "nameZhAliases": [
+    "高根華德",
+    "高根華德自"
+  ]
+}

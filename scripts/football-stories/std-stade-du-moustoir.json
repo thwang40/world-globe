@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-stade-du-moustoir",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+  ],
+  "claims": [
+    {
+      "text": "The stadium, officially Stade du Moustoir – Yves Allainmat, is the home of FC Lorient.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+    },
+    {
+      "text": "A new south stand set the present layout.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+    },
+    {
+      "text": "It is a multi-use municipal-style venue mainly devoted to football, with the rebuilt south end completing the enclosure of the pitch.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+    },
+    {
+      "text": "On 20 December 2020 a lighting ramp fell on a volunteer groundsman after a derby with Rennes; the 38-year-old later died of his injuries.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+    },
+    {
+      "text": "The accident is a sombre part of the ground’s history.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+    },
+    {
+      "text": "FC Lorient, known as Les Merlus, play their home games here, including the Breton derby against Rennes.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+    },
+    {
+      "text": "The stadium is in Lorient, a port town in Brittany.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+    },
+    {
+      "text": "Check local transport to the ground before travelling to this Atlantic port.",
+      "url": "https://en.wikipedia.org/wiki/Stade_du_Moustoir"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium, officially Stade du Moustoir – Yves Allainmat, is the home of FC Lorient. A new south stand set the present layout.",
+      "zh": "球場全名穆斯圖瓦－Yves Allainmat 球場，是洛里昂足球俱樂部的主場；新建南看臺確立了現今格局。"
+    },
+    "architecture": {
+      "en": "It is a multi-use municipal-style venue mainly devoted to football, with the rebuilt south end completing the enclosure of the pitch.",
+      "zh": "這是一座以足球為主的多用途球場，重建後的南看臺讓看臺對球場的包圍更完整。"
+    },
+    "moments": {
+      "en": "On 20 December 2020 a lighting ramp fell on a volunteer groundsman after a derby with Rennes; the 38-year-old later died of his injuries. The accident is a sombre part of the ground’s history.",
+      "zh": "2020年12月20日布列塔尼德比賽後，燈架墜落砸中一名義工場務，38歲的他傷重不治，是球場史上沉痛的一頁。"
+    },
+    "homeTeam": {
+      "en": "FC Lorient, known as Les Merlus, play their home games here, including the Breton derby against Rennes.",
+      "zh": "有「無鬚鱈」（Les Merlus）暱稱的洛里昂在此主場出賽，其中包括對雷恩的布列塔尼德比。"
+    },
+    "visiting": {
+      "en": "The stadium is in Lorient, a port town in Brittany. Check local transport to the ground before travelling to this Atlantic port.",
+      "zh": "球場位於布列塔尼大西洋沿岸的港城洛里昂，出發前請先查詢當地交通方式。"
+    }
+  },
+  "nameZh": "穆斯圖瓦球場",
+  "nameZhAliases": [
+    "穆斯圖瓦",
+    "球場全名穆斯圖瓦"
+  ]
+}

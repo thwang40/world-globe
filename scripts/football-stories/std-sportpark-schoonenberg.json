@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-sportpark-schoonenberg",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sportpark_Schoonenberg"
+  ],
+  "claims": [
+    {
+      "text": "Telstar’s home in Velsen-Zuid opened in 1948 and saw modest renovations in 1999, 2009 and 2025.",
+      "url": "https://en.wikipedia.org/wiki/Sportpark_Schoonenberg"
+    },
+    {
+      "text": "It has traded under the names BUKO Stadion and 711 Stadion.",
+      "url": "https://en.wikipedia.org/wiki/Sportpark_Schoonenberg"
+    },
+    {
+      "text": "A 1999 conversion made the east stand all-seated, the west stand added new changing rooms in 2009, and north and south stands arrived in 2025.",
+      "url": "https://en.wikipedia.org/wiki/Sportpark_Schoonenberg"
+    },
+    {
+      "text": "In 2025 Telstar replaced the artificial pitch with natural grass as part of the work needed to meet Eredivisie requirements.",
+      "url": "https://en.wikipedia.org/wiki/Sportpark_Schoonenberg"
+    },
+    {
+      "text": "Telstar’s men’s and women’s teams both play here, giving a small club from the IJmond area a compact and familiar base.",
+      "url": "https://en.wikipedia.org/wiki/Sportpark_Schoonenberg"
+    },
+    {
+      "text": "The stadium is in Velsen-Zuid, west of Amsterdam near the coast.",
+      "url": "https://en.wikipedia.org/wiki/Sportpark_Schoonenberg"
+    },
+    {
+      "text": "Capacity is small, so sort out tickets early.",
+      "url": "https://en.wikipedia.org/wiki/Sportpark_Schoonenberg"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Telstar’s home in Velsen-Zuid opened in 1948 and saw modest renovations in 1999, 2009 and 2025. It has traded under the names BUKO Stadion and 711 Stadion.",
+      "zh": "舍嫩貝格運動公園球場——Sportpark Schoonenberg——泰斯達位於 Velsen-Zuid 的主場1948年啟用，1999、2009與2025年陸續整修，冠名曾用 BUKO 與711。"
+    },
+    "architecture": {
+      "en": "A 1999 conversion made the east stand all-seated, the west stand added new changing rooms in 2009, and north and south stands arrived in 2025.",
+      "zh": "1999年東看臺改為全座位，2009年西看臺帶來新更衣室，2025年再添南北兩座看臺，規模明顯升級。"
+    },
+    "moments": {
+      "en": "In 2025 Telstar replaced the artificial pitch with natural grass as part of the work needed to meet Eredivisie requirements.",
+      "zh": "為符合荷甲規定，泰斯達2025年把人工草皮換成天然草，是球隊重返頂級聯賽的重要一步。"
+    },
+    "homeTeam": {
+      "en": "Telstar’s men’s and women’s teams both play here, giving a small club from the IJmond area a compact and familiar base.",
+      "zh": "泰斯達男女足都在此出賽，這支來自 IJmond 地區的小球會在熟悉的家園作戰。"
+    },
+    "visiting": {
+      "en": "The stadium is in Velsen-Zuid, west of Amsterdam near the coast. Capacity is small, so sort out tickets early.",
+      "zh": "球場位於阿姆斯特丹以西、近海的 Velsen-Zuid，座位有限，購票宜趁早。"
+    }
+  },
+  "nameZh": "舍嫩貝格運動公園球場",
+  "nameZhAliases": [
+    "舍嫩貝格運動公園"
+  ]
+}

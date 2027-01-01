@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-estadio-riazor",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Riazor"
+  ],
+  "claims": [
+    {
+      "text": "Deportivo, founded in 1906, are closely tied to Riazor, although proper stands and changing rooms were not installed until 1944.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    },
+    {
+      "text": "The stadium was renovated for the 1982 World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    },
+    {
+      "text": "This municipal all-seater is the largest stadium in Galicia.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    },
+    {
+      "text": "It has carried the name Abanca-Riazor since a sponsorship agreement announced on 29 June 2017.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    },
+    {
+      "text": "Three matches of the 1982 World Cup were played here, and Spain have used the ground for friendlies and qualifiers.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    },
+    {
+      "text": "It also holds the record third-tier crowd of 29,079.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    },
+    {
+      "text": "Deportivo de A Coruña play their home games here, and the record lower-division crowd shows how the city kept faith with the club outside the top flight.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    },
+    {
+      "text": "Riazor is in A Coruña, Galicia, sharing its name with the city’s well-known beach area.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    },
+    {
+      "text": "Coastal weather can turn quickly, so bring a layer.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Riazor"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Deportivo, founded in 1906, are closely tied to Riazor, although proper stands and changing rooms were not installed until 1944. The stadium was renovated for the 1982 World Cup.",
+      "zh": "1906年成立的拉科魯尼亞與里亞索淵源深厚，不過看臺與更衣室等基本設施直到1944年才建置完成。球場其後為1982年世界盃翻修。"
+    },
+    "architecture": {
+      "en": "This municipal all-seater is the largest stadium in Galicia. It has carried the name Abanca-Riazor since a sponsorship agreement announced on 29 June 2017.",
+      "zh": "這座市立全座位球場是加利西亞最大的體育場。2017年6月29日宣布贊助協議後，冠名為 Abanca-Riazor。"
+    },
+    "moments": {
+      "en": "Three matches of the 1982 World Cup were played here, and Spain have used the ground for friendlies and qualifiers. It also holds the record third-tier crowd of 29,079.",
+      "zh": "1982年世界盃有三場比賽在此舉行，西班牙代表隊也曾在這裡踢友誼賽與資格賽。29,079人更創下西班牙第三級聯賽單場觀眾紀錄。"
+    },
+    "homeTeam": {
+      "en": "Deportivo de A Coruña play their home games here, and the record lower-division crowd shows how the city kept faith with the club outside the top flight.",
+      "zh": "拉科魯尼亞以此為主場；即使球隊身處低級別聯賽仍能吸引破紀錄人潮，足見這座城市對球會的支持。"
+    },
+    "visiting": {
+      "en": "Riazor is in A Coruña, Galicia, sharing its name with the city’s well-known beach area. Coastal weather can turn quickly, so bring a layer.",
+      "zh": "里亞索位於加利西亞的拉科魯尼亞，球場名稱與市內知名海灘區相同。海濱天氣變化快，建議多帶一件外套。"
+    }
+  },
+  "nameZh": "里亞索球場",
+  "nameZhAliases": [
+    "里亞索"
+  ]
+}

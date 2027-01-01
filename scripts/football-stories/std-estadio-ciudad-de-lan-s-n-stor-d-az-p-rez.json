@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-ciudad-de-lan-s-n-stor-d-az-p-rez",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Ciudad de Lanús – Néstor Díaz Pérez (https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+    },
+    {
+      "text": "Opened 1929",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+    },
+    {
+      "text": "Capacity 49584",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+    },
+    {
+      "text": "Home: Lanús",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Ciudad_de_Lanús_–_Néstor_Díaz_Pérez"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez opened in 1929 in Lanús.",
+      "zh": "拉努斯市球場——Estadio Ciudad de Lanús – Néstor Díaz Pérez於1929年在拉努斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,584席。"
+    },
+    "architecture": {
+      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez lists about 49,584 seats for football.",
+      "zh": "Estadio Ciudad de Lanús – Néstor Díaz Pérez設有足球用草皮與環繞看台，登錄容量約49,584席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Ciudad de Lanús – Néstor Díaz Pérez hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Ciudad de Lanús – Néstor Díaz Pérez依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Lanús list Estadio Ciudad de Lanús – Néstor Díaz Pérez as a home venue in the Liga Profesional.",
+      "zh": "拉努斯在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Lanús.",
+      "zh": "球場位於拉努斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "拉努斯市球場",
+  "nameZhAliases": [
+    "拉努斯市"
+  ]
+}

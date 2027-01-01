@@ -1,0 +1,72 @@
+{
+  "stadiumId": "std-bernab-u-stadium",
+  "sources": [
+    "https://www.realmadrid.com/en-US/news/club/latest-news/el-bernabeu-cumple-79-anos-14-12-2026",
+    "https://www.realmadrid.com/en-US/bernabeu-stadium/new-stadium/a-legendary-stadium",
+    "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Inaugurated 14 December 1947; Real Madrid beat Os Belenenses 3–1 and Barinaga scored first",
+      "url": "https://www.realmadrid.com/en-US/news/club/latest-news/el-bernabeu-cumple-79-anos-14-12-2026"
+    },
+    {
+      "text": "Club members voted in 1955 to name the stadium after president Santiago Bernabéu",
+      "url": "https://www.realmadrid.com/en-US/bernabeu-stadium/new-stadium/a-legendary-stadium"
+    },
+    {
+      "text": "Architects Manuel Muñoz Monasterio and Luis Alemany Soler; opening capacity 75,145",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium"
+    },
+    {
+      "text": "Hosted European Cup / Champions League finals in 1957, 1969, 1980 and 2010",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium"
+    },
+    {
+      "text": "Hosted 1964 European Nations' Cup final (Spain 2–1 USSR) and 1982 World Cup final",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium"
+    },
+    {
+      "text": "Hosted the second leg of the 2018 Copa Libertadores final between River Plate and Boca Juniors",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium"
+    },
+    {
+      "text": "Renovation from June 2019 to late 2024 added a retractable roof; capacity 83,186",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium"
+    },
+    {
+      "text": "Santiago Bernabéu station on Metro Line 10 serves the stadium",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium"
+    },
+    {
+      "text": "1955 expansion to 125,000; floodlights installed 1957; Tour Bernabéu and museum opened 1999",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Santiago Bernabéu became president in 1943 and pushed through a replacement for the cramped old Chamartín ground, financed largely by bonds and supporters. The Nuevo Chamartín was inaugurated on 14 December 1947 with a 3–1 friendly win over Portugal’s Os Belenenses, Sabino Barinaga scoring the first goal. In 1955 the members voted to give the stadium the president’s name.",
+      "zh": "伯納烏1943年出任主席後，力主以新球場取代不敷使用的舊查馬丁球場，資金主要靠發行債券與會員支持籌措。新查馬丁球場於1947年12月14日啟用，皇家馬德里在友誼賽3比1擊敗葡萄牙的貝倫人隊，巴里納加攻進球場首球。1955年會員投票決定以這位主席的名字為球場命名。"
+    },
+    "architecture": {
+      "en": "Manuel Muñoz Monasterio and Luis Alemany Soler drew the original design, which opened with room for 75,145 people. Later rebuilds added tiers, roofing and corner towers, and the project that started in June 2019 wrapped the stadium in a new shell with a retractable roof. Since that work finished in late 2024 the capacity has been 83,186.",
+      "zh": "原始設計出自穆尼奧斯·莫納斯特里奧（Manuel Muñoz Monasterio）與阿萊馬尼·索萊爾（Luis Alemany Soler），啟用時可容納75,145人。其後歷次工程陸續增建看臺、屋頂與角落塔樓；2019年6月動工的全面改造為球場披上全新外殼並加裝可開合屋頂，2024年底完工後容量為83,186人。"
+    },
+    "moments": {
+      "en": "The Bernabéu has staged the European Cup or Champions League final four times, in 1957, 1969, 1980 and 2010. Spain beat the Soviet Union 2–1 here to win the 1964 European Nations’ Cup, and Italy defeated West Germany in the 1982 World Cup final. In December 2018 the second leg of the Copa Libertadores final was moved from Buenos Aires to Madrid, where River Plate beat Boca Juniors.",
+      "zh": "伯納烏曾四度舉辦歐洲冠軍盃／歐冠決賽（1957、1969、1980、2010年）。1964年西班牙在此2比1擊敗蘇聯奪得歐洲國家盃，1982年世界盃決賽由義大利擊敗西德。2018年12月，南美自由盃決賽次回合從布宜諾斯艾利斯移師馬德里，河床在此擊敗博卡青年捧盃。"
+    },
+    "homeTeam": {
+      "en": "Real Madrid have made the ground their home since 1947, moving into a stadium built specifically to fund and house a bigger club. Since 1999 the Bernabéu Tour and club museum have let visitors follow that story away from matchdays. Floodlights added in 1957 and a 1955 expansion to 125,000 places show how quickly the ground grew with the club’s early European Cup era.",
+      "zh": "皇家馬德里自1947年起以此為主場，這座球場當初正是為了支撐一支更大規模的俱樂部而建。自1999年起，伯納烏導覽與俱樂部博物館讓訪客在非比賽日也能走讀這段歷史。1955年擴建至可容納12.5萬人、1957年加裝照明燈，反映球場隨著球會早年的歐洲冠軍盃歲月迅速成長。"
+    },
+    "visiting": {
+      "en": "The stadium fills a block in the Chamartín district beside Paseo de la Castellana, with its own Santiago Bernabéu station on Metro Line 10. City buses also stop around the perimeter streets, including Concha Espina. On matchdays allow time for security queues, and follow the gate and tier shown on your ticket.",
+      "zh": "球場位於馬德里查馬丁區，緊鄰卡斯提亞納大道，地鐵10號線的 Santiago Bernabéu 站出站即達，周邊的 Concha Espina 等街道也有多線公車停靠。比賽日請預留安檢排隊時間，並依門票標示的閘門與樓層入場。"
+    }
+  },
+  "nameZh": "伯納烏球場",
+  "nameZhAliases": [
+    "伯納烏"
+  ]
+}

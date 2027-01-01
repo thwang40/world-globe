@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-stade-oc-ane",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Océane"
+  ],
+  "claims": [
+    {
+      "text": "Built on the former Soquence rail yard bought in 2008, the stadium was inaugurated on 12 July 2012.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Océane"
+    },
+    {
+      "text": "It became the largest stadium in Normandy.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Océane"
+    },
+    {
+      "text": "Designed and built by a consortium including architect Luc Delamain, the venue is used mainly for football and has a performance space for shows with larger crowds.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Océane"
+    },
+    {
+      "text": "Residents voted on the name in 2012, and the stadium was chosen to host matches up to the quarter-finals of the 2019 Women’s World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Océane"
+    },
+    {
+      "text": "Le Havre AC moved here from the Stade Jules-Deschaseaux on the other side of the city.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Océane"
+    },
+    {
+      "text": "The stadium is in Le Havre in Seine-Maritime, on the side of the city opposite the old ground.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Océane"
+    },
+    {
+      "text": "Check your route before setting out.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Océane"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built on the former Soquence rail yard bought in 2008, the stadium was inaugurated on 12 July 2012. It became the largest stadium in Normandy.",
+      "zh": "海洋球場建在2008年購入的 Soquence 舊鐵路調車場上，2012年7月12日啟用，成為諾曼第地區最大的球場。"
+    },
+    "architecture": {
+      "en": "Designed and built by a consortium including architect Luc Delamain, the venue is used mainly for football and has a performance space for shows with larger crowds.",
+      "zh": "由包含建築師 Luc Delamain 在內的團隊統包設計施工，以足球為主，另可作大型演出場地容納更多觀眾。"
+    },
+    "moments": {
+      "en": "Residents voted on the name in 2012, and the stadium was chosen to host matches up to the quarter-finals of the 2019 Women’s World Cup.",
+      "zh": "2012年由都會區居民投票決定名稱；2019年女子世界盃在此舉辦多場比賽，一直到八強戰。"
+    },
+    "homeTeam": {
+      "en": "Le Havre AC moved here from the Stade Jules-Deschaseaux on the other side of the city.",
+      "zh": "勒阿弗爾自市區另一端的 Jules-Deschaseaux 球場遷至此地，展開新時代，是該市足球的新地標。"
+    },
+    "visiting": {
+      "en": "The stadium is in Le Havre in Seine-Maritime, on the side of the city opposite the old ground. Check your route before setting out.",
+      "zh": "球場位於濱海塞納省勒阿弗爾，與舊球場分處城市兩端，出發前請確認路線。"
+    }
+  },
+  "nameZh": "海洋球場",
+  "nameZhAliases": [
+    "海洋"
+  ]
+}

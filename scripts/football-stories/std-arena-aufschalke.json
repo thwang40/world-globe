@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-arena-aufschalke",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+  ],
+  "claims": [
+    {
+      "text": "Schalke’s new arena opened on 13 August 2001.",
+      "url": "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+    },
+    {
+      "text": "The brewery Veltins bought the naming rights in July 2005, so it is now widely known as the Veltins-Arena.",
+      "url": "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+    },
+    {
+      "text": "A retractable roof and a pitch that slides out of the building are its defining features.",
+      "url": "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+    },
+    {
+      "text": "For league games the North Stand holds standing fans, converted to seats for internationals.",
+      "url": "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+    },
+    {
+      "text": "The arena hosted the 2004 Champions League final between Porto and Monaco, five 2006 World Cup matches, the opening game of the 2010 ice hockey world championship and four Euro 2024 matches.",
+      "url": "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+    },
+    {
+      "text": "FC Schalke 04 are the home club, and the building also serves concerts and other sports when they are not playing.",
+      "url": "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+    },
+    {
+      "text": "The stadium is in Gelsenkirchen in the Ruhr region of North Rhine-Westphalia.",
+      "url": "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+    },
+    {
+      "text": "With frequent large events, check the day’s travel plan before you set out.",
+      "url": "https://en.wikipedia.org/wiki/Arena_AufSchalke"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Schalke’s new arena opened on 13 August 2001. The brewery Veltins bought the naming rights in July 2005, so it is now widely known as the Veltins-Arena.",
+      "zh": "沙爾克04的新球場於2001年8月13日啟用；啤酒商 Veltins 在2005年7月取得冠名權，如今多稱為費爾廷斯競技場。"
+    },
+    "architecture": {
+      "en": "A retractable roof and a pitch that slides out of the building are its defining features. For league games the North Stand holds standing fans, converted to seats for internationals.",
+      "zh": "最大特色是可開合屋頂與可整片滑出場外的草皮。聯賽時北看臺為站席，舉辦國際賽則改裝成座位。"
+    },
+    "moments": {
+      "en": "The arena hosted the 2004 Champions League final between Porto and Monaco, five 2006 World Cup matches, the opening game of the 2010 ice hockey world championship and four Euro 2024 matches.",
+      "zh": "這裡舉辦過2004年波爾圖對摩納哥的歐冠決賽、2006年世界盃五場比賽、2010年冰球世界錦標賽開幕戰與2024年歐洲盃四場賽事。"
+    },
+    "homeTeam": {
+      "en": "FC Schalke 04 are the home club, and the building also serves concerts and other sports when they are not playing.",
+      "zh": "沙爾克04是球場主人；球隊休兵期間，場館也承辦演唱會與其他運動賽事，全年使用率很高。"
+    },
+    "visiting": {
+      "en": "The stadium is in Gelsenkirchen in the Ruhr region of North Rhine-Westphalia. With frequent large events, check the day’s travel plan before you set out.",
+      "zh": "球場位於魯爾區的蓋爾森基興。場館經常舉辦大型活動，出發前請先查看當日的交通安排。"
+    }
+  },
+  "nameZh": "費爾廷斯競技場",
+  "nameZhAliases": [
+    "費爾廷斯"
+  ]
+}

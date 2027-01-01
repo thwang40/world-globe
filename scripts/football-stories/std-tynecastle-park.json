@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-tynecastle-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tynecastle_Park"
+  ],
+  "claims": [
+    {
+      "text": "Hearts moved to the present Gorgie site in 1886, when tenements replaced their old ground across the road.",
+      "url": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    },
+    {
+      "text": "The terraces were built up with ash from the Haymarket rail yards.",
+      "url": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    },
+    {
+      "text": "After the Taylor Report, Hearts considered moving out but rebuilt instead, opening the Wheatfield, Roseburn and Gorgie stands from 1994 onwards.",
+      "url": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    },
+    {
+      "text": "A 1932 Scottish Cup tie with Rangers drew a record 53,396.",
+      "url": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    },
+    {
+      "text": "Nineteen Scottish Cup semi-finals have also been staged here.",
+      "url": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    },
+    {
+      "text": "Heart of Midlothian play their home games here.",
+      "url": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    },
+    {
+      "text": "Affectionately called Tynie, the UEFA category four ground has also hosted Scotland internationals.",
+      "url": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    },
+    {
+      "text": "The stadium is in the Gorgie district in the west of Edinburgh, reachable by bus or a walk from Haymarket.",
+      "url": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Hearts moved to the present Gorgie site in 1886, when tenements replaced their old ground across the road. The terraces were built up with ash from the Haymarket rail yards.",
+      "zh": "泰因河城堡球場——哈茨1886年因舊場改建住宅，遷至 Gorgie 路對面現址；早期看臺用 Haymarket 鐵路場的煤渣堆高。"
+    },
+    "architecture": {
+      "en": "After the Taylor Report, Hearts considered moving out but rebuilt instead, opening the Wheatfield, Roseburn and Gorgie stands from 1994 onwards.",
+      "zh": "泰勒報告後球會一度考慮搬遷，最終原地重建，1994年起陸續完成 Wheatfield、Roseburn 與 Gorgie 看臺。"
+    },
+    "moments": {
+      "en": "A 1932 Scottish Cup tie with Rangers drew a record 53,396. Nineteen Scottish Cup semi-finals have also been staged here.",
+      "zh": "1932年蘇格蘭盃對流浪者創下53,396人紀錄；這裡也舉辦過19場蘇格蘭盃準決賽。"
+    },
+    "homeTeam": {
+      "en": "Heart of Midlothian play their home games here. Affectionately called Tynie, the UEFA category four ground has also hosted Scotland internationals.",
+      "zh": "哈茨以此為主場，球迷暱稱「Tynie」；這座歐足總第四級球場也承辦過蘇格蘭國家隊比賽。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Gorgie district in the west of Edinburgh, reachable by bus or a walk from Haymarket.",
+      "zh": "球場位於愛丁堡西部的 Gorgie 區，可搭公車或自 Haymarket 步行前往。"
+    }
+  },
+  "nameZh": "泰因河城堡球場",
+  "nameZhAliases": [
+    "泰因河城堡"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-hidalgo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Hidalgo (https://en.wikipedia.org/wiki/Estadio_Hidalgo)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
+    },
+    {
+      "text": "Opened 1993",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
+    },
+    {
+      "text": "Capacity 30000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
+    },
+    {
+      "text": "Home: Pachuca",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Hidalgo"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Hidalgo opened in 1993 in Pachuca.",
+      "zh": "伊達爾戈球場——Estadio Hidalgo於1993年在帕丘卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約30,000席。"
+    },
+    "architecture": {
+      "en": "Estadio Hidalgo lists about 30,000 seats for football.",
+      "zh": "Estadio Hidalgo設有足球用草皮與環繞看台，登錄容量約30,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Hidalgo hosts Liga MX fixtures per the league schedule.",
+      "zh": "Estadio Hidalgo依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Pachuca list Estadio Hidalgo as a home venue in the Liga MX.",
+      "zh": "帕丘卡在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Pachuca.",
+      "zh": "球場位於帕丘卡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "伊達爾戈球場",
+  "nameZhAliases": [
+    "伊達爾戈"
+  ]
+}

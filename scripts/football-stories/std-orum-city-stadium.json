@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-orum-city-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Çorum_City_Stadium",
+    "https://tr.wikipedia.org/wiki/%C3%87orum_%C5%9Eehir_Stadyumu"
+  ],
+  "claims": [
+    {
+      "text": "Bahadir Kul Architects unveiled the design in 2014 and construction began in April 2016.",
+      "url": "https://en.wikipedia.org/wiki/Çorum_City_Stadium"
+    },
+    {
+      "text": "Funding problems delayed completion until 2020.",
+      "url": "https://en.wikipedia.org/wiki/Çorum_City_Stadium"
+    },
+    {
+      "text": "Costs rose from an initial ₺60 million to about ₺209 million.",
+      "url": "https://en.wikipedia.org/wiki/Çorum_City_Stadium"
+    },
+    {
+      "text": "The complex was handed to the sports ministry on 29 June 2020 and has more than a thousand parking spaces.",
+      "url": "https://en.wikipedia.org/wiki/Çorum_City_Stadium"
+    },
+    {
+      "text": "The first match was played on 20 September 2020 against Manisa FK, and StadiumDB voters ranked it fifth in its Stadium of the Year contest.",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87orum_%C5%9Eehir_Stadyumu"
+    },
+    {
+      "text": "Çorum FK play their home matches at the city’s new ground, a step up for football in the province.",
+      "url": "https://en.wikipedia.org/wiki/Çorum_City_Stadium"
+    },
+    {
+      "text": "The stadium is in the central district of Çorum, an inland Anatolian city north-east of Ankara.",
+      "url": "https://en.wikipedia.org/wiki/Çorum_City_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Bahadir Kul Architects unveiled the design in 2014 and construction began in April 2016. Funding problems delayed completion until 2020.",
+      "zh": "喬魯姆市球場——Çorum City Stadium——建築事務所 Bahadir Kul 於2014年公開設計，2016年4月動工；資金問題使完工延至2020年。"
+    },
+    "architecture": {
+      "en": "Costs rose from an initial ₺60 million to about ₺209 million. The complex was handed to the sports ministry on 29 June 2020 and has more than a thousand parking spaces.",
+      "zh": "造價由原估6,000萬里拉增至約2.09億里拉；2020年6月29日移交青年體育部，停車位逾千。"
+    },
+    "moments": {
+      "en": "The first match was played on 20 September 2020 against Manisa FK, and StadiumDB voters ranked it fifth in its Stadium of the Year contest.",
+      "zh": "2020年9月20日對 Manisa FK 首戰啟用；StadiumDB 年度球場票選中名列全球第五。"
+    },
+    "homeTeam": {
+      "en": "Çorum FK play their home matches at the city’s new ground, a step up for football in the province.",
+      "zh": "Çorum FK 以此為主場，新球場讓這個省份的足球邁上新臺階。"
+    },
+    "visiting": {
+      "en": "The stadium is in the central district of Çorum, an inland Anatolian city north-east of Ankara.",
+      "zh": "球場位於安納托利亞內陸城市喬魯姆的中心區，從安卡拉出發可走公路前往。"
+    }
+  },
+  "nameZh": "喬魯姆市球場",
+  "nameZhAliases": [
+    "喬魯姆市"
+  ]
+}

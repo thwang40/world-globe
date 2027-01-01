@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-city-ground",
+  "sources": [
+    "https://en.wikipedia.org/wiki/City_Ground"
+  ],
+  "claims": [
+    {
+      "text": "Forest first played most matches at the Forest Recreation Ground, which gave the club its name, and later at the Town Ground, renamed City Ground in 1897 when Nottingham gained city status.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    },
+    {
+      "text": "The present ground was first used in April 1898, a week before Forest’s FA Cup final win.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    },
+    {
+      "text": "The stadium stands on the banks of the River Trent, and the club has announced plans to enlarge it considerably.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    },
+    {
+      "text": "Its riverside setting is one of the most recognisable in English football.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    },
+    {
+      "text": "The City Ground was a venue when England hosted Euro 96.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    },
+    {
+      "text": "On the afternoon of the 1898 FA Cup final, the reserves were playing here while the first team lifted the trophy elsewhere.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    },
+    {
+      "text": "Nottingham Forest have made the ground their home since 1898, across the club’s European Cup era and today’s Premier League campaigns.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    },
+    {
+      "text": "The ground is in West Bridgford, only about 270 metres from Notts County’s Meadow Lane, making them the closest professional grounds in England.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    },
+    {
+      "text": "Check you are heading to the right side of the Trent.",
+      "url": "https://en.wikipedia.org/wiki/City_Ground"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Forest first played most matches at the Forest Recreation Ground, which gave the club its name, and later at the Town Ground, renamed City Ground in 1897 when Nottingham gained city status. The present ground was first used in April 1898, a week before Forest’s FA Cup final win.",
+      "zh": "諾丁漢森林早年多在 Forest Recreation Ground 比賽，隊名由此而來；其後使用的球場在諾丁漢獲得城市地位後改名 City Ground。現址於1898年4月首次啟用，一週後球隊即奪得足總盃。"
+    },
+    "architecture": {
+      "en": "The stadium stands on the banks of the River Trent, and the club has announced plans to enlarge it considerably. Its riverside setting is one of the most recognisable in English football.",
+      "zh": "球場坐落特倫特河畔，球會已公布大幅擴建計畫。臨河的景觀是英格蘭足球場中辨識度最高的畫面之一。"
+    },
+    "moments": {
+      "en": "The City Ground was a venue when England hosted Euro 96. On the afternoon of the 1898 FA Cup final, the reserves were playing here while the first team lifted the trophy elsewhere.",
+      "zh": "1996年英格蘭主辦歐洲國家盃時，城市足球場是比賽場地之一。1898年足總盃決賽當天下午，預備隊正在這裡出賽，一線隊則在別處捧起獎盃。"
+    },
+    "homeTeam": {
+      "en": "Nottingham Forest have made the ground their home since 1898, across the club’s European Cup era and today’s Premier League campaigns.",
+      "zh": "諾丁漢森林自1898年起以此為家，從昔日征戰歐洲冠軍盃的黃金歲月，到如今重返英超征戰，都與這座河畔球場相連。"
+    },
+    "visiting": {
+      "en": "The ground is in West Bridgford, only about 270 metres from Notts County’s Meadow Lane, making them the closest professional grounds in England. Check you are heading to the right side of the Trent.",
+      "zh": "球場位於西布里奇福德，距諾茨郡的 Meadow Lane 僅約270公尺，是英格蘭距離最近的兩座職業球場。別走錯特倫特河兩岸的場地。"
+    }
+  },
+  "nameZh": "城市足球場",
+  "nameZhAliases": [
+    "城市足"
+  ]
+}

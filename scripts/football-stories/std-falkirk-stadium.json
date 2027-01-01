@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-falkirk-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Falkirk_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Falkirk moved here in 2004 after a season sharing Ochilview Park.",
+      "url": "https://en.wikipedia.org/wiki/Falkirk_Stadium"
+    },
+    {
+      "text": "Their town-centre home since 1885, Brockville Park, had been sold and demolished.",
+      "url": "https://en.wikipedia.org/wiki/Falkirk_Stadium"
+    },
+    {
+      "text": "The all-seater ground grew in stages: the main stand came first, followed by a north stand in 2005 and a south stand in 2009.",
+      "url": "https://en.wikipedia.org/wiki/Falkirk_Stadium"
+    },
+    {
+      "text": "In June 2022 the South Stand was renamed for Kevin McAllister, honouring one of the club’s former players.",
+      "url": "https://en.wikipedia.org/wiki/Falkirk_Stadium"
+    },
+    {
+      "text": "Falkirk play their home matches here, and the Scotland women’s national team has used it for qualifiers and friendlies.",
+      "url": "https://en.wikipedia.org/wiki/Falkirk_Stadium"
+    },
+    {
+      "text": "The stadium in Falkirk, central Scotland, stands opposite the fire station, which is a handy landmark.",
+      "url": "https://en.wikipedia.org/wiki/Falkirk_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Falkirk moved here in 2004 after a season sharing Ochilview Park. Their town-centre home since 1885, Brockville Park, had been sold and demolished.",
+      "zh": "Falkirk Stadium——法爾科克在借用 Ochilview Park 一季後，2004年遷入新場；自1885年使用的市中心舊場 Brockville 已售出拆除。"
+    },
+    "architecture": {
+      "en": "The all-seater ground grew in stages: the main stand came first, followed by a north stand in 2005 and a south stand in 2009.",
+      "zh": "全座位球場分期成形：先啟用主看臺，2005年增建北看臺，2009年再添南看臺，目前三面看臺。"
+    },
+    "moments": {
+      "en": "In June 2022 the South Stand was renamed for Kevin McAllister, honouring one of the club’s former players.",
+      "zh": "2022年6月南看臺改名為 Kevin McAllister 看臺，向這位為球會效力的名將致敬。"
+    },
+    "homeTeam": {
+      "en": "Falkirk play their home matches here, and the Scotland women’s national team has used it for qualifiers and friendlies.",
+      "zh": "法爾科克以此為主場，蘇格蘭女足國家隊的資格賽與友誼賽也曾在此舉行。"
+    },
+    "visiting": {
+      "en": "The stadium in Falkirk, central Scotland, stands opposite the fire station, which is a handy landmark.",
+      "zh": "球場位於蘇格蘭中部福爾柯克、消防局正對面，這是尋找入口的好地標。"
+    }
+  },
+  "nameZh": "福爾柯克球場",
+  "nameZhAliases": [
+    "福爾柯克"
+  ]
+}

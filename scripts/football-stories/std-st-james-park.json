@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-st-james-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/St_James'_Park"
+  ],
+  "claims": [
+    {
+      "text": "Football has been played on the site since 1880, and Newcastle United have been based there since 1892.",
+      "url": "https://en.wikipedia.org/wiki/St_James'_Park"
+    },
+    {
+      "text": "The Gallowgate End takes its name from the city gallows that stood nearby and were last used in 1844.",
+      "url": "https://en.wikipedia.org/wiki/St_James'_Park"
+    },
+    {
+      "text": "Conflicts with residents and the council over expansion, combined with the club’s reluctance to move, produced the distinctive lop-sided stadium with asymmetrical stands seen today.",
+      "url": "https://en.wikipedia.org/wiki/St_James'_Park"
+    },
+    {
+      "text": "The ground has hosted 2012 Olympic football, 2015 Rugby World Cup matches and England rugby Tests.",
+      "url": "https://en.wikipedia.org/wiki/St_James'_Park"
+    },
+    {
+      "text": "Rugby league’s Magic Weekend and live music have also filled it.",
+      "url": "https://en.wikipedia.org/wiki/St_James'_Park"
+    },
+    {
+      "text": "Newcastle United’s continuous tenancy has made the stadium a landmark of the city, and the club chose to keep building upwards where it stood rather than relocate.",
+      "url": "https://en.wikipedia.org/wiki/St_James'_Park"
+    },
+    {
+      "text": "St James’ Park is close to the centre of Newcastle upon Tyne, with St James Metro station just behind the Gallowgate End.",
+      "url": "https://en.wikipedia.org/wiki/St_James'_Park"
+    },
+    {
+      "text": "The Metro drops you almost at the turnstiles.",
+      "url": "https://en.wikipedia.org/wiki/St_James'_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Football has been played on the site since 1880, and Newcastle United have been based there since 1892. The Gallowgate End takes its name from the city gallows that stood nearby and were last used in 1844.",
+      "zh": "這塊場地自1880年起就有足球比賽，紐卡索聯自1892年起以此為主場。Gallowgate End 看臺得名於附近昔日的城市絞刑臺，最後一次使用是在1844年。"
+    },
+    "architecture": {
+      "en": "Conflicts with residents and the council over expansion, combined with the club’s reluctance to move, produced the distinctive lop-sided stadium with asymmetrical stands seen today.",
+      "zh": "由於擴建屢與居民和市議會發生衝突，球會又不願遷離市中心，造就了今日看臺高低不對稱、一眼可辨的獨特外形。"
+    },
+    "moments": {
+      "en": "The ground has hosted 2012 Olympic football, 2015 Rugby World Cup matches and England rugby Tests. Rugby league’s Magic Weekend and live music have also filled it.",
+      "zh": "球場舉辦過2012年奧運足球、2015年橄欖球世界盃與英格蘭橄欖球國際測試賽；聯盟式橄欖球的 Magic Weekend 與大型演唱會也曾在此舉行。"
+    },
+    "homeTeam": {
+      "en": "Newcastle United’s continuous tenancy has made the stadium a landmark of the city, and the club chose to keep building upwards where it stood rather than relocate.",
+      "zh": "紐卡索聯長年扎根於此，球場早已是城市地標。面對空間限制，球會選擇在原地向上加蓋，而不是另覓新址。"
+    },
+    "visiting": {
+      "en": "St James’ Park is close to the centre of Newcastle upon Tyne, with St James Metro station just behind the Gallowgate End. The Metro drops you almost at the turnstiles.",
+      "zh": "聖佔士公園緊鄰紐卡索市中心，St James 地鐵（Metro）站就在 Gallowgate End 看臺後方，下車幾乎即抵達入口。"
+    }
+  },
+  "nameZh": "聖佔士公園球場",
+  "nameZhAliases": [
+    "聖佔士公園"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-el-sadar-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "El Sadar was inaugurated on 2 September 1967 with a match between Real Zaragoza and Portugal’s Vitória de Setúbal.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    },
+    {
+      "text": "It takes its name from a nearby river, although from 2005 to 2011 it was sponsored as Reyno de Navarra.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    },
+    {
+      "text": "In 2019 members voted to expand to nearly 24,000 rather than settle for modest upgrades.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    },
+    {
+      "text": "The work raised the three smaller stands and corners, added rail seating at the south end and built a new ring roof.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    },
+    {
+      "text": "Before the expansion, safety works in summer 2015 had cut capacity to 18,375.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    },
+    {
+      "text": "The later rebuild, chosen by members from several submitted designs, more than reversed that loss.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    },
+    {
+      "text": "Osasuna have played here since 1967, and the club’s member ownership shows in the votes that shaped the latest version of the stadium.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    },
+    {
+      "text": "The stadium is in Pamplona, capital of Navarre, close to the Sadar river.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    },
+    {
+      "text": "The south end is the place with rail seating if you want to follow the home support.",
+      "url": "https://en.wikipedia.org/wiki/El_Sadar_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "El Sadar was inaugurated on 2 September 1967 with a match between Real Zaragoza and Portugal’s Vitória de Setúbal. It takes its name from a nearby river, although from 2005 to 2011 it was sponsored as Reyno de Navarra.",
+      "zh": "薩達爾球場於1967年9月2日以薩拉戈薩對葡萄牙塞圖巴爾的比賽啟用。名稱來自附近的河流，2005至2011年間曾因贊助改稱 Reyno de Navarra。"
+    },
+    "architecture": {
+      "en": "In 2019 members voted to expand to nearly 24,000 rather than settle for modest upgrades. The work raised the three smaller stands and corners, added rail seating at the south end and built a new ring roof.",
+      "zh": "2019年會員投票決定擴建至近2.4萬人，而非僅做小幅改善。工程加高三座較小看臺與角落、在南端增設附扶欄座位，並加蓋環狀新屋頂。"
+    },
+    "moments": {
+      "en": "Before the expansion, safety works in summer 2015 had cut capacity to 18,375. The later rebuild, chosen by members from several submitted designs, more than reversed that loss.",
+      "zh": "擴建前，2015年夏季的安全整修一度使容量降至18,375人。其後由會員從多個投件方案中票選的改建，遠遠彌補了這項縮減。"
+    },
+    "homeTeam": {
+      "en": "Osasuna have played here since 1967, and the club’s member ownership shows in the votes that shaped the latest version of the stadium.",
+      "zh": "奧薩蘇納自1967年起在此比賽。球會由會員共同持有，最新版本的球場樣貌正是由會員投票決定。"
+    },
+    "visiting": {
+      "en": "The stadium is in Pamplona, capital of Navarre, close to the Sadar river. The south end is the place with rail seating if you want to follow the home support.",
+      "zh": "球場位於納瓦拉首府潘普洛納、薩達爾河附近。想感受主隊球迷氣氛，可留意設有扶欄座位的南端看臺。"
+    }
+  },
+  "nameZh": "薩達爾球場",
+  "nameZhAliases": [
+    "薩達爾"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-kocaeli-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kocaeli_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The design was developed in 2013 by a team led by architect Alper Aksoy.",
+      "url": "https://en.wikipedia.org/wiki/Kocaeli_Stadium"
+    },
+    {
+      "text": "The stadium opened on 1 September 2018 with Kocaelispor against Fatsa Belediyespor.",
+      "url": "https://en.wikipedia.org/wiki/Kocaeli_Stadium"
+    },
+    {
+      "text": "Builders had to remove large amounts of earth to fit the ground into a hillside and put an underground car park beneath it.",
+      "url": "https://en.wikipedia.org/wiki/Kocaeli_Stadium"
+    },
+    {
+      "text": "On 8 October 2019 it hosted Turkey’s women against Slovenia in European Championship qualifying.",
+      "url": "https://en.wikipedia.org/wiki/Kocaeli_Stadium"
+    },
+    {
+      "text": "Kocaelispor play here, having left the old İzmit İsmetpaşa Stadium for a venue built under a national sports-facility programme.",
+      "url": "https://en.wikipedia.org/wiki/Kocaeli_Stadium"
+    },
+    {
+      "text": "The stadium is in İzmit, east of Istanbul on the Gulf of İzmit, and is reachable as a day trip.",
+      "url": "https://en.wikipedia.org/wiki/Kocaeli_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The design was developed in 2013 by a team led by architect Alper Aksoy. The stadium opened on 1 September 2018 with Kocaelispor against Fatsa Belediyespor.",
+      "zh": "Kocaeli Stadium——建築師 Alper Aksoy 團隊2013年完成設計，2018年9月1日以 Kocaelispor 對 Fatsa 的比賽啟用。"
+    },
+    "architecture": {
+      "en": "Builders had to remove large amounts of earth to fit the ground into a hillside and put an underground car park beneath it.",
+      "zh": "為嵌入山坡並在下方設置地下停車場，工程進行大量土方開挖，地形處理相當可觀。"
+    },
+    "moments": {
+      "en": "On 8 October 2019 it hosted Turkey’s women against Slovenia in European Championship qualifying.",
+      "zh": "2019年10月8日，土耳其女足在此出戰斯洛維尼亞，爭取歐洲國家盃參賽資格。"
+    },
+    "homeTeam": {
+      "en": "Kocaelispor play here, having left the old İzmit İsmetpaşa Stadium for a venue built under a national sports-facility programme.",
+      "zh": "科賈埃利由舊 İsmetpaşa 球場遷入，新場是青年體育部場館現代化計畫的一部分。"
+    },
+    "visiting": {
+      "en": "The stadium is in İzmit, east of Istanbul on the Gulf of İzmit, and is reachable as a day trip.",
+      "zh": "球場位於伊斯坦堡以東、伊茲米特灣畔的伊茲密特，可當日往返。"
+    }
+  },
+  "nameZh": "科賈埃利球場",
+  "nameZhAliases": [
+    "科賈埃利"
+  ]
+}

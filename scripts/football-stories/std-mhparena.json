@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-mhparena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/MHPArena"
+  ],
+  "claims": [
+    {
+      "text": "Known as the Neckarstadion until 1993 after the nearby river, the ground was later dedicated to Gottlieb Daimler after a refurbishment partly financed by Daimler-Benz.",
+      "url": "https://en.wikipedia.org/wiki/MHPArena"
+    },
+    {
+      "text": "It was redeveloped into a dedicated football stadium in 2009, having previously held athletics events including the 1986 European and 1993 World Championships.",
+      "url": "https://en.wikipedia.org/wiki/MHPArena"
+    },
+    {
+      "text": "It staged the 1959 and 1988 European Cup finals, matches at the 1974 and 2006 World Cups and Euro 1988 and 2024.",
+      "url": "https://en.wikipedia.org/wiki/MHPArena"
+    },
+    {
+      "text": "No other European venue has hosted multiple finals and tournaments of all three kinds.",
+      "url": "https://en.wikipedia.org/wiki/MHPArena"
+    },
+    {
+      "text": "VfB Stuttgart are the home club, playing in the Neckarpark area that the stadium anchors.",
+      "url": "https://en.wikipedia.org/wiki/MHPArena"
+    },
+    {
+      "text": "The arena is in the Bad Cannstatt borough of Stuttgart, beside the Neckar.",
+      "url": "https://en.wikipedia.org/wiki/MHPArena"
+    },
+    {
+      "text": "Aim for Neckarpark and follow the signs to your block.",
+      "url": "https://en.wikipedia.org/wiki/MHPArena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Known as the Neckarstadion until 1993 after the nearby river, the ground was later dedicated to Gottlieb Daimler after a refurbishment partly financed by Daimler-Benz.",
+      "zh": "曼合普競技場在1993年前以鄰近的內卡河命名為 Neckarstadion；其後由戴姆勒－賓士部分出資翻修，市議會改以戈特利布·戴姆勒命名。"
+    },
+    "architecture": {
+      "en": "It was redeveloped into a dedicated football stadium in 2009, having previously held athletics events including the 1986 European and 1993 World Championships.",
+      "zh": "球場曾舉辦1986年歐洲與1993年世界田徑錦標賽，2009年改建成足球專用場，跑道就此走入歷史。"
+    },
+    "moments": {
+      "en": "It staged the 1959 and 1988 European Cup finals, matches at the 1974 and 2006 World Cups and Euro 1988 and 2024. No other European venue has hosted multiple finals and tournaments of all three kinds.",
+      "zh": "這裡舉辦過1959與1988年歐洲冠軍盃決賽、1974與2006年世界盃及1988、2024年歐洲盃，是歐洲唯一多次兼辦三類大賽的場館。"
+    },
+    "homeTeam": {
+      "en": "VfB Stuttgart are the home club, playing in the Neckarpark area that the stadium anchors.",
+      "zh": "斯圖加特以此為主場；球場是 Neckarpark 體育園區的核心，周邊聚集多項體育與展演設施。"
+    },
+    "visiting": {
+      "en": "The arena is in the Bad Cannstatt borough of Stuttgart, beside the Neckar. Aim for Neckarpark and follow the signs to your block.",
+      "zh": "球場位於斯圖加特的 Bad Cannstatt 區、內卡河畔。以 Neckarpark 園區為目的地，再依指標前往座位區。"
+    }
+  },
+  "nameZh": "曼合普競技場",
+  "nameZhAliases": [
+    "曼合普"
+  ]
+}

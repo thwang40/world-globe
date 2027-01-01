@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-stadio-brianteo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+  ],
+  "claims": [
+    {
+      "text": "The stadium was built to replace the Gino Alfonso Sada ground near Monza’s station.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+    },
+    {
+      "text": "It was inaugurated on 28 August 1988 with a Coppa Italia win over Roma, 2–1.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+    },
+    {
+      "text": "Construction was long and technically difficult, particularly the structure supporting the grandstand roof, and the design changed along the way.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+    },
+    {
+      "text": "Casiraghi scored in the opening-night victory.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+    },
+    {
+      "text": "The ground later hosted a 2017 Rugby League World Cup qualifier between Italy and Wales, and was called U-Power Stadium from 2020 to 2026.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+    },
+    {
+      "text": "AC Monza play their home games here, and the venue is also used for rugby, concerts and other events.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+    },
+    {
+      "text": "The Brianteo is on the north-eastern outskirts of Monza, away from the station area of the old ground.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+    },
+    {
+      "text": "Plan onward transport from the town.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Brianteo"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium was built to replace the Gino Alfonso Sada ground near Monza’s station. It was inaugurated on 28 August 1988 with a Coppa Italia win over Roma, 2–1.",
+      "zh": "布里安特奧球場興建目的是取代蒙扎車站附近的 Sada 舊球場，1988年8月28日以義大利盃2比1擊敗羅馬的比賽啟用。"
+    },
+    "architecture": {
+      "en": "Construction was long and technically difficult, particularly the structure supporting the grandstand roof, and the design changed along the way.",
+      "zh": "施工過程漫長且技術難度高，特別是主看臺屋頂的支撐結構，工程期間設計也多次調整。"
+    },
+    "moments": {
+      "en": "Casiraghi scored in the opening-night victory. The ground later hosted a 2017 Rugby League World Cup qualifier between Italy and Wales, and was called U-Power Stadium from 2020 to 2026.",
+      "zh": "啟用賽中卡西拉吉建功。其後球場承辦義大利對威爾斯的聯盟式橄欖球世界盃資格賽；2020至2026年間冠名 U-Power Stadium。"
+    },
+    "homeTeam": {
+      "en": "AC Monza play their home games here, and the venue is also used for rugby, concerts and other events.",
+      "zh": "蒙扎足球俱樂部以此為主場；球場同時舉辦橄欖球賽、演唱會與其他活動，是當地重要的展演空間。"
+    },
+    "visiting": {
+      "en": "The Brianteo is on the north-eastern outskirts of Monza, away from the station area of the old ground. Plan onward transport from the town.",
+      "zh": "球場位於蒙扎東北郊，與車站旁的舊球場不同，抵達市區後請再安排接駁。"
+    }
+  },
+  "nameZh": "布里安特奧球場",
+  "nameZhAliases": [
+    "布里安特奧"
+  ]
+}

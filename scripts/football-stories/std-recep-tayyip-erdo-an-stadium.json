@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-recep-tayyip-erdo-an-stadium",
+  "sources": [
+    "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan_Stadyumu",
+    "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Also called Kasımpaşa Stadium, the ground was restored in 2010 to meet UEFA criteria.",
+      "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan_Stadyumu"
+    },
+    {
+      "text": "It is named after President Erdoğan, a Kasımpaşa native who played football in his youth.",
+      "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan_Stadyumu"
+    },
+    {
+      "text": "Extension work raised capacity to 14,234, during which Kasımpaşa played most of their 2007–08 home matches at the Atatürk Olympic Stadium.",
+      "url": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan_Stadium"
+    },
+    {
+      "text": "Beyond its residents, the ground has served Beşiktaş in 2013–14 and reserve-team meetings between Istanbul’s big clubs.",
+      "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan_Stadyumu"
+    },
+    {
+      "text": "Kasımpaşa play their home matches here, and Eyüpspor have also used it for home games.",
+      "url": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan_Stadium"
+    },
+    {
+      "text": "The stadium is in the Kasımpaşa neighbourhood of Istanbul, near the Golden Horn on the European side.",
+      "url": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Also called Kasımpaşa Stadium, the ground was restored in 2010 to meet UEFA criteria. It is named after President Erdoğan, a Kasımpaşa native who played football in his youth.",
+      "zh": "雷傑普·塔伊普·艾爾多安體育場——又名 Kasımpaşa 球場，2010年整修符合歐足總標準；以出身本區、年輕時踢球的總統艾爾多安命名。"
+    },
+    "architecture": {
+      "en": "Extension work raised capacity to 14,234, during which Kasımpaşa played most of their 2007–08 home matches at the Atatürk Olympic Stadium.",
+      "zh": "擴建把容量提升至14,234人，工程期間 Kasımpaşa 2007–08賽季多在奧林匹克球場出賽。"
+    },
+    "moments": {
+      "en": "Beyond its residents, the ground has served Beşiktaş in 2013–14 and reserve-team meetings between Istanbul’s big clubs.",
+      "zh": "除主隊外，2013–14賽季貝西克塔斯曾借用，伊斯坦堡三大豪門預備隊也在此交手。"
+    },
+    "homeTeam": {
+      "en": "Kasımpaşa play their home matches here, and Eyüpspor have also used it for home games.",
+      "zh": "卡森柏沙以此為主場，Eyüpspor 的主場賽事亦曾在此舉行，是兩隊共用的舞臺。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Kasımpaşa neighbourhood of Istanbul, near the Golden Horn on the European side.",
+      "zh": "球場位於伊斯坦堡歐洲側的 Kasımpaşa 社區，鄰近金角灣。"
+    }
+  },
+  "nameZh": "雷傑普·塔伊普·艾爾多安體育場",
+  "nameZhAliases": [
+    "雷傑普·塔伊普·艾爾多安",
+    "雷傑普",
+    "塔伊普",
+    "艾爾多安體育場"
+  ]
+}

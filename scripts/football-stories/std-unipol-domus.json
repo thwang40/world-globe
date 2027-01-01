@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-unipol-domus",
+  "sources": [
+    "https://it.wikipedia.org/wiki/Unipol_Domus",
+    "https://en.wikipedia.org/wiki/Unipol_Domus"
+  ],
+  "claims": [
+    {
+      "text": "Cagliari’s old Sant’Elia was declared unfit for use in 2012, forcing the club to spells in Trieste and at Is Arenas in Quartu Sant’Elena before a new temporary home was built.",
+      "url": "https://it.wikipedia.org/wiki/Unipol_Domus"
+    },
+    {
+      "text": "The ground went up in 2017 as the Sardegna Arena, a provisional stadium whose remaining work finished in 2021, when it took the Unipol Domus name.",
+      "url": "https://en.wikipedia.org/wiki/Unipol_Domus"
+    },
+    {
+      "text": "It has hosted Cagliari since the 2017–18 season, following the closure and partial demolition of Sant’Elia.",
+      "url": "https://en.wikipedia.org/wiki/Unipol_Domus"
+    },
+    {
+      "text": "In European competition it is listed as Cagliari Calcio Arena.",
+      "url": "https://en.wikipedia.org/wiki/Unipol_Domus"
+    },
+    {
+      "text": "Cagliari Calcio use the ground as their home while the wider question of a permanent stadium on the island is resolved.",
+      "url": "https://en.wikipedia.org/wiki/Unipol_Domus"
+    },
+    {
+      "text": "The stadium is in the Sant’Elia quarter of Cagliari, Sardinia.",
+      "url": "https://it.wikipedia.org/wiki/Unipol_Domus"
+    },
+    {
+      "text": "Visitors from mainland Italy should plan flights or ferries to the island as well as local transport.",
+      "url": "https://it.wikipedia.org/wiki/Unipol_Domus"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Cagliari’s old Sant’Elia was declared unfit for use in 2012, forcing the club to spells in Trieste and at Is Arenas in Quartu Sant’Elena before a new temporary home was built.",
+      "zh": "卡利亞里舊主場 Sant’Elia 於2012年被判定不宜使用，球隊一度輾轉至的里雅斯特和 Quartu 的 Is Arenas 比賽，最後另建過渡球場。"
+    },
+    "architecture": {
+      "en": "The ground went up in 2017 as the Sardegna Arena, a provisional stadium whose remaining work finished in 2021, when it took the Unipol Domus name.",
+      "zh": "球場2017年以 Sardegna Arena 之名建成，原是臨時性設施，2021年全部工程告一段落後改名 Unipol Domus。"
+    },
+    "moments": {
+      "en": "It has hosted Cagliari since the 2017–18 season, following the closure and partial demolition of Sant’Elia. In European competition it is listed as Cagliari Calcio Arena.",
+      "zh": "舊球場關閉並部分拆除後，本場自2017–18賽季起啟用；歐戰期間依廣告規定稱為 Cagliari Calcio Arena。"
+    },
+    "homeTeam": {
+      "en": "Cagliari Calcio use the ground as their home while the wider question of a permanent stadium on the island is resolved.",
+      "zh": "卡利亞里以此為主場，是球隊在撒丁島永久新球場定案之前的根據地，承載島嶼球迷的期待。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Sant’Elia quarter of Cagliari, Sardinia. Visitors from mainland Italy should plan flights or ferries to the island as well as local transport.",
+      "zh": "球場位於撒丁島卡利亞里的 Sant’Elia 區。從義大利本土前來的球迷，除市內交通外也要先安排航班或渡輪。"
+    }
+  },
+  "nameZh": "撒丁島競技場",
+  "nameZhAliases": [
+    "撒丁島"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "stadiumId": "std-stade-bollaert-delelis",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+  ],
+  "claims": [
+    {
+      "text": "Construction began in 1931 for a stadium named after Félix Bollaert, a mining-company director keen to support local sport; he died shortly before it was inaugurated.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    },
+    {
+      "text": "Former mayor André Delelis’s name was added in 2012.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    },
+    {
+      "text": "It follows the English style of four separate stands.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    },
+    {
+      "text": "Supporters in the Marek side stand, considered the kop, have traditionally stood during matches.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    },
+    {
+      "text": "It hosted matches at the 1984 and 2016 European Championships.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    },
+    {
+      "text": "Its capacity exceeds the population of Lens by thousands.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    },
+    {
+      "text": "RC Lens play at Bollaert-Delelis, and the ground is central to the identity of a mining town’s club.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    },
+    {
+      "text": "The stadium is in Lens in northern France.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    },
+    {
+      "text": "Big matches draw crowds larger than the town itself, so arrive early.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Construction began in 1931 for a stadium named after Félix Bollaert, a mining-company director keen to support local sport; he died shortly before it was inaugurated. Former mayor André Delelis’s name was added in 2012.",
+      "zh": "博拉爾特-德勒利球場1931年動工，以熱心地方體育的礦業公司主管 Félix Bollaert 命名，他卻在啟用前不久去世；2012年加入前市長 André Delelis 之名。"
+    },
+    "architecture": {
+      "en": "It follows the English style of four separate stands. Supporters in the Marek side stand, considered the kop, have traditionally stood during matches.",
+      "zh": "採英式四面獨立看臺設計；被視為「kop」的側看臺 Marek 球迷傳統上全場站立，是全場最熱情的一群。"
+    },
+    "moments": {
+      "en": "It hosted matches at the 1984 and 2016 European Championships. Its capacity exceeds the population of Lens by thousands.",
+      "zh": "這裡舉辦過1984年與2016年歐洲國家盃比賽。球場容量比朗斯全市人口還多出數千人。"
+    },
+    "homeTeam": {
+      "en": "RC Lens play at Bollaert-Delelis, and the ground is central to the identity of a mining town’s club.",
+      "zh": "朗斯競賽會以此為主場，球場是這座礦業城市球隊認同的核心，主場氣勢聞名法國。"
+    },
+    "visiting": {
+      "en": "The stadium is in Lens in northern France. Big matches draw crowds larger than the town itself, so arrive early.",
+      "zh": "球場位於法國北部的朗斯。焦點戰吸引的人潮超過城鎮人口，請提早抵達。"
+    }
+  },
+  "nameZh": "博拉爾特-德勒利球場",
+  "nameZhAliases": [
+    "博拉爾特-德勒利",
+    "博拉爾特",
+    "德勒利球場"
+  ]
+}

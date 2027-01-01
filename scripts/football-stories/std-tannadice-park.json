@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-tannadice-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tannadice_Park"
+  ],
+  "claims": [
+    {
+      "text": "Football has been played here since 1870, when it was Clepington Park.",
+      "url": "https://en.wikipedia.org/wiki/Tannadice_Park"
+    },
+    {
+      "text": "Dundee Hibernian, founded in 1909, took the lease and renamed the ground Tannadice.",
+      "url": "https://en.wikipedia.org/wiki/Tannadice_Park"
+    },
+    {
+      "text": "The early club built a modest uncovered wooden grandstand.",
+      "url": "https://en.wikipedia.org/wiki/Tannadice_Park"
+    },
+    {
+      "text": "A later enclosure was funded by a UEFA award recognising fans’ sporting behaviour at the 1987 UEFA Cup final.",
+      "url": "https://en.wikipedia.org/wiki/Tannadice_Park"
+    },
+    {
+      "text": "It is considered Scotland’s oldest football ground in continuous use, a claim that reaches back to the first matches of the 1870s.",
+      "url": "https://en.wikipedia.org/wiki/Tannadice_Park"
+    },
+    {
+      "text": "Dundee United have played at Tannadice since the club’s foundation as Dundee Hibernian, making it inseparable from their identity.",
+      "url": "https://en.wikipedia.org/wiki/Tannadice_Park"
+    },
+    {
+      "text": "The stadium sits about 200 yards from Dens Park, the closest pair of senior football grounds in the United Kingdom.",
+      "url": "https://en.wikipedia.org/wiki/Tannadice_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Football has been played here since 1870, when it was Clepington Park. Dundee Hibernian, founded in 1909, took the lease and renamed the ground Tannadice.",
+      "zh": "坦納迪斯公園球場——這塊地自1870年起踢足球，原名 Clepington Park；1909年 Dundee Hibernian 承租後改名 Tannadice。"
+    },
+    "architecture": {
+      "en": "The early club built a modest uncovered wooden grandstand. A later enclosure was funded by a UEFA award recognising fans’ sporting behaviour at the 1987 UEFA Cup final.",
+      "zh": "早期僅有簡陋的露天木看臺；後來的 Fair Play 看臺，由1987年歐洲聯盟盃決賽球迷風範獎金資助。"
+    },
+    "moments": {
+      "en": "It is considered Scotland’s oldest football ground in continuous use, a claim that reaches back to the first matches of the 1870s.",
+      "zh": "這裡被視為蘇格蘭連續使用最久的足球場，歷史可追溯至1870年代的早期比賽。"
+    },
+    "homeTeam": {
+      "en": "Dundee United have played at Tannadice since the club’s foundation as Dundee Hibernian, making it inseparable from their identity.",
+      "zh": "鄧迪聯自以 Dundee Hibernian 名義創立起便在此作賽，坦納迪斯早已是球會身分的一部分。"
+    },
+    "visiting": {
+      "en": "The stadium sits about 200 yards from Dens Park, the closest pair of senior football grounds in the United Kingdom.",
+      "zh": "球場距 Dens Park 約180公尺，是英國距離最近的兩座職業球場，步行即可互訪。"
+    }
+  },
+  "nameZh": "坦納迪斯公園球場",
+  "nameZhAliases": [
+    "坦納迪斯公園"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-est-dio-do-rio-ave-fc",
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Rio_Ave_FC",
+    "https://en.wikipedia.org/wiki/Estádio_do_Rio_Ave_FC"
+  ],
+  "claims": [
+    {
+      "text": "Also known as Estádio dos Arcos, the ground was inaugurated in 1984 with room for around 20,000.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Rio_Ave_FC"
+    },
+    {
+      "text": "Fitting seats in 2009 cut that to 9,000.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Rio_Ave_FC"
+    },
+    {
+      "text": "Structural problems forced demolition of the east stand in November 2020, leaving about 5,300 places.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Rio_Ave_FC"
+    },
+    {
+      "text": "In March 2025, storm Martinho badly damaged the remaining stand, forcing Rio Ave to play their last four home games of the season elsewhere.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Rio_Ave_FC"
+    },
+    {
+      "text": "Rio Ave own the ground and have made it their home for four decades, despite its changing shape.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Rio_Ave_FC"
+    },
+    {
+      "text": "The stadium is in Vila do Conde, on the coast north of Porto.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Rio_Ave_FC"
+    },
+    {
+      "text": "Check which venue a fixture is at before travelling.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_do_Rio_Ave_FC"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Also known as Estádio dos Arcos, the ground was inaugurated in 1984 with room for around 20,000. Fitting seats in 2009 cut that to 9,000.",
+      "zh": "又名「拱門球場」（Arcos），1984年啟用時可容納約2萬人；2009年全面裝設座椅後降至9,000人。"
+    },
+    "architecture": {
+      "en": "Structural problems forced demolition of the east stand in November 2020, leaving about 5,300 places.",
+      "zh": "2020年11月因結構問題拆除東看臺，容量隨之降至約5,300人，球場至今缺了一面。"
+    },
+    "moments": {
+      "en": "In March 2025, storm Martinho badly damaged the remaining stand, forcing Rio Ave to play their last four home games of the season elsewhere.",
+      "zh": "2025年3月風暴 Martinho 重創僅存看臺結構，里奧阿維被迫在他處踢完該季最後四場主場。"
+    },
+    "homeTeam": {
+      "en": "Rio Ave own the ground and have made it their home for four decades, despite its changing shape.",
+      "zh": "里奧阿維擁有這座球場，四十年來歷經改變，仍是球會不變的根據地。"
+    },
+    "visiting": {
+      "en": "The stadium is in Vila do Conde, on the coast north of Porto. Check which venue a fixture is at before travelling.",
+      "zh": "球場位於波圖以北的海濱城鎮孔迪鎮，出發前請先確認賽事實際舉行地點。"
+    }
+  },
+  "nameZh": "里奧阿維球場",
+  "nameZhAliases": [
+    "里奧阿維"
+  ]
+}

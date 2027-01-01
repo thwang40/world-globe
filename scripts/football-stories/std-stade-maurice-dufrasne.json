@@ -1,0 +1,68 @@
+{
+  "stadiumId": "std-stade-maurice-dufrasne",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+  ],
+  "claims": [
+    {
+      "text": "Better known as Sclessin, the ground dates from 1909, when Standard rented a meadow by the Meuse.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+    },
+    {
+      "text": "It is named after Maurice Dufrasne, club chairman from 1909 to 1931.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+    },
+    {
+      "text": "It stands by the river next to steelworks, a setting that gives the enclosure its particular industrial character.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+    },
+    {
+      "text": "It hosted a Euro 1972 match and three at Euro 2000.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+    },
+    {
+      "text": "The intensity of its crowds has earned it the nickname “Hell of Sclessin”.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+    },
+    {
+      "text": "Standard Liège play their home games here, and Belgium’s national team has used it for World Cup qualifiers.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+    },
+    {
+      "text": "The stadium is in the Sclessin district of Liège, beside the Meuse.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+    },
+    {
+      "text": "Leave time for the crowded approach.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Better known as Sclessin, the ground dates from 1909, when Standard rented a meadow by the Meuse. It is named after Maurice Dufrasne, club chairman from 1909 to 1931.",
+      "zh": "莫里斯·迪弗拉納體育場——通稱 Sclessin，1909年標準列日在默茲河畔租用草地建場；名稱紀念1909至1931年的會長 Dufrasne。"
+    },
+    "architecture": {
+      "en": "It stands by the river next to steelworks, a setting that gives the enclosure its particular industrial character.",
+      "zh": "球場沿默茲河而建、緊鄰鋼鐵廠，工業地景讓這座球場帶有鮮明的城市性格。"
+    },
+    "moments": {
+      "en": "It hosted a Euro 1972 match and three at Euro 2000. The intensity of its crowds has earned it the nickname “Hell of Sclessin”.",
+      "zh": "這裡舉辦過1972年歐洲盃一場與2000年歐洲盃三場賽事；球迷的熱情讓它贏得「Sclessin 地獄」之名。"
+    },
+    "homeTeam": {
+      "en": "Standard Liège play their home games here, and Belgium’s national team has used it for World Cup qualifiers.",
+      "zh": "標準列日以此為主場，比利時國家隊也在此踢過世界盃資格賽。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Sclessin district of Liège, beside the Meuse. Leave time for the crowded approach.",
+      "zh": "球場位於列日的 Sclessin 區、默茲河畔，比賽日人潮多，請提早前往。"
+    }
+  },
+  "nameZh": "莫里斯·迪弗拉納體育場",
+  "nameZhAliases": [
+    "莫里斯·迪弗拉納",
+    "莫里斯",
+    "迪弗拉納體育場"
+  ]
+}

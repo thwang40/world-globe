@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-home-deluxe-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Built between 2005 and 2008 to replace the Hermann-Löns-Stadion, the ground has been known as paragon arena, Energieteam Arena and Benteler-Arena.",
+      "url": "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+    },
+    {
+      "text": "The Home Deluxe naming deal dates from 2022.",
+      "url": "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+    },
+    {
+      "text": "It is a multi-use stadium built for SC Paderborn.",
+      "url": "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+    },
+    {
+      "text": "European rules on advertising mean it is listed as SC Paderborn 07 Arena in continental competition.",
+      "url": "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+    },
+    {
+      "text": "The official inauguration on 20 July 2008 saw Borussia Dortmund beat Paderborn 2–1 before a full house of 15,000.",
+      "url": "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+    },
+    {
+      "text": "SC Paderborn, listed here as 柏達邦07, play their home games at the arena, averaging 11,508 spectators in 2018–19.",
+      "url": "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+    },
+    {
+      "text": "The stadium is in Paderborn in North Rhine-Westphalia.",
+      "url": "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+    },
+    {
+      "text": "Its modest size makes it easy to get around, though popular fixtures still fill it.",
+      "url": "https://en.wikipedia.org/wiki/Home_Deluxe_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built between 2005 and 2008 to replace the Hermann-Löns-Stadion, the ground has been known as paragon arena, Energieteam Arena and Benteler-Arena. The Home Deluxe naming deal dates from 2022.",
+      "zh": "豪華家競技場於2005至2008年間興建，取代 Hermann-Löns 球場，歷經 paragon arena、Energieteam Arena、Benteler-Arena 等名稱；Home Deluxe 冠名始於2022年。"
+    },
+    "architecture": {
+      "en": "It is a multi-use stadium built for SC Paderborn. European rules on advertising mean it is listed as SC Paderborn 07 Arena in continental competition.",
+      "zh": "這是為帕德博恩打造的多功能球場。依歐戰廣告規定，歐洲賽事中改稱 SC Paderborn 07 Arena。"
+    },
+    "moments": {
+      "en": "The official inauguration on 20 July 2008 saw Borussia Dortmund beat Paderborn 2–1 before a full house of 15,000.",
+      "zh": "2008年7月20日的正式啟用賽，多特蒙德2比1擊敗帕德博恩，1.5萬名觀眾把球場擠得滿滿當當。"
+    },
+    "homeTeam": {
+      "en": "SC Paderborn, listed here as 柏達邦07, play their home games at the arena, averaging 11,508 spectators in 2018–19.",
+      "zh": "柏達邦07以此為主場；2018–19賽季場均觀眾11,508人，展現這座中小型城市對球隊的熱情支持。"
+    },
+    "visiting": {
+      "en": "The stadium is in Paderborn in North Rhine-Westphalia. Its modest size makes it easy to get around, though popular fixtures still fill it.",
+      "zh": "球場位於北萊茵－西發利亞邦的帕德博恩，規模適中、動線單純，但熱門比賽仍常座無虛席。"
+    }
+  },
+  "nameZh": "豪華家競技場",
+  "nameZhAliases": [
+    "豪華家"
+  ]
+}

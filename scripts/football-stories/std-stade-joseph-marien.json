@@ -1,0 +1,60 @@
+{
+  "stadiumId": "std-stade-joseph-marien",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Joseph_Marien"
+  ],
+  "claims": [
+    {
+      "text": "Construction in Duden Park began in 1915, during the First World War, and the stadium opened on 14 September 1919.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Joseph_Marien"
+    },
+    {
+      "text": "It hosted football at the 1920 Antwerp Olympics.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Joseph_Marien"
+    },
+    {
+      "text": "Architect Albert Callewaert’s 1926 renovation gave the ground an Art Deco façade with bas-reliefs by Oscar De Clercq, one of its treasured features.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Joseph_Marien"
+    },
+    {
+      "text": "The Olympic matches placed a neighbourhood ground on the world stage barely a year after it opened.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Joseph_Marien"
+    },
+    {
+      "text": "Royale Union Saint-Gilloise play here, in the park where the club accepted a site back in 1909.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Joseph_Marien"
+    },
+    {
+      "text": "The entrance is at one end of Rue du Stade in Forest, Brussels, among the trees of Duden Park.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Joseph_Marien"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Construction in Duden Park began in 1915, during the First World War, and the stadium opened on 14 September 1919. It hosted football at the 1920 Antwerp Olympics.",
+      "zh": "約瑟夫·馬連球場——Joseph Marien Stadium——杜登公園內的球場1915年一戰期間動工，1919年9月14日啟用，1920年安特衛普奧運足球賽事亦在此舉行。"
+    },
+    "architecture": {
+      "en": "Architect Albert Callewaert’s 1926 renovation gave the ground an Art Deco façade with bas-reliefs by Oscar De Clercq, one of its treasured features.",
+      "zh": "1926年建築師 Callewaert 改建，立面採裝飾藝術風格並飾以 Oscar De Clercq 浮雕，是本場珍貴特色。"
+    },
+    "moments": {
+      "en": "The Olympic matches placed a neighbourhood ground on the world stage barely a year after it opened.",
+      "zh": "啟用僅一年便承辦奧運賽事，讓這座社區球場早早站上世界舞臺。"
+    },
+    "homeTeam": {
+      "en": "Royale Union Saint-Gilloise play here, in the park where the club accepted a site back in 1909.",
+      "zh": "聖基萊斯聯以此為主場；球會早在1909年就獲得公園內的這塊建場用地。"
+    },
+    "visiting": {
+      "en": "The entrance is at one end of Rue du Stade in Forest, Brussels, among the trees of Duden Park.",
+      "zh": "入口位於布魯塞爾 Forest 區 Rue du Stade 街端，球場隱身杜登公園林木之間。"
+    }
+  },
+  "nameZh": "約瑟夫·馬連球場",
+  "nameZhAliases": [
+    "約瑟夫·馬連",
+    "約瑟夫",
+    "馬連球場"
+  ]
+}

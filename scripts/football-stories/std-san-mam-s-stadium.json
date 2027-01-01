@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-san-mam-s-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The new San Mamés was inaugurated on 16 September 2013 to replace the old ground of the same name.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    },
+    {
+      "text": "Three quarters were built first so Athletic could move in while the old stadium was demolished to make room for the rest.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    },
+    {
+      "text": "The all-seater arena is the largest stadium in the Basque Country and one of the biggest in Spain.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    },
+    {
+      "text": "Its museum includes a stuffed lion, a nod to the club nickname, won in a 1984 bet with the president of Alavés.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    },
+    {
+      "text": "The first match at full capacity was a Champions League play-off against Napoli on 27 August 2014, watched by 49,017.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    },
+    {
+      "text": "The stadium was also considered for a Copa del Rey final that went instead to Madrid.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    },
+    {
+      "text": "Athletic Bilbao play here, carrying the San Mamés name and its lion imagery from the old stadium into the new one.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    },
+    {
+      "text": "The stadium is on Rafael Moreno Pitxitxi Kalea in Bilbao, a street honouring the club’s famous early striker.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    },
+    {
+      "text": "The museum is worth a visit on a non-match day.",
+      "url": "https://en.wikipedia.org/wiki/San_Mamés_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The new San Mamés was inaugurated on 16 September 2013 to replace the old ground of the same name. Three quarters were built first so Athletic could move in while the old stadium was demolished to make room for the rest.",
+      "zh": "新聖馬梅斯球場於2013年9月16日啟用，取代同名舊球場。工程先完成四分之三讓畢爾包競技進駐，再拆除舊球場以騰出空間完成其餘部分。"
+    },
+    "architecture": {
+      "en": "The all-seater arena is the largest stadium in the Basque Country and one of the biggest in Spain. Its museum includes a stuffed lion, a nod to the club nickname, won in a 1984 bet with the president of Alavés.",
+      "zh": "這座全座位球場是巴斯克地區最大的體育場。館內博物館展出一頭獅子標本，呼應球隊綽號「雄獅」，是1984年與阿拉維斯主席打賭贏來的。"
+    },
+    "moments": {
+      "en": "The first match at full capacity was a Champions League play-off against Napoli on 27 August 2014, watched by 49,017. The stadium was also considered for a Copa del Rey final that went instead to Madrid.",
+      "zh": "球場全面啟用後的首場比賽，是2014年8月27日歐冠資格附加賽對拿坡里，49,017人到場見證。"
+    },
+    "homeTeam": {
+      "en": "Athletic Bilbao play here, carrying the San Mamés name and its lion imagery from the old stadium into the new one.",
+      "zh": "畢爾包競技以此為主場，把「聖馬梅斯」之名與雄獅意象從舊球場延續到新家，傳統並未隨拆除而中斷。"
+    },
+    "visiting": {
+      "en": "The stadium is on Rafael Moreno Pitxitxi Kalea in Bilbao, a street honouring the club’s famous early striker. The museum is worth a visit on a non-match day.",
+      "zh": "球場位於畢爾包的 Rafael Moreno Pitxitxi 街，街名紀念球會早期的傳奇射手皮奇奇。非比賽日可參觀球場博物館。"
+    }
+  },
+  "nameZh": "聖馬梅斯球場",
+  "nameZhAliases": [
+    "聖馬梅斯"
+  ]
+}

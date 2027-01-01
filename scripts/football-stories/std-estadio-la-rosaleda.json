@@ -1,0 +1,66 @@
+{
+  "stadiumId": "std-estadio-la-rosaleda",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+  ],
+  "claims": [
+    {
+      "text": "La Rosaleda was officially inaugurated on 14 September 1941 with a friendly between CD Málaga and Sevilla, the day the club also debuted its new name.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+    },
+    {
+      "text": "Málaga CF, heirs of CD Málaga, play there today.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+    },
+    {
+      "text": "A renovation ran from 2000 to 2006, and the refreshed ground was marked with the 24th edition of the Costa del Sol Trophy.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+    },
+    {
+      "text": "It was one of the host stadiums of the 1982 World Cup, staging three matches.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+    },
+    {
+      "text": "Spain have played seven internationals here, and Norway used it for a 2022 World Cup qualifier against Turkey.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+    },
+    {
+      "text": "Besides Málaga CF’s first team, the reserve side has used the ground, which also hosts the club’s annual Costa del Sol Trophy with the city council.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+    },
+    {
+      "text": "The stadium is in the city of Málaga in Andalusia, on Spain’s southern coast.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+    },
+    {
+      "text": "Warm conditions are common, so plan for sun at daytime kick-offs.",
+      "url": "https://en.wikipedia.org/wiki/Estadio_La_Rosaleda"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "La Rosaleda was officially inaugurated on 14 September 1941 with a friendly between CD Málaga and Sevilla, the day the club also debuted its new name. Málaga CF, heirs of CD Málaga, play there today.",
+      "zh": "玫瑰園球場於1941年9月14日以 CD 馬拉加對塞維利亞的友誼賽正式啟用，主隊也在當天首次使用新隊名。如今由其傳承者馬拉加 CF 使用。"
+    },
+    "architecture": {
+      "en": "A renovation ran from 2000 to 2006, and the refreshed ground was marked with the 24th edition of the Costa del Sol Trophy.",
+      "zh": "球場自2000年展開翻修，2006年完工，並以第24屆太陽海岸盃賽事慶祝煥然一新的場地重新亮相。"
+    },
+    "moments": {
+      "en": "It was one of the host stadiums of the 1982 World Cup, staging three matches. Spain have played seven internationals here, and Norway used it for a 2022 World Cup qualifier against Turkey.",
+      "zh": "玫瑰園是1982年世界盃比賽場地之一，舉行三場賽事。西班牙代表隊在此踢過七場比賽，挪威也曾借用本場對土耳其踢世界盃資格賽。"
+    },
+    "homeTeam": {
+      "en": "Besides Málaga CF’s first team, the reserve side has used the ground, which also hosts the club’s annual Costa del Sol Trophy with the city council.",
+      "zh": "除了馬拉加一線隊，預備隊也曾在此出賽；球會與市政府每年合辦的太陽海岸盃同樣在這裡舉行。"
+    },
+    "visiting": {
+      "en": "The stadium is in the city of Málaga in Andalusia, on Spain’s southern coast. Warm conditions are common, so plan for sun at daytime kick-offs.",
+      "zh": "球場位於西班牙南部安達魯西亞的馬拉加市。當地氣候溫暖，若看午場比賽請做好防曬。"
+    }
+  },
+  "nameZh": "玫瑰園球場",
+  "nameZhAliases": [
+    "玫瑰園"
+  ]
+}

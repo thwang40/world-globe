@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-gaziantep-stadium",
+  "sources": [
+    "https://tr.wikipedia.org/wiki/Gaziantep_Stadyumu",
+    "https://en.wikipedia.org/wiki/Gaziantep_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The housing agency TOKİ tendered the project in December 2012, and it opened on 15 January 2017 with a Süper Lig match against Antalyaspor.",
+      "url": "https://tr.wikipedia.org/wiki/Gaziantep_Stadyumu"
+    },
+    {
+      "text": "It replaced Kamil Ocak Stadium.",
+      "url": "https://tr.wikipedia.org/wiki/Gaziantep_Stadyumu"
+    },
+    {
+      "text": "The outer walls are covered with mosaic to echo the ancient city of Zeugma, and twelve halls for individual sports sit under the stands.",
+      "url": "https://en.wikipedia.org/wiki/Gaziantep_Stadium"
+    },
+    {
+      "text": "The stadium joined the venues used by the Turkey national team, extending international football to the south-east.",
+      "url": "https://en.wikipedia.org/wiki/Gaziantep_Stadium"
+    },
+    {
+      "text": "Gaziantep FK play their home matches here, in a ground called Kalyon Stadium until 2024 and now the metropolitan municipality stadium.",
+      "url": "https://en.wikipedia.org/wiki/Gaziantep_Stadium"
+    },
+    {
+      "text": "The stadium is about 10 kilometres from Gaziantep’s centre, so arrange transport before match day.",
+      "url": "https://en.wikipedia.org/wiki/Gaziantep_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The housing agency TOKİ tendered the project in December 2012, and it opened on 15 January 2017 with a Süper Lig match against Antalyaspor. It replaced Kamil Ocak Stadium.",
+      "zh": "住房機構 TOKİ 2012年12月招標，2017年1月15日以對 Antalyaspor 的土超賽事啟用，取代舊 Kamil Ocak 球場。"
+    },
+    "architecture": {
+      "en": "The outer walls are covered with mosaic to echo the ancient city of Zeugma, and twelve halls for individual sports sit under the stands.",
+      "zh": "外牆以馬賽克呼應古城 Zeugma 的傳統，看臺下方另有十二間個人運動訓練館。"
+    },
+    "moments": {
+      "en": "The stadium joined the venues used by the Turkey national team, extending international football to the south-east.",
+      "zh": "球場成為土耳其國家隊主場之一，讓國際賽事走進東南部，提升城市能見度。"
+    },
+    "homeTeam": {
+      "en": "Gaziantep FK play their home matches here, in a ground called Kalyon Stadium until 2024 and now the metropolitan municipality stadium.",
+      "zh": "Gaziantep FK 以此為主場；2024年前冠名 Kalyon，現稱加濟安泰普大都會球場。"
+    },
+    "visiting": {
+      "en": "The stadium is about 10 kilometres from Gaziantep’s centre, so arrange transport before match day.",
+      "zh": "球場距加濟安泰普市中心約10公里，比賽日前請安排好交通。"
+    }
+  },
+  "nameZh": "加濟安泰普體育場",
+  "nameZhAliases": [
+    "加濟安泰普"
+  ]
+}

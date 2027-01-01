@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-mapei-stadium-citt-del-tricolore",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mapei_Stadium_–_Città_del_Tricolore"
+  ],
+  "claims": [
+    {
+      "text": "Opened in 1995 as Stadio Giglio to replace the Stadio Mirabello, it took the Città del Tricolore name in 2012.",
+      "url": "https://en.wikipedia.org/wiki/Mapei_Stadium_–_Città_del_Tricolore"
+    },
+    {
+      "text": "Mapei acquired it from the city in 2013.",
+      "url": "https://en.wikipedia.org/wiki/Mapei_Stadium_–_Città_del_Tricolore"
+    },
+    {
+      "text": "A shopping centre called I Petali was later built behind the away end and east stand, while the main stand housed Reggiana’s offices and museum.",
+      "url": "https://en.wikipedia.org/wiki/Mapei_Stadium_–_Città_del_Tricolore"
+    },
+    {
+      "text": "The ground hosted the 2016 Women’s Champions League final between Wolfsburg and Lyon, the 2020 Supercoppa Italiana and the 2021 Coppa Italia final.",
+      "url": "https://en.wikipedia.org/wiki/Mapei_Stadium_–_Città_del_Tricolore"
+    },
+    {
+      "text": "Sassuolo use it as their home ground and share it with AC Reggiana, the local club of Reggio Emilia.",
+      "url": "https://en.wikipedia.org/wiki/Mapei_Stadium_–_Città_del_Tricolore"
+    },
+    {
+      "text": "The stadium is in Reggio Emilia, a different city from Sassuolo itself.",
+      "url": "https://en.wikipedia.org/wiki/Mapei_Stadium_–_Città_del_Tricolore"
+    },
+    {
+      "text": "Travel to Reggio Emilia for home matches.",
+      "url": "https://en.wikipedia.org/wiki/Mapei_Stadium_–_Città_del_Tricolore"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Opened in 1995 as Stadio Giglio to replace the Stadio Mirabello, it took the Città del Tricolore name in 2012. Mapei acquired it from the city in 2013.",
+      "zh": "球場1995年以 Stadio Giglio 之名啟用，取代 Mirabello 球場；2012年改名「三色旗之城」球場，2013年由 Mapei 向市政府購得。"
+    },
+    "architecture": {
+      "en": "A shopping centre called I Petali was later built behind the away end and east stand, while the main stand housed Reggiana’s offices and museum.",
+      "zh": "其後在客隊看臺與東看臺後方興建 I Petali 購物中心；主看臺內曾設有雷吉亞納俱樂部辦公室與博物館。"
+    },
+    "moments": {
+      "en": "The ground hosted the 2016 Women’s Champions League final between Wolfsburg and Lyon, the 2020 Supercoppa Italiana and the 2021 Coppa Italia final.",
+      "zh": "這裡舉辦過2016年沃爾夫斯堡對里昂的女子歐冠決賽、2020年義大利超級盃與2021年義大利盃決賽。"
+    },
+    "homeTeam": {
+      "en": "Sassuolo use it as their home ground and share it with AC Reggiana, the local club of Reggio Emilia.",
+      "zh": "薩索洛以此為主場，並與雷焦艾米利亞本地球隊雷吉亞納共用，兩支球隊各有球迷群。"
+    },
+    "visiting": {
+      "en": "The stadium is in Reggio Emilia, a different city from Sassuolo itself. Travel to Reggio Emilia for home matches.",
+      "zh": "球場位於雷焦艾米利亞市，並不在薩索洛鎮上。觀看主場比賽請前往雷焦艾米利亞。"
+    }
+  },
+  "nameZh": "三色旗球場",
+  "nameZhAliases": [
+    "三色旗",
+    "三色旗之城"
+  ]
+}

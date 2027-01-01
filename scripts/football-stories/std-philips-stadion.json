@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-philips-stadion",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Philips_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "The ground began as a sports field for Philips employees in 1910 and was known as the Philips Sportpark.",
+      "url": "https://en.wikipedia.org/wiki/Philips_Stadion"
+    },
+    {
+      "text": "Seating and terracing gradually enclosed the pitch over the following decades.",
+      "url": "https://en.wikipedia.org/wiki/Philips_Stadion"
+    },
+    {
+      "text": "Unusually for the Netherlands, it stands in the city centre, directly bordering the terraced houses of the Philipsdorp company village.",
+      "url": "https://en.wikipedia.org/wiki/Philips_Stadion"
+    },
+    {
+      "text": "It hosted three Euro 2000 group matches and the 2006 UEFA Cup final.",
+      "url": "https://en.wikipedia.org/wiki/Philips_Stadion"
+    },
+    {
+      "text": "PSV Eindhoven, whose initials stand for Philips Sport Vereniging, play here, and the ground is also called PSV Stadion.",
+      "url": "https://en.wikipedia.org/wiki/Philips_Stadion"
+    },
+    {
+      "text": "The stadium is in central Eindhoven, so supporters can walk from much of the city.",
+      "url": "https://en.wikipedia.org/wiki/Philips_Stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The ground began as a sports field for Philips employees in 1910 and was known as the Philips Sportpark. Seating and terracing gradually enclosed the pitch over the following decades.",
+      "zh": "球場最早是1910年供飛利浦員工使用的運動場，稱為 Philips Sportpark；其後數十年看臺逐步圍起整座球場。"
+    },
+    "architecture": {
+      "en": "Unusually for the Netherlands, it stands in the city centre, directly bordering the terraced houses of the Philipsdorp company village.",
+      "zh": "在荷蘭少見地位於市中心，緊鄰飛利浦員工村 Philipsdorp 的連排住宅。"
+    },
+    "moments": {
+      "en": "It hosted three Euro 2000 group matches and the 2006 UEFA Cup final.",
+      "zh": "2000年歐洲國家盃三場小組賽與2006年歐洲聯盟盃決賽在此舉行，是荷蘭南部的大賽舞臺。"
+    },
+    "homeTeam": {
+      "en": "PSV Eindhoven, whose initials stand for Philips Sport Vereniging, play here, and the ground is also called PSV Stadion.",
+      "zh": "PSV 全名即「飛利浦體育會」，以此為主場，球場也稱 PSV Stadion。"
+    },
+    "visiting": {
+      "en": "The stadium is in central Eindhoven, so supporters can walk from much of the city.",
+      "zh": "球場位於埃因霍溫市中心，市區多數地點步行即可抵達。"
+    }
+  },
+  "nameZh": "飛利浦球場",
+  "nameZhAliases": [
+    "飛利浦",
+    "緊鄰飛利浦員工村"
+  ]
+}

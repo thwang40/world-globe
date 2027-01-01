@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-lumen-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lumen_Field"
+  ],
+  "claims": [
+    {
+      "text": "Lumen Field (https://en.wikipedia.org/wiki/Lumen_Field)",
+      "url": "https://en.wikipedia.org/wiki/Lumen_Field"
+    },
+    {
+      "text": "Opened 2002",
+      "url": "https://en.wikipedia.org/wiki/Lumen_Field"
+    },
+    {
+      "text": "Capacity 67000",
+      "url": "https://en.wikipedia.org/wiki/Lumen_Field"
+    },
+    {
+      "text": "Home: Seattle Sounders FC",
+      "url": "https://en.wikipedia.org/wiki/Lumen_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Lumen Field opened in 2002 in Seattle.",
+      "zh": "流明球場於2002年在西雅圖啟用，是MLS常用比賽場地。公開資料登錄足球容量約67,000席。"
+    },
+    "architecture": {
+      "en": "Lumen Field lists about 67,000 seats for football.",
+      "zh": "流明球場設有足球用草皮與環繞看台，登錄容量約67,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Lumen Field hosts MLS fixtures per the league schedule.",
+      "zh": "流明球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Seattle Sounders FC list Lumen Field as a home venue in the MLS.",
+      "zh": "西雅圖海灣者在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Seattle.",
+      "zh": "球場位於西雅圖，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "流明球場",
+  "nameZhAliases": [
+    "流明"
+  ]
+}

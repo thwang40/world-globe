@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-est-dio-da-madeira",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_da_Madeira"
+  ],
+  "claims": [
+    {
+      "text": "Nacional’s first official match at the Choupana complex was on 13 February 1999, when the venue had a single stand for 2,500.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Madeira"
+    },
+    {
+      "text": "The first phase was officially inaugurated that December.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Madeira"
+    },
+    {
+      "text": "The ground was named Estádio Eng.º Rui Alves until 1 June 2007, when a deal with the regional government renamed it to promote Madeira.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Madeira"
+    },
+    {
+      "text": "Promotion and a 2004–05 UEFA Cup appearance prompted plans in 2005 to add seating and expand the surrounding sports complex.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Madeira"
+    },
+    {
+      "text": "Nacional own the stadium, which sits within a club sports city that includes the Cristiano Ronaldo youth campus.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Madeira"
+    },
+    {
+      "text": "The stadium is high in the hills of the Choupana neighbourhood north of Funchal.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Madeira"
+    },
+    {
+      "text": "Arrange transport up the mountain and bring a layer.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_da_Madeira"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Nacional’s first official match at the Choupana complex was on 13 February 1999, when the venue had a single stand for 2,500. The first phase was officially inaugurated that December.",
+      "zh": "1999年2月13日國民隊在 Choupana 園區踢首場正式比賽，當時僅有一座2,500席看臺；同年12月第一期工程正式啟用。"
+    },
+    "architecture": {
+      "en": "The ground was named Estádio Eng.º Rui Alves until 1 June 2007, when a deal with the regional government renamed it to promote Madeira.",
+      "zh": "球場原名 Eng.º Rui Alves，2007年6月1日依與地區政府的協議改稱「馬德拉體育場」以宣傳馬德拉。"
+    },
+    "moments": {
+      "en": "Promotion and a 2004–05 UEFA Cup appearance prompted plans in 2005 to add seating and expand the surrounding sports complex.",
+      "zh": "球隊升級並出戰2004–05歐洲聯盟盃後，2005年提出擴增座位與周邊體育園區的計畫。"
+    },
+    "homeTeam": {
+      "en": "Nacional own the stadium, which sits within a club sports city that includes the Cristiano Ronaldo youth campus.",
+      "zh": "國民隊擁有球場，所在體育城還設有以C羅命名的青訓園區，紀念這位出身本會梯隊的球星。"
+    },
+    "visiting": {
+      "en": "The stadium is high in the hills of the Choupana neighbourhood north of Funchal. Arrange transport up the mountain and bring a layer.",
+      "zh": "球場位於豐沙爾北部 Choupana 山區高處，上山需安排交通，山上偏涼請帶外套。"
+    }
+  },
+  "nameZh": "馬德拉球場",
+  "nameZhAliases": [
+    "馬德拉"
+  ]
+}

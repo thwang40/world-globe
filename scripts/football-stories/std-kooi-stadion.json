@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-kooi-stadion",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kooi_Stadion",
+    "https://en.wikipedia.org/wiki/Kooi_Stadion"
+  ],
+  "claims": [
+    {
+      "text": "SC Cambuur played at the Cambuurstadion from the club’s founding in 1964.",
+      "url": "https://nl.wikipedia.org/wiki/Kooi_Stadion"
+    },
+    {
+      "text": "Plans for a new ground behind the WTC Expo were first presented in 2013, and construction began in June 2022.",
+      "url": "https://nl.wikipedia.org/wiki/Kooi_Stadion"
+    },
+    {
+      "text": "The stadium is part of the Elfstedenpark area development and holds 15,000, half as many again as the old ground.",
+      "url": "https://nl.wikipedia.org/wiki/Kooi_Stadion"
+    },
+    {
+      "text": "The first match, on 18 August 2024, ended in a 1–0 defeat to Helmond Sport, an unlucky start to life in the new home.",
+      "url": "https://en.wikipedia.org/wiki/Kooi_Stadion"
+    },
+    {
+      "text": "SC Cambuur play their home games here, hoping the larger ground will underpin a stable place in the Eredivisie.",
+      "url": "https://en.wikipedia.org/wiki/Kooi_Stadion"
+    },
+    {
+      "text": "The stadium is in Leeuwarden, the capital of Friesland, in the Elfstedenpark development near the WTC Expo.",
+      "url": "https://nl.wikipedia.org/wiki/Kooi_Stadion"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "SC Cambuur played at the Cambuurstadion from the club’s founding in 1964. Plans for a new ground behind the WTC Expo were first presented in 2013, and construction began in June 2022.",
+      "zh": "庫伊球場——Kooi Stadion——甘堡爾自1964年建隊起使用舊 Cambuur 球場。2013年首度提出在 WTC 展覽館後方建新場，2022年6月動工。"
+    },
+    "architecture": {
+      "en": "The stadium is part of the Elfstedenpark area development and holds 15,000, half as many again as the old ground.",
+      "zh": "球場是 Elfstedenpark 區域開發的一環，可容納1.5萬人，比舊場多出一半。"
+    },
+    "moments": {
+      "en": "The first match, on 18 August 2024, ended in a 1–0 defeat to Helmond Sport, an unlucky start to life in the new home.",
+      "zh": "2024年8月18日的啟用賽，甘堡爾0比1負於 Helmond Sport，新家的首秀並不順遂。"
+    },
+    "homeTeam": {
+      "en": "SC Cambuur play their home games here, hoping the larger ground will underpin a stable place in the Eredivisie.",
+      "zh": "SC甘堡爾以此為主場，期望更大的舞臺能支撐球隊在荷甲站穩腳步。"
+    },
+    "visiting": {
+      "en": "The stadium is in Leeuwarden, the capital of Friesland, in the Elfstedenpark development near the WTC Expo.",
+      "zh": "球場位於弗里斯蘭省首府呂伐登、WTC 展覽館附近的 Elfstedenpark 園區。"
+    }
+  },
+  "nameZh": "庫伊球場",
+  "nameZhAliases": [
+    "庫伊"
+  ]
+}

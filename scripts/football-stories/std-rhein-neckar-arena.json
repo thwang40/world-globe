@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-rhein-neckar-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rhein-Neckar-Arena"
+  ],
+  "claims": [
+    {
+      "text": "TSG Hoffenheim’s arena replaced the Dietmar-Hopp-Stadion as the first team’s ground.",
+      "url": "https://en.wikipedia.org/wiki/Rhein-Neckar-Arena"
+    },
+    {
+      "text": "It has carried several sponsor names, including Wirsol, PreZero and now SNP.",
+      "url": "https://en.wikipedia.org/wiki/Rhein-Neckar-Arena"
+    },
+    {
+      "text": "The multi-purpose arena is the largest stadium in the Rhine-Neckar metropolitan region, even though Sinsheim’s host town area is tiny beside the ground’s scale.",
+      "url": "https://en.wikipedia.org/wiki/Rhein-Neckar-Arena"
+    },
+    {
+      "text": "It hosted international matches at the 2011 FIFA Women’s World Cup, bringing tournament football to a village setting.",
+      "url": "https://en.wikipedia.org/wiki/Rhein-Neckar-Arena"
+    },
+    {
+      "text": "Hoffenheim play their home matches here, a striking base for a club that grew out of a small community.",
+      "url": "https://en.wikipedia.org/wiki/Rhein-Neckar-Arena"
+    },
+    {
+      "text": "The Sinsheim-Museum/Arena S-Bahn stop on the Elsenz Valley line is just over a kilometre away, and shuttle buses run from Sinsheim main station.",
+      "url": "https://en.wikipedia.org/wiki/Rhein-Neckar-Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "TSG Hoffenheim’s arena replaced the Dietmar-Hopp-Stadion as the first team’s ground. It has carried several sponsor names, including Wirsol, PreZero and now SNP.",
+      "zh": "霍芬漢姆以這座球場取代原本的 Dietmar-Hopp 球場。冠名幾度更換，先後使用 Wirsol、PreZero，如今為 SNP。"
+    },
+    "architecture": {
+      "en": "The multi-purpose arena is the largest stadium in the Rhine-Neckar metropolitan region, even though Sinsheim’s host town area is tiny beside the ground’s scale.",
+      "zh": "這座多功能球場是萊茵－內卡都會區最大的體育場，座落在人口僅數千的小地方，規模對比格外鮮明。"
+    },
+    "moments": {
+      "en": "It hosted international matches at the 2011 FIFA Women’s World Cup, bringing tournament football to a village setting.",
+      "zh": "2011年女子世界盃有賽事在此舉行，讓世界級大賽走進這處鄉間小鎮，成為當地難得的國際體育盛事。"
+    },
+    "homeTeam": {
+      "en": "Hoffenheim play their home matches here, a striking base for a club that grew out of a small community.",
+      "zh": "霍芬漢姆在此出戰主場賽事；一支源自小社區的球隊擁有如此規模的根據地，在德國足壇相當引人注目。"
+    },
+    "visiting": {
+      "en": "The Sinsheim-Museum/Arena S-Bahn stop on the Elsenz Valley line is just over a kilometre away, and shuttle buses run from Sinsheim main station.",
+      "zh": "可搭 Elsenz 河谷線 S-Bahn 至 Sinsheim-Museum/Arena 站，步行約一公里多；辛斯海姆主車站也有接駁公車。"
+    }
+  },
+  "nameZh": "SNP競技場",
+  "nameZhAliases": [
+    "SNP"
+  ]
+}

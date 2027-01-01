@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-dens-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dens_Park"
+  ],
+  "claims": [
+    {
+      "text": "Dundee moved to Dens from their first ground at Carolina Port in 1899.",
+      "url": "https://en.wikipedia.org/wiki/Dens_Park"
+    },
+    {
+      "text": "The club’s promotion to the new Scottish Premier League in 1998 forced a redevelopment.",
+      "url": "https://en.wikipedia.org/wiki/Dens_Park"
+    },
+    {
+      "text": "Two near-identical single-tier stands were named for Bobby Cox, usually the home end, and Bob Shankly, which houses visiting fans.",
+      "url": "https://en.wikipedia.org/wiki/Dens_Park"
+    },
+    {
+      "text": "It staged Scotland internationals in 1904, 1908 and 1936, and a record 43,024 watched a Scottish Cup tie with Rangers in 1953.",
+      "url": "https://en.wikipedia.org/wiki/Dens_Park"
+    },
+    {
+      "text": "Dundee FC are the home side, in one half of one of football’s closest rivalries with Dundee United.",
+      "url": "https://en.wikipedia.org/wiki/Dens_Park"
+    },
+    {
+      "text": "Dens Park is only about 200 yards from Dundee United’s Tannadice Park.",
+      "url": "https://en.wikipedia.org/wiki/Dens_Park"
+    },
+    {
+      "text": "Check your ticket so you arrive at the right ground.",
+      "url": "https://en.wikipedia.org/wiki/Dens_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Dundee moved to Dens from their first ground at Carolina Port in 1899. The club’s promotion to the new Scottish Premier League in 1998 forced a redevelopment.",
+      "zh": "丹斯公園球場——鄧迪1899年由 Carolina Port 遷至 Dens；1998年升入新成立的蘇超後，球場必須改建。"
+    },
+    "architecture": {
+      "en": "Two near-identical single-tier stands were named for Bobby Cox, usually the home end, and Bob Shankly, which houses visiting fans.",
+      "zh": "兩座近乎相同的單層看臺分別紀念 Bobby Cox（多供主隊球迷）與 Bob Shankly（客隊區）。"
+    },
+    "moments": {
+      "en": "It staged Scotland internationals in 1904, 1908 and 1936, and a record 43,024 watched a Scottish Cup tie with Rangers in 1953.",
+      "zh": "1904、1908與1936年舉辦過蘇格蘭國家隊比賽；1953年蘇格蘭盃對流浪者創下43,024人紀錄。"
+    },
+    "homeTeam": {
+      "en": "Dundee FC are the home side, in one half of one of football’s closest rivalries with Dundee United.",
+      "zh": "鄧迪足球會以此為主場，與鄧迪聯構成全球距離最近的同城對抗之一。"
+    },
+    "visiting": {
+      "en": "Dens Park is only about 200 yards from Dundee United’s Tannadice Park. Check your ticket so you arrive at the right ground.",
+      "zh": "球場與鄧迪聯的坦納迪斯公園僅約180公尺之隔，請看清門票免得走錯。"
+    }
+  },
+  "nameZh": "丹斯公園球場",
+  "nameZhAliases": [
+    "丹斯公園"
+  ]
+}

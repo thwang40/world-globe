@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-est-dio-de-s-o-miguel-ponta-delgada",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estádio_de_São_Miguel_(Ponta_Delgada)"
+  ],
+  "claims": [
+    {
+      "text": "The stadium opened on 18 April 1976, with a tournament among the Azores’ three football associations beforehand and a first official friendly in which Sporting beat Benfica 4–3.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_de_São_Miguel_(Ponta_Delgada)"
+    },
+    {
+      "text": "Work in 2008–09 improved lighting, seating and turf, and further upgrades to the floodlight towers and surroundings were planned for 2013–14.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_de_São_Miguel_(Ponta_Delgada)"
+    },
+    {
+      "text": "The opening fixture brought two of Lisbon’s biggest clubs to the mid-Atlantic, a memorable start for the island’s main football ground.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_de_São_Miguel_(Ponta_Delgada)"
+    },
+    {
+      "text": "Santa Clara play their official home matches here, representing the Azores in Portuguese football.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_de_São_Miguel_(Ponta_Delgada)"
+    },
+    {
+      "text": "The open-air stadium is in Ponta Delgada on São Miguel island.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_de_São_Miguel_(Ponta_Delgada)"
+    },
+    {
+      "text": "Reaching it from the mainland means flying to the Azores.",
+      "url": "https://en.wikipedia.org/wiki/Estádio_de_São_Miguel_(Ponta_Delgada)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium opened on 18 April 1976, with a tournament among the Azores’ three football associations beforehand and a first official friendly in which Sporting beat Benfica 4–3.",
+      "zh": "聖米格爾球場 (蓬塔德爾加達)1976年4月18日啟用，先由亞速群島三個足球協會代表隊舉行賽事；首場正式友誼賽里斯本競技4比3擊敗本菲卡。"
+    },
+    "architecture": {
+      "en": "Work in 2008–09 improved lighting, seating and turf, and further upgrades to the floodlight towers and surroundings were planned for 2013–14.",
+      "zh": "2008–09賽季翻新照明、座椅與草皮；2013–14年又規劃改善照明塔與周邊環境。"
+    },
+    "moments": {
+      "en": "The opening fixture brought two of Lisbon’s biggest clubs to the mid-Atlantic, a memorable start for the island’s main football ground.",
+      "zh": "啟用賽讓里斯本兩大豪門遠渡大西洋到訪，為這座島上主要球場寫下難忘的開端。"
+    },
+    "homeTeam": {
+      "en": "Santa Clara play their official home matches here, representing the Azores in Portuguese football.",
+      "zh": "辛達卡拉以此為正式主場，代表亞速群島征戰葡萄牙足壇，是島民的共同驕傲。"
+    },
+    "visiting": {
+      "en": "The open-air stadium is in Ponta Delgada on São Miguel island. Reaching it from the mainland means flying to the Azores.",
+      "zh": "露天球場位於聖米格爾島的蓬塔德爾加達，本土球迷須搭機前往亞速群島。"
+    }
+  },
+  "nameZh": "蓬塔德爾加達聖米格爾球場",
+  "nameZhAliases": [
+    "蓬塔德爾加達",
+    "聖米格爾球場"
+  ]
+}

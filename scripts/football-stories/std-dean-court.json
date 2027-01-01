@@ -1,0 +1,78 @@
+{
+  "stadiumId": "std-dean-court",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dean_Court"
+  ],
+  "claims": [
+    {
+      "text": "Boscombe’s club was given a former gravel pit by the Cooper-Dean family in 1910, and the ground takes their name.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "The first Football League match here, a 0–0 draw with Swindon Town watched by 7,000, followed on 1 September 1923.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "Early facilities were modest, starting with a small stand.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "Fittings bought from the British Empire Exhibition at Wembley later allowed a much larger stand to be built.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "The ground now carries the sponsorship name Vitality Stadium.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "The record crowd was 28,799, for an FA Cup match against Manchester United on 2 March 1957.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "That figure belongs to the days of open terracing and far exceeds what the compact ground holds today.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "AFC Bournemouth, who played as Bournemouth & Boscombe Athletic after joining the Football League in 1923, call Dean Court home.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "Its small scale sets it apart among top-flight venues.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "The ground is in Boscombe, a suburb of Bournemouth in Dorset, away from the town centre.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    },
+    {
+      "text": "Seats are limited, so sort out tickets before making the trip.",
+      "url": "https://en.wikipedia.org/wiki/Dean_Court"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Boscombe’s club was given a former gravel pit by the Cooper-Dean family in 1910, and the ground takes their name. The first Football League match here, a 0–0 draw with Swindon Town watched by 7,000, followed on 1 September 1923.",
+      "zh": "1910年，庫珀－迪恩家族把一處舊採石坑土地提供給博斯科姆的球隊，球場因此得名 Dean Court。1923年9月1日舉行首場英格蘭足球聯賽比賽，7,000名觀眾見證與史雲頓0比0握手言和。"
+    },
+    "architecture": {
+      "en": "Early facilities were modest, starting with a small stand. Fittings bought from the British Empire Exhibition at Wembley later allowed a much larger stand to be built. The ground now carries the sponsorship name Vitality Stadium.",
+      "zh": "早期設施相當簡樸，只有一座小型看臺；其後球會向溫布利的大英帝國博覽會購入建材，才得以蓋起規模大得多的看臺。球場目前以贊助名稱 Vitality Stadium 對外使用。"
+    },
+    "moments": {
+      "en": "The record crowd was 28,799, for an FA Cup match against Manchester United on 2 March 1957. That figure belongs to the days of open terracing and far exceeds what the compact ground holds today.",
+      "zh": "最高觀眾紀錄出現在1957年3月2日的足總盃對曼聯之戰，共28,799人入場。那是開放式站席時代的數字，遠超今日這座小巧球場的容量。"
+    },
+    "homeTeam": {
+      "en": "AFC Bournemouth, who played as Bournemouth & Boscombe Athletic after joining the Football League in 1923, call Dean Court home. Its small scale sets it apart among top-flight venues.",
+      "zh": "伯恩茅斯以此為主場；球隊1923年加入聯賽時改名為 Bournemouth & Boscombe Athletic。與多數頂級聯賽球場相比，這裡規模格外小巧，看臺貼近場邊。"
+    },
+    "visiting": {
+      "en": "The ground is in Boscombe, a suburb of Bournemouth in Dorset, away from the town centre. Seats are limited, so sort out tickets before making the trip.",
+      "zh": "球場位於多塞特郡伯恩茅斯的郊區博斯科姆，並不在市中心。由於座位有限，建議先確認購票再安排行程。"
+    }
+  },
+  "nameZh": "活力球場",
+  "nameZhAliases": [
+    "Dean Court"
+  ]
+}

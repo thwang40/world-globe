@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-het-kuipje",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/%27t_Kuipje",
+    "https://en.wikipedia.org/wiki/Het_Kuipje"
+  ],
+  "claims": [
+    {
+      "text": "KVC Westerlo’s ground, affectionately “’t Kuipje”, was among the first in Belgium to take down crowd fences.",
+      "url": "https://nl.wikipedia.org/wiki/%27t_Kuipje"
+    },
+    {
+      "text": "From 2008–09 it had a heated pitch, becoming only the third Belgian club ground after Genk and Standard to offer one.",
+      "url": "https://nl.wikipedia.org/wiki/%27t_Kuipje"
+    },
+    {
+      "text": "The move to heated turf and a fence-free enclosure shows how a village club kept pace with top-flight demands.",
+      "url": "https://en.wikipedia.org/wiki/Het_Kuipje"
+    },
+    {
+      "text": "KVC Westerlo play their home matches here, with about six further pitches around it for youth teams and training.",
+      "url": "https://en.wikipedia.org/wiki/Het_Kuipje"
+    },
+    {
+      "text": "The stadium is in Westerlo in the Campine region of Antwerp province.",
+      "url": "https://en.wikipedia.org/wiki/Het_Kuipje"
+    },
+    {
+      "text": "It is a relaxed, small-town match day.",
+      "url": "https://en.wikipedia.org/wiki/Het_Kuipje"
+    },
+    {
+      "text": "The training pitches around it make the site easy to recognise.",
+      "url": "https://en.wikipedia.org/wiki/Het_Kuipje"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "KVC Westerlo’s ground, affectionately “’t Kuipje”, was among the first in Belgium to take down crowd fences.",
+      "zh": "小鋼盃球場——Het Kuipje——韋斯達路的球場暱稱「小浴盆」（'t Kuipje），是比利時最早拆除場邊圍欄的球場之一。"
+    },
+    "architecture": {
+      "en": "From 2008–09 it had a heated pitch, becoming only the third Belgian club ground after Genk and Standard to offer one.",
+      "zh": "2008–09賽季起裝設草皮加熱系統，是繼亨克與標準列日之後比利時第三座配備者。"
+    },
+    "moments": {
+      "en": "The move to heated turf and a fence-free enclosure shows how a village club kept pace with top-flight demands.",
+      "zh": "拆圍欄、裝暖草，展現一支小鎮球隊如何跟上頂級聯賽的要求，走在同級前面。"
+    },
+    "homeTeam": {
+      "en": "KVC Westerlo play their home matches here, with about six further pitches around it for youth teams and training.",
+      "zh": "皇家韋斯達路以此為主場，周圍約六面球場供青訓與一線隊訓練使用。"
+    },
+    "visiting": {
+      "en": "The stadium is in Westerlo in the Campine region of Antwerp province. It is a relaxed, small-town match day. The training pitches around it make the site easy to recognise.",
+      "zh": "球場位於安特衛普省肯彭地區的韋斯特洛，感受悠閒的小鎮比賽日。周邊成排的訓練球場是辨認方向的好地標，循著前往即可找到入口。"
+    }
+  },
+  "nameZh": "小鋼盃球場",
+  "nameZhAliases": [
+    "小鋼盃"
+  ]
+}

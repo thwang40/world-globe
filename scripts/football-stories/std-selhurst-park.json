@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-selhurst-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Selhurst_Park"
+  ],
+  "claims": [
+    {
+      "text": "Crystal Palace bought the former brickfield from the railway company in 1922 for £2,750, and the stadium opened in 1924.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    },
+    {
+      "text": "Charlton Athletic and Wimbledon both later shared it.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    },
+    {
+      "text": "Scottish architect Archibald Leitch designed the ground, and Humphreys of Kensington built it for around £30,000.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    },
+    {
+      "text": "The Arthur Wait Stand honours a long-serving chairman, a builder who often worked on the site himself.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    },
+    {
+      "text": "England played Wales here on St David’s Day 1926, and two matches of the 1948 Olympic football tournament followed.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    },
+    {
+      "text": "The record crowd of 51,482 saw Palace beat Burnley 2–0 in 1979 to clinch the Second Division title.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    },
+    {
+      "text": "Crystal Palace have been the resident club for a century, even while renting space to south London neighbours between 1985 and 2003.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    },
+    {
+      "text": "The ground is in the Selhurst area of the London Borough of Croydon, in a residential part of south London.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    },
+    {
+      "text": "Allow extra time for walking in from local transport.",
+      "url": "https://en.wikipedia.org/wiki/Selhurst_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Crystal Palace bought the former brickfield from the railway company in 1922 for £2,750, and the stadium opened in 1924. Charlton Athletic and Wimbledon both later shared it.",
+      "zh": "塞爾赫斯特公園球場——水晶宮於1922年以2,750英鎊向鐵路公司買下一處舊磚廠土地，球場1924年啟用。後來查爾頓與溫布頓都曾在此分租主場。"
+    },
+    "architecture": {
+      "en": "Scottish architect Archibald Leitch designed the ground, and Humphreys of Kensington built it for around £30,000. The Arthur Wait Stand honours a long-serving chairman, a builder who often worked on the site himself.",
+      "zh": "蘇格蘭建築師阿奇博爾德·利奇負責設計，由 Humphreys of Kensington 以約3萬英鎊承建。Arthur Wait 看臺紀念一位長年任職的主席，他本身是營造商，常親自在場內施工。"
+    },
+    "moments": {
+      "en": "England played Wales here on St David’s Day 1926, and two matches of the 1948 Olympic football tournament followed. The record crowd of 51,482 saw Palace beat Burnley 2–0 in 1979 to clinch the Second Division title.",
+      "zh": "1926年聖大衛日，英格蘭在此迎戰威爾斯；1948年奧運又有兩場足球賽在這裡舉行。1979年51,482人見證水晶宮2比0擊敗伯恩利、奪下乙級聯賽冠軍，至今仍是紀錄。"
+    },
+    "homeTeam": {
+      "en": "Crystal Palace have been the resident club for a century, even while renting space to south London neighbours between 1985 and 2003.",
+      "zh": "水晶宮在此紮根已滿百年，即使1985年至2003年間曾把球場分租給鄰近球隊，這裡始終是屬於他們的家。"
+    },
+    "visiting": {
+      "en": "The ground is in the Selhurst area of the London Borough of Croydon, in a residential part of south London. Allow extra time for walking in from local transport.",
+      "zh": "球場位於倫敦南部克羅伊登區的塞爾赫斯特，四周多為住宅區。從附近車站步行前往，請預留寬裕時間。"
+    }
+  },
+  "nameZh": "塞爾赫斯特公園球場",
+  "nameZhAliases": [
+    "塞爾赫斯特公園"
+  ]
+}

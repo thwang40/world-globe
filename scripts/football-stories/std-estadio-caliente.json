@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-caliente",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Caliente"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Caliente (https://en.wikipedia.org/wiki/Estadio_Caliente)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
+    },
+    {
+      "text": "Opened 2006",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
+    },
+    {
+      "text": "Capacity 27333",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
+    },
+    {
+      "text": "Home: Tijuana",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Caliente"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Caliente opened in 2006 in Tijuana.",
+      "zh": "火熱球場——Estadio Caliente於2006年在提華納啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約27,333席。"
+    },
+    "architecture": {
+      "en": "Estadio Caliente lists about 27,333 seats for football.",
+      "zh": "Estadio Caliente設有足球用草皮與環繞看台，登錄容量約27,333席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Caliente hosts Liga MX fixtures per the league schedule.",
+      "zh": "Estadio Caliente依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Tijuana list Estadio Caliente as a home venue in the Liga MX.",
+      "zh": "迪祖亞拿在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Tijuana.",
+      "zh": "球場位於提華納，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "火熱球場",
+  "nameZhAliases": [
+    "火熱"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "stadiumId": "std-camp-nou",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Camp_Nou",
+    "https://www.fcbarcelona.com/en/club/facilities/spotify-camp-nou"
+  ],
+  "claims": [
+    {
+      "text": "First stone laid 28 March 1954; inaugurated 24 September 1957, replacing Les Corts",
+      "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+    },
+    {
+      "text": "Designed by Francesc Mitjans and Josep Soteras with Lorenzo García-Barbón; Les Corts held 48,000; capacity before the works 99,354",
+      "url": "https://www.fcbarcelona.com/en/club/facilities/spotify-camp-nou"
+    },
+    {
+      "text": "Capacity 121,401 for the 1982 World Cup; record crowd 120,000 v Juventus on 5 March 1986",
+      "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+    },
+    {
+      "text": "Hosted 1982 World Cup opener, 1989 and 1999 European Cup finals and the 1992 Olympic football final",
+      "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+    },
+    {
+      "text": "Naming rights sold to Spotify in 2022; agreement extended in October 2025 with naming rights to 2034",
+      "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+    },
+    {
+      "text": "Renovation began 1 June 2023; home games moved to Estadi Olímpic Lluís Companys on Montjuïc",
+      "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+    },
+    {
+      "text": "First match back on 22 November 2025 with the stadium still under construction; about 105,000 planned for 2028/29",
+      "url": "https://www.fcbarcelona.com/en/club/facilities/spotify-camp-nou"
+    },
+    {
+      "text": "Barcelona plan a temporary return to the Olympic Stadium at the start of 2027–28 while the roof is installed",
+      "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+    },
+    {
+      "text": "Metro L3, L5 and L9 stations and Trambaix stop serve the ground",
+      "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "FC Barcelona laid the first stone on 28 March 1954 because the old Les Corts ground had no room to grow, and the new stadium was inaugurated on 24 September 1957, the feast of La Mercè. Supporters called it Camp Nou, or “New Field”, long before a members’ vote made that the official name in 2001. Spotify’s sponsorship added its name in July 2022, and an extension signed in 2025 secures the naming rights to 2034.",
+      "zh": "巴塞隆納因舊萊斯科爾茨球場（Les Corts）已無擴建空間，於1954年3月28日為新球場奠基，1957年9月24日聖母慈悲節當天啟用。球迷一直以加泰隆尼亞語稱它為「Camp Nou」（新球場），直到2001年會員投票才成為正式名稱。2022年7月起冠名為 Spotify Camp Nou，2025年續約後冠名權延續至2034年。"
+    },
+    "architecture": {
+      "en": "Francesc Mitjans and Josep Soteras designed the concrete-and-iron bowl with Lorenzo García-Barbón, and a third tier added for the 1982 World Cup pushed total capacity to 121,401. Standing areas later disappeared, leaving 99,354 places before the current works. Renovation began on 1 June 2023 aiming to hold about 105,000 and a new roof, with completion targeted ahead of the 2028–29 season.",
+      "zh": "建築師米特揚斯（Francesc Mitjans）、索特拉斯（Josep Soteras）與加西亞－巴爾邦合作設計這座混凝土與鋼鐵結構的碗形球場；為1982年世界盃增建第三層看臺後，總容量一度達121,401人。其後取消站席，整建前容量為99,354人。2023年6月1日展開大規模改建，規劃容量約105,000人並加蓋屋頂，目標在2028–29球季前完工。"
+    },
+    "moments": {
+      "en": "Camp Nou staged the 1982 World Cup opening match, in which Belgium beat holders Argentina 1–0, and Milan’s 4–0 European Cup final win over Steaua București in 1989. In the 1999 Champions League final, Teddy Sheringham and Ole Gunnar Solskjær scored in stoppage time to turn Manchester United’s deficit against Bayern into a 2–1 win. It also hosted the football final of the 1992 Olympics, and its record crowd of 120,000 watched a European Cup tie with Juventus on 5 March 1986.",
+      "zh": "1982年世界盃開幕戰在此舉行，比利時1比0爆冷擊敗衛冕軍阿根廷；1989年歐洲冠軍盃決賽，AC米蘭4比0大勝布加勒斯特星隊。1999年歐冠決賽，曼聯靠謝林漢姆與索爾斯克亞在傷停補時連進兩球，2比1逆轉拜仁慕尼黑。這裡也舉辦過1992年奧運足球決賽，1986年3月5日對尤文圖斯的歐洲盃賽事更湧入12萬人，寫下最高觀眾紀錄。"
+    },
+    "homeTeam": {
+      "en": "Barcelona have called Camp Nou home since 1957, but the rebuild sent the first team to the Estadi Olímpic Lluís Companys on Montjuïc for the 2023–24 and 2024–25 seasons and for part of the start of 2025–26. The club returned on 22 November 2025 with a 4–0 win over Athletic Bilbao while the stadium was still a building site. It plans another temporary spell at the Olympic Stadium at the start of 2027–28 so the roof can be installed.",
+      "zh": "巴塞隆納自1957年起以諾坎普為主場；改建期間，球隊在2023–24、2024–25球季及2025–26球季初段借用蒙特惠奇山上的奧林匹克球場（Estadi Olímpic Lluís Companys）。2025年11月22日球隊在工程尚未完成下重返主場，4比0擊敗畢爾包競技。俱樂部計畫於2027–28球季初再次暫遷奧林匹克球場，以便安裝屋頂。"
+    },
+    "visiting": {
+      "en": "Metro Line 3 serves the area at Palau Reial, Maria Cristina and Les Corts, with Badal on L5 and Collblanc on L5 and L9 also within walking distance. The Trambaix stop at Avinguda de Xile is roughly 680 metres away. Because phased works change capacity and access, check which stands are open and confirm the venue on your ticket before travelling.",
+      "zh": "可搭地鐵3號線至 Palau Reial、Maria Cristina 或 Les Corts 站，5號線 Badal 站以及5、9號線 Collblanc 站也在步行範圍內；路面電車 Avinguda de Xile 站距球場約680公尺。由於分階段施工會影響開放看臺與入口，出發前務必確認門票上的比賽場地與閘門。"
+    }
+  },
+  "nameZh": "諾坎普球場",
+  "nameZhAliases": [
+    "諾坎普"
+  ]
+}

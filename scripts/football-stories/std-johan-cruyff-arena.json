@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-johan-cruyff-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Built from 1993 to 1996 at a cost equivalent to €140 million, the Amsterdam ArenA was renamed for the 2018–19 season to honour Johan Cruyff, who died in 2016.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+    },
+    {
+      "text": "It combines a retractable roof with a natural grass pitch and is the largest stadium in the Netherlands.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+    },
+    {
+      "text": "Concert layouts change how many people it can take.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+    },
+    {
+      "text": "The arena hosted the 1998 Champions League final and matches at Euro 2000, including a semi-final.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+    },
+    {
+      "text": "Ajax have played here since its opening, and the new name links the stadium to the club’s greatest son.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+    },
+    {
+      "text": "The stadium is in Amsterdam, the Dutch capital.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+    },
+    {
+      "text": "Check the event setup and entrance on your ticket before setting out.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built from 1993 to 1996 at a cost equivalent to €140 million, the Amsterdam ArenA was renamed for the 2018–19 season to honour Johan Cruyff, who died in 2016.",
+      "zh": "約翰·克魯伊夫競技場於1993至1996年以相當於1.4億歐元興建，原名阿姆斯特丹競技場；為紀念2016年去世的克魯伊夫，自2018–19賽季改名。"
+    },
+    "architecture": {
+      "en": "It combines a retractable roof with a natural grass pitch and is the largest stadium in the Netherlands. Concert layouts change how many people it can take.",
+      "zh": "球場擁有可開合屋頂與天然草皮，是荷蘭最大的體育場；舉辦演唱會時依舞臺配置調整容納人數。"
+    },
+    "moments": {
+      "en": "The arena hosted the 1998 Champions League final and matches at Euro 2000, including a semi-final.",
+      "zh": "1998年歐冠決賽在此舉行，2000年歐洲國家盃也承辦包括一場準決賽在內的多場賽事。"
+    },
+    "homeTeam": {
+      "en": "Ajax have played here since its opening, and the new name links the stadium to the club’s greatest son.",
+      "zh": "阿賈克斯自啟用起以此為主場，新名稱把球場與球會最偉大的傳奇緊緊相繫。"
+    },
+    "visiting": {
+      "en": "The stadium is in Amsterdam, the Dutch capital. Check the event setup and entrance on your ticket before setting out.",
+      "zh": "球場位於荷蘭首都阿姆斯特丹，出發前請確認門票上的入口與當日場地配置。"
+    }
+  },
+  "nameZh": "約翰·克魯伊夫競技場",
+  "nameZhAliases": [
+    "約翰·克魯伊夫",
+    "約翰"
+  ]
+}

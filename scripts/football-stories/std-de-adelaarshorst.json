@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-de-adelaarshorst",
+  "sources": [
+    "https://nl.wikipedia.org/wiki/De_Adelaarshorst",
+    "https://en.wikipedia.org/wiki/De_Adelaarshorst"
+  ],
+  "claims": [
+    {
+      "text": "Go Ahead built the ground on Vetkampstraat after winning the 1917 national title, opening it in 1920.",
+      "url": "https://nl.wikipedia.org/wiki/De_Adelaarshorst"
+    },
+    {
+      "text": "It has carried the name De Adelaarshorst since 1971.",
+      "url": "https://nl.wikipedia.org/wiki/De_Adelaarshorst"
+    },
+    {
+      "text": "The stadium sits in the residential Voorstad district with stands close to the pitch in an English style, which gives it its celebrated atmosphere.",
+      "url": "https://nl.wikipedia.org/wiki/De_Adelaarshorst"
+    },
+    {
+      "text": "The ground staged a 1974 World Cup qualifier in which the Netherlands beat nominal hosts Iceland 8–1.",
+      "url": "https://en.wikipedia.org/wiki/De_Adelaarshorst"
+    },
+    {
+      "text": "Go Ahead Eagles have played here since 1920.",
+      "url": "https://nl.wikipedia.org/wiki/De_Adelaarshorst"
+    },
+    {
+      "text": "A statue of broadcaster Han Hollander, funded by club and supporters, was unveiled at the ground in May 2025.",
+      "url": "https://nl.wikipedia.org/wiki/De_Adelaarshorst"
+    },
+    {
+      "text": "The stadium is on Vetkampstraat in Deventer’s Voorstad neighbourhood, surrounded by houses.",
+      "url": "https://nl.wikipedia.org/wiki/De_Adelaarshorst"
+    },
+    {
+      "text": "Walking in is the natural approach.",
+      "url": "https://nl.wikipedia.org/wiki/De_Adelaarshorst"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Go Ahead built the ground on Vetkampstraat after winning the 1917 national title, opening it in 1920. It has carried the name De Adelaarshorst since 1971.",
+      "zh": "迪阿迪拿索特運動場——球隊在1917年奪得全國冠軍後決定建新場，Vetkampstraat 球場於1920年啟用；1971年起改稱「鷹巢」。"
+    },
+    "architecture": {
+      "en": "The stadium sits in the residential Voorstad district with stands close to the pitch in an English style, which gives it its celebrated atmosphere.",
+      "zh": "球場座落 Voorstad 住宅區中央，看臺緊貼場邊，頗具英式風格，以氣氛聞名。"
+    },
+    "moments": {
+      "en": "The ground staged a 1974 World Cup qualifier in which the Netherlands beat nominal hosts Iceland 8–1.",
+      "zh": "1974年世界盃資格賽，荷蘭在此8比1大勝名義上的主隊冰島，是球場史上的特殊一役。"
+    },
+    "homeTeam": {
+      "en": "Go Ahead Eagles have played here since 1920. A statue of broadcaster Han Hollander, funded by club and supporters, was unveiled at the ground in May 2025.",
+      "zh": "前進伊高斯自1920年起在此作賽。2025年5月球場旁揭幕由球會與球迷出資的播音員 Han Hollander 銅像。"
+    },
+    "visiting": {
+      "en": "The stadium is on Vetkampstraat in Deventer’s Voorstad neighbourhood, surrounded by houses. Walking in is the natural approach.",
+      "zh": "球場位於代芬特爾 Voorstad 區的 Vetkampstraat、四周皆民宅，步行前往最自然。"
+    }
+  },
+  "nameZh": "迪阿迪拿索特運動場",
+  "nameZhAliases": [
+    "迪阿迪拿索特"
+  ]
+}

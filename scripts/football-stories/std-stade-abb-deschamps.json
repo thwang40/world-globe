@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-stade-abb-deschamps",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Stade_de_l%27Abb%C3%A9-Deschamps",
+    "https://en.wikipedia.org/wiki/Stade_Abbé_Deschamps"
+  ],
+  "claims": [
+    {
+      "text": "Abbé Deschamps’s young players first used a city exercise ground, and in 1912 he bought land on the Preuilly plain beside the Yonne.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Abb%C3%A9-Deschamps"
+    },
+    {
+      "text": "The Route de Vaux stadium was inaugurated there on 13 October 1918.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Abb%C3%A9-Deschamps"
+    },
+    {
+      "text": "The ground was renovated in 1994 and took the Abbé-Deschamps name.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Abb%C3%A9-Deschamps"
+    },
+    {
+      "text": "Unusually among French professional clubs, Auxerre own their stadium.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Abb%C3%A9-Deschamps"
+    },
+    {
+      "text": "The name honours Ernest-Théodore Deschamps (1868–1949), the priest who founded AJ Auxerre in 1905 and guided its early years.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Abb%C3%A9-Deschamps"
+    },
+    {
+      "text": "AJ Auxerre play their home matches here, in a ground whose history is bound to the parish club the abbot created.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_de_l%27Abb%C3%A9-Deschamps"
+    },
+    {
+      "text": "The stadium is in Auxerre, Burgundy.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Abbé_Deschamps"
+    },
+    {
+      "text": "It is a small-city ground, so arrive in good time and follow local signs to the entrances.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Abbé_Deschamps"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Abbé Deschamps’s young players first used a city exercise ground, and in 1912 he bought land on the Preuilly plain beside the Yonne. The Route de Vaux stadium was inaugurated there on 13 October 1918.",
+      "zh": "阿比迪甘斯球場——Deschamps 神父的少年球員起初借用市內操練場；1912年他在約納河畔 Preuilly 平原購地，1918年10月13日 Route de Vaux 球場在此啟用。"
+    },
+    "architecture": {
+      "en": "The ground was renovated in 1994 and took the Abbé-Deschamps name. Unusually among French professional clubs, Auxerre own their stadium.",
+      "zh": "球場1994年整修後改以 Abbé-Deschamps 命名。歐塞爾是少數自己擁有球場的法國職業球會之一。"
+    },
+    "moments": {
+      "en": "The name honours Ernest-Théodore Deschamps (1868–1949), the priest who founded AJ Auxerre in 1905 and guided its early years.",
+      "zh": "名稱紀念 Ernest-Théodore Deschamps 神父（1868–1949），他在1905年創立歐塞爾青年會並帶領早期發展。"
+    },
+    "homeTeam": {
+      "en": "AJ Auxerre play their home matches here, in a ground whose history is bound to the parish club the abbot created.",
+      "zh": "歐塞爾青年會以此為主場，球場歷史與這支由教區青年組織發展而來的球隊密不可分。"
+    },
+    "visiting": {
+      "en": "The stadium is in Auxerre, Burgundy. It is a small-city ground, so arrive in good time and follow local signs to the entrances.",
+      "zh": "球場位於勃艮第的歐塞爾。這是小城球場，請提早抵達並依當地指示前往入口。"
+    }
+  },
+  "nameZh": "阿比迪甘斯球場",
+  "nameZhAliases": [
+    "阿比迪甘斯"
+  ]
+}

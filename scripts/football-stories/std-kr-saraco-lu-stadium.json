@@ -1,0 +1,60 @@
+{
+  "stadiumId": "std-kr-saraco-lu-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Şükrü_Saracoğlu_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Fenerbahçe’s traditional home was inaugurated on 17 September 1908 and rebuilt in stages from 1929 to 1932, 1965 to 1982 and 1999 to 2006.",
+      "url": "https://en.wikipedia.org/wiki/Şükrü_Saracoğlu_Stadium"
+    },
+    {
+      "text": "The ground honours Şükrü Saracoğlu, one of the club’s longest-serving presidents, who was also Turkey’s foreign minister and prime minister.",
+      "url": "https://en.wikipedia.org/wiki/Şükrü_Saracoğlu_Stadium"
+    },
+    {
+      "text": "It hosted the 2009 UEFA Cup final, the last before the competition became the Europa League.",
+      "url": "https://en.wikipedia.org/wiki/Şükrü_Saracoğlu_Stadium"
+    },
+    {
+      "text": "Fenerbahçe play here, on the land once known as the Priest’s Field, where some of Istanbul’s first football was played.",
+      "url": "https://en.wikipedia.org/wiki/Şükrü_Saracoğlu_Stadium"
+    },
+    {
+      "text": "The stadium is in Kadıköy on the Asian side of Istanbul.",
+      "url": "https://en.wikipedia.org/wiki/Şükrü_Saracoğlu_Stadium"
+    },
+    {
+      "text": "A ferry across the Bosphorus is a scenic way to get there.",
+      "url": "https://en.wikipedia.org/wiki/Şükrü_Saracoğlu_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Fenerbahçe’s traditional home was inaugurated on 17 September 1908 and rebuilt in stages from 1929 to 1932, 1965 to 1982 and 1999 to 2006.",
+      "zh": "許克呂·薩拉吉奧盧體育場——費倫巴治傳統主場1908年9月17日啟用，其後於1929至1932、1965至1982與1999至2006年分期改建。"
+    },
+    "architecture": {
+      "en": "The ground honours Şükrü Saracoğlu, one of the club’s longest-serving presidents, who was also Turkey’s foreign minister and prime minister.",
+      "zh": "名稱紀念任期最長的會長之一 Şükrü Saracoğlu，他亦曾任土耳其外長與總理。"
+    },
+    "moments": {
+      "en": "It hosted the 2009 UEFA Cup final, the last before the competition became the Europa League.",
+      "zh": "2009年歐洲聯盟盃決賽在此舉行，那是該賽事改名歐洲聯賽前的最後一場決賽。"
+    },
+    "homeTeam": {
+      "en": "Fenerbahçe play here, on the land once known as the Priest’s Field, where some of Istanbul’s first football was played.",
+      "zh": "費倫巴治以此為主場，球場所在昔日稱「神父草地」，是伊斯坦堡最早的足球場景之一。"
+    },
+    "visiting": {
+      "en": "The stadium is in Kadıköy on the Asian side of Istanbul. A ferry across the Bosphorus is a scenic way to get there.",
+      "zh": "球場位於伊斯坦堡亞洲側的 Kadıköy，搭渡輪橫越博斯普魯斯海峽是愜意的前往方式。"
+    }
+  },
+  "nameZh": "許克呂·薩拉吉奧盧體育場",
+  "nameZhAliases": [
+    "許克呂·薩拉吉奧盧",
+    "許克呂",
+    "薩拉吉奧盧體育場"
+  ]
+}

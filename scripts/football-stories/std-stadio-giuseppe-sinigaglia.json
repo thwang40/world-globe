@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-stadio-giuseppe-sinigaglia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+  ],
+  "claims": [
+    {
+      "text": "Completed in 1927 on Mussolini’s orders, the stadium is named for Giuseppe Sinigaglia, a rower from Como who died in the First World War.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+    },
+    {
+      "text": "The city still owns it.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+    },
+    {
+      "text": "Giovanni Greppi’s design is an early example of Italian rationalism, with a rationalist facade replacing the original neoclassical one.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+    },
+    {
+      "text": "The first layout also had a velodrome and athletics track.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+    },
+    {
+      "text": "The original combined arena held just 6,000 spectators around a 7,200-square-metre football pitch, a very different scale from the modern game.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+    },
+    {
+      "text": "Como 1907 play their home matches here, using the municipal ground under an arrangement with the city.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+    },
+    {
+      "text": "The ground sits very close to the shore of Lake Como, which is clearly visible from most stands.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+    },
+    {
+      "text": "It is one of the most scenic settings in Italian football.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Completed in 1927 on Mussolini’s orders, the stadium is named for Giuseppe Sinigaglia, a rower from Como who died in the First World War. The city still owns it.",
+      "zh": "球場於1927年奉墨索里尼之命建成，紀念在第一次世界大戰陣亡的科莫籍划船選手朱塞佩·西尼加利亞，產權至今屬市政府。"
+    },
+    "architecture": {
+      "en": "Giovanni Greppi’s design is an early example of Italian rationalism, with a rationalist facade replacing the original neoclassical one. The first layout also had a velodrome and athletics track.",
+      "zh": "建築師 Giovanni Greppi 的作品是義大利理性主義的早期範例，理性主義立面取代了原本的新古典設計；早期場內還有自行車賽道與田徑跑道。"
+    },
+    "moments": {
+      "en": "The original combined arena held just 6,000 spectators around a 7,200-square-metre football pitch, a very different scale from the modern game.",
+      "zh": "最初的複合式場館僅能容納6,000名觀眾，環繞約7,200平方公尺的球場，與現代足球規模大不相同。"
+    },
+    "homeTeam": {
+      "en": "Como 1907 play their home matches here, using the municipal ground under an arrangement with the city.",
+      "zh": "科莫1907向市政府租用球場舉行主場賽事，球隊與這座湖畔老球場的故事已延續多年。"
+    },
+    "visiting": {
+      "en": "The ground sits very close to the shore of Lake Como, which is clearly visible from most stands. It is one of the most scenic settings in Italian football.",
+      "zh": "球場緊鄰科莫湖畔，多數看臺都能清楚望見湖景，是義大利足壇風景最迷人的球場之一。"
+    }
+  },
+  "nameZh": "朱塞佩·西尼加利亞球場",
+  "nameZhAliases": [
+    "朱塞佩·西尼加利亞",
+    "西尼加利亞"
+  ]
+}

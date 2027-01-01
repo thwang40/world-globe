@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-v-ctor-legrotaglie",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Víctor Legrotaglie (https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+    },
+    {
+      "text": "Opened 1934",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+    },
+    {
+      "text": "Capacity 11500",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+    },
+    {
+      "text": "Home: Gimnasia y Esgrima (M)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Víctor_Legrotaglie"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Víctor Legrotaglie opened in 1934 in Mendoza.",
+      "zh": "維克托·萊格羅塔列球場——Estadio Víctor Legrotaglie於1934年在門多薩啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約11,500席。"
+    },
+    "architecture": {
+      "en": "Estadio Víctor Legrotaglie lists about 11,500 seats for football.",
+      "zh": "Estadio Víctor Legrotaglie設有足球用草皮與環繞看台，登錄容量約11,500席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Víctor Legrotaglie hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Víctor Legrotaglie依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Gimnasia y Esgrima (M) list Estadio Víctor Legrotaglie as a home venue in the Liga Profesional.",
+      "zh": "Gimnasia y Esgrima (M)在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Mendoza.",
+      "zh": "球場位於門多薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "維克多·萊格羅塔列球場",
+  "nameZhAliases": [
+    "萊格羅塔列球場"
+  ]
+}

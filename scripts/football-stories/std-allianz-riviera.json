@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-allianz-riviera",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Allianz_Riviera"
+  ],
+  "claims": [
+    {
+      "text": "Plans for a new stadium in Saint-Isidore were once shelved and then revived by France’s successful Euro 2016 bid.",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Riviera"
+    },
+    {
+      "text": "The Allianz Riviera replaced the old Stade du Ray and opened in 2013.",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Riviera"
+    },
+    {
+      "text": "The multi-use ground is also called Stade de Nice when UEFA, FIFA or Olympic rules bar sponsor names.",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Riviera"
+    },
+    {
+      "text": "Rugby union matches are staged occasionally.",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Riviera"
+    },
+    {
+      "text": "It has hosted Euro 2016, six matches each at the 2019 Women’s World Cup and 2024 Olympics, and games at the 2023 Rugby World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Riviera"
+    },
+    {
+      "text": "OGC Nice are the host club, moving from their old municipal stadium into a venue built to tournament standards.",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Riviera"
+    },
+    {
+      "text": "The stadium lies in Saint-Isidore near the Var river, well west of the seafront.",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Riviera"
+    },
+    {
+      "text": "Allow extra time to get out from the city centre.",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Riviera"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Plans for a new stadium in Saint-Isidore were once shelved and then revived by France’s successful Euro 2016 bid. The Allianz Riviera replaced the old Stade du Ray and opened in 2013.",
+      "zh": "Saint-Isidore 的新球場計畫一度擱置，後因法國成功申辦2016年歐洲盃而重啟。安聯裡維耶拉取代舊 Ray 球場，於2013年啟用。"
+    },
+    "architecture": {
+      "en": "The multi-use ground is also called Stade de Nice when UEFA, FIFA or Olympic rules bar sponsor names. Rugby union matches are staged occasionally.",
+      "zh": "這座多功能球場在歐足總、國際足總與奧運賽事中，因禁止冠名而稱為 Stade de Nice，偶爾也舉辦聯合式橄欖球賽。"
+    },
+    "moments": {
+      "en": "It has hosted Euro 2016, six matches each at the 2019 Women’s World Cup and 2024 Olympics, and games at the 2023 Rugby World Cup.",
+      "zh": "球場承辦過2016年歐洲盃、2019年女子世界盃六場、2024年奧運六場，以及2023年橄欖球世界盃賽事。"
+    },
+    "homeTeam": {
+      "en": "OGC Nice are the host club, moving from their old municipal stadium into a venue built to tournament standards.",
+      "zh": "尼斯足球俱樂部自舊市立球場遷入，從此在符合國際大賽規格的新場館主場作賽。"
+    },
+    "visiting": {
+      "en": "The stadium lies in Saint-Isidore near the Var river, well west of the seafront. Allow extra time to get out from the city centre.",
+      "zh": "球場位於 Var 河附近的 Saint-Isidore 區，離海濱市中心有段距離，請預留交通時間。"
+    }
+  },
+  "nameZh": "安聯裡維耶拉球場",
+  "nameZhAliases": [
+    "安聯裡維耶拉",
+    "安聯裡維耶拉取代舊"
+  ]
+}

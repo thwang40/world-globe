@@ -1,0 +1,68 @@
+{
+  "stadiumId": "std-stadio-via-del-mare",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+  ],
+  "claims": [
+    {
+      "text": "Inaugurated on 11 September 1966 to replace the Stadio Carlo Pranzo, the ground takes its name from the road leading to the sea.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+    },
+    {
+      "text": "It is also dedicated to Ettore Giardiniero, the mayor at its first renovation in 1985.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+    },
+    {
+      "text": "Lecce’s first promotion to Serie A in 1985 prompted an almost complete rebuild that raised capacity to 55,000, rebuilding both the north and south curves.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+    },
+    {
+      "text": "The region’s 1990 World Cup funding went to Bari’s San Nicola instead, a decision that caused some controversy in Lecce.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+    },
+    {
+      "text": "U.S.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+    },
+    {
+      "text": "Lecce are the home side, with organised supporter groups based in the Curva Nord and Curva Sud.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+    },
+    {
+      "text": "The stadium is in Lecce in Puglia, on the road towards the coast.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+    },
+    {
+      "text": "Combine it with the baroque old town if you have time.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Inaugurated on 11 September 1966 to replace the Stadio Carlo Pranzo, the ground takes its name from the road leading to the sea. It is also dedicated to Ettore Giardiniero, the mayor at its first renovation in 1985.",
+      "zh": "維亞·德爾·馬雷球場於1966年9月11日啟用，取代 Carlo Pranzo 球場，名稱源自通往海邊的道路；全名另紀念1985年首次整修時的市長 Ettore Giardiniero。"
+    },
+    "architecture": {
+      "en": "Lecce’s first promotion to Serie A in 1985 prompted an almost complete rebuild that raised capacity to 55,000, rebuilding both the north and south curves.",
+      "zh": "1985年萊切首度升上意甲，球場幾乎全面重建，南北兩側彎道看臺翻新，容量一度提高到5.5萬人。"
+    },
+    "moments": {
+      "en": "The region’s 1990 World Cup funding went to Bari’s San Nicola instead, a decision that caused some controversy in Lecce.",
+      "zh": "普利亞大區的1990年世界盃建設經費最終投給巴里的聖尼古拉球場，讓萊切方面一度頗有爭議。"
+    },
+    "homeTeam": {
+      "en": "U.S. Lecce are the home side, with organised supporter groups based in the Curva Nord and Curva Sud.",
+      "zh": "萊切隊以此為主場，球迷組織分別據守北、南兩側彎道看臺，歌聲是這座球場的重要風景。"
+    },
+    "visiting": {
+      "en": "The stadium is in Lecce in Puglia, on the road towards the coast. Combine it with the baroque old town if you have time.",
+      "zh": "球場位於普利亞大區的萊切，在通往海岸的道路旁；若時間充裕，可順遊市區的巴洛克老城。"
+    }
+  },
+  "nameZh": "維亞·德爾·馬雷球場",
+  "nameZhAliases": [
+    "維亞·德爾·馬雷",
+    "維亞",
+    "德爾"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "stadiumId": "std-estadio-mario-alberto-kempes",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Mario Alberto Kempes (https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    },
+    {
+      "text": "Opened 1978",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    },
+    {
+      "text": "Capacity 60000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    },
+    {
+      "text": "Home: Talleres (C)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Mario Alberto Kempes opened in 1978 in Córdoba.",
+      "zh": "馬里奧·阿爾韋託·肯佩斯體育場於1978年在科爾多巴啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約60,000席。"
+    },
+    "architecture": {
+      "en": "Estadio Mario Alberto Kempes lists about 60,000 seats for football.",
+      "zh": "馬里奧·阿爾韋託·肯佩斯體育場設有足球用草皮與環繞看台，登錄容量約60,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Mario Alberto Kempes hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "馬里奧·阿爾韋託·肯佩斯體育場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Talleres (C) list Estadio Mario Alberto Kempes as a home venue in the Liga Profesional.",
+      "zh": "泰拿尼斯在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Córdoba.",
+      "zh": "球場位於科爾多巴，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "馬里奧·阿爾韋託·肯佩斯體育場",
+  "nameZhAliases": [
+    "馬里奧·阿爾韋託·肯佩斯",
+    "馬里奧",
+    "阿爾韋託"
+  ]
+}

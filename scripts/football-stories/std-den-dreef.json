@@ -1,0 +1,58 @@
+{
+  "stadiumId": "std-den-dreef",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Den_Dreef"
+  ],
+  "claims": [
+    {
+      "text": "The ground in Heverlee was called the Leuven Sports Centre until OH Leuven were formed in 2002, when it took the name Den Dreef.",
+      "url": "https://en.wikipedia.org/wiki/Den_Dreef"
+    },
+    {
+      "text": "A main stand once covered about two-thirds of the touchline.",
+      "url": "https://en.wikipedia.org/wiki/Den_Dreef"
+    },
+    {
+      "text": "Later the curves were replaced by covered stands built over the running track, bringing fans much closer.",
+      "url": "https://en.wikipedia.org/wiki/Den_Dreef"
+    },
+    {
+      "text": "The newest stand, used from 2016–17, moved skyboxes, media areas and dressing rooms inside the stadium.",
+      "url": "https://en.wikipedia.org/wiki/Den_Dreef"
+    },
+    {
+      "text": "Oud-Heverlee Leuven play here, as do the Belgian women’s national team and under-21 men for home matches.",
+      "url": "https://en.wikipedia.org/wiki/Den_Dreef"
+    },
+    {
+      "text": "The stadium is on Kardinaal Mercierlaan in the Heverlee suburb of Leuven, a university city east of Brussels.",
+      "url": "https://en.wikipedia.org/wiki/Den_Dreef"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The ground in Heverlee was called the Leuven Sports Centre until OH Leuven were formed in 2002, when it took the name Den Dreef.",
+      "zh": "登德里夫球場——位於 Heverlee 的場地原稱魯汶體育中心，2002年 OH 魯汶成立後改名 Den Dreef。"
+    },
+    "architecture": {
+      "en": "A main stand once covered about two-thirds of the touchline. Later the curves were replaced by covered stands built over the running track, bringing fans much closer.",
+      "zh": "早期主看臺僅覆蓋約三分之二邊線；其後兩端彎道改建為蓋在跑道上的有頂看臺，球迷更貼近球場。"
+    },
+    "moments": {
+      "en": "The newest stand, used from 2016–17, moved skyboxes, media areas and dressing rooms inside the stadium.",
+      "zh": "自2016–17賽季啟用的新看臺，把包廂、媒體區與原本位於場外的更衣室遷入球場內。"
+    },
+    "homeTeam": {
+      "en": "Oud-Heverlee Leuven play here, as do the Belgian women’s national team and under-21 men for home matches.",
+      "zh": "魯汶以此為主場，比利時女足國家隊與 U21 代表隊的主場賽事也在此舉行。"
+    },
+    "visiting": {
+      "en": "The stadium is on Kardinaal Mercierlaan in the Heverlee suburb of Leuven, a university city east of Brussels.",
+      "zh": "球場位於布魯塞爾以東大學城魯汶的 Heverlee 區 Mercierlaan 大道上。"
+    }
+  },
+  "nameZh": "登德里夫球場",
+  "nameZhAliases": [
+    "登德里夫"
+  ]
+}

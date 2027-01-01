@@ -1,0 +1,70 @@
+{
+  "stadiumId": "std-mendizorrotza-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Mendizorrotza opened on 27 April 1924, a day before the feast of Álava’s patron Saint Prudence.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    },
+    {
+      "text": "The first match pitted Alavés against Deusto, and Pérez Muga scored the first goal.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    },
+    {
+      "text": "The most important of several renovations came in 1998, when new corner stands raised capacity.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    },
+    {
+      "text": "In December 2016 the club presented a modernisation and enlargement plan.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    },
+    {
+      "text": "It is the third-oldest ground in Spanish professional football, behind only El Molinón and Mestalla.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    },
+    {
+      "text": "The stadium has therefore seen nearly the whole history of the Spanish league.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    },
+    {
+      "text": "Deportivo Alavés have played here for about a century, giving the Basque provincial capital a consistent football address.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    },
+    {
+      "text": "The ground is in Vitoria-Gasteiz, in the province of Álava in the Basque Country.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    },
+    {
+      "text": "Check your stand in advance, since the corner sections were added later to the original layout.",
+      "url": "https://en.wikipedia.org/wiki/Mendizorrotza_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Mendizorrotza opened on 27 April 1924, a day before the feast of Álava’s patron Saint Prudence. The first match pitted Alavés against Deusto, and Pérez Muga scored the first goal.",
+      "zh": "門迪索羅薩球場於1924年4月27日啟用，次日正是阿拉瓦主保聖人聖普魯登西奧的節日。首戰由阿拉維斯對上 Deusto，Pérez Muga 攻進球場首球。"
+    },
+    "architecture": {
+      "en": "The most important of several renovations came in 1998, when new corner stands raised capacity. In December 2016 the club presented a modernisation and enlargement plan.",
+      "zh": "歷次整修中最關鍵的是1998年：在四角增建看臺以提高容量。2016年12月，球會又提出現代化與擴建方案。"
+    },
+    "moments": {
+      "en": "It is the third-oldest ground in Spanish professional football, behind only El Molinón and Mestalla. The stadium has therefore seen nearly the whole history of the Spanish league.",
+      "zh": "這是西班牙職業足壇第三古老的球場，僅次於莫利農球場與梅斯塔利亞。它幾乎見證了西班牙聯賽的完整歷程。"
+    },
+    "homeTeam": {
+      "en": "Deportivo Alavés have played here for about a century, giving the Basque provincial capital a consistent football address.",
+      "zh": "阿拉維斯在此征戰約一個世紀，讓巴斯克自治區的首府維多利亞擁有一處始終如一的足球聖地。"
+    },
+    "visiting": {
+      "en": "The ground is in Vitoria-Gasteiz, in the province of Álava in the Basque Country. Check your stand in advance, since the corner sections were added later to the original layout.",
+      "zh": "球場位於巴斯克地區阿拉瓦省的維多利亞。場內角落看臺是後期加建，入場前先確認座位所屬區域。"
+    }
+  },
+  "nameZh": "門迪索羅薩球場",
+  "nameZhAliases": [
+    "門迪索羅薩"
+  ]
+}

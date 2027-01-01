@@ -1,0 +1,64 @@
+{
+  "stadiumId": "std-pittodrie-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Pittodrie has been in football use since 1899 and home to Aberdeen since the present club was formed in 1903.",
+      "url": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+    },
+    {
+      "text": "It took the name Pittodrie Stadium in 1954.",
+      "url": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+    },
+    {
+      "text": "The Main Stand went up in 1925, and in 1978 Pittodrie became one of the first all-seater stadiums in the United Kingdom.",
+      "url": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+    },
+    {
+      "text": "The dugout was introduced to football here by coach Donald Colman, who wanted a low view of players’ footwork.",
+      "url": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+    },
+    {
+      "text": "The record crowd of 45,061 watched Hearts in March 1954.",
+      "url": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+    },
+    {
+      "text": "Aberdeen have played here for well over a century, and the ground has also staged Scotland rugby internationals.",
+      "url": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+    },
+    {
+      "text": "The ground is in the Pittodrie area of Aberdeen, which takes its residential name from the stadium, near the city’s seafront.",
+      "url": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Pittodrie has been in football use since 1899 and home to Aberdeen since the present club was formed in 1903. It took the name Pittodrie Stadium in 1954.",
+      "zh": "皮託德里自1899年起舉辦足球，1903年現今阿伯丁足球會成立後即為主場，1954年定名皮託德里球場。"
+    },
+    "architecture": {
+      "en": "The Main Stand went up in 1925, and in 1978 Pittodrie became one of the first all-seater stadiums in the United Kingdom.",
+      "zh": "主看臺建於1925年；1978年皮託德里成為英國最早的全座位球場之一，走在時代前端。"
+    },
+    "moments": {
+      "en": "The dugout was introduced to football here by coach Donald Colman, who wanted a low view of players’ footwork. The record crowd of 45,061 watched Hearts in March 1954.",
+      "zh": "教練 Donald Colman 為近距離觀察腳步而在此發明球員席掩體；1954年3月對哈茨創下45,061人紀錄。"
+    },
+    "homeTeam": {
+      "en": "Aberdeen have played here for well over a century, and the ground has also staged Scotland rugby internationals.",
+      "zh": "阿伯丁在此征戰逾一世紀，球場也承辦過蘇格蘭橄欖球國際賽，包括對 Barbarians 之戰。"
+    },
+    "visiting": {
+      "en": "The ground is in the Pittodrie area of Aberdeen, which takes its residential name from the stadium, near the city’s seafront.",
+      "zh": "球場位於阿伯丁的 Pittodrie 住宅區，社區名稱正源自球場，鄰近海濱。"
+    }
+  },
+  "nameZh": "皮託德里球場",
+  "nameZhAliases": [
+    "皮託德里",
+    "皮託德里自",
+    "年定名皮託德里球場"
+  ]
+}

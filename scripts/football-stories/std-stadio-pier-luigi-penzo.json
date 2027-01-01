@@ -1,0 +1,68 @@
+{
+  "stadiumId": "std-stadio-pier-luigi-penzo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+  ],
+  "claims": [
+    {
+      "text": "First opened in 1913, the stadium is named after First World War pilot Pier Luigi Penzo.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+    },
+    {
+      "text": "It is the second-oldest stadium in Italy in continuous use, after Genoa’s Luigi Ferraris.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+    },
+    {
+      "text": "The original ground was made of wood.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+    },
+    {
+      "text": "A concrete main stand arrived in the 1920s, with further improvements over the following decades.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+    },
+    {
+      "text": "The record crowd of 26,000 watched a Serie A match in 1966, far more than the ground holds today.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+    },
+    {
+      "text": "Venezia F.C. play at the Penzo, the largest sports facility in the city of Venice.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+    },
+    {
+      "text": "The stadium is in Venice, where travel on match day differs from most cities.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+    },
+    {
+      "text": "Check water-transport routes and allow extra time.",
+      "url": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "First opened in 1913, the stadium is named after First World War pilot Pier Luigi Penzo. It is the second-oldest stadium in Italy in continuous use, after Genoa’s Luigi Ferraris.",
+      "zh": "球場1913年啟用，紀念一戰飛行員皮埃爾·路易吉·彭佐，是義大利連續使用年代第二久的球場，僅次於熱那亞的費拉里斯。"
+    },
+    "architecture": {
+      "en": "The original ground was made of wood. A concrete main stand arrived in the 1920s, with further improvements over the following decades.",
+      "zh": "最初為木造球場，1920年代建起混凝土主看臺，其後數十年間持續改良。"
+    },
+    "moments": {
+      "en": "The record crowd of 26,000 watched a Serie A match in 1966, far more than the ground holds today.",
+      "zh": "最高觀眾紀錄是1966年一場意甲賽事的2.6萬人，遠超過球場今日的容量。"
+    },
+    "homeTeam": {
+      "en": "Venezia F.C. play at the Penzo, the largest sports facility in the city of Venice.",
+      "zh": "威尼斯足球俱樂部以此為主場，這裡也是威尼斯市內最大的運動設施。"
+    },
+    "visiting": {
+      "en": "The stadium is in Venice, where travel on match day differs from most cities. Check water-transport routes and allow extra time.",
+      "zh": "球場位於威尼斯市內，交通方式與一般城市大不相同；請先查詢水上交通路線並預留充裕時間。"
+    }
+  },
+  "nameZh": "皮埃爾·路易吉·彭佐球場",
+  "nameZhAliases": [
+    "皮埃爾·路易吉·彭佐",
+    "路易吉",
+    "彭佐"
+  ]
+}

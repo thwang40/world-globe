@@ -1,0 +1,53 @@
+{
+  "stadiumId": "std-estadio-jorge-luis-hirschi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Jorge Luis Hirschi (https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+    },
+    {
+      "text": "Opened 1907",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+    },
+    {
+      "text": "Capacity 30018",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+    },
+    {
+      "text": "Home: Estudiantes (LP)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Jorge Luis Hirschi opened in 1907 in La Plata.",
+      "zh": "豪爾赫·路易斯·希爾奇球場——Estadio Jorge Luis Hirschi於1907年在拉普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,018席。"
+    },
+    "architecture": {
+      "en": "Estadio Jorge Luis Hirschi lists about 30,018 seats for football.",
+      "zh": "Estadio Jorge Luis Hirschi設有足球用草皮與環繞看台，登錄容量約30,018席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Jorge Luis Hirschi hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Jorge Luis Hirschi依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Estudiantes (LP) list Estadio Jorge Luis Hirschi as a home venue in the Liga Profesional.",
+      "zh": "學生隊在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in La Plata.",
+      "zh": "球場位於拉普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "豪爾赫·路易斯·希爾奇球場",
+  "nameZhAliases": [
+    "豪爾赫·路易斯·希爾奇",
+    "豪爾赫",
+    "路易斯",
+    "希爾奇球場"
+  ]
+}

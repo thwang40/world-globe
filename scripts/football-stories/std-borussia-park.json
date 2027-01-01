@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-borussia-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Borussia-Park"
+  ],
+  "claims": [
+    {
+      "text": "Borussia-Park replaced the smaller Bökelbergstadion, which no longer met modern safety and international requirements, in July 2004.",
+      "url": "https://en.wikipedia.org/wiki/Borussia-Park"
+    },
+    {
+      "text": "Popular demand preserved large standing terraces.",
+      "url": "https://en.wikipedia.org/wiki/Borussia-Park"
+    },
+    {
+      "text": "For international matches they are converted to temporary seating, which lowers the total capacity.",
+      "url": "https://en.wikipedia.org/wiki/Borussia-Park"
+    },
+    {
+      "text": "The stadium missed out on the 2006 World Cup and Euro 2024, but hosted matches at the 2011 Women’s World Cup.",
+      "url": "https://en.wikipedia.org/wiki/Borussia-Park"
+    },
+    {
+      "text": "Borussia Mönchengladbach are the resident club, and the new arena is the successor to one of their most storied old homes.",
+      "url": "https://en.wikipedia.org/wiki/Borussia-Park"
+    },
+    {
+      "text": "The stadium is in Mönchengladbach, North Rhine-Westphalia, away from the old Bökelberg location.",
+      "url": "https://en.wikipedia.org/wiki/Borussia-Park"
+    },
+    {
+      "text": "Make sure you head to Borussia-Park itself.",
+      "url": "https://en.wikipedia.org/wiki/Borussia-Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Borussia-Park replaced the smaller Bökelbergstadion, which no longer met modern safety and international requirements, in July 2004.",
+      "zh": "舊 Bökelberg 球場已無法符合現代安全與國際賽要求，慕遜加柏於2004年7月遷入新建的普魯士公園體育場。"
+    },
+    "architecture": {
+      "en": "Popular demand preserved large standing terraces. For international matches they are converted to temporary seating, which lowers the total capacity.",
+      "zh": "應球迷強烈要求保留大面積站席；舉辦國際賽時改裝為臨時座位，整體容量隨之降低。"
+    },
+    "moments": {
+      "en": "The stadium missed out on the 2006 World Cup and Euro 2024, but hosted matches at the 2011 Women’s World Cup.",
+      "zh": "球場無緣2006年世界盃與2024年歐洲國家盃，但承辦過2011年女子世界盃賽事，仍在國際舞臺留下紀錄。"
+    },
+    "homeTeam": {
+      "en": "Borussia Mönchengladbach are the resident club, and the new arena is the successor to one of their most storied old homes.",
+      "zh": "慕遜加柏是球場主人，這座新家承接了球會充滿回憶的老主場，延續普魯士足球的傳統。"
+    },
+    "visiting": {
+      "en": "The stadium is in Mönchengladbach, North Rhine-Westphalia, away from the old Bökelberg location. Make sure you head to Borussia-Park itself.",
+      "zh": "球場位於北萊茵－西發利亞邦的慕遜加柏，與舊 Bökelberg 場址不同，前往時請確認目的地是新球場。"
+    }
+  },
+  "nameZh": "普魯士公園體育場",
+  "nameZhAliases": [
+    "普魯士公園",
+    "育場"
+  ]
+}

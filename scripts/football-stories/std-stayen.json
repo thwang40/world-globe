@@ -1,0 +1,59 @@
+{
+  "stadiumId": "std-stayen",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Stayen",
+    "https://en.wikipedia.org/wiki/Stayen"
+  ],
+  "claims": [
+    {
+      "text": "Built in 1927 at the initiative of sugar factory director Alfred Wauters on land owned by the works, the ground grew as Sint-Truiden rose.",
+      "url": "https://fr.wikipedia.org/wiki/Stayen"
+    },
+    {
+      "text": "The Stayen Hotel is built into the north side, with twenty rooms looking directly over the pitch.",
+      "url": "https://en.wikipedia.org/wiki/Stayen"
+    },
+    {
+      "text": "The ground now holds 14,600 after its latest rebuild.",
+      "url": "https://en.wikipedia.org/wiki/Stayen"
+    },
+    {
+      "text": "The “Hell of Stayen” nickname grew from the defeats Belgium’s big clubs suffered here, building Sint-Truiden’s giant-killing reputation.",
+      "url": "https://en.wikipedia.org/wiki/Stayen"
+    },
+    {
+      "text": "Sint-Truiden play their home games here, under Japanese sponsor Daio Wasabi’s naming deal from 2023.",
+      "url": "https://en.wikipedia.org/wiki/Stayen"
+    },
+    {
+      "text": "The stadium is in Sint-Truiden in Limburg; “Stayen” is a local word for an old western quarter of the town.",
+      "url": "https://en.wikipedia.org/wiki/Stayen"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built in 1927 at the initiative of sugar factory director Alfred Wauters on land owned by the works, the ground grew as Sint-Truiden rose.",
+      "zh": "斯塔恩球場——1927年在糖廠廠長 Alfred Wauters 推動下，於廠方土地建場，球場隨球隊成績一步步擴建。"
+    },
+    "architecture": {
+      "en": "The Stayen Hotel is built into the north side, with twenty rooms looking directly over the pitch. The ground now holds 14,600 after its latest rebuild.",
+      "zh": "北側嵌入 Stayen 飯店，二十間客房可直接俯瞰球場；最新改建後容量為1.46萬人。"
+    },
+    "moments": {
+      "en": "The “Hell of Stayen” nickname grew from the defeats Belgium’s big clubs suffered here, building Sint-Truiden’s giant-killing reputation.",
+      "zh": "「Stayen 地獄」的稱號來自豪門在此屢屢吃癟，也造就聖圖爾登「巨人殺手」的名聲。"
+    },
+    "homeTeam": {
+      "en": "Sint-Truiden play their home games here, under Japanese sponsor Daio Wasabi’s naming deal from 2023.",
+      "zh": "聖圖爾登以此為主場；2023年起由日本 Daio Wasabi 冠名，是比利時足壇首例日資冠名。"
+    },
+    "visiting": {
+      "en": "The stadium is in Sint-Truiden in Limburg; “Stayen” is a local word for an old western quarter of the town.",
+      "zh": "球場位於林堡省聖特賴登；「Stayen」是當地方言，指城西的一個老街區。"
+    }
+  },
+  "nameZh": "斯塔恩球場",
+  "nameZhAliases": [
+    "斯塔恩"
+  ]
+}

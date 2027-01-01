@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-inter-co-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Inter.co Stadium (https://en.wikipedia.org/wiki/Inter&Co_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+    },
+    {
+      "text": "Opened 2017",
+      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+    },
+    {
+      "text": "Capacity 25500",
+      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+    },
+    {
+      "text": "Home: Orlando City SC",
+      "url": "https://en.wikipedia.org/wiki/Inter&Co_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Inter.co Stadium opened in 2017 in Orlando.",
+      "zh": "Inter&Co體育場於2017年在奧蘭多啟用，是MLS常用比賽場地。公開資料登錄足球容量約25,500席。"
+    },
+    "architecture": {
+      "en": "Inter.co Stadium lists about 25,500 seats for football.",
+      "zh": "Inter&Co體育場設有足球用草皮與環繞看台，登錄容量約25,500席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Inter.co Stadium hosts MLS fixtures per the league schedule.",
+      "zh": "Inter&Co體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Orlando City SC list Inter.co Stadium as a home venue in the MLS.",
+      "zh": "奧蘭多城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Orlando.",
+      "zh": "球場位於奧蘭多，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Inter&Co體育場",
+  "nameZhAliases": [
+    "Inter&Co"
+  ]
+}

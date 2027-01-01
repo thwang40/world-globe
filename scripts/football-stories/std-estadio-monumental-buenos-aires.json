@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-monumental-buenos-aires",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Mas Monumental (https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires))",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
+    },
+    {
+      "text": "Opened 1938",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
+    },
+    {
+      "text": "Capacity 84567",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
+    },
+    {
+      "text": "Home: River Plate",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Mas Monumental opened in 1938 in Buenos Aires.",
+      "zh": "紀念碑球場於1938年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約84,567席。"
+    },
+    "architecture": {
+      "en": "Estadio Mas Monumental lists about 84,567 seats for football.",
+      "zh": "紀念碑球場設有足球用草皮與環繞看台，登錄容量約84,567席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Mas Monumental hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "紀念碑球場依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "River Plate list Estadio Mas Monumental as a home venue in the Liga Profesional.",
+      "zh": "河床在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Buenos Aires.",
+      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "紀念碑球場",
+  "nameZhAliases": [
+    "紀念碑"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-stade-louis-ii",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Louis_II"
+  ],
+  "claims": [
+    {
+      "text": "The complex was designed by Parisian architects brought in by the prince and inaugurated by Rainier III on 25 January 1985.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Louis_II"
+    },
+    {
+      "text": "It keeps the name of Louis II, sovereign when the original stadium was built.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Louis_II"
+    },
+    {
+      "text": "Nine arches at the away end are its signature.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Louis_II"
+    },
+    {
+      "text": "Much of the facility lies underground, including sports centres, an aquatic centre and a car park directly beneath the pitch.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Louis_II"
+    },
+    {
+      "text": "Besides professional football and athletics, the ground hosts the final of the Prince Rainier III Challenge, the principality’s main cup for amateur company teams.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Louis_II"
+    },
+    {
+      "text": "AS Monaco play their home matches here, in a stadium whose seating is close to half the size of the principality’s population.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Louis_II"
+    },
+    {
+      "text": "The stadium is in the Fontvieille district, near the border with the French commune of Cap-d’Ail.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Louis_II"
+    },
+    {
+      "text": "It is easy to combine with a walk around the principality.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Louis_II"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The complex was designed by Parisian architects brought in by the prince and inaugurated by Rainier III on 25 January 1985. It keeps the name of Louis II, sovereign when the original stadium was built.",
+      "zh": "親王延請巴黎建築師設計整座綜合體，1985年1月25日由雷尼爾三世主持啟用。名稱沿用路易二世，紀念舊球場興建時在位的君主。"
+    },
+    "architecture": {
+      "en": "Nine arches at the away end are its signature. Much of the facility lies underground, including sports centres, an aquatic centre and a car park directly beneath the pitch.",
+      "zh": "客隊端看臺後方的九道拱門是最鮮明的標誌。大部分設施藏於地下，包括體育中心、游泳中心，以及就在草皮正下方的停車場。"
+    },
+    "moments": {
+      "en": "Besides professional football and athletics, the ground hosts the final of the Prince Rainier III Challenge, the principality’s main cup for amateur company teams.",
+      "zh": "除了職業足球與田徑，這裡也舉辦「雷尼爾三世挑戰盃」決賽，是摩納哥業餘公司球隊的主要盃賽。"
+    },
+    "homeTeam": {
+      "en": "AS Monaco play their home matches here, in a stadium whose seating is close to half the size of the principality’s population.",
+      "zh": "摩納哥足球俱樂部以此為主場；球場座位數接近全國人口的一半，在歐洲職業足壇相當獨特。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Fontvieille district, near the border with the French commune of Cap-d’Ail. It is easy to combine with a walk around the principality.",
+      "zh": "球場位於 Fontvieille 區、緊鄰法國 Cap-d'Ail 市鎮邊界，可順道漫步遊覽這個袖珍公國。"
+    }
+  },
+  "nameZh": "路易二世體育場",
+  "nameZhAliases": [
+    "路易二世",
+    "名稱沿用路易二世"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-jan-breydel-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Built in 1975 in Sint-Andries, the city-owned ground was called the Olympiastadion until Euro 2000, when it was enlarged from 18,000 places and renamed.",
+      "url": "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium"
+    },
+    {
+      "text": "Its name honours Jan Breydel, a leader of the 1302 Bruges Matins uprising.",
+      "url": "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium"
+    },
+    {
+      "text": "A hybrid grass pitch was laid in December 2015.",
+      "url": "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium"
+    },
+    {
+      "text": "The Bruges derby is the ground’s most distinctive occasion, as two top-flight rivals share the same home.",
+      "url": "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium"
+    },
+    {
+      "text": "Club Brugge and Cercle Brugge both play their home matches here, with Club Brugge drawing much larger crowds.",
+      "url": "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium"
+    },
+    {
+      "text": "The stadium is in Sint-Andries on the western side of Bruges.",
+      "url": "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium"
+    },
+    {
+      "text": "Check which club’s fixture you are attending.",
+      "url": "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Built in 1975 in Sint-Andries, the city-owned ground was called the Olympiastadion until Euro 2000, when it was enlarged from 18,000 places and renamed.",
+      "zh": "揚·佈雷德爾體育場1975年建於 Sint-Andries，屬市政府；原稱奧林匹亞球場，2000年歐洲盃前由1.8萬席擴建並改名。"
+    },
+    "architecture": {
+      "en": "Its name honours Jan Breydel, a leader of the 1302 Bruges Matins uprising. A hybrid grass pitch was laid in December 2015.",
+      "zh": "名稱紀念1302年「布魯日晨禱」起義人物揚·布雷德爾；2015年12月鋪設天然與人工混合草皮。"
+    },
+    "moments": {
+      "en": "The Bruges derby is the ground’s most distinctive occasion, as two top-flight rivals share the same home.",
+      "zh": "布魯日德比是這裡最特別的場面：兩支同城頂級球隊共用一座主場，客隊與主隊角色隨賽互換。"
+    },
+    "homeTeam": {
+      "en": "Club Brugge and Cercle Brugge both play their home matches here, with Club Brugge drawing much larger crowds.",
+      "zh": "布魯日與布魯日舒高皇家都以此為主場，前者吸引的觀眾明顯更多。"
+    },
+    "visiting": {
+      "en": "The stadium is in Sint-Andries on the western side of Bruges. Check which club’s fixture you are attending.",
+      "zh": "球場位於布魯日西側的 Sint-Andries，購票時請認清主隊是哪一支。"
+    }
+  },
+  "nameZh": "揚·佈雷德爾體育場",
+  "nameZhAliases": [
+    "揚·佈雷德爾",
+    "佈雷德爾體育場"
+  ]
+}

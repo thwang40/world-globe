@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-stade-jean-bouin-paris",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+  ],
+  "claims": [
+    {
+      "text": "Opened in October 1925, the ground honours Jean Bouin, silver medallist in the 5,000 metres at the 1912 Olympics.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+    },
+    {
+      "text": "An expansion project closed it from 2010 until it returned in 2013 with 20,000 seats.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+    },
+    {
+      "text": "The multi-purpose venue sits in the 16th arrondissement directly across from the Parc des Princes.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+    },
+    {
+      "text": "Rugby club Stade Français played at Charléty while the work went on.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+    },
+    {
+      "text": "It hosted the closing stages of the 2014 Women’s Rugby World Cup, including the final, and several legs of the France Sevens series.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+    },
+    {
+      "text": "Paris FC share the ground with Stade Français, giving the city a top-flight football club just across the road from Paris Saint-Germain.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+    },
+    {
+      "text": "The stadium is in south-west Paris, opposite the Parc des Princes.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+    },
+    {
+      "text": "Check which of the two neighbouring grounds your ticket is for.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Jean-Bouin_(Paris)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Opened in October 1925, the ground honours Jean Bouin, silver medallist in the 5,000 metres at the 1912 Olympics. An expansion project closed it from 2010 until it returned in 2013 with 20,000 seats.",
+      "zh": "讓·布安球場——Stade Jean-Bouin1925年10月啟用，紀念1912年奧運5000公尺銀牌得主 Jean Bouin。2010年起因擴建暫停使用，2013年以2萬席的新面貌重返。"
+    },
+    "architecture": {
+      "en": "The multi-purpose venue sits in the 16th arrondissement directly across from the Parc des Princes. Rugby club Stade Français played at Charléty while the work went on.",
+      "zh": "這座多用途球場位於巴黎16區、正對王子公園球場。施工期間，橄欖球隊 Stade Français 暫時移師 Charléty 球場。"
+    },
+    "moments": {
+      "en": "It hosted the closing stages of the 2014 Women’s Rugby World Cup, including the final, and several legs of the France Sevens series.",
+      "zh": "2014年女子橄欖球世界盃準決賽至決賽在此舉行；七人制橄欖球世界系列賽法國站也多次在此舉辦。"
+    },
+    "homeTeam": {
+      "en": "Paris FC share the ground with Stade Français, giving the city a top-flight football club just across the road from Paris Saint-Germain.",
+      "zh": "巴黎足球俱樂部與 Stade Français 共用球場，與巴黎聖日耳曼僅一街之隔，形成獨特的雙主場景觀。"
+    },
+    "visiting": {
+      "en": "The stadium is in south-west Paris, opposite the Parc des Princes. Check which of the two neighbouring grounds your ticket is for.",
+      "zh": "球場位於巴黎西南部。由於與王子公園球場相對而立，入場前務必確認門票所屬場館。"
+    }
+  },
+  "nameZh": "讓·布安球場",
+  "nameZhAliases": [
+    "讓·布安",
+    "布安球場"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-stade-raymond-kopa",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Stade_Raymond-Kopa",
+    "https://en.wikipedia.org/wiki/Stade_Raymond_Kopa"
+  ],
+  "claims": [
+    {
+      "text": "Industrialist Julien Bessonneau created the ground in 1912, and it was renovated in 1925.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Raymond-Kopa"
+    },
+    {
+      "text": "It later became the municipal stadium in 1957 and Stade Jean-Bouin in 1968.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Raymond-Kopa"
+    },
+    {
+      "text": "The athletics track was removed when the Saint-Léonard stand was built, and a major rehabilitation in 1993 added the Colombier stand.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Raymond-Kopa"
+    },
+    {
+      "text": "A new Saint-Léonard stand opened the ground’s latest chapter in August 2022.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Raymond-Kopa"
+    },
+    {
+      "text": "Since 2017 it has been named after Raymond Kopa, who played for Angers from 1949 to 1951 and became one of the great players of his era.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Raymond_Kopa"
+    },
+    {
+      "text": "Angers SCO play their Ligue 1 home matches here, a ground with more than a century of use in the city.",
+      "url": "https://en.wikipedia.org/wiki/Stade_Raymond_Kopa"
+    },
+    {
+      "text": "The stadium is south-east of Angers in the Justices-Madeleine-Saint-Léonard neighbourhood.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Raymond-Kopa"
+    },
+    {
+      "text": "Check your stand name before arriving.",
+      "url": "https://fr.wikipedia.org/wiki/Stade_Raymond-Kopa"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Industrialist Julien Bessonneau created the ground in 1912, and it was renovated in 1925. It later became the municipal stadium in 1957 and Stade Jean-Bouin in 1968.",
+      "zh": "球場由昂熱實業家 Julien Bessonneau 於1912年創建、1925年整修；1957年改為市立球場，1968年改稱 Jean-Bouin 球場。"
+    },
+    "architecture": {
+      "en": "The athletics track was removed when the Saint-Léonard stand was built, and a major rehabilitation in 1993 added the Colombier stand. A new Saint-Léonard stand opened the ground’s latest chapter in August 2022.",
+      "zh": "興建 Saint-Léonard 看臺時拆除田徑跑道；1993年大規模整修新增 Colombier 看臺。2022年8月新的 Saint-Léonard 看臺啟用，翻開新頁。"
+    },
+    "moments": {
+      "en": "Since 2017 it has been named after Raymond Kopa, who played for Angers from 1949 to 1951 and became one of the great players of his era.",
+      "zh": "2017年起以雷蒙·科帕命名。他1949至1951年效力昂熱，日後成為同時代最傑出的球員之一。"
+    },
+    "homeTeam": {
+      "en": "Angers SCO play their Ligue 1 home matches here, a ground with more than a century of use in the city.",
+      "zh": "昂熱體育會在此出戰法甲主場賽事，這座球場在城市中使用超過一百年，是當地足球根基。"
+    },
+    "visiting": {
+      "en": "The stadium is south-east of Angers in the Justices-Madeleine-Saint-Léonard neighbourhood. Check your stand name before arriving.",
+      "zh": "球場位於昂熱東南方的 Justices-Madeleine-Saint-Léonard 社區，抵達前請確認座位所屬看臺。"
+    }
+  },
+  "nameZh": "雷蒙·科帕球場",
+  "nameZhAliases": [
+    "雷蒙·科帕"
+  ]
+}

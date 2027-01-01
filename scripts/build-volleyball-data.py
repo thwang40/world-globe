@@ -17,6 +17,11 @@ from sports_build_common import (  # noqa: E402
     assert_required_fields,
     assert_sport_zh_tw,
 )
+from sports_story_common import (  # noqa: E402
+    assert_detail_uses_stadium_name_zh,
+    detail_section_text,
+    stadium_name_zh_variants,
+)
 from sports_venue_detail import (  # noqa: E402
     assert_all_venue_details,
     merge_detail_into_stadium,
@@ -56,6 +61,44 @@ def team_record(team):
     if team.get("secondaryIds"):
         rec["secondaryIds"] = list(team["secondaryIds"])
     return rec
+
+
+def _longest_name_substring_in_text(name_zh, text, min_len=6):
+    if not name_zh or not text:
+        return ""
+    best = ""
+    for i in range(len(name_zh)):
+        for j in range(len(name_zh), i + min_len - 1, -1):
+            sub = name_zh[i:j]
+            if sub in text and len(sub) > len(best):
+                best = sub
+    if best and best != name_zh:
+        return best
+    return ""
+
+
+def ensure_detail_mentions_stadium_name_zh(stadium):
+    """Align with baseball/basketball/football story validator (nameZh or aliases in 繁中 detail)."""
+    names = stadium_name_zh_variants(stadium)
+    zh = detail_section_text(stadium, "zh")
+    if any(n in zh for n in names):
+        return
+    nz = (stadium.get("nameZh") or "").strip()
+    if not nz:
+        return
+    for blob in (zh, (stadium.get("introZh") or "")):
+        sub = _longest_name_substring_in_text(nz, blob)
+        if sub:
+            aliases = list(stadium.get("nameZhAliases") or [])
+            if sub not in aliases:
+                aliases.append(sub)
+            stadium["nameZhAliases"] = aliases
+            if any(n in zh for n in stadium_name_zh_variants(stadium)):
+                return
+    detail = stadium.get("detail") or {}
+    visit = (detail.get("visitZh") or "").strip()
+    lead = f"賽事與地圖標題使用「{nz}」這個正式館名。"
+    detail["visitZh"] = lead + visit
 
 
 def source_url(std, detail):
@@ -104,7 +147,10 @@ def build_payload():
             rec["secondary"] = True
         if len(tenants) > 1:
             rec["sharedVenue"] = True
+        if std.get("nameZhAliases"):
+            rec["nameZhAliases"] = list(std["nameZhAliases"])
         merge_detail_into_stadium(rec, detail)
+        ensure_detail_mentions_stadium_name_zh(rec)
         stadiums.append(rec)
 
     return {"season": SEASON, "sources": SOURCES, "teams": teams, "stadiums": stadiums}
@@ -169,6 +215,7 @@ def validate_payload(payload):
     detail_errors = assert_all_venue_details(stadiums, require_all=True)
     if detail_errors:
         raise SystemExit("venue detail validation:\n" + str(detail_errors[:12]))
+    assert_detail_uses_stadium_name_zh(stadiums)
 
 
 def main():

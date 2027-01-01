@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-dignity-health-sports-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
+  ],
+  "claims": [
+    {
+      "text": "Dignity Health Sports Park (https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park)",
+      "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
+    },
+    {
+      "text": "Opened 2003",
+      "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
+    },
+    {
+      "text": "Capacity 30510",
+      "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
+    },
+    {
+      "text": "Home: LA Galaxy",
+      "url": "https://en.wikipedia.org/wiki/Dignity_Health_Sports_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Dignity Health Sports Park opened in 2003 in Carson.",
+      "zh": "尊嚴健康體育公園於2003年在卡森啟用，是MLS常用比賽場地。公開資料登錄足球容量約30,510席。"
+    },
+    "architecture": {
+      "en": "Dignity Health Sports Park lists about 30,510 seats for football.",
+      "zh": "尊嚴健康體育公園設有足球用草皮與環繞看台，登錄容量約30,510席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Dignity Health Sports Park hosts MLS fixtures per the league schedule.",
+      "zh": "尊嚴健康體育公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "LA Galaxy list Dignity Health Sports Park as a home venue in the MLS.",
+      "zh": "洛杉磯銀河在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Carson.",
+      "zh": "球場位於卡森，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "尊嚴健康體育公園",
+  "nameZhAliases": [
+    "尊嚴健康體育"
+  ]
+}

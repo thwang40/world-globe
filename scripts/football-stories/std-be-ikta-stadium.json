@@ -1,0 +1,63 @@
+{
+  "stadiumId": "std-be-ikta-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Beşiktaş_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Beşiktaş built the stadium on the site of the İnönü Stadium, which İsmet İnönü had opened on 19 May 1947.",
+      "url": "https://en.wikipedia.org/wiki/Beşiktaş_Stadium"
+    },
+    {
+      "text": "The old ground was designed by Italian architect Paolo Vietti-Violi.",
+      "url": "https://en.wikipedia.org/wiki/Beşiktaş_Stadium"
+    },
+    {
+      "text": "The all-seater multi-purpose ground is branded Tüpraş Stadium by sponsors and Beşiktaş Park for UEFA events.",
+      "url": "https://en.wikipedia.org/wiki/Beşiktaş_Stadium"
+    },
+    {
+      "text": "It even has a small “1903 stand”.",
+      "url": "https://en.wikipedia.org/wiki/Beşiktaş_Stadium"
+    },
+    {
+      "text": "It hosted the 2019 UEFA Super Cup and the 2026 Europa League final, and has been chosen for the 2027 Conference League final.",
+      "url": "https://en.wikipedia.org/wiki/Beşiktaş_Stadium"
+    },
+    {
+      "text": "Beşiktaş play here, continuing a bond with the Dolmabahçe site that goes back to the original stadium.",
+      "url": "https://en.wikipedia.org/wiki/Beşiktaş_Stadium"
+    },
+    {
+      "text": "The stadium is in the Beşiktaş district beside Dolmabahçe, close to the Bosphorus and central Istanbul.",
+      "url": "https://en.wikipedia.org/wiki/Beşiktaş_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Beşiktaş built the stadium on the site of the İnönü Stadium, which İsmet İnönü had opened on 19 May 1947. The old ground was designed by Italian architect Paolo Vietti-Violi.",
+      "zh": "比錫達斯體育場建於舊 İnönü 球場原址，舊場1947年5月19日由伊諾努總統啟用，義大利建築師 Vietti-Violi 設計。"
+    },
+    "architecture": {
+      "en": "The all-seater multi-purpose ground is branded Tüpraş Stadium by sponsors and Beşiktaş Park for UEFA events. It even has a small “1903 stand”.",
+      "zh": "全座位多用途球場冠名 Tüpraş，歐足總賽事稱 Beşiktaş Park，還設有紀念創會年份的「1903看臺」。"
+    },
+    "moments": {
+      "en": "It hosted the 2019 UEFA Super Cup and the 2026 Europa League final, and has been chosen for the 2027 Conference League final.",
+      "zh": "這裡舉辦過2019年歐洲超級盃與2026年歐洲聯賽決賽，並獲選承辦2027年歐洲協會聯賽決賽。"
+    },
+    "homeTeam": {
+      "en": "Beşiktaş play here, continuing a bond with the Dolmabahçe site that goes back to the original stadium.",
+      "zh": "貝西克塔斯以此為主場，延續球會與多爾瑪巴赫切一帶自舊球場以來的深厚淵源。"
+    },
+    "visiting": {
+      "en": "The stadium is in the Beşiktaş district beside Dolmabahçe, close to the Bosphorus and central Istanbul.",
+      "zh": "球場位於貝希克塔什區、多爾瑪巴赫切旁，緊鄰博斯普魯斯海峽與市中心。"
+    }
+  },
+  "nameZh": "比錫達斯體育場",
+  "nameZhAliases": [
+    "比錫達斯",
+    "比錫達斯體育場建於舊"
+  ]
+}

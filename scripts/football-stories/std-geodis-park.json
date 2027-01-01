@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-geodis-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Geodis_Park"
+  ],
+  "claims": [
+    {
+      "text": "Geodis Park (https://en.wikipedia.org/wiki/Geodis_Park)",
+      "url": "https://en.wikipedia.org/wiki/Geodis_Park"
+    },
+    {
+      "text": "Opened 2022",
+      "url": "https://en.wikipedia.org/wiki/Geodis_Park"
+    },
+    {
+      "text": "Capacity 30109",
+      "url": "https://en.wikipedia.org/wiki/Geodis_Park"
+    },
+    {
+      "text": "Home: Nashville SC",
+      "url": "https://en.wikipedia.org/wiki/Geodis_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Geodis Park opened in 2022 in Nashville.",
+      "zh": "喬達公園於2022年在納什維爾啟用，是MLS常用比賽場地。公開資料登錄足球容量約30,109席。"
+    },
+    "architecture": {
+      "en": "Geodis Park lists about 30,109 seats for football.",
+      "zh": "喬達公園設有足球用草皮與環繞看台，登錄容量約30,109席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Geodis Park hosts MLS fixtures per the league schedule.",
+      "zh": "喬達公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Nashville SC list Geodis Park as a home venue in the MLS.",
+      "zh": "拿舒維爾在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Nashville.",
+      "zh": "球場位於納什維爾，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "喬達公園",
+  "nameZhAliases": [
+    "喬達"
+  ]
+}

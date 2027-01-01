@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-ibrox-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Renowned architect Archibald Leitch designed Ibrox, and its main stand, now a listed building, dates from 1928.",
+      "url": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    },
+    {
+      "text": "After the 1997 renovations the ground took the name Ibrox Stadium.",
+      "url": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    },
+    {
+      "text": "Major rebuilding between 1978 and 1981 by the Miller Partnership, and again in 1990–91, replaced the vast earth terraces with an all-seated ground.",
+      "url": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    },
+    {
+      "text": "Stairway 13 on the old east terrace, popular for its route to the subway, was often overcrowded and very steep, a lesson that shaped the ground’s redevelopment.",
+      "url": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    },
+    {
+      "text": "Rangers play here.",
+      "url": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    },
+    {
+      "text": "Ibrox also hosted the Scotland national team and three Scottish Cup finals while Hampden was rebuilt in the 1990s.",
+      "url": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    },
+    {
+      "text": "The stadium is on the south side of the Clyde in the Ibrox area of Glasgow, near Copland Road subway station.",
+      "url": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Renowned architect Archibald Leitch designed Ibrox, and its main stand, now a listed building, dates from 1928. After the 1997 renovations the ground took the name Ibrox Stadium.",
+      "zh": "埃布羅克斯球場——名建築師 Archibald Leitch 設計，主看臺可追溯至1928年，現為受保護建築；1997年整修完成後定名 Ibrox。"
+    },
+    "architecture": {
+      "en": "Major rebuilding between 1978 and 1981 by the Miller Partnership, and again in 1990–91, replaced the vast earth terraces with an all-seated ground.",
+      "zh": "1978至1981年與1990至1991年兩度大改建，昔日龐大的土堤看臺逐步改為全座位球場。"
+    },
+    "moments": {
+      "en": "Stairway 13 on the old east terrace, popular for its route to the subway, was often overcrowded and very steep, a lesson that shaped the ground’s redevelopment.",
+      "zh": "舊東看臺的13號階梯通往地鐵，人多陡峭，屢生險情；安全教訓深深影響球場其後的重建。"
+    },
+    "homeTeam": {
+      "en": "Rangers play here. Ibrox also hosted the Scotland national team and three Scottish Cup finals while Hampden was rebuilt in the 1990s.",
+      "zh": "流浪者以此為主場；1990年代漢普頓公園重建期間，這裡也接待國家隊與三場蘇格蘭盃決賽。"
+    },
+    "visiting": {
+      "en": "The stadium is on the south side of the Clyde in the Ibrox area of Glasgow, near Copland Road subway station.",
+      "zh": "球場位於格拉斯哥克萊德河南岸的 Ibrox 區，鄰近 Copland Road 地鐵站。"
+    }
+  },
+  "nameZh": "埃布羅克斯球場",
+  "nameZhAliases": [
+    "埃布羅克斯"
+  ]
+}

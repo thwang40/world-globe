@@ -1,0 +1,67 @@
+{
+  "stadiumId": "std-rize-city-stadium",
+  "sources": [
+    "https://tr.wikipedia.org/wiki/%C3%87aykur_Didi_Stadyumu",
+    "https://en.wikipedia.org/wiki/Rize_City_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "The stadium opened with a friendly between Çaykur Rizespor and Fenerbahçe on 12 August 2009, replacing Rize Atatürk Stadium.",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87aykur_Didi_Stadyumu"
+    },
+    {
+      "text": "It was renamed Çaykur Didi Stadium in 2015.",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87aykur_Didi_Stadyumu"
+    },
+    {
+      "text": "The design blends modern lines with local and traditional architecture, on a footprint of nearly 20,000 square metres.",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87aykur_Didi_Stadyumu"
+    },
+    {
+      "text": "It hosted group games and a quarter-final of the 2013 under-20 World Cup; Turkey’s match with Colombia filled every seat.",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87aykur_Didi_Stadyumu"
+    },
+    {
+      "text": "The same tournament put the town on a world youth football stage.",
+      "url": "https://tr.wikipedia.org/wiki/%C3%87aykur_Didi_Stadyumu"
+    },
+    {
+      "text": "Çaykur Rizespor play here, and the ground has also been used by the Turkey national team.",
+      "url": "https://en.wikipedia.org/wiki/Rize_City_Stadium"
+    },
+    {
+      "text": "The stadium is in Rize on the eastern Black Sea coast, a region known for tea.",
+      "url": "https://en.wikipedia.org/wiki/Rize_City_Stadium"
+    },
+    {
+      "text": "Pack for rain.",
+      "url": "https://en.wikipedia.org/wiki/Rize_City_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "The stadium opened with a friendly between Çaykur Rizespor and Fenerbahçe on 12 August 2009, replacing Rize Atatürk Stadium. It was renamed Çaykur Didi Stadium in 2015.",
+      "zh": "里澤市球場——Rize City Stadium2009年8月12日以對費倫巴治的友誼賽啟用，取代舊 Atatürk 球場；2015年改稱 Çaykur Didi。"
+    },
+    "architecture": {
+      "en": "The design blends modern lines with local and traditional architecture, on a footprint of nearly 20,000 square metres.",
+      "zh": "建築設計融合現代線條與地方傳統風格，場館基地面積近2萬平方公尺。"
+    },
+    "moments": {
+      "en": "It hosted group games and a quarter-final of the 2013 under-20 World Cup; Turkey’s match with Colombia filled every seat. The same tournament put the town on a world youth football stage.",
+      "zh": "2013年 U20 世界盃小組賽與八強賽在此舉行，土耳其對哥倫比亞一戰全場爆滿。該屆賽事也讓這座黑海小城登上世界青年足球舞臺。"
+    },
+    "homeTeam": {
+      "en": "Çaykur Rizespor play here, and the ground has also been used by the Turkey national team.",
+      "zh": "Rizespor 以此為主場，土耳其國家隊也曾把這裡當作主場之一。"
+    },
+    "visiting": {
+      "en": "The stadium is in Rize on the eastern Black Sea coast, a region known for tea. Pack for rain.",
+      "zh": "球場位於黑海東岸以茶葉聞名的 Rize，當地多雨，建議攜帶雨具。"
+    }
+  },
+  "nameZh": "里澤市球場",
+  "nameZhAliases": [
+    "里澤市"
+  ]
+}

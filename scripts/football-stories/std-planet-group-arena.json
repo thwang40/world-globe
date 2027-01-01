@@ -1,0 +1,62 @@
+{
+  "stadiumId": "std-planet-group-arena",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Planet_Group_Arena"
+  ],
+  "claims": [
+    {
+      "text": "Officially opened on 17 July 2013, it was the first newly built Belgian football stadium since 1974 and replaced the Jules Ottenstadion, Gent’s home from 1920.",
+      "url": "https://en.wikipedia.org/wiki/Planet_Group_Arena"
+    },
+    {
+      "text": "Also called Arteveldestadion after Jacob van Artevelde, it carried the Ghelamco name until June 2023.",
+      "url": "https://en.wikipedia.org/wiki/Planet_Group_Arena"
+    },
+    {
+      "text": "Around a thousand carpool places serve supporters.",
+      "url": "https://en.wikipedia.org/wiki/Planet_Group_Arena"
+    },
+    {
+      "text": "The opening night paired an exhibition win over Stuttgart, 2–0, with a performance by the DJ duo 2manydjs.",
+      "url": "https://en.wikipedia.org/wiki/Planet_Group_Arena"
+    },
+    {
+      "text": "K.A.A.",
+      "url": "https://en.wikipedia.org/wiki/Planet_Group_Arena"
+    },
+    {
+      "text": "Gent play their home matches here, in a venue planned to help the club grow.",
+      "url": "https://en.wikipedia.org/wiki/Planet_Group_Arena"
+    },
+    {
+      "text": "The stadium is in Ghent, between Brussels and Bruges, and easy to reach by train before the local leg.",
+      "url": "https://en.wikipedia.org/wiki/Planet_Group_Arena"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Officially opened on 17 July 2013, it was the first newly built Belgian football stadium since 1974 and replaced the Jules Ottenstadion, Gent’s home from 1920.",
+      "zh": "行星集團競技場——Planet Group Arena2013年7月17日啟用，是比利時自1974年以來首座全新足球場，取代自1920年使用的舊主場。"
+    },
+    "architecture": {
+      "en": "Also called Arteveldestadion after Jacob van Artevelde, it carried the Ghelamco name until June 2023. Around a thousand carpool places serve supporters.",
+      "zh": "又以歷史人物命名為 Arteveldestadion，2023年6月前冠名 Ghelamco；周邊規劃約千個共乘停車位。"
+    },
+    "moments": {
+      "en": "The opening night paired an exhibition win over Stuttgart, 2–0, with a performance by the DJ duo 2manydjs.",
+      "zh": "啟用夜根特2比0擊敗斯圖加特，並由 DJ 組合 2manydjs 演出助興，為新家熱鬧開幕。"
+    },
+    "homeTeam": {
+      "en": "K.A.A. Gent play their home matches here, in a venue planned to help the club grow.",
+      "zh": "皇家根特以此為主場，新球場正是支撐球會持續成長的重要基石。"
+    },
+    "visiting": {
+      "en": "The stadium is in Ghent, between Brussels and Bruges, and easy to reach by train before the local leg.",
+      "zh": "球場位於根特，介於布魯塞爾與布魯日之間，先搭火車再轉市內交通即可。"
+    }
+  },
+  "nameZh": "行星集團競技場",
+  "nameZhAliases": [
+    "行星集團"
+  ]
+}
