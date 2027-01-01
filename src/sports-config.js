@@ -182,10 +182,29 @@ export const SPORTS = {
     showCountryForLeagues: ["Calendar", "Constructors"],
     sharedVenueLeagues: [],
   },
+  tennis: {
+    id: "tennis",
+    dataPath: "data/tennis.json",
+    leagues: ["GrandSlam", "Masters1000", "Finals"],
+    conferences: {},
+    filters: ["GrandSlam", "Masters1000", "Finals"],
+    markerColors: {
+      GrandSlam: "#c9a227",
+      Masters1000: "#1e3a5f",
+      Finals: "#7c3aed",
+    },
+    filterChipColors: {
+      GrandSlam: "#c9a227",
+      Masters1000: "#1e3a5f",
+      Finals: "#7c3aed",
+    },
+    showCountryForLeagues: ["GrandSlam", "Masters1000", "Finals"],
+    sharedVenueLeagues: [],
+  },
 };
 
 /** Sports tab switcher / hash route order */
-export const SPORT_IDS = ["baseball", "basketball", "football", "f1"];
+export const SPORT_IDS = ["baseball", "basketball", "football", "f1", "tennis"];
 
 const SHARED_TEXT = {
   en: {
@@ -194,6 +213,10 @@ const SHARED_TEXT = {
     basketball: "Basketball",
     football: "Football",
     f1: "Formula 1",
+    tennis: "Tennis",
+    GrandSlam: "Grand Slam",
+    Masters1000: "Masters 1000 / WTA 1000",
+    Finals: "Finals",
     Calendar: "2027 calendar",
     Constructors: "Constructors",
     later: "More sports can be added here later.",
@@ -210,6 +233,16 @@ const SHARED_TEXT = {
     loadingF1: "Loading Formula 1 data…",
     failF1: "Formula 1 data could not be loaded.",
     pickCircuit: "Choose a circuit or factory from the list or the map.",
+    pickVenue: "Choose a tournament venue from the list or the map.",
+    loadingTennis: "Loading tennis venues…",
+    failTennis: "Tennis data could not be loaded.",
+    mainCourt: "Main show court",
+    firstHeld: "First held",
+    eventDate: "2027 main draw ends",
+    hard: "Hard court",
+    clay: "Clay court",
+    grass: "Grass court",
+    indoorHard: "Indoor hard court",
     allLeagues: "All leagues",
     AL: "American League",
     NL: "National League",
@@ -288,6 +321,10 @@ const SHARED_TEXT = {
     basketball: "籃球",
     football: "足球",
     f1: "一級方程式",
+    tennis: "網球",
+    GrandSlam: "大滿貫",
+    Masters1000: "大師賽／WTA 1000",
+    Finals: "年終總決賽",
     Calendar: "2027 賽曆",
     Constructors: "車隊",
     later: "之後可以在這裡加入其他運動。",
@@ -304,6 +341,16 @@ const SHARED_TEXT = {
     loadingF1: "正在載入 F1 資料…",
     failF1: "無法載入 F1 資料。",
     pickCircuit: "從清單或地圖選一條賽道或工廠基地。",
+    pickVenue: "從清單或地圖選一座賽事場館。",
+    loadingTennis: "正在載入網球場館資料…",
+    failTennis: "無法載入網球資料。",
+    mainCourt: "主要中心場",
+    firstHeld: "首辦年份",
+    eventDate: "2027 正賽結束日",
+    hard: "硬地",
+    clay: "紅土",
+    grass: "草地",
+    indoorHard: "室內硬地",
     allLeagues: "全部聯盟",
     AL: "美聯",
     NL: "國聯",
@@ -413,9 +460,8 @@ const COUNTRY_NAMES = {
     AZ: "Azerbaijan",
     HU: "Hungary",
     AT: "Austria",
-    BE: "Belgium",
     SG: "Singapore",
-    MX: "Mexico",
+    CH: "Switzerland",
   },
   "zh-TW": {
     US: "美國",
@@ -451,9 +497,8 @@ const COUNTRY_NAMES = {
     AZ: "亞塞拜然",
     HU: "匈牙利",
     AT: "奧地利",
-    BE: "比利時",
     SG: "新加坡",
-    MX: "墨西哥",
+    CH: "瑞士",
   },
 };
 

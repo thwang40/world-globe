@@ -287,7 +287,7 @@ VENUES = {
     },
     "tennis-ven-wimbledon": {
         "name": "All England Lawn Tennis and Croquet Club",
-        "nameZh": "全英草地網球暨板球俱樂部",
+        "nameZh": "溫布頓全英網球俱樂部",
         "wiki": "All England Lawn Tennis and Croquet Club",
         "lat": 51.4342,
         "lng": -0.2141,
