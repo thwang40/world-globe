@@ -12,8 +12,16 @@ ALIASES_PATH = ROOT / "scripts/basketball-wiki-aliases.json"
 OVERRIDES_PATH = ROOT / "scripts/basketball-intro-overrides.json"
 ZH_SUPPLEMENT_PATH = ROOT / "scripts/basketball-intro-zh-supplement.json"
 WIKI_PATH = Path("/tmp/basketball-wiki.json")
+FACTS_PATH = Path("/tmp/basketball-wiki-facts.json")
 
-LIONEERS_ZH = "新竹御\u5dbf攻城獅"
+LIONEERS_ZH = "新竹御\u5d7f攻城獅"
+YEAR_RE = re.compile(r"\b((?:18|19|20)\d{2})\b")
+OPENING_CTX = re.compile(
+    r"(opened|opening|built|constructed|completed|inaugurated|"
+    r"啟用|開幕|落成|啟幕|完工|建成|興建)",
+    re.I,
+)
+CAPACITY_CTX = re.compile(r"([\d,]{3,6})\s*(?:seat|seats|席|人)", re.I)
 
 _CC = None  # lazy OpenCC instance
 
@@ -88,6 +96,155 @@ def intro_from_wiki(info):
     return trim_sentences(info.get("extract") or "", 4, 2)
 
 
+def opening_years_in_sentence(sentence):
+    if not sentence:
+        return []
+    scrubbed = re.sub(r"20\d{2}[-–]\d{2}\s*季", " ", sentence)
+    scrubbed = re.sub(r"20\d{2}[-–]\d{2}\s*season", " ", scrubbed, flags=re.I)
+    if re.search(r"(動工|動土|groundbreaking|construction began)", scrubbed, re.I):
+        m = re.search(
+            r"((?:18|19|20)\d{2})\s*年?\s*(?:啟用|開幕|啟幕|落成|opened|opening|inaugurated)",
+            scrubbed,
+            re.I,
+        )
+        if m:
+            return [int(m.group(1))]
+        m = re.search(
+            r"(?:啟用|開幕|啟幕|落成|opened|opening|inaugurated)\s*(?:in\s+)?((?:18|19|20)\d{2})",
+            scrubbed,
+            re.I,
+        )
+        return [int(m.group(1))] if m else []
+    if not OPENING_CTX.search(scrubbed):
+        return []
+    return [int(m) for m in YEAR_RE.findall(scrubbed)]
+
+
+def scrub_intro_years(intro, opened):
+    if not intro or opened is None:
+        return intro, False
+    parts = re.split(r"(?<=[.!?。！？])\s+", intro.strip())
+    kept = []
+    changed = False
+    for part in parts:
+        if not part:
+            continue
+        years = opening_years_in_sentence(part)
+        if years and any(y != opened for y in years):
+            changed = True
+            continue
+        kept.append(part)
+    if not kept:
+        return intro, False
+    return " ".join(kept), changed
+
+
+def scrub_intro_capacity(intro, capacity):
+    if not intro or not capacity:
+        return intro, False
+    changed = False
+    parts = []
+    for part in re.split(r"(?<=[.!?。！？])\s+", intro.strip()):
+        if not part:
+            continue
+        conflict = False
+        for m in CAPACITY_CTX.finditer(part):
+            n = int(m.group(1).replace(",", ""))
+            if abs(n - capacity) > max(400, capacity * 0.12):
+                conflict = True
+                break
+        if conflict:
+            changed = True
+            continue
+        parts.append(part)
+    if not parts:
+        return intro, False
+    return " ".join(parts), changed
+
+
+def opening_override_ok(text, opened):
+    if not text or opened is None:
+        return True
+    for part in re.split(r"(?<=[.!?。！？])\s+", text.strip()):
+        years = opening_years_in_sentence(part)
+        if years and any(y != opened for y in years):
+            return False
+    return True
+
+
+def find_opening_year_mismatches(stadium):
+    opened = stadium.get("opened")
+    if opened is None:
+        return []
+    out = []
+    for field in ("introEn", "introZh"):
+        intro = stadium.get(field) or ""
+        for part in re.split(r"(?<=[.!?。！？])\s+", intro.strip()):
+            years = opening_years_in_sentence(part)
+            for y in years:
+                if y != opened:
+                    out.append({"id": stadium["id"], "field": field, "year": y, "opened": opened, "sentence": part[:120]})
+    return out
+
+
+def sane_wiki_capacity(value):
+    return value is not None and 500 <= value <= 28000
+
+
+def should_apply_opened(current, wiki_opened, source):
+    if wiki_opened is None:
+        return False
+    if current is None:
+        return True
+    if wiki_opened == current:
+        return False
+    if current and abs(wiki_opened - current) > 12:
+        if source != "P1619":
+            return False
+    return source in ("P1619", "P571", "P729", "extract")
+
+
+def should_apply_capacity(current, wiki_cap, source):
+    if not sane_wiki_capacity(wiki_cap):
+        return False
+    if current is None:
+        return True
+    if wiki_cap == current:
+        return False
+    if wiki_cap > current * 2.5 or wiki_cap < current * 0.35:
+        return False
+    return source in ("P1083", "extract")
+
+
+def apply_wiki_facts(raw, rec, facts, corrections):
+    info = facts.get(raw["wiki"]) or {}
+    opened = info.get("opened")
+    capacity = info.get("capacity")
+    if should_apply_opened(rec.get("opened"), opened, info.get("openedSource")):
+        corrections.append(
+            {
+                "arena": raw["id"],
+                "field": "opened",
+                "old": rec.get("opened"),
+                "new": opened,
+                "wiki": raw["wiki"],
+            }
+        )
+        rec["opened"] = opened
+    if should_apply_capacity(rec.get("capacity"), capacity, info.get("capacitySource")):
+        corrections.append(
+            {
+                "arena": raw["id"],
+                "field": "capacity",
+                "old": rec.get("capacity"),
+                "new": capacity,
+                "wiki": raw["wiki"],
+            }
+        )
+        rec["capacity"] = capacity
+    return rec
+
+
 def intro_zh_from_wiki(info):
     raw = info.get("extractZh") or ""
     if not raw and info.get("zhTitle"):
@@ -159,6 +316,8 @@ def ensure_wiki():
         subprocess.check_call([sys.executable, str(ROOT / "scripts/write_basketball_supplement.py")])
         subprocess.check_call([sys.executable, str(ROOT / "scripts/gen_basketball_catalog.py")])
         subprocess.check_call([sys.executable, str(ROOT / "scripts/fetch-basketball-wiki.py")])
+    if not FACTS_PATH.exists():
+        subprocess.check_call([sys.executable, str(ROOT / "scripts/fetch-basketball-wiki-facts.py")])
 
 
 def place(wiki_title):
@@ -191,6 +350,8 @@ def main():
     zh_supplement = json.loads(ZH_SUPPLEMENT_PATH.read_text()) if ZH_SUPPLEMENT_PATH.exists() else {}
     blob = json.loads(CATALOG.read_text())
     wiki_all = json.loads(WIKI_PATH.read_text()) if WIKI_PATH.exists() else {}
+    facts_all = json.loads(FACTS_PATH.read_text()) if FACTS_PATH.exists() else {}
+    corrections = []
     stadiums = []
     for raw in blob["stadiums"]:
         rec = {k: v for k, v in raw.items() if k != "intro_en"}
@@ -205,14 +366,19 @@ def main():
         rec.update(place(raw["wiki"]))
         if rec["lat"] is None:
             raise SystemExit(f"missing coordinates for {raw['id']} {raw['wiki']}")
+        rec = apply_wiki_facts(raw, rec, facts_all, corrections)
         wiki_info = wiki_all.get(raw["wiki"]) or {}
         override = intro_overrides.get(raw["id"]) or {}
         wiki_en = intro_from_wiki(wiki_info)
         wiki_zh = intro_zh_from_wiki(wiki_info)
-        intro_en = override.get("introEn") or wiki_en or catalog_en
+        intro_en = (
+            override.get("introEn")
+            if override.get("introEn") and opening_override_ok(override.get("introEn"), rec.get("opened"))
+            else None
+        ) or wiki_en or catalog_en
         if is_generic_intro(intro_en) and catalog_en and not is_generic_intro(catalog_en):
             intro_en = catalog_en
-        if override.get("introZh"):
+        if override.get("introZh") and opening_override_ok(override.get("introZh"), rec.get("opened")):
             intro_zh = override["introZh"]
         elif raw["id"] in zh_supplement:
             intro_zh = zh_supplement[raw["id"]]
@@ -224,8 +390,24 @@ def main():
             intro_zh = to_traditional_zh(wiki_en)
         else:
             intro_zh = zh_supplement.get(raw["id"], catalog_zh or to_traditional_zh(intro_en))
-        rec["introEn"] = intro_en.replace("御頂攻城獅", LIONEERS_ZH[2:]).replace("御嵿攻城獅", LIONEERS_ZH[2:])
-        rec["introZh"] = intro_zh.replace("御頂攻城獅", LIONEERS_ZH[2:]).replace("御嵿攻城獅", LIONEERS_ZH[2:])
+        intro_en = normalize_lioneers(intro_en)
+        intro_zh = normalize_lioneers(intro_zh)
+        intro_en, yr1 = scrub_intro_years(intro_en, rec.get("opened"))
+        intro_zh, yr2 = scrub_intro_years(intro_zh, rec.get("opened"))
+        intro_en, cap1 = scrub_intro_capacity(intro_en, rec.get("capacity"))
+        intro_zh, cap2 = scrub_intro_capacity(intro_zh, rec.get("capacity"))
+        if yr1 or yr2 or cap1 or cap2:
+            corrections.append(
+                {
+                    "arena": raw["id"],
+                    "field": "intro",
+                    "old": "scrubbed opening-year or capacity mismatch",
+                    "new": f"opened={rec.get('opened')} capacity={rec.get('capacity')}",
+                    "wiki": raw["wiki"],
+                }
+            )
+        rec["introEn"] = intro_en
+        rec["introZh"] = intro_zh
         stadiums.append(rec)
 
     teams = []
@@ -234,11 +416,7 @@ def main():
         if team.get("id") == "tpbl-lioneers":
             team["nameZh"] = LIONEERS_ZH
         elif team.get("nameZh"):
-            team["nameZh"] = (
-                team["nameZh"]
-                .replace("新竹御頂攻城獅", LIONEERS_ZH)
-                .replace("新竹御嵿攻城獅", LIONEERS_ZH)
-            )
+            team["nameZh"] = normalize_lioneers(team["nameZh"])
         teams.append(team)
 
     payload = {
@@ -257,13 +435,37 @@ def main():
         "teams": teams,
         "stadiums": stadiums,
     }
+    mismatches = []
+    for stadium in stadiums:
+        mismatches.extend(find_opening_year_mismatches(stadium))
+    if mismatches:
+        raise SystemExit(
+            "intro opening-year mismatches (must match `opened`):\n"
+            + json.dumps(mismatches[:30], ensure_ascii=False, indent=2)
+        )
+
     out = ROOT / "public/data/basketball.json"
     out.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
+    corrections_path = ROOT / "scripts/basketball-last-fact-corrections.json"
+    corrections_path.write_text(json.dumps(corrections, ensure_ascii=False, indent=2))
     from collections import Counter
 
     print("teams", len(blob["teams"]), "stadiums", len(stadiums), "bytes", out.stat().st_size)
     print("by league teams", Counter(t["league"] for t in blob["teams"]))
     print("by league stadiums", Counter(s["league"] for s in stadiums))
+    print("fact_corrections", len(corrections))
+    print("corrections_file", corrections_path)
+
+
+def normalize_lioneers(text):
+    if not text:
+        return text
+    return (
+        text.replace("新竹御頂攻城獅", LIONEERS_ZH)
+        .replace("新竹御嶿攻城獅", LIONEERS_ZH)
+        .replace("御頂攻城獅", LIONEERS_ZH[2:])
+        .replace("御嶿攻城獅", LIONEERS_ZH[2:])
+    )
 
 
 if __name__ == "__main__":

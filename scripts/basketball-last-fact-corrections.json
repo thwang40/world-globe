@@ -1,0 +1,1017 @@
+[
+  {
+    "arena": "nba-ball",
+    "field": "capacity",
+    "old": 19520,
+    "new": 19155,
+    "wiki": "Ball Arena"
+  },
+  {
+    "arena": "nba-capitalone",
+    "field": "capacity",
+    "old": 20333,
+    "new": 20674,
+    "wiki": "Capital One Arena"
+  },
+  {
+    "arena": "nba-capitalone",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=1997 capacity=20674",
+    "wiki": "Capital One Arena"
+  },
+  {
+    "arena": "nba-chase",
+    "field": "capacity",
+    "old": 18064,
+    "new": 18000,
+    "wiki": "Chase Center"
+  },
+  {
+    "arena": "nba-crypto",
+    "field": "capacity",
+    "old": 18997,
+    "new": 19060,
+    "wiki": "Crypto.com Arena"
+  },
+  {
+    "arena": "nba-delta",
+    "field": "capacity",
+    "old": 18306,
+    "new": 19911,
+    "wiki": "Delta Center"
+  },
+  {
+    "arena": "nba-fedex",
+    "field": "capacity",
+    "old": 17794,
+    "new": 18119,
+    "wiki": "FedExForum"
+  },
+  {
+    "arena": "nba-fedex",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2004 capacity=18119",
+    "wiki": "FedExForum"
+  },
+  {
+    "arena": "nba-frost",
+    "field": "capacity",
+    "old": 18354,
+    "new": 18581,
+    "wiki": "Frost Bank Center"
+  },
+  {
+    "arena": "nba-gainbridge",
+    "field": "capacity",
+    "old": 17923,
+    "new": 18165,
+    "wiki": "Gainbridge Fieldhouse"
+  },
+  {
+    "arena": "nba-golden1",
+    "field": "capacity",
+    "old": 17611,
+    "new": 18500,
+    "wiki": "Golden 1 Center"
+  },
+  {
+    "arena": "nba-kaseya",
+    "field": "capacity",
+    "old": 19600,
+    "new": 16500,
+    "wiki": "Kaseya Center"
+  },
+  {
+    "arena": "nba-kaseya",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=1999 capacity=16500",
+    "wiki": "Kaseya Center"
+  },
+  {
+    "arena": "nba-moda",
+    "field": "capacity",
+    "old": 19411,
+    "new": 19980,
+    "wiki": "Moda Center"
+  },
+  {
+    "arena": "nba-footprint",
+    "field": "capacity",
+    "old": 17071,
+    "new": 19023,
+    "wiki": "Footprint Center"
+  },
+  {
+    "arena": "nba-paycom",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2002 capacity=18203",
+    "wiki": "Paycom Center"
+  },
+  {
+    "arena": "nba-rocket",
+    "field": "capacity",
+    "old": 19432,
+    "new": 20562,
+    "wiki": "Rocket Mortgage FieldHouse"
+  },
+  {
+    "arena": "nba-smoothie",
+    "field": "capacity",
+    "old": 16867,
+    "new": 17805,
+    "wiki": "Smoothie King Center"
+  },
+  {
+    "arena": "nba-smoothie",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=1999 capacity=17805",
+    "wiki": "Smoothie King Center"
+  },
+  {
+    "arena": "nba-statefarm",
+    "field": "capacity",
+    "old": 17044,
+    "new": 19445,
+    "wiki": "State Farm Arena"
+  },
+  {
+    "arena": "nba-target",
+    "field": "capacity",
+    "old": 18024,
+    "new": 19356,
+    "wiki": "Target Center"
+  },
+  {
+    "arena": "nba-target",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=1990 capacity=19356",
+    "wiki": "Target Center"
+  },
+  {
+    "arena": "nba-td",
+    "field": "capacity",
+    "old": 19156,
+    "new": 18624,
+    "wiki": "TD Garden"
+  },
+  {
+    "arena": "nba-toyota-hou",
+    "field": "capacity",
+    "old": 18055,
+    "new": 18023,
+    "wiki": "Toyota Center"
+  },
+  {
+    "arena": "nba-united",
+    "field": "capacity",
+    "old": 20917,
+    "new": 23500,
+    "wiki": "United Center"
+  },
+  {
+    "arena": "nba-wells",
+    "field": "capacity",
+    "old": 20007,
+    "new": 20328,
+    "wiki": "Wells Fargo Center (Philadelphia)"
+  },
+  {
+    "arena": "tpbl-hsinchu",
+    "field": "opened",
+    "old": 1993,
+    "new": 2005,
+    "wiki": "Hsinchu County Stadium"
+  },
+  {
+    "arena": "tpbl-xinzhuang",
+    "field": "opened",
+    "old": 1998,
+    "new": 2002,
+    "wiki": "Xinzhuang Gymnasium"
+  },
+  {
+    "arena": "plg-heping",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2017 capacity=5000",
+    "wiki": "Taipei Heping Basketball Gymnasium"
+  },
+  {
+    "arena": "b1-akita-gym",
+    "field": "opened",
+    "old": null,
+    "new": 1994,
+    "wiki": "CNA Arena Akita"
+  },
+  {
+    "arena": "b1-chiba-port",
+    "field": "opened",
+    "old": null,
+    "new": 1991,
+    "wiki": "Chiba Port Arena"
+  },
+  {
+    "arena": "b1-toyota-tokyo",
+    "field": "opened",
+    "old": null,
+    "new": 2025,
+    "wiki": "Toyota Arena Tokyo"
+  },
+  {
+    "arena": "b1-ota",
+    "field": "opened",
+    "old": null,
+    "new": 2012,
+    "wiki": "Ota City General Gymnasium"
+  },
+  {
+    "arena": "b1-mito",
+    "field": "opened",
+    "old": null,
+    "new": 2019,
+    "wiki": "Adastria Mito Arena"
+  },
+  {
+    "arena": "b1-todoroki",
+    "field": "opened",
+    "old": null,
+    "new": 1995,
+    "wiki": "Kawasaki Todoroki Arena"
+  },
+  {
+    "arena": "b1-kitayell",
+    "field": "opened",
+    "old": null,
+    "new": 1999,
+    "wiki": "Hokkai Kitayell"
+  },
+  {
+    "arena": "b1-xebio",
+    "field": "opened",
+    "old": null,
+    "new": 2012,
+    "wiki": "Xebio Arena Sendai"
+  },
+  {
+    "arena": "b1-toyama",
+    "field": "opened",
+    "old": null,
+    "new": 1999,
+    "wiki": "Toyama City Gymnasium"
+  },
+  {
+    "arena": "b1-toyama",
+    "field": "capacity",
+    "old": 5006,
+    "new": 4650,
+    "wiki": "Toyama City Gymnasium"
+  },
+  {
+    "arena": "b1-brex",
+    "field": "opened",
+    "old": null,
+    "new": 1979,
+    "wiki": "Brex Arena Utsunomiya"
+  },
+  {
+    "arena": "b1-yokohama",
+    "field": "opened",
+    "old": null,
+    "new": 1998,
+    "wiki": "Yokohama International Swimming Pool"
+  },
+  {
+    "arena": "b1-yokohama",
+    "field": "capacity",
+    "old": 5000,
+    "new": 4000,
+    "wiki": "Yokohama International Swimming Pool"
+  },
+  {
+    "arena": "b1-hiroshima",
+    "field": "opened",
+    "old": null,
+    "new": 1985,
+    "wiki": "Hiroshima Sun Plaza"
+  },
+  {
+    "arena": "b1-kobe",
+    "field": "opened",
+    "old": null,
+    "new": 1984,
+    "wiki": "Kobe World Memorial Hall"
+  },
+  {
+    "arena": "b1-kobe",
+    "field": "capacity",
+    "old": 10168,
+    "new": 8000,
+    "wiki": "Kobe World Memorial Hall"
+  },
+  {
+    "arena": "b1-kyoto",
+    "field": "opened",
+    "old": null,
+    "new": 1963,
+    "wiki": "Kyoto City Gymnasium"
+  },
+  {
+    "arena": "b1-nagoya",
+    "field": "opened",
+    "old": null,
+    "new": 1964,
+    "wiki": "Aichi Prefectural Gymnasium"
+  },
+  {
+    "arena": "b1-nagoya",
+    "field": "capacity",
+    "old": 17000,
+    "new": 7514,
+    "wiki": "Aichi Prefectural Gymnasium"
+  },
+  {
+    "arena": "b1-osaka",
+    "field": "opened",
+    "old": null,
+    "new": 1996,
+    "wiki": "Ookini Arena Maishima"
+  },
+  {
+    "arena": "b1-okinawa",
+    "field": "opened",
+    "old": null,
+    "new": 2021,
+    "wiki": "Okinawa Arena"
+  },
+  {
+    "arena": "b1-okinawa",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2021 capacity=10000",
+    "wiki": "Okinawa Arena"
+  },
+  {
+    "arena": "b1-saga",
+    "field": "opened",
+    "old": null,
+    "new": 2023,
+    "wiki": "Saga Arena"
+  },
+  {
+    "arena": "b1-sanen",
+    "field": "opened",
+    "old": null,
+    "new": 1989,
+    "wiki": "Toyohashi City General Gymnasium"
+  },
+  {
+    "arena": "b1-mikawa",
+    "field": "opened",
+    "old": null,
+    "new": 2007,
+    "wiki": "Wing Arena Kariya"
+  },
+  {
+    "arena": "b1-shimane",
+    "field": "opened",
+    "old": null,
+    "new": 2016,
+    "wiki": "Matsue City General Gymnasium"
+  },
+  {
+    "arena": "b1-shinshu",
+    "field": "opened",
+    "old": null,
+    "new": 1996,
+    "wiki": "White Ring"
+  },
+  {
+    "arena": "kbl-anyang",
+    "field": "opened",
+    "old": null,
+    "new": 2000,
+    "wiki": "Anyang Gymnasium"
+  },
+  {
+    "arena": "kbl-sajik",
+    "field": "opened",
+    "old": null,
+    "new": 1985,
+    "wiki": "Busan Sajik Gymnasium"
+  },
+  {
+    "arena": "kbl-changwon",
+    "field": "opened",
+    "old": null,
+    "new": 1996,
+    "wiki": "Changwon Gymnasium"
+  },
+  {
+    "arena": "kbl-goyang",
+    "field": "opened",
+    "old": null,
+    "new": 2011,
+    "wiki": "Goyang Gymnasium"
+  },
+  {
+    "arena": "kbl-jamsil",
+    "field": "opened",
+    "old": null,
+    "new": 1976,
+    "wiki": "Jamsil Students' Gymnasium"
+  },
+  {
+    "arena": "kbl-jamsil",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=1976 capacity=5400",
+    "wiki": "Jamsil Students' Gymnasium"
+  },
+  {
+    "arena": "kbl-suwon",
+    "field": "opened",
+    "old": null,
+    "new": 1984,
+    "wiki": "Suwon KT Sonicboom Arena"
+  },
+  {
+    "arena": "kbl-suwon",
+    "field": "capacity",
+    "old": 3660,
+    "new": 5145,
+    "wiki": "Suwon KT Sonicboom Arena"
+  },
+  {
+    "arena": "kbl-ulsan",
+    "field": "opened",
+    "old": null,
+    "new": 2001,
+    "wiki": "Dongchun Gymnasium"
+  },
+  {
+    "arena": "kbl-ulsan",
+    "field": "capacity",
+    "old": 5831,
+    "new": 5535,
+    "wiki": "Dongchun Gymnasium"
+  },
+  {
+    "arena": "kbl-wonju",
+    "field": "opened",
+    "old": null,
+    "new": 2013,
+    "wiki": "Wonju Gymnasium"
+  },
+  {
+    "arena": "cba-wukesong",
+    "field": "opened",
+    "old": null,
+    "new": 2008,
+    "wiki": "Wukesong Arena"
+  },
+  {
+    "arena": "cba-wukesong",
+    "field": "capacity",
+    "old": 14000,
+    "new": 18000,
+    "wiki": "Wukesong Arena"
+  },
+  {
+    "arena": "cba-wukesong",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2008 capacity=18000",
+    "wiki": "Wukesong Arena"
+  },
+  {
+    "arena": "cba-national",
+    "field": "opened",
+    "old": null,
+    "new": 2008,
+    "wiki": "Beijing Olympic Sports Center Gymnasium"
+  },
+  {
+    "arena": "cba-changchun",
+    "field": "opened",
+    "old": null,
+    "new": 1957,
+    "wiki": "Changchun Gymnasium"
+  },
+  {
+    "arena": "cba-changchun",
+    "field": "capacity",
+    "old": 8000,
+    "new": 4299,
+    "wiki": "Changchun Gymnasium"
+  },
+  {
+    "arena": "cba-liaoning",
+    "field": "opened",
+    "old": null,
+    "new": 2007,
+    "wiki": "Liaoning Gymnasium"
+  },
+  {
+    "arena": "cba-guoxin",
+    "field": "opened",
+    "old": null,
+    "new": 2009,
+    "wiki": "Guoxin Gymnasium"
+  },
+  {
+    "arena": "cba-guoxin",
+    "field": "capacity",
+    "old": 10000,
+    "new": 12500,
+    "wiki": "Guoxin Gymnasium"
+  },
+  {
+    "arena": "cba-shandong",
+    "field": "opened",
+    "old": null,
+    "new": 1979,
+    "wiki": "Shandong Arena"
+  },
+  {
+    "arena": "cba-shandong",
+    "field": "capacity",
+    "old": 12000,
+    "new": 8800,
+    "wiki": "Shandong Arena"
+  },
+  {
+    "arena": "cba-shanxi",
+    "field": "opened",
+    "old": null,
+    "new": 2011,
+    "wiki": "Shanxi Sports Centre Gymnasium"
+  },
+  {
+    "arena": "cba-jinqiang",
+    "field": "opened",
+    "old": null,
+    "new": 2023,
+    "wiki": "Jinqiang International Event Center"
+  },
+  {
+    "arena": "cba-jinqiang",
+    "field": "capacity",
+    "old": 18000,
+    "new": 15000,
+    "wiki": "Jinqiang International Event Center"
+  },
+  {
+    "arena": "cba-tianjin",
+    "field": "opened",
+    "old": null,
+    "new": 1995,
+    "wiki": "Tianjin Arena"
+  },
+  {
+    "arena": "cba-zuchang",
+    "field": "opened",
+    "old": null,
+    "new": 2002,
+    "wiki": "Zuchang Gymnasium"
+  },
+  {
+    "arena": "cba-dongguan",
+    "field": "opened",
+    "old": null,
+    "new": 2014,
+    "wiki": "Bank of Dongguan Basketball Center"
+  },
+  {
+    "arena": "cba-suzhou",
+    "field": "opened",
+    "old": null,
+    "new": 2018,
+    "wiki": "Suzhou Sports Center Gymnasium"
+  },
+  {
+    "arena": "cba-ningbo",
+    "field": "opened",
+    "old": null,
+    "new": 1994,
+    "wiki": "Youngor Arena"
+  },
+  {
+    "arena": "cba-ningbo",
+    "field": "capacity",
+    "old": 8000,
+    "new": 5000,
+    "wiki": "Youngor Arena"
+  },
+  {
+    "arena": "cba-shanghai",
+    "field": "opened",
+    "old": null,
+    "new": 1976,
+    "wiki": "Shanghai Indoor Stadium"
+  },
+  {
+    "arena": "cba-shanghai",
+    "field": "capacity",
+    "old": 13000,
+    "new": 10000,
+    "wiki": "Shanghai Indoor Stadium"
+  },
+  {
+    "arena": "cba-shenzhen",
+    "field": "opened",
+    "old": null,
+    "new": 2011,
+    "wiki": "Shenzhen Gymnasium"
+  },
+  {
+    "arena": "cba-hangzhou",
+    "field": "opened",
+    "old": null,
+    "new": 1966,
+    "wiki": "Hangzhou Gymnasium"
+  },
+  {
+    "arena": "cba-hangzhou",
+    "field": "capacity",
+    "old": 8000,
+    "new": 5136,
+    "wiki": "Hangzhou Gymnasium"
+  },
+  {
+    "arena": "el-bdc",
+    "field": "opened",
+    "old": null,
+    "new": 2024,
+    "wiki": "Basketball Development Center"
+  },
+  {
+    "arena": "el-unipol",
+    "field": "opened",
+    "old": null,
+    "new": 1990,
+    "wiki": "Unipol Forum"
+  },
+  {
+    "arena": "el-palau",
+    "field": "opened",
+    "old": null,
+    "new": 1971,
+    "wiki": "Palau Blaugrana"
+  },
+  {
+    "arena": "el-sap",
+    "field": "opened",
+    "old": null,
+    "new": 2024,
+    "wiki": "SAP Garden"
+  },
+  {
+    "arena": "el-sap",
+    "field": "capacity",
+    "old": 11500,
+    "new": 12500,
+    "wiki": "SAP Garden"
+  },
+  {
+    "arena": "el-sap",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2024 capacity=12500",
+    "wiki": "SAP Garden"
+  },
+  {
+    "arena": "el-belgrade",
+    "field": "opened",
+    "old": null,
+    "new": 2004,
+    "wiki": "Belgrade Arena"
+  },
+  {
+    "arena": "el-coca",
+    "field": "opened",
+    "old": null,
+    "new": 2019,
+    "wiki": "Coca-Cola Arena"
+  },
+  {
+    "arena": "el-ulker",
+    "field": "opened",
+    "old": null,
+    "new": 2012,
+    "wiki": "Ülker Sports and Event Hall"
+  },
+  {
+    "arena": "el-ulker",
+    "field": "capacity",
+    "old": 13000,
+    "new": 13800,
+    "wiki": "Ülker Sports and Event Hall"
+  },
+  {
+    "arena": "el-menora",
+    "field": "opened",
+    "old": null,
+    "new": 1963,
+    "wiki": "Menora Mivtachim Arena"
+  },
+  {
+    "arena": "el-buesa",
+    "field": "opened",
+    "old": null,
+    "new": 1991,
+    "wiki": "Buesa Arena"
+  },
+  {
+    "arena": "el-buesa",
+    "field": "capacity",
+    "old": 15431,
+    "new": 15716,
+    "wiki": "Buesa Arena"
+  },
+  {
+    "arena": "el-ldlc",
+    "field": "opened",
+    "old": null,
+    "new": 2023,
+    "wiki": "LDLC Arena"
+  },
+  {
+    "arena": "el-ldlc",
+    "field": "capacity",
+    "old": 12523,
+    "new": 16000,
+    "wiki": "LDLC Arena"
+  },
+  {
+    "arena": "el-sef",
+    "field": "opened",
+    "old": null,
+    "new": 1985,
+    "wiki": "Peace and Friendship Stadium"
+  },
+  {
+    "arena": "el-sef",
+    "field": "capacity",
+    "old": 12300,
+    "new": 11554,
+    "wiki": "Peace and Friendship Stadium"
+  },
+  {
+    "arena": "el-oaka",
+    "field": "opened",
+    "old": null,
+    "new": 1995,
+    "wiki": "Telekom Center Athens"
+  },
+  {
+    "arena": "el-oaka",
+    "field": "capacity",
+    "old": 19250,
+    "new": 17600,
+    "wiki": "Telekom Center Athens"
+  },
+  {
+    "arena": "el-oaka",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=1995 capacity=17600",
+    "wiki": "Telekom Center Athens"
+  },
+  {
+    "arena": "el-adidas",
+    "field": "opened",
+    "old": null,
+    "new": 2024,
+    "wiki": "Adidas Arena"
+  },
+  {
+    "arena": "el-adidas",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2024 capacity=8000",
+    "wiki": "Adidas Arena"
+  },
+  {
+    "arena": "el-movistar",
+    "field": "opened",
+    "old": null,
+    "new": 2005,
+    "wiki": "WiZink Center"
+  },
+  {
+    "arena": "el-movistar",
+    "field": "capacity",
+    "old": 15000,
+    "new": 17453,
+    "wiki": "WiZink Center"
+  },
+  {
+    "arena": "el-movistar",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2005 capacity=17453",
+    "wiki": "WiZink Center"
+  },
+  {
+    "arena": "el-roig",
+    "field": "opened",
+    "old": null,
+    "new": 2025,
+    "wiki": "Roig Arena"
+  },
+  {
+    "arena": "el-roig",
+    "field": "capacity",
+    "old": 15600,
+    "new": 20000,
+    "wiki": "Roig Arena"
+  },
+  {
+    "arena": "el-unipol-hall",
+    "field": "opened",
+    "old": null,
+    "new": 2026,
+    "wiki": "Unipol Hall"
+  },
+  {
+    "arena": "el-unipol-hall",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=2026 capacity=11000",
+    "wiki": "Unipol Hall"
+  },
+  {
+    "arena": "el-zalgiris-arena",
+    "field": "opened",
+    "old": null,
+    "new": 2011,
+    "wiki": "Žalgirio Arena"
+  },
+  {
+    "arena": "el-zalgiris-arena",
+    "field": "capacity",
+    "old": 15415,
+    "new": 15688,
+    "wiki": "Žalgirio Arena"
+  },
+  {
+    "arena": "nbl-adelaide",
+    "field": "opened",
+    "old": null,
+    "new": 1991,
+    "wiki": "Adelaide Entertainment Centre"
+  },
+  {
+    "arena": "nbl-adelaide",
+    "field": "capacity",
+    "old": 10000,
+    "new": 12000,
+    "wiki": "Adelaide Entertainment Centre"
+  },
+  {
+    "arena": "nbl-brisbane",
+    "field": "opened",
+    "old": null,
+    "new": 1986,
+    "wiki": "Brisbane Entertainment Centre"
+  },
+  {
+    "arena": "nbl-brisbane",
+    "field": "capacity",
+    "old": 10500,
+    "new": 14500,
+    "wiki": "Brisbane Entertainment Centre"
+  },
+  {
+    "arena": "nbl-cairns",
+    "field": "opened",
+    "old": null,
+    "new": 1996,
+    "wiki": "Cairns Convention Centre"
+  },
+  {
+    "arena": "nbl-wollongong",
+    "field": "opened",
+    "old": null,
+    "new": 1998,
+    "wiki": "Wollongong Entertainment Centre"
+  },
+  {
+    "arena": "nbl-john",
+    "field": "opened",
+    "old": null,
+    "new": 2000,
+    "wiki": "John Cain Arena"
+  },
+  {
+    "arena": "nbl-auckland",
+    "field": "opened",
+    "old": null,
+    "new": 2009,
+    "wiki": "Auckland City Arena"
+  },
+  {
+    "arena": "nbl-auckland",
+    "field": "capacity",
+    "old": 9740,
+    "new": 9000,
+    "wiki": "Auckland City Arena"
+  },
+  {
+    "arena": "nbl-perth",
+    "field": "opened",
+    "old": null,
+    "new": 2012,
+    "wiki": "RAC Arena"
+  },
+  {
+    "arena": "nbl-sydney",
+    "field": "opened",
+    "old": null,
+    "new": 1999,
+    "wiki": "Sydney SuperDome"
+  },
+  {
+    "arena": "nbl-sydney",
+    "field": "capacity",
+    "old": 18000,
+    "new": 21000,
+    "wiki": "Sydney SuperDome"
+  },
+  {
+    "arena": "nbl-sydney",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=1999 capacity=21000",
+    "wiki": "Sydney SuperDome"
+  },
+  {
+    "arena": "nbl-hobart",
+    "field": "opened",
+    "old": null,
+    "new": 1989,
+    "wiki": "Derwent Entertainment Centre"
+  },
+  {
+    "arena": "nbl-hobart",
+    "field": "capacity",
+    "old": 4340,
+    "new": 7500,
+    "wiki": "Derwent Entertainment Centre"
+  },
+  {
+    "arena": "pba-araneta",
+    "field": "capacity",
+    "old": 25000,
+    "new": 22000,
+    "wiki": "Smart Araneta Coliseum"
+  },
+  {
+    "arena": "pba-araneta",
+    "field": "intro",
+    "old": "scrubbed opening-year or capacity mismatch",
+    "new": "opened=1960 capacity=22000",
+    "wiki": "Smart Araneta Coliseum"
+  },
+  {
+    "arena": "pba-moa",
+    "field": "capacity",
+    "old": 20000,
+    "new": 18000,
+    "wiki": "Mall of Asia Arena"
+  },
+  {
+    "arena": "pba-philsports",
+    "field": "opened",
+    "old": 1980,
+    "new": 1985,
+    "wiki": "PhilSports Arena"
+  },
+  {
+    "arena": "pba-philsports",
+    "field": "capacity",
+    "old": 25000,
+    "new": 10000,
+    "wiki": "PhilSports Arena"
+  },
+  {
+    "arena": "pba-ynares",
+    "field": "opened",
+    "old": 2001,
+    "new": 2000,
+    "wiki": "Ynares Center"
+  },
+  {
+    "arena": "pba-ynares",
+    "field": "capacity",
+    "old": 16000,
+    "new": 12000,
+    "wiki": "Ynares Center"
+  }
+]

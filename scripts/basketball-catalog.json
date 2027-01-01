@@ -251,7 +251,7 @@
       "id": "tpbl-lioneers",
       "league": "TPBL",
       "name": "Hsinchu Toplus Lioneers",
-      "nameZh": "新竹御嶿攻城獅",
+      "nameZh": "新竹御嵿攻城獅",
       "stadiumId": "tpbl-hsinchu"
     },
     {
@@ -1760,7 +1760,7 @@
       "surface": "hardwood",
       "roof": "indoor",
       "introEn": "Hsinchu County Stadium is the home arena of the Hsinchu Toplus Lioneers in the Taiwan Professional Basketball League.",
-      "introZh": "新竹縣體育館是 TPBL 新竹御嶿攻城獅的主場。",
+      "introZh": "新竹縣體育館是 TPBL 新竹御嵿攻城獅 的主場。",
       "secondary": false,
       "sharedVenue": false,
       "noteEn": "",
@@ -1778,7 +1778,7 @@
       "city": "Kaohsiung",
       "cityZh": "高雄",
       "country": "TW",
-      "opened": 1999,
+      "opened": 2008,
       "capacity": 15000,
       "surface": "hardwood",
       "roof": "indoor",
