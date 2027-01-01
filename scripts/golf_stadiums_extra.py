@@ -526,8 +526,8 @@ STADIUMS_EXTRA = {
         "country": "JP",
         "lat": 36.433,
         "lng": 140.477,
-        "opened": 1975,
-        "eventHereSince": 2021,
+        "opened": 2002,
+        "eventHereSince": 2016,
         "par": 72,
         "lengthYards": 6540,
         "lengthNoteEn": "2027 LPGA Japan event setup",
@@ -535,12 +535,12 @@ STADIUMS_EXTRA = {
         "designer": "Taiheiyo Club",
         "designerZh": "太平洋俱樂部",
         "introEn": (
-            "Taiheiyo Club's Minori Course in Ibaraki hosts the LPGA's autumn stop in Japan. "
-            "Tree-lined fairways and precise greens make it a popular Tour venue each November."
+            "Taiheiyo Club Minori Course in Omitama, Ibaraki, hosts the LPGA's Japan championship. "
+            "The 2027 event is scheduled November 4-7 at this tree-lined parkland layout."
         ),
         "introZh": (
-            "茨城縣太平洋俱樂部美野里球場承辦 LPGA 秋季日本站。"
-            "樹影球道與精準果嶺使它成為十一月常客。"
+            "茨城縣小美玉市太平洋俱樂部美野里球場承辦 LPGA 日本錦標賽。"
+            "二〇二七年賽事定於十一月四至七日在這座樹蔭公園式球場舉行。"
         ),
         "wiki": "Taiheiyo Club",
         "sourceUrl": "https://en.wikipedia.org/wiki/Taiheiyo_Club",

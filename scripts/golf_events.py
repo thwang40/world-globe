@@ -342,7 +342,7 @@ EVENTS = [
         "BMW Ladies Championship",
         "BMW女子錦標賽",
         "golf-crs-korea-venue-tbc",
-        "2027-10-11",
+        "2027-10-14",
         "2027-10-17",
         # Venue TBC: dates per LPGA; pin is placeholder until host course is named
     ),
@@ -353,7 +353,7 @@ EVENTS = [
         "TOTO Japan Classic",
         "TOTO日本經典賽",
         "golf-crs-taiheiyo-minori",
-        "2027-11-01",
+        "2027-11-04",
         "2027-11-07",
     ),
     _e(
@@ -363,7 +363,7 @@ EVENTS = [
         "CME Group Tour Championship",
         "CME巡迴錦標賽",
         "golf-crs-tiburon",
-        "2027-11-15",
+        "2027-11-18",
         "2027-11-21",
     ),
 ]
