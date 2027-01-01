@@ -32,7 +32,7 @@
   "sections": {
     "history": {
       "en": "Anderlecht put up a ground with a single wooden stand beside what became Astrid Park, and in 1918 it was named the Émile Versé Stadium after the club’s first president.",
-      "zh": "安德萊赫特在今阿斯特裡德公園旁建起僅有一座木看臺的球場，1918年以首任會長 Émile Versé 命名。"
+      "zh": "孔斯坦範登斯托克球場——安德萊赫特在今阿斯特裡德公園旁建起僅有一座木看臺的球場，1918年以首任會長 Émile Versé 命名。"
     },
     "architecture": {
       "en": "The rebuilt stadium was inaugurated with a gala against Barcelona, and in 1992 the club won an International Olympic Committee award for sports architecture.",
@@ -50,5 +50,9 @@
       "en": "The stadium is at 2 avenue Théo Verbeeck in Anderlecht, Brussels. Visiting fans face station restrictions on Champions League nights.",
       "zh": "球場位於布魯塞爾安德萊赫特區 Théo Verbeeck 大道2號，歐冠比賽日客隊球迷有指定車站限制。"
     }
-  }
+  },
+  "nameZh": "孔斯坦範登斯托克球場",
+  "nameZhAliases": [
+    "孔斯坦範登斯托克"
+  ]
 }

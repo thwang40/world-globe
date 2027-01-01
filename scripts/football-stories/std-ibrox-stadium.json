@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Renowned architect Archibald Leitch designed Ibrox, and its main stand, now a listed building, dates from 1928. After the 1997 renovations the ground took the name Ibrox Stadium.",
-      "zh": "名建築師 Archibald Leitch 設計，主看臺可追溯至1928年，現為受保護建築；1997年整修完成後定名 Ibrox。"
+      "zh": "埃布羅克斯球場——名建築師 Archibald Leitch 設計，主看臺可追溯至1928年，現為受保護建築；1997年整修完成後定名 Ibrox。"
     },
     "architecture": {
       "en": "Major rebuilding between 1978 and 1981 by the Miller Partnership, and again in 1990–91, replaced the vast earth terraces with an all-seated ground.",
@@ -54,5 +54,9 @@
       "en": "The stadium is on the south side of the Clyde in the Ibrox area of Glasgow, near Copland Road subway station.",
       "zh": "球場位於格拉斯哥克萊德河南岸的 Ibrox 區，鄰近 Copland Road 地鐵站。"
     }
-  }
+  },
+  "nameZh": "埃布羅克斯球場",
+  "nameZhAliases": [
+    "埃布羅克斯"
+  ]
 }

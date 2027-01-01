@@ -58,5 +58,9 @@
       "en": "The Weserstadion lies on the north bank of the Weser among green parks, about 2.5 kilometres from the city centre. It is close enough to walk from town along the river.",
       "zh": "球場坐落威悉河北岸、綠地環繞，距市中心約2.5公里，天氣好時可沿河岸步行前往。"
     }
-  }
+  },
+  "nameZh": "威悉體育場",
+  "nameZhAliases": [
+    "威悉"
+  ]
 }

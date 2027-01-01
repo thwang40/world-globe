@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-america-first-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/America_First_Field"
+  ],
+  "claims": [
+    {
+      "text": "America First Field (https://en.wikipedia.org/wiki/America_First_Field)",
+      "url": "https://en.wikipedia.org/wiki/America_First_Field"
+    },
+    {
+      "text": "Opened 2008",
+      "url": "https://en.wikipedia.org/wiki/America_First_Field"
+    },
+    {
+      "text": "Capacity 20213",
+      "url": "https://en.wikipedia.org/wiki/America_First_Field"
+    },
+    {
+      "text": "Home: Real Salt Lake",
+      "url": "https://en.wikipedia.org/wiki/America_First_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "America First Field opened in 2008 in Sandy.",
+      "zh": "美國第一球場於2008年在桑迪啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,213席。"
+    },
+    "architecture": {
+      "en": "America First Field lists about 20,213 seats for football.",
+      "zh": "美國第一球場設有足球用草皮與環繞看台，登錄容量約20,213席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "America First Field hosts MLS fixtures per the league schedule.",
+      "zh": "美國第一球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Real Salt Lake list America First Field as a home venue in the MLS.",
+      "zh": "皇家鹽湖城在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Sandy.",
+      "zh": "球場位於桑迪，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "美國第一球場",
+  "nameZhAliases": [
+    "美國第一"
+  ]
+}

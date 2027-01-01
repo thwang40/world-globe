@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Built between 2005 and 2008 to replace the Hermann-Löns-Stadion, the ground has been known as paragon arena, Energieteam Arena and Benteler-Arena. The Home Deluxe naming deal dates from 2022.",
-      "zh": "球場於2005至2008年間興建，取代 Hermann-Löns 球場，歷經 paragon arena、Energieteam Arena、Benteler-Arena 等名稱；Home Deluxe 冠名始於2022年。"
+      "zh": "豪華家競技場於2005至2008年間興建，取代 Hermann-Löns 球場，歷經 paragon arena、Energieteam Arena、Benteler-Arena 等名稱；Home Deluxe 冠名始於2022年。"
     },
     "architecture": {
       "en": "It is a multi-use stadium built for SC Paderborn. European rules on advertising mean it is listed as SC Paderborn 07 Arena in continental competition.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in Paderborn in North Rhine-Westphalia. Its modest size makes it easy to get around, though popular fixtures still fill it.",
       "zh": "球場位於北萊茵－西發利亞邦的帕德博恩，規模適中、動線單純，但熱門比賽仍常座無虛席。"
     }
-  }
+  },
+  "nameZh": "豪華家競技場",
+  "nameZhAliases": [
+    "豪華家"
+  ]
 }

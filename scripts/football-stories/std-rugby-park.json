@@ -32,7 +32,7 @@
   "sections": {
     "history": {
       "en": "Kilmarnock moved to Dundonald Road in 1877, and the present Rugby Park opened in 1899 on former recreation and farming ground.",
-      "zh": "基爾馬諾克1877年落腳 Dundonald Road，現今的 Rugby Park 於1899年在休閒與農地上啟用。"
+      "zh": "橄欖球公園球場——基爾馬諾克1877年落腳 Dundonald Road，現今的 Rugby Park 於1899年在休閒與農地上啟用。"
     },
     "architecture": {
       "en": "A major redevelopment in 1994–95 made it all-seated. In August 2010 the West Stand was renamed for Frank Beattie, captain of the 1965 champions.",
@@ -50,5 +50,9 @@
       "en": "The stadium is in the town of Kilmarnock in Ayrshire, south-west of Glasgow.",
       "zh": "球場位於格拉斯哥西南方艾爾郡的基爾馬諾克鎮，前往時請以該鎮為目的地。"
     }
-  }
+  },
+  "nameZh": "橄欖球公園球場",
+  "nameZhAliases": [
+    "橄欖球公園"
+  ]
 }

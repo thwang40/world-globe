@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Heerenveen named their stadium after Abe Lenstra, born in the town in 1920 and generally considered the club’s greatest player. He joined at fifteen and died in 1985.",
-      "zh": "海倫芬以1920年生於本鎮、公認隊史最偉大球員的阿貝·倫斯特拉命名球場；他15歲加盟，1985年辭世。"
+      "zh": "阿貝倫斯特拉體育場——海倫芬以1920年生於本鎮、公認隊史最偉大球員的阿貝·倫斯特拉命名球場；他15歲加盟，1985年辭世。"
     },
     "architecture": {
       "en": "The club planned its first expansion in 2002 as results improved. A further enlargement to 44,000 was tied to the joint Belgian–Dutch bid for the 2018 World Cup.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in Heerenveen, in the province of Friesland. It is a short, simple visit compared with big-city grounds.",
       "zh": "球場位於弗里斯蘭省的海倫芬，相較大城市球場，觀賽行程單純輕鬆。"
     }
-  }
+  },
+  "nameZh": "阿貝倫斯特拉體育場",
+  "nameZhAliases": [
+    "阿貝倫斯特拉"
+  ]
 }

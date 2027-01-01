@@ -37,7 +37,7 @@
   "sections": {
     "history": {
       "en": "Announced in April 2011 and begun in August 2013, the stadium took more than 1,400 days to build after design changes and a roofing contractor’s bankruptcy.",
-      "zh": "2011年4月公布、2013年8月動工，因修改設計與屋頂承包商破產，工期超過1,400天。"
+      "zh": "Samsun 19 May Stadium——2011年4月公布、2013年8月動工，因修改設計與屋頂承包商破產，工期超過1,400天。"
     },
     "architecture": {
       "en": "The smart multi-purpose ground in Tekkeköy replaced the old 19 May Stadium in Canik, demolished in 2018. A 2023 earthquake far to the south caused minor damage.",
@@ -55,5 +55,6 @@
       "en": "The stadium is in the Tekkeköy district east of central Samsun on the Black Sea coast. Check local transport.",
       "zh": "球場位於黑海沿岸薩姆松市中心以東的 Tekkeköy 區，請先查詢市內交通。"
     }
-  }
+  },
+  "nameZh": "Samsun 19 May Stadium"
 }

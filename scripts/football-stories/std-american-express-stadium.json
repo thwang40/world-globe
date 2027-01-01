@@ -48,7 +48,7 @@
   "sections": {
     "history": {
       "en": "Developers handed the stadium over to Brighton & Hove Albion on 31 May 2011. The first competitive match was a Sussex Senior Cup final against Eastbourne Borough on 16 July that year.",
-      "zh": "2011年5月31日，開發商將球場交付布萊頓。首場正式比賽是同年7月16日的薩塞克斯高級盃決賽，對手為 Eastbourne Borough。"
+      "zh": "法爾馬球場——2011年5月31日，開發商將球場交付布萊頓。首場正式比賽是同年7月16日的薩塞克斯高級盃決賽，對手為 Eastbourne Borough。"
     },
     "architecture": {
       "en": "Often called the Amex or Falmer Stadium, it was designed to accommodate other sports and events as well as football. It ranks among the largest stadiums in South East England.",
@@ -66,5 +66,9 @@
       "en": "Falmer railway station, on the East Coastway Line, lies right next to the stadium. Taking the train from Brighton avoids the hunt for parking on the edge of the city.",
       "zh": "位於 East Coastway 鐵路線上的 Falmer 車站就在球場旁。從布萊頓搭火車前往，可省去在市郊尋找停車位的麻煩。"
     }
-  }
+  },
+  "nameZh": "法爾馬球場",
+  "nameZhAliases": [
+    "法爾馬"
+  ]
 }

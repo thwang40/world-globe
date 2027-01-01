@@ -58,5 +58,10 @@
       "en": "The stadium lies in Saint-Isidore near the Var river, well west of the seafront. Allow extra time to get out from the city centre.",
       "zh": "球場位於 Var 河附近的 Saint-Isidore 區，離海濱市中心有段距離，請預留交通時間。"
     }
-  }
+  },
+  "nameZh": "安聯裡維耶拉球場",
+  "nameZhAliases": [
+    "安聯裡維耶拉",
+    "安聯裡維耶拉取代舊"
+  ]
 }

@@ -48,7 +48,7 @@
   "sections": {
     "history": {
       "en": "The land beside the Thames was once a royal hunting lodge, and the original cottage was built in 1780 by William Craven, the sixth Baron Craven. Fulham have played here since 1896.",
-      "zh": "泰晤士河畔這塊土地昔日是王室狩獵別館所在，原本的「小屋」由第六代克雷文男爵威廉·克雷文於1780年建造。富勒姆自1896年起在此比賽。"
+      "zh": "克拉文農舍球場——泰晤士河畔這塊土地昔日是王室狩獵別館所在，原本的「小屋」由第六代克雷文男爵威廉·克雷文於1780年建造。富勒姆自1896年起在此比賽。"
     },
     "architecture": {
       "en": "The ground sits between the river and Bishop’s Park, and the Johnny Haynes Stand is close to where the original cottage stood. An early wooden seating structure was nicknamed the “rabbit hutch”.",
@@ -66,5 +66,9 @@
       "en": "The nearest Underground station is Putney Bridge, from where fans walk through Bishop’s Park along a route of roughly a mile that they call “The Green Mile”. It is one of the more scenic approaches in English football.",
       "zh": "最近的地鐵站是 Putney Bridge，球迷穿越主教公園步行約1.6公里入場，暱稱這段路為「綠色一哩」，是英格蘭足壇少見的優美進場路線。"
     }
-  }
+  },
+  "nameZh": "克拉文農舍球場",
+  "nameZhAliases": [
+    "克拉文農舍"
+  ]
 }

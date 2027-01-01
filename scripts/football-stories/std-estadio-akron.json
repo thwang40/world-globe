@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-akron",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Akron"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Akron (https://en.wikipedia.org/wiki/Estadio_Akron)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
+    },
+    {
+      "text": "Opened 2010",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
+    },
+    {
+      "text": "Capacity 50850",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
+    },
+    {
+      "text": "Home: Guadalajara",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Akron"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Akron opened in 2010 in Zapopan.",
+      "zh": "阿克倫球場於2010年在薩波潘啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約50,850席。"
+    },
+    "architecture": {
+      "en": "Estadio Akron lists about 50,850 seats for football.",
+      "zh": "阿克倫球場設有足球用草皮與環繞看台，登錄容量約50,850席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Akron hosts Liga MX fixtures per the league schedule.",
+      "zh": "阿克倫球場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Guadalajara list Estadio Akron as a home venue in the Liga MX.",
+      "zh": "瓜達拉哈拉在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Zapopan.",
+      "zh": "球場位於薩波潘，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "阿克倫球場",
+  "nameZhAliases": [
+    "阿克倫"
+  ]
+}

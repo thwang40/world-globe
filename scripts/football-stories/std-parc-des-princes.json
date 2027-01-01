@@ -66,5 +66,9 @@
       "en": "The stadium is in the south-west of Paris within the 16th arrondissement. Follow the stand name on your ticket, as entrances differ between the four sides, and arrive early for security checks.",
       "zh": "球場位於巴黎西南部的16區。四面看臺入口各自分開，請依門票上的看臺名稱前往，並提早抵達以通過安檢。"
     }
-  }
+  },
+  "nameZh": "王子公園體育場",
+  "nameZhAliases": [
+    "王子公園"
+  ]
 }

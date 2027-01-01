@@ -41,7 +41,7 @@
   "sections": {
     "history": {
       "en": "The stadium opened with a friendly between Çaykur Rizespor and Fenerbahçe on 12 August 2009, replacing Rize Atatürk Stadium. It was renamed Çaykur Didi Stadium in 2015.",
-      "zh": "球場2009年8月12日以對費倫巴治的友誼賽啟用，取代舊 Atatürk 球場；2015年改稱 Çaykur Didi。"
+      "zh": "Rize City Stadium2009年8月12日以對費倫巴治的友誼賽啟用，取代舊 Atatürk 球場；2015年改稱 Çaykur Didi。"
     },
     "architecture": {
       "en": "The design blends modern lines with local and traditional architecture, on a footprint of nearly 20,000 square metres.",
@@ -59,5 +59,6 @@
       "en": "The stadium is in Rize on the eastern Black Sea coast, a region known for tea. Pack for rain.",
       "zh": "球場位於黑海東岸以茶葉聞名的 Rize，當地多雨，建議攜帶雨具。"
     }
-  }
+  },
+  "nameZh": "Rize City Stadium"
 }

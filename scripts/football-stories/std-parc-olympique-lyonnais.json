@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Jean-Michel Aulas announced plans in 2008 for a new stadium in Décines-Charpieu. Olympique Lyonnais moved there from the Stade de Gerland in January 2016, and it carries the Groupama sponsorship name.",
-      "zh": "2008年奧拉斯宣布在 Décines-Charpieu 興建新球場；里昂於2016年1月自 Gerland 球場遷入，現以 Groupama 冠名。"
+      "zh": "奧林匹克里昂體育場——2008年奧拉斯宣布在 Décines-Charpieu 興建新球場；里昂於2016年1月自 Gerland 球場遷入，現以 Groupama 冠名。"
     },
     "architecture": {
       "en": "The project, first called OL Land, was planned on 50 hectares in the suburbs. The finished stadium is the third largest in France.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in Décines-Charpieu in the Lyon metropolis, outside the city centre. Check the matchday shuttle and tram arrangements.",
       "zh": "球場位於里昂都會區的 Décines-Charpieu，不在市中心；出發前請查詢比賽日接駁與電車安排。"
     }
-  }
+  },
+  "nameZh": "奧林匹克里昂體育場",
+  "nameZhAliases": [
+    "奧林匹克里昂"
+  ]
 }

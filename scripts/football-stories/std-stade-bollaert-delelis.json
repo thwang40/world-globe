@@ -44,7 +44,7 @@
   "sections": {
     "history": {
       "en": "Construction began in 1931 for a stadium named after Félix Bollaert, a mining-company director keen to support local sport; he died shortly before it was inaugurated. Former mayor André Delelis’s name was added in 2012.",
-      "zh": "球場1931年動工，以熱心地方體育的礦業公司主管 Félix Bollaert 命名，他卻在啟用前不久去世；2012年加入前市長 André Delelis 之名。"
+      "zh": "博拉爾特-德勒利球場1931年動工，以熱心地方體育的礦業公司主管 Félix Bollaert 命名，他卻在啟用前不久去世；2012年加入前市長 André Delelis 之名。"
     },
     "architecture": {
       "en": "It follows the English style of four separate stands. Supporters in the Marek side stand, considered the kop, have traditionally stood during matches.",
@@ -62,5 +62,11 @@
       "en": "The stadium is in Lens in northern France. Big matches draw crowds larger than the town itself, so arrive early.",
       "zh": "球場位於法國北部的朗斯。焦點戰吸引的人潮超過城鎮人口，請提早抵達。"
     }
-  }
+  },
+  "nameZh": "博拉爾特-德勒利球場",
+  "nameZhAliases": [
+    "博拉爾特-德勒利",
+    "博拉爾特",
+    "德勒利球場"
+  ]
 }

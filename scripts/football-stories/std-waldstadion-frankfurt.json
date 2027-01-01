@@ -58,5 +58,10 @@
       "en": "The arena has its own national rail station, Frankfurt Stadion, which makes travelling by train from the city straightforward.",
       "zh": "球場有專屬的鐵路車站 Frankfurt Stadion，直接銜接全國鐵路網，從市區搭火車前往相當方便。"
     }
-  }
+  },
+  "nameZh": "德意志銀行公園",
+  "nameZhAliases": [
+    "德意志銀行",
+    "現名德意志銀行公園"
+  ]
 }

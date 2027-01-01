@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-estadio-diego-armando-maradona",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Diego Armando Maradona (https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "Opened 1940",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "Capacity 24000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
+    },
+    {
+      "text": "Home: Argentinos Juniors",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Diego Armando Maradona opened in 1940 in Buenos Aires.",
+      "zh": "Estadio Diego Armando Maradona於1940年在布宜諾斯艾利斯啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約24,000席。"
+    },
+    "architecture": {
+      "en": "Estadio Diego Armando Maradona lists about 24,000 seats for football.",
+      "zh": "Estadio Diego Armando Maradona設有足球用草皮與環繞看台，登錄容量約24,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Diego Armando Maradona hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Diego Armando Maradona依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Argentinos Juniors list Estadio Diego Armando Maradona as a home venue in the Liga Profesional.",
+      "zh": "阿根廷青年人在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Buenos Aires.",
+      "zh": "球場位於布宜諾斯艾利斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Estadio Diego Armando Maradona"
+}

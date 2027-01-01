@@ -54,5 +54,10 @@
       "en": "The ground is in the Saragozza district, about 3.5 kilometres from the centre of Bologna, reachable by a manageable trip from the old town.",
       "zh": "球場位於 Saragozza 區，距博洛尼亞市中心約3.5公里，從老城區出發路程不算遠。"
     }
-  }
+  },
+  "nameZh": "雷納託·達爾阿拉球場",
+  "nameZhAliases": [
+    "雷納託·達爾阿拉",
+    "達爾阿拉"
+  ]
 }

@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-nemesio-diez-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Nemesio Diez Stadium (https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
+    },
+    {
+      "text": "Opened 1954",
+      "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
+    },
+    {
+      "text": "Capacity 21091",
+      "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
+    },
+    {
+      "text": "Home: Toluca",
+      "url": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Nemesio Diez Stadium opened in 1954 in Toluca.",
+      "zh": "Nemesio Diez Stadium於1954年在託盧卡啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約21,091席。"
+    },
+    "architecture": {
+      "en": "Nemesio Diez Stadium lists about 21,091 seats for football.",
+      "zh": "Nemesio Diez Stadium設有足球用草皮與環繞看台，登錄容量約21,091席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Nemesio Diez Stadium hosts Liga MX fixtures per the league schedule.",
+      "zh": "Nemesio Diez Stadium依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Toluca list Nemesio Diez Stadium as a home venue in the Liga MX.",
+      "zh": "托盧卡在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Toluca.",
+      "zh": "球場位於託盧卡，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Nemesio Diez Stadium"
+}

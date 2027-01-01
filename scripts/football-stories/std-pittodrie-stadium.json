@@ -54,5 +54,11 @@
       "en": "The ground is in the Pittodrie area of Aberdeen, which takes its residential name from the stadium, near the city’s seafront.",
       "zh": "球場位於阿伯丁的 Pittodrie 住宅區，社區名稱正源自球場，鄰近海濱。"
     }
-  }
+  },
+  "nameZh": "皮託德里球場",
+  "nameZhAliases": [
+    "皮託德里",
+    "皮託德里自",
+    "年定名皮託德里球場"
+  ]
 }

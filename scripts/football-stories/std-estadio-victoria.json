@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-estadio-victoria",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Victoria"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Victoria (https://en.wikipedia.org/wiki/Estadio_Victoria)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+    },
+    {
+      "text": "Opened 2003",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+    },
+    {
+      "text": "Capacity 35000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+    },
+    {
+      "text": "Home: Necaxa",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Victoria"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Victoria opened in 2003 in Aguascalientes City.",
+      "zh": "維多利亞運動場 (墨西哥)於2003年在阿瓜斯卡連特斯啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約35,000席。"
+    },
+    "architecture": {
+      "en": "Estadio Victoria lists about 35,000 seats for football.",
+      "zh": "維多利亞運動場 (墨西哥)設有足球用草皮與環繞看台，登錄容量約35,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Victoria hosts Liga MX fixtures per the league schedule.",
+      "zh": "維多利亞運動場 (墨西哥)依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Necaxa list Estadio Victoria as a home venue in the Liga MX.",
+      "zh": "內卡沙在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Aguascalientes City.",
+      "zh": "球場位於阿瓜斯卡連特斯，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "維多利亞運動場 (墨西哥)",
+  "nameZhAliases": [
+    "維多利亞運動場",
+    "墨西哥"
+  ]
+}

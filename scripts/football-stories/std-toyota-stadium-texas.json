@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-toyota-stadium-texas",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+  ],
+  "claims": [
+    {
+      "text": "Toyota Stadium (https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas))",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    },
+    {
+      "text": "Opened 2005",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    },
+    {
+      "text": "Capacity 20500",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    },
+    {
+      "text": "Home: FC Dallas",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Stadium_(Texas)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Toyota Stadium opened in 2005 in Frisco.",
+      "zh": "豐田體育場 (德克薩斯州)於2005年在弗里斯科啟用，是MLS常用比賽場地。公開資料登錄足球容量約20,500席。"
+    },
+    "architecture": {
+      "en": "Toyota Stadium lists about 20,500 seats for football.",
+      "zh": "豐田體育場 (德克薩斯州)設有足球用草皮與環繞看台，登錄容量約20,500席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Toyota Stadium hosts MLS fixtures per the league schedule.",
+      "zh": "豐田體育場 (德克薩斯州)依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "FC Dallas list Toyota Stadium as a home venue in the MLS.",
+      "zh": "達拉斯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Frisco.",
+      "zh": "球場位於弗里斯科，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "豐田體育場 (德克薩斯州)",
+  "nameZhAliases": [
+    "豐田體育場",
+    "德克薩斯州"
+  ]
+}

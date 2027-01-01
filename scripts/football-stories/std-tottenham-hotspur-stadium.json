@@ -48,7 +48,7 @@
   "sections": {
     "history": {
       "en": "Conceived in 2007 and announced in 2008, the stadium was repeatedly revised, and construction did not begin until 2015. It replaced White Hart Lane, whose site it partly covers, and opened on 3 April 2019 ahead of the first Premier League match there.",
-      "zh": "新球場計畫2007年成形、2008年公布，歷經多次修改與爭議，直到2015年才動工。它取代白鹿巷球場並部分覆蓋原址，2019年4月3日舉行啟用儀式後，隨即迎來首場英超比賽。"
+      "zh": "托特納姆熱刺球場——新球場計畫2007年成形、2008年公布，歷經多次修改與爭議，直到2015年才動工。它取代白鹿巷球場並部分覆蓋原址，2019年4月3日舉行啟用儀式後，隨即迎來首場英超比賽。"
     },
     "architecture": {
       "en": "The building’s signature feature is a dividing, retractable playing surface, the first of its kind, which reveals a synthetic turf field for NFL games and concerts. It is the centrepiece of the Northumberland Development Project, a long-term regeneration scheme for Tottenham.",
@@ -66,5 +66,9 @@
       "en": "The ground is on Tottenham High Road in north London, on and around the old White Hart Lane site. Crowds are large for every event, so plan the journey home as well as the journey in.",
       "zh": "球場位於倫敦北部托特納姆大街旁、白鹿巷舊址一帶。各類活動人潮龐大，除了規劃去程，也應事先想好散場後的回程路線。"
     }
-  }
+  },
+  "nameZh": "托特納姆熱刺球場",
+  "nameZhAliases": [
+    "托特納姆熱刺"
+  ]
 }

@@ -28,7 +28,7 @@
   "sections": {
     "history": {
       "en": "Construction in Eryaman began in 2016 as an alternative to the disused 19 May Stadium in central Ankara, and the ground was completed in 2019.",
-      "zh": "球場2016年動工，以取代安卡拉市中心停用的5月19日球場，2019年完工。"
+      "zh": "Eryaman Stadium2016年動工，以取代安卡拉市中心停用的5月19日球場，2019年完工。"
     },
     "architecture": {
       "en": "Its design includes an open car park for 734 vehicles, covered spaces and bays for team buses, serving a new district away from the centre.",
@@ -46,5 +46,6 @@
       "en": "The stadium is in the Eryaman neighbourhood of Etimesgut, on the western side of Ankara.",
       "zh": "球場位於安卡拉西部 Etimesgut 區的 Eryaman 社區，前往請預留時間。"
     }
-  }
+  },
+  "nameZh": "Eryaman Stadium"
 }

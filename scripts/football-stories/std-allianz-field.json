@@ -1,0 +1,51 @@
+{
+  "stadiumId": "std-allianz-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Allianz_Field"
+  ],
+  "claims": [
+    {
+      "text": "Allianz Field (https://en.wikipedia.org/wiki/Allianz_Field)",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Field"
+    },
+    {
+      "text": "Opened 2019",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Field"
+    },
+    {
+      "text": "Capacity 19400",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Field"
+    },
+    {
+      "text": "Home: Minnesota United FC",
+      "url": "https://en.wikipedia.org/wiki/Allianz_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Allianz Field opened in 2019 in Saint Paul.",
+      "zh": "安聯體育場 (美國)於2019年在聖保羅啟用，是MLS常用比賽場地。公開資料登錄足球容量約19,400席。"
+    },
+    "architecture": {
+      "en": "Allianz Field lists about 19,400 seats for football.",
+      "zh": "安聯體育場 (美國)設有足球用草皮與環繞看台，登錄容量約19,400席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Allianz Field hosts MLS fixtures per the league schedule.",
+      "zh": "安聯體育場 (美國)依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Minnesota United FC list Allianz Field as a home venue in the MLS.",
+      "zh": "明尼蘇達聯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Saint Paul.",
+      "zh": "球場位於聖保羅，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "安聯體育場 (美國)",
+  "nameZhAliases": [
+    "安聯體育場",
+    "美國"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-estadio-norberto-tito-tomaghello",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Norberto \"Tito\" Tomaghello (https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
+    },
+    {
+      "text": "Opened 1978",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
+    },
+    {
+      "text": "Capacity 18700",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
+    },
+    {
+      "text": "Home: Defensa y Justicia",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Norberto_\"Tito\"_Tomaghello"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Norberto \"Tito\" Tomaghello opened in 1978 in Florencio Varela.",
+      "zh": "Estadio Norberto \"Tito\" Tomaghello於1978年在弗洛倫西奧·巴雷拉啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約18,700席。"
+    },
+    "architecture": {
+      "en": "Estadio Norberto \"Tito\" Tomaghello lists about 18,700 seats for football.",
+      "zh": "Estadio Norberto \"Tito\" Tomaghello設有足球用草皮與環繞看台，登錄容量約18,700席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Norberto \"Tito\" Tomaghello hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Norberto \"Tito\" Tomaghello依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Defensa y Justicia list Estadio Norberto \"Tito\" Tomaghello as a home venue in the Liga Profesional.",
+      "zh": "防衛與司法在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Florencio Varela.",
+      "zh": "球場位於弗洛倫西奧·巴雷拉，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Estadio Norberto \"Tito\" Tomaghello"
+}

@@ -51,5 +51,10 @@
       "en": "The stadium is in Waregem, near the Gaverbeek stream that gave it a local nickname.",
       "zh": "球場位於瓦勒海姆，鄰近 Gaverbeek 溪，當地也以此溪名暱稱這塊場地。"
     }
-  }
+  },
+  "nameZh": "彩虹體育場",
+  "nameZhAliases": [
+    "彩虹",
+    "彩虹球場"
+  ]
 }

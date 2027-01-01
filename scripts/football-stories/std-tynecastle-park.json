@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Hearts moved to the present Gorgie site in 1886, when tenements replaced their old ground across the road. The terraces were built up with ash from the Haymarket rail yards.",
-      "zh": "哈茨1886年因舊場改建住宅，遷至 Gorgie 路對面現址；早期看臺用 Haymarket 鐵路場的煤渣堆高。"
+      "zh": "泰因河城堡球場——哈茨1886年因舊場改建住宅，遷至 Gorgie 路對面現址；早期看臺用 Haymarket 鐵路場的煤渣堆高。"
     },
     "architecture": {
       "en": "After the Taylor Report, Hearts considered moving out but rebuilt instead, opening the Wheatfield, Roseburn and Gorgie stands from 1994 onwards.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in the Gorgie district in the west of Edinburgh, reachable by bus or a walk from Haymarket.",
       "zh": "球場位於愛丁堡西部的 Gorgie 區，可搭公車或自 Haymarket 步行前往。"
     }
-  }
+  },
+  "nameZh": "泰因河城堡球場",
+  "nameZhAliases": [
+    "泰因河城堡"
+  ]
 }

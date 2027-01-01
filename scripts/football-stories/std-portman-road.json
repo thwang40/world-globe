@@ -62,5 +62,9 @@
       "en": "Portman Road is in Ipswich, Suffolk, and gives the ground its name. Follow the stand and gate details on your ticket, as entrances are spread around the four sides.",
       "zh": "球場位於薩福克郡伊普斯威奇的 Portman Road，球場即以街道命名。四面看臺入口分散，請依門票標示的看臺與閘門入場。"
     }
-  }
+  },
+  "nameZh": "樸文路球場",
+  "nameZhAliases": [
+    "樸文路"
+  ]
 }

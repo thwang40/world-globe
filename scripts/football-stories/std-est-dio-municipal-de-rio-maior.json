@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "The stadium opened in 2003 as part of the Rio Maior sports complex. Rio Maior Sport Clube, successor to UD Rio Maior, is based there.",
-      "zh": "球場2003年啟用，是里奧馬約爾體育園區的一部分；承繼 UD Rio Maior 的新球會以此為基地。"
+      "zh": "里奧馬約爾市立球場2003年啟用，是里奧馬約爾體育園區的一部分；承繼 UD Rio Maior 的新球會以此為基地。"
     },
     "architecture": {
       "en": "The complex includes training pitches used by Portuguese youth sides, an Olympic pool and indoor halls, and it hosted national futsal training matches in 2024.",
@@ -54,5 +54,9 @@
       "en": "The stadium is in Rio Maior, a town well north of Lisbon where Casa Pia are based. Do not head to Lisbon for their home games.",
       "zh": "球場位於里斯本以北的里奧馬約爾鎮。Casa Pia 雖屬里斯本球會，主場賽事請前往此地。"
     }
-  }
+  },
+  "nameZh": "里奧馬約爾市立球場",
+  "nameZhAliases": [
+    "里奧馬約爾市立"
+  ]
 }

@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-shell-energy-stadium",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+  ],
+  "claims": [
+    {
+      "text": "Shell Energy Stadium (https://en.wikipedia.org/wiki/Shell_Energy_Stadium)",
+      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+    },
+    {
+      "text": "Opened 2012",
+      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+    },
+    {
+      "text": "Capacity 22039",
+      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+    },
+    {
+      "text": "Home: Houston Dynamo FC",
+      "url": "https://en.wikipedia.org/wiki/Shell_Energy_Stadium"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Shell Energy Stadium opened in 2012 in Houston.",
+      "zh": "殼牌能源體育場於2012年在休斯敦啟用，是MLS常用比賽場地。公開資料登錄足球容量約22,039席。"
+    },
+    "architecture": {
+      "en": "Shell Energy Stadium lists about 22,039 seats for football.",
+      "zh": "殼牌能源體育場設有足球用草皮與環繞看台，登錄容量約22,039席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Shell Energy Stadium hosts MLS fixtures per the league schedule.",
+      "zh": "殼牌能源體育場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Houston Dynamo FC list Shell Energy Stadium as a home venue in the MLS.",
+      "zh": "休斯敦迪納摩在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Houston.",
+      "zh": "球場位於休斯敦，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "殼牌能源體育場",
+  "nameZhAliases": [
+    "殼牌能源"
+  ]
+}

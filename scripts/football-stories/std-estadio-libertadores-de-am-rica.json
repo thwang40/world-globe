@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-estadio-libertadores-de-am-rica",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Libertadores de América – Ricardo Enrique Bochini (https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
+    },
+    {
+      "text": "Opened 2009",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
+    },
+    {
+      "text": "Capacity 43364",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
+    },
+    {
+      "text": "Home: Independiente",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_América"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Libertadores de América – Ricardo Enrique Bochini opened in 2009 in Avellaneda.",
+      "zh": "Estadio Libertadores de América – Ricardo Enrique Bochini於2009年在阿韋利亞內達 (阿根廷)啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約43,364席。"
+    },
+    "architecture": {
+      "en": "Estadio Libertadores de América – Ricardo Enrique Bochini lists about 43,364 seats for football.",
+      "zh": "Estadio Libertadores de América – Ricardo Enrique Bochini設有足球用草皮與環繞看台，登錄容量約43,364席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Libertadores de América – Ricardo Enrique Bochini hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Libertadores de América – Ricardo Enrique Bochini依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Independiente list Estadio Libertadores de América – Ricardo Enrique Bochini as a home venue in the Liga Profesional.",
+      "zh": "獨立在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Avellaneda.",
+      "zh": "球場位於阿韋利亞內達 (阿根廷)，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Estadio Libertadores de América – Ricardo Enrique Bochini"
+}

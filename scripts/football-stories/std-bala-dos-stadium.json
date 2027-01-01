@@ -62,5 +62,9 @@
       "en": "The stadium is in Vigo, on the Galician coast. Because reconstruction proceeds stand by stand, confirm which sections are open before buying tickets.",
       "zh": "球場位於加利西亞沿海城市維戈。由於改建是逐座看臺進行，購票前宜確認哪些區域開放。"
     }
-  }
+  },
+  "nameZh": "巴拉伊多斯球場",
+  "nameZhAliases": [
+    "巴拉伊多斯"
+  ]
 }

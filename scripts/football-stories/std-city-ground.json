@@ -62,5 +62,9 @@
       "en": "The ground is in West Bridgford, only about 270 metres from Notts County’s Meadow Lane, making them the closest professional grounds in England. Check you are heading to the right side of the Trent.",
       "zh": "球場位於西布里奇福德，距諾茨郡的 Meadow Lane 僅約270公尺，是英格蘭距離最近的兩座職業球場。別走錯特倫特河兩岸的場地。"
     }
-  }
+  },
+  "nameZh": "城市足球場",
+  "nameZhAliases": [
+    "城市足"
+  ]
 }

@@ -62,5 +62,9 @@
       "en": "The ground is in Vitoria-Gasteiz, in the province of Álava in the Basque Country. Check your stand in advance, since the corner sections were added later to the original layout.",
       "zh": "球場位於巴斯克地區阿拉瓦省的維多利亞。場內角落看臺是後期加建，入場前先確認座位所屬區域。"
     }
-  }
+  },
+  "nameZh": "門迪索羅薩球場",
+  "nameZhAliases": [
+    "門迪索羅薩"
+  ]
 }

@@ -32,7 +32,7 @@
   "sections": {
     "history": {
       "en": "Fenerbahçe’s traditional home was inaugurated on 17 September 1908 and rebuilt in stages from 1929 to 1932, 1965 to 1982 and 1999 to 2006.",
-      "zh": "費倫巴治傳統主場1908年9月17日啟用，其後於1929至1932、1965至1982與1999至2006年分期改建。"
+      "zh": "許克呂·薩拉吉奧盧體育場——費倫巴治傳統主場1908年9月17日啟用，其後於1929至1932、1965至1982與1999至2006年分期改建。"
     },
     "architecture": {
       "en": "The ground honours Şükrü Saracoğlu, one of the club’s longest-serving presidents, who was also Turkey’s foreign minister and prime minister.",
@@ -50,5 +50,11 @@
       "en": "The stadium is in Kadıköy on the Asian side of Istanbul. A ferry across the Bosphorus is a scenic way to get there.",
       "zh": "球場位於伊斯坦堡亞洲側的 Kadıköy，搭渡輪橫越博斯普魯斯海峽是愜意的前往方式。"
     }
-  }
+  },
+  "nameZh": "許克呂·薩拉吉奧盧體育場",
+  "nameZhAliases": [
+    "許克呂·薩拉吉奧盧",
+    "許克呂",
+    "薩拉吉奧盧體育場"
+  ]
 }

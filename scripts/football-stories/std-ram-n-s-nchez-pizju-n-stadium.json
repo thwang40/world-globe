@@ -58,5 +58,11 @@
       "en": "The stadium is in the Nervión district of Seville. It is a different venue from La Cartuja and from Betis’s ground, so check which one your fixture uses.",
       "zh": "球場位於塞維利亞的內爾比翁區。它與拉卡圖哈、貝蒂斯主場是不同場館，請確認賽事地點再出發。"
     }
-  }
+  },
+  "nameZh": "拉蒙·桑切斯·皮斯胡安球場",
+  "nameZhAliases": [
+    "拉蒙·桑切斯·皮斯胡安",
+    "桑切斯",
+    "皮斯胡安"
+  ]
 }

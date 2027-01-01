@@ -55,5 +55,9 @@
       "en": "The stadium is in the Sant’Elia quarter of Cagliari, Sardinia. Visitors from mainland Italy should plan flights or ferries to the island as well as local transport.",
       "zh": "球場位於撒丁島卡利亞里的 Sant’Elia 區。從義大利本土前來的球迷，除市內交通外也要先安排航班或渡輪。"
     }
-  }
+  },
+  "nameZh": "撒丁島競技場",
+  "nameZhAliases": [
+    "撒丁島"
+  ]
 }

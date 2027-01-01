@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-soldier-field",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Soldier_Field"
+  ],
+  "claims": [
+    {
+      "text": "Soldier Field (https://en.wikipedia.org/wiki/Soldier_Field)",
+      "url": "https://en.wikipedia.org/wiki/Soldier_Field"
+    },
+    {
+      "text": "Opened 1924",
+      "url": "https://en.wikipedia.org/wiki/Soldier_Field"
+    },
+    {
+      "text": "Capacity 24955",
+      "url": "https://en.wikipedia.org/wiki/Soldier_Field"
+    },
+    {
+      "text": "Home: Chicago Fire FC",
+      "url": "https://en.wikipedia.org/wiki/Soldier_Field"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Soldier Field opened in 1924 in Chicago.",
+      "zh": "軍人球場於1924年在芝加哥啟用，是MLS常用比賽場地。公開資料登錄足球容量約24,955席。"
+    },
+    "architecture": {
+      "en": "Soldier Field lists about 24,955 seats for football.",
+      "zh": "軍人球場設有足球用草皮與環繞看台，登錄容量約24,955席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Soldier Field hosts MLS fixtures per the league schedule.",
+      "zh": "軍人球場依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Chicago Fire FC list Soldier Field as a home venue in the MLS.",
+      "zh": "芝加哥火焰在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Chicago.",
+      "zh": "球場位於芝加哥，建議查詢當地大眾運輸或地圖路線，賽日宜提早出發較為保險。"
+    }
+  },
+  "nameZh": "軍人球場",
+  "nameZhAliases": [
+    "軍人"
+  ]
+}

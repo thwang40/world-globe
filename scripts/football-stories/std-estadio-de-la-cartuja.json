@@ -62,5 +62,9 @@
       "en": "The ground is on the Isla de La Cartuja in Seville, away from Betis’s usual neighbourhood. Supporters should check the temporary venue on their ticket.",
       "zh": "球場位於塞維利亞的 La Cartuja 島區，不在貝蒂斯平日主場所在地。觀賽前務必確認門票上的臨時比賽場地。"
     }
-  }
+  },
+  "nameZh": "拉卡圖哈體育場",
+  "nameZhAliases": [
+    "拉卡圖哈"
+  ]
 }

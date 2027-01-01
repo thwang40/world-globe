@@ -48,7 +48,7 @@
   "sections": {
     "history": {
       "en": "The stadium opened in 2020 as Brentford’s new home in West London and forms the heart of a plan to regenerate the surrounding area with new homes and commercial space. It is known commercially as the Gtech Community Stadium.",
-      "zh": "這座球場於2020年啟用，是布倫特福德在西倫敦的新主場，也是周邊都市更新計畫的核心，計畫包含新住宅與商業空間。商業名稱為 Gtech Community Stadium。"
+      "zh": "布倫特福德社群球場於2020年啟用，是布倫特福德在西倫敦的新主場，也是周邊都市更新計畫的核心，計畫包含新住宅與商業空間。商業名稱為 Gtech Community Stadium。"
     },
     "architecture": {
       "en": "The ground suits both association football and rugby union. In summer 2022 the whole West Stand and the north-east corner were converted to rail seating so supporters can stand safely.",
@@ -66,5 +66,9 @@
       "en": "The site off Lionel Road sits next to Kew Bridge railway station. Arriving by train is the simplest option for a ground hemmed in by its urban surroundings.",
       "zh": "球場位於 Lionel Road 旁，緊鄰 Kew Bridge 火車站。由於基地被市區建物環繞，搭火車前往最為便利。"
     }
-  }
+  },
+  "nameZh": "布倫特福德社群球場",
+  "nameZhAliases": [
+    "布倫特福德社群"
+  ]
 }

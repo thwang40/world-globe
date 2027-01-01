@@ -41,7 +41,7 @@
   "sections": {
     "history": {
       "en": "Inaugurated on 15 September 1912 and long called the Stade de la route de Lorient, the ground took the Breton name of Rennes in 2015. It was renovated before the war, in the 1950s and in the late 1980s.",
-      "zh": "球場1912年9月15日啟用，長年稱為「洛里昂路球場」，2015年改用雷恩的布列塔尼語名稱 Roazhon。戰前、1950年代與1980年代末都曾整修。"
+      "zh": "雷恩公園球場1912年9月15日啟用，長年稱為「洛里昂路球場」，2015年改用雷恩的布列塔尼語名稱 Roazhon。戰前、1950年代與1980年代末都曾整修。"
     },
     "architecture": {
       "en": "Between 1999 and 2004 every stand was renovated or rebuilt, greatly raising capacity. The city owns the stadium, which sits beside the Vilaine with the club’s training facilities next door.",
@@ -59,5 +59,9 @@
       "en": "The stadium is at 111 route de Lorient in west-central Rennes. The address is the easiest guide when walking or taking local transport.",
       "zh": "球場位於雷恩市中心西側、洛里昂路111號，以地址導航步行或搭乘市內交通最方便。"
     }
-  }
+  },
+  "nameZh": "雷恩公園球場",
+  "nameZhAliases": [
+    "雷恩公園"
+  ]
 }

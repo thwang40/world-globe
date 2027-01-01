@@ -58,5 +58,10 @@
       "en": "The nearest rail station is Stellingen. From there continue to the Altona Volkspark area, allowing time for large matchday crowds.",
       "zh": "最近的火車站是 Stellingen 站，下車後前往阿爾托納人民公園一帶的球場，比賽日人潮眾多，請預留時間。"
     }
-  }
+  },
+  "nameZh": "人民公園球場",
+  "nameZhAliases": [
+    "人民公園",
+    "托納人民公園"
+  ]
 }

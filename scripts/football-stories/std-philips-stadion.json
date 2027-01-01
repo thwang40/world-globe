@@ -50,5 +50,10 @@
       "en": "The stadium is in central Eindhoven, so supporters can walk from much of the city.",
       "zh": "球場位於埃因霍溫市中心，市區多數地點步行即可抵達。"
     }
-  }
+  },
+  "nameZh": "飛利浦球場",
+  "nameZhAliases": [
+    "飛利浦",
+    "緊鄰飛利浦員工村"
+  ]
 }

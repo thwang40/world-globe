@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Built for the 1933 Littoriali Games and World Student Games, the stadium was originally named for Mussolini. After renovation for the 2006 Winter Olympics it became the Stadio Olimpico, and it now honours the Grande Torino side.",
-      "zh": "球場為1933年法西斯青年運動會與世界大學生運動會興建，原以墨索里尼命名；2006年冬奧前翻修後稱奧林匹克球場，現名紀念「偉大都靈」球隊。"
+      "zh": "都靈奧林匹克體育場為1933年法西斯青年運動會與世界大學生運動會興建，原以墨索里尼命名；2006年冬奧前翻修後稱奧林匹克球場，現名紀念「偉大都靈」球隊。"
     },
     "architecture": {
       "en": "The city split construction among three firms to speed the work, with the stadium structure entrusted to Saverio Parisi of Rome. Later works added a new main building with a commercial area.",
@@ -54,5 +54,10 @@
       "en": "The stadium is in Piazzale Grande Torino, in the Santa Rita district in south-central Turin, separate from Juventus’s ground.",
       "zh": "球場位於都靈中南部 Santa Rita 區的 Grande Torino 廣場，與尤文圖斯主場是不同地點。"
     }
-  }
+  },
+  "nameZh": "都靈奧林匹克體育場",
+  "nameZhAliases": [
+    "都靈奧林匹克",
+    "都靈奧林匹克體育場為"
+  ]
 }

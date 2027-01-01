@@ -51,5 +51,9 @@
       "en": "The stadium is in Zwolle; in European competitions it is known as PEC Zwolle Stadion.",
       "zh": "球場位於茲沃勒市，歐戰期間依廣告規定稱為 PEC Zwolle Stadion。"
     }
-  }
+  },
+  "nameZh": "MAC³PARK運動場",
+  "nameZhAliases": [
+    "MAC³PARK"
+  ]
 }

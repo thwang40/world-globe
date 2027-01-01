@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Built in 1975 in Sint-Andries, the city-owned ground was called the Olympiastadion until Euro 2000, when it was enlarged from 18,000 places and renamed.",
-      "zh": "球場1975年建於 Sint-Andries，屬市政府；原稱奧林匹亞球場，2000年歐洲盃前由1.8萬席擴建並改名。"
+      "zh": "揚·佈雷德爾體育場1975年建於 Sint-Andries，屬市政府；原稱奧林匹亞球場，2000年歐洲盃前由1.8萬席擴建並改名。"
     },
     "architecture": {
       "en": "Its name honours Jan Breydel, a leader of the 1302 Bruges Matins uprising. A hybrid grass pitch was laid in December 2015.",
@@ -54,5 +54,10 @@
       "en": "The stadium is in Sint-Andries on the western side of Bruges. Check which club’s fixture you are attending.",
       "zh": "球場位於布魯日西側的 Sint-Andries，購票時請認清主隊是哪一支。"
     }
-  }
+  },
+  "nameZh": "揚·佈雷德爾體育場",
+  "nameZhAliases": [
+    "揚·佈雷德爾",
+    "佈雷德爾體育場"
+  ]
 }

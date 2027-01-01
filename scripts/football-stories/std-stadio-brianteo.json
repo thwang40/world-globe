@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "The stadium was built to replace the Gino Alfonso Sada ground near Monza’s station. It was inaugurated on 28 August 1988 with a Coppa Italia win over Roma, 2–1.",
-      "zh": "球場興建目的是取代蒙扎車站附近的 Sada 舊球場，1988年8月28日以義大利盃2比1擊敗羅馬的比賽啟用。"
+      "zh": "布里安特奧球場興建目的是取代蒙扎車站附近的 Sada 舊球場，1988年8月28日以義大利盃2比1擊敗羅馬的比賽啟用。"
     },
     "architecture": {
       "en": "Construction was long and technically difficult, particularly the structure supporting the grandstand roof, and the design changed along the way.",
@@ -58,5 +58,9 @@
       "en": "The Brianteo is on the north-eastern outskirts of Monza, away from the station area of the old ground. Plan onward transport from the town.",
       "zh": "球場位於蒙扎東北郊，與車站旁的舊球場不同，抵達市區後請再安排接駁。"
     }
-  }
+  },
+  "nameZh": "布里安特奧球場",
+  "nameZhAliases": [
+    "布里安特奧"
+  ]
 }

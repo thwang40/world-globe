@@ -33,7 +33,7 @@
   "sections": {
     "history": {
       "en": "Inaugurated in 1957 and also known as Estádio da Reboleira, the ground was left abandoned for about six years after the old Estrela da Amadora became insolvent in 2009.",
-      "zh": "球場1957年啟用，又稱 Reboleira 球場。舊艾馬多拉球會2009年破產後，球場荒廢約六年，結構受損。"
+      "zh": "若澤·戈麥斯球場1957年啟用，又稱 Reboleira 球場。舊艾馬多拉球會2009年破產後，球場荒廢約六年，結構受損。"
     },
     "architecture": {
       "en": "The north stand is still closed to the public. The new Estrela da Amadora club bought the stadium at auction in July 2022 for about €2.25 million.",
@@ -51,5 +51,11 @@
       "en": "The stadium is in the Reboleira neighbourhood of Venteira parish in Amadora, just outside Lisbon.",
       "zh": "球場位於緊鄰里斯本的阿馬多拉市 Venteira 教區 Reboleira 社區。"
     }
-  }
+  },
+  "nameZh": "若澤·戈麥斯球場",
+  "nameZhAliases": [
+    "若澤·戈麥斯",
+    "若澤",
+    "戈麥斯球場"
+  ]
 }

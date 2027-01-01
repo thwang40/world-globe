@@ -58,5 +58,9 @@
       "en": "The stadium is in Augsburg, Bavaria, near the B17 road referred to in its nickname. Check public transport and parking arrangements for the match before travelling.",
       "zh": "球場位於巴伐利亞的奧格斯堡，鄰近暱稱中提到的 B17公路。前往前請查詢當日的大眾運輸與停車安排。"
     }
-  }
+  },
+  "nameZh": "WWK競技場",
+  "nameZhAliases": [
+    "WWK"
+  ]
 }

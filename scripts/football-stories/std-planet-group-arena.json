@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Officially opened on 17 July 2013, it was the first newly built Belgian football stadium since 1974 and replaced the Jules Ottenstadion, Gent’s home from 1920.",
-      "zh": "球場2013年7月17日啟用，是比利時自1974年以來首座全新足球場，取代自1920年使用的舊主場。"
+      "zh": "Planet Group Arena2013年7月17日啟用，是比利時自1974年以來首座全新足球場，取代自1920年使用的舊主場。"
     },
     "architecture": {
       "en": "Also called Arteveldestadion after Jacob van Artevelde, it carried the Ghelamco name until June 2023. Around a thousand carpool places serve supporters.",
@@ -54,5 +54,6 @@
       "en": "The stadium is in Ghent, between Brussels and Bruges, and easy to reach by train before the local leg.",
       "zh": "球場位於根特，介於布魯塞爾與布魯日之間，先搭火車再轉市內交通即可。"
     }
-  }
+  },
+  "nameZh": "Planet Group Arena"
 }

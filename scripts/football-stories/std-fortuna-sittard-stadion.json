@@ -55,5 +55,9 @@
       "en": "The stadium is on the Milaanstraat in Sittard, with parking under and beside the ground.",
       "zh": "球場位於錫塔德的 Milaanstraat，球場下方與周邊設有停車場，開車前往方便。"
     }
-  }
+  },
+  "nameZh": "幸運薛達體育場",
+  "nameZhAliases": [
+    "幸運薛達"
+  ]
 }

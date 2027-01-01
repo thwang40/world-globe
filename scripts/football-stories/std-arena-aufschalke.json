@@ -58,5 +58,9 @@
       "en": "The stadium is in Gelsenkirchen in the Ruhr region of North Rhine-Westphalia. With frequent large events, check the day’s travel plan before you set out.",
       "zh": "球場位於魯爾區的蓋爾森基興。場館經常舉辦大型活動，出發前請先查看當日的交通安排。"
     }
-  }
+  },
+  "nameZh": "費爾廷斯競技場",
+  "nameZhAliases": [
+    "費爾廷斯"
+  ]
 }

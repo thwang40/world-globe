@@ -44,7 +44,7 @@
   "sections": {
     "history": {
       "en": "The Leipzig ground descends from the Zentralstadion, and the present football arena dates from 2004. FC Sachsen Leipzig used it at first, and RB Leipzig are now the resident club.",
-      "zh": "萊比錫這座球場源自舊「中央體育場」（Zentralstadion），現今的足球場館自2004年投入使用。起初由 FC Sachsen Leipzig 使用，如今是 RB 萊比錫的主場。"
+      "zh": "紅牛競技場 (萊比錫)——萊比錫這座球場源自舊「中央體育場」（Zentralstadion），現今的足球場館自2004年投入使用。起初由 FC Sachsen Leipzig 使用，如今是 RB 萊比錫的主場。"
     },
     "architecture": {
       "en": "It is the largest football stadium in eastern Germany and is also used for concerts. UEFA sponsorship rules mean it is called RB Arena or Leipzig Arena in European matches.",
@@ -62,5 +62,10 @@
       "en": "The arena is in the Zentrum-Nordwest district of Leipzig, close to the city centre. Walking or local transport is a sensible way to arrive.",
       "zh": "球場位於萊比錫的 Zentrum-Nordwest 區，鄰近市中心，步行或搭乘市內大眾運輸前往都很合適。"
     }
-  }
+  },
+  "nameZh": "紅牛競技場 (萊比錫)",
+  "nameZhAliases": [
+    "紅牛競技場",
+    "萊比錫"
+  ]
 }

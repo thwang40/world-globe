@@ -66,5 +66,9 @@
       "en": "The stadium is in Aston, Birmingham, less than a mile from both Witton and Aston railway stations. Either station leaves a manageable walk to the turnstiles.",
       "zh": "球場位於伯明翰的阿斯頓區，距 Witton 與 Aston 兩座火車站都不到1.6公里，下車後步行即可抵達入場閘口。"
     }
-  }
+  },
+  "nameZh": "維拉公園球場",
+  "nameZhAliases": [
+    "維拉公園"
+  ]
 }

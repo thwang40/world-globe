@@ -66,5 +66,9 @@
       "en": "The stadium is in the Monkwearmouth area of Sunderland, on the former colliery site. Look for the Davy lamp to get your bearings at the entrance.",
       "zh": "球場位於桑德蘭的 Monkwearmouth 一帶、昔日煤礦所在地。抵達時可用入口的大型礦燈紀念碑辨認方位。"
     }
-  }
+  },
+  "nameZh": "光明球場",
+  "nameZhAliases": [
+    "光明"
+  ]
 }

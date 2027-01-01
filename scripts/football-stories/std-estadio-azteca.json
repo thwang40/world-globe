@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-azteca",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Azteca"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Azteca (https://en.wikipedia.org/wiki/Estadio_Azteca)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "Opened 1966",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "Capacity 87523",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    },
+    {
+      "text": "Home: América",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Azteca"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Azteca opened in 1966 in Mexico City.",
+      "zh": "阿茲特克體育場於1966年在墨西哥城啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約87,523席。"
+    },
+    "architecture": {
+      "en": "Estadio Azteca lists about 87,523 seats for football.",
+      "zh": "阿茲特克體育場設有足球用草皮與環繞看台，登錄容量約87,523席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Azteca hosts Liga MX fixtures per the league schedule.",
+      "zh": "阿茲特克體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "América, Atlante, Cruz Azul list Estadio Azteca as a home venue in the Liga MX.",
+      "zh": "美洲、阿藍特、藍十字在Liga MX以此為主場之一，賽季排程以聯賽官網為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Mexico City.",
+      "zh": "球場位於墨西哥城，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "阿茲特克體育場",
+  "nameZhAliases": [
+    "阿茲特克"
+  ]
+}

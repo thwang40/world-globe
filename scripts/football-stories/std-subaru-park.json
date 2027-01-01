@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-subaru-park",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Subaru_Park"
+  ],
+  "claims": [
+    {
+      "text": "Subaru Park (https://en.wikipedia.org/wiki/Subaru_Park)",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Park"
+    },
+    {
+      "text": "Opened 2010",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Park"
+    },
+    {
+      "text": "Capacity 18500",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Park"
+    },
+    {
+      "text": "Home: Philadelphia Union",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Park"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Subaru Park opened in 2010 in Chester.",
+      "zh": "速霸陸公園於2010年在切斯特啟用，是MLS常用比賽場地。公開資料登錄足球容量約18,500席。"
+    },
+    "architecture": {
+      "en": "Subaru Park lists about 18,500 seats for football.",
+      "zh": "速霸陸公園設有足球用草皮與環繞看台，登錄容量約18,500席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Subaru Park hosts MLS fixtures per the league schedule.",
+      "zh": "速霸陸公園依MLS賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Philadelphia Union list Subaru Park as a home venue in the MLS.",
+      "zh": "費城聯在MLS以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Chester.",
+      "zh": "球場位於切斯特，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "速霸陸公園",
+  "nameZhAliases": [
+    "速霸陸"
+  ]
+}

@@ -44,7 +44,7 @@
   "sections": {
     "history": {
       "en": "Construction of the reinforced-concrete bowl began on 27 April 1952 and it was completed in 1959. Long known as Stadio San Paolo, it now honours Diego Armando Maradona.",
-      "zh": "這座鋼筋混凝土球場1952年4月27日動工、1959年完工。長年稱為聖保羅球場，如今改以球王馬拉度納命名。"
+      "zh": "迭戈·阿曼多·馬拉多納球場——這座鋼筋混凝土球場1952年4月27日動工、1959年完工。長年稱為聖保羅球場，如今改以球王馬拉度納命名。"
     },
     "architecture": {
       "en": "It was designed for about 90,000, mostly standing. Work for the 1980 European Championship added an electronic scoreboard, floodlights and a steeper lower tier, and brought in red seats.",
@@ -62,5 +62,12 @@
       "en": "The stadium is in Naples. Matchday crowds are intense, so keep an eye on your belongings and use the gate printed on your ticket.",
       "zh": "球場位於那不勒斯。比賽日人潮熱烈擁擠，請留意隨身物品，並依門票上的閘門入場。"
     }
-  }
+  },
+  "nameZh": "迭戈·阿曼多·馬拉多納球場",
+  "nameZhAliases": [
+    "迭戈·阿曼多·馬拉多納",
+    "迭戈",
+    "阿曼多",
+    "馬拉多納球場"
+  ]
 }

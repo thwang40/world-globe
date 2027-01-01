@@ -50,5 +50,9 @@
       "en": "Tisséo buses including lines L4, L5, 34 and 152 stop at the West and East stops beside the ground on the Ramier island.",
       "zh": "可搭 Tisséo 公車 L4、L5、34、152 等路線，在球場旁東、西兩個站牌下車。"
     }
-  }
+  },
+  "nameZh": "圖盧茲球場",
+  "nameZhAliases": [
+    "圖盧茲"
+  ]
 }

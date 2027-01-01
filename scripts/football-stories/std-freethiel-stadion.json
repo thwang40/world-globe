@@ -32,7 +32,7 @@
   "sections": {
     "history": {
       "en": "The Freethiel takes its name from Frederik Thielemans, who owned a cycling track on Klapperstraat and let the new football club use it.",
-      "zh": "球場名稱取自 Frederik Thielemans，他在 Klapperstraat 擁有自行車場，球會成立時提供場地使用。"
+      "zh": "弗裡蒂爾體育場名稱取自 Frederik Thielemans，他在 Klapperstraat 擁有自行車場，球會成立時提供場地使用。"
     },
     "architecture": {
       "en": "The municipality of Beveren owns the multi-use ground and leaves its use and maintenance to the resident club.",
@@ -50,5 +50,9 @@
       "en": "The stadium is on Klapperstraat in Beveren, near Antwerp. It is a compact, easy ground to visit.",
       "zh": "球場位於安特衛普附近貝弗倫的 Klapperstraat，規模緊湊，觀賽便利。"
     }
-  }
+  },
+  "nameZh": "弗裡蒂爾體育場",
+  "nameZhAliases": [
+    "弗裡蒂爾"
+  ]
 }

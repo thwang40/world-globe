@@ -25,7 +25,7 @@ FOOTBALL_FLAGSHIP = {
     "std-emirates-stadium",
     "std-tottenham-hotspur-stadium",
     "std-parc-des-princes",
-    "std-stamford-bridge",
+    "std-stamford-bridge-stadium",
     "std-juventus-stadium",
 }
 
@@ -50,7 +50,7 @@ def football_validate_kwargs():
     }
 
 
-def load_story(stadium_id: str):
+def load_story_raw(stadium_id: str) -> dict:
     path = STORY_DIR / f"{stadium_id}.json"
     if not path.exists():
         raise SystemExit(f"missing story file {path}")
@@ -63,11 +63,28 @@ def load_story(stadium_id: str):
     sections = raw.get("sections")
     if not sections:
         raise SystemExit(f"no sections in {path}")
+    return raw
+
+
+def load_story(stadium_id: str):
+    raw = load_story_raw(stadium_id)
     nested = {
         "sources": raw.get("sources") or [],
-        "sections": sections,
+        "sections": raw["sections"],
     }
     return flatten_story_sections(nested)
+
+
+def apply_story_name_zh(stadium: dict, raw: dict) -> None:
+    nz = (raw.get("nameZh") or "").strip()
+    if nz:
+        stadium["nameZh"] = nz
+    if "nameZhAliases" in raw:
+        aliases = raw.get("nameZhAliases") or []
+        if aliases:
+            stadium["nameZhAliases"] = aliases
+        else:
+            stadium.pop("nameZhAliases", None)
 
 
 def parse_leagues(argv: list[str]) -> set[str] | None:
@@ -100,7 +117,9 @@ def main():
         if not path.exists():
             continue
         stadium.pop("fullStory", None)
+        raw = load_story_raw(stadium["id"])
         stadium["detail"] = load_story(stadium["id"])
+        apply_story_name_zh(stadium, raw)
         merged += 1
     validate_stadium_stories(payload["stadiums"], **football_validate_kwargs())
     OUT.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

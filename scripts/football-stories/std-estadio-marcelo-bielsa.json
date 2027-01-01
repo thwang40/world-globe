@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-estadio-marcelo-bielsa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Marcelo Bielsa (https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+    },
+    {
+      "text": "Opened 1911",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+    },
+    {
+      "text": "Capacity 49000",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+    },
+    {
+      "text": "Home: Newell's Old Boys",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Marcelo Bielsa opened in 1911 in Rosario.",
+      "zh": "Estadio Marcelo Bielsa於1911年在羅薩裡奧啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約49,000席。"
+    },
+    "architecture": {
+      "en": "Estadio Marcelo Bielsa lists about 49,000 seats for football.",
+      "zh": "Estadio Marcelo Bielsa設有足球用草皮與環繞看台，登錄容量約49,000席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Marcelo Bielsa hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Marcelo Bielsa依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Newell's Old Boys list Estadio Marcelo Bielsa as a home venue in the Liga Profesional.",
+      "zh": "紐維爾老男孩在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Rosario.",
+      "zh": "球場位於羅薩裡奧，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Estadio Marcelo Bielsa"
+}

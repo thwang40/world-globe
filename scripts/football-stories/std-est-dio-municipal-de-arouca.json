@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "The municipal stadium was built in 2006, when Arouca were still playing in the Aveiro regional leagues. It is a compact ground that has since been adapted to the demands of professional football.",
-      "zh": "這座市立球場建於2006年，當時阿洛卡仍在阿威羅地區聯賽征戰，規模與今日大不相同。場地規模小巧，其後依職業聯賽的要求逐步調整。"
+      "zh": "阿羅卡市立球場——這座市立球場建於2006年，當時阿洛卡仍在阿威羅地區聯賽征戰，規模與今日大不相同。場地規模小巧，其後依職業聯賽的要求逐步調整。"
     },
     "architecture": {
       "en": "A major renovation and expansion finished in July 2013, just in time for the club’s debut in the Primeira Liga. The local municipality owns the ground.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in Arouca, a town in the Aveiro district away from the big cities. Plan road transport before setting off.",
       "zh": "球場位於阿威羅區的阿洛卡鎮，遠離大城市，出發前請規劃好公路交通。"
     }
-  }
+  },
+  "nameZh": "阿羅卡市立球場",
+  "nameZhAliases": [
+    "阿羅卡市立"
+  ]
 }

@@ -45,7 +45,7 @@
   "sections": {
     "history": {
       "en": "The Catholic youth society l’Armoricaine built the ground on the road to Quimper, and it was inaugurated on 9 February 1923 with a match against Stade Français. Stade Brestois became tenants after its 1950 founding.",
-      "zh": "布雷斯特天主教青年團體 Armoricaine 在通往坎佩爾的路旁建場，1923年2月9日以對 Stade Français 的比賽啟用；1950年成立的布雷斯特體育會隨後進駐。"
+      "zh": "法蘭西斯·勒布萊球場——布雷斯特天主教青年團體 Armoricaine 在通往坎佩爾的路旁建場，1923年2月9日以對 Stade Français 的比賽啟用；1950年成立的布雷斯特體育會隨後進駐。"
     },
     "architecture": {
       "en": "It is the largest stadium in Finistère. Its UEFA category 2 rating means the club cannot play Champions League matches there.",
@@ -63,5 +63,11 @@
       "en": "The ground is in Brest at the western tip of Brittany, on the route de Quimper. Expect Atlantic weather and dress accordingly.",
       "zh": "球場位於布列塔尼西端的布雷斯特、坎佩爾公路旁，海洋氣候多變，請備妥衣物。"
     }
-  }
+  },
+  "nameZh": "法蘭西斯·勒布萊球場",
+  "nameZhAliases": [
+    "法蘭西斯·勒布萊",
+    "法蘭西斯",
+    "勒布萊球場"
+  ]
 }

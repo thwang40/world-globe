@@ -55,7 +55,7 @@
   },
   "std-craven-cottage": {
     "name": "Craven Cottage",
-    "nameZh": "卡雲農舍球場",
+    "nameZh": "克拉文農舍球場",
     "city": "London",
     "cityZh": "倫敦"
   },
@@ -127,7 +127,7 @@
   },
   "std-san-mam-s-stadium": {
     "name": "San Mamés Stadium",
-    "nameZh": "聖馬梅斯球場 (2013年)",
+    "nameZh": "聖馬梅斯球場",
     "city": "Bilbao",
     "cityZh": "畢爾巴鄂"
   },
@@ -229,7 +229,7 @@
   },
   "std-mestalla-stadium": {
     "name": "Mestalla Stadium",
-    "nameZh": "馬斯泰拿球場",
+    "nameZh": "梅斯塔利亞球場",
     "city": "Valencia",
     "cityZh": "瓦倫西亞"
   },
@@ -565,85 +565,85 @@
   },
   "std-est-dio-do-fontelo": {
     "name": "Estádio do Fontelo",
-    "nameZh": "Estádio do Fontelo",
+    "nameZh": "豐特盧球場",
     "city": "Viseu",
     "cityZh": "維塞烏"
   },
   "std-est-dio-municipal-de-arouca": {
     "name": "Estádio Municipal de Arouca",
-    "nameZh": "Estádio Municipal de Arouca",
+    "nameZh": "阿羅卡市立球場",
     "city": "Arouca",
     "cityZh": "阿羅卡"
   },
   "std-est-dio-da-luz": {
     "name": "Estádio da Luz",
-    "nameZh": "盧斯球場",
+    "nameZh": "光明球場",
     "city": "Lisbon",
     "cityZh": "里斯本"
   },
   "std-est-dio-municipal-de-braga": {
     "name": "Estádio Municipal de Braga",
-    "nameZh": "布拉加市立體育場",
+    "nameZh": "布拉加市立球場",
     "city": "Braga",
     "cityZh": "布拉加"
   },
   "std-est-dio-municipal-de-rio-maior": {
     "name": "Estádio Municipal de Rio Maior",
-    "nameZh": "Estádio Municipal de Rio Maior",
+    "nameZh": "里奧馬約爾市立球場",
     "city": "Rio Maior",
     "cityZh": "裡奧馬約爾"
   },
   "std-est-dio-ant-nio-coimbra-da-mota": {
     "name": "Estádio António Coimbra da Mota",
-    "nameZh": "Estádio António Coimbra da Mota",
+    "nameZh": "安東尼奧·科英布拉·達莫塔球場",
     "city": "Estoril",
     "cityZh": "埃斯托裡爾"
   },
   "std-est-dio-jos-gomes": {
     "name": "Estádio José Gomes",
-    "nameZh": "若澤·戈梅斯球場",
+    "nameZh": "若澤·戈麥斯球場",
     "city": "Amadora",
     "cityZh": "阿馬多拉"
   },
   "std-est-dio-municipal-22-de-junho": {
     "name": "Estádio Municipal 22 de Junho",
-    "nameZh": "Estádio Municipal 22 de Junho",
+    "nameZh": "六月二十二日市立球場",
     "city": "Vila Nova de Famalicão",
     "cityZh": "法馬利康新鎮"
   },
   "std-est-dio-cidade-de-barcelos": {
     "name": "Estádio Cidade de Barcelos",
-    "nameZh": "Estádio Cidade de Barcelos",
+    "nameZh": "巴塞洛斯市球場",
     "city": "Barcelos",
     "cityZh": "巴塞盧什"
   },
   "std-est-dio-do-mar-timo": {
     "name": "Estádio do Marítimo",
-    "nameZh": "Estádio do Marítimo",
+    "nameZh": "海事球場",
     "city": "Funchal",
     "cityZh": "豐沙爾"
   },
   "std-parque-de-jogos-comendador-joaquim-de-almeida-freitas": {
     "name": "Estádio Comendador Joaquim de Almeida Freitas",
-    "nameZh": "Estádio Comendador Joaquim de Almeida Freitas",
+    "nameZh": "若阿金·德阿爾梅達·弗雷塔斯球場",
     "city": "Moreira de Cónegos",
     "cityZh": "莫雷拉德科尼戈斯"
   },
   "std-est-dio-da-madeira": {
     "name": "Estádio da Madeira",
-    "nameZh": "馬德拉體育場",
+    "nameZh": "馬德拉球場",
     "city": "Funchal",
     "cityZh": "豐沙爾"
   },
   "std-est-dio-do-drag-o": {
     "name": "Estádio do Dragão",
-    "nameZh": "火龍球場",
+    "nameZh": "龍球場",
     "city": "Porto",
     "cityZh": "波爾圖"
   },
   "std-est-dio-do-rio-ave-fc": {
     "name": "Estádio do Rio Ave FC",
-    "nameZh": "Estádio do Rio Ave FC",
+    "nameZh": "里奧阿維球場",
     "city": "Vila do Conde",
     "cityZh": "孔迪鎮"
   },
@@ -655,13 +655,13 @@
   },
   "std-est-dio-jos-alvalade": {
     "name": "Estádio José Alvalade",
-    "nameZh": "阿爾瓦拉德球場",
+    "nameZh": "何塞·阿爾瓦拉德球場",
     "city": "Lisbon",
     "cityZh": "里斯本"
   },
   "std-est-dio-d-afonso-henriques": {
     "name": "Estádio D. Afonso Henriques",
-    "nameZh": "阿方索·亨裡克斯球場",
+    "nameZh": "阿方索·恩里克球場",
     "city": "Guimarães",
     "cityZh": "吉馬朗伊什"
   },
@@ -883,7 +883,7 @@
   },
   "std-celtic-park": {
     "name": "Celtic Park",
-    "nameZh": "些路迪公園",
+    "nameZh": "凱爾特公園球場",
     "city": "Parkhead",
     "cityZh": "帕克黑德"
   },
@@ -1153,7 +1153,7 @@
   },
   "std-la-bombonera": {
     "name": "La Bombonera",
-    "nameZh": "阿爾韋託·J·阿曼多體育場",
+    "nameZh": "糖果盒球場",
     "city": "Buenos Aires",
     "cityZh": "布宜諾斯艾利斯"
   },

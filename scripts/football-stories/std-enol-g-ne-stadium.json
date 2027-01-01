@@ -33,7 +33,7 @@
   "sections": {
     "history": {
       "en": "Opened to the public on 18 December 2016, it replaced Trabzonspor’s Hüseyin Avni Aker Stadium, built in 1951. It honours goalkeeper and coach Şenol Güneş.",
-      "zh": "球場2016年12月18日啟用，取代1951年興建的舊主場；名稱紀念出身本隊的門將與名帥 Şenol Güneş。"
+      "zh": "帕帕拉公園球場2016年12月18日啟用，取代1951年興建的舊主場；名稱紀念出身本隊的門將與名帥 Şenol Güneş。"
     },
     "architecture": {
       "en": "The stadium was built on reclaimed land by the sea at Akyazı, with construction lasting around three years.",
@@ -51,5 +51,9 @@
       "en": "The stadium is in the Akyazı neighbourhood of Ortahisar, Trabzon; a tram link to the city centre has been proposed.",
       "zh": "球場位於特拉布宗 Ortahisar 區的 Akyazı，通往市中心的輕軌仍在規劃中。"
     }
-  }
+  },
+  "nameZh": "帕帕拉公園球場",
+  "nameZhAliases": [
+    "帕帕拉公園"
+  ]
 }

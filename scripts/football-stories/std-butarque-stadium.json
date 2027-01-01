@@ -40,7 +40,7 @@
   "sections": {
     "history": {
       "en": "Butarque was inaugurated on 14 February 1998 with a game between Leganés and Xerez. Its name is shared with a local stream, the town’s patron saint and a nearby park.",
-      "zh": "布塔克爾球場於1998年2月14日以萊加內斯對赫雷斯的比賽啟用。「Butarque」同時是當地溪流、城鎮主保聖人與鄰近公園的名稱。"
+      "zh": "布塔克爾市政球場——布塔克爾球場於1998年2月14日以萊加內斯對赫雷斯的比賽啟用。「Butarque」同時是當地溪流、城鎮主保聖人與鄰近公園的名稱。"
     },
     "architecture": {
       "en": "The ground began modestly and was enlarged after Leganés won promotion to La Liga in 2016, with seating divided into four sectors and later extended again.",
@@ -58,5 +58,9 @@
       "en": "The stadium is in Leganés, a city south-west of central Madrid. Check your travel to Leganés specifically, not just to Madrid, when planning the visit.",
       "zh": "球場位於馬德里市中心西南方的萊加內斯市。安排行程時請以萊加內斯為目的地，而非僅查到馬德里市區。"
     }
-  }
+  },
+  "nameZh": "布塔克爾市政球場",
+  "nameZhAliases": [
+    "布塔克爾市政"
+  ]
 }

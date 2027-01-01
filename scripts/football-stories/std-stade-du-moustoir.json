@@ -58,5 +58,10 @@
       "en": "The stadium is in Lorient, a port town in Brittany. Check local transport to the ground before travelling to this Atlantic port.",
       "zh": "球場位於布列塔尼大西洋沿岸的港城洛里昂，出發前請先查詢當地交通方式。"
     }
-  }
+  },
+  "nameZh": "穆斯圖瓦球場",
+  "nameZhAliases": [
+    "穆斯圖瓦",
+    "球場全名穆斯圖瓦"
+  ]
 }

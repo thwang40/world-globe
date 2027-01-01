@@ -28,7 +28,7 @@
   "sections": {
     "history": {
       "en": "Opened on 23 April 2012 as Esenyurt’s second football stadium, it is named after Necmi Kadıoğlu, district mayor from 2004 to 2017.",
-      "zh": "球場2012年4月23日啟用，是 Esenyurt 第二座足球場，以2004至2017年的區長 Necmi Kadıoğlu 命名。"
+      "zh": "Esenyurt Necmi Kadıoğlu Stadium2012年4月23日啟用，是 Esenyurt 第二座足球場，以2004至2017年的區長 Necmi Kadıoğlu 命名。"
     },
     "architecture": {
       "en": "The floodlit ground has a natural grass pitch measuring 105 by 68 metres, and is served by İETT city bus line 142K.",
@@ -46,5 +46,6 @@
       "en": "The stadium is in Esenyurt on the European side of Istanbul, a long way west of the historic centre.",
       "zh": "球場位於伊斯坦堡歐洲側西部的 Esenyurt 區，距舊城很遠，請提早出發。"
     }
-  }
+  },
+  "nameZh": "Esenyurt Necmi Kadıoğlu Stadium"
 }

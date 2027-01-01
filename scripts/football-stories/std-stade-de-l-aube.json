@@ -55,5 +55,9 @@
       "en": "The stadium is in Troyes, in the Aube department that gives it its name. It is a modest-sized ground that is easy to navigate.",
       "zh": "球場位於奧布省首府特魯瓦，球場即以省名命名。規模適中，入場動線容易掌握。"
     }
-  }
+  },
+  "nameZh": "奧布球場",
+  "nameZhAliases": [
+    "奧布"
+  ]
 }

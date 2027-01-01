@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-estadio-universitario-uanl",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Universitario (https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL))",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
+    },
+    {
+      "text": "Opened 1967",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
+    },
+    {
+      "text": "Capacity 45257",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
+    },
+    {
+      "text": "Home: Tigres UANL",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Universitario opened in 1967 in San Nicolás de los Garza.",
+      "zh": "Estadio Universitario於1967年在聖尼古拉斯-德洛斯加爾薩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約45,257席。"
+    },
+    "architecture": {
+      "en": "Estadio Universitario lists about 45,257 seats for football.",
+      "zh": "Estadio Universitario設有足球用草皮與環繞看台，登錄容量約45,257席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Universitario hosts Liga MX fixtures per the league schedule.",
+      "zh": "Estadio Universitario依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Tigres UANL list Estadio Universitario as a home venue in the Liga MX.",
+      "zh": "堤格雷斯UANL在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in San Nicolás de los Garza.",
+      "zh": "球場位於聖尼古拉斯-德洛斯加爾薩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Estadio Universitario"
+}

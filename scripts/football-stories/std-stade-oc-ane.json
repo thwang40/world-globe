@@ -36,7 +36,7 @@
   "sections": {
     "history": {
       "en": "Built on the former Soquence rail yard bought in 2008, the stadium was inaugurated on 12 July 2012. It became the largest stadium in Normandy.",
-      "zh": "球場建在2008年購入的 Soquence 舊鐵路調車場上，2012年7月12日啟用，成為諾曼第地區最大的球場。"
+      "zh": "海洋球場建在2008年購入的 Soquence 舊鐵路調車場上，2012年7月12日啟用，成為諾曼第地區最大的球場。"
     },
     "architecture": {
       "en": "Designed and built by a consortium including architect Luc Delamain, the venue is used mainly for football and has a performance space for shows with larger crowds.",
@@ -54,5 +54,9 @@
       "en": "The stadium is in Le Havre in Seine-Maritime, on the side of the city opposite the old ground. Check your route before setting out.",
       "zh": "球場位於濱海塞納省勒阿弗爾，與舊球場分處城市兩端，出發前請確認路線。"
     }
-  }
+  },
+  "nameZh": "海洋球場",
+  "nameZhAliases": [
+    "海洋"
+  ]
 }

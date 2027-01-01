@@ -61,5 +61,9 @@
       "en": "Take U-Bahn line U6 to Fröttmaning, then follow the gently rising esplanade that leads from the station to the entrances. Drivers can use the large multi-storey car parks beneath that esplanade, but trains avoid the post-match queue on the autobahn. The glowing facade is best seen on the approach after dark.",
       "zh": "搭地鐵 U6 線到 Fröttmaning 站，沿著緩緩上升的步道廣場即可走到入口。步道下方設有大型立體停車場，但搭地鐵可避開賽後高速公路車潮。天黑後由車站走近，正是欣賞發光外牆的最佳角度。"
     }
-  }
+  },
+  "nameZh": "安聯球場",
+  "nameZhAliases": [
+    "安聯"
+  ]
 }

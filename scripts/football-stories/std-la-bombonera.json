@@ -1,0 +1,69 @@
+{
+  "stadiumId": "std-la-bombonera",
+  "nameZh": "糖果盒球場",
+  "nameZhAliases": [
+    "阿爾韋託·J·阿曼多體育場",
+    "拉邦博內拉",
+    "糖果盒",
+    "暱稱糖果盒球場"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/La_Bombonera"
+  ],
+  "claims": [
+    {
+      "text": "Opened 25 May 1940 with a friendly between Boca Juniors and San Lorenzo",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "Official name Estadio Alberto J. Armando honours a long-serving club president; fans call it La Bombonera",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "The flat Dársena Sur stand and steep sides give the chocolate-box profile that produced the nickname",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "Located in the La Boca neighbourhood of Buenos Aires beside the Riachuelo river",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "Boca Juniors have played home league matches here since 1940",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "Hosted Copa Libertadores finals and Argentina national team fixtures",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "Metro and bus lines connect La Boca to the rest of the Buenos Aires metropolitan area",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+      "text": "Capacity listed around 58,000 for football after modern seating rules",
+      "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Boca Juniors moved into Estadio Alberto J. Armando on 25 May 1940, beating San Lorenzo in the inaugural friendly. President Alberto J. Armando gave his name to the official title, while supporters worldwide know it as La Bombonera.",
+      "zh": "博卡青年於1940年5月25日啟用阿爾韋託·J·阿曼多體育場，首場友誼賽擊敗聖洛倫索。主席阿曼多之名寫進正式稱呼，球迷則普遍以拉邦博內拉（糖果盒）暱稱糖果盒球場。"
+    },
+    "architecture": {
+      "en": "Architect Viktor Sulčič and engineer José L. Delpini shaped a ground where one long stand stays unusually low while the other sides rise in tight terraces. That silhouette resembles a box of chocolates and explains the Bombonera nickname.",
+      "zh": "建築師 Viktor Sulčič 與工程師 José L. Delpini 設計出南看臺低矮、其餘三面看臺陡立的輪廓，形似巧克力盒，因而得名「糖果盒」。"
+    },
+    "moments": {
+      "en": "The stadium has staged Copa Libertadores finals and numerous Argentina national team matches. Renovations in the 1990s added upper tiers while keeping the classic enclosed shape.",
+      "zh": "球場曾承辦解放者盃決賽與多場阿根廷國家隊賽事；1990年代增建上層看台，仍保留緊湊包覆的經典外形。"
+    },
+    "homeTeam": {
+      "en": "Boca Juniors have listed La Bombonera as their principal home since 1940, making it one of South America's most photographed club grounds.",
+      "zh": "博卡青年自1940年起以糖果盒球場為主要主場，是南美最具辨識度的俱樂部舞台之一。"
+    },
+    "visiting": {
+      "en": "The ground sits in Buenos Aires' La Boca barrio on the Riachuelo waterfront. Visitors usually reach it by bus or metro and should plan extra time on derby nights.",
+      "zh": "球場位於布宜諾斯艾利斯博加區、里亞丘埃洛河岸。旅客多搭地鐵或公車前往，德比日宜預留更多路程時間。"
+    }
+  }
+}

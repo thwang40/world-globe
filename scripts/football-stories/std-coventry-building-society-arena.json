@@ -48,7 +48,7 @@
   "sections": {
     "history": {
       "en": "Built on the former Foleshill gasworks, the arena replaced Coventry City’s Highfield Road ground, with the club initially as tenants. Wasps rugby club soon bought control of the operating company and relocated here from High Wycombe.",
-      "zh": "球場建在昔日 Foleshill 煤氣廠舊址上，用以取代考文垂的 Highfield Road 主場，球隊起初以租戶身分使用。不久橄欖球隊 Wasps 買下營運公司股權，從海威科姆遷入。"
+      "zh": "高雲地利建房合作社運動場建在昔日 Foleshill 煤氣廠舊址上，用以取代考文垂的 Highfield Road 主場，球隊起初以租戶身分使用。不久橄欖球隊 Wasps 買下營運公司股權，從海威科姆遷入。"
     },
     "architecture": {
       "en": "The complex combines the stadium with an exhibition hall, a hotel and a casino. Early designs envisaged a retractable roof and a pitch that could slide out to reveal a hard floor for concerts.",
@@ -66,5 +66,9 @@
       "en": "The arena lies in Coventry in the West Midlands, on a large regeneration site north of the city centre’s traditional ground. Check the fixture listing for the access arrangements in force on the day.",
       "zh": "球場位於西密德蘭郡考文垂的大型再開發基地上，與市區舊主場不在同一處。出發前請查看當日賽事公告的進場與交通安排。"
     }
-  }
+  },
+  "nameZh": "高雲地利建房合作社運動場",
+  "nameZhAliases": [
+    "高雲地利建房合作社"
+  ]
 }

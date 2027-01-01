@@ -62,5 +62,10 @@
       "en": "The stadium is in Villarreal, a town in the Valencian Community separate from the city of Valencia. Plan transport to the town itself.",
       "zh": "球場位於瓦倫西亞自治區的比利亞雷亞爾鎮，與瓦倫西亞市是不同地方。交通安排請以該鎮為目的地。"
     }
-  }
+  },
+  "nameZh": "陶瓷球場",
+  "nameZhAliases": [
+    "陶瓷",
+    "如今名為陶瓷球場"
+  ]
 }

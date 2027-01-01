@@ -58,5 +58,9 @@
       "en": "The stadium is in Alkmaar, north of Amsterdam. In European competitions it appears as AZ Stadion.",
       "zh": "球場位於阿姆斯特丹以北的阿爾克馬爾；歐戰期間以 AZ Stadion 稱呼。"
     }
-  }
+  },
+  "nameZh": "AFAS體育場",
+  "nameZhAliases": [
+    "AFAS"
+  ]
 }

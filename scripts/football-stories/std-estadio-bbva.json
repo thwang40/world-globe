@@ -1,0 +1,50 @@
+{
+  "stadiumId": "std-estadio-bbva",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_BBVA"
+  ],
+  "claims": [
+    {
+      "text": "Estadio BBVA (https://en.wikipedia.org/wiki/Estadio_BBVA)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
+    },
+    {
+      "text": "Opened 2015",
+      "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
+    },
+    {
+      "text": "Capacity 53500",
+      "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
+    },
+    {
+      "text": "Home: Monterrey",
+      "url": "https://en.wikipedia.org/wiki/Estadio_BBVA"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio BBVA opened in 2015 in Guadalupe.",
+      "zh": "BBVA體育場於2015年在瓜達盧佩啟用，是Liga MX常用比賽場地。公開資料登錄足球容量約53,500席。"
+    },
+    "architecture": {
+      "en": "Estadio BBVA lists about 53,500 seats for football.",
+      "zh": "BBVA體育場設有足球用草皮與環繞看台，登錄容量約53,500席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio BBVA hosts Liga MX fixtures per the league schedule.",
+      "zh": "BBVA體育場依Liga MX賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Monterrey list Estadio BBVA as a home venue in the Liga MX.",
+      "zh": "蒙特雷在Liga MX以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in Guadalupe.",
+      "zh": "球場位於瓜達盧佩，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "BBVA體育場",
+  "nameZhAliases": [
+    "BBVA"
+  ]
+}

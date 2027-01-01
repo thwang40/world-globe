@@ -1,0 +1,47 @@
+{
+  "stadiumId": "std-estadio-juan-carmelo-zerillo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
+  ],
+  "claims": [
+    {
+      "text": "Estadio Juan Carmelo Zerillo (https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
+    },
+    {
+      "text": "Opened 1924",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
+    },
+    {
+      "text": "Capacity 30973",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
+    },
+    {
+      "text": "Home: Gimnasia y Esgrima (LP)",
+      "url": "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
+    }
+  ],
+  "sections": {
+    "history": {
+      "en": "Estadio Juan Carmelo Zerillo opened in 1924 in La Plata.",
+      "zh": "Estadio Juan Carmelo Zerillo於1924年在拉普拉塔啟用，是Liga Profesional常用比賽場地。公開資料登錄足球容量約30,973席。"
+    },
+    "architecture": {
+      "en": "Estadio Juan Carmelo Zerillo lists about 30,973 seats for football.",
+      "zh": "Estadio Juan Carmelo Zerillo設有足球用草皮與環繞看台，登錄容量約30,973席。媒體席與看台配置依聯賽安全規範維護。"
+    },
+    "moments": {
+      "en": "Estadio Juan Carmelo Zerillo hosts Liga Profesional fixtures per the league schedule.",
+      "zh": "Estadio Juan Carmelo Zerillo依Liga Profesional賽程舉行聯賽或盃賽主場比賽。重要賽事檔次以賽程表與新聞報導為準。"
+    },
+    "homeTeam": {
+      "en": "Gimnasia y Esgrima (LP) list Estadio Juan Carmelo Zerillo as a home venue in the Liga Profesional.",
+      "zh": "拉普拉塔體操及劍擊會在Liga Profesional以此為主場，主場賽事資訊以球會公告為準。"
+    },
+    "visiting": {
+      "en": "The ground is in La Plata.",
+      "zh": "球場位於拉普拉塔，建議查詢當地大眾運輸或地圖路線，賽日提早出發較為保險。"
+    }
+  },
+  "nameZh": "Estadio Juan Carmelo Zerillo"
+}

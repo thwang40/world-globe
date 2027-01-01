@@ -62,5 +62,9 @@
       "en": "The stadium is in Pamplona, capital of Navarre, close to the Sadar river. The south end is the place with rail seating if you want to follow the home support.",
       "zh": "球場位於納瓦拉首府潘普洛納、薩達爾河附近。想感受主隊球迷氣氛，可留意設有扶欄座位的南端看臺。"
     }
-  }
+  },
+  "nameZh": "薩達爾球場",
+  "nameZhAliases": [
+    "薩達爾"
+  ]
 }

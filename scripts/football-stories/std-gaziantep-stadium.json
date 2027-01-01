@@ -51,5 +51,9 @@
       "en": "The stadium is about 10 kilometres from Gaziantep’s centre, so arrange transport before match day.",
       "zh": "球場距加濟安泰普市中心約10公里，比賽日前請安排好交通。"
     }
-  }
+  },
+  "nameZh": "加濟安泰普體育場",
+  "nameZhAliases": [
+    "加濟安泰普"
+  ]
 }

@@ -44,7 +44,7 @@
   "sections": {
     "history": {
       "en": "Construction in the Foro Italico began in 1928 under Enrico Del Debbio, with an expansion by Luigi Moretti in 1937. The completed stadium was inaugurated on 17 May 1953 with Italy against Hungary.",
-      "zh": "球場位於 Foro Italico，1928年由 Del Debbio 主持動工，1937年由 Moretti 擴建；1953年5月17日以義大利對匈牙利之戰正式啟用。"
+      "zh": "羅馬奧林匹克體育場位於 Foro Italico，1928年由 Del Debbio 主持動工，1937年由 Moretti 擴建；1953年5月17日以義大利對匈牙利之戰正式啟用。"
     },
     "architecture": {
       "en": "Once able to hold over 100,000 and nicknamed the Stadium of the Hundred Thousand, it is now Rome’s largest sports venue and second in Italy only to San Siro. Sport e Salute owns it and CONI operates it.",
@@ -62,5 +62,9 @@
       "en": "The stadium is in north-western Rome within the Foro Italico sports complex. Derby and rugby days bring heavy traffic, so leave plenty of time.",
       "zh": "球場位於羅馬西北部的 Foro Italico 體育園區。德比或橄欖球比賽日交通擁擠，請提早出發。"
     }
-  }
+  },
+  "nameZh": "羅馬奧林匹克體育場",
+  "nameZhAliases": [
+    "羅馬奧林匹克"
+  ]
 }

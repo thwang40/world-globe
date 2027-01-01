@@ -354,6 +354,46 @@ def _normalize_sentence(s):
     return re.sub(r"\s+", " ", s.strip())
 
 
+def stadium_name_zh_variants(rec):
+    """Display name plus optional aliases; story 繁中 must mention at least one."""
+    nz = (rec.get("nameZh") or "").strip()
+    aliases = rec.get("nameZhAliases") or []
+    if isinstance(aliases, str):
+        aliases = [aliases]
+    names = []
+    if nz:
+        names.append(nz)
+    for a in aliases:
+        a = (a or "").strip()
+        if a and a not in names:
+            names.append(a)
+    return names
+
+
+def assert_detail_uses_stadium_name_zh(stadiums):
+    errors = []
+    for rec in stadiums:
+        if not stadium_detail(rec):
+            continue
+        names = stadium_name_zh_variants(rec)
+        if not names:
+            continue
+        zh = detail_section_text(rec, "zh")
+        if not any(n in zh for n in names):
+            errors.append(
+                {
+                    "id": rec["id"],
+                    "nameZh": rec.get("nameZh"),
+                    "nameZhAliases": rec.get("nameZhAliases"),
+                }
+            )
+    if errors:
+        raise SystemExit(
+            "detail 繁中 must include stadium nameZh or a listed nameZhAliases:\n"
+            + json.dumps(errors[:40], ensure_ascii=False, indent=2)
+        )
+
+
 def assert_no_repeated_detail_sentences(stadiums, min_len=30, min_venues=3):
     counter = Counter()
     for rec in stadiums:
@@ -412,6 +452,7 @@ def validate_stadium_stories(
     assert_section_distinct_within_venue(targets, threshold=section_similarity_threshold)
     assert_detail_opened_years(targets)
     assert_detail_capacity(targets)
+    assert_detail_uses_stadium_name_zh(targets)
     assert_no_repeated_detail_sentences(targets, min_venues=repeated_sentence_min_venues)
 
 

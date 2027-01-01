@@ -32,7 +32,7 @@
   "sections": {
     "history": {
       "en": "The ground in Heverlee was called the Leuven Sports Centre until OH Leuven were formed in 2002, when it took the name Den Dreef.",
-      "zh": "位於 Heverlee 的場地原稱魯汶體育中心，2002年 OH 魯汶成立後改名 Den Dreef。"
+      "zh": "登德里夫球場——位於 Heverlee 的場地原稱魯汶體育中心，2002年 OH 魯汶成立後改名 Den Dreef。"
     },
     "architecture": {
       "en": "A main stand once covered about two-thirds of the touchline. Later the curves were replaced by covered stands built over the running track, bringing fans much closer.",
@@ -50,5 +50,9 @@
       "en": "The stadium is on Kardinaal Mercierlaan in the Heverlee suburb of Leuven, a university city east of Brussels.",
       "zh": "球場位於布魯塞爾以東大學城魯汶的 Heverlee 區 Mercierlaan 大道上。"
     }
-  }
+  },
+  "nameZh": "登德里夫球場",
+  "nameZhAliases": [
+    "登德里夫"
+  ]
 }

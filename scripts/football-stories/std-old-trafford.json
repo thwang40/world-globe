@@ -73,5 +73,9 @@
       "en": "Metrolink stops at Old Trafford, Wharfside and Exchange Quay are each under ten minutes’ walk, and buses run from central Manchester towards Sir Matt Busby Way. The railway halt behind the Sir Bobby Charlton Stand should not be relied on, as matchday services there were stopped. The museum and stadium tour are worth booking separately from a match ticket.",
       "zh": "Metrolink 輕軌的 Old Trafford、Wharfside 與 Exchange Quay 三站步行皆不到10分鐘，曼徹斯特市中心也有公車開往 Sir Matt Busby Way 一帶。波比·查爾頓爵士看臺後方的鐵路小站已停止比賽日服務，請勿依賴。球會博物館與球場導覽可另行預約，適合不看球的日子造訪。"
     }
-  }
+  },
+  "nameZh": "老特拉福德球場",
+  "nameZhAliases": [
+    "老特拉福德"
+  ]
 }

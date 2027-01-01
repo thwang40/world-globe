@@ -28,7 +28,7 @@
   "sections": {
     "history": {
       "en": "The stadium is named for Gürsel Aksel, whom Göztepe revere as their “great captain” after a career devoted to the club.",
-      "zh": "球場紀念終身效力 Göztepe、被球會尊為「偉大隊長」的 Gürsel Aksel，承載球迷情感。"
+      "zh": "Gürsel Aksel Stadium紀念終身效力 Göztepe、被球會尊為「偉大隊長」的 Gürsel Aksel，承載球迷情感。"
     },
     "architecture": {
       "en": "It is part of a sports and healthy-life centre with a club museum, exhibition halls, food courts, parking and a 650-metre walking track on the roof.",
@@ -46,5 +46,6 @@
       "en": "The stadium is in Üçkuyular, in the Göztepe neighbourhood of Konak district, İzmir, and ESHOT buses serve it.",
       "zh": "球場位於伊茲密爾 Konak 區 Göztepe 一帶的 Üçkuyular，可搭 ESHOT 公車抵達。"
     }
-  }
+  },
+  "nameZh": "Gürsel Aksel Stadium"
 }

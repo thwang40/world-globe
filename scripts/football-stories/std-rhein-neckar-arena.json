@@ -50,5 +50,9 @@
       "en": "The Sinsheim-Museum/Arena S-Bahn stop on the Elsenz Valley line is just over a kilometre away, and shuttle buses run from Sinsheim main station.",
       "zh": "可搭 Elsenz 河谷線 S-Bahn 至 Sinsheim-Museum/Arena 站，步行約一公里多；辛斯海姆主車站也有接駁公車。"
     }
-  }
+  },
+  "nameZh": "SNP競技場",
+  "nameZhAliases": [
+    "SNP"
+  ]
 }

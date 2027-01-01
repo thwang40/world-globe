@@ -54,5 +54,9 @@
       "en": "The stadium is in Leverkusen in North Rhine-Westphalia. It is compact compared with neighbouring giants, so tickets for big fixtures go quickly.",
       "zh": "球場位於北萊茵－西發利亞邦的勒沃庫森。相較鄰近大型球場，這裡規模緊湊，焦點戰門票宜及早購買。"
     }
-  }
+  },
+  "nameZh": "拜耳競技場",
+  "nameZhAliases": [
+    "拜耳"
+  ]
 }

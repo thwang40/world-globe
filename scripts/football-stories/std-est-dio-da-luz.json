@@ -58,5 +58,10 @@
       "en": "The stadium is in Lisbon and is officially named Estádio do Sport Lisboa e Benfica. Look for either name on travel information.",
       "zh": "球場位於里斯本，正式名稱為「里斯本與本菲卡體育場」，查詢交通時兩種名稱都可能出現。"
     }
-  }
+  },
+  "nameZh": "光明球場",
+  "nameZhAliases": [
+    "光明",
+    "取代舊光明球場"
+  ]
 }

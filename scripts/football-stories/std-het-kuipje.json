@@ -37,7 +37,7 @@
   "sections": {
     "history": {
       "en": "KVC Westerlo’s ground, affectionately “’t Kuipje”, was among the first in Belgium to take down crowd fences.",
-      "zh": "韋斯達路的球場暱稱「小浴盆」（'t Kuipje），是比利時最早拆除場邊圍欄的球場之一。"
+      "zh": "Het Kuipje——韋斯達路的球場暱稱「小浴盆」（'t Kuipje），是比利時最早拆除場邊圍欄的球場之一。"
     },
     "architecture": {
       "en": "From 2008–09 it had a heated pitch, becoming only the third Belgian club ground after Genk and Standard to offer one.",
@@ -55,5 +55,6 @@
       "en": "The stadium is in Westerlo in the Campine region of Antwerp province. It is a relaxed, small-town match day. The training pitches around it make the site easy to recognise.",
       "zh": "球場位於安特衛普省肯彭地區的韋斯特洛，感受悠閒的小鎮比賽日。周邊成排的訓練球場是辨認方向的好地標，循著前往即可找到入口。"
     }
-  }
+  },
+  "nameZh": "Het Kuipje"
 }
