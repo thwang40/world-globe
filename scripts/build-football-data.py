@@ -15,6 +15,7 @@ ZH_SUPPLEMENT_PATH = ROOT / "scripts/football-intro-zh-supplement.json"
 WIKI_BY_ID_PATH = ROOT / "scripts/football-stadium-wiki-by-id.json"
 MANUAL_FACTS_PATH = ROOT / "scripts/football-stadium-manual-facts.json"
 LABELS_PATH = ROOT / "scripts/football-stadium-labels.json"
+CITY_ZH_MAP_PATH = ROOT / "scripts/football-city-zh-map.json"
 WIKI_PATH = Path("/tmp/football-wiki.json")
 FACTS_PATH = Path("/tmp/football-wiki-facts.json")
 OUT = ROOT / "public/data/football.json"
@@ -46,6 +47,7 @@ ALIASES = load_json(ALIASES_PATH, {})
 WIKI_BY_ID = load_json(WIKI_BY_ID_PATH, {})
 MANUAL_FACTS = load_json(MANUAL_FACTS_PATH, {})
 STADIUM_LABELS = load_json(LABELS_PATH, {})
+CITY_ZH_FALLBACK = load_json(CITY_ZH_MAP_PATH, {})
 PLACE_INTRO_RE = re.compile(
         r"\bis a (?:province|locality|district|municipality|metropolitan municipality|"
     r"neighborhood|partido|department)\b|"
@@ -88,6 +90,7 @@ EXTRA_COORDS = {
     "Tainan Municipal Football Field": (22.975556, 120.209722),
     "Estadio Libertadores de América": (-34.669167, -58.368611),
     "Estadio Tomás Adolfo Ducó": (-34.606667, -58.429167),
+    "Estadio Riazor": (43.3687, -8.4175),
 }
 
 
@@ -224,6 +227,13 @@ def apply_stadium_labels(raw, rec, corrections):
             )
             rec[field] = val
     if rec.get("city") and city_field_invalid(rec.get("cityZh") or ""):
+        key = rec["city"].split(",")[0].strip()
+        guess = CITY_ZH_FALLBACK.get(key, "")
+        if guess:
+            guess = to_traditional_zh(guess)
+        if guess and not city_field_invalid(guess):
+            rec["cityZh"] = guess
+    if rec.get("city") and city_field_invalid(rec.get("cityZh") or ""):
         raise SystemExit(
             f"stadium {raw['id']} missing cityZh for city {rec.get('city')!r} in labels file"
         )
@@ -240,6 +250,22 @@ def assert_stadium_city_labels(stadiums):
     if bad:
         raise SystemExit(
             "stadium city/cityZh must be set and free of wikitext:\n"
+            + json.dumps(bad[:40], ensure_ascii=False, indent=2)
+        )
+
+
+PAREN_SUFFIX_RE = re.compile(r"\s+\([^)]+\)\s*$")
+
+
+def assert_stadium_names_no_parenthetical(stadiums):
+    bad = []
+    for rec in stadiums:
+        name = (rec.get("name") or "").strip()
+        if PAREN_SUFFIX_RE.search(name):
+            bad.append({"id": rec["id"], "name": name})
+    if bad:
+        raise SystemExit(
+            "stadium display name must not end with a disambiguation parenthetical:\n"
             + json.dumps(bad[:40], ensure_ascii=False, indent=2)
         )
 
@@ -369,11 +395,12 @@ def default_intro_en(raw, rec):
 
 
 def main():
-    global STADIUM_LABELS
+    global STADIUM_LABELS, CITY_ZH_FALLBACK
     if not CATALOG.exists():
         subprocess.check_call([sys.executable, str(ROOT / "scripts/gen_football_catalog.py")])
     ensure_wiki()
     STADIUM_LABELS = load_json(LABELS_PATH, {})
+    CITY_ZH_FALLBACK = load_json(CITY_ZH_MAP_PATH, {})
     intro_overrides = load_json(OVERRIDES_PATH, {})
     zh_supplement = load_json(ZH_SUPPLEMENT_PATH, {})
     blob = json.loads(CATALOG.read_text(encoding="utf-8"))
@@ -456,9 +483,10 @@ def main():
     assert_intro_quality(stadiums)
     assert_stadium_city_labels(stadiums)
     assert_stadium_display_names(stadiums)
+    assert_stadium_names_no_parenthetical(stadiums)
     payload = {
         "leagueSeasons": blob.get("leagueSeasons", {}),
-        "sources": ["https://en.wikipedia.org/wiki/2025–26_Premier_League"],
+        "sources": ["https://en.wikipedia.org/wiki/2026–27_Premier_League"],
         "teams": teams,
         "stadiums": stadiums,
     }
@@ -485,5 +513,41 @@ def main():
     print("fact_corrections", len(corrections))
 
 
+def validate_committed():
+    if not OUT.exists():
+        raise SystemExit(f"missing {OUT}")
+    payload = json.loads(OUT.read_text(encoding="utf-8"))
+    teams = payload.get("teams") or []
+    stadiums = payload.get("stadiums") or []
+    expectations = load_json(EXPECTATIONS_PATH, {})
+    assert_league_team_counts(teams, expectations)
+    assert_mls_conferences(teams)
+    assert_no_null_opened_capacity(stadiums, {})
+    assert_stadium_wiki_targets(stadiums)
+    assert_intro_quality(stadiums)
+    assert_stadium_city_labels(stadiums)
+    assert_stadium_display_names(stadiums)
+    assert_stadium_names_no_parenthetical(stadiums)
+    mismatches = []
+    cap_mismatches = []
+    for stadium in stadiums:
+        mismatches.extend(find_opening_year_mismatches(stadium))
+        cap_mismatches.extend(find_intro_capacity_mismatches(stadium))
+    if mismatches:
+        raise SystemExit(
+            "intro opening-year mismatches:\n"
+            + json.dumps(mismatches[:25], ensure_ascii=False, indent=2)
+        )
+    if cap_mismatches:
+        raise SystemExit(
+            "intro capacity mismatches:\n"
+            + json.dumps(cap_mismatches[:25], ensure_ascii=False, indent=2)
+        )
+    print("validate-only ok", "teams", len(teams), "stadiums", len(stadiums))
+
+
 if __name__ == "__main__":
-    main()
+    if "--validate-only" in sys.argv:
+        validate_committed()
+    else:
+        main()

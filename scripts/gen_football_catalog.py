@@ -45,6 +45,47 @@ def wiki_wikitext(title):
     return data["parse"]["wikitext"]["*"]
 
 
+def normalize_season_label(s):
+    if not s:
+        return ""
+    return s.strip().replace("-", "–")
+
+
+def season_from_wiki_title(title):
+    t = normalize_season_label(title)
+    m = re.match(r"^(\d{4}–\d{2}|\d{4})\b", t)
+    return m.group(1) if m else ""
+
+
+def season_from_wikitext(wt):
+    for pat in (
+        r"\|\s*season\s*=\s*\[\[([^\]|]+)",
+        r"\|\s*season\s*=\s*([^\n|}\]]+)",
+    ):
+        m = re.search(pat, wt, re.I)
+        if m:
+            raw = m.group(1).strip()
+            raw = re.sub(r"\{\{[^}]+\}\}", "", raw).strip()
+            m2 = re.match(r"(\d{4}–\d{2}|\d{4})", normalize_season_label(raw))
+            if m2:
+                return m2.group(1)
+    return ""
+
+
+def assert_page_season(lid, expected_season, wiki_title, wt):
+    expected = normalize_season_label(expected_season)
+    title_norm = normalize_season_label(wiki_title)
+    parsed = normalize_season_label(season_from_wikitext(wt) or season_from_wiki_title(wiki_title))
+    if not parsed:
+        if expected and expected in title_norm:
+            return
+        raise RuntimeError(f"{lid}: could not parse season from {wiki_title}")
+    if parsed != expected:
+        raise RuntimeError(
+            f"{lid}: Wikipedia page season {parsed!r} != label {expected!r} ({wiki_title})"
+        )
+
+
 def slug(s, max_len=64):
     s = re.sub(r"[^a-zA-Z0-9]+", "-", s.strip().lower()).strip("-")
     return s[:max_len] or "x"
@@ -766,6 +807,7 @@ def main():
         title = lg["wiki"]
         print("parse", lid, title)
         wt = wiki_wikitext(title)
+        assert_page_season(lid, lg["season"], title, wt)
         manual_k = ROOT / "scripts/football-kleague1.json"
         if lg.get("matrixStadiums") and manual_k.exists():
             rows = []

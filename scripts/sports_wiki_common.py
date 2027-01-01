@@ -391,6 +391,7 @@ def clean_location_cell(raw):
     t = re.sub(r"<ref[^/]*/>", "", t)
     t = re.sub(r"'''+?", "", t)
     t = re.sub(r"\[\[([^|\]]+)(?:\|[^\]]+)?\]\]", r"\1", t)
+    t = re.sub(r"\{\{nowrap\|([^}]+)\}\}", r"\1", t, flags=re.I)
     t = re.sub(r"<[^>]+>", "", t)
     return t.strip()
 

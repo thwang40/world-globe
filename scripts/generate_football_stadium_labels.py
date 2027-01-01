@@ -105,7 +105,34 @@ CITY_ZH_MANUAL = {
     "Victoria": "維多利亞",
     "Yenimahalle": "耶尼馬哈勒",
     "Vigo": "維戈",
+    "Coventry": "考文垂",
+    "Ipswich": "伊普斯威奇",
+    "Hull": "赫爾",
+    "Kingston upon Hull": "赫爾",
+    "A Coruña": "拉科魯尼亞",
+    "Málaga": "馬拉加",
+    "Paderborn": "帕德博恩",
+    "Schalke": "沙爾克04",
+    "Beveren": "貝弗倫",
     "Villarreal": "比利亞雷亞爾",
+    "Diyarbakır": "迪亞巴克爾",
+    "Erzurum": "埃爾祖魯姆",
+    "Frosinone": "弗羅西諾內",
+    "Gelsenkirchen": "蓋爾森基興",
+    "Kasımpaşa": "卡西姆帕沙",
+    "Kortrijk": "科特賴克",
+    "Le Mans": "勒芒",
+    "Leeuwarden": "呂伐登",
+    "Lommel": "洛默爾",
+    "Monza": "蒙扎",
+    "Reggio Emilia": "雷焦艾米利亞",
+    "Santander": "桑坦德",
+    "Spiesen-Elversberg": "施皮森-埃爾弗斯貝格",
+    "The Hague": "海牙",
+    "Tilburg": "蒂爾堡",
+    "Troyes": "特魯瓦",
+    "Venice": "威尼斯",
+    "Çorum": "喬魯姆",
 }
 
 sys_path = ROOT / "scripts"
@@ -119,7 +146,24 @@ from sports_wiki_common import (  # noqa: E402
     to_traditional_zh,
 )
 
+VENUE_DISPLAY_OVERRIDES = {
+    "Stamford Bridge (stadium)": "Stamford Bridge",
+    "San Mamés Stadium (2013)": "San Mamés Stadium",
+    "Red Bull Arena (Leipzig)": "Red Bull Arena",
+    "Stade Jean-Bouin (Paris)": "Stade Jean-Bouin",
+    "Estádio de São Miguel (Ponta Delgada)": "Estádio de São Miguel",
+    "Estadio Monumental (Buenos Aires)": "Estadio Mas Monumental",
+    "Toyota Stadium (Texas)": "Toyota Stadium",
+    "Estadio Universitario (UANL)": "Estadio Universitario",
+    "Nissan Stadium (Yokohama)": "Nissan Stadium",
+    "Toyota Stadium (Japan)": "Toyota Stadium",
+    "Sydney Football Stadium (2022)": "Allianz Stadium",
+    "Te Kaha (stadium)": "One New Zealand Stadium",
+    "Wellington Regional Stadium": "One New Zealand Stadium",
+}
+
 DISPLAY_NAME_BY_WIKI = {
+    **VENUE_DISPLAY_OVERRIDES,
     "City of Manchester Stadium": "Etihad Stadium",
     "Spotify Camp Nou": "Camp Nou",
     "Şenol Güneş Stadium": "Papara Park",
@@ -186,6 +230,12 @@ LABELS_BY_ID = {
         "cityZh": "鹿嶋",
     },
     "std-etihad-stadium": {"name": "Etihad Stadium", "nameZh": "阿提哈德球場", "city": "Manchester", "cityZh": "曼徹斯特"},
+    "std-te-kaha-stadium": {
+        "name": "One New Zealand Stadium",
+        "nameZh": "One New Zealand 體育場",
+        "city": "Christchurch",
+        "cityZh": "基督城",
+    },
     "std-complexo-desportivo-fc-alverca": {
         "name": "Complexo Desportivo FC Alverca",
         "nameZh": "阿爾韋卡足球綜合設施",
@@ -372,11 +422,24 @@ def fetch_city_zh_langlinks(city_zh_map, city_keys):
     )
 
 
+def strip_paren_disambig(name):
+    if not name:
+        return name
+    if name in VENUE_DISPLAY_OVERRIDES:
+        return VENUE_DISPLAY_OVERRIDES[name]
+    m = re.match(r"^(.*)\s+\([^)]+\)\s*$", name.strip())
+    if m:
+        core = m.group(1).strip()
+        return VENUE_DISPLAY_OVERRIDES.get(name, core)
+    return name
+
+
 def pick_display_name(stadium_id, catalog_name, wiki_title, resolved):
     if stadium_id in LABELS_BY_ID and LABELS_BY_ID[stadium_id].get("name"):
         return LABELS_BY_ID[stadium_id]["name"]
     base = resolved or wiki_title or catalog_name
     base = DISPLAY_NAME_BY_WIKI.get(base, base)
+    base = strip_paren_disambig(base)
     if looks_like_venue_display_name(base):
         return base
     if looks_like_venue_display_name(wiki_title):
