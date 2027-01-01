@@ -55,6 +55,7 @@ jobs:
           python3 scripts/merge-motogp-stories.py --validate-only
           python3 scripts/build-hosts-data.py --validate-only
           python3 scripts/merge-hosts-stories.py --validate-only
+          python3 scripts/build-winter-data.py --validate-only
           python3 scripts/apply_sport_stadium_name_zh_overrides.py
           python3 scripts/merge-baseball-stories.py --validate-only
           python3 scripts/merge-basketball-stories.py --validate-only
