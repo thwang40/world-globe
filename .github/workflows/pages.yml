@@ -37,6 +37,8 @@ jobs:
           python3 scripts/build-football-data.py --validate-only
           python3 scripts/build-f1-data.py --validate-only
           python3 scripts/merge-f1-stories.py --validate-only
+          python3 scripts/build-tabletennis-data.py --validate-only
+          python3 scripts/merge-tabletennis-stories.py --validate-only
           python3 scripts/build-tennis-data.py --validate-only
           python3 scripts/merge-tennis-stories.py --validate-only
           python3 scripts/build-nfl-data.py --validate-only
