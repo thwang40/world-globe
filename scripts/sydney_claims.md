@@ -28,7 +28,6 @@ Checked date: **2027-01-01** unless noted. Image captures: **2027-01-01**.
 | public/img/cities/sydney/flights-china-airlines-ci51.webp | https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-sydney | 2027-01-01 |
 | public/img/cities/sydney/flights-ci051-schedule.webp | https://flybeyond.china-airlines.com/destination/oceania/expansion-travel | 2027-01-01 |
 | public/img/cities/sydney/flights-starlux-sydney.webp | https://www.starlux-airlines.com/flights/en-tw/flights-from-taipei-to-sydney | 2027-01-01 |
-| public/img/cities/sydney/flights-eva-brisbane.webp | https://flights.evaair.com/en-au/flights-from-brisbane-to-taipei | 2027-01-01 |
 | public/img/cities/sydney/opal-fare-caps.webp | https://transportnsw.info/tickets-fares/fares/adult-opal-fares | 2027-01-01 |
 | public/img/cities/sydney/opal-airport-access-fee.webp | https://transportnsw.info/tickets-fares/getting-to-from-sydney-airport | 2027-01-01 |
 | public/img/cities/sydney/airport-terminal-maps.webp | https://www.sydneyairport.com.au/airport-guide/arriving/international/maps | 2027-01-01 |

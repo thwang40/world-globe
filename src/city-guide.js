@@ -48,8 +48,12 @@ function renderSegments(segments, localeKey) {
       if (part.t === "link") {
         const href = safeHttps(part.url);
         if (!href) return escapeHtml(part.v);
-        const checked = part.checked ? `<span class="city-guide-link-date">${escapeHtml(part.checked)}</span>` : "";
-        return `<a class="city-guide-inline-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(part.v)}</a>${checked}`;
+        const label = escapeHtml(part.v);
+        const title = part.checked ? `${part.v} (${part.checked})` : part.v;
+        const date = part.checked
+          ? `<time class="city-guide-link-date" datetime="${escapeHtml(part.checked)}">${escapeHtml(part.checked)}</time>`
+          : "";
+        return `<sup class="city-guide-cite"><a class="city-guide-inline-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(title)}">${label}</a>${date}</sup>`;
       }
       return escapeHtml(part.v || "");
     })

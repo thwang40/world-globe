@@ -619,16 +619,6 @@
           "sourceTitleEn": "STARLUX — TPE to Sydney",
           "sourceTitleZh": "星宇航空 — 台北至雪梨",
           "captured": "2027-01-01"
-        },
-        {
-          "type": "image",
-          "src": "img/cities/sydney/flights-eva-brisbane.webp",
-          "captionEn": "EVA Air Brisbane–Taipei route — connect to Sydney in Australia.",
-          "captionZh": "長榮航空布里斯本—台北航線，可再轉澳洲國內線至雪梨。",
-          "sourceUrl": "https://flights.evaair.com/en-au/flights-from-brisbane-to-taipei",
-          "sourceTitleEn": "EVA Air — BNE–TPE",
-          "sourceTitleZh": "長榮航空 — 布里斯本至台北",
-          "captured": "2027-01-01"
         }
       ],
       "sources": [
