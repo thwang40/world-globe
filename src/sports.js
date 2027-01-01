@@ -50,6 +50,7 @@ function venueCountWord() {
 function pickMessage() {
   if (state.sportId === "f1") return tx("pickCircuit");
   if (state.sportId === "tennis") return tx("pickVenue");
+  if (state.sportId === "nfl") return tx("pickNfl");
   return state.sportId === "basketball" ? tx("pickArena") : tx("pickStadium");
 }
 
@@ -58,6 +59,7 @@ function loadingMessage() {
   if (state.sportId === "football") return tx("loadingFootball");
   if (state.sportId === "f1") return tx("loadingF1");
   if (state.sportId === "tennis") return tx("loadingTennis");
+  if (state.sportId === "nfl") return tx("loadingNfl");
   return tx("loadingBaseball");
 }
 
@@ -66,6 +68,7 @@ function failMessage() {
   if (state.sportId === "football") return tx("failFootball");
   if (state.sportId === "f1") return tx("failF1");
   if (state.sportId === "tennis") return tx("failTennis");
+  if (state.sportId === "nfl") return tx("failNfl");
   return tx("failBaseball");
 }
 
@@ -240,6 +243,8 @@ function leagueSection(league, leagueTeams) {
     ordered = [...leagueTeams].sort((a, b) => a.name.localeCompare(b.name));
   } else if (state.sportId === "tennis") {
     ordered = [...leagueTeams].sort((a, b) => (a.eventEnd || "").localeCompare(b.eventEnd || ""));
+  } else if (state.sportId === "nfl" && league === "NFL") {
+    ordered = [...leagueTeams].sort((a, b) => teamName(a).localeCompare(teamName(b)));
   }
   const conferences = config.conferences[league] || [];
   const body = conferences.length
@@ -572,6 +577,7 @@ export async function mountSports(options = {}) {
               <button type="button" data-sport="football"></button>
               <button type="button" data-sport="f1"></button>
               <button type="button" data-sport="tennis"></button>
+              <button type="button" data-sport="nfl"></button>
             </div>
             <h2 data-sports-title></h2>
             <p data-sports-later hidden></p>
