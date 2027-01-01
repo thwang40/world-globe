@@ -9,39 +9,16 @@ SEASON = "2027"
 
 SOURCES = [
     "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship",
+    "https://www.europeantour.com/dpworld-tour/article/dp-world-tour-announces-its-2027-global-tournament-schedule",
+    "https://www.lpga.com/news/2026/lpga-tour-announces-2027-schedule",
     "https://www.skysports.com/golf/news/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more",
-    "https://www.golfchannel.com/lpga/news/lpgas-2027-schedule-features-33-events-upped-prize-money-smarter-routing",
-    "https://www.lpga.com/tournaments",
     "https://www.theplayers.com/tickets",
     "https://www.rydercup.com/news-media/dates-announced-for-the-2027-ryder-cup",
     "https://www.randa.org/en/articles/the-open-returns-to-the-home-of-golf-in-2027",
 ]
 
-# id, league, filterTags, name, nameZh, stadiumId, eventStart, eventEnd
-EVENTS = [
-    ("golf-evt-players", "Players", [], "The Players Championship", "球員錦標賽",
-     "golf-crs-tpc-sawgrass", "2027-03-11", "2027-03-14"),
-    ("golf-evt-masters", "MensMajor", ["Famous"], "Masters Tournament", "名人賽",
-     "golf-crs-augusta-national", "2027-04-08", "2027-04-11"),
-    ("golf-evt-chevron", "WomensMajor", [], "The Chevron Championship", "雪佛龍錦標賽",
-     "golf-crs-memorial-park", "2027-04-22", "2027-04-25"),
-    ("golf-evt-pga-championship", "MensMajor", [], "PGA Championship", "PGA錦標賽",
-     "golf-crs-pga-frisco", "2027-05-20", "2027-05-23"),
-    ("golf-evt-us-womens-open", "WomensMajor", [], "US Women's Open", "美國女子公開賽",
-     "golf-crs-inverness", "2027-06-03", "2027-06-06"),
-    ("golf-evt-us-open", "MensMajor", ["Famous"], "US Open", "美國公開賽",
-     "golf-crs-pebble-beach", "2027-06-17", "2027-06-20"),
-    ("golf-evt-womens-pga", "WomensMajor", [], "KPMG Women's PGA Championship", "KPMG女子PGA錦標賽",
-     "golf-crs-congressional", "2027-06-24", "2027-06-27"),
-    ("golf-evt-evian", "WomensMajor", [], "The Amundi Evian Championship", "阿蒙迪愛維養錦標賽",
-     "golf-crs-evian", "2027-07-08", "2027-07-11"),
-    ("golf-evt-open", "MensMajor", ["Famous"], "The Open Championship", "英國公開賽",
-     "golf-crs-st-andrews", "2027-07-15", "2027-07-18"),
-    ("golf-evt-womens-open", "WomensMajor", [], "AIG Women's Open", "AIG英國女子公開賽",
-     "golf-crs-royal-st-georges", "2027-07-29", "2027-08-01"),
-    ("golf-evt-ryder-cup", "RyderCup", [], "Ryder Cup", "萊德盃",
-     "golf-crs-adare-manor", "2027-09-17", "2027-09-19"),
-]
+from golf_events import EVENTS  # noqa: E402
+from golf_stadiums_extra import STADIUMS_EXTRA  # noqa: E402
 
 STADIUMS = {
     "golf-crs-augusta-national": {
@@ -312,3 +289,5 @@ STADIUMS = {
         "sourceUrl": "https://en.wikipedia.org/wiki/Adare_Manor",
     },
 }
+
+STADIUMS.update(STADIUMS_EXTRA)
