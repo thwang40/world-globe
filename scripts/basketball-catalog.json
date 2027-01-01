@@ -1,0 +1,3903 @@
+{
+  "teams": [
+    {
+      "id": "nba-bos",
+      "league": "NBA",
+      "name": "Boston Celtics",
+      "nameZh": "波士頓塞爾提克",
+      "stadiumId": "nba-td",
+      "conference": "East"
+    },
+    {
+      "id": "nba-bkn",
+      "league": "NBA",
+      "name": "Brooklyn Nets",
+      "nameZh": "布魯克林籃網",
+      "stadiumId": "nba-barclays",
+      "conference": "East"
+    },
+    {
+      "id": "nba-nyk",
+      "league": "NBA",
+      "name": "New York Knicks",
+      "nameZh": "紐約尼克",
+      "stadiumId": "nba-msg",
+      "conference": "East"
+    },
+    {
+      "id": "nba-phi",
+      "league": "NBA",
+      "name": "Philadelphia 76ers",
+      "nameZh": "費城七六人",
+      "stadiumId": "nba-wells",
+      "conference": "East"
+    },
+    {
+      "id": "nba-tor",
+      "league": "NBA",
+      "name": "Toronto Raptors",
+      "nameZh": "多倫多暴龍",
+      "stadiumId": "nba-scotiabank",
+      "conference": "East"
+    },
+    {
+      "id": "nba-chi",
+      "league": "NBA",
+      "name": "Chicago Bulls",
+      "nameZh": "芝加哥公牛",
+      "stadiumId": "nba-united",
+      "conference": "East"
+    },
+    {
+      "id": "nba-cle",
+      "league": "NBA",
+      "name": "Cleveland Cavaliers",
+      "nameZh": "克里夫蘭騎士",
+      "stadiumId": "nba-rocket",
+      "conference": "East"
+    },
+    {
+      "id": "nba-det",
+      "league": "NBA",
+      "name": "Detroit Pistons",
+      "nameZh": "底特律活塞",
+      "stadiumId": "nba-lca",
+      "conference": "East"
+    },
+    {
+      "id": "nba-ind",
+      "league": "NBA",
+      "name": "Indiana Pacers",
+      "nameZh": "印第安納溜馬",
+      "stadiumId": "nba-gainbridge",
+      "conference": "East"
+    },
+    {
+      "id": "nba-mil",
+      "league": "NBA",
+      "name": "Milwaukee Bucks",
+      "nameZh": "密爾瓦基公鹿",
+      "stadiumId": "nba-fiserv",
+      "conference": "East"
+    },
+    {
+      "id": "nba-atl",
+      "league": "NBA",
+      "name": "Atlanta Hawks",
+      "nameZh": "亞特蘭大老鷹",
+      "stadiumId": "nba-statefarm",
+      "conference": "East"
+    },
+    {
+      "id": "nba-cha",
+      "league": "NBA",
+      "name": "Charlotte Hornets",
+      "nameZh": "夏洛特黃蜂",
+      "stadiumId": "nba-spectrum",
+      "conference": "East"
+    },
+    {
+      "id": "nba-mia",
+      "league": "NBA",
+      "name": "Miami Heat",
+      "nameZh": "邁阿密熱火",
+      "stadiumId": "nba-kaseya",
+      "conference": "East"
+    },
+    {
+      "id": "nba-orl",
+      "league": "NBA",
+      "name": "Orlando Magic",
+      "nameZh": "奧蘭多魔術",
+      "stadiumId": "nba-kia",
+      "conference": "East"
+    },
+    {
+      "id": "nba-was",
+      "league": "NBA",
+      "name": "Washington Wizards",
+      "nameZh": "華盛頓巫師",
+      "stadiumId": "nba-capitalone",
+      "conference": "East"
+    },
+    {
+      "id": "nba-den",
+      "league": "NBA",
+      "name": "Denver Nuggets",
+      "nameZh": "丹佛金塊",
+      "stadiumId": "nba-ball",
+      "conference": "West"
+    },
+    {
+      "id": "nba-min",
+      "league": "NBA",
+      "name": "Minnesota Timberwolves",
+      "nameZh": "明尼蘇達灰狼",
+      "stadiumId": "nba-target",
+      "conference": "West"
+    },
+    {
+      "id": "nba-okc",
+      "league": "NBA",
+      "name": "Oklahoma City Thunder",
+      "nameZh": "奧克拉荷馬城雷霆",
+      "stadiumId": "nba-paycom",
+      "conference": "West"
+    },
+    {
+      "id": "nba-por",
+      "league": "NBA",
+      "name": "Portland Trail Blazers",
+      "nameZh": "波特蘭拓荒者",
+      "stadiumId": "nba-moda",
+      "conference": "West"
+    },
+    {
+      "id": "nba-uta",
+      "league": "NBA",
+      "name": "Utah Jazz",
+      "nameZh": "猶他爵士",
+      "stadiumId": "nba-delta",
+      "conference": "West"
+    },
+    {
+      "id": "nba-gsw",
+      "league": "NBA",
+      "name": "Golden State Warriors",
+      "nameZh": "金州勇士",
+      "stadiumId": "nba-chase",
+      "conference": "West"
+    },
+    {
+      "id": "nba-lac",
+      "league": "NBA",
+      "name": "Los Angeles Clippers",
+      "nameZh": "洛杉磯快艇",
+      "stadiumId": "nba-intuit",
+      "conference": "West"
+    },
+    {
+      "id": "nba-lal",
+      "league": "NBA",
+      "name": "Los Angeles Lakers",
+      "nameZh": "洛杉磯湖人",
+      "stadiumId": "nba-crypto",
+      "conference": "West"
+    },
+    {
+      "id": "nba-phx",
+      "league": "NBA",
+      "name": "Phoenix Suns",
+      "nameZh": "鳳凰城太陽",
+      "stadiumId": "nba-footprint",
+      "conference": "West"
+    },
+    {
+      "id": "nba-sac",
+      "league": "NBA",
+      "name": "Sacramento Kings",
+      "nameZh": "沙加緬度國王",
+      "stadiumId": "nba-golden1",
+      "conference": "West"
+    },
+    {
+      "id": "nba-dal",
+      "league": "NBA",
+      "name": "Dallas Mavericks",
+      "nameZh": "達拉斯獨行俠",
+      "stadiumId": "nba-aac",
+      "conference": "West"
+    },
+    {
+      "id": "nba-hou",
+      "league": "NBA",
+      "name": "Houston Rockets",
+      "nameZh": "休士頓火箭",
+      "stadiumId": "nba-toyota-hou",
+      "conference": "West"
+    },
+    {
+      "id": "nba-mem",
+      "league": "NBA",
+      "name": "Memphis Grizzlies",
+      "nameZh": "曼菲斯灰熊",
+      "stadiumId": "nba-fedex",
+      "conference": "West"
+    },
+    {
+      "id": "nba-nop",
+      "league": "NBA",
+      "name": "New Orleans Pelicans",
+      "nameZh": "紐奧良鵜鶘",
+      "stadiumId": "nba-smoothie",
+      "conference": "West"
+    },
+    {
+      "id": "nba-sas",
+      "league": "NBA",
+      "name": "San Antonio Spurs",
+      "nameZh": "聖安東尼奧馬刺",
+      "stadiumId": "nba-frost",
+      "conference": "West"
+    },
+    {
+      "id": "tpbl-dreamers",
+      "league": "TPBL",
+      "name": "Formosa Dreamers",
+      "nameZh": "福爾摩沙夢想家",
+      "stadiumId": "tpbl-taichung"
+    },
+    {
+      "id": "tpbl-lioneers",
+      "league": "TPBL",
+      "name": "Hsinchu Toplus Lioneers",
+      "nameZh": "新竹御嶿攻城獅",
+      "stadiumId": "tpbl-hsinchu"
+    },
+    {
+      "id": "tpbl-aquas",
+      "league": "TPBL",
+      "name": "Kaohsiung Aquas",
+      "nameZh": "高雄全家海神",
+      "stadiumId": "tpbl-kaohsiung"
+    },
+    {
+      "id": "tpbl-dea",
+      "league": "TPBL",
+      "name": "New Taipei CTBC DEA",
+      "nameZh": "新北中信特攻",
+      "stadiumId": "tpbl-xinzhuang"
+    },
+    {
+      "id": "tpbl-kings",
+      "league": "TPBL",
+      "name": "New Taipei Kings",
+      "nameZh": "新北國王",
+      "stadiumId": "tpbl-xinzhuang"
+    },
+    {
+      "id": "tpbl-mars",
+      "league": "TPBL",
+      "name": "Taipei Taishin Mars",
+      "nameZh": "臺北台新戰神",
+      "stadiumId": "tpbl-heping-tpbl"
+    },
+    {
+      "id": "tpbl-leopards",
+      "league": "TPBL",
+      "name": "Taoyuan Taiwan Beer Leopards",
+      "nameZh": "桃園台啤永豐雲豹",
+      "stadiumId": "tpbl-taoyuan"
+    },
+    {
+      "id": "plg-braves",
+      "league": "PLG",
+      "name": "Taipei Fubon Braves",
+      "nameZh": "臺北富邦勇士",
+      "stadiumId": "plg-heping"
+    },
+    {
+      "id": "plg-pilots",
+      "league": "PLG",
+      "name": "Taoyuan Pauian Pilots",
+      "nameZh": "桃園璏園領航猿",
+      "stadiumId": "plg-taoyuan"
+    },
+    {
+      "id": "plg-ark",
+      "league": "PLG",
+      "name": "Yankey Ark",
+      "nameZh": "洋基工程方舟",
+      "stadiumId": "plg-hsinchu"
+    },
+    {
+      "id": "plg-ghosthawks",
+      "league": "PLG",
+      "name": "TSG GhostHawks",
+      "nameZh": "台鋼獵鷹",
+      "stadiumId": "plg-ncku"
+    },
+    {
+      "id": "b1-akita",
+      "league": "B.PREMIER",
+      "name": "Akita Northern Happinets",
+      "nameZh": "秋田北部快船",
+      "stadiumId": "b1-akita-gym",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-altiri",
+      "league": "B.PREMIER",
+      "name": "Altiri Chiba",
+      "nameZh": "千葉阿爾提瑞",
+      "stadiumId": "b1-chiba-port",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-alvark",
+      "league": "B.PREMIER",
+      "name": "Alvark Tokyo",
+      "nameZh": "東京阿爾法克",
+      "stadiumId": "b1-toyota-tokyo",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-jets",
+      "league": "B.PREMIER",
+      "name": "Chiba Jets",
+      "nameZh": "千葉噴射機",
+      "stadiumId": "b1-lala",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-gunma",
+      "league": "B.PREMIER",
+      "name": "Gunma Crane Thunders",
+      "nameZh": "群馬起重機雷電",
+      "stadiumId": "b1-ota",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-robots",
+      "league": "B.PREMIER",
+      "name": "Ibaraki Robots",
+      "nameZh": "茨城機器人",
+      "stadiumId": "b1-mito",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-brave",
+      "league": "B.PREMIER",
+      "name": "Kawasaki Brave Thunders",
+      "nameZh": "川崎勇者雷霆",
+      "stadiumId": "b1-todoroki",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-levanga",
+      "league": "B.PREMIER",
+      "name": "Levanga Hokkaido",
+      "nameZh": "北海道雷班加",
+      "stadiumId": "b1-kitayell",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-89ers",
+      "league": "B.PREMIER",
+      "name": "Sendai 89ers",
+      "nameZh": "仙台89人",
+      "stadiumId": "b1-xebio",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-sunrockers",
+      "league": "B.PREMIER",
+      "name": "Sun Rockers Shibuya",
+      "nameZh": "澀谷太陽搖滾者",
+      "stadiumId": "b1-toyota-tokyo",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-grouses",
+      "league": "B.PREMIER",
+      "name": "Toyama Grouses",
+      "nameZh": "富山群馬",
+      "stadiumId": "b1-toyama",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-brex",
+      "league": "B.PREMIER",
+      "name": "Utsunomiya Brex",
+      "nameZh": "宇都宮布雷克斯",
+      "stadiumId": "b1-brex",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-corsairs",
+      "league": "B.PREMIER",
+      "name": "Yokohama B-Corsairs",
+      "nameZh": "橫濱B海盜",
+      "stadiumId": "b1-yokohama",
+      "conference": "B.East"
+    },
+    {
+      "id": "b1-dragonflies",
+      "league": "B.PREMIER",
+      "name": "Hiroshima Dragonflies",
+      "nameZh": "廣島蜻蜓",
+      "stadiumId": "b1-hiroshima",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-storks",
+      "league": "B.PREMIER",
+      "name": "Kobe Storks",
+      "nameZh": "神戶鸛",
+      "stadiumId": "b1-kobe",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-hannaryz",
+      "league": "B.PREMIER",
+      "name": "Kyoto Hannaryz",
+      "nameZh": "京都漢陽",
+      "stadiumId": "b1-kyoto",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-velca",
+      "league": "B.PREMIER",
+      "name": "Nagasaki Velca",
+      "nameZh": "長崎維爾卡",
+      "stadiumId": "b1-velca",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-dolphins",
+      "league": "B.PREMIER",
+      "name": "Nagoya Diamond Dolphins",
+      "nameZh": "名古屋鑽石海豚",
+      "stadiumId": "b1-nagoya",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-evessa",
+      "league": "B.PREMIER",
+      "name": "Osaka Evessa",
+      "nameZh": "大阪Evessa",
+      "stadiumId": "b1-osaka",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-kings",
+      "league": "B.PREMIER",
+      "name": "Ryukyu Golden Kings",
+      "nameZh": "琉球黃金國王",
+      "stadiumId": "b1-okinawa",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-ballooners",
+      "league": "B.PREMIER",
+      "name": "Saga Ballooners",
+      "nameZh": "佐賀氣球人",
+      "stadiumId": "b1-saga",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-neo",
+      "league": "B.PREMIER",
+      "name": "San-en NeoPhoenix",
+      "nameZh": "三遠新星",
+      "stadiumId": "b1-sanen",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-seahorses",
+      "league": "B.PREMIER",
+      "name": "SeaHorses Mikawa",
+      "nameZh": "三河海馬",
+      "stadiumId": "b1-mikawa",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-lakes",
+      "league": "B.PREMIER",
+      "name": "Shiga Lakes",
+      "nameZh": "滋賀湖",
+      "stadiumId": "b1-shiga",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-magic",
+      "league": "B.PREMIER",
+      "name": "Shimane Susanoo Magic",
+      "nameZh": "島根須佐之男",
+      "stadiumId": "b1-shimane",
+      "conference": "B.West"
+    },
+    {
+      "id": "b1-bravew",
+      "league": "B.PREMIER",
+      "name": "Shinshu Brave Warriors",
+      "nameZh": "信州勇士",
+      "stadiumId": "b1-shinshu",
+      "conference": "B.West"
+    },
+    {
+      "id": "kbl-anyang",
+      "league": "KBL",
+      "name": "Anyang Jung Kwan Jang Red Boosters",
+      "nameZh": "安養正官庄",
+      "stadiumId": "kbl-anyang"
+    },
+    {
+      "id": "kbl-kcc",
+      "league": "KBL",
+      "name": "Busan KCC Egis",
+      "nameZh": "釜山KCC",
+      "stadiumId": "kbl-sajik"
+    },
+    {
+      "id": "kbl-lg",
+      "league": "KBL",
+      "name": "Changwon LG Sakers",
+      "nameZh": "昌原LG",
+      "stadiumId": "kbl-changwon"
+    },
+    {
+      "id": "kbl-kogas",
+      "league": "KBL",
+      "name": "Daegu KOGAS Pegasus",
+      "nameZh": "大邱KOGAS",
+      "stadiumId": "kbl-daegu"
+    },
+    {
+      "id": "kbl-sono",
+      "league": "KBL",
+      "name": "Goyang Sono Skygunners",
+      "nameZh": "高陽索諾",
+      "stadiumId": "kbl-goyang"
+    },
+    {
+      "id": "kbl-thunders",
+      "league": "KBL",
+      "name": "Seoul Samsung Thunders",
+      "nameZh": "首爾三星雷霆",
+      "stadiumId": "kbl-jamsil"
+    },
+    {
+      "id": "kbl-knights",
+      "league": "KBL",
+      "name": "Seoul SK Knights",
+      "nameZh": "首爾SK騎士",
+      "stadiumId": "kbl-jamsil"
+    },
+    {
+      "id": "kbl-kt",
+      "league": "KBL",
+      "name": "Suwon KT Sonicboom",
+      "nameZh": "水原KT",
+      "stadiumId": "kbl-suwon"
+    },
+    {
+      "id": "kbl-mobis",
+      "league": "KBL",
+      "name": "Ulsan Hyundai Mobis Phoebus",
+      "nameZh": "蔚山摩比斯",
+      "stadiumId": "kbl-ulsan"
+    },
+    {
+      "id": "kbl-db",
+      "league": "KBL",
+      "name": "Wonju DB Promy",
+      "nameZh": "原州DB",
+      "stadiumId": "kbl-wonju"
+    },
+    {
+      "id": "cba-duck",
+      "league": "CBA",
+      "name": "Beijing Ducks",
+      "nameZh": "北京首鋼",
+      "stadiumId": "cba-wukesong"
+    },
+    {
+      "id": "cba-royal",
+      "league": "CBA",
+      "name": "Beijing Royal Fighters",
+      "nameZh": "北京紫禁勇士",
+      "stadiumId": "cba-national"
+    },
+    {
+      "id": "cba-jilin",
+      "league": "CBA",
+      "name": "Jilin Northeast Tigers",
+      "nameZh": "吉林東北虎",
+      "stadiumId": "cba-changchun"
+    },
+    {
+      "id": "cba-liaoning",
+      "league": "CBA",
+      "name": "Liaoning Flying Leopards",
+      "nameZh": "遼寧飛豹",
+      "stadiumId": "cba-liaoning"
+    },
+    {
+      "id": "cba-qingdao",
+      "league": "CBA",
+      "name": "Qingdao Eagles",
+      "nameZh": "青島雄鷹",
+      "stadiumId": "cba-guoxin"
+    },
+    {
+      "id": "cba-shandong",
+      "league": "CBA",
+      "name": "Shandong Hi-Speed Kirin",
+      "nameZh": "山東麒麟",
+      "stadiumId": "cba-shandong"
+    },
+    {
+      "id": "cba-shanxi",
+      "league": "CBA",
+      "name": "Shanxi Loongs",
+      "nameZh": "山西猛龍",
+      "stadiumId": "cba-shanxi"
+    },
+    {
+      "id": "cba-sichuan",
+      "league": "CBA",
+      "name": "Sichuan Blue Whales",
+      "nameZh": "四川鯨魚",
+      "stadiumId": "cba-jinqiang"
+    },
+    {
+      "id": "cba-tianjin",
+      "league": "CBA",
+      "name": "Tianjin Pioneers",
+      "nameZh": "天津先行者",
+      "stadiumId": "cba-tianjin"
+    },
+    {
+      "id": "cba-xinjiang",
+      "league": "CBA",
+      "name": "Xinjiang Flying Tigers",
+      "nameZh": "新疆飛虎",
+      "stadiumId": "cba-urumqi"
+    },
+    {
+      "id": "cba-fujian",
+      "league": "CBA",
+      "name": "Fujian Sturgeons",
+      "nameZh": "福建鱘",
+      "stadiumId": "cba-zuchang"
+    },
+    {
+      "id": "cba-guangdong",
+      "league": "CBA",
+      "name": "Guangdong Southern Tigers",
+      "nameZh": "廣東宏遠",
+      "stadiumId": "cba-dongguan"
+    },
+    {
+      "id": "cba-guangzhou",
+      "league": "CBA",
+      "name": "Guangzhou Loong Lions",
+      "nameZh": "廣州龍獅",
+      "stadiumId": "cba-tianhe"
+    },
+    {
+      "id": "cba-jiangsu",
+      "league": "CBA",
+      "name": "Jiangsu Dragons",
+      "nameZh": "江蘇龍",
+      "stadiumId": "cba-suzhou"
+    },
+    {
+      "id": "cba-nanjing",
+      "league": "CBA",
+      "name": "Nanjing Monkey Kings",
+      "nameZh": "南京同曦",
+      "stadiumId": "cba-nanjing"
+    },
+    {
+      "id": "cba-ningbo",
+      "league": "CBA",
+      "name": "Ningbo Rockets",
+      "nameZh": "寧波火箭",
+      "stadiumId": "cba-ningbo"
+    },
+    {
+      "id": "cba-shanghai",
+      "league": "CBA",
+      "name": "Shanghai Sharks",
+      "nameZh": "上海大鯊魚",
+      "stadiumId": "cba-shanghai"
+    },
+    {
+      "id": "cba-shenzhen",
+      "league": "CBA",
+      "name": "Shenzhen Leopards",
+      "nameZh": "深圳烈豹",
+      "stadiumId": "cba-shenzhen"
+    },
+    {
+      "id": "cba-golden",
+      "league": "CBA",
+      "name": "Zhejiang Golden Bulls",
+      "nameZh": "浙江金牛",
+      "stadiumId": "cba-binjiang"
+    },
+    {
+      "id": "cba-lions",
+      "league": "CBA",
+      "name": "Zhejiang Guangsha Lions",
+      "nameZh": "浙江廣廈",
+      "stadiumId": "cba-hangzhou"
+    },
+    {
+      "id": "el-anadolu",
+      "league": "EuroLeague",
+      "name": "Anadolu Efes",
+      "nameZh": "安納多盧艾菲斯",
+      "stadiumId": "el-bdc",
+      "country": "TR"
+    },
+    {
+      "id": "el-besiktas",
+      "league": "EuroLeague",
+      "name": "Beşiktaş Fuzul",
+      "nameZh": "貝西克塔斯",
+      "stadiumId": "el-bdc",
+      "country": "TR"
+    },
+    {
+      "id": "el-milan",
+      "league": "EuroLeague",
+      "name": "Olimpia Milano",
+      "nameZh": "米蘭奧林匹亞",
+      "stadiumId": "el-unipol",
+      "country": "IT"
+    },
+    {
+      "id": "el-barca",
+      "league": "EuroLeague",
+      "name": "FC Barcelona",
+      "nameZh": "巴塞隆納",
+      "stadiumId": "el-palau",
+      "country": "ES"
+    },
+    {
+      "id": "el-bayern",
+      "league": "EuroLeague",
+      "name": "FC Bayern Munich",
+      "nameZh": "拜仁慕尼黑",
+      "stadiumId": "el-sap",
+      "country": "DE"
+    },
+    {
+      "id": "el-zvezda",
+      "league": "EuroLeague",
+      "name": "Crvena zvezda",
+      "nameZh": "紅星",
+      "stadiumId": "el-belgrade",
+      "country": "RS"
+    },
+    {
+      "id": "el-dubai",
+      "league": "EuroLeague",
+      "name": "Dubai Basketball",
+      "nameZh": "杜拜籃球",
+      "stadiumId": "el-coca",
+      "country": "AE"
+    },
+    {
+      "id": "el-fener",
+      "league": "EuroLeague",
+      "name": "Fenerbahçe",
+      "nameZh": "費內巴切",
+      "stadiumId": "el-ulker",
+      "country": "TR"
+    },
+    {
+      "id": "el-hapoel",
+      "league": "EuroLeague",
+      "name": "Hapoel Tel Aviv",
+      "nameZh": "特拉維夫哈波爾",
+      "stadiumId": "el-menora",
+      "country": "IL"
+    },
+    {
+      "id": "el-baskonia",
+      "league": "EuroLeague",
+      "name": "Baskonia",
+      "nameZh": "巴斯克尼亞",
+      "stadiumId": "el-buesa",
+      "country": "ES"
+    },
+    {
+      "id": "el-asvel",
+      "league": "EuroLeague",
+      "name": "LDLC ASVEL",
+      "nameZh": "ASVEL",
+      "stadiumId": "el-ldlc",
+      "country": "FR"
+    },
+    {
+      "id": "el-maccabi",
+      "league": "EuroLeague",
+      "name": "Maccabi Tel Aviv",
+      "nameZh": "特拉維夫馬卡比",
+      "stadiumId": "el-menora",
+      "country": "IL"
+    },
+    {
+      "id": "el-olympiacos",
+      "league": "EuroLeague",
+      "name": "Olympiacos",
+      "nameZh": "奧林匹亞科斯",
+      "stadiumId": "el-sef",
+      "country": "GR"
+    },
+    {
+      "id": "el-panathinaikos",
+      "league": "EuroLeague",
+      "name": "Panathinaikos",
+      "nameZh": "帕納辛奈克斯",
+      "stadiumId": "el-oaka",
+      "country": "GR"
+    },
+    {
+      "id": "el-paris",
+      "league": "EuroLeague",
+      "name": "Paris Basketball",
+      "nameZh": "巴黎籃球",
+      "stadiumId": "el-adidas",
+      "country": "FR"
+    },
+    {
+      "id": "el-partizan",
+      "league": "EuroLeague",
+      "name": "Partizan",
+      "nameZh": "游擊隊",
+      "stadiumId": "el-belgrade",
+      "country": "RS"
+    },
+    {
+      "id": "el-real",
+      "league": "EuroLeague",
+      "name": "Real Madrid",
+      "nameZh": "皇家馬德里",
+      "stadiumId": "el-movistar",
+      "country": "ES"
+    },
+    {
+      "id": "el-valencia",
+      "league": "EuroLeague",
+      "name": "Valencia Basket",
+      "nameZh": "瓦倫西亞",
+      "stadiumId": "el-roig",
+      "country": "ES"
+    },
+    {
+      "id": "el-virtus",
+      "league": "EuroLeague",
+      "name": "Virtus Bologna",
+      "nameZh": "維圖斯博洛尼亞",
+      "stadiumId": "el-unipol-hall",
+      "country": "IT"
+    },
+    {
+      "id": "el-zalgiris",
+      "league": "EuroLeague",
+      "name": "Žalgiris",
+      "nameZh": "Žalgiris",
+      "stadiumId": "el-zalgiris-arena",
+      "country": "LT"
+    },
+    {
+      "id": "nbl-36ers",
+      "league": "NBL",
+      "name": "Adelaide 36ers",
+      "nameZh": "阿德雷德36人",
+      "stadiumId": "nbl-adelaide"
+    },
+    {
+      "id": "nbl-bullets",
+      "league": "NBL",
+      "name": "Brisbane Bullets",
+      "nameZh": "布里斯本子彈",
+      "stadiumId": "nbl-brisbane"
+    },
+    {
+      "id": "nbl-taipans",
+      "league": "NBL",
+      "name": "Cairns Taipans",
+      "nameZh": "凱恩斯蟒蛇",
+      "stadiumId": "nbl-cairns"
+    },
+    {
+      "id": "nbl-hawks",
+      "league": "NBL",
+      "name": "Illawarra Hawks",
+      "nameZh": "伊拉瓦拉鷹",
+      "stadiumId": "nbl-wollongong"
+    },
+    {
+      "id": "nbl-united",
+      "league": "NBL",
+      "name": "Melbourne United",
+      "nameZh": "墨爾本聯",
+      "stadiumId": "nbl-john"
+    },
+    {
+      "id": "nbl-breakers",
+      "league": "NBL",
+      "name": "New Zealand Breakers",
+      "nameZh": "紐西蘭破壞者",
+      "stadiumId": "nbl-auckland"
+    },
+    {
+      "id": "nbl-wildcats",
+      "league": "NBL",
+      "name": "Perth Wildcats",
+      "nameZh": "伯斯野貓",
+      "stadiumId": "nbl-perth"
+    },
+    {
+      "id": "nbl-phoenix",
+      "league": "NBL",
+      "name": "South East Melbourne Phoenix",
+      "nameZh": "東南墨爾本鳳凰",
+      "stadiumId": "nbl-john"
+    },
+    {
+      "id": "nbl-kings",
+      "league": "NBL",
+      "name": "Sydney Kings",
+      "nameZh": "雪梨國王",
+      "stadiumId": "nbl-sydney"
+    },
+    {
+      "id": "nbl-jackjumpers",
+      "league": "NBL",
+      "name": "Tasmania JackJumpers",
+      "nameZh": "塔斯馬尼亞跳跳虎",
+      "stadiumId": "nbl-hobart"
+    },
+    {
+      "id": "pba-ginebra",
+      "league": "PBA",
+      "name": "Barangay Ginebra San Miguel",
+      "nameZh": "巴朗蓋生力啤酒"
+    },
+    {
+      "id": "pba-blackwater",
+      "league": "PBA",
+      "name": "Blackwater Bossing",
+      "nameZh": "黑水老板"
+    },
+    {
+      "id": "pba-converge",
+      "league": "PBA",
+      "name": "Converge FiberXers",
+      "nameZh": "匯聚電信"
+    },
+    {
+      "id": "pba-magnolia",
+      "league": "PBA",
+      "name": "Magnolia Chicken Timplados Hotshots",
+      "nameZh": "北極鳥暖流"
+    },
+    {
+      "id": "pba-meralco",
+      "league": "PBA",
+      "name": "Meralco Bolts",
+      "nameZh": "馬尼拉電力"
+    },
+    {
+      "id": "pba-nlex",
+      "league": "PBA",
+      "name": "NLEX Road Warriors",
+      "nameZh": "NLEX公路勇士"
+    },
+    {
+      "id": "pba-phoenix",
+      "league": "PBA",
+      "name": "Phoenix Super LPG Fuel Masters",
+      "nameZh": "鳳凰燃料大師"
+    },
+    {
+      "id": "pba-rain",
+      "league": "PBA",
+      "name": "Rain or Shine Elasto Painters",
+      "nameZh": "雨人陽光"
+    },
+    {
+      "id": "pba-smb",
+      "league": "PBA",
+      "name": "San Miguel Beermen",
+      "nameZh": "生力啤酒人"
+    },
+    {
+      "id": "pba-terrafirma",
+      "league": "PBA",
+      "name": "Terrafirma Dyip",
+      "nameZh": "大地吉普"
+    },
+    {
+      "id": "pba-tnt",
+      "league": "PBA",
+      "name": "TNT Tropang 5G",
+      "nameZh": "TNT熱電"
+    }
+  ],
+  "stadiums": [
+    {
+      "id": "nba-aac",
+      "league": "NBA",
+      "wiki": "American Airlines Center",
+      "name": "American Airlines Center",
+      "nameZh": "American Airlines Center",
+      "city": "Dallas",
+      "cityZh": "達拉斯",
+      "country": "US",
+      "opened": 2001,
+      "capacity": 19200,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "American Airlines Center is an NBA arena in Dallas. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "American Airlines Center 位在達拉斯，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-dal"
+      ]
+    },
+    {
+      "id": "nba-ball",
+      "league": "NBA",
+      "wiki": "Ball Arena",
+      "name": "Ball Arena",
+      "nameZh": "Ball Arena",
+      "city": "Denver",
+      "cityZh": "丹佛",
+      "country": "US",
+      "opened": 1999,
+      "capacity": 19520,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Ball Arena is an NBA arena in Denver. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Ball Arena 位在丹佛，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-den"
+      ]
+    },
+    {
+      "id": "nba-barclays",
+      "league": "NBA",
+      "wiki": "Barclays Center",
+      "name": "Barclays Center",
+      "nameZh": "Barclays Center",
+      "city": "Brooklyn",
+      "cityZh": "布魯克林",
+      "country": "US",
+      "opened": 2012,
+      "capacity": 17732,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Barclays Center is an NBA arena in Brooklyn. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Barclays Center 位在布魯克林，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-bkn"
+      ]
+    },
+    {
+      "id": "nba-capitalone",
+      "league": "NBA",
+      "wiki": "Capital One Arena",
+      "name": "Capital One Arena",
+      "nameZh": "Capital One Arena",
+      "city": "Washington, D.C.",
+      "cityZh": "華盛頓",
+      "country": "US",
+      "opened": 1997,
+      "capacity": 20333,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Capital One Arena is an NBA arena in Washington, D.C.. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Capital One Arena 位在華盛頓，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-was"
+      ]
+    },
+    {
+      "id": "nba-chase",
+      "league": "NBA",
+      "wiki": "Chase Center",
+      "name": "Chase Center",
+      "nameZh": "Chase Center",
+      "city": "San Francisco",
+      "cityZh": "舊金山",
+      "country": "US",
+      "opened": 2019,
+      "capacity": 18064,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Chase Center is an NBA arena in San Francisco. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Chase Center 位在舊金山，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-gsw"
+      ]
+    },
+    {
+      "id": "nba-crypto",
+      "league": "NBA",
+      "wiki": "Crypto.com Arena",
+      "name": "Crypto.com Arena",
+      "nameZh": "Crypto.com Arena",
+      "city": "Los Angeles",
+      "cityZh": "洛杉磯",
+      "country": "US",
+      "opened": 1999,
+      "capacity": 18997,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Crypto.com Arena is an NBA arena in Los Angeles. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Crypto.com Arena 位在洛杉磯，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-lal"
+      ]
+    },
+    {
+      "id": "nba-delta",
+      "league": "NBA",
+      "wiki": "Delta Center",
+      "name": "Delta Center",
+      "nameZh": "Delta Center",
+      "city": "Salt Lake City",
+      "cityZh": "鹽湖城",
+      "country": "US",
+      "opened": 1991,
+      "capacity": 18306,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Delta Center is an NBA arena in Salt Lake City. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Delta Center 位在鹽湖城，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-uta"
+      ]
+    },
+    {
+      "id": "nba-fedex",
+      "league": "NBA",
+      "wiki": "FedExForum",
+      "name": "FedExForum",
+      "nameZh": "FedExForum",
+      "city": "Memphis",
+      "cityZh": "曼菲斯",
+      "country": "US",
+      "opened": 2004,
+      "capacity": 17794,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "FedExForum is an NBA arena in Memphis. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "FedExForum 位在曼菲斯，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-mem"
+      ]
+    },
+    {
+      "id": "nba-fiserv",
+      "league": "NBA",
+      "wiki": "Fiserv Forum",
+      "name": "Fiserv Forum",
+      "nameZh": "Fiserv Forum",
+      "city": "Milwaukee",
+      "cityZh": "密爾瓦基",
+      "country": "US",
+      "opened": 2018,
+      "capacity": 17341,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Fiserv Forum is an NBA arena in Milwaukee. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Fiserv Forum 位在密爾瓦基，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-mil"
+      ]
+    },
+    {
+      "id": "nba-frost",
+      "league": "NBA",
+      "wiki": "Frost Bank Center",
+      "name": "Frost Bank Center",
+      "nameZh": "Frost Bank Center",
+      "city": "San Antonio",
+      "cityZh": "聖安東尼奧",
+      "country": "US",
+      "opened": 2002,
+      "capacity": 18354,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Frost Bank Center is an NBA arena in San Antonio. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Frost Bank Center 位在聖安東尼奧，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-sas"
+      ]
+    },
+    {
+      "id": "nba-gainbridge",
+      "league": "NBA",
+      "wiki": "Gainbridge Fieldhouse",
+      "name": "Gainbridge Fieldhouse",
+      "nameZh": "Gainbridge Fieldhouse",
+      "city": "Indianapolis",
+      "cityZh": "印第安納波利斯",
+      "country": "US",
+      "opened": 1999,
+      "capacity": 17923,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Gainbridge Fieldhouse is an NBA arena in Indianapolis. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Gainbridge Fieldhouse 位在印第安納波利斯，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-ind"
+      ]
+    },
+    {
+      "id": "nba-golden1",
+      "league": "NBA",
+      "wiki": "Golden 1 Center",
+      "name": "Golden 1 Center",
+      "nameZh": "Golden 1 Center",
+      "city": "Sacramento",
+      "cityZh": "沙加緬度",
+      "country": "US",
+      "opened": 2016,
+      "capacity": 17611,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Golden 1 Center is an NBA arena in Sacramento. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Golden 1 Center 位在沙加緬度，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-sac"
+      ]
+    },
+    {
+      "id": "nba-intuit",
+      "league": "NBA",
+      "wiki": "Intuit Dome",
+      "name": "Intuit Dome",
+      "nameZh": "Intuit Dome",
+      "city": "Inglewood",
+      "cityZh": "英格伍德",
+      "country": "US",
+      "opened": 2024,
+      "capacity": 18000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Intuit Dome is an NBA arena in Inglewood. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Intuit Dome 位在英格伍德，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-lac"
+      ]
+    },
+    {
+      "id": "nba-kaseya",
+      "league": "NBA",
+      "wiki": "Kaseya Center",
+      "name": "Kaseya Center",
+      "nameZh": "Kaseya Center",
+      "city": "Miami",
+      "cityZh": "邁阿密",
+      "country": "US",
+      "opened": 1999,
+      "capacity": 19600,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Kaseya Center is an NBA arena in Miami. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Kaseya Center 位在邁阿密，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-mia"
+      ]
+    },
+    {
+      "id": "nba-kia",
+      "league": "NBA",
+      "wiki": "Kia Center",
+      "name": "Kia Center",
+      "nameZh": "Kia Center",
+      "city": "Orlando",
+      "cityZh": "奧蘭多",
+      "country": "US",
+      "opened": 2010,
+      "capacity": 18846,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Kia Center is an NBA arena in Orlando. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Kia Center 位在奧蘭多，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-orl"
+      ]
+    },
+    {
+      "id": "nba-lca",
+      "league": "NBA",
+      "wiki": "Little Caesars Arena",
+      "name": "Little Caesars Arena",
+      "nameZh": "Little Caesars Arena",
+      "city": "Detroit",
+      "cityZh": "底特律",
+      "country": "US",
+      "opened": 2017,
+      "capacity": 20332,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Little Caesars Arena is an NBA arena in Detroit. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Little Caesars Arena 位在底特律，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-det"
+      ]
+    },
+    {
+      "id": "nba-msg",
+      "league": "NBA",
+      "wiki": "Madison Square Garden",
+      "name": "Madison Square Garden",
+      "nameZh": "麥迪遜廣場花園",
+      "city": "New York",
+      "cityZh": "紐約",
+      "country": "US",
+      "opened": 1968,
+      "capacity": 19812,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Madison Square Garden is an NBA arena in New York. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "麥迪遜廣場花園 位在紐約，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-nyk"
+      ]
+    },
+    {
+      "id": "nba-moda",
+      "league": "NBA",
+      "wiki": "Moda Center",
+      "name": "Moda Center",
+      "nameZh": "Moda Center",
+      "city": "Portland",
+      "cityZh": "波特蘭",
+      "country": "US",
+      "opened": 1995,
+      "capacity": 19411,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Moda Center is an NBA arena in Portland. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Moda Center 位在波特蘭，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-por"
+      ]
+    },
+    {
+      "id": "nba-footprint",
+      "league": "NBA",
+      "wiki": "Footprint Center",
+      "name": "Footprint Center",
+      "nameZh": "Mortgage Matchup Center",
+      "city": "Phoenix",
+      "cityZh": "鳳凰城",
+      "country": "US",
+      "opened": 1992,
+      "capacity": 17071,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Footprint Center is an NBA arena in Phoenix. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Mortgage Matchup Center 位在鳳凰城，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-phx"
+      ]
+    },
+    {
+      "id": "nba-paycom",
+      "league": "NBA",
+      "wiki": "Paycom Center",
+      "name": "Paycom Center",
+      "nameZh": "Paycom Center",
+      "city": "Oklahoma City",
+      "cityZh": "奧克拉荷馬市",
+      "country": "US",
+      "opened": 2002,
+      "capacity": 18203,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Paycom Center is an NBA arena in Oklahoma City. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Paycom Center 位在奧克拉荷馬市，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-okc"
+      ]
+    },
+    {
+      "id": "nba-rocket",
+      "league": "NBA",
+      "wiki": "Rocket Mortgage FieldHouse",
+      "name": "Rocket Arena",
+      "nameZh": "Rocket Arena",
+      "city": "Cleveland",
+      "cityZh": "克里夫蘭",
+      "country": "US",
+      "opened": 1994,
+      "capacity": 19432,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Rocket Arena is an NBA arena in Cleveland. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Rocket Arena 位在克里夫蘭，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-cle"
+      ]
+    },
+    {
+      "id": "nba-scotiabank",
+      "league": "NBA",
+      "wiki": "Scotiabank Arena",
+      "name": "Scotiabank Arena",
+      "nameZh": "Scotiabank Arena",
+      "city": "Toronto",
+      "cityZh": "多倫多",
+      "country": "CA",
+      "opened": 1999,
+      "capacity": 19800,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Scotiabank Arena is an NBA arena in Toronto. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Scotiabank Arena 位在多倫多，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-tor"
+      ]
+    },
+    {
+      "id": "nba-smoothie",
+      "league": "NBA",
+      "wiki": "Smoothie King Center",
+      "name": "Smoothie King Center",
+      "nameZh": "Smoothie King Center",
+      "city": "New Orleans",
+      "cityZh": "紐奧良",
+      "country": "US",
+      "opened": 1999,
+      "capacity": 16867,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Smoothie King Center is an NBA arena in New Orleans. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Smoothie King Center 位在紐奧良，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-nop"
+      ]
+    },
+    {
+      "id": "nba-spectrum",
+      "league": "NBA",
+      "wiki": "Spectrum Center",
+      "name": "Spectrum Center",
+      "nameZh": "Spectrum Center",
+      "city": "Charlotte",
+      "cityZh": "夏洛特",
+      "country": "US",
+      "opened": 2005,
+      "capacity": 19077,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Spectrum Center is an NBA arena in Charlotte. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Spectrum Center 位在夏洛特，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-cha"
+      ]
+    },
+    {
+      "id": "nba-statefarm",
+      "league": "NBA",
+      "wiki": "State Farm Arena",
+      "name": "State Farm Arena",
+      "nameZh": "State Farm Arena",
+      "city": "Atlanta",
+      "cityZh": "亞特蘭大",
+      "country": "US",
+      "opened": 1999,
+      "capacity": 17044,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "State Farm Arena is an NBA arena in Atlanta. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "State Farm Arena 位在亞特蘭大，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-atl"
+      ]
+    },
+    {
+      "id": "nba-target",
+      "league": "NBA",
+      "wiki": "Target Center",
+      "name": "Target Center",
+      "nameZh": "Target Center",
+      "city": "Minneapolis",
+      "cityZh": "明尼亞波利斯",
+      "country": "US",
+      "opened": 1990,
+      "capacity": 18024,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Target Center is an NBA arena in Minneapolis. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Target Center 位在明尼亞波利斯，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-min"
+      ]
+    },
+    {
+      "id": "nba-td",
+      "league": "NBA",
+      "wiki": "TD Garden",
+      "name": "TD Garden",
+      "nameZh": "TD Garden",
+      "city": "Boston",
+      "cityZh": "波士頓",
+      "country": "US",
+      "opened": 1995,
+      "capacity": 19156,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "TD Garden is an NBA arena in Boston. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "TD Garden 位在波士頓，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-bos"
+      ]
+    },
+    {
+      "id": "nba-toyota-hou",
+      "league": "NBA",
+      "wiki": "Toyota Center",
+      "name": "Toyota Center",
+      "nameZh": "Toyota Center",
+      "city": "Houston",
+      "cityZh": "休士頓",
+      "country": "US",
+      "opened": 2003,
+      "capacity": 18055,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Toyota Center is an NBA arena in Houston. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Toyota Center 位在休士頓，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-hou"
+      ]
+    },
+    {
+      "id": "nba-united",
+      "league": "NBA",
+      "wiki": "United Center",
+      "name": "United Center",
+      "nameZh": "United Center",
+      "city": "Chicago",
+      "cityZh": "芝加哥",
+      "country": "US",
+      "opened": 1994,
+      "capacity": 20917,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "United Center is an NBA arena in Chicago. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "United Center 位在芝加哥，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-chi"
+      ]
+    },
+    {
+      "id": "nba-wells",
+      "league": "NBA",
+      "wiki": "Wells Fargo Center (Philadelphia)",
+      "name": "Wells Fargo Center",
+      "nameZh": "Xfinity Mobile Arena",
+      "city": "Philadelphia",
+      "cityZh": "費城",
+      "country": "US",
+      "opened": 1996,
+      "capacity": 20007,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Wells Fargo Center is an NBA arena in Philadelphia. It hosts professional basketball on a hardwood court under a closed roof.",
+      "introZh": "Xfinity Mobile Arena 位在費城，是 NBA 室內硬木地板主場之一。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nba-phi"
+      ]
+    },
+    {
+      "id": "tpbl-taichung",
+      "league": "TPBL",
+      "wiki": "Taichung Intercontinental Basketball Stadium",
+      "name": "Taichung Intercontinental Basketball Stadium",
+      "nameZh": "臺中洲際籃球館",
+      "city": "Taichung",
+      "cityZh": "臺中",
+      "country": "TW",
+      "opened": 2006,
+      "capacity": 16000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Taichung Intercontinental Basketball Stadium hosts TPBL games including the Formosa Dreamers’ home games in the 2026–27 season.",
+      "introZh": "臺中洲際籃球館在 2026–27 季是 TPBL 賽事場地，也是福爾摩沙夢想家的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "tpbl-dreamers"
+      ]
+    },
+    {
+      "id": "tpbl-hsinchu",
+      "league": "TPBL",
+      "wiki": "Hsinchu County Stadium",
+      "name": "Hsinchu County Stadium",
+      "nameZh": "新竹縣體育館",
+      "city": "Hsinchu County",
+      "cityZh": "新竹縣",
+      "country": "TW",
+      "opened": 1993,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Hsinchu County Stadium is the home arena of the Hsinchu Toplus Lioneers in the Taiwan Professional Basketball League.",
+      "introZh": "新竹縣體育館是 TPBL 新竹御嶿攻城獅的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "tpbl-lioneers"
+      ]
+    },
+    {
+      "id": "tpbl-kaohsiung",
+      "league": "TPBL",
+      "wiki": "Kaohsiung Arena",
+      "name": "Kaohsiung Arena",
+      "nameZh": "高雄巨蛋",
+      "city": "Kaohsiung",
+      "cityZh": "高雄",
+      "country": "TW",
+      "opened": 1999,
+      "capacity": 15000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Kaohsiung Arena is an indoor sports complex and the Kaohsiung Aquas’ TPBL home in the 2026–27 season.",
+      "introZh": "高雄巨蛋是室內體育館，2026–27 季為 TPBL 高雄全家海神主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "tpbl-aquas"
+      ]
+    },
+    {
+      "id": "tpbl-xinzhuang",
+      "league": "TPBL",
+      "wiki": "Xinzhuang Gymnasium",
+      "name": "Xinzhuang Gymnasium",
+      "nameZh": "新莊體育館",
+      "city": "New Taipei",
+      "cityZh": "新北",
+      "country": "TW",
+      "opened": 1998,
+      "capacity": 4500,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Xinzhuang Gymnasium is a compact indoor arena in New Taipei shared by TPBL clubs New Taipei Kings and New Taipei CTBC DEA in 2026–27.",
+      "introZh": "新莊體育館是位於新北市的室內球館，2026–27 季由 TPBL 新北國王與新北中信特攻共用。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "tpbl-dea",
+        "tpbl-kings"
+      ]
+    },
+    {
+      "id": "tpbl-heping-tpbl",
+      "league": "TPBL",
+      "wiki": "Taipei Heping Basketball Gymnasium",
+      "name": "Taipei Heping Basketball Gymnasium",
+      "nameZh": "臺北和平籃球館",
+      "city": "Taipei",
+      "cityZh": "臺北",
+      "country": "TW",
+      "opened": 2017,
+      "capacity": 5000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Taipei Heping Basketball Gymnasium opened in 2017 and is the Taipei Taishin Mars’ TPBL home.",
+      "introZh": "臺北和平籃球館 2017 年啟用，是 TPBL 臺北台新戰神的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "tpbl-mars"
+      ]
+    },
+    {
+      "id": "tpbl-taoyuan",
+      "league": "TPBL",
+      "wiki": "Taoyuan Arena",
+      "name": "Taoyuan Arena",
+      "nameZh": "桃園體育館",
+      "city": "Taoyuan",
+      "cityZh": "桃園",
+      "country": "TW",
+      "opened": 1993,
+      "capacity": 15000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Taoyuan Arena is the Taoyuan Taiwan Beer Leopards’ listed TPBL home for the 2026–27 season.",
+      "introZh": "桃園體育館列為 TPBL 桃園台啤永豐雲豹 2026–27 季主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "tpbl-leopards"
+      ]
+    },
+    {
+      "id": "plg-heping",
+      "league": "PLG",
+      "wiki": "Taipei Heping Basketball Gymnasium",
+      "name": "Taipei Heping Basketball Gymnasium",
+      "nameZh": "臺北和平籃球館",
+      "city": "Taipei",
+      "cityZh": "臺北",
+      "country": "TW",
+      "opened": 2017,
+      "capacity": 5000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Taipei Heping Basketball Gymnasium is the home of the Taipei Fubon Braves in P. LEAGUE+.",
+      "introZh": "臺北和平籃球館是 P. LEAGUE+ 臺北富邦勇士的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "plg-braves"
+      ]
+    },
+    {
+      "id": "plg-taoyuan",
+      "league": "PLG",
+      "wiki": "Taoyuan Arena",
+      "name": "Taoyuan Arena",
+      "nameZh": "桃園體育館",
+      "city": "Taoyuan",
+      "cityZh": "桃園",
+      "country": "TW",
+      "opened": 1993,
+      "capacity": 15000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Taoyuan Arena is the Taoyuan Pauian Pilots’ P. LEAGUE+ home; the club has also used venues such as Banqiao for selected games.",
+      "introZh": "桃園體育館是 P. LEAGUE+ 桃園璏園領航猿主場；球隊部分賽事也曾使用板橋等場館。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "plg-pilots"
+      ]
+    },
+    {
+      "id": "plg-hsinchu",
+      "league": "PLG",
+      "wiki": "Hsinchu Municipal Gymnasium",
+      "name": "Hsinchu Municipal Gymnasium",
+      "nameZh": "新竹市立體育館",
+      "city": "Hsinchu",
+      "cityZh": "新竹",
+      "country": "TW",
+      "opened": 1989,
+      "capacity": 3000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Hsinchu Municipal Gymnasium is listed as a Yankey Ark (PLG) home venue, with Miaoli Dome also used for selected games.",
+      "introZh": "新竹市立體育館是 PLG 洋基工程方舟主場之一，部分賽事也在苗栗巨蛋舉行。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "plg-ark"
+      ]
+    },
+    {
+      "id": "plg-ncku",
+      "league": "PLG",
+      "wiki": "National Cheng Kung University Chung Cheng Gym",
+      "name": "NCKU Chung Cheng Gym",
+      "nameZh": "成大中正堂",
+      "city": "Tainan",
+      "cityZh": "臺南",
+      "country": "TW",
+      "opened": 1973,
+      "capacity": 3000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "NCKU Chung Cheng Gym is the TSG GhostHawks’ PLG home base, with Fengshan Gymnasium in Kaohsiung also used.",
+      "introZh": "成大中正堂是 PLG 台鋼獵鷹主場據點，部分賽事也使用高雄鳳山體育館。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "plg-ghosthawks"
+      ]
+    },
+    {
+      "id": "b1-akita-gym",
+      "league": "B.PREMIER",
+      "wiki": "CNA Arena Akita",
+      "name": "CNA Arena Akita",
+      "nameZh": "CNA Arena Akita",
+      "city": "Akita",
+      "cityZh": "秋田",
+      "country": "JP",
+      "opened": null,
+      "capacity": 5000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "CNA Arena Akita hosts Akita Northern Happinets in the B.League Premier (2026–27 season).",
+      "introZh": "CNA Arena Akita是 B 普雷米亞聯賽（2026–27 季）Akita Northern Happinets的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-akita"
+      ]
+    },
+    {
+      "id": "b1-chiba-port",
+      "league": "B.PREMIER",
+      "wiki": "Chiba Port Arena",
+      "name": "Chiba Port Arena",
+      "nameZh": "Chiba Port Arena",
+      "city": "Chiba",
+      "cityZh": "千葉",
+      "country": "JP",
+      "opened": null,
+      "capacity": 7512,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Chiba Port Arena hosts Altiri Chiba in the B.League Premier (2026–27 season).",
+      "introZh": "Chiba Port Arena是 B 普雷米亞聯賽（2026–27 季）Altiri Chiba的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-altiri"
+      ]
+    },
+    {
+      "id": "b1-toyota-tokyo",
+      "league": "B.PREMIER",
+      "wiki": "Toyota Arena Tokyo",
+      "name": "Toyota Arena Tokyo",
+      "nameZh": "Toyota Arena Tokyo",
+      "city": "Tokyo",
+      "cityZh": "東京",
+      "country": "JP",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Toyota Arena Tokyo hosts Alvark Tokyo in the B.League Premier (2026–27 season).",
+      "introZh": "Toyota Arena Tokyo是 B 普雷米亞聯賽（2026–27 季）Alvark Tokyo的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "Shared arena.",
+      "noteZh": "共用球館。",
+      "teamIds": [
+        "b1-alvark",
+        "b1-sunrockers"
+      ]
+    },
+    {
+      "id": "b1-lala",
+      "league": "B.PREMIER",
+      "wiki": "LaLa arena TOKYO-BAY",
+      "name": "LaLa arena TOKYO-BAY",
+      "nameZh": "LaLa arena TOKYO-BAY",
+      "city": "Funabashi",
+      "cityZh": "船橋",
+      "country": "JP",
+      "opened": null,
+      "capacity": 11000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "LaLa arena TOKYO-BAY hosts Chiba Jets in the B.League Premier (2026–27 season).",
+      "introZh": "LaLa arena TOKYO-BAY是 B 普雷米亞聯賽（2026–27 季）Chiba Jets的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-jets"
+      ]
+    },
+    {
+      "id": "b1-ota",
+      "league": "B.PREMIER",
+      "wiki": "Ota City General Gymnasium",
+      "name": "Ota City General Gymnasium",
+      "nameZh": "太田市立體育館",
+      "city": "Ota",
+      "cityZh": "太田",
+      "country": "JP",
+      "opened": null,
+      "capacity": 5000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Ota City General Gymnasium hosts Gunma Crane Thunders in the B.League Premier (2026–27 season).",
+      "introZh": "太田市立體育館是 B 普雷米亞聯賽（2026–27 季）Gunma Crane Thunders的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-gunma"
+      ]
+    },
+    {
+      "id": "b1-mito",
+      "league": "B.PREMIER",
+      "wiki": "Adastria Mito Arena",
+      "name": "Adastria Mito Arena",
+      "nameZh": "Adastria Mito Arena",
+      "city": "Mito",
+      "cityZh": "水戶",
+      "country": "JP",
+      "opened": null,
+      "capacity": 5000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Adastria Mito Arena hosts Ibaraki Robots in the B.League Premier (2026–27 season).",
+      "introZh": "Adastria Mito Arena是 B 普雷米亞聯賽（2026–27 季）Ibaraki Robots的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-robots"
+      ]
+    },
+    {
+      "id": "b1-todoroki",
+      "league": "B.PREMIER",
+      "wiki": "Kawasaki Todoroki Arena",
+      "name": "Kawasaki Todoroki Arena",
+      "nameZh": "川崎市立等々力體育館",
+      "city": "Kawasaki",
+      "cityZh": "川崎",
+      "country": "JP",
+      "opened": null,
+      "capacity": 6500,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Kawasaki Todoroki Arena hosts Kawasaki Brave Thunders in the B.League Premier (2026–27 season).",
+      "introZh": "川崎市立等々力體育館是 B 普雷米亞聯賽（2026–27 季）Kawasaki Brave Thunders的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-brave"
+      ]
+    },
+    {
+      "id": "b1-kitayell",
+      "league": "B.PREMIER",
+      "wiki": "Hokkai Kitayell",
+      "name": "Hokkai Kitayell",
+      "nameZh": "北小樽檢瓶斗體育館",
+      "city": "Sapporo",
+      "cityZh": "札幌",
+      "country": "JP",
+      "opened": null,
+      "capacity": 8000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Hokkai Kitayell hosts Levanga Hokkaido in the B.League Premier (2026–27 season).",
+      "introZh": "北小樽檢瓶斗體育館是 B 普雷米亞聯賽（2026–27 季）Levanga Hokkaido的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-levanga"
+      ]
+    },
+    {
+      "id": "b1-xebio",
+      "league": "B.PREMIER",
+      "wiki": "Xebio Arena Sendai",
+      "name": "Xebio Arena Sendai",
+      "nameZh": "Xebio Arena Sendai",
+      "city": "Sendai",
+      "cityZh": "仙台",
+      "country": "JP",
+      "opened": null,
+      "capacity": 5038,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Xebio Arena Sendai hosts Sendai 89ers in the B.League Premier (2026–27 season).",
+      "introZh": "Xebio Arena Sendai是 B 普雷米亞聯賽（2026–27 季）Sendai 89ers的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-89ers"
+      ]
+    },
+    {
+      "id": "b1-toyama",
+      "league": "B.PREMIER",
+      "wiki": "Toyama City Gymnasium",
+      "name": "Toyama City Gymnasium",
+      "nameZh": "富山市體育館",
+      "city": "Toyama",
+      "cityZh": "富山",
+      "country": "JP",
+      "opened": null,
+      "capacity": 5006,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Toyama City Gymnasium hosts Toyama Grouses in the B.League Premier (2026–27 season).",
+      "introZh": "富山市體育館是 B 普雷米亞聯賽（2026–27 季）Toyama Grouses的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-grouses"
+      ]
+    },
+    {
+      "id": "b1-brex",
+      "league": "B.PREMIER",
+      "wiki": "Brex Arena Utsunomiya",
+      "name": "Brex Arena Utsunomiya",
+      "nameZh": "Brex Arena Utsunomiya",
+      "city": "Utsunomiya",
+      "cityZh": "宇都宮",
+      "country": "JP",
+      "opened": null,
+      "capacity": 2900,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Brex Arena Utsunomiya hosts Utsunomiya Brex in the B.League Premier (2026–27 season).",
+      "introZh": "Brex Arena Utsunomiya是 B 普雷米亞聯賽（2026–27 季）Utsunomiya Brex的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-brex"
+      ]
+    },
+    {
+      "id": "b1-yokohama",
+      "league": "B.PREMIER",
+      "wiki": "Yokohama International Swimming Pool",
+      "name": "Yokohama International Swimming Pool",
+      "nameZh": "橫濱國際游泳池",
+      "city": "Yokohama",
+      "cityZh": "橫濱",
+      "country": "JP",
+      "opened": null,
+      "capacity": 5000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Yokohama International Swimming Pool hosts Yokohama B-Corsairs in the B.League Premier (2026–27 season).",
+      "introZh": "橫濱國際游泳池是 B 普雷米亞聯賽（2026–27 季）Yokohama B-Corsairs的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-corsairs"
+      ]
+    },
+    {
+      "id": "b1-hiroshima",
+      "league": "B.PREMIER",
+      "wiki": "Hiroshima Sun Plaza",
+      "name": "Hiroshima Sun Plaza",
+      "nameZh": "廣島 Sun Plaza",
+      "city": "Hiroshima",
+      "cityZh": "廣島",
+      "country": "JP",
+      "opened": null,
+      "capacity": 6052,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Hiroshima Sun Plaza hosts Hiroshima Dragonflies in the B.League Premier (2026–27 season).",
+      "introZh": "廣島 Sun Plaza是 B 普雷米亞聯賽（2026–27 季）Hiroshima Dragonflies的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-dragonflies"
+      ]
+    },
+    {
+      "id": "b1-kobe",
+      "league": "B.PREMIER",
+      "wiki": "Kobe World Memorial Hall",
+      "name": "Kobe World Memorial Hall",
+      "nameZh": "神戶世界紀念大廳",
+      "city": "Kobe",
+      "cityZh": "神戶",
+      "country": "JP",
+      "opened": null,
+      "capacity": 10168,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Kobe World Memorial Hall hosts Kobe Storks in the B.League Premier (2026–27 season).",
+      "introZh": "神戶世界紀念大廳是 B 普雷米亞聯賽（2026–27 季）Kobe Storks的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-storks"
+      ]
+    },
+    {
+      "id": "b1-kyoto",
+      "league": "B.PREMIER",
+      "wiki": "Kyoto City Gymnasium",
+      "name": "Kyoto City Gymnasium",
+      "nameZh": "京都市體育館",
+      "city": "Kyoto",
+      "cityZh": "京都",
+      "country": "JP",
+      "opened": null,
+      "capacity": 4000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Kyoto City Gymnasium hosts Kyoto Hannaryz in the B.League Premier (2026–27 season).",
+      "introZh": "京都市體育館是 B 普雷米亞聯賽（2026–27 季）Kyoto Hannaryz的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-hannaryz"
+      ]
+    },
+    {
+      "id": "b1-velca",
+      "league": "B.PREMIER",
+      "wiki": "Huis Ten Bosch Ocean Dome Arena",
+      "name": "Huis Ten Bosch Ocean Dome Arena",
+      "nameZh": "豪斯登堡海洋巨蛋",
+      "city": "Nagasaki",
+      "cityZh": "長崎",
+      "country": "JP",
+      "opened": null,
+      "capacity": 6000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Huis Ten Bosch Ocean Dome Arena hosts Nagasaki Velca in the B.League Premier (2026–27 season).",
+      "introZh": "豪斯登堡海洋巨蛋是 B 普雷米亞聯賽（2026–27 季）Nagasaki Velca的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-velca"
+      ]
+    },
+    {
+      "id": "b1-nagoya",
+      "league": "B.PREMIER",
+      "wiki": "Aichi Prefectural Gymnasium",
+      "name": "Aichi Prefectural Gymnasium",
+      "nameZh": "愛知縣體育館",
+      "city": "Nagoya",
+      "cityZh": "名古屋",
+      "country": "JP",
+      "opened": null,
+      "capacity": 17000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Aichi Prefectural Gymnasium hosts Nagoya Diamond Dolphins in the B.League Premier (2026–27 season).",
+      "introZh": "愛知縣體育館是 B 普雷米亞聯賽（2026–27 季）Nagoya Diamond Dolphins的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-dolphins"
+      ]
+    },
+    {
+      "id": "b1-osaka",
+      "league": "B.PREMIER",
+      "wiki": "Ookini Arena Maishima",
+      "name": "Ookini Arena Maishima",
+      "nameZh": "Ookini Arena Maishima",
+      "city": "Osaka",
+      "cityZh": "大阪",
+      "country": "JP",
+      "opened": null,
+      "capacity": 7056,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Ookini Arena Maishima hosts Osaka Evessa in the B.League Premier (2026–27 season).",
+      "introZh": "Ookini Arena Maishima是 B 普雷米亞聯賽（2026–27 季）Osaka Evessa的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-evessa"
+      ]
+    },
+    {
+      "id": "b1-okinawa",
+      "league": "B.PREMIER",
+      "wiki": "Okinawa Arena",
+      "name": "Okinawa Arena",
+      "nameZh": "沖繩體育館",
+      "city": "Okinawa",
+      "cityZh": "沖繩",
+      "country": "JP",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Okinawa Arena hosts Ryukyu Golden Kings in the B.League Premier (2026–27 season).",
+      "introZh": "沖繩體育館是 B 普雷米亞聯賽（2026–27 季）Ryukyu Golden Kings的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-kings"
+      ]
+    },
+    {
+      "id": "b1-saga",
+      "league": "B.PREMIER",
+      "wiki": "Saga Arena",
+      "name": "Saga Arena",
+      "nameZh": "Saga Arena",
+      "city": "Saga",
+      "cityZh": "佐賀",
+      "country": "JP",
+      "opened": null,
+      "capacity": 8400,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Saga Arena hosts Saga Ballooners in the B.League Premier (2026–27 season).",
+      "introZh": "Saga Arena是 B 普雷米亞聯賽（2026–27 季）Saga Ballooners的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-ballooners"
+      ]
+    },
+    {
+      "id": "b1-sanen",
+      "league": "B.PREMIER",
+      "wiki": "Toyohashi City General Gymnasium",
+      "name": "Toyohashi City General Gymnasium",
+      "nameZh": "豐橋市體育館",
+      "city": "Toyohashi",
+      "cityZh": "豐橋",
+      "country": "JP",
+      "opened": null,
+      "capacity": 3500,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Toyohashi City General Gymnasium hosts San-en NeoPhoenix in the B.League Premier (2026–27 season).",
+      "introZh": "豐橋市體育館是 B 普雷米亞聯賽（2026–27 季）San-en NeoPhoenix的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-neo"
+      ]
+    },
+    {
+      "id": "b1-mikawa",
+      "league": "B.PREMIER",
+      "wiki": "Wing Arena Kariya",
+      "name": "Wing Arena Kariya",
+      "nameZh": "Wing Arena Kariya",
+      "city": "Kariya",
+      "cityZh": "刈谷",
+      "country": "JP",
+      "opened": null,
+      "capacity": 2376,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Wing Arena Kariya hosts SeaHorses Mikawa in the B.League Premier (2026–27 season).",
+      "introZh": "Wing Arena Kariya是 B 普雷米亞聯賽（2026–27 季）SeaHorses Mikawa的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-seahorses"
+      ]
+    },
+    {
+      "id": "b1-shiga",
+      "league": "B.PREMIER",
+      "wiki": "Shiga Daihatsu Arena",
+      "name": "Shiga Daihatsu Arena",
+      "nameZh": "滋賀大和艇場館",
+      "city": "Otsu",
+      "cityZh": "大津",
+      "country": "JP",
+      "opened": null,
+      "capacity": 5000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Shiga Daihatsu Arena hosts Shiga Lakes in the B.League Premier (2026–27 season).",
+      "introZh": "滋賀大和艇場館是 B 普雷米亞聯賽（2026–27 季）Shiga Lakes的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-lakes"
+      ]
+    },
+    {
+      "id": "b1-shimane",
+      "league": "B.PREMIER",
+      "wiki": "Matsue City General Gymnasium",
+      "name": "Matsue City General Gymnasium",
+      "nameZh": "松江市體育館",
+      "city": "Matsue",
+      "cityZh": "松江",
+      "country": "JP",
+      "opened": null,
+      "capacity": 4550,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Matsue City General Gymnasium hosts Shimane Susanoo Magic in the B.League Premier (2026–27 season).",
+      "introZh": "松江市體育館是 B 普雷米亞聯賽（2026–27 季）Shimane Susanoo Magic的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-magic"
+      ]
+    },
+    {
+      "id": "b1-shinshu",
+      "league": "B.PREMIER",
+      "wiki": "White Ring",
+      "name": "White Ring",
+      "nameZh": "White Ring",
+      "city": "Chikuma",
+      "cityZh": "千曲",
+      "country": "JP",
+      "opened": null,
+      "capacity": 7000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "White Ring hosts Shinshu Brave Warriors in the B.League Premier (2026–27 season).",
+      "introZh": "White Ring是 B 普雷米亞聯賽（2026–27 季）Shinshu Brave Warriors的主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "b1-bravew"
+      ]
+    },
+    {
+      "id": "kbl-anyang",
+      "league": "KBL",
+      "wiki": "Anyang Gymnasium",
+      "name": "Anyang Gymnasium",
+      "nameZh": "安養體育館",
+      "city": "Anyang",
+      "cityZh": "安養",
+      "country": "KR",
+      "opened": null,
+      "capacity": 6690,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Anyang Gymnasium is a Korean Basketball League arena in Anyang.",
+      "introZh": "安養體育館是韓國職業籃球（KBL）安養主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "kbl-anyang"
+      ]
+    },
+    {
+      "id": "kbl-sajik",
+      "league": "KBL",
+      "wiki": "Busan Sajik Gymnasium",
+      "name": "Busan Sajik Gymnasium",
+      "nameZh": "釜山社稷體育館",
+      "city": "Busan",
+      "cityZh": "釜山",
+      "country": "KR",
+      "opened": null,
+      "capacity": 14099,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Busan Sajik Gymnasium is a Korean Basketball League arena in Busan.",
+      "introZh": "釜山社稷體育館是韓國職業籃球（KBL）釜山主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "kbl-kcc"
+      ]
+    },
+    {
+      "id": "kbl-changwon",
+      "league": "KBL",
+      "wiki": "Changwon Gymnasium",
+      "name": "Changwon Gymnasium",
+      "nameZh": "昌原體育館",
+      "city": "Changwon",
+      "cityZh": "昌原",
+      "country": "KR",
+      "opened": null,
+      "capacity": 6000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Changwon Gymnasium is a Korean Basketball League arena in Changwon.",
+      "introZh": "昌原體育館是韓國職業籃球（KBL）昌原主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "kbl-lg"
+      ]
+    },
+    {
+      "id": "kbl-daegu",
+      "league": "KBL",
+      "wiki": "Daegu Gymnasium",
+      "name": "Daegu Gymnasium",
+      "nameZh": "大邱體育館",
+      "city": "Daegu",
+      "cityZh": "大邱",
+      "country": "KR",
+      "opened": null,
+      "capacity": 3867,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Daegu Gymnasium is a Korean Basketball League arena in Daegu.",
+      "introZh": "大邱體育館是韓國職業籃球（KBL）大邱主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "kbl-kogas"
+      ]
+    },
+    {
+      "id": "kbl-goyang",
+      "league": "KBL",
+      "wiki": "Goyang Gymnasium",
+      "name": "Goyang Gymnasium",
+      "nameZh": "高陽體育館",
+      "city": "Goyang",
+      "cityZh": "高陽",
+      "country": "KR",
+      "opened": null,
+      "capacity": 6216,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Goyang Gymnasium is a Korean Basketball League arena in Goyang.",
+      "introZh": "高陽體育館是韓國職業籃球（KBL）高陽主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "kbl-sono"
+      ]
+    },
+    {
+      "id": "kbl-jamsil",
+      "league": "KBL",
+      "wiki": "Jamsil Students' Gymnasium",
+      "name": "Jamsil Students' Gymnasium",
+      "nameZh": "蠶室學生體育館",
+      "city": "Seoul",
+      "cityZh": "首爾",
+      "country": "KR",
+      "opened": null,
+      "capacity": 5400,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Jamsil Students' Gymnasium is a Korean Basketball League arena in Seoul.",
+      "introZh": "蠶室學生體育館是韓國職業籃球（KBL）首爾主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "Shared 2026–27 home of Seoul SK Knights and Seoul Samsung Thunders.",
+      "noteZh": "首爾 SK 騎士與首爾三星雷霆 2026–27 季共用。",
+      "teamIds": [
+        "kbl-thunders",
+        "kbl-knights"
+      ]
+    },
+    {
+      "id": "kbl-suwon",
+      "league": "KBL",
+      "wiki": "Suwon KT Sonicboom Arena",
+      "name": "Suwon KT Sonicboom Arena",
+      "nameZh": "水原KT競技場",
+      "city": "Suwon",
+      "cityZh": "水原",
+      "country": "KR",
+      "opened": null,
+      "capacity": 3660,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Suwon KT Sonicboom Arena is a Korean Basketball League arena in Suwon.",
+      "introZh": "水原KT競技場是韓國職業籃球（KBL）水原主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "kbl-kt"
+      ]
+    },
+    {
+      "id": "kbl-ulsan",
+      "league": "KBL",
+      "wiki": "Dongchun Gymnasium",
+      "name": "Dongchun Gymnasium",
+      "nameZh": "東春體育館",
+      "city": "Ulsan",
+      "cityZh": "蔚山",
+      "country": "KR",
+      "opened": null,
+      "capacity": 5831,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Dongchun Gymnasium is a Korean Basketball League arena in Ulsan.",
+      "introZh": "東春體育館是韓國職業籃球（KBL）蔚山主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "kbl-mobis"
+      ]
+    },
+    {
+      "id": "kbl-wonju",
+      "league": "KBL",
+      "wiki": "Wonju Gymnasium",
+      "name": "Wonju Gymnasium",
+      "nameZh": "原州體育館",
+      "city": "Wonju",
+      "cityZh": "原州",
+      "country": "KR",
+      "opened": null,
+      "capacity": 4600,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Wonju Gymnasium is a Korean Basketball League arena in Wonju.",
+      "introZh": "原州體育館是韓國職業籃球（KBL）原州主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "kbl-db"
+      ]
+    },
+    {
+      "id": "cba-wukesong",
+      "league": "CBA",
+      "wiki": "Wukesong Arena",
+      "name": "Wukesong Arena",
+      "nameZh": "五棵松體育館",
+      "city": "Beijing",
+      "cityZh": "北京",
+      "country": "CN",
+      "opened": null,
+      "capacity": 14000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Wukesong Arena hosts CBA games in Beijing.",
+      "introZh": "五棵松體育館是中國男子籃球職業聯賽（CBA）北京主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-duck"
+      ]
+    },
+    {
+      "id": "cba-national",
+      "league": "CBA",
+      "wiki": "Beijing Olympic Sports Center Gymnasium",
+      "name": "Beijing Olympic Sports Center Gymnasium",
+      "nameZh": "國家體育館",
+      "city": "Beijing",
+      "cityZh": "北京",
+      "country": "CN",
+      "opened": null,
+      "capacity": 18000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Beijing Olympic Sports Center Gymnasium hosts CBA games in Beijing.",
+      "introZh": "國家體育館是中國男子籃球職業聯賽（CBA）北京主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-royal"
+      ]
+    },
+    {
+      "id": "cba-changchun",
+      "league": "CBA",
+      "wiki": "Changchun Gymnasium",
+      "name": "Changchun Gymnasium",
+      "nameZh": "長春體育館",
+      "city": "Changchun",
+      "cityZh": "長春",
+      "country": "CN",
+      "opened": null,
+      "capacity": 8000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Changchun Gymnasium hosts CBA games in Changchun.",
+      "introZh": "長春體育館是中國男子籃球職業聯賽（CBA）長春主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-jilin"
+      ]
+    },
+    {
+      "id": "cba-liaoning",
+      "league": "CBA",
+      "wiki": "Liaoning Gymnasium",
+      "name": "Liaoning Gymnasium",
+      "nameZh": "遼寧體育館",
+      "city": "Shenyang",
+      "cityZh": "瀋陽",
+      "country": "CN",
+      "opened": null,
+      "capacity": 12000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Liaoning Gymnasium hosts CBA games in Shenyang.",
+      "introZh": "遼寧體育館是中國男子籃球職業聯賽（CBA）瀋陽主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-liaoning"
+      ]
+    },
+    {
+      "id": "cba-guoxin",
+      "league": "CBA",
+      "wiki": "Guoxin Gymnasium",
+      "name": "Guoxin Gymnasium",
+      "nameZh": "國信體育館",
+      "city": "Qingdao",
+      "cityZh": "青島",
+      "country": "CN",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Guoxin Gymnasium hosts CBA games in Qingdao.",
+      "introZh": "國信體育館是中國男子籃球職業聯賽（CBA）青島主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-qingdao"
+      ]
+    },
+    {
+      "id": "cba-shandong",
+      "league": "CBA",
+      "wiki": "Shandong Arena",
+      "name": "Shandong Arena",
+      "nameZh": "山東體育館",
+      "city": "Jinan",
+      "cityZh": "濟南",
+      "country": "CN",
+      "opened": null,
+      "capacity": 12000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Shandong Arena hosts CBA games in Jinan.",
+      "introZh": "山東體育館是中國男子籃球職業聯賽（CBA）濟南主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-shandong"
+      ]
+    },
+    {
+      "id": "cba-shanxi",
+      "league": "CBA",
+      "wiki": "Shanxi Sports Centre Gymnasium",
+      "name": "Shanxi Sports Centre Gymnasium",
+      "nameZh": "山西體育中心",
+      "city": "Taiyuan",
+      "cityZh": "太原",
+      "country": "CN",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Shanxi Sports Centre Gymnasium hosts CBA games in Taiyuan.",
+      "introZh": "山西體育中心是中國男子籃球職業聯賽（CBA）太原主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-shanxi"
+      ]
+    },
+    {
+      "id": "cba-jinqiang",
+      "league": "CBA",
+      "wiki": "Jinqiang International Event Center",
+      "name": "Jinqiang International Event Center",
+      "nameZh": "金強國際賽事中心",
+      "city": "Chengdu",
+      "cityZh": "成都",
+      "country": "CN",
+      "opened": null,
+      "capacity": 18000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Jinqiang International Event Center hosts CBA games in Chengdu.",
+      "introZh": "金強國際賽事中心是中國男子籃球職業聯賽（CBA）成都主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-sichuan"
+      ]
+    },
+    {
+      "id": "cba-tianjin",
+      "league": "CBA",
+      "wiki": "Tianjin Arena",
+      "name": "Tianjin Arena",
+      "nameZh": "天津體育館",
+      "city": "Tianjin",
+      "cityZh": "天津",
+      "country": "CN",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Tianjin Arena hosts CBA games in Tianjin.",
+      "introZh": "天津體育館是中國男子籃球職業聯賽（CBA）天津主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-tianjin"
+      ]
+    },
+    {
+      "id": "cba-urumqi",
+      "league": "CBA",
+      "wiki": "Urumqi Olympic Sports Center",
+      "name": "Urumqi Olympic Sports Center",
+      "nameZh": "烏魯木齊奧體",
+      "city": "Ürümqi",
+      "cityZh": "烏魯木齊",
+      "country": "CN",
+      "opened": null,
+      "capacity": 12000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Urumqi Olympic Sports Center hosts CBA games in Ürümqi.",
+      "introZh": "烏魯木齊奧體是中國男子籃球職業聯賽（CBA）烏魯木齊主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-xinjiang"
+      ]
+    },
+    {
+      "id": "cba-zuchang",
+      "league": "CBA",
+      "wiki": "Zuchang Gymnasium",
+      "name": "Zuchang Gymnasium",
+      "nameZh": "祖昌體育館",
+      "city": "Jinjiang",
+      "cityZh": "晉江",
+      "country": "CN",
+      "opened": null,
+      "capacity": 6000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Zuchang Gymnasium hosts CBA games in Jinjiang.",
+      "introZh": "祖昌體育館是中國男子籃球職業聯賽（CBA）晉江主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-fujian"
+      ]
+    },
+    {
+      "id": "cba-dongguan",
+      "league": "CBA",
+      "wiki": "Bank of Dongguan Basketball Center",
+      "name": "Bank of Dongguan Basketball Center",
+      "nameZh": "東莞籃球中心",
+      "city": "Dongguan",
+      "cityZh": "東莞",
+      "country": "CN",
+      "opened": null,
+      "capacity": 16000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Bank of Dongguan Basketball Center hosts CBA games in Dongguan.",
+      "introZh": "東莞籃球中心是中國男子籃球職業聯賽（CBA）東莞主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-guangdong"
+      ]
+    },
+    {
+      "id": "cba-tianhe",
+      "league": "CBA",
+      "wiki": "Tianhe Gymnasium",
+      "name": "Tianhe Gymnasium",
+      "nameZh": "天河體育館",
+      "city": "Guangzhou",
+      "cityZh": "廣州",
+      "country": "CN",
+      "opened": null,
+      "capacity": 8000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Tianhe Gymnasium hosts CBA games in Guangzhou.",
+      "introZh": "天河體育館是中國男子籃球職業聯賽（CBA）廣州主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-guangzhou"
+      ]
+    },
+    {
+      "id": "cba-suzhou",
+      "league": "CBA",
+      "wiki": "Suzhou Sports Center Gymnasium",
+      "name": "Suzhou Sports Center Gymnasium",
+      "nameZh": "蘇州體育中心",
+      "city": "Suzhou",
+      "cityZh": "蘇州",
+      "country": "CN",
+      "opened": null,
+      "capacity": 8000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Suzhou Sports Center Gymnasium hosts CBA games in Suzhou.",
+      "introZh": "蘇州體育中心是中國男子籃球職業聯賽（CBA）蘇州主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-jiangsu"
+      ]
+    },
+    {
+      "id": "cba-nanjing",
+      "league": "CBA",
+      "wiki": "Nanjing Youth Olympic Sports Park Arena",
+      "name": "Nanjing Youth Olympic Sports Park Arena",
+      "nameZh": "南京青奧體育公園",
+      "city": "Nanjing",
+      "cityZh": "南京",
+      "country": "CN",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Nanjing Youth Olympic Sports Park Arena hosts CBA games in Nanjing.",
+      "introZh": "南京青奧體育公園是中國男子籃球職業聯賽（CBA）南京主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-nanjing"
+      ]
+    },
+    {
+      "id": "cba-ningbo",
+      "league": "CBA",
+      "wiki": "Youngor Arena",
+      "name": "Youngor Arena",
+      "nameZh": "雅戈爾體育館",
+      "city": "Ningbo",
+      "cityZh": "寧波",
+      "country": "CN",
+      "opened": null,
+      "capacity": 8000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Youngor Arena hosts CBA games in Ningbo.",
+      "introZh": "雅戈爾體育館是中國男子籃球職業聯賽（CBA）寧波主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-ningbo"
+      ]
+    },
+    {
+      "id": "cba-shanghai",
+      "league": "CBA",
+      "wiki": "Shanghai Indoor Stadium",
+      "name": "Shanghai Indoor Stadium",
+      "nameZh": "上海體育館",
+      "city": "Shanghai",
+      "cityZh": "上海",
+      "country": "CN",
+      "opened": null,
+      "capacity": 13000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Shanghai Indoor Stadium hosts CBA games in Shanghai.",
+      "introZh": "上海體育館是中國男子籃球職業聯賽（CBA）上海主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-shanghai"
+      ]
+    },
+    {
+      "id": "cba-shenzhen",
+      "league": "CBA",
+      "wiki": "Shenzhen Gymnasium",
+      "name": "Shenzhen Gymnasium",
+      "nameZh": "深圳體育館",
+      "city": "Shenzhen",
+      "cityZh": "深圳",
+      "country": "CN",
+      "opened": null,
+      "capacity": 8000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Shenzhen Gymnasium hosts CBA games in Shenzhen.",
+      "introZh": "深圳體育館是中國男子籃球職業聯賽（CBA）深圳主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-shenzhen"
+      ]
+    },
+    {
+      "id": "cba-binjiang",
+      "league": "CBA",
+      "wiki": "Binjiang Gymnasium",
+      "name": "Binjiang Gymnasium",
+      "nameZh": "濱江體育館",
+      "city": "Hangzhou",
+      "cityZh": "杭州",
+      "country": "CN",
+      "opened": null,
+      "capacity": 6000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Binjiang Gymnasium hosts CBA games in Hangzhou.",
+      "introZh": "濱江體育館是中國男子籃球職業聯賽（CBA）杭州主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-golden"
+      ]
+    },
+    {
+      "id": "cba-hangzhou",
+      "league": "CBA",
+      "wiki": "Hangzhou Gymnasium",
+      "name": "Hangzhou Gymnasium",
+      "nameZh": "杭州體育館",
+      "city": "Hangzhou",
+      "cityZh": "杭州",
+      "country": "CN",
+      "opened": null,
+      "capacity": 8000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Hangzhou Gymnasium hosts CBA games in Hangzhou.",
+      "introZh": "杭州體育館是中國男子籃球職業聯賽（CBA）杭州主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "cba-lions"
+      ]
+    },
+    {
+      "id": "el-bdc",
+      "league": "EuroLeague",
+      "wiki": "Basketball Development Center",
+      "name": "Basketball Development Center",
+      "nameZh": "籃球發展中心",
+      "city": "Istanbul",
+      "cityZh": "伊斯坦堡",
+      "country": "TR",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Basketball Development Center is listed as a EuroLeague home venue in Istanbul.",
+      "introZh": "籃球發展中心列為 EuroLeague 伊斯坦堡主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "Shared Istanbul home of Anadolu Efes and Beşiktaş (2026–27).",
+      "noteZh": "2026–27 季安納多盧與貝西克塔斯共用。",
+      "teamIds": [
+        "el-anadolu",
+        "el-besiktas"
+      ]
+    },
+    {
+      "id": "el-unipol",
+      "league": "EuroLeague",
+      "wiki": "Unipol Forum",
+      "name": "Unipol Forum",
+      "nameZh": "Unipol Forum",
+      "city": "Milan",
+      "cityZh": "米蘭",
+      "country": "IT",
+      "opened": null,
+      "capacity": 12700,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Unipol Forum is listed as a EuroLeague home venue in Milan.",
+      "introZh": "Unipol Forum列為 EuroLeague 米蘭主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-milan"
+      ]
+    },
+    {
+      "id": "el-palau",
+      "league": "EuroLeague",
+      "wiki": "Palau Blaugrana",
+      "name": "Palau Blaugrana",
+      "nameZh": "帕勞聖喬治宮",
+      "city": "Barcelona",
+      "cityZh": "巴塞隆納",
+      "country": "ES",
+      "opened": null,
+      "capacity": 7585,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Palau Blaugrana is listed as a EuroLeague home venue in Barcelona.",
+      "introZh": "帕勞聖喬治宮列為 EuroLeague 巴塞隆納主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-barca"
+      ]
+    },
+    {
+      "id": "el-sap",
+      "league": "EuroLeague",
+      "wiki": "SAP Garden",
+      "name": "SAP Garden",
+      "nameZh": "SAP Garden",
+      "city": "Munich",
+      "cityZh": "慕尼黑",
+      "country": "DE",
+      "opened": null,
+      "capacity": 11500,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "SAP Garden is listed as a EuroLeague home venue in Munich.",
+      "introZh": "SAP Garden列為 EuroLeague 慕尼黑主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-bayern"
+      ]
+    },
+    {
+      "id": "el-belgrade",
+      "league": "EuroLeague",
+      "wiki": "Belgrade Arena",
+      "name": "Belgrade Arena",
+      "nameZh": "貝爾格勒球館",
+      "city": "Belgrade",
+      "cityZh": "貝爾格勒",
+      "country": "RS",
+      "opened": null,
+      "capacity": 18386,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Belgrade Arena is listed as a EuroLeague home venue in Belgrade.",
+      "introZh": "貝爾格勒球館列為 EuroLeague 貝爾格勒主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "Shared by Crvena zvezda and Partizan.",
+      "noteZh": "紅星與游擊隊共用。",
+      "teamIds": [
+        "el-zvezda",
+        "el-partizan"
+      ]
+    },
+    {
+      "id": "el-coca",
+      "league": "EuroLeague",
+      "wiki": "Coca-Cola Arena",
+      "name": "Coca-Cola Arena",
+      "nameZh": "可口可樂體育館",
+      "city": "Dubai",
+      "cityZh": "杜拜",
+      "country": "AE",
+      "opened": null,
+      "capacity": 17000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Coca-Cola Arena is listed as a EuroLeague home venue in Dubai.",
+      "introZh": "可口可樂體育館列為 EuroLeague 杜拜主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-dubai"
+      ]
+    },
+    {
+      "id": "el-ulker",
+      "league": "EuroLeague",
+      "wiki": "Ülker Sports and Event Hall",
+      "name": "Ülker Sports and Event Hall",
+      "nameZh": "烏爾克體育館",
+      "city": "Istanbul",
+      "cityZh": "伊斯坦堡",
+      "country": "TR",
+      "opened": null,
+      "capacity": 13000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Ülker Sports and Event Hall is listed as a EuroLeague home venue in Istanbul.",
+      "introZh": "烏爾克體育館列為 EuroLeague 伊斯坦堡主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-fener"
+      ]
+    },
+    {
+      "id": "el-menora",
+      "league": "EuroLeague",
+      "wiki": "Menora Mivtachim Arena",
+      "name": "Menora Mivtachim Arena",
+      "nameZh": "梅諾拉體育館",
+      "city": "Tel Aviv",
+      "cityZh": "特拉維夫",
+      "country": "IL",
+      "opened": null,
+      "capacity": 10383,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Menora Mivtachim Arena is listed as a EuroLeague home venue in Tel Aviv.",
+      "introZh": "梅諾拉體育館列為 EuroLeague 特拉維夫主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "Tel Aviv EuroLeague clubs may use alternate venues for some games.",
+      "noteZh": "特拉維夫球隊部分賽事可能使用替代場館。",
+      "teamIds": [
+        "el-hapoel",
+        "el-maccabi"
+      ]
+    },
+    {
+      "id": "el-buesa",
+      "league": "EuroLeague",
+      "wiki": "Buesa Arena",
+      "name": "Buesa Arena",
+      "nameZh": "Buesa Arena",
+      "city": "Vitoria-Gasteiz",
+      "cityZh": "維多利亞",
+      "country": "ES",
+      "opened": null,
+      "capacity": 15431,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Buesa Arena is listed as a EuroLeague home venue in Vitoria-Gasteiz.",
+      "introZh": "Buesa Arena列為 EuroLeague 維多利亞主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-baskonia"
+      ]
+    },
+    {
+      "id": "el-ldlc",
+      "league": "EuroLeague",
+      "wiki": "LDLC Arena",
+      "name": "LDLC Arena",
+      "nameZh": "LDLC Arena",
+      "city": "Décines-Charpieu",
+      "cityZh": "里昂",
+      "country": "FR",
+      "opened": null,
+      "capacity": 12523,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "LDLC Arena is listed as a EuroLeague home venue in Décines-Charpieu.",
+      "introZh": "LDLC Arena列為 EuroLeague 里昂主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-asvel"
+      ]
+    },
+    {
+      "id": "el-sef",
+      "league": "EuroLeague",
+      "wiki": "Peace and Friendship Stadium",
+      "name": "Peace and Friendship Stadium",
+      "nameZh": "和平與友誼體育館",
+      "city": "Piraeus",
+      "cityZh": "比雷埃夫斯",
+      "country": "GR",
+      "opened": null,
+      "capacity": 12300,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Peace and Friendship Stadium is listed as a EuroLeague home venue in Piraeus.",
+      "introZh": "和平與友誼體育館列為 EuroLeague 比雷埃夫斯主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-olympiacos"
+      ]
+    },
+    {
+      "id": "el-oaka",
+      "league": "EuroLeague",
+      "wiki": "Telekom Center Athens",
+      "name": "Telekom Center Athens",
+      "nameZh": "雅典奧體",
+      "city": "Athens",
+      "cityZh": "雅典",
+      "country": "GR",
+      "opened": null,
+      "capacity": 19250,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Telekom Center Athens is listed as a EuroLeague home venue in Athens.",
+      "introZh": "雅典奧體列為 EuroLeague 雅典主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-panathinaikos"
+      ]
+    },
+    {
+      "id": "el-adidas",
+      "league": "EuroLeague",
+      "wiki": "Adidas Arena",
+      "name": "Adidas Arena",
+      "nameZh": "Adidas Arena",
+      "city": "Paris",
+      "cityZh": "巴黎",
+      "country": "FR",
+      "opened": null,
+      "capacity": 8000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Adidas Arena is listed as a EuroLeague home venue in Paris.",
+      "introZh": "Adidas Arena列為 EuroLeague 巴黎主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-paris"
+      ]
+    },
+    {
+      "id": "el-movistar",
+      "league": "EuroLeague",
+      "wiki": "WiZink Center",
+      "name": "WiZink Center",
+      "nameZh": "WiZink Center",
+      "city": "Madrid",
+      "cityZh": "馬德里",
+      "country": "ES",
+      "opened": null,
+      "capacity": 15000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "WiZink Center is listed as a EuroLeague home venue in Madrid.",
+      "introZh": "WiZink Center列為 EuroLeague 馬德里主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-real"
+      ]
+    },
+    {
+      "id": "el-roig",
+      "league": "EuroLeague",
+      "wiki": "Roig Arena",
+      "name": "Roig Arena",
+      "nameZh": "Roig Arena",
+      "city": "Valencia",
+      "cityZh": "瓦倫西亞",
+      "country": "ES",
+      "opened": null,
+      "capacity": 15600,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Roig Arena is listed as a EuroLeague home venue in Valencia.",
+      "introZh": "Roig Arena列為 EuroLeague 瓦倫西亞主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-valencia"
+      ]
+    },
+    {
+      "id": "el-unipol-hall",
+      "league": "EuroLeague",
+      "wiki": "Unipol Hall",
+      "name": "Unipol Hall",
+      "nameZh": "Unipol Hall",
+      "city": "Bologna",
+      "cityZh": "博洛尼亞",
+      "country": "IT",
+      "opened": null,
+      "capacity": 11000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Unipol Hall is listed as a EuroLeague home venue in Bologna.",
+      "introZh": "Unipol Hall列為 EuroLeague 博洛尼亞主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-virtus"
+      ]
+    },
+    {
+      "id": "el-zalgiris-arena",
+      "league": "EuroLeague",
+      "wiki": "Žalgirio Arena",
+      "name": "Žalgirio Arena",
+      "nameZh": "Žalgirio Arena",
+      "city": "Kaunas",
+      "cityZh": "考納斯",
+      "country": "LT",
+      "opened": null,
+      "capacity": 15415,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Žalgirio Arena is listed as a EuroLeague home venue in Kaunas.",
+      "introZh": "Žalgirio Arena列為 EuroLeague 考納斯主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "el-zalgiris"
+      ]
+    },
+    {
+      "id": "nbl-adelaide",
+      "league": "NBL",
+      "wiki": "Adelaide Entertainment Centre",
+      "name": "Adelaide Entertainment Centre",
+      "nameZh": "阿德雷德娛樂中心",
+      "city": "Adelaide",
+      "cityZh": "阿德雷德",
+      "country": "AU",
+      "opened": null,
+      "capacity": 10000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Adelaide Entertainment Centre hosts NBL games.",
+      "introZh": "阿德雷德娛樂中心是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-36ers"
+      ]
+    },
+    {
+      "id": "nbl-brisbane",
+      "league": "NBL",
+      "wiki": "Brisbane Entertainment Centre",
+      "name": "Brisbane Entertainment Centre",
+      "nameZh": "布里斯本娛樂中心",
+      "city": "Brisbane",
+      "cityZh": "布里斯本",
+      "country": "AU",
+      "opened": null,
+      "capacity": 10500,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Brisbane Entertainment Centre hosts NBL games.",
+      "introZh": "布里斯本娛樂中心是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-bullets"
+      ]
+    },
+    {
+      "id": "nbl-cairns",
+      "league": "NBL",
+      "wiki": "Cairns Convention Centre",
+      "name": "Cairns Convention Centre",
+      "nameZh": "凱恩斯會展中心",
+      "city": "Cairns",
+      "cityZh": "凱恩斯",
+      "country": "AU",
+      "opened": null,
+      "capacity": 5300,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Cairns Convention Centre hosts NBL games.",
+      "introZh": "凱恩斯會展中心是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-taipans"
+      ]
+    },
+    {
+      "id": "nbl-wollongong",
+      "league": "NBL",
+      "wiki": "Wollongong Entertainment Centre",
+      "name": "Wollongong Entertainment Centre",
+      "nameZh": "臥龍崗娛樂中心",
+      "city": "Wollongong",
+      "cityZh": "臥龍崗",
+      "country": "AU",
+      "opened": null,
+      "capacity": 6000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Wollongong Entertainment Centre hosts NBL games.",
+      "introZh": "臥龍崗娛樂中心是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-hawks"
+      ]
+    },
+    {
+      "id": "nbl-john",
+      "league": "NBL",
+      "wiki": "John Cain Arena",
+      "name": "John Cain Arena",
+      "nameZh": "約翰凱恩體育館",
+      "city": "Melbourne",
+      "cityZh": "墨爾本",
+      "country": "AU",
+      "opened": null,
+      "capacity": 10300,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "John Cain Arena hosts NBL games.",
+      "introZh": "約翰凱恩體育館是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-united",
+        "nbl-phoenix"
+      ]
+    },
+    {
+      "id": "nbl-auckland",
+      "league": "NBL",
+      "wiki": "Auckland City Arena",
+      "name": "Auckland City Arena",
+      "nameZh": "奧克蘭體育館",
+      "city": "Auckland",
+      "cityZh": "奧克蘭",
+      "country": "NZ",
+      "opened": null,
+      "capacity": 9740,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Auckland City Arena hosts NBL games.",
+      "introZh": "奧克蘭體育館是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-breakers"
+      ]
+    },
+    {
+      "id": "nbl-perth",
+      "league": "NBL",
+      "wiki": "RAC Arena",
+      "name": "RAC Arena",
+      "nameZh": "RAC Arena",
+      "city": "Perth",
+      "cityZh": "伯斯",
+      "country": "AU",
+      "opened": null,
+      "capacity": 15500,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "RAC Arena hosts NBL games.",
+      "introZh": "RAC Arena是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-wildcats"
+      ]
+    },
+    {
+      "id": "nbl-sydney",
+      "league": "NBL",
+      "wiki": "Sydney SuperDome",
+      "name": "Sydney SuperDome",
+      "nameZh": "雪梨超級巨蛋",
+      "city": "Sydney",
+      "cityZh": "雪梨",
+      "country": "AU",
+      "opened": null,
+      "capacity": 18000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Sydney SuperDome hosts NBL games.",
+      "introZh": "雪梨超級巨蛋是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-kings"
+      ]
+    },
+    {
+      "id": "nbl-hobart",
+      "league": "NBL",
+      "wiki": "Derwent Entertainment Centre",
+      "name": "Derwent Entertainment Centre",
+      "nameZh": "德文特娛樂中心",
+      "city": "Hobart",
+      "cityZh": "荷巴特",
+      "country": "AU",
+      "opened": null,
+      "capacity": 4340,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Derwent Entertainment Centre hosts NBL games.",
+      "introZh": "德文特娛樂中心是 NBL 主場。",
+      "secondary": false,
+      "sharedVenue": false,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "nbl-jackjumpers"
+      ]
+    },
+    {
+      "id": "pba-araneta",
+      "league": "PBA",
+      "wiki": "Smart Araneta Coliseum",
+      "name": "Smart Araneta Coliseum",
+      "nameZh": "亞利亞達體育館",
+      "city": "Quezon City",
+      "cityZh": "奎松市",
+      "country": "PH",
+      "opened": 1960,
+      "capacity": 25000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Smart Araneta Coliseum in Quezon City is one of the main shared venues for PBA games. PBA franchises do not maintain dedicated home arenas.",
+      "introZh": "奎松市的亞利亞達體育館是 PBA 主要共用場館之一。PBA 球隊沒有固定專屬主場。",
+      "secondary": false,
+      "sharedVenue": true,
+      "noteEn": "PBA teams play across Metro Manila shared venues.",
+      "noteZh": "PBA 球隊在馬尼拉都會區共用各館比賽。",
+      "teamIds": [
+        "pba-ginebra",
+        "pba-smb",
+        "pba-rain",
+        "pba-magnolia"
+      ]
+    },
+    {
+      "id": "pba-moa",
+      "league": "PBA",
+      "wiki": "Mall of Asia Arena",
+      "name": "Mall of Asia Arena",
+      "nameZh": "MOA競技館",
+      "city": "Pasay",
+      "cityZh": "帕賽",
+      "country": "PH",
+      "opened": 2012,
+      "capacity": 20000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Mall of Asia Arena on Manila Bay hosts many PBA games alongside other events.",
+      "introZh": "馬尼拉灣的 MOA 競技館經常舉辦 PBA 賽事。",
+      "secondary": false,
+      "sharedVenue": true,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "pba-tnt",
+        "pba-meralco",
+        "pba-phoenix"
+      ]
+    },
+    {
+      "id": "pba-philsports",
+      "league": "PBA",
+      "wiki": "PhilSports Arena",
+      "name": "PhilSports Arena",
+      "nameZh": "菲體體育館",
+      "city": "Pasig",
+      "cityZh": "帕西格",
+      "country": "PH",
+      "opened": 1980,
+      "capacity": 25000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "PhilSports Arena (formerly ULTRA) remains a major indoor venue for Philippine basketball.",
+      "introZh": "菲體體育館（前 ULTRA）仍是菲律賓室內籃球重要場地。",
+      "secondary": false,
+      "sharedVenue": true,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "pba-nlex",
+        "pba-blackwater",
+        "pba-converge"
+      ]
+    },
+    {
+      "id": "pba-ynares",
+      "league": "PBA",
+      "wiki": "Ynares Center",
+      "name": "Ynares Center",
+      "nameZh": "Ynares中心",
+      "city": "Antipolo",
+      "cityZh": "安蒂波洛",
+      "country": "PH",
+      "opened": 2001,
+      "capacity": 16000,
+      "surface": "hardwood",
+      "roof": "indoor",
+      "introEn": "Ynares Center in Antipolo is a PBA venue east of Metro Manila.",
+      "introZh": "安蒂波洛的 Ynares 中心是馬尼拉東側的 PBA 場館。",
+      "secondary": false,
+      "sharedVenue": true,
+      "noteEn": "",
+      "noteZh": "",
+      "teamIds": [
+        "pba-terrafirma"
+      ]
+    }
+  ]
+}

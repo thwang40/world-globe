@@ -21,7 +21,7 @@ import { renderAbout, renderDossier, renderStreet, renderWelcome } from "./panel
 import { asset, haversine, prefersReducedMotion, primaryName } from "./format.js";
 import { buildHash, parseHash, rememberMode, savedMode } from "./router.js";
 import { hideLearn, loadLearnData, mountLearn, refreshLearn, showLearn } from "./learn.js";
-import { hideSports, mountSports, refreshSports, showSports } from "./sports.js";
+import { hideSports, mountSports, refreshSports, resolveSportId, showSports } from "./sports.js";
 
 const state = {
   route: parseHash(),
@@ -279,7 +279,7 @@ function shell() {
     const button = event.target.closest("button[data-view]");
     if (!button) return;
     if (button.dataset.view === "learn") commit({ view: "learn", countryId: null, cityId: null, pin: null, mode: savedMode() });
-    else if (button.dataset.view === "sports") commit({ view: "sports", stadiumId: null, mode: savedMode() });
+    else if (button.dataset.view === "sports") commit({ view: "sports", sportId: resolveSportId(), stadiumId: null, mode: savedMode() });
     else commit({ view: "globe", countryId: null, cityId: null, pin: null, mode: savedMode() });
   });
   const basemaps = document.querySelector("#basemap-switch");
@@ -599,8 +599,13 @@ function applyRoute() {
     pausePhotoreal();
     closeStreetView(document.querySelector("#street"));
     render();
-    showSports(next.stadiumId);
-    document.title = getLocale() === "zh-TW" ? "棒球 · 世界地球儀" : "Baseball · World Globe Explorer";
+    const sport = resolveSportId(next.sportId);
+    showSports(sport, next.stadiumId);
+    if (sport === "basketball") {
+      document.title = getLocale() === "zh-TW" ? "籃球 · 世界地球儀" : "Basketball · World Globe Explorer";
+    } else {
+      document.title = getLocale() === "zh-TW" ? "棒球 · 世界地球儀" : "Baseball · World Globe Explorer";
+    }
     return;
   }
   hideLearn();
