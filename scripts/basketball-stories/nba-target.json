@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-target",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Target_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "Since 1990, Target Center has rotated between NBA tenants, corporate suites, and touring acts in Minneapolis. Renovation cycles keep the bowl modern without erasing Minnesota Timberwolves sightlines.",
+      "zh": "Target Center於1990年啟用，成為明尼亞波利斯NBA與演唱會的重要據點。明尼蘇達灰狼後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Hoops configurations at Target Center top out at 19,356 spectators here. The indoor roof keeps humidity off the parquet while suites ring Target Center above sideline broadcast positions.",
+      "zh": "登錄容量19,356，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰Target Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Draft-lottery parties and All-Star footprints still dot Target Center social feeds whenever Minnesota Timberwolves sells late-season home pushes in 1990s-vintage sightlines.",
+      "zh": "分區決賽封王與遊行起點曾從Target Center外廊出發，明尼蘇達灰狼午夜場散場仍有人在市中心拍照。"
+    },
+    "homeTeam": {
+      "en": "Minnesota Timberwolves paint the sideline with Minnesota Timberwolves colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將明尼蘇達灰狼主場連結到此館；對手教練團仍會研究這裡的回聲如何放大明尼蘇達灰狼的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Metro Blue and Green lines meet at Warehouse District–Target Center; skyway routes save snow nights for Wolves fans. Check ticketing apps for nba-target gate maps before road trips.",
+      "zh": "建議查明尼亞波利斯市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

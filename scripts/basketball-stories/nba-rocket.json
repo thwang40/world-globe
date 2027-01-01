@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-rocket",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rocket_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Rocket Arena debuted in 1994, Cleveland gained a sealed hardwood bowl sized for NBA travel cycles. Cleveland Cavaliers eventually stamped the address as its catalog home.",
+      "zh": "Rocket Arena於1994年啟用，成為克里夫蘭NBA與演唱會的重要據點。克里夫蘭騎士後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Hardwood sellouts for Rocket Arena reach about 20,562 fans on file. The indoor roof keeps humidity off the parquet while suites ring Rocket Arena above sideline broadcast positions.",
+      "zh": "資料庫所列硬木地板場次容量為20,562席。封頂結構隔開濕氣，包廂層俯瞰Rocket Arena邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Conference-final clinchers and cup parades have marched across the Rocket Arena concourse after Cleveland Cavaliers home dates that linger past midnight local.",
+      "zh": "樂透秀與明星週花絮常在Rocket Arena社群出現，克里夫蘭騎士賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+    },
+    "homeTeam": {
+      "en": "Cleveland Cavaliers paint the sideline with Cleveland Cavaliers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將克里夫蘭騎士主場連結到此館；對手教練團仍會研究這裡的回聲如何放大克里夫蘭騎士的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Tower City rapid station links the Gateway district to Hopkins airport trains; pierogi stands on East 4th Street thrive on Cavs green nights. Check ticketing apps for nba-rocket gate maps before road trips.",
+      "zh": "Tower City捷運連Gateway與機場線；東四街波蘭餃館在騎士綠夜特別熱鬧。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

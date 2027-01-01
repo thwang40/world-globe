@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-frost",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Frost_Bank_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "Frost Bank Center opened in 2002 as a downtown anchor for San Antonio hoops and concerts. The NBA schedule now routes San Antonio Spurs home crowds through its concourses between winter road trips.",
+      "zh": "2002年落成後，聖安東尼奧多了一座密閉硬木地板館服務NBA。目錄將聖安東尼奧馬刺與Frost Bank Center綁在一起，轉播車常把鏡頭對準邊線席。"
+    },
+    "architecture": {
+      "en": "This catalog counts roughly 18,581 chairs at Frost Bank Center for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Frost Bank Center above sideline broadcast positions.",
+      "zh": "專案檔案以18,581席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰Frost Bank Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Conference-final clinchers and cup parades have marched across the Frost Bank Center concourse after San Antonio Spurs home dates that linger past midnight local.",
+      "zh": "Frost Bank Center在全國轉播的加班夜曾讓聖安東尼奧馬刺主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+    },
+    "homeTeam": {
+      "en": "San Antonio Spurs paint the sideline with San Antonio Spurs colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將聖安東尼奧馬刺主場連結到此館；對手教練團仍會研究這裡的回聲如何放大聖安東尼奧馬刺的防守喊聲。"
+    },
+    "visiting": {
+      "en": "VIA buses serve AT&T/Frost corridor east of downtown; River Walk gastropubs pack in when Spurs clocks run past ten. Check ticketing apps for nba-frost gate maps before road trips.",
+      "zh": "VIA公車服務東側主場廊道；馬刺過十點的賽事常把球迷倒進河濱餐酒館。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

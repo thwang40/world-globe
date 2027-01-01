@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-chase",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chase_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Chase Center debuted in 2019, San Francisco gained a sealed hardwood bowl sized for NBA travel cycles. Golden State Warriors eventually stamped the address as its catalog home.",
+      "zh": "2019年落成後，舊金山多了一座密閉硬木地板館服務NBA。目錄將金州勇士與Chase Center綁在一起，轉播車常把鏡頭對準邊線席。"
+    },
+    "architecture": {
+      "en": "Hardwood sellouts for Chase Center reach about 18,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Chase Center above sideline broadcast positions.",
+      "zh": "資料庫所列硬木地板場次容量為18,000席。封頂結構隔開濕氣，包廂層俯瞰Chase Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Conference-final clinchers and cup parades have marched across the Chase Center concourse after Golden State Warriors home dates that linger past midnight local.",
+      "zh": "Chase Center在全國轉播的加班夜曾讓金州勇士主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+    },
+    "homeTeam": {
+      "en": "Golden State Warriors paint the sideline with Golden State Warriors colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將金州勇士主場連結到此館；對手教練團仍會研究這裡的回聲如何放大金州勇士的防守喊聲。"
+    },
+    "visiting": {
+      "en": "UCSF/Chase Center tram and Mission Bay shuttles serve the waterfront bowl; fog-layer hoodies beat arena HVAC for night exits toward Third Street. Check ticketing apps for nba-chase gate maps before road trips.",
+      "zh": "Mission Bay有電車與接駁車服務大通中心；夜霧厚時寧可加一件外套再走Third Street。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nbl-brisbane",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Entertainment_Centre"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Brisbane Entertainment Centre debuted in 1986, Brisbane gained a sealed hardwood bowl sized for NBL travel cycles. Brisbane Bullets eventually stamped the address as its catalog home.",
+      "zh": "布里斯本娛樂中心於1986年啟用，成為布里斯本NBL澳洲與演唱會的重要據點。布里斯本子彈後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Hoops configurations at Brisbane Entertainment Centre top out at 14,500 spectators here. The indoor roof keeps humidity off the parquet while suites ring Brisbane Entertainment Centre above sideline broadcast positions.",
+      "zh": "登錄容量14,500，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰布里斯本娛樂中心邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "NBL Grand Final tickets at Brisbane Entertainment Centre vanish fast when Brisbane Bullets chases March hardware under the Australian summer schedule in Brisbane.",
+      "zh": "當布里斯本子彈在澳洲夏季賽程於布里斯本娛樂中心爭三月獎盃時，NBL總決賽席位常在布里斯本快速售罄。"
+    },
+    "homeTeam": {
+      "en": "Brisbane Bullets paint the sideline with Brisbane Bullets colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將布里斯本子彈主場連結到此館；對手教練團仍會研究這裡的回聲如何放大布里斯本子彈的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Brisbane downtown clusters; game-night restaurants around Brisbane fill once the fourth-quarter horn sounds. Check ticketing apps for nbl-brisbane gate maps before road trips.",
+      "zh": "建議查布里斯本市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

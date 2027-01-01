@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-wells",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Xfinity_Mobile_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Wells Fargo Center debuted in 1996, Philadelphia gained a sealed hardwood bowl sized for NBA travel cycles. Philadelphia 76ers eventually stamped the address as its catalog home.",
+      "zh": "Xfinity Mobile Arena於1996年啟用，成為費城NBA與演唱會的重要據點。費城七六人後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Hoops configurations at Wells Fargo Center top out at 20,328 spectators here. The indoor roof keeps humidity off the parquet while suites ring Wells Fargo Center above sideline broadcast positions.",
+      "zh": "專案檔案以20,328席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰Xfinity Mobile Arena邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Draft-lottery parties and All-Star footprints still dot Wells Fargo Center social feeds whenever Philadelphia 76ers sells late-season home pushes in 1996s-vintage sightlines.",
+      "zh": "樂透秀與明星週花絮常在Xfinity Mobile Arena社群出現，費城七六人賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+    },
+    "homeTeam": {
+      "en": "Philadelphia 76ers paint the sideline with Philadelphia 76ers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將費城七六人主場連結到此館；對手教練團仍會研究這裡的回聲如何放大費城七六人的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Broad Street Line stops at AT&T (Wells Fargo Center station); cheesesteak runs to Passyunk compete with NHL turnaround nights. Check ticketing apps for nba-wells gate maps before road trips.",
+      "zh": "Broad Street Line在Wells Fargo Center站停；Passyunk芝士牛排與飛人共檔週一起排隊。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

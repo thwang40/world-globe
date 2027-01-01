@@ -1,0 +1,28 @@
+{
+  "stadiumId": "cba-tianjin",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tianjin_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "Since 1995, Tianjin Arena has rotated between CBA tenants, corporate suites, and touring acts in Tianjin. Renovation cycles keep the bowl modern without erasing Tianjin Pioneers sightlines.",
+      "zh": "1995年落成後，天津多了一座密閉硬木地板館服務CBA。目錄將天津先行者與天津體育館綁在一起，轉播車常把鏡頭對準邊線席。"
+    },
+    "architecture": {
+      "en": "Hardwood sellouts for Tianjin Arena reach about 10,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Tianjin Arena above sideline broadcast positions.",
+      "zh": "此館在專案中的籃球席位上限約10,000。封頂結構隔開濕氣，包廂層俯瞰天津體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "CBA playoff runs and summer NBA touring stops have sold out Tianjin Arena in Tianjin when Tianjin Pioneers guards trade buckets with visiting American imports.",
+      "zh": "當天津先行者在天津與來訪外援對飆時，CBA季後賽與夏日NBA巡演常在天津體育館封館售票。"
+    },
+    "homeTeam": {
+      "en": "Tianjin Pioneers paint the sideline with Tianjin Pioneers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將天津先行者主場連結到此館；對手教練團仍會研究這裡的回聲如何放大天津先行者的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Tianjin downtown clusters; game-night restaurants around Tianjin fill once the fourth-quarter horn sounds. Check ticketing apps for cba-tianjin gate maps before road trips.",
+      "zh": "建議查天津市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "stadiumId": "el-unipol",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Forum_di_Milano"
+  ],
+  "sections": {
+    "history": {
+      "en": "Since 1990, Unipol Forum has rotated between EuroLeague tenants, corporate suites, and touring acts in Milan. Renovation cycles keep the bowl modern without erasing Olimpia Milano sightlines.",
+      "zh": "Unipol Forum於1990年啟用，成為米蘭歐洲聯賽與演唱會的重要據點。米蘭奧林匹亞後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Capacity on file for Unipol Forum hardwood nights is 12,700. The indoor roof keeps humidity off the parquet while suites ring Unipol Forum above sideline broadcast positions.",
+      "zh": "登錄容量12,700，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰Unipol Forum邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Unipol Forum when Olimpia Milano chases Final Four berths from Milan.",
+      "zh": "當米蘭奧林匹亞從米蘭衝擊四強時，歐洲聯賽客場與國內盃重賽常在Unipol Forum外排起長龍。"
+    },
+    "homeTeam": {
+      "en": "Olimpia Milano paint the sideline with Olimpia Milano colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將米蘭奧林匹亞主場連結到此館；對手教練團仍會研究這裡的回聲如何放大米蘭奧林匹亞的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Milan downtown clusters; game-night restaurants around Milan fill once the fourth-quarter horn sounds. Check ticketing apps for el-unipol gate maps before road trips.",
+      "zh": "建議查米蘭市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

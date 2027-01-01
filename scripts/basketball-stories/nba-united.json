@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-united",
+  "sources": [
+    "https://en.wikipedia.org/wiki/United_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "When United Center debuted in 1994, Chicago gained a sealed hardwood bowl sized for NBA travel cycles. Chicago Bulls eventually stamped the address as its catalog home.",
+      "zh": "1994年落成後，芝加哥多了一座密閉硬木地板館服務NBA。目錄將芝加哥公牛與United Center綁在一起，轉播車常把鏡頭對準邊線席。"
+    },
+    "architecture": {
+      "en": "Hoops configurations at United Center top out at 23,500 spectators here. The indoor roof keeps humidity off the parquet while suites ring United Center above sideline broadcast positions.",
+      "zh": "此館在專案中的籃球席位上限約23,500。封頂結構隔開濕氣，包廂層俯瞰United Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Draft-lottery parties and All-Star footprints still dot United Center social feeds whenever Chicago Bulls sells late-season home pushes in 1994s-vintage sightlines.",
+      "zh": "樂透秀與明星週花絮常在United Center社群出現，芝加哥公牛賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+    },
+    "homeTeam": {
+      "en": "Chicago Bulls paint the sideline with Chicago Bulls colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將芝加哥公牛主場連結到此館；對手教練團仍會研究這裡的回聲如何放大芝加哥公牛的防守喊聲。"
+    },
+    "visiting": {
+      "en": "CTA Blue and Red lines converge around Monroe for United Center; West Loop taco windows stay busy after Bulls/Blackhawks doubles. Check ticketing apps for nba-united gate maps before road trips.",
+      "zh": "紅藍線在Monroe附近匯流；西環墨西哥捲餅攤在公牛／黑鷹共週特別擠。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

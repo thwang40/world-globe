@@ -1,0 +1,28 @@
+{
+  "stadiumId": "el-menora",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Menora Mivtachim Arena debuted in 1963, Tel Aviv gained a sealed hardwood bowl sized for EuroLeague travel cycles. Hapoel Tel Aviv eventually stamped the address as its catalog home.",
+      "zh": "梅諾拉體育館於1963年啟用，成為特拉維夫歐洲聯賽與演唱會的重要據點。特拉維夫哈波爾後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "This catalog counts roughly 10,383 chairs at Menora Mivtachim Arena for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Menora Mivtachim Arena above sideline broadcast positions.",
+      "zh": "登錄容量10,383，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰梅諾拉體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Menora Mivtachim Arena when Hapoel Tel Aviv chases Final Four berths from Tel Aviv.",
+      "zh": "當特拉維夫哈波爾從特拉維夫衝擊四強時，歐洲聯賽客場與國內盃重賽常在梅諾拉體育館外排起長龍。"
+    },
+    "homeTeam": {
+      "en": "Multiple tenants—Hapoel Tel Aviv, and Maccabi Tel Aviv—rotate center-court logos on this floor; ticket art must confirm which roster owns the night before you pick a jersey. Arena operators at Menora Mivtachim Arena swap baseline decals overnight between tenants.",
+      "zh": "此館由特拉維夫哈波爾、特拉維夫馬卡比等多隊輪流使用；購票前務必核對當晚主隊標誌再決定球衣顏色。梅諾拉體育館工作人員會在背靠背檔連夜更換籃下廣告。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Tel Aviv downtown clusters; game-night restaurants around Tel Aviv fill once the fourth-quarter horn sounds. Check ticketing apps for el-menora gate maps before road trips.",
+      "zh": "建議查特拉維夫市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

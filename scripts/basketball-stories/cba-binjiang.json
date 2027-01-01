@@ -1,0 +1,28 @@
+{
+  "stadiumId": "cba-binjiang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Binjiang_Gymnasium"
+  ],
+  "sections": {
+    "history": {
+      "en": "Binjiang Gymnasium opened in None as a downtown anchor for Hangzhou hoops and concerts. The CBA schedule now routes Zhejiang Golden Bulls home crowds through its concourses between winter road trips.",
+      "zh": "濱江體育館於None年啟用，成為杭州CBA與演唱會的重要據點。浙江金牛後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "This catalog counts roughly 6,000 chairs at Binjiang Gymnasium for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Binjiang Gymnasium above sideline broadcast positions.",
+      "zh": "本資料登錄籃球可售席次約6,000。封頂結構隔開濕氣，包廂層俯瞰濱江體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "CBA playoff runs and summer NBA touring stops have sold out Binjiang Gymnasium in Hangzhou when Zhejiang Golden Bulls guards trade buckets with visiting American imports.",
+      "zh": "當浙江金牛在杭州與來訪外援對飆時，CBA季後賽與夏日NBA巡演常在濱江體育館封館售票。"
+    },
+    "homeTeam": {
+      "en": "Zhejiang Golden Bulls paint the sideline with Zhejiang Golden Bulls colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將浙江金牛主場連結到此館；對手教練團仍會研究這裡的回聲如何放大浙江金牛的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Hangzhou downtown clusters; game-night restaurants around Hangzhou fill once the fourth-quarter horn sounds. Check ticketing apps for cba-binjiang gate maps before road trips.",
+      "zh": "建議查杭州市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nbl-john",
+  "sources": [
+    "https://en.wikipedia.org/wiki/John_Cain_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "John Cain Arena opened in 2000 as a downtown anchor for Melbourne hoops and concerts. The NBL schedule now routes Melbourne United home crowds through its concourses between winter road trips.",
+      "zh": "2000年落成後，墨爾本多了一座密閉硬木地板館服務NBL澳洲。目錄將墨爾本聯與約翰凱恩體育館綁在一起，轉播車常把鏡頭對準邊線席。"
+    },
+    "architecture": {
+      "en": "Hoops configurations at John Cain Arena top out at 10,300 spectators here. The indoor roof keeps humidity off the parquet while suites ring John Cain Arena above sideline broadcast positions.",
+      "zh": "本資料登錄籃球可售席次約10,300。封頂結構隔開濕氣，包廂層俯瞰約翰凱恩體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "NBL Grand Final tickets at John Cain Arena vanish fast when Melbourne United chases March hardware under the Australian summer schedule in Melbourne.",
+      "zh": "當墨爾本聯在澳洲夏季賽程於約翰凱恩體育館爭三月獎盃時，NBL總決賽席位常在墨爾本快速售罄。"
+    },
+    "homeTeam": {
+      "en": "Multiple tenants—Melbourne United, and South East Melbourne Phoenix—rotate center-court logos on this floor; ticket art must confirm which roster owns the night before you pick a jersey.",
+      "zh": "此館由墨爾本聯、東南墨爾本鳳凰等多隊輪流使用；購票前務必核對當晚主隊標誌再決定球衣顏色。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Melbourne downtown clusters; game-night restaurants around Melbourne fill once the fourth-quarter horn sounds. Check ticketing apps for nbl-john gate maps before road trips.",
+      "zh": "建議查墨爾本市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

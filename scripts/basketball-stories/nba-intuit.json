@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-intuit",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Intuit_Dome"
+  ],
+  "sections": {
+    "history": {
+      "en": "Since 2024, Intuit Dome has rotated between NBA tenants, corporate suites, and touring acts in Inglewood. Renovation cycles keep the bowl modern without erasing Los Angeles Clippers sightlines.",
+      "zh": "2024年落成後，英格伍德多了一座密閉硬木地板館服務NBA。目錄將洛杉磯快艇與Intuit Dome綁在一起，轉播車常把鏡頭對準邊線席。"
+    },
+    "architecture": {
+      "en": "Hardwood sellouts for Intuit Dome reach about 18,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Intuit Dome above sideline broadcast positions.",
+      "zh": "專案檔案以18,000席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰Intuit Dome邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "National-TV overtime spells at Intuit Dome have trapped Los Angeles Clippers fans when playoff pushes collide with Christmas slates in the Inglewood market.",
+      "zh": "分區決賽封王與遊行起點曾從Intuit Dome外廊出發，洛杉磯快艇午夜場散場仍有人在市中心拍照。"
+    },
+    "homeTeam": {
+      "en": "Los Angeles Clippers paint the sideline with Los Angeles Clippers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將洛杉磯快艇主場連結到此館；對手教練團仍會研究這裡的回聲如何放大洛杉磯快艇的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Intuit Dome sits beside the Kia Forum and SoFi footprint—allow rideshare time on Prairie Avenue traffic knots. Check ticketing apps for nba-intuit gate maps before road trips.",
+      "zh": "直覺巨蛋緊鄶SoFi與Kia Forum三角；Prairie Avenue共演檔記得多留車程。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "stadiumId": "cba-hangzhou",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hangzhou_Gymnasium"
+  ],
+  "sections": {
+    "history": {
+      "en": "Hangzhou Gymnasium opened in 1966 as a downtown anchor for Hangzhou hoops and concerts. The CBA schedule now routes Zhejiang Guangsha Lions home crowds through its concourses between winter road trips.",
+      "zh": "1966年落成後，杭州多了一座密閉硬木地板館服務CBA。目錄將浙江廣廈與杭州體育館綁在一起，轉播車常把鏡頭對準邊線席。"
+    },
+    "architecture": {
+      "en": "Hardwood sellouts for Hangzhou Gymnasium reach about 5,136 fans on file. The indoor roof keeps humidity off the parquet while suites ring Hangzhou Gymnasium above sideline broadcast positions.",
+      "zh": "本資料登錄籃球可售席次約5,136。封頂結構隔開濕氣，包廂層俯瞰杭州體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "CBA playoff runs and summer NBA touring stops have sold out Hangzhou Gymnasium in Hangzhou when Zhejiang Guangsha Lions guards trade buckets with visiting American imports.",
+      "zh": "當浙江廣廈在杭州與來訪外援對飆時，CBA季後賽與夏日NBA巡演常在杭州體育館封館售票。"
+    },
+    "homeTeam": {
+      "en": "Zhejiang Guangsha Lions paint the sideline with Zhejiang Guangsha Lions colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將浙江廣廈主場連結到此館；對手教練團仍會研究這裡的回聲如何放大浙江廣廈的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Hangzhou downtown clusters; game-night restaurants around Hangzhou fill once the fourth-quarter horn sounds. Check ticketing apps for cba-hangzhou gate maps before road trips.",
+      "zh": "建議查杭州市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "stadiumId": "cba-ningbo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Youngor_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "Since 1994, Youngor Arena has rotated between CBA tenants, corporate suites, and touring acts in Ningbo. Renovation cycles keep the bowl modern without erasing Ningbo Rockets sightlines.",
+      "zh": "自1994年起，雅戈爾體育館在CBA、企業包廂與巡演之間換檔。寧波火箭仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+    },
+    "architecture": {
+      "en": "This catalog counts roughly 5,000 chairs at Youngor Arena for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Youngor Arena above sideline broadcast positions.",
+      "zh": "本資料登錄籃球可售席次約5,000。封頂結構隔開濕氣，包廂層俯瞰雅戈爾體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "CBA playoff runs and summer NBA touring stops have sold out Youngor Arena in Ningbo when Ningbo Rockets guards trade buckets with visiting American imports.",
+      "zh": "當寧波火箭在寧波與來訪外援對飆時，CBA季後賽與夏日NBA巡演常在雅戈爾體育館封館售票。"
+    },
+    "homeTeam": {
+      "en": "Ningbo Rockets paint the sideline with Ningbo Rockets colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將寧波火箭主場連結到此館；對手教練團仍會研究這裡的回聲如何放大寧波火箭的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Ningbo downtown clusters; game-night restaurants around Ningbo fill once the fourth-quarter horn sounds. Check ticketing apps for cba-ningbo gate maps before road trips.",
+      "zh": "建議查寧波市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

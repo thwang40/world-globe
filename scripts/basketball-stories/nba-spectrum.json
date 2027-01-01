@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-spectrum",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spectrum_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Spectrum Center debuted in 2005, Charlotte gained a sealed hardwood bowl sized for NBA travel cycles. Charlotte Hornets eventually stamped the address as its catalog home.",
+      "zh": "Spectrum Center於2005年啟用，成為夏洛特NBA與演唱會的重要據點。夏洛特黃蜂後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Hardwood sellouts for Spectrum Center reach about 19,077 fans on file. The indoor roof keeps humidity off the parquet while suites ring Spectrum Center above sideline broadcast positions.",
+      "zh": "此館在專案中的籃球席位上限約19,077。封頂結構隔開濕氣，包廂層俯瞰Spectrum Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Draft-lottery parties and All-Star footprints still dot Spectrum Center social feeds whenever Charlotte Hornets sells late-season home pushes in 2005s-vintage sightlines.",
+      "zh": "樂透秀與明星週花絮常在Spectrum Center社群出現，夏洛特黃蜂賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+    },
+    "homeTeam": {
+      "en": "Charlotte Hornets paint the sideline with Charlotte Hornets colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將夏洛特黃蜂主場連結到此館；對手教練團仍會研究這裡的回聲如何放大夏洛特黃蜂的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Lynx Blue Line stops at Elizabeth & Hawthorne for Spectrum Center walks; Uptown breweries court Hornets away crowds. Check ticketing apps for nba-spectrum gate maps before road trips.",
+      "zh": "藍線在Elizabeth／Hawthorne停；上城精釀酒吧常攬走黃蜂做客球迷。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

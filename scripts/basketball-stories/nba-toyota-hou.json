@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-toyota-hou",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "Toyota Center opened in 2003 as a downtown anchor for Houston hoops and concerts. The NBA schedule now routes Houston Rockets home crowds through its concourses between winter road trips.",
+      "zh": "Toyota Center於2003年啟用，成為休士頓NBA與演唱會的重要據點。休士頓火箭後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Hardwood sellouts for Toyota Center reach about 18,023 fans on file. The indoor roof keeps humidity off the parquet while suites ring Toyota Center above sideline broadcast positions.",
+      "zh": "專案檔案以18,023席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰Toyota Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Draft-lottery parties and All-Star footprints still dot Toyota Center social feeds whenever Houston Rockets sells late-season home pushes in 2003s-vintage sightlines.",
+      "zh": "Toyota Center在全國轉播的加班夜曾讓休士頓火箭主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+    },
+    "homeTeam": {
+      "en": "Houston Rockets paint the sideline with Houston Rockets colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將休士頓火箭主場連結到此館；對手教練團仍會研究這裡的回聲如何放大休士頓火箭的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Toyota Center hugging the Avenida Houston garages—METRORail Red Line helps avoid downtown loop closures. Check ticketing apps for nba-toyota-hou gate maps before road trips.",
+      "zh": "Toyota Center鄰Avenida Houston車庫；紅線輕軌可躲市中心封路。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

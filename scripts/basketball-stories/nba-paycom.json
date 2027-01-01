@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-paycom",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Paycom_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Paycom Center debuted in 2002, Oklahoma City gained a sealed hardwood bowl sized for NBA travel cycles. Oklahoma City Thunder eventually stamped the address as its catalog home.",
+      "zh": "Paycom Center於2002年啟用，成為奧克拉荷馬市NBA與演唱會的重要據點。奧克拉荷馬城雷霆後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Hoops configurations at Paycom Center top out at 18,203 spectators here. The indoor roof keeps humidity off the parquet while suites ring Paycom Center above sideline broadcast positions.",
+      "zh": "登錄容量18,203，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰Paycom Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Conference-final clinchers and cup parades have marched across the Paycom Center concourse after Oklahoma City Thunder home dates that linger past midnight local.",
+      "zh": "樂透秀與明星週花絮常在Paycom Center社群出現，奧克拉荷馬城雷霆賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+    },
+    "homeTeam": {
+      "en": "Oklahoma City Thunder paint the sideline with Oklahoma City Thunder colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將奧克拉荷馬城雷霆主場連結到此館；對手教練團仍會研究這裡的回聲如何放大奧克拉荷馬城雷霆的防守喊聲。"
+    },
+    "visiting": {
+      "en": "OKC Streetcar glides along Reno Avenue; Bricktown canals echo when Thunder playoff horns stack with concert load-out. Check ticketing apps for nba-paycom gate maps before road trips.",
+      "zh": "Reno大道有路面電車；Bricktown運河區在季後賽與演唱會同日特別嘈雜。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

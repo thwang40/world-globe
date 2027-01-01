@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-footprint",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Footprint Center debuted in 1992, Phoenix gained a sealed hardwood bowl sized for NBA travel cycles. Phoenix Suns eventually stamped the address as its catalog home.",
+      "zh": "Mortgage Matchup Center於1992年啟用，成為鳳凰城NBA與演唱會的重要據點。鳳凰城太陽後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "This catalog counts roughly 19,023 chairs at Footprint Center for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring Footprint Center above sideline broadcast positions.",
+      "zh": "此館在專案中的籃球席位上限約19,023。封頂結構隔開濕氣，包廂層俯瞰Mortgage Matchup Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "National-TV overtime spells at Footprint Center have trapped Phoenix Suns fans when playoff pushes collide with Christmas slates in the Phoenix market.",
+      "zh": "Mortgage Matchup Center在全國轉播的加班夜曾讓鳳凰城太陽主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+    },
+    "homeTeam": {
+      "en": "Phoenix Suns paint the sideline with Phoenix Suns colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將鳳凰城太陽主場連結到此館；對手教練團仍會研究這裡的回聲如何放大鳳凰城太陽的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Valley Metro light rail stops at Jefferson/1st Avenue; desert heat makes shaded foot bridges from Convention Center popular. Check ticketing apps for nba-footprint gate maps before road trips.",
+      "zh": "輕軌在Jefferson／第一大道停；會展中心天橋陰影是怕曬球迷的避風港。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

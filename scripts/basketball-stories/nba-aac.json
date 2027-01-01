@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-aac",
+  "sources": [
+    "https://en.wikipedia.org/wiki/American_Airlines_Center"
+  ],
+  "sections": {
+    "history": {
+      "en": "Since 2001, American Airlines Center has rotated between NBA tenants, corporate suites, and touring acts in Dallas. Renovation cycles keep the bowl modern without erasing Dallas Mavericks sightlines.",
+      "zh": "自2001年起，American Airlines Center在NBA、企業包廂與巡演之間換檔。達拉斯獨行俠仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+    },
+    "architecture": {
+      "en": "This catalog counts roughly 19,200 chairs at American Airlines Center for NBA-style seating. The indoor roof keeps humidity off the parquet while suites ring American Airlines Center above sideline broadcast positions.",
+      "zh": "登錄容量19,200，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰American Airlines Center邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Conference-final clinchers and cup parades have marched across the American Airlines Center concourse after Dallas Mavericks home dates that linger past midnight local.",
+      "zh": "樂透秀與明星週花絮常在American Airlines Center社群出現，達拉斯獨行俠賽季末主場衝刺時邊線應援會一路延伸到環廊。"
+    },
+    "homeTeam": {
+      "en": "Dallas Mavericks paint the sideline with Dallas Mavericks colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將達拉斯獨行俠主場連結到此館；對手教練團仍會研究這裡的回聲如何放大達拉斯獨行俠的防守喊聲。"
+    },
+    "visiting": {
+      "en": "DART light rail reaches Victory Station at the arena doorstep; Deep Ellum barbecue spots fill up after late West Coast tip-offs. Check ticketing apps for nba-aac gate maps before road trips.",
+      "zh": "達拉斯輕軌Victory站直達館外；西區比賽散場常擠進Deep Ellum烤肉小店。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

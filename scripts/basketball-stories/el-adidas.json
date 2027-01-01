@@ -1,0 +1,28 @@
+{
+  "stadiumId": "el-adidas",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adidas_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Adidas Arena debuted in 2024, Paris gained a sealed hardwood bowl sized for EuroLeague travel cycles. Paris Basketball eventually stamped the address as its catalog home.",
+      "zh": "自2024年起，Adidas Arena在歐洲聯賽、企業包廂與巡演之間換檔。巴黎籃球仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+    },
+    "architecture": {
+      "en": "Adidas Arena carries 8,000 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Adidas Arena above sideline broadcast positions.",
+      "zh": "專案檔案以8,000席計算滿座場次。封頂結構隔開濕氣，包廂層俯瞰Adidas Arena邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Adidas Arena when Paris Basketball chases Final Four berths from Paris.",
+      "zh": "當巴黎籃球從巴黎衝擊四強時，歐洲聯賽客場與國內盃重賽常在Adidas Arena外排起長龍。"
+    },
+    "homeTeam": {
+      "en": "Paris Basketball paint the sideline with Paris Basketball colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將巴黎籃球主場連結到此館；對手教練團仍會研究這裡的回聲如何放大巴黎籃球的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Paris downtown clusters; game-night restaurants around Paris fill once the fourth-quarter horn sounds. Check ticketing apps for el-adidas gate maps before road trips.",
+      "zh": "建議查巴黎市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

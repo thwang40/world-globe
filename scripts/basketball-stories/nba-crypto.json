@@ -1,0 +1,28 @@
+{
+  "stadiumId": "nba-crypto",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Crypto.com_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "Crypto.com Arena opened in 1999 as a downtown anchor for Los Angeles hoops and concerts. The NBA schedule now routes Los Angeles Lakers home crowds through its concourses between winter road trips.",
+      "zh": "Crypto.com Arena於1999年啟用，成為洛杉磯NBA與演唱會的重要據點。洛杉磯湖人後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Capacity on file for Crypto.com Arena hardwood nights is 19,060. The indoor roof keeps humidity off the parquet while suites ring Crypto.com Arena above sideline broadcast positions.",
+      "zh": "此館在專案中的籃球席位上限約19,060。封頂結構隔開濕氣，包廂層俯瞰Crypto.com Arena邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "Draft-lottery parties and All-Star footprints still dot Crypto.com Arena social feeds whenever Los Angeles Lakers sells late-season home pushes in 1999s-vintage sightlines.",
+      "zh": "Crypto.com Arena在全國轉播的加班夜曾讓洛杉磯湖人主場球迷滿座不退，季後爭奪與12月賽程疊在一起時特別嘈雜。"
+    },
+    "homeTeam": {
+      "en": "Los Angeles Lakers paint the sideline with Los Angeles Lakers colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將洛杉磯湖人主場連結到此館；對手教練團仍會研究這裡的回聲如何放大洛杉磯湖人的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Crypto.com Arena sits on Figueroa between Pico and Olympic; LA Live garages price by the hour—rideshare zones rotate on game nights. Check ticketing apps for nba-crypto gate maps before road trips.",
+      "zh": "體育館在Figueroa介於Pico與Olympic之間；LA Live停車按小時計，共演檔散場上下客區會調整。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

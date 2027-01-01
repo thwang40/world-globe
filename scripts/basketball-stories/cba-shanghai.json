@@ -1,0 +1,28 @@
+{
+  "stadiumId": "cba-shanghai",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Shanghai Indoor Stadium debuted in 1976, Shanghai gained a sealed hardwood bowl sized for CBA travel cycles. Shanghai Sharks eventually stamped the address as its catalog home.",
+      "zh": "上海體育館於1976年啟用，成為上海CBA與演唱會的重要據點。上海大鯊魚後來把這裡寫進主場行程，季間遠征歸來的球迷習慣在環廊集合。"
+    },
+    "architecture": {
+      "en": "Shanghai Indoor Stadium carries 10,000 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Shanghai Indoor Stadium above sideline broadcast positions.",
+      "zh": "資料庫所列硬木地板場次容量為10,000席。封頂結構隔開濕氣，包廂層俯瞰上海體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "CBA playoff runs and summer NBA touring stops have sold out Shanghai Indoor Stadium in Shanghai when Shanghai Sharks guards trade buckets with visiting American imports.",
+      "zh": "當上海大鯊魚在上海與來訪外援對飆時，CBA季後賽與夏日NBA巡演常在上海體育館封館售票。"
+    },
+    "homeTeam": {
+      "en": "Shanghai Sharks paint the sideline with Shanghai Sharks colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將上海大鯊魚主場連結到此館；對手教練團仍會研究這裡的回聲如何放大上海大鯊魚的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Shanghai downtown clusters; game-night restaurants around Shanghai fill once the fourth-quarter horn sounds. Check ticketing apps for cba-shanghai gate maps before road trips.",
+      "zh": "建議查上海市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

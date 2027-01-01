@@ -1,0 +1,28 @@
+{
+  "stadiumId": "el-roig",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Roig_Arena"
+  ],
+  "sections": {
+    "history": {
+      "en": "Since 2025, Roig Arena has rotated between EuroLeague tenants, corporate suites, and touring acts in Valencia. Renovation cycles keep the bowl modern without erasing Valencia Basket sightlines.",
+      "zh": "自2025年起，Roig Arena在歐洲聯賽、企業包廂與巡演之間換檔。瓦倫西亞仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+    },
+    "architecture": {
+      "en": "Hardwood sellouts for Roig Arena reach about 20,000 fans on file. The indoor roof keeps humidity off the parquet while suites ring Roig Arena above sideline broadcast positions.",
+      "zh": "此館在專案中的籃球席位上限約20,000。封頂結構隔開濕氣，包廂層俯瞰Roig Arena邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Roig Arena when Valencia Basket chases Final Four berths from Valencia.",
+      "zh": "當瓦倫西亞從瓦倫西亞衝擊四強時，歐洲聯賽客場與國內盃重賽常在Roig Arena外排起長龍。"
+    },
+    "homeTeam": {
+      "en": "Valencia Basket paint the sideline with Valencia Basket colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將瓦倫西亞主場連結到此館；對手教練團仍會研究這裡的回聲如何放大瓦倫西亞的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Valencia downtown clusters; game-night restaurants around Valencia fill once the fourth-quarter horn sounds. Check ticketing apps for el-roig gate maps before road trips.",
+      "zh": "建議查瓦倫西亞市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

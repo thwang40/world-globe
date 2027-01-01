@@ -1,0 +1,28 @@
+{
+  "stadiumId": "pba-araneta",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Araneta_Coliseum"
+  ],
+  "sections": {
+    "history": {
+      "en": "Smart Araneta Coliseum opened in 1960 as a downtown anchor for Quezon City hoops and concerts. The PBA schedule now routes Barangay Ginebra San Miguel home crowds through its concourses between winter road trips.",
+      "zh": "自1960年起，亞利亞達體育館在PBA菲律賓、企業包廂與巡演之間換檔。巴朗蓋生力啤酒仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+    },
+    "architecture": {
+      "en": "Smart Araneta Coliseum carries 22,000 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Smart Araneta Coliseum above sideline broadcast positions.",
+      "zh": "登錄容量22,000，適合季後賽封館售票規模。封頂結構隔開濕氣，包廂層俯瞰亞利亞達體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "PBA Philippine Cup twin bills at Smart Araneta Coliseum still color Quezon City social feeds when Barangay Ginebra San Miguel swaps walk-up sections with rival banners inside the same week.",
+      "zh": "PBA菲律賓盃雙賽在亞利亞達體育館仍會洗版Quezon City社群，同一週巴朗蓋生力啤酒與對手換海報時臨場席最搶手。"
+    },
+    "homeTeam": {
+      "en": "Multiple tenants—Barangay Ginebra San Miguel, San Miguel Beermen, Rain or Shine Elasto Painters, and Magnolia Chicken Timplados Hotshots—rotate center-court logos on this floor; ticket art must confirm which roster owns the night before you pick a jersey. Arena operators at Smart Araneta Coliseum swap baseline decals overnight between tenants.",
+      "zh": "此館由巴朗蓋生力啤酒、生力啤酒人、雨人陽光、北極鳥暖流等多隊輪流使用；購票前務必核對當晚主隊標誌再決定球衣顏色。亞利亞達體育館工作人員會在背靠背檔連夜更換籃下廣告。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Quezon City downtown clusters; game-night restaurants around Quezon City fill once the fourth-quarter horn sounds. Check ticketing apps for pba-araneta gate maps before road trips.",
+      "zh": "建議查奎松市市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}

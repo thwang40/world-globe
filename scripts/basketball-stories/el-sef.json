@@ -1,0 +1,28 @@
+{
+  "stadiumId": "el-sef",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Peace_and_Friendship_Stadium"
+  ],
+  "sections": {
+    "history": {
+      "en": "When Peace and Friendship Stadium debuted in 1985, Piraeus gained a sealed hardwood bowl sized for EuroLeague travel cycles. Olympiacos eventually stamped the address as its catalog home.",
+      "zh": "自1985年起，和平與友誼體育館在歐洲聯賽、企業包廂與巡演之間換檔。奧林匹亞科斯仍把這裡視為主場身份，雨天與酷熱都靠館內空調撐住票房。"
+    },
+    "architecture": {
+      "en": "Peace and Friendship Stadium carries 11,554 seats in this dataset when the floor is set for basketball. The indoor roof keeps humidity off the parquet while suites ring Peace and Friendship Stadium above sideline broadcast positions.",
+      "zh": "本資料登錄籃球可售席次約11,554。封頂結構隔開濕氣，包廂層俯瞰和平與友誼體育館邊線轉播席，視野以籃框兩端最集中。"
+    },
+    "moments": {
+      "en": "EuroLeague road swings and domestic cup replays have stacked queues outside Peace and Friendship Stadium when Olympiacos chases Final Four berths from Piraeus.",
+      "zh": "當奧林匹亞科斯從比雷埃夫斯衝擊四強時，歐洲聯賽客場與國內盃重賽常在和平與友誼體育館外排起長龍。"
+    },
+    "homeTeam": {
+      "en": "Olympiacos paint the sideline with Olympiacos colors on catalog home dates; road scouts still study how the bowl amplifies their defensive chants.",
+      "zh": "本專案將奧林匹亞科斯主場連結到此館；對手教練團仍會研究這裡的回聲如何放大奧林匹亞科斯的防守喊聲。"
+    },
+    "visiting": {
+      "en": "Plan rideshare or local transit into Piraeus downtown clusters; game-night restaurants around Piraeus fill once the fourth-quarter horn sounds. Check ticketing apps for el-sef gate maps before road trips.",
+      "zh": "建議查比雷埃夫斯市中心大眾運輸與計程車派遣；第四節終場後周邊餐館常快速客滿。出遠門前先在票證App核對本館入口公告。"
+    }
+  }
+}
