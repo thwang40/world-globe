@@ -1,0 +1,303 @@
+{
+  "flights-adl-airlines.webp": {
+    "url": "https://adelaideairport.com.au/airlines/",
+    "status": 200,
+    "title": "Airlines",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "flights-cathay-adl.webp": {
+    "url": "https://adelaideairport.com.au/news/cathay-pacific-returns-to-south-australia",
+    "status": 200,
+    "title": "Cathay Pacific returns to South Australia",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "flights-eta-homeaffairs.webp": {
+    "url": "https://immi.homeaffairs.gov.au/help-text/eta/pages/en/information.aspx",
+    "status": 200,
+    "title": "information",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "airport-arrivals.webp": {
+    "url": "https://adelaideairport.com.au/arrivals/",
+    "status": 200,
+    "title": "Arriving at Adelaide Airport – Transport, Pick-Up, and Passenger Information",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "transfer-airport-bus.webp": {
+    "url": "https://adelaideairport.com.au/arrivals/departing-by-public-transport/",
+    "status": 200,
+    "title": "How to leave Adelaide Airport by Bus | JetBus & JetExpress Guide",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "transfer-metro-airport-bus.webp": {
+    "url": "https://www.adelaidemetro.com.au/plan-a-trip/visiting-adelaide/adelaide-airport-bus",
+    "status": 200,
+    "title": "Airport bus - Adelaide Metro",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "sight-agsa.webp": {
+    "url": "https://www.agsa.sa.gov.au/visit/",
+    "status": 200,
+    "title": "Visit - AGSA",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "sight-samuseum.webp": {
+    "url": "https://www.samuseum.sa.gov.au/visit/plan-your-visit/opening-times-location",
+    "status": 200,
+    "title": "Opening Times & Location | SA Museum",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "sight-central-market.webp": {
+    "url": "https://adelaidecentralmarket.com.au/trading-hours/",
+    "status": 200,
+    "title": "Trading Hours - Adelaide Central Market: Australia's #1 Food Market",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "sight-botanic-garden.webp": {
+    "url": "https://www.botanicgardens.sa.gov.au/visit/adelaide-botanic-garden",
+    "status": 200,
+    "title": "Adelaide Botanic Garden | Botanic Gardens",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "sight-barossa.webp": {
+    "url": "https://www.barossa.com/",
+    "status": 200,
+    "title": "Barossa - Australia's Most Iconic Wine Region",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "sight-hahndorf.webp": {
+    "url": "https://southaustralia.com/guides/the-ultimate-guide-to-hahndorf",
+    "status": 200,
+    "title": "Visit Hahndorf | Accommodation & Things To Do | South Australia",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "sight-kangaroo-island.webp": {
+    "url": "https://www.sealink.com.au/kangaroo-island/",
+    "status": 200,
+    "title": "Book your ferry to Kangaroo Island | SeaLink Kangaroo Island",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "transit-fares.webp": {
+    "url": "https://www.adelaidemetro.com.au/fares-and-passes/adelaide-metro-fares",
+    "status": 200,
+    "title": "Fares - Adelaide Metro",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "transit-city-connector.webp": {
+    "url": "https://www.adelaidemetro.com.au/plan-a-trip/free-and-special-transport/city-connector",
+    "status": 200,
+    "title": "City connector - Adelaide Metro",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "transit-visiting.webp": {
+    "url": "https://www.adelaidemetro.com.au/visiting-adelaide",
+    "status": 200,
+    "title": "Visiting Adelaide - Adelaide Metro",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "food-fruchocs-official.webp": {
+    "url": "https://www.fruchocs.com.au/collections/fruchocs",
+    "status": 200,
+    "title": "FruChocs",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "food-coopers-official.webp": {
+    "url": "https://coopers.com.au/pages/our-story",
+    "status": 200,
+    "title": "The Coopers story - Coopers – Coopers Brewery",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "food-haighs-official.webp": {
+    "url": "https://www.haighschocolates.com.au/",
+    "status": 200,
+    "title": "Haigh's Chocolates Haigh's Chocolate | Premium, Ethically Sourced Chocolates & Gifts",
+    "captured": "2027-01-02",
+    "kind": "screenshot"
+  },
+  "airport-terminal-photo.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Adelaide_International_Airport_1.jpg",
+    "file": "File:Adelaide International Airport 1.jpg",
+    "author": "Luke848",
+    "license": "CC0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-pie-floater.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Pie_floater_in_Adelaide_SA.jpg",
+    "file": "File:Pie floater in Adelaide SA.jpg",
+    "author": "",
+    "license": "Public domain",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-farmers-union.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Farmers_Union_Iced_Coffee_2026.jpg",
+    "file": "File:Farmers Union Iced Coffee 2026.jpg",
+    "author": "Industrialerror",
+    "license": "CC0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-haighs.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Haighs_Easter_Bilby_Nicole_Kearney.jpg",
+    "file": "File:Haighs Easter Bilby Nicole Kearney.jpg",
+    "author": "Nicole Kearney",
+    "license": "CC BY-SA 4.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-barossa-wine.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Tanunda.jpg",
+    "file": "File:Tanunda.jpg",
+    "author": "No machine-readable author provided. ScottDavis assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-coopers.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:COOPERS_PALE_ALE_FROM_ADELAIDE_AUSTRALIA_IN_THE_BIER_GARDEN_SAIGON_VIETNAM_JAN_2012_(6964050205).jpg",
+    "file": "File:COOPERS PALE ALE FROM ADELAIDE AUSTRALIA IN THE BIER GARDEN SAIGON VIETNAM JAN 2012 (6964050205).jpg",
+    "author": "calflier001",
+    "license": "CC BY-SA 2.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-yiros.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Pita_giros.JPG",
+    "file": "File:Pita giros.JPG",
+    "author": "Antonio Fajardo i López",
+    "license": "CC BY-SA 3.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-frog-cake.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Frog_cakes.jpg",
+    "file": "File:Frog cakes.jpg",
+    "author": "Bilby",
+    "license": "CC BY-SA 3.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-kitchener-bun.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Kitchener_bun.jpg",
+    "file": "File:Kitchener bun.jpg",
+    "author": "Bilby",
+    "license": "CC BY-SA 3.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-central-market.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Adelaide_Central_Market_building_in_Adelaide,_July_2026_(028A8380).jpg",
+    "file": "File:Adelaide Central Market building in Adelaide, July 2026 (028A8380).jpg",
+    "author": "Yu Chu Chin",
+    "license": "CC BY-SA 4.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-oysters.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Oysters_with_mignonette_sauce_and_cocktail_sauce.jpg",
+    "file": "File:Oysters with mignonette sauce and cocktail sauce.jpg",
+    "author": "Edsel Little",
+    "license": "CC BY-SA 2.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "food-hahndorf-pork.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:00ane_Haxen.jpg",
+    "file": "File:00ane Haxen.jpg",
+    "author": "Erich Ferdinand",
+    "license": "CC BY 2.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-skyline.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Adelaide_CBD_skyline_across_the_River_Torrens,_July_2026_(028A8463).jpg",
+    "file": "File:Adelaide CBD skyline across the River Torrens, July 2026 (028A8463).jpg",
+    "author": "Yu Chu Chin",
+    "license": "CC BY-SA 4.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-adelaide-oval.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Adelaide_Oval,_East_view_20230207.jpg",
+    "file": "File:Adelaide Oval, East view 20230207.jpg",
+    "author": "User:DXR",
+    "license": "CC BY-SA 4.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-glenelg-tram.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:AECExtensionCitadisFlexity.jpg",
+    "file": "File:AECExtensionCitadisFlexity.jpg",
+    "author": "Normangerman at English Wikipedia",
+    "license": "Public domain",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-glenelg-beach.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Glenelg_Town_Hall_2015.jpg",
+    "file": "File:Glenelg Town Hall 2015.jpg",
+    "author": "Luke Anderson",
+    "license": "CC BY-SA 2.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-slsa.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:State_Library_of_South_Australia,_October_2026_(028A5169).jpg",
+    "file": "File:State Library of South Australia, October 2026 (028A5169).jpg",
+    "author": "Yu Chu Chin",
+    "license": "CC BY-SA 4.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-botanic-palm.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Palm_House,_Adelaide_Botanic_Gardens.jpg",
+    "file": "File:Palm House, Adelaide Botanic Gardens.jpg",
+    "author": "Ashton 29",
+    "license": "CC BY-SA 4.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-hahndorf.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:HahndorfSA.JPG",
+    "file": "File:HahndorfSA.JPG",
+    "author": "Yeti Hunter",
+    "license": "CC BY-SA 3.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-remarkable-rocks.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:Remarkable_Rocks_02.jpg",
+    "file": "File:Remarkable Rocks 02.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  },
+  "photo-sa-museum.webp": {
+    "url": "https://commons.wikimedia.org/wiki/File:South_Australian_Museum_on_27_February_2025.jpg",
+    "file": "File:South Australian Museum on 27 February 2025.jpg",
+    "author": "Yu Chu Chin",
+    "license": "CC BY-SA 4.0",
+    "captured": "2027-01-02",
+    "kind": "commons"
+  }
+}

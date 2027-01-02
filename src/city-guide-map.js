@@ -95,12 +95,12 @@ function handlePinLeave() {
   if (map) map.getCanvas().style.cursor = "";
 }
 
-export function createCityGuideMap(container) {
+export function createCityGuideMap(container, initialCenter) {
   if (!container || map) return;
   map = new maplibregl.Map({
     container,
     style: STYLE,
-    center: [151.2093, -33.8688],
+    center: Array.isArray(initialCenter) && initialCenter.length === 2 ? initialCenter : [151.2093, -33.8688],
     zoom: 11,
     attributionControl: false,
   });
@@ -180,7 +180,9 @@ export function paintCityGuidePins(pins, selectedId, locale = "en") {
 export function fitCityGuidePins(pins) {
   if (!ready || !map || !pins?.length) return;
   const bounds = new maplibregl.LngLatBounds();
-  for (const pin of pins) bounds.extend([pin.lng, pin.lat]);
+  const fitPins = pins.filter((pin) => !pin.excludeFromBounds);
+  const targetPins = fitPins.length ? fitPins : pins;
+  for (const pin of targetPins) bounds.extend([pin.lng, pin.lat]);
   map.fitBounds(bounds, { padding: 56, duration: 500, maxZoom: 13 });
 }
 

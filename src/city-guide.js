@@ -403,7 +403,7 @@ async function render(options = {}) {
     if (layout) destroyCityGuideMap();
     root.innerHTML = renderGuide(guide);
     bindUi(root, guide);
-    createCityGuideMap(document.querySelector("#city-guide-map"));
+    createCityGuideMap(document.querySelector("#city-guide-map"), Number.isFinite(guide.lng) && Number.isFinite(guide.lat) ? [guide.lng, guide.lat] : null);
     paintCityGuidePins(guide.pins, state.selectedPinId, getLocale());
     if (!state.selectedPinId) fitCityGuidePins(guide.pins);
     else openSelectedPin(root, guide);
@@ -471,7 +471,44 @@ export function refreshCityGuide() {
   resizeCityGuideMap();
 }
 
-export const CITY_GUIDE_IDS = new Set(["sydney"]);
+export const CITY_GUIDES = [
+  {
+    id: "sydney",
+    countryId: "AU",
+    cityName: "Sydney",
+    nameEn: "Sydney",
+    nameZh: "雪梨",
+    openEn: "Sydney city guide →",
+    openZh: "雪梨城市指南 →",
+    bannerEn: "Taiwanese traveller guide to Sydney (flights, airport, sights, Opal, food).",
+    bannerZh: "台灣旅客雪梨攻略（航班、機場、景點、Opal、必吃美食）。",
+  },
+  {
+    id: "adelaide",
+    countryId: "AU",
+    cityName: "Adelaide",
+    nameEn: "Adelaide",
+    nameZh: "阿德萊德",
+    openEn: "Adelaide city guide →",
+    openZh: "阿德萊德城市指南 →",
+    bannerEn: "Taiwanese traveller guide to Adelaide (flights, airport, sights, Adelaide Metro, food).",
+    bannerZh: "台灣旅客阿德萊德攻略（轉機航班、機場、景點、大眾運輸、必吃美食）。",
+  },
+];
+
+export const CITY_GUIDE_IDS = new Set(CITY_GUIDES.map((g) => g.id));
+
+export function getCityGuideMeta(id) {
+  return CITY_GUIDES.find((g) => g.id === id) || null;
+}
+
+export function cityGuideForCityName(name) {
+  return CITY_GUIDES.find((g) => g.cityName === name) || null;
+}
+
+export function cityGuidesForCountry(countryId) {
+  return CITY_GUIDES.filter((g) => g.countryId === countryId);
+}
 
 export function isCityGuideId(id) {
   return CITY_GUIDE_IDS.has(id);

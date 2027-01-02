@@ -611,7 +611,10 @@ function applyRoute() {
     closeStreetView(document.querySelector("#street"));
     render();
     showCityGuide(next.guideId, next.guidePinId);
-    document.title = getLocale() === "zh-TW" ? "雪梨城市指南 · 世界地球儀" : "Sydney guide · World Globe Explorer";
+    const cgMeta = getCityGuideMeta(route.guideId);
+    document.title = getLocale() === "zh-TW"
+      ? `${cgMeta?.nameZh || "城市"}城市指南 · 世界地球儀`
+      : `${cgMeta?.nameEn || "City"} guide · World Globe Explorer`;
     return;
   }
   if (next.view === "sports") {
