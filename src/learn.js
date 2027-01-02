@@ -1,3 +1,4 @@
+import { cityGuideForCityName, cityGuidesForCountry } from "./city-guide.js";
 import tzlookup from "tz-lookup";
 import { asset, escapeHtml, formatCoord, formatNumber, haversine } from "./format.js";
 import { getLocale } from "./i18n.js";
@@ -909,7 +910,7 @@ function citiesHtml(country) {
               <p class="learn-city-pop">${escapeHtml(tx("aboutPeople", { n: formatNumber(city.population, getLocale()) }))}</p>
               <p>${sentenceHtml(`city-${index}`, zh() ? city.introZh : city.intro)}</p>
               <button type="button" class="learn-detail-link" data-open-detail="${index}">${escapeHtml(tx("viewDetails"))}</button>
-              ${city.name === "Sydney" ? `<a class="learn-city-guide-link" href="#/cities/sydney">${escapeHtml(tx("cityGuideOpen"))}</a>` : ""}
+              ${(() => { const cg = cityGuideForCityName(city.name); return cg ? `<a class="learn-city-guide-link" href="#/cities/${cg.id}">${escapeHtml(zh() ? cg.openZh : cg.openEn)}</a>` : ""; })()}
             </article>
           `;
         }).join("")}
@@ -1722,7 +1723,7 @@ function cardHtml(country) {
         <p class="learn-country-name-speech">${sentenceHtml("country-name", countryName(country))}</p>
         ${flavorCardsHtml(country)}
       </section>
-      ${country.id === "AU" ? `<p class="learn-city-guide-banner"><a href="#/cities/sydney">${escapeHtml(tx("cityGuideOpen"))}</a> · ${escapeHtml(tx("cityGuideBanner"))}</p>` : ""}
+      ${cityGuidesForCountry(country.id).map((cg) => `<p class="learn-city-guide-banner"><a href="#/cities/${cg.id}">${escapeHtml(zh() ? cg.openZh : cg.openEn)}</a> · ${escapeHtml(zh() ? cg.bannerZh : cg.bannerEn)}</p>`).join("")}
       <div data-listen-section="capital">${capitalHtml(country)}</div>
       ${citiesHtml(country)}
       <div class="learn-actions">
@@ -2077,7 +2078,7 @@ function renderDetail() {
         </section>
       `}
       ${wikiSearchHtml()}
-      ${place.name === "Sydney" ? `<p class="learn-city-guide-banner"><a href="#/cities/sydney">${escapeHtml(tx("cityGuideOpen"))}</a> · ${escapeHtml(tx("cityGuideBanner"))}</p>` : ""}
+      ${(() => { const cg = cityGuideForCityName(place.name); return cg ? `<p class="learn-city-guide-banner"><a href="#/cities/${cg.id}">${escapeHtml(zh() ? cg.openZh : cg.openEn)}</a> · ${escapeHtml(zh() ? cg.bannerZh : cg.bannerEn)}</p>` : ""; })()}
       <footer class="learn-detail-foot">
         <button type="button" data-detail-step="-1">${escapeHtml(tx("prevCity"))}</button>
         <button type="button" class="learn-capital-go" data-detail-explore ${canExplore ? "" : "disabled"}>${escapeHtml(tx("exploreHere"))}</button>
