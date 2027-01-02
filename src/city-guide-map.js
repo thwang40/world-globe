@@ -14,6 +14,9 @@ let popup = null;
 let pendingPins = [];
 let pendingSelected = "";
 let pendingLocale = "en";
+let pendingFitPins = null;
+let pendingFlyPin = null;
+let pendingPopup = null;
 
 function labelMinZoom() {
   return window.matchMedia("(max-width: 768px)").matches ? 12 : 10;
@@ -152,6 +155,20 @@ export function createCityGuideMap(container, initialCenter) {
     });
     bindPinClicks();
     paintCityGuidePins(pendingPins, pendingSelected, pendingLocale);
+    if (pendingFlyPin) {
+      const p = pendingFlyPin;
+      pendingFlyPin = null;
+      flyCityGuidePin(p);
+    } else if (pendingFitPins) {
+      const ps = pendingFitPins;
+      pendingFitPins = null;
+      fitCityGuidePins(ps);
+    }
+    if (pendingPopup) {
+      const pp = pendingPopup;
+      pendingPopup = null;
+      showCityGuidePopup(pp.pin, pp.domNode);
+    }
   });
 }
 
@@ -178,7 +195,8 @@ export function paintCityGuidePins(pins, selectedId, locale = "en") {
 }
 
 export function fitCityGuidePins(pins) {
-  if (!ready || !map || !pins?.length) return;
+  if (!pins?.length) return;
+  if (!ready || !map) { pendingFitPins = pins; pendingFlyPin = null; return; }
   const bounds = new maplibregl.LngLatBounds();
   const fitPins = pins.filter((pin) => !pin.excludeFromBounds);
   const targetPins = fitPins.length ? fitPins : pins;
@@ -187,6 +205,7 @@ export function fitCityGuidePins(pins) {
 }
 
 export function flyCityGuidePin(pin) {
-  if (!ready || !map || !pin) return;
+  if (!pin) return;
+  if (!ready || !map) { pendingFlyPin = pin; pendingFitPins = null; return; }
   map.flyTo({ center: [pin.lng, pin.lat], zoom: Math.max(map.getZoom(), 13), duration: 600, essential: true, offset: [0, Math.min(180, map.getContainer().clientHeight * 0.25)] });
 }
