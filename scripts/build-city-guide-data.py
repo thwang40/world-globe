@@ -11,11 +11,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from adelaide_guide_content import GUIDE as ADELAIDE_GUIDE  # noqa: E402
 from city_guide_common import validate_guide_payload  # noqa: E402
+from melbourne_guide_content import GUIDE as MELBOURNE_GUIDE  # noqa: E402
 from sydney_guide_content import GUIDE as SYDNEY_GUIDE  # noqa: E402
 from sydney_pin_enrich import enrich_sydney_pins  # noqa: E402
 
 GUIDES = {
     "sydney": SYDNEY_GUIDE,
+    "melbourne": MELBOURNE_GUIDE,
     "adelaide": ADELAIDE_GUIDE,
 }
 
