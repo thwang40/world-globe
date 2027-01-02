@@ -437,7 +437,7 @@ export async function mountCityGuide(options = {}) {
     root.innerHTML = renderGuide(guide);
     bindUi(root, guide);
     destroyCityGuideMap();
-    createCityGuideMap(document.querySelector("#city-guide-map"));
+    createCityGuideMap(document.querySelector("#city-guide-map"), Number.isFinite(guide.lng) && Number.isFinite(guide.lat) ? [guide.lng, guide.lat] : null);
     paintCityGuidePins(guide.pins, state.selectedPinId, getLocale());
     if (!state.selectedPinId) fitCityGuidePins(guide.pins);
     else openSelectedPin(root, guide);
