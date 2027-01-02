@@ -1,0 +1,1839 @@
+{
+  "id": "melbourne",
+  "countryId": "AU",
+  "name": "Melbourne",
+  "nameZh": "墨爾本",
+  "lat": -37.8136,
+  "lng": 144.9631,
+  "video": {
+    "src": "video/cities/melbourne-intro.mp4",
+    "poster": "video/cities/melbourne-intro.jpg",
+    "titleZh": "3 分鐘看懂墨爾本",
+    "titleEn": "Melbourne in 3 minutes",
+    "durationSec": 182,
+    "creditsZh": "旁白：繁體中文語音合成。照片來自 Wikimedia Commons：墨爾本天際線 Melbpal（CC BY-SA 4.0）、費蓮達街車站 Philip Mallis（CC BY-SA 3.0）、羅德拉沃球場 Gracchus250（CC BY-SA 4.0）、十二使徒岩 VH-MEL34.T（CC BY-SA 4.0）、墨爾本電車 Liamdavies（CC BY-SA 3.0）、馥列白咖啡 GeorgeMichaelFarewell（CC BY-SA 4.0）、酪梨早午餐 Andy Li（CC0）、澳式 Dim Sim／肉派／HSP Finbar.concaig（CC BY-SA 4.0）、果醬甜甜圈 Evan-Amos（Public domain）、希臘烤肉捲 Kolforn（CC BY-SA 4.0）、義大利麵 HaJunkiyada（CC BY-SA 4.0）、越南法國麵包 nsaum75（CC BY-SA 3.0）、帕瑪雞排 Oknazevad（CC BY-SA 4.0）。截圖來源：各官方網站。",
+    "creditsEn": "Narration: Traditional Chinese text-to-speech. Photos from Wikimedia Commons: Melbourne skyline by Melbpal (CC BY-SA 4.0), Flinders Street Station by Philip Mallis (CC BY-SA 3.0), Rod Laver Arena by Gracchus250 (CC BY-SA 4.0), Twelve Apostles by VH-MEL34.T (CC BY-SA 4.0), Melbourne tram by Liamdavies (CC BY-SA 3.0), flat white by GeorgeMichaelFarewell (CC BY-SA 4.0), avocado brunch by Andy Li (CC0), dim sim / meat pie / HSP by Finbar.concaig (CC BY-SA 4.0), jam doughnut by Evan-Amos (Public domain), souvlaki by Kolforn (CC BY-SA 4.0), spaghetti bolognese by HaJunkiyada (CC BY-SA 4.0), banh mi by nsaum75 (CC BY-SA 3.0), chicken parmigiana by Oknazevad (CC BY-SA 4.0). Screenshots: official websites."
+  },
+  "sections": [
+    {
+      "id": "from-taiwan",
+      "titleEn": "Taiwan → Melbourne",
+      "titleZh": "從台灣到墨爾本",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "China Airlines is the sole carrier flying nonstop from Taipei Taoyuan (TPE) to Melbourne Tullamarine (MEL), operating flight CI057 (return CI058). For the 25 October 2026 to 27 March 2027 peak season, China Airlines expanded the route to 5 weekly flights (outbound Mon, Tue, Wed, Thu, Sat; return Tue, Wed, Thu, Fri, Sun) "
+              },
+              {
+                "t": "link",
+                "v": "China Airlines Oceania expansion",
+                "url": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". Flight time is roughly 9 hours 10–20 minutes, typically departing TPE Terminal 2 late evening and arriving at MEL Terminal 2 the next morning "
+              },
+              {
+                "t": "link",
+                "v": "China Airlines TPE–MEL",
+                "url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-melbourne",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "目前台北桃園（TPE）直飛墨爾本（MEL）由中華航空獨家執飛，去程航班編號 CI057、回程 CI058。2026 年 10 月 25 日至 2027 年 3 月 27 日南半球旺季期間，華航增班至每週 5 班（去程週一、二、三、四、六；回程週二、三、四、五、日）"
+              },
+              {
+                "t": "link",
+                "v": "華航大洋洲增班公告",
+                "url": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "，航程約 9 小時 10 至 20 分鐘，多為桃園第二航廈深夜起飛、隔日上午抵達墨爾本 "
+              },
+              {
+                "t": "link",
+                "v": "華航台北—墨爾本訂票頁",
+                "url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-melbourne",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "EVA Air, Starlux, and Qantas do not fly nonstop on TPE–MEL. Common one-stop alternatives include Cathay Pacific or Qantas via Hong Kong, Singapore Airlines or Scoot via Singapore, and Malaysia Airlines via Kuala Lumpur. Time difference: during Australian Eastern Daylight Time (AEDT, UTC+11, October to April), Melbourne is 3 hours ahead of Taipei (UTC+8); during standard time (AEST, UTC+10, April to October), it is 2 hours ahead."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "長榮航空、星宇航空與澳洲航空目前皆無台北直飛墨爾本航線。若選擇轉機一次，常見航點包含經香港（國泰、澳航）、經新加坡（新航、酷航）或經吉隆坡（馬航）。時差方面，每年 10 月至翌年 4 月澳洲夏令時間（AEDT，UTC+11）墨爾本比台灣快 3 小時；4 月至 10 月冬令時間（AEST，UTC+10）則快 2 小時。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "src": "img/cities/melbourne/flights-ci057-schedule.webp",
+          "captionEn": "China Airlines Oceania expansion schedule showing TPE–MEL CI057/CI058 five times weekly.",
+          "captionZh": "中華航空大洋洲增班公告：台北—墨爾本 CI057／CI058 每週五班時刻表。",
+          "sourceUrl": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+          "sourceTitleEn": "China Airlines Oceania expansion",
+          "sourceTitleZh": "中華航空大洋洲增班公告",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/melbourne/flights-china-airlines-mel.webp",
+          "captionEn": "China Airlines official Taipei to Melbourne booking page.",
+          "captionZh": "中華航空台北飛墨爾本官方航班與票價頁。",
+          "sourceUrl": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-melbourne",
+          "sourceTitleEn": "China Airlines TPE–MEL",
+          "sourceTitleZh": "中華航空台北—墨爾本官網",
+          "captured": "2027-01-02"
+        }
+      ],
+      "sources": [
+        {
+          "titleEn": "China Airlines Oceania expansion (CI057/CI058)",
+          "titleZh": "中華航空大洋洲增班公告（CI057／CI058）",
+          "url": "https://flybeyond.china-airlines.com/destination/oceania/expansion-travel",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "China Airlines Taipei to Melbourne flights",
+          "titleZh": "中華航空台北—墨爾本航班",
+          "url": "https://flights.china-airlines.com/zh-tw/flights-from-taipei-to-melbourne",
+          "checked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "airport",
+      "titleEn": "Melbourne Airport (MEL)",
+      "titleZh": "墨爾本機場（MEL）",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Melbourne Tullamarine Airport (MEL) sits about 23 km northwest of the CBD. All four terminals sit side by side within walking distance under one main precinct: Terminal 1 (Qantas domestic), Terminal 2 (all international arrivals and departures, including CI057), Terminal 3 (Virgin Australia domestic) "
+              },
+              {
+                "t": "link",
+                "v": "Terminal 3 guide",
+                "url": "https://www.melbourneairport.com.au/terminal-3-guide",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ", and Terminal 4 (Jetstar, Rex, and regional domestic) "
+              },
+              {
+                "t": "link",
+                "v": "Terminal 2 guide",
+                "url": "https://www.melbourneairport.com.au/terminal-2-guide",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "墨爾本圖拉馬林機場（MEL）位於市中心西北方約 23 公里。四座航廈緊鄰相連，步行即可互通：第一航廈（T1）供澳航國內線使用，第二航廈（T2）為所有國際航班出入境大廳（包含華航 CI057）"
+              },
+              {
+                "t": "link",
+                "v": "T2 國際航廈指南",
+                "url": "https://www.melbourneairport.com.au/terminal-2-guide",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "，第三航廈（T3）供維珍澳洲國內線使用 "
+              },
+              {
+                "t": "link",
+                "v": "T3 航廈指南",
+                "url": "https://www.melbourneairport.com.au/terminal-3-guide",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "，第四航廈（T4）則為捷星等國內與區域線航廈。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "The T2 Arrivals Hall on the ground floor has a Visitor Information Desk open daily from 04:00 to 00:00 "
+              },
+              {
+                "t": "link",
+                "v": "T2 arrivals checklist",
+                "url": "https://www.melbourneairport.com.au/terminal-2-guide",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". Taiwan ePassport holders can typically use SmartGate, followed by strict Australian biosecurity screening: declare all food, plant material, herbal medicine, and outdoor gear—undeclared meat, fruit, or seeds carry heavy fines "
+              },
+              {
+                "t": "link",
+                "v": "Australian Border Force rules",
+                "url": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "T2 一樓入境大廳設有旅客服務中心，每日 04:00 至 00:00 開放 "
+              },
+              {
+                "t": "link",
+                "v": "T2 入境指引",
+                "url": "https://www.melbourneairport.com.au/terminal-2-guide",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。持台灣晶片護照通常可使用自動通關（SmartGate），但澳洲檢疫極為嚴格：凡攜帶食品、中藥材、植物製品或登山裝備，請一律填寫入境卡誠實申報，未申報肉類或生鮮蔬果將面臨高額罰款 "
+              },
+              {
+                "t": "link",
+                "v": "澳洲邊境署入境物品規定",
+                "url": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "pinId": "melbourne-airport",
+          "src": "img/cities/melbourne/airport-mel-t2.webp",
+          "captionEn": "Melbourne Airport Terminal 2 international arrivals guide.",
+          "captionZh": "墨爾本機場第二航廈（T2）國際線入境指南。",
+          "sourceUrl": "https://www.melbourneairport.com.au/terminal-2-guide",
+          "sourceTitleEn": "Melbourne Airport — Terminal 2",
+          "sourceTitleZh": "Melbourne Airport — 第二航廈",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/melbourne/airport-mel-pickup.webp",
+          "captionEn": "T123 Transport Hub pick-up zones for taxis and rideshare outside T1–T3.",
+          "captionZh": "T123 交通樞紐計程車與共乘車乘車區指引。",
+          "sourceUrl": "https://www.melbourneairport.com.au/pick-up-zones",
+          "sourceTitleEn": "Melbourne Airport — Pick Up Zones",
+          "sourceTitleZh": "Melbourne Airport — 乘車接送區",
+          "captured": "2027-01-02"
+        }
+      ],
+      "sources": [
+        {
+          "titleEn": "Melbourne Airport — Terminal 2 guide",
+          "titleZh": "墨爾本機場第二航廈指南",
+          "url": "https://www.melbourneairport.com.au/terminal-2-guide",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Melbourne Airport — Pick Up Zones",
+          "titleZh": "墨爾本機場乘車接送區",
+          "url": "https://www.melbourneairport.com.au/pick-up-zones",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Australian Border Force — Can you bring it in?",
+          "titleZh": "澳洲邊境署入境攜帶物品規定",
+          "url": "https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in",
+          "checked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "airport-to-city",
+      "titleEn": "Airport → City centre",
+      "titleZh": "機場到市中心",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Unlike Sydney, Melbourne still does not have an operating airport train. Victoria’s Big Build is constructing Melbourne Airport Rail in stages—Stage 1 untangles tracks and rebuilds Sunshine Station into a superhub, while Stage 2 extends tracks from Albion to Keilor East—so there is no rail service to the terminals yet "
+              },
+              {
+                "t": "link",
+                "v": "Melbourne Airport Rail status",
+                "url": "https://bigbuild.vic.gov.au/projects/melbourne-airport-rail",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "與雪梨不同，墨爾本機場鐵路目前仍在分階段興建中、尚未通車。維多利亞州政府正進行第一階段西富茨克雷至阿爾比恩鐵路升級與 Sunshine 車站樞紐改建，第二階段則將延伸至 Keilor East，現階段無法搭火車直達航廈 "
+              },
+              {
+                "t": "link",
+                "v": "維州機場鐵路工程現況",
+                "url": "https://bigbuild.vic.gov.au/projects/melbourne-airport-rail",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "The easiest direct option is SkyBus Melbourne City Express, running turn-up-and-go buses from T1, T3, and T4 (a short covered walk from T2) directly to Southern Cross Station in the CBD, taking roughly 20–30 minutes depending on traffic. As of 2027, adult fares are AUD $25.90 one way or AUD $43.40 return (children 4–16: $6.60 one way / $11.00 return) "
+              },
+              {
+                "t": "link",
+                "v": "SkyBus fares",
+                "url": "https://www.skybus.com.au/melbourne-city-express/fares/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ", with buses departing every 10 minutes through most of the day "
+              },
+              {
+                "t": "link",
+                "v": "SkyBus timetable",
+                "url": "https://www.skybus.com.au/melbourne-city-express/timetable/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". Taxis and rideshare (Uber/DiDi) pick up from the T123 Transport Hub and T4 ground level "
+              },
+              {
+                "t": "link",
+                "v": "MEL pick-up zones",
+                "url": "https://www.melbourneairport.com.au/pick-up-zones",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "; budget travellers can also take public bus 901 to Broadmeadows Station and transfer to a Craigieburn Line train using myki or contactless."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "進市區最省事的方式是搭乘 SkyBus 墨爾本市區快線，從 T1、T3、T4 外乘車（從 T2 步行數分鐘即達），直達市中心南十字星車站（Southern Cross Station），視車況約 20 至 30 分鐘。2027 年成人票價為單程 AUD $25.90、來回 AUD $43.40（4–16 歲兒童單程 $6.60／來回 $11.00）"
+              },
+              {
+                "t": "link",
+                "v": "SkyBus 官方票價",
+                "url": "https://www.skybus.com.au/melbourne-city-express/fares/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "，白天約每 10 分鐘一班、免預約上車 "
+              },
+              {
+                "t": "link",
+                "v": "SkyBus 時刻表",
+                "url": "https://www.skybus.com.au/melbourne-city-express/timetable/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。多人同行可於 T123 交通樞紐或 T4 一樓搭計程車或 Uber／DiDi "
+              },
+              {
+                "t": "link",
+                "v": "機場乘車接送區",
+                "url": "https://www.melbourneairport.com.au/pick-up-zones",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "；想省錢也可刷 myki 或感應卡搭 901 號公車至 Broadmeadows 站轉乘火車進市區。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "pinId": "southern-cross",
+          "src": "img/cities/melbourne/skybus-fares.webp",
+          "captionEn": "SkyBus Melbourne City Express official fares ($25.90 one way, $43.40 return).",
+          "captionZh": "SkyBus 墨爾本市區快線官方票價（成人單程 AUD $25.90、來回 AUD $43.40）。",
+          "sourceUrl": "https://www.skybus.com.au/melbourne-city-express/fares/",
+          "sourceTitleEn": "SkyBus — Melbourne City Express fares",
+          "sourceTitleZh": "SkyBus 官方票價頁",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/melbourne/airport-rail-status.webp",
+          "captionEn": "Victoria’s Big Build — Melbourne Airport Rail Stage 1 & Stage 2 project overview (not yet open).",
+          "captionZh": "Victoria’s Big Build 墨爾本機場鐵路第一、二階段工程說明（尚未通車）。",
+          "sourceUrl": "https://bigbuild.vic.gov.au/projects/melbourne-airport-rail",
+          "sourceTitleEn": "Victoria’s Big Build — Melbourne Airport Rail",
+          "sourceTitleZh": "Victoria’s Big Build — 墨爾本機場鐵路",
+          "captured": "2027-01-02"
+        }
+      ],
+      "sources": [
+        {
+          "titleEn": "SkyBus Melbourne City Express fares",
+          "titleZh": "SkyBus 墨爾本市區快線票價",
+          "url": "https://www.skybus.com.au/melbourne-city-express/fares/",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "SkyBus Melbourne City Express timetable",
+          "titleZh": "SkyBus 時刻表",
+          "url": "https://www.skybus.com.au/melbourne-city-express/timetable/",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Victoria’s Big Build — Melbourne Airport Rail",
+          "titleZh": "維州政府 — 墨爾本機場鐵路現況",
+          "url": "https://bigbuild.vic.gov.au/projects/melbourne-airport-rail",
+          "checked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "sights",
+      "titleEn": "Must-see sights",
+      "titleZh": "必去景點",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "For tennis fans, Melbourne Park is the home of the Australian Open. Australian Open 2027 runs from 10 to 31 January 2027: Opening Week (qualifying, player practice, Kids Tennis Day, and Opening Ceremony) runs 10–16 January, followed by the Main Draw from 17 to 31 January "
+              },
+              {
+                "t": "link",
+                "v": "AO 2027 What’s On",
+                "url": "https://ausopen.com/whats-on",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". Official tickets start from AUD $10 for Opening Week Ground Pass, $49 for Main Draw Ground Pass ($99 for 7-Day Ground Pass 25–31 Jan), $65 for John Cain Arena, $69 for Margaret Court Arena, and $99 for Rod Laver Arena "
+              },
+              {
+                "t": "link",
+                "v": "AO 2027 Ticket Info",
+                "url": "https://ausopen.com/ticket-info",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". Take Tram 70 from Flinders Street Station right to the precinct gates, or walk 15 minutes along the Yarra River."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "網球迷來墨爾本，重頭戲非墨爾本公園的澳洲網球公開賽莫屬。2027 年澳網賽期為 1 月 10 日至 31 日：1 月 10 日至 16 日為開幕週（會外賽、球員練球、兒童網球日與 1 月 16 日開幕儀式），1 月 17 日至 31 日為正式會內賽 "
+              },
+              {
+                "t": "link",
+                "v": "AO 2027 活動與賽程",
+                "url": "https://ausopen.com/whats-on",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。官網票價：開幕週園區票 AUD $10 起、會內賽單日園區票 $49 起（1/25–31 七日園區票 $99 起）、John Cain 球場 $65 起、Margaret Court 球場 $69 起、Rod Laver 球場 $99 起 "
+              },
+              {
+                "t": "link",
+                "v": "AO 2027 官方售票資訊",
+                "url": "https://ausopen.com/ticket-info",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。從費蓮達街車站搭 70 號電車即可直達園區，或沿亞拉河畔散步約 15 分鐘抵達。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "pinId": "melbourne-park",
+          "src": "img/cities/melbourne/sight-ao2027-tickets.webp",
+          "captionEn": "Australian Open 2027 official ticket options (10–31 Jan 2027, Melbourne Park).",
+          "captionZh": "2027 澳洲網球公開賽官網售票資訊（2027/1/10–31，墨爾本公園）。",
+          "sourceUrl": "https://ausopen.com/ticket-info",
+          "sourceTitleEn": "Australian Open — Ticket Information",
+          "sourceTitleZh": "Australian Open 官方售票頁",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/melbourne/sight-ao2027-whatson.webp",
+          "captionEn": "AO 2027 Opening Week (10–16 Jan) and Main Draw schedule overview.",
+          "captionZh": "AO 2027 開幕週（1/10–16）與賽事亮點官方頁面。",
+          "sourceUrl": "https://ausopen.com/whats-on",
+          "sourceTitleEn": "Australian Open — What’s On 2027",
+          "sourceTitleZh": "Australian Open — What’s On 2027",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "In the CBD, start at the yellow-domed Flinders Street Station and Federation Square across the intersection—home to ACMI, NGV Australia, and big-screen AO live broadcasts "
+              },
+              {
+                "t": "link",
+                "v": "Fed Square",
+                "url": "https://fedsquare.com/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "—then wander into Hosier Lane for constantly changing street art and Degraves Street for laneway cafés. North of the CBD sits historic Queen Victoria Market (closed Mon & Wed; open Tue/Thu/Fri 6am–3pm, Sat 6am–4pm, Sun 9am–4pm) "
+              },
+              {
+                "t": "link",
+                "v": "Queen Victoria Market hours",
+                "url": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". Across the Yarra, walk the free Royal Botanic Gardens Victoria "
+              },
+              {
+                "t": "link",
+                "v": "RBG Melbourne",
+                "url": "https://www.rbg.vic.gov.au/melbourne-gardens/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": " or tour the 100,000-seat Melbourne Cricket Ground (MCG) and Australian Sports Museum "
+              },
+              {
+                "t": "link",
+                "v": "MCG Tours",
+                "url": "https://www.mcg.org.au/things-to-do/mcg-tour",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". For bayside sunsets, take Tram 96 to St Kilda Beach and Pier."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "市區散步推薦從黃色圓頂的費蓮達街車站與對面的聯邦廣場（內有 ACMI、NGV 澳洲館，澳網期間設有大螢幕直播）起步 "
+              },
+              {
+                "t": "link",
+                "v": "聯邦廣場官網",
+                "url": "https://fedsquare.com/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "，轉個彎就能逛滿牆街頭塗鴉的霍西爾巷與咖啡館林立的 Degraves 街。市區北側是歷史悠久的維多利亞女王市場（週一、週三休市；週二四五 06:00–15:00、週六 06:00–16:00、週日 09:00–16:00）"
+              },
+              {
+                "t": "link",
+                "v": "維多利亞女王市場開放時間",
+                "url": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。亞拉河南岸有免費入園的皇家植物園 "
+              },
+              {
+                "t": "link",
+                "v": "維州皇家植物園",
+                "url": "https://www.rbg.vic.gov.au/melbourne-gardens/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "，東側則是能容納 10 萬名觀眾的墨爾本板球場（MCG）與澳洲體育博物館 "
+              },
+              {
+                "t": "link",
+                "v": "MCG 導覽",
+                "url": "https://www.mcg.org.au/things-to-do/mcg-tour",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "；傍晚可搭 96 號電車到聖基爾達海灘與碼頭看夕陽。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "pinId": "fed-square",
+          "src": "img/cities/melbourne/sight-fedsquare.webp",
+          "captionEn": "Federation Square — cultural precinct and live-site hub opposite Flinders Street Station.",
+          "captionZh": "聯邦廣場官方網站：藝文展館與戶外活動中心。",
+          "sourceUrl": "https://fedsquare.com/",
+          "sourceTitleEn": "Fed Square",
+          "sourceTitleZh": "聯邦廣場官網",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "pinId": "qvm",
+          "src": "img/cities/melbourne/sight-qvm.webp",
+          "captionEn": "Queen Victoria Market official opening hours and visitor info (City of Melbourne).",
+          "captionZh": "維多利亞女王市場開放時間與參觀資訊（墨爾本市政府 What’s On）。",
+          "sourceUrl": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+          "sourceTitleEn": "What’s On Melbourne — QVM",
+          "sourceTitleZh": "墨爾本市政府 — 維多利亞女王市場",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "pinId": "mcg",
+          "src": "img/cities/melbourne/sight-mcg.webp",
+          "captionEn": "Melbourne Cricket Ground (MCG) guided tours and Australian Sports Museum.",
+          "captionZh": "墨爾本板球場（MCG）導覽與澳洲體育博物館。",
+          "sourceUrl": "https://www.mcg.org.au/things-to-do/mcg-tour",
+          "sourceTitleEn": "MCG Tours",
+          "sourceTitleZh": "MCG 官方導覽頁",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "pinId": "rbg",
+          "src": "img/cities/melbourne/sight-rbg.webp",
+          "captionEn": "Royal Botanic Gardens Victoria (Melbourne Gardens) visitor guide.",
+          "captionZh": "維多利亞皇家植物園（墨爾本園區）參觀資訊。",
+          "sourceUrl": "https://www.rbg.vic.gov.au/melbourne-gardens/",
+          "sourceTitleEn": "Royal Botanic Gardens Victoria",
+          "sourceTitleZh": "維州皇家植物園官網",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Two iconic full-day trips from Melbourne: drive or join a coach tour along the Great Ocean Road to Port Campbell National Park and the Twelve Apostles limestone stacks "
+              },
+              {
+                "t": "link",
+                "v": "Port Campbell National Park",
+                "url": "https://www.parks.vic.gov.au/places-to-see/parks/port-campbell-national-park",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ", or head southeast to Phillip Island for the nightly Penguin Parade, home to the world’s largest little penguin colony (advance booking essential) "
+              },
+              {
+                "t": "link",
+                "v": "Phillip Island Penguin Parade",
+                "url": "https://www.penguins.org.au/attractions/penguin-parade/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "郊區一日遊有兩條必排路線：西行沿大洋路前往坎貝爾港國家公園欣賞十二使徒岩石灰岩海蝕柱 "
+              },
+              {
+                "t": "link",
+                "v": "坎貝爾港國家公園",
+                "url": "https://www.parks.vic.gov.au/places-to-see/parks/port-campbell-national-park",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "；或向東南前往菲利普島觀賞全球最大規模的野生小企鵝夜間歸巢遊行，熱門場次務必提前至官網購票 "
+              },
+              {
+                "t": "link",
+                "v": "菲利普島小企鵝遊行",
+                "url": "https://www.penguins.org.au/attractions/penguin-parade/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "pinId": "twelve-apostles",
+          "src": "img/cities/melbourne/sight-great-ocean-road.webp",
+          "captionEn": "Port Campbell National Park & Twelve Apostles visitor information.",
+          "captionZh": "大洋路坎貝爾港國家公園與十二使徒岩官方資訊。",
+          "sourceUrl": "https://www.parks.vic.gov.au/places-to-see/parks/port-campbell-national-park",
+          "sourceTitleEn": "Port Campbell National Park",
+          "sourceTitleZh": "坎貝爾港國家公園官網",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "pinId": "phillip-island",
+          "src": "img/cities/melbourne/sight-penguin-parade.webp",
+          "captionEn": "Phillip Island Nature Parks — nightly Penguin Parade bookings.",
+          "captionZh": "菲利普島自然公園 — 小企鵝歸巢遊行官方訂票頁。",
+          "sourceUrl": "https://www.penguins.org.au/attractions/penguin-parade/",
+          "sourceTitleEn": "Phillip Island Nature Parks",
+          "sourceTitleZh": "菲利普島自然公園官網",
+          "captured": "2027-01-02"
+        }
+      ],
+      "sources": [
+        {
+          "titleEn": "Australian Open 2027 — Ticket Information",
+          "titleZh": "2027 澳網官方售票資訊",
+          "url": "https://ausopen.com/ticket-info",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Australian Open 2027 — What’s On",
+          "titleZh": "2027 澳網賽程與活動",
+          "url": "https://ausopen.com/whats-on",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Fed Square",
+          "titleZh": "聯邦廣場官網",
+          "url": "https://fedsquare.com/",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "What’s On Melbourne — Queen Victoria Market",
+          "titleZh": "墨爾本市政府 — 維多利亞女王市場",
+          "url": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "MCG Tours & Australian Sports Museum",
+          "titleZh": "MCG 導覽與澳洲體育博物館",
+          "url": "https://www.mcg.org.au/things-to-do/mcg-tour",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Royal Botanic Gardens Victoria",
+          "titleZh": "維州皇家植物園",
+          "url": "https://www.rbg.vic.gov.au/melbourne-gardens/",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Port Campbell National Park (Twelve Apostles)",
+          "titleZh": "坎貝爾港國家公園（十二使徒岩）",
+          "url": "https://www.parks.vic.gov.au/places-to-see/parks/port-campbell-national-park",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Phillip Island Penguin Parade",
+          "titleZh": "菲利普島小企鵝遊行",
+          "url": "https://www.penguins.org.au/attractions/penguin-parade/",
+          "checked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "transit",
+      "titleEn": "Public transport (myki & trams)",
+      "titleZh": "大眾運輸（myki 與免費電車）",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Melbourne’s Free Tram Zone covers the entire CBD grid plus Docklands: if your tram ride starts and ends inside the zone, do not tap on or off—it is completely free, including the heritage City Circle Route 35 "
+              },
+              {
+                "t": "link",
+                "v": "Free Tram Zone rules",
+                "url": "https://transport.vic.gov.au/tickets-and-payments/myki/cheaper-travel-with-myki",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". Outside the Free Tram Zone, you can pay with a physical myki card, Mobile myki on Android, or tap a contactless Visa/Mastercard credit or debit card, smartphone, or smartwatch on trains, trams, and buses at the same full fare "
+              },
+              {
+                "t": "link",
+                "v": "Contactless payments",
+                "url": "https://transport.vic.gov.au/tickets-and-myki/contactless-payments",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "墨爾本市中心與港區（Docklands）設有免費電車區（Free Tram Zone）：只要上下車都在免費區內（包含復古 35 號環城電車），完全免費且切勿刷卡，誤刷會被扣款 "
+              },
+              {
+                "t": "link",
+                "v": "免費電車區規則",
+                "url": "https://transport.vic.gov.au/tickets-and-payments/myki/cheaper-travel-with-myki",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。跨出免費區搭乘火車、電車或公車時，除實體 myki 卡與 Android 手機 myki 外，現已全面開放直接刷 Visa／Mastercard 感應信用卡、簽帳金融卡、手機錢包或智慧手錶，票價與 myki 全票相同 "
+              },
+              {
+                "t": "link",
+                "v": "感應支付官方說明",
+                "url": "https://transport.vic.gov.au/tickets-and-myki/contactless-payments",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "From 2 January 2027, Victoria’s daily public transport fare caps are AUD $11.60 per weekday for full fare ($5.80 concession) and AUD $8.40 on weekends and public holidays ($4.20 concession); travellers under 18 ride free with a Youth myki "
+              },
+              {
+                "t": "link",
+                "v": "2027 annual fare change",
+                "url": "https://transport.vic.gov.au/news-and-resources/news/annual-fare-change",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": ". The newly opened Metro Tunnel also links Melbourne’s east and west through 5 new underground stations: Arden, Parkville, State Library, Town Hall, and Anzac "
+              },
+              {
+                "t": "link",
+                "v": "Metro Tunnel open",
+                "url": "https://bigbuild.vic.gov.au/projects/metro-tunnel",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "自 2027 年 1 月 2 日起，維多利亞州大眾運輸每日票價上限調整為：成人平日 AUD $11.60（優待票 $5.80），週末與國定假日 AUD $8.40（優待票 $4.20）；18 歲以下持 Youth myki 免費搭乘 "
+              },
+              {
+                "t": "link",
+                "v": "2027 最新票價公告",
+                "url": "https://transport.vic.gov.au/news-and-resources/news/annual-fare-change",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。此外，雙管 9 公里的墨爾本地鐵隧道（Metro Tunnel）已正式通車，串聯 Arden、Parkville、State Library、Town Hall 與 Anzac 五座市中心新站，進出市區更快速 "
+              },
+              {
+                "t": "link",
+                "v": "墨爾本地鐵隧道官網",
+                "url": "https://bigbuild.vic.gov.au/projects/metro-tunnel",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "src": "img/cities/melbourne/transit-fares-2027.webp",
+          "captionEn": "Transport Victoria — 2 January 2027 daily fare caps ($11.60 weekday, $8.40 weekend).",
+          "captionZh": "Transport Victoria 2027 年 1 月 2 日新票價上限公告（平日 $11.60、週末 $8.40）。",
+          "sourceUrl": "https://transport.vic.gov.au/news-and-resources/news/annual-fare-change",
+          "sourceTitleEn": "Transport Victoria — Annual fare change",
+          "sourceTitleZh": "Transport Victoria — 2027 票價公告",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/melbourne/transit-contactless.webp",
+          "captionEn": "Contactless Visa/Mastercard, smartphone, and smartwatch tap-to-pay on Melbourne trains, trams, and buses.",
+          "captionZh": "Transport Victoria 感應支付說明：信用卡、手機與智慧手錶皆可直接刷卡搭車。",
+          "sourceUrl": "https://transport.vic.gov.au/tickets-and-myki/contactless-payments",
+          "sourceTitleEn": "Transport Victoria — Contactless payments",
+          "sourceTitleZh": "Transport Victoria — 感應支付",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "src": "img/cities/melbourne/transit-free-tram-zone.webp",
+          "captionEn": "Free Tram Zone and daily cap summary on Transport Victoria.",
+          "captionZh": "Transport Victoria 免費電車區與每日票價上限說明。",
+          "sourceUrl": "https://transport.vic.gov.au/tickets-and-payments/myki/cheaper-travel-with-myki",
+          "sourceTitleEn": "Transport Victoria — Cheaper travel",
+          "sourceTitleZh": "Transport Victoria — 免費電車區與優惠",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "image",
+          "pinId": "flinders-street",
+          "src": "img/cities/melbourne/transit-metro-tunnel.webp",
+          "captionEn": "Metro Tunnel now open with 5 new stations across central Melbourne.",
+          "captionZh": "墨爾本地鐵隧道（Metro Tunnel）已通車，新增五座地下車站。",
+          "sourceUrl": "https://bigbuild.vic.gov.au/projects/metro-tunnel",
+          "sourceTitleEn": "Victoria’s Big Build — Metro Tunnel",
+          "sourceTitleZh": "Victoria’s Big Build — 墨爾本地鐵隧道",
+          "captured": "2027-01-02"
+        }
+      ],
+      "sources": [
+        {
+          "titleEn": "Transport Victoria — 2027 annual fare change",
+          "titleZh": "Transport Victoria — 2027 票價上限公告",
+          "url": "https://transport.vic.gov.au/news-and-resources/news/annual-fare-change",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Transport Victoria — Contactless payments",
+          "titleZh": "Transport Victoria — 感應支付說明",
+          "url": "https://transport.vic.gov.au/tickets-and-myki/contactless-payments",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Transport Victoria — Free Tram Zone & myki",
+          "titleZh": "Transport Victoria — 免費電車區與 myki",
+          "url": "https://transport.vic.gov.au/tickets-and-payments/myki/cheaper-travel-with-myki",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "Victoria’s Big Build — Metro Tunnel",
+          "titleZh": "維州政府 — 墨爾本地鐵隧道",
+          "url": "https://bigbuild.vic.gov.au/projects/metro-tunnel",
+          "checked": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "titleEn": "Must-eat food",
+      "titleZh": "必吃美食",
+      "blocks": [
+        {
+          "type": "p",
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Melbourne’s food identity blends world-class specialty coffee, multi-generational Greek, Italian, Vietnamese, and Chinese neighbourhoods, and historic fresh-food markets. Every dish below includes a real photo and source credit."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "墨爾本的飲食靈魂結合精品咖啡巷弄、百年歷史市集，以及希臘、義大利、越南與華人移民社群的道地街頭味。以下每道必吃美食皆附實拍照片與來源標註。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "image",
+          "pinId": "qvm",
+          "src": "img/cities/melbourne/sight-qvm.webp",
+          "captionEn": "Queen Victoria Market Dairy Produce Hall and deli counters — a must-visit food stop.",
+          "captionZh": "維多利亞女王市場熟食與乳製品大廳，是品嚐在地小吃的起點。",
+          "sourceUrl": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+          "sourceTitleEn": "What’s On Melbourne — Queen Victoria Market",
+          "sourceTitleZh": "墨爾本市政府 — 維多利亞女王市場",
+          "captured": "2027-01-02"
+        },
+        {
+          "type": "card",
+          "pinId": "degraves-st",
+          "titleEn": "Flat white & Melbourne “Magic” coffee",
+          "titleZh": "馥列白與墨爾本 Magic 咖啡",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-melbourne-coffee.webp",
+              "captionZh": "綿密微奶泡拉花的澳式馥列白咖啡。",
+              "captionEn": "Flat white espresso with velvety microfoam latte art.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flat_white_coffee_with_pretty_feather_pattern.jpg",
+              "sourceTitleZh": "Wikimedia Commons：GeorgeMichaelFarewell（CC BY-SA 4.0）",
+              "sourceTitleEn": "Wikimedia Commons: GeorgeMichaelFarewell (CC BY-SA 4.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Melbourne takes specialty coffee seriously. Beyond a silky flat white, ask a laneway barista on Degraves Street or Hardware Lane for a “Magic”—a local double ristretto topped with steamed milk in a small 160 ml cup "
+              },
+              {
+                "t": "link",
+                "v": "What’s On Melbourne",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "墨爾本是澳洲精品咖啡重鎮。除了綿密的馥列白（Flat White），到 Degraves 街或 Hardware Lane 的巷弄咖啡館不妨點一杯墨爾本特有的「Magic」——雙份短萃濃縮（double ristretto）配細緻熱奶泡，裝在約 160 ml 小杯中，咖啡香氣更集中 "
+              },
+              {
+                "t": "link",
+                "v": "墨爾本市政府美食指南",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "degraves-st",
+          "titleEn": "Melbourne brunch & smashed avo",
+          "titleZh": "墨爾本早午餐與酪梨吐司",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-smashed-avo.webp",
+              "captionZh": "酸種麵包搭酪梨泥與水波蛋的經典澳式早午餐。",
+              "captionEn": "Smashed avocado on sourdough toast topped with a poached egg.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocado_%26_Egg_Smash_-_Trading_Post_Coffee_Roasters_2026-06-19.jpg",
+              "sourceTitleZh": "Wikimedia Commons：Andy Li（CC0）",
+              "sourceTitleEn": "Wikimedia Commons: Andy Li (CC0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Weekend brunch in Fitzroy, Collingwood, South Yarra, or CBD laneways centres on thick sourdough, smashed avocado, poached eggs, feta, and seasonal plates—most cafés close their kitchens by 2:30–3:00 pm "
+              },
+              {
+                "t": "link",
+                "v": "What’s On Melbourne",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "Fitzroy、Collingwood、South Yarra 與市中心巷弄的週末早午餐文化舉世聞名，酸種麵包配酪梨泥、水波蛋與羊奶起司是招牌組合；多數早午餐店廚房於下午 2:30–3:00 打烊，建議早點出門 "
+              },
+              {
+                "t": "link",
+                "v": "墨爾本市政府美食指南",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "south-melbourne-market",
+          "titleEn": "South Melbourne Market dim sims",
+          "titleZh": "南墨爾本市場澳式點心 Dim Sim",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-dim-sim.webp",
+              "captionZh": "淋上醬油的蒸、炸兩種澳式大點心 Dim Sim。",
+              "captionEn": "Steamed and fried Australian dim sims drizzled with soy sauce.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_and_steamed_dim_sim_(cropped).jpg",
+              "sourceTitleZh": "Wikimedia Commons：Finbar.concaig（CC BY-SA 4.0）",
+              "sourceTitleEn": "Wikimedia Commons: Finbar.concaig (CC BY-SA 4.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Invented in Melbourne’s Chinatown in the 1940s, the chunky Australian dim sim (thick wrapper stuffed with seasoned pork/cabbage, steamed or deep-fried with soy sauce) reaches cult status at South Melbourne Market—take Tram 96 directly from the CBD."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "誕生於 1940 年代墨爾本唐人街的澳式「Dim Sim」，外皮較厚、內餡飽滿紮實，分清蒸與酥炸兩種吃法並淋上醬油。搭 96 號電車到南墨爾本市場（South Melbourne Market）排隊買一顆熱騰騰的 Dim Sim，是當地人必吃的市集滋味。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "qvm",
+          "titleEn": "QVM hot jam doughnuts",
+          "titleZh": "維多利亞女王市場熱果醬甜甜圈",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-jam-doughnut.webp",
+              "captionZh": "外層滾滿細砂糖、內餡填入覆盆子果醬的甜甜圈。",
+              "captionEn": "Sugar-dusted hot jam doughnut filled with raspberry jam.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelly-Donut.jpg",
+              "sourceTitleZh": "Wikimedia Commons：Evan-Amos（Public domain）",
+              "sourceTitleEn": "Wikimedia Commons: Evan-Amos (Public domain)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "The vintage doughnut van outside Queen Victoria Market’s String Bean Alley fries piping-hot jam doughnuts rolled in sugar—eat carefully while the raspberry jam inside is molten "
+              },
+              {
+                "t": "link",
+                "v": "QVM visitor guide",
+                "url": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "維多利亞女王市場外的經典餐車現炸果醬甜甜圈已飄香數十年，剛起鍋滾滿細白糖、裡頭灌進滾燙覆盆子果醬，咬下時務必小心燙口 "
+              },
+              {
+                "t": "link",
+                "v": "維多利亞女王市場資訊",
+                "url": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "greek-precinct",
+          "titleEn": "Greek souvlaki (Lonsdale St & Oakleigh)",
+          "titleZh": "希臘炭烤肉捲 Souvlaki",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-souvlaki.webp",
+              "captionZh": "餅皮夾入炭烤肉塊、番茄與優格醬的希臘 Souvlaki。",
+              "captionEn": "Chargrilled pork souvlaki wrap in warm pita with salad and sauce.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:06-07-2017_Belly_pork_kebab_with_pita_bread,_Albufeira.JPG",
+              "sourceTitleZh": "Wikimedia Commons：Kolforn（CC BY-SA 4.0）",
+              "sourceTitleEn": "Wikimedia Commons: Kolforn (CC BY-SA 4.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Melbourne has one of the largest Greek communities outside Greece. Grab charcoal-grilled lamb or pork souvlaki wrapped in fluffy pita with tzatziki along the Lonsdale Street Greek Precinct in the CBD or on Eaton Mall in Oakleigh "
+              },
+              {
+                "t": "link",
+                "v": "What’s On Melbourne",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "墨爾本是希臘境外最大的希臘裔聚落之一。市中心 Lonsdale 街希臘區與東南郊 Oakleigh 的 Eaton Mall 滿是炭烤香氣，現烤羊肉或豬肉捲進熱呼呼的 Pita 餅皮配優格黃瓜醬（tzatziki）非常過癮 "
+              },
+              {
+                "t": "link",
+                "v": "墨爾本市政府指南",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "greek-precinct",
+          "titleEn": "Greek loukoumades",
+          "titleZh": "希臘蜂蜜炸球 Loukoumades",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-loukoumades.webp",
+              "captionZh": "金黃酥脆、淋上蜂蜜糖漿的希臘甜點 Loukoumades。",
+              "captionEn": "Golden fried loukoumades drizzled with honey syrup.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sam%27dan_lokma_tatlisi.jpg",
+              "sourceTitleZh": "Wikimedia Commons：elif ayse（CC BY 2.0）",
+              "sourceTitleEn": "Wikimedia Commons: elif ayse (CC BY 2.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Crisp golden Greek dough puffs soaked in warm honey, cinnamon, and crushed walnuts (or modern pistachio and chocolate toppings)—a staple dessert along Lonsdale Street and in Oakleigh’s patisseries."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "外酥內軟的現炸希臘小麵球，傳統吃法淋上溫熱蜂蜜、肉桂粉與碎核桃，墨爾本不少名店也推出開心果與榛果巧克力口味，逛希臘區或 Oakleigh 甜點店必點。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "lygon-street",
+          "titleEn": "Lygon Street Italian pasta & gelato",
+          "titleZh": "Lygon 街義大利麵與義式冰淇淋",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-lygon-pasta.webp",
+              "captionZh": "義式肉醬義大利麵。",
+              "captionEn": "Italian spaghetti bolognese.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Spaghetti_Bolognese_with_peas_and_broccoli.jpg",
+              "sourceTitleZh": "Wikimedia Commons：HaJunkiyada（CC BY-SA 4.0）",
+              "sourceTitleEn": "Wikimedia Commons: HaJunkiyada (CC BY-SA 4.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Carlton’s Lygon Street is Melbourne’s “Little Italy” and the birthplace of the city’s espresso-bar culture. Come for handmade pasta, wood-fired pizza, and late-night artisanal gelato just north of the CBD "
+              },
+              {
+                "t": "link",
+                "v": "What’s On Melbourne",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "卡爾頓（Carlton）的 Lygon 街是墨爾本的「小義大利」，也是當地義式濃縮咖啡館文化的發源地。從市區搭電車幾分鐘就能品嚐手工義大利麵、窯烤披薩與深夜營業的手工義式冰淇淋 "
+              },
+              {
+                "t": "link",
+                "v": "墨爾本市政府指南",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "victoria-street",
+          "titleEn": "Vietnamese bánh mì & phở",
+          "titleZh": "越南法國麵包與河粉",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-banh-mi.webp",
+              "captionZh": "酥脆法棍夾入烤肉、醃蘿蔔與香菜的越南法國麵包。",
+              "captionEn": "Crispy Vietnamese bánh mì filled with grilled pork, pickled vegetables, and herbs.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+              "sourceTitleZh": "Wikimedia Commons：nsaum75（CC BY-SA 3.0）",
+              "sourceTitleEn": "Wikimedia Commons: nsaum75 (CC BY-SA 3.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Head east on Tram 109 to Victoria Street in Richmond (or west to Footscray) for crackling roast-pork bánh mì and steaming bowls of beef phở at some of the best value prices in the city."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "從市區搭 109 號電車向東到 Richmond 的維多利亞街（Victoria Street），或向西到 Footscray，整條街都是老字號越南烘焙坊與河粉店，脆皮燒肉法國麵包與牛肉河粉平價又道地。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "fed-square",
+          "titleEn": "Pub chicken parmigiana (“Parma”)",
+          "titleZh": "澳式酒館帕瑪雞排（Parma）",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-parma.webp",
+              "captionZh": "鋪滿番茄紅醬與融化起司的酥炸帕瑪雞排。",
+              "captionEn": "Breaded chicken parmigiana topped with tomato sauce and melted cheese.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_parm_at_a_diner.jpg",
+              "sourceTitleZh": "Wikimedia Commons：Oknazevad（CC BY-SA 4.0）",
+              "sourceTitleEn": "Wikimedia Commons: Oknazevad (CC BY-SA 4.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "In Victoria it is always called a “Parma” (never “Parmi”): a golden crumbed chicken schnitzel baked with ham, Napoli tomato sauce, and melted cheese, served with chips and salad at nearly every corner pub."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "在維多利亞州必稱為「Parma」的帕瑪雞排，是金黃炸雞排鋪上火腿、番茄紅醬與濃郁起司焗烤，配薯條與沙拉上桌，幾乎每間墨爾本街角酒館都有週中「Parma Night」特價。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "mcg",
+          "titleEn": "Australian meat pie",
+          "titleZh": "澳式牛肉派（Meat Pie）",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-meat-pie.webp",
+              "captionZh": "剛出爐的酥皮澳式牛肉派。",
+              "captionEn": "Flaky Australian beef meat pie eaten hot from a paper bag.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aussie_meat_pie.jpg",
+              "sourceTitleZh": "Wikimedia Commons：Finbar.concaig（CC BY-SA 4.0）",
+              "sourceTitleEn": "Wikimedia Commons: Finbar.concaig (CC BY-SA 4.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "The quintessential stadium snack at the MCG and country bakeries: flaky pastry filled with rich braised beef gravy, topped with a squeeze of tomato sauce "
+              },
+              {
+                "t": "link",
+                "v": "MCG visitor info",
+                "url": "https://www.mcg.org.au/things-to-do/mcg-tour",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "進 MCG 看澳式足球或板球賽的靈魂配角：酥香派皮包著濃郁燉牛肉醬汁，擠上一點番茄醬就是最經典的澳洲國民點心 "
+              },
+              {
+                "t": "link",
+                "v": "MCG 參觀資訊",
+                "url": "https://www.mcg.org.au/things-to-do/mcg-tour",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "flinders-street",
+          "titleEn": "Halal Snack Pack (HSP)",
+          "titleZh": "澳式烤肉薯條盒（HSP）",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-hsp.webp",
+              "captionZh": "薯條鋪上旋轉烤肉片與蒜味、辣醬、烤肉三醬的 HSP。",
+              "captionEn": "Halal Snack Pack: hot chips topped with doner kebab meat and garlic, chilli, and BBQ sauces.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hspchips_(cropped).jpg",
+              "sourceTitleZh": "Wikimedia Commons：Finbar.concaig（CC BY-SA 4.0）",
+              "sourceTitleEn": "Wikimedia Commons: Finbar.concaig (CC BY-SA 4.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Australia’s favourite late-night takeaway box: crisp hot chips layered with melted cheese, shaved lamb or chicken kebab meat, and the classic “holy trinity” of garlic, chilli, and BBQ sauces."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "澳洲最受歡迎的深夜邪惡美食：外帶餐盒底層鋪滿熱薯條與融化起司，疊上現削旋轉烤羊肉或雞肉，再淋上蒜味、辣醬與烤肉醬「三醬合一」，份量十足適合多人分食。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "card",
+          "pinId": "chinatown",
+          "titleEn": "Chinatown dumplings (Little Bourke St)",
+          "titleZh": "唐人街小籠包與水餃",
+          "photos": [
+            {
+              "src": "img/cities/melbourne/food-dumplings.webp",
+              "captionZh": "竹籠熱騰騰的鮮肉小籠包。",
+              "captionEn": "Steamed xiaolongbao soup dumplings in a bamboo basket.",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Xiaolongbao_from_The_Modern_Shanghai.jpg",
+              "sourceTitleZh": "Wikimedia Commons：Peachyeung316（CC BY-SA 4.0）",
+              "sourceTitleEn": "Wikimedia Commons: Peachyeung316 (CC BY-SA 4.0)",
+              "captured": "2027-01-02"
+            }
+          ],
+          "segments": {
+            "en": [
+              {
+                "t": "text",
+                "v": "Dating back to the 1850s gold rush, Little Bourke Street is the longest continuous Chinese settlement in the Western world—famous for late-night soup dumplings (xiaolongbao), pan-fried dumplings, and Cantonese yum cha "
+              },
+              {
+                "t": "link",
+                "v": "What’s On Melbourne",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "."
+              }
+            ],
+            "zh": [
+              {
+                "t": "text",
+                "v": "始於 1850 年代淘金熱的 Little Bourke 街唐人街，是西方世界歷史最悠久的連續華人街區之一，巷弄裡滿是深夜仍大排長龍的小籠包、煎餃與港式飲茶名店 "
+              },
+              {
+                "t": "link",
+                "v": "墨爾本市政府指南",
+                "url": "https://whatson.melbourne.vic.gov.au/",
+                "checked": "2027-01-02"
+              },
+              {
+                "t": "text",
+                "v": "。"
+              }
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "titleEn": "What’s On Melbourne — Food & Drink",
+          "titleZh": "墨爾本市政府 — 美食與飲品指南",
+          "url": "https://whatson.melbourne.vic.gov.au/",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "What’s On Melbourne — Queen Victoria Market",
+          "titleZh": "墨爾本市政府 — 維多利亞女王市場",
+          "url": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+          "checked": "2027-01-02"
+        },
+        {
+          "titleEn": "MCG Tours & visitor info",
+          "titleZh": "MCG 參觀資訊",
+          "url": "https://www.mcg.org.au/things-to-do/mcg-tour",
+          "checked": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pins": [
+    {
+      "id": "melbourne-airport",
+      "nameEn": "Melbourne Airport MEL",
+      "nameZh": "墨爾本機場",
+      "lat": -37.669,
+      "lng": 144.841,
+      "kind": "hub",
+      "sectionId": "airport",
+      "imageSrc": "img/cities/melbourne/airport-mel-t2.webp",
+      "officialUrl": "https://www.melbourneairport.com.au/terminal-2-guide",
+      "summaryEn": "Tullamarine Airport: T2 handles all international flights (including CI057); T1/T3/T4 are domestic.",
+      "summaryZh": "圖拉馬林機場：T2 負責所有國際航班（含華航 CI057），T1／T3／T4 為國內航廈。",
+      "transitEn": "SkyBus City Express ($25.90 one way / $43.40 return) to Southern Cross Station; Airport Rail not yet open.",
+      "transitZh": "搭 SkyBus 直達南十字星車站（單程 $25.90／來回 $43.40）；機場鐵路尚未通車。"
+    },
+    {
+      "id": "southern-cross",
+      "nameEn": "Southern Cross Station",
+      "nameZh": "南十字星車站",
+      "lat": -37.8183,
+      "lng": 144.9525,
+      "kind": "hub",
+      "sectionId": "airport-to-city",
+      "imageSrc": "img/cities/melbourne/skybus-fares.webp",
+      "officialUrl": "https://www.skybus.com.au/melbourne-city-express/fares/",
+      "summaryEn": "CBD terminus for SkyBus airport coaches, V/Line regional trains, and metropolitan rail.",
+      "summaryZh": "SkyBus 機場快線市區總站，也是 V/Line 城際列車與市區火車樞紐。",
+      "transitEn": "Inside the Free Tram Zone; connect to trams 86, 96, 11, 12, 48, 109 and City Loop trains.",
+      "transitZh": "位於免費電車區內，可無縫轉乘多條市區電車與地鐵火車。"
+    },
+    {
+      "id": "flinders-street",
+      "nameEn": "Flinders Street Station",
+      "nameZh": "費蓮達街車站",
+      "lat": -37.8183,
+      "lng": 144.9671,
+      "kind": "hub",
+      "sectionId": "transit",
+      "imageSrc": "img/cities/melbourne/transit-metro-tunnel.webp",
+      "officialUrl": "https://bigbuild.vic.gov.au/projects/metro-tunnel",
+      "summaryEn": "Iconic 1910 yellow-domed railway landmark linked underground to the new Town Hall Metro Tunnel station.",
+      "summaryZh": "1910 年落成的黃色圓頂地標車站，地下連通新啟用的 Town Hall 地鐵隧道站。",
+      "transitEn": "Hub for all metro rail lines and Free Tram Zone routes (including Tram 70 to Melbourne Park).",
+      "transitZh": "市郊鐵路核心樞紐，站前可搭 70 號電車直達墨爾本公園。"
+    },
+    {
+      "id": "melbourne-park",
+      "nameEn": "Melbourne Park & Rod Laver Arena",
+      "nameZh": "墨爾本公園與羅德拉沃球場",
+      "lat": -37.8216,
+      "lng": 144.9785,
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/melbourne/sight-ao2027-tickets.webp",
+      "officialUrl": "https://ausopen.com/ticket-info",
+      "summaryEn": "Home of the Australian Open (10–31 Jan 2027: Opening Week 10–16 Jan, Main Draw 17–31 Jan).",
+      "summaryZh": "澳洲網球公開賽主場館（2027/1/10–31：開幕週 1/10–16、會內賽 1/17–31）。",
+      "transitEn": "Tram 70 from Flinders Street Station, or a 15-minute walk along the Yarra River.",
+      "transitZh": "由費蓮達街車站搭 70 號電車直達，或沿亞拉河步行約 15 分鐘。"
+    },
+    {
+      "id": "fed-square",
+      "nameEn": "Federation Square",
+      "nameZh": "聯邦廣場",
+      "lat": -37.818,
+      "lng": 144.9691,
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/melbourne/sight-fedsquare.webp",
+      "officialUrl": "https://fedsquare.com/",
+      "summaryEn": "Civic cultural plaza opposite Flinders Street Station hosting ACMI, NGV Australia, and AO live screens.",
+      "summaryZh": "費蓮達街車站對面的藝文廣場，集結 ACMI、NGV 澳洲館與澳網大螢幕直播。",
+      "transitEn": "Directly across from Flinders Street Station inside the Free Tram Zone.",
+      "transitZh": "費蓮達街車站斜對面，位於免費電車區內。"
+    },
+    {
+      "id": "hosier-lane",
+      "nameEn": "Hosier Lane",
+      "nameZh": "霍西爾巷",
+      "lat": -37.8166,
+      "lng": 144.9691,
+      "kind": "sight",
+      "sectionId": "sights",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/",
+      "summaryEn": "Melbourne’s most famous bluestone street-art laneway, freshly repainted by local and visiting artists.",
+      "summaryZh": "墨爾本最具代表性的塗鴉藝術石板巷，牆面作品持續推陳出新。",
+      "transitEn": "2-minute walk north of Federation Square.",
+      "transitZh": "從聯邦廣場步行約 2 分鐘即達。"
+    },
+    {
+      "id": "qvm",
+      "nameEn": "Queen Victoria Market",
+      "nameZh": "維多利亞女王市場",
+      "lat": -37.8076,
+      "lng": 144.9568,
+      "kind": "food",
+      "sectionId": "food",
+      "imageSrc": "img/cities/melbourne/sight-qvm.webp",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/things-to-do/queen-victoria-market",
+      "summaryEn": "Historic open-air market (closed Mon & Wed) famed for its Dairy Hall, deli stalls, and hot jam doughnuts.",
+      "summaryZh": "百年露天市集（週一、三休市），必逛乳製品熟食大廳與熱果醬甜甜圈餐車。",
+      "transitEn": "Free Tram Zone: Tram 19, 57, or 59 north along Elizabeth Street.",
+      "transitZh": "免費電車區內，沿 Elizabeth 街搭 19、57 或 59 號電車直達。"
+    },
+    {
+      "id": "mcg",
+      "nameEn": "Melbourne Cricket Ground",
+      "nameZh": "墨爾本板球場 MCG",
+      "lat": -37.82,
+      "lng": 144.9834,
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/melbourne/sight-mcg.webp",
+      "officialUrl": "https://www.mcg.org.au/things-to-do/mcg-tour",
+      "summaryEn": "100,000-seat sporting cathedral hosting AFL, Test cricket, stadium tours, and the Australian Sports Museum.",
+      "summaryZh": "可容納 10 萬人的澳洲體育聖殿，提供球場導覽與澳洲體育博物館參觀。",
+      "transitEn": "Walk from Jolimont or Richmond stations, or take Tram 48 or 75.",
+      "transitZh": "搭火車至 Jolimont 或 Richmond 站步行即達，或搭 48、75 號電車。"
+    },
+    {
+      "id": "rbg",
+      "nameEn": "Royal Botanic Gardens",
+      "nameZh": "皇家植物園",
+      "lat": -37.8304,
+      "lng": 144.9796,
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/melbourne/sight-rbg.webp",
+      "officialUrl": "https://www.rbg.vic.gov.au/melbourne-gardens/",
+      "summaryEn": "38 hectares of lakeside lawns and gardens south of the Yarra River; free entry daily.",
+      "summaryZh": "亞拉河南岸 38 公頃湖畔綠地與溫室花園，每日免費開放。",
+      "transitEn": "Tram 3, 5, 6, 16, 64, 67, or 72 along St Kilda Road to Anzac Station.",
+      "transitZh": "沿 St Kilda 路搭多線電車或地鐵隧道至 Anzac 站步行入園。"
+    },
+    {
+      "id": "st-kilda",
+      "nameEn": "St Kilda Beach & Pier",
+      "nameZh": "聖基爾達海灘與碼頭",
+      "lat": -37.864,
+      "lng": 144.9693,
+      "kind": "sight",
+      "sectionId": "sights",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/",
+      "summaryEn": "Bayside beach, Luna Park, Acland Street cake shops, and sunset views along the redeveloped pier.",
+      "summaryZh": "港灣海灘、Luna Park 樂園、Acland 街蛋糕店與絕美碼頭夕陽。",
+      "transitEn": "Tram 96 from Bourke Street or Tram 16 from Swanston Street (~25 min).",
+      "transitZh": "由市區搭 96 或 16 號電車約 25 分鐘直達海濱。"
+    },
+    {
+      "id": "twelve-apostles",
+      "nameEn": "Twelve Apostles",
+      "nameZh": "大洋路十二使徒岩",
+      "lat": -38.6621,
+      "lng": 143.1051,
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/melbourne/sight-great-ocean-road.webp",
+      "officialUrl": "https://www.parks.vic.gov.au/places-to-see/parks/port-campbell-national-park",
+      "summaryEn": "Towering limestone sea stacks along Port Campbell National Park on the Great Ocean Road.",
+      "summaryZh": "大洋路坎貝爾港國家公園最著名的壯闊石灰岩海蝕柱海岸。",
+      "transitEn": "Full-day self-drive or coach day tour (~3.5–4.5 hr each way from CBD).",
+      "transitZh": "建議自駕或參加一日遊專車（單程約 3.5 至 4.5 小時）。"
+    },
+    {
+      "id": "phillip-island",
+      "nameEn": "Phillip Island Penguin Parade",
+      "nameZh": "菲利普島小企鵝遊行",
+      "lat": -38.5105,
+      "lng": 145.1476,
+      "kind": "sight",
+      "sectionId": "sights",
+      "imageSrc": "img/cities/melbourne/sight-penguin-parade.webp",
+      "officialUrl": "https://www.penguins.org.au/attractions/penguin-parade/",
+      "summaryEn": "World’s largest little penguin colony waddling ashore at dusk; book tickets in advance.",
+      "summaryZh": "全球最大野生小企鵝棲息地，傍晚看企鵝排隊上岸歸巢，須提前訂票。",
+      "transitEn": "Drive (~2 hr southeast from CBD) or join an afternoon/evening day tour.",
+      "transitZh": "自駕約 2 小時或參加午後出發的一日遊行程。"
+    },
+    {
+      "id": "degraves-st",
+      "nameEn": "Degraves Street",
+      "nameZh": "Degraves 咖啡巷",
+      "lat": -37.8172,
+      "lng": 144.9658,
+      "kind": "food",
+      "sectionId": "food",
+      "imageSrc": "img/cities/melbourne/food-melbourne-coffee.webp",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/",
+      "summaryEn": "Cobblestone pedestrian laneway packed with specialty espresso bars, Magic coffees, and brunch tables.",
+      "summaryZh": "充滿歐風戶外座位的石板步行巷，聚集精品咖啡館與早午餐名店。",
+      "transitEn": "Directly across Flinders Street from Flinders Street Station.",
+      "transitZh": "費蓮達街車站正對面，步行 1 分鐘即達。"
+    },
+    {
+      "id": "south-melbourne-market",
+      "nameEn": "South Melbourne Market",
+      "nameZh": "南墨爾本市場",
+      "lat": -37.8318,
+      "lng": 144.9562,
+      "kind": "food",
+      "sectionId": "food",
+      "imageSrc": "img/cities/melbourne/food-dim-sim.webp",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/",
+      "summaryEn": "Beloved neighbourhood market famous for steamed and fried Australian dim sims, oysters, and pastries.",
+      "summaryZh": "在地人氣市場，以現蒸與酥炸澳式大點心 Dim Sim、生蠔與烘焙聞名。",
+      "transitEn": "Tram 96 from Bourke Street to South Melbourne Market stop (~12 min).",
+      "transitZh": "由市區搭 96 號電車約 12 分鐘直達市場門口。"
+    },
+    {
+      "id": "greek-precinct",
+      "nameEn": "Lonsdale St Greek Precinct",
+      "nameZh": "Lonsdale 街希臘區",
+      "lat": -37.8115,
+      "lng": 144.9659,
+      "kind": "food",
+      "sectionId": "food",
+      "imageSrc": "img/cities/melbourne/food-souvlaki.webp",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/",
+      "summaryEn": "CBD Greek dining hub for charcoal souvlaki, gyros, and honey-drenched loukoumades.",
+      "summaryZh": "市中心希臘美食聚落，品嚐炭烤 Souvlaki 肉捲與蜂蜜炸球 Loukoumades。",
+      "transitEn": "Inside the Free Tram Zone near Melbourne Central and State Library stations.",
+      "transitZh": "位於免費電車區內，近 Melbourne Central 與 State Library 車站。"
+    },
+    {
+      "id": "lygon-street",
+      "nameEn": "Lygon Street Carlton",
+      "nameZh": "卡爾頓 Lygon 街",
+      "lat": -37.7998,
+      "lng": 144.9672,
+      "kind": "food",
+      "sectionId": "food",
+      "imageSrc": "img/cities/melbourne/food-lygon-pasta.webp",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/",
+      "summaryEn": "Melbourne’s “Little Italy” for handmade pasta, wood-fired pizza, espresso, and gelato.",
+      "summaryZh": "墨爾本小義大利，手工義大利麵、窯烤披薩與手工義式冰淇淋林立。",
+      "transitEn": "Tram 1 or 6 north along Swanston Street to Carlton (~10 min).",
+      "transitZh": "沿 Swanston 街搭 1 或 6 號電車約 10 分鐘抵達。"
+    },
+    {
+      "id": "victoria-street",
+      "nameEn": "Victoria Street Richmond",
+      "nameZh": "Richmond 維多利亞街",
+      "lat": -37.8105,
+      "lng": 144.9967,
+      "kind": "food",
+      "sectionId": "food",
+      "imageSrc": "img/cities/melbourne/food-banh-mi.webp",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/",
+      "summaryEn": "Melbourne’s Little Saigon for crispy pork bánh mì, beef phở, and Vietnamese iced coffee.",
+      "summaryZh": "墨爾本小西貢，平價道地的脆皮燒肉越南法國麵包與牛肉河粉一條街。",
+      "transitEn": "Tram 109 east along Collins Street directly onto Victoria Street.",
+      "transitZh": "沿 Collins 街搭 109 號電車向東直達。"
+    },
+    {
+      "id": "chinatown",
+      "nameEn": "Chinatown Little Bourke St",
+      "nameZh": "唐人街 Little Bourke 街",
+      "lat": -37.8117,
+      "lng": 144.9689,
+      "kind": "food",
+      "sectionId": "food",
+      "imageSrc": "img/cities/melbourne/food-dumplings.webp",
+      "officialUrl": "https://whatson.melbourne.vic.gov.au/",
+      "summaryEn": "Historic 1850s Chinatown famous for xiaolongbao, pan-fried dumplings, and late-night dining.",
+      "summaryZh": "始於 1850 年代的歷史唐人街，以小籠包、煎餃與宵夜中餐聞名。",
+      "transitEn": "Inside the Free Tram Zone between Swanston and Exhibition streets.",
+      "transitZh": "位於免費電車區內，介於 Swanston 與 Exhibition 街之間。"
+    }
+  ],
+  "schemaVersion": 1
+}

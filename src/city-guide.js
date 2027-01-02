@@ -484,6 +484,17 @@ export const CITY_GUIDES = [
     bannerZh: "台灣旅客雪梨攻略（航班、機場、景點、Opal、必吃美食）。",
   },
   {
+    id: "melbourne",
+    countryId: "AU",
+    cityName: "Melbourne",
+    nameEn: "Melbourne",
+    nameZh: "墨爾本",
+    openEn: "Melbourne city guide →",
+    openZh: "墨爾本城市指南 →",
+    bannerEn: "Taiwanese traveller guide to Melbourne (flights, SkyBus, AO 2027, myki, food).",
+    bannerZh: "台灣旅客墨爾本攻略（航班、SkyBus、2027 澳網、myki、必吃美食）。",
+  },
+  {
     id: "adelaide",
     countryId: "AU",
     cityName: "Adelaide",
